@@ -56,4 +56,4 @@ faq: [{"q": "Où partir une semaine au printemps ?", "a": "Par exemple au Portug
 - **Un vol de moins de 6 heures** pour ne pas perdre deux jours.
 - **Un itinéraire court**, comme ceux proposés dans chaque guide.
 
-Choisis aussi selon ton profil : le [Visa voyageur](/visa-voyageur/) te dit si tu es plutôt explorateur, énergique, lent ou stratège.
+Choisis aussi selon ton profil : le [Visa voyageur](/visa-voyageur/) te dit si tu es plutôt explorateur, énergique, flâneur ou stratège.

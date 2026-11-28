@@ -1,4 +1,5 @@
 ---
+import { EARLY_ACCESS } from '@/data/early-access.mjs';
 import { getDestinations } from '@/lib/content';
 import { CONTINENTS, CONTINENT_MIN } from '@/data/continents';
 const year = new Date().getFullYear();
@@ -10,7 +11,7 @@ const continents = CONTINENTS.filter((c) => all.filter((d) => d.data.continent =
     <div class="site-footer__brand">
       <a href="/" class="brand"><img src="/logo-buddfly.png" alt="" width="36" height="36" /><span>Budd&amp;Fly</span></a>
       <p class="muted">Guides de voyage gratuits et vérifiés. Et une application pour trouver avec qui partir.</p>
-      <a href="/app" class="app-link">Tester l'application</a>
+      <a href={EARLY_ACCESS.url} class="app-link" target="_blank" rel="noopener">Devenir testeur de l'appli</a>
     </div>
     <nav aria-label="Guides">
       <span class="kicker kicker--ink">Guides</span>

@@ -22,6 +22,8 @@ export const legacyRedirects = {
   '/pays': '/destinations/',
   '/recherche': '/destinations/',
   '/quiz': '/visa-voyageur/',
+  // Le profil « Voyageur lent » s'appelle désormais « Flâneur ».
+  '/visa-voyageur/lent': '/visa-voyageur/flaneur/',
   '/rejoindre': '/app',
   '/checklist': '/preparer/',
   '/checklist-sur-mesure': '/preparer/',

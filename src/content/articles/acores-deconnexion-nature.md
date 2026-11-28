@@ -63,4 +63,4 @@ Vols intérieurs entre les îles, et ferries en été entre les îles du groupe 
 - **Garde des jours de marge** : la météo peut annuler un vol ou une sortie en mer.
 - **Emporte une veste imperméable**, même l'été.
 
-Les Açores conviennent particulièrement au profil « voyageur lent » du [Visa voyageur](/visa-voyageur/).
+Les Açores conviennent particulièrement au profil « flâneur » du [Visa voyageur](/visa-voyageur/).

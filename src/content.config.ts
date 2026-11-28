@@ -20,7 +20,7 @@ const photo = z.object({
   credit: z.object({ author: z.string(), license: z.string(), url: z.url().optional() }).nullable().default(null),
 });
 
-const profile = z.enum(['explorateur', 'energique', 'lent', 'stratege', 'tous']);
+const profile = z.enum(['explorateur', 'energique', 'flaneur', 'stratege', 'tous']);
 
 const city = z.object({
   slug: z.string(),

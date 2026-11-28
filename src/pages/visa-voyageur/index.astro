@@ -1,4 +1,5 @@
 ---
+import { EARLY_ACCESS } from '@/data/early-access.mjs';
 import Base from '@/layouts/Base.astro';
 import { getDestinations } from '@/lib/content';
 import { AXES, PROFILES, QUESTIONS } from '@/data/visa';
@@ -70,8 +71,8 @@ const picks = Object.fromEntries(
       <div class="dests"><span class="kicker kicker--ink">Des guides pour toi</span><div data-r-dests class="dests__list"></div></div>
       <div class="app">
         <p class="serif app__title">Trouve des voyageurs qui te ressemblent</p>
-        <p>Dans l'application Budd&amp;Fly, ta compatibilité est calculée avec chaque voyage proposé.</p>
-        <a href="/app" class="btn btn--light">Continuer dans l'application</a>
+        <p>Dans l'appli Budd&amp;Fly, ta compatibilité sera calculée avec chaque voyage proposé. Deviens testeur : accès anticipé gratuit, places limitées.</p>
+        <a href={EARLY_ACCESS.url} class="btn btn--light" target="_blank" rel="noopener">Devenir testeur de l'appli</a>
       </div>
       <button type="button" class="back" data-restart>Recommencer le test</button>
     </section>

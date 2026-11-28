@@ -38,7 +38,7 @@ Le [Visa voyageur](/visa-voyageur/) est un test de dix questions. Il place ta fa
 - les **horaires** (lève-tôt ou couche-tard) ;
 - les **soirées** (calmes ou festives).
 
-Il en déduit l'un des quatre profils : explorateur, énergique, lent ou stratège.
+Il en déduit l'un des quatre profils : explorateur, énergique, flâneur ou stratège.
 
 ## Étape 2 : un profil vérifié
 
@@ -60,4 +60,4 @@ Messagerie, puis appel vidéo, puis rencontre dans un lieu public avant de parti
 
 Elle ne garantit pas qu'un voyage se passera bien : c'est à vous de parler budget, rythme et règles avant de partir. Notre [contrat de voyage en 8 points](/blog/co-voyageur-survie/) est fait pour ça.
 
-[Tester l'application](/app)
+[Devenir testeur de l'appli](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header)

@@ -15,15 +15,15 @@ for (const f of readdirSync('./src/content/articles')) {
   if (m) lastmod.set(`/blog/${f.replace(/\.md$/, '')}/`, m[1]);
 }
 
-const APP_URL = 'https://buddandfly.expo.app/';
+// L'appli n'est pas encore publique : les anciens liens /app mènent à l'inscription des testeurs.
+const APP_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header';
 
 export default defineConfig({
   site: 'https://buddandfly.com',
   trailingSlash: 'always',
   build: { format: 'directory' },
   redirects: {
-    // Une seule adresse de sortie vers l'application : on la change ici le jour
-    // où l'application est sur les stores, sans toucher aux liens du site.
+    // Une seule adresse de sortie : aujourd'hui l'inscription testeur, plus tard les stores.
     '/app': APP_URL,
     ...legacyRedirects,
   },

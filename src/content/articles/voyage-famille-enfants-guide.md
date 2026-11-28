@@ -65,4 +65,4 @@ Quelques destinations faciles : le [Portugal](/destinations/portugal/), l'[Espag
 
 Montre-leur la carte, les photos, laisse-les choisir une activité : un enfant qui a participé au projet voyage beaucoup mieux.
 
-Chaque guide Budd&Fly propose des itinéraires courts étiquetés « tous » ou « lent », adaptés aux familles.
+Chaque guide Budd&Fly propose des itinéraires courts étiquetés « tous » ou « flâneur », adaptés aux familles.

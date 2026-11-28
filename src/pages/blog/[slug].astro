@@ -1,4 +1,5 @@
 ---
+import { EARLY_ACCESS } from '@/data/early-access.mjs';
 import { webpSet } from '@/lib/img';
 import { render } from 'astro:content';
 import Base from '@/layouts/Base.astro';
@@ -128,8 +129,8 @@ const jsonLd = [
       {p.category === 'Partir à deux' || p.category === 'Voyager seul' ? (
         <>
           <p class="serif">Trouve avec qui partir</p>
-          <p class="muted">Dans l'application Budd&amp;Fly, des voyageurs vérifiés et ta compatibilité avec chacun.</p>
-          <a href="/app" class="btn btn--accent">Tester l'application</a>
+          <p class="muted">L'appli Budd&amp;Fly arrive : deviens testeur pour trouver des voyageurs qui te ressemblent. Accès anticipé gratuit, places limitées.</p>
+          <a href={EARLY_ACCESS.url} class="btn btn--accent" target="_blank" rel="noopener">Devenir testeur de l'appli</a>
         </>
       ) : (
         <>

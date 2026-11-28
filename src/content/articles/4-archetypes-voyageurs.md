@@ -1,7 +1,7 @@
 ---
-title: "Les 4 profils de voyageurs : explorateur, énergique, lent ou stratège ?"
+title: "Les 4 profils de voyageurs : explorateur, énergique, flâneur ou stratège ?"
 seoTitle: "Les 4 profils de voyageurs : lequel es-tu ?"
-description: "Explorateur, énergique, lent ou stratège : découvre les quatre profils du Visa voyageur Budd&Fly, leurs forces, leurs pièges et les destinations qui leur vont."
+description: "Explorateur, énergique, flâneur ou stratège : les quatre profils du Visa voyageur Budd&Fly, leurs forces, leurs pièges et leurs destinations."
 category: "Partir à deux"
 status: "valide"
 publishedAt: "2026-11-25"
@@ -16,12 +16,12 @@ hero:
     url: "https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg"
 destinations: ["kirghizistan", "mongolie", "thailande", "colombie", "portugal", "sri-lanka", "japon", "singapour"]
 images: [{"src": "/images/destinations/kirghizistan/hero.jpg", "alt": "Un campement de yourtes au lac Son-Koul, au Kirghizistan", "credit": {"author": "Kondephy", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/w/index.php?curid=62320627"}}, {"src": "/images/destinations/portugal/hero.jpg", "alt": "Les toits de l'Alfama à Lisbonne", "credit": {"author": "Matti Blume", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Alfama,_Lisbon_(DSC03371).jpg"}}, {"src": "/images/destinations/singapour/hero.jpg", "alt": "Les Supertrees des Gardens by the Bay", "credit": {"author": "Mustang Joe", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore1.jpg"}}]
-enBref: ["Le Visa voyageur classe les voyageurs en quatre profils : explorateur, énergique, lent et stratège.", "Chaque profil a ses forces, son piège et ses destinations de prédilection.", "Un stratège et un explorateur se complètent ; un énergique et un lent doivent négocier le rythme."]
+enBref: ["Le Visa voyageur classe les voyageurs en quatre profils : explorateur, énergique, flâneur et stratège.", "Chaque profil a ses forces, son piège et ses destinations de prédilection.", "Un stratège et un explorateur se complètent ; un énergique et un flâneur doivent négocier le rythme."]
 conseil: "Avant de partir à deux, faites chacun le Visa voyageur et comparez vos profils : vous saurez tout de suite sur quoi vous mettre d'accord."
-faq: [{"q": "Quels sont les quatre profils de voyageurs ?", "a": "L'explorateur, l'énergique, le lent et le stratège. Aucun n'est meilleur qu'un autre."}, {"q": "Quels profils voyagent bien ensemble ?", "a": "Deux profils identiques s'entendent facilement mais amplifient leurs travers ; un stratège et un explorateur se complètent ; un énergique et un lent doivent prévoir du temps séparé."}]
+faq: [{"q": "Quels sont les quatre profils de voyageurs ?", "a": "L'explorateur, l'énergique, le flâneur et le stratège. Aucun n'est meilleur qu'un autre."}, {"q": "Quels profils voyagent bien ensemble ?", "a": "Deux profils identiques s'entendent facilement mais amplifient leurs travers ; un stratège et un explorateur se complètent ; un énergique et un flâneur doivent prévoir du temps séparé."}]
 ---
 
-**Explorateur, énergique, lent ou stratège : quel voyageur es-tu ?** C'est souvent là que naissent les malentendus entre compagnons de route. Le [Visa voyageur](/visa-voyageur/) classe les voyageurs en quatre profils, à partir de six jauges. Aucun n'est meilleur qu'un autre : l'important, c'est de se connaître, et de bien choisir avec qui partir.
+**Explorateur, énergique, flâneur ou stratège : quel voyageur es-tu ?** C'est souvent là que naissent les malentendus entre compagnons de route. Le [Visa voyageur](/visa-voyageur/) classe les voyageurs en quatre profils, à partir de six jauges. Aucun n'est meilleur qu'un autre : l'important, c'est de se connaître, et de bien choisir avec qui partir.
 
 ## L'explorateur
 
@@ -37,7 +37,7 @@ faq: [{"q": "Quels sont les quatre profils de voyageurs ?", "a": "L'explorateur,
 **Son piège** : la fatigue, et oublier que les autres n'ont pas le même rythme.
 **Ses destinations** : la [Thaïlande](/destinations/thailande/), la [Colombie](/destinations/colombie/), l'Australie, Berlin.
 
-## Le lent
+## Le flâneur
 
 **Ce qu'il aime** : rester plusieurs jours au même endroit, les terrasses, les marchés, le temps long.
 **Ses forces** : il profite de chaque moment et noue des liens avec les habitants.
@@ -55,7 +55,7 @@ faq: [{"q": "Quels sont les quatre profils de voyageurs ?", "a": "L'explorateur,
 
 - **Deux profils identiques** s'entendent facilement, mais risquent d'amplifier leurs travers.
 - **Un stratège et un explorateur** se complètent : l'un prépare, l'autre improvise.
-- **Un énergique et un lent** devront négocier le rythme et prévoir du temps séparé.
+- **Un énergique et un flâneur** devront négocier le rythme et prévoir du temps séparé.
 
 Dans chaque guide, les villes et itinéraires sont étiquetés par profil pour t'aider à composer un voyage qui convient à tous.
 

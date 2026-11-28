@@ -54,4 +54,4 @@ faq: [{"q": "Où faire une retraite de yoga ?", "a": "À Bali dans la région d'
 
 ## Le bien-être sans retraite
 
-Un voyage lent suffit souvent : trois nuits minimum par étape, des journées sans programme, de la marche, des marchés. Le profil « voyageur lent » du [Visa voyageur](/visa-voyageur/) te propose les destinations les plus adaptées.
+Un voyage lent suffit souvent : trois nuits minimum par étape, des journées sans programme, de la marche, des marchés. Le profil « flâneur » du [Visa voyageur](/visa-voyageur/) te propose les destinations les plus adaptées.

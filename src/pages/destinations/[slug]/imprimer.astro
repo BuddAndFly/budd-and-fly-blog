@@ -1,13 +1,14 @@
 ---
 /**
  * Version A4 du guide, à enregistrer en PDF depuis le navigateur.
- * Personnalisée côté navigateur avec ?duree=10&mois=3&profil=lent (aucune donnée envoyée).
+ * Personnalisée côté navigateur avec ?duree=10&mois=3&profil=flaneur (aucune donnée envoyée).
  * Non indexée : c'est la page guide qui doit apparaître dans Google.
  */
 import QRCode from 'qrcode';
 import Base from '@/layouts/Base.astro';
 import { getDestinations, profileLabel, frDate, type Destination } from '@/lib/content';
 import { MONTHS, RATING_LABEL, SITE } from '@/data/site';
+import { EARLY_ACCESS } from '@/data/early-access.mjs';
 
 export async function getStaticPaths() {
   const all = await getDestinations();
@@ -17,11 +18,16 @@ export async function getStaticPaths() {
 const { d } = Astro.props as { d: Destination };
 const g = d.data;
 const guideUrl = new URL(`/destinations/${d.id}/`, SITE.url).href;
-const appUrl = new URL('/app', SITE.url).href;
+const appUrl = EARLY_ACCESS.url;
 const qrGuide = await QRCode.toString(guideUrl, { type: 'svg', margin: 0, color: { dark: '#1e2421', light: '#ffffff' } });
 const qrApp = await QRCode.toString(appUrl, { type: 'svg', margin: 0, color: { dark: '#1e2421', light: '#ffffff' } });
 const updated = frDate(g.updatedAt);
 const chk = (s: string | null) => (s ? `vérifié le ${frDate(s)}` : 'à vérifier');
+// Données du programme jour par jour, calculé dans le navigateur selon la durée choisie.
+const progData = {
+  cities: g.cities.map((c) => ({ name: c.name, nights: c.nights, for: c.for, see: c.see.map((x) => x.name), hidden: c.hidden.map((x) => x.name) })),
+  itineraries: g.itineraries.map((it) => ({ days: it.days, places: it.steps.map((st) => st.place) })),
+};
 ---
 <Base title={`Guide ${g.name} à imprimer`} description={g.seo.description} noindex bare>
   <div class="toolbar">
@@ -48,6 +54,16 @@ const chk = (s: string | null) => (s ? `vérifié le ${frDate(s)}` : 'à vérifi
       </div>
       {g.hero?.credit && <span class="cover__credit">Photo : {g.hero.credit.author}, {g.hero.credit.license}</span>}
     </section>
+
+    <!-- Programme jour par jour (rempli selon la durée choisie) -->
+    <section class="page prog">
+      <header class="ph"><span>{g.name}</span><span>Ton programme</span></header>
+      <h2 data-prog-title>Ton programme jour par jour</h2>
+      <p class="small" data-prog-intro>Programme construit à partir des étapes et des visites de ce guide.</p>
+      <table class="progt"><tbody data-prog></tbody></table>
+      <p class="small">Les nuits par étape suivent nos conseils pour chaque ville ; les visites sont détaillées dans les pages des villes de ce guide. Adapte les trajets selon les horaires réels.</p>
+    </section>
+    <script type="application/json" id="prog-data" set:html={JSON.stringify(progData)} />
 
     <!-- L'essentiel + formalités -->
     <section class="page">
@@ -156,7 +172,7 @@ const chk = (s: string | null) => (s ? `vérifié le ${frDate(s)}` : 'à vérifi
         <header class="ph"><span>{g.name}</span><span>Itinéraire</span></header>
         {g.itineraries.map((it) => (
           <div class="itin" data-itin={it.days}>
-            <h2>{it.days} jours · {it.title}</h2>
+            <h2>Notre itinéraire type · {it.days} jours · {it.title}</h2>
             <ol>{it.steps.map((s) => <li><span>{s.days}</span><strong>{s.place}</strong><em>{s.note}</em></li>)}</ol>
           </div>
         ))}
@@ -183,7 +199,7 @@ const chk = (s: string | null) => (s ? `vérifié le ${frDate(s)}` : 'à vérifi
       <header class="ph"><span>{g.name}</span><span>Garder le contact</span></header>
       <div class="qrs">
         <div class="qr"><Fragment set:html={qrGuide} /><p><strong>Le guide en ligne</strong><br />Toujours à jour, avec les liens vers les sources.</p></div>
-        <div class="qr"><Fragment set:html={qrApp} /><p><strong>Envie de partir à deux ?</strong><br />Trouve un voyageur compatible dans l'application Budd&amp;Fly.</p></div>
+        <div class="qr"><Fragment set:html={qrApp} /><p><strong>Envie de partir à deux ?</strong><br />Deviens testeur de l'appli Budd&amp;Fly : accès anticipé gratuit, places limitées.</p></div>
       </div>
       <p class="small legal">Informations vérifiées aux dates indiquées. Les conditions d'entrée et de sécurité peuvent changer : vérifie toujours la page France Diplomatie avant de partir. Guide gratuit, ne peut être vendu. © Budd&amp;Fly, buddandfly.com</p>
     </section>
@@ -216,6 +232,80 @@ const chk = (s: string | null) => (s ? `vérifié le ${frDate(s)}` : 'à vérifi
     const f = (el.dataset.cityFor ?? '').split(' ');
     el.classList.toggle('match', !!profile && (f.includes(profile) || f.includes('tous')));
   });
+  // Programme jour par jour pour exactement la durée choisie.
+  type PC = { name: string; nights: string; for: string[]; see: string[]; hidden: string[] };
+  const data = JSON.parse(document.getElementById('prog-data')?.textContent ?? '{}') as { cities: PC[]; itineraries: { days: number; places: string[] }[] };
+  const N = Math.max(2, Math.min(30, Number(days) || 10));
+  const nightsOf = (t: string) => {
+    const n = (t.match(/\d+/g) ?? []).map(Number);
+    if (!n.length) return { min: 1, max: 1 };
+    return { min: Math.max(1, n[0]!), max: Math.max(1, n[1] ?? n[0]!) };
+  };
+  const norm = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  if (data.cities?.length) {
+    // Ordre : celui de l'itinéraire type le plus long (il couvre le plus d'étapes), puis les autres étapes du guide.
+    const ref = [...(data.itineraries ?? [])].sort((a, b) => b.places.length - a.places.length || b.days - a.days)[0];
+    const rank = (c: PC) => {
+      // Premier mot significatif du nom (sans les articles) : « La côte sud (Vík) » -> « cote ».
+      const STOP = new Set(['le', 'la', 'les', 'l', 'de', 'du', 'des', 'd', 'et', 'parc', 'national', 'ile', 'iles', 'lac']);
+      const words = norm(c.name.replace(/\(.*?\)/g, '')).split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w));
+      const key = words[0] ?? norm(c.name);
+      const i = ref ? ref.places.findIndex((p) => norm(p).includes(key)) : -1;
+      return i < 0 ? 100 : i;
+    };
+    let order = data.cities.map((c, i) => ({ c, i, r: rank(c) }));
+    // Pour un profil choisi, les étapes qui lui correspondent passent devant à rang égal.
+    const fits = (c: PC) => !profile || c.for.includes(profile) || c.for.includes('tous');
+    order.sort((a, b) => a.r - b.r || Number(fits(b.c)) - Number(fits(a.c)) || a.i - b.i);
+    const nights = N - 1;
+    const plan: { c: PC; n: number; max: number }[] = [];
+    let used = 0;
+    for (const o of order) {
+      const { min, max } = nightsOf(o.c.nights);
+      if (used + min <= nights) { plan.push({ c: o.c, n: min, max }); used += min; }
+    }
+    if (!plan.length) { const c = order[0]!.c; plan.push({ c, n: nights, max: nights }); used = nights; }
+    // Nuits restantes : d'abord jusqu'au maximum conseillé, puis réparties à tour de rôle.
+    for (const capped of [true, false]) {
+      let moved = true;
+      while (used < nights && moved) {
+        moved = false;
+        for (const p of plan) { if (used >= nights) break; if (!capped || p.n < p.max) { p.n++; used++; moved = true; } }
+      }
+    }
+    // Remet les étapes dans l'ordre du voyage.
+    plan.sort((a, b) => order.findIndex((o) => o.c === a.c) - order.findIndex((o) => o.c === b.c));
+    const rows: [string, string, string][] = [];
+    let d = 1;
+    plan.forEach((p, pi) => {
+      const pool = [...p.c.see];
+      const extra = [...p.c.hidden];
+      const per = Math.max(1, Math.ceil(pool.length / p.n));
+      for (let k = 0; k < p.n; k++) {
+        let acts = pool.splice(0, per);
+        if (!acts.length && extra.length) acts = ['Moins connu : ' + extra.splice(0, 2).join(', ')];
+        if (!acts.length) acts = ['Journée libre, à ton rythme'];
+        const head = k === 0 && pi > 0 ? 'Trajet et installation. ' : k === 0 && pi === 0 ? 'Arrivée et installation. ' : '';
+        rows.push([d === 1 ? 'Jour 1' : `Jour ${d}`, p.c.name, head + acts.join(' · ')]);
+        d++;
+      }
+    });
+    rows.push([`Jour ${N}`, 'Départ', `Retour depuis ${plan[plan.length - 1]!.c.name} ou la ville de ton vol.`]);
+    const body = document.querySelector('[data-prog]');
+    if (body) {
+      for (const [a, b, c] of rows) {
+        const tr = document.createElement('tr');
+        for (const [cls, txt] of [['pd', a], ['pp', b], ['pa', c]]) { const td = document.createElement('td'); td.className = cls!; td.textContent = txt!; tr.append(td); }
+        body.append(tr);
+      }
+    }
+    const t = document.querySelector('[data-prog-title]');
+    if (t) t.textContent = `Ton programme sur ${N} jours`;
+    const intro = document.querySelector('[data-prog-intro]');
+    if (intro) intro.textContent = plan.map((p) => `${p.c.name} (${p.n} nuit${p.n > 1 ? 's' : ''})`).join(' → ');
+  } else {
+    document.querySelector('.prog')?.remove();
+  }
   document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
 </script>
 
@@ -269,6 +359,10 @@ const chk = (s: string | null) => (s ? `vérifié le ${frDate(s)}` : 'à vérifi
   .itin li { display: grid; grid-template-columns: 30mm 1fr; gap: 0 10px; padding: 8px 0; border-top: 1px solid var(--line); }
   .itin li span { color: var(--muted); grid-row: span 2; }
   .itin li em { color: var(--ink-soft); font-style: normal; }
+  .progt { width: 100%; border-collapse: collapse; margin: 8px 0 10px; font-size: 9.5pt; }
+  .progt td { border-top: 1px solid var(--line); padding: 6px 8px 6px 0; vertical-align: top; }
+  .progt .pd { width: 18mm; font-weight: 700; color: var(--accent); white-space: nowrap; }
+  .progt .pp { width: 38mm; font-weight: 600; }
   .phr { width: 100%; border-collapse: collapse; font-size: 9pt; }
   .phr td { border-top: 1px solid var(--line); padding: 4px 6px 4px 0; vertical-align: top; }
   .boxes { list-style: none; padding: 0 !important; }
@@ -295,7 +389,9 @@ const chk = (s: string | null) => (s ? `vérifié le ${frDate(s)}` : 'à vérifi
     :global(body) { background: #fff; }
     .toolbar { display: none; }
     .doc { padding: 0; gap: 0; display: block; }
-    .page { box-shadow: none; width: 210mm; height: 297mm; min-height: 0; page-break-after: always; break-after: page; }
+    .page { box-shadow: none; width: 210mm; min-height: 297mm; height: auto; overflow: visible; page-break-after: always; break-after: page; }
+    .cover { height: 297mm; overflow: hidden; }
+    .progt tr { break-inside: avoid; }
     .page:last-child { page-break-after: auto; break-after: auto; }
     * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   }

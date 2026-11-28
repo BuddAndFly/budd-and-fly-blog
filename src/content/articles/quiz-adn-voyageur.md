@@ -38,7 +38,7 @@ Tes réponses placent ta façon de voyager sur **six jauges** :
 
 ## Les quatre profils
 
-À partir de ces jauges, le test te rapproche de l'un des quatre profils : **explorateur libre, énergique, voyageur lent ou stratège**. Notre article sur [les 4 profils de voyageurs](/blog/4-archetypes-voyageurs/) les détaille.
+À partir de ces jauges, le test te rapproche de l'un des quatre profils : **explorateur libre, énergique, flâneur ou stratège**. Notre article sur [les 4 profils de voyageurs](/blog/4-archetypes-voyageurs/) les détaille.
 
 ## À quoi ça sert
 

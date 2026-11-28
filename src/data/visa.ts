@@ -30,8 +30,8 @@ export const PROFILES = {
     tips: ['Prévois une journée calme tous les 4 ou 5 jours.', 'Les auberges et les visites en groupe sont faites pour toi.', 'Ton binôme idéal suit le rythme, ou assume de faire sa journée seul.'],
     proto: { rythme: 85, organisation: 55, confort: 40, social: 85, horaires: 75, soirees: 85 },
   },
-  lent: {
-    name: 'Voyageur lent',
+  flaneur: {
+    name: 'Flâneur',
     line: 'Trois villes bien vécues plutôt que huit survolées.',
     text: "Tu prends le temps : moins d'étapes, plus de profondeur. Un bon lit, un café au soleil, une balade sans but : c'est là que le voyage commence pour toi.",
     tips: ['Choisis 2 ou 3 bases et rayonne autour.', 'Pars hors saison : tu profiteras du calme.', 'Ton binôme idéal ne compte pas les visites.'],

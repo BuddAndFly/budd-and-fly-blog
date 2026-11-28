@@ -61,4 +61,4 @@ Les réflexes : ne jamais quitter ton verre des yeux, rencontrer les gens dans d
 - **Accepte les invitations** des habitants avec bon sens : un thé chez un marchand, un repas de famille.
 - **Pars sur un projet** : une ascension, un trek, une route mythique. Le but donne un rythme.
 
-Pour trouver ton style, fais le [test du Visa voyageur](/visa-voyageur/) : il te dit si tu es plutôt explorateur, énergique, lent ou stratège, et quelles destinations te ressemblent.
+Pour trouver ton style, fais le [test du Visa voyageur](/visa-voyageur/) : il te dit si tu es plutôt explorateur, énergique, flâneur ou stratège, et quelles destinations te ressemblent.

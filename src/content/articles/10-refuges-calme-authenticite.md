@@ -70,4 +70,4 @@ La Kakhétie, ses monastères et ses repas interminables chez les vignerons. [Gu
 - **Évite les grands sites aux heures de pointe** : tôt le matin, ils retrouvent leur calme.
 - **Laisse des journées vides** dans ton itinéraire.
 
-Chaque guide propose des itinéraires étiquetés « lent », plus courts en étapes.
+Chaque guide propose des itinéraires étiquetés « flâneur », plus courts en étapes.

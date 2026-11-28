@@ -1,4 +1,5 @@
 ---
+import { EARLY_ACCESS } from '@/data/early-access.mjs';
 import { webpSet } from '@/lib/img';
 import Base from '@/layouts/Base.astro';
 import Credit from '@/components/Credit.astro';
@@ -245,7 +246,7 @@ const essentials = [
         <h2 class="serif">Ton guide {g.name} en PDF gratuit</h2>
         <p>Format A4, à imprimer ou garder hors connexion, adapté à ton voyage.</p>
         <label class="field">Durée
-          <select name="duree">{[7, 10, 14].map((n) => <option value={n} selected={n === 10}>{n} jours</option>)}</select>
+          <select name="duree">{[5, 7, 10, 14, 21].map((n) => <option value={n} selected={n === 10}>{n} jours</option>)}</select>
         </label>
         <label class="field">Mois de départ
           <select name="mois">{g.months.map((_, i) => <option value={i}>{['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'][i]}</option>)}</select>
@@ -270,8 +271,8 @@ const essentials = [
       <div class="app">
         <img src="/logo-buddfly.png" alt="" width="44" height="44" />
         <p class="serif app__title">Envie de partir {g.prep} à deux ?</p>
-        <p>Dans l'application Budd&amp;Fly, trouve des voyageurs qui partent aux mêmes dates et qui te ressemblent.</p>
-        <a href="/app" class="btn btn--light btn--block">Voir dans l'application</a>
+        <p>L'appli Budd&amp;Fly arrive : deviens testeur pour trouver des voyageurs qui partent aux mêmes dates et qui te ressemblent.</p>
+        <a href={EARLY_ACCESS.url} class="btn btn--light btn--block" target="_blank" rel="noopener">Devenir testeur de l'appli</a>
       </div>
     </aside>
   </div>
