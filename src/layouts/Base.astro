@@ -10,6 +10,8 @@ interface Props {
   description: string;
   image?: string | undefined;
   noindex?: boolean;
+  /** Avec noindex : laisser les moteurs suivre les liens de la page. */
+  follow?: boolean;
   draft?: boolean;
   jsonLd?: Record<string, unknown>[];
   bare?: boolean;
@@ -19,13 +21,13 @@ interface Props {
   modified?: string | undefined;
 }
 
-const { title, description, image, noindex = false, draft = false, jsonLd = [], bare = false, type = 'website', imageAlt, published, modified } = Astro.props;
+const { title, description, image, noindex = false, follow = false, draft = false, jsonLd = [], bare = false, type = 'website', imageAlt, published, modified } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const ogImage = new URL(image ?? '/images/og-default.jpg', SITE.url).href;
 const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
 // NOINDEX=true sur les aperçus (adresses de test) : seul buddandfly.com doit être indexé.
 const previewSite = import.meta.env.NOINDEX === 'true';
-const robots = noindex || draft || previewSite ? 'noindex, nofollow' : 'index, follow, max-image-preview:large';
+const robots = draft || previewSite ? 'noindex, nofollow' : noindex ? (follow ? 'noindex, follow' : 'noindex, nofollow') : 'index, follow, max-image-preview:large';
 
 const org = {
   '@context': 'https://schema.org',

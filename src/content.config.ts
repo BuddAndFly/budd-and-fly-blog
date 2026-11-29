@@ -35,6 +35,8 @@ const city = z.object({
   eat: z.string(),
   getAround: z.string(),
   tip: z.string().optional(),
+  // Page ville indexée par les moteurs : seulement une fois enrichie (sinon contenu jugé trop mince).
+  index: z.boolean().default(false),
 });
 
 const destinations = defineCollection({

@@ -197,6 +197,27 @@ const essentials = [
             </a>
           ))}
         </div>
+              <h3 class="steps__h">Le détail des étapes</h3>
+        {g.cities.map((c, ci) => (
+          <details class="step" id={`etape-${c.slug}`} open={ci === 0}>
+            <summary><span class="serif step__name">{c.name}</span> <span class="row__meta">{c.nights}</span></summary>
+            <p>{c.summary}</p>
+            <div class="step__cols">
+              <div>
+                <p class="step__label">À voir</p>
+                <ul class="bullets">{c.see.map((x) => <li><strong>{x.name}</strong> : {x.note}</li>)}</ul>
+                {c.hidden.length > 0 && <><p class="step__label">Moins connu</p><ul class="bullets">{c.hidden.map((x) => <li><strong>{x.name}</strong> : {x.note}</li>)}</ul></>}
+              </div>
+              <div>
+                <p class="step__label">Où dormir</p><p>{c.sleep}</p>
+                <p class="step__label">Où manger</p><p>{c.eat}</p>
+                <p class="step__label">Se déplacer</p><p>{c.getAround}</p>
+                {c.tip && <p class="step__tip">{c.tip}</p>}
+              </div>
+            </div>
+            <a class="small-link" href={`/destinations/${d.id}/${c.slug}/`}>Page {c.name} →</a>
+          </details>
+        ))}
       </section>
 
       {g.itineraries.length > 0 && (
@@ -505,4 +526,13 @@ const essentials = [
   .laws li { color: var(--ink-soft); }
   .sublabel { font-weight: 700; margin: 14px 0 4px; }
   @media (max-width: 600px) { .docs th { min-width: 0; } .progt .pp { min-width: 0; } }
+
+  .steps__h { font-family: var(--sans); font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin: 28px 0 8px; }
+  .step { border-top: 1px solid var(--line); padding: 12px 0; }
+  .step summary { cursor: pointer; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .step__name { font-size: 22px; }
+  .step__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 28px; margin: 8px 0; }
+  .step__label { font-weight: 700; margin: 10px 0 4px; }
+  .step__tip { border-left: 2px solid var(--accent); padding-left: 10px; font-style: italic; }
+  @media (max-width: 700px) { .step__cols { grid-template-columns: 1fr; } }
 </style>

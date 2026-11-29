@@ -6,10 +6,15 @@ import { readFileSync, readdirSync } from 'node:fs';
 
 // Date de dernière mise à jour de chaque guide et article, pour le plan du site (lastmod).
 const lastmod = new Map();
+// Pages villes non indexées (noindex) : exclues du plan du site, sauf celles marquées « index: true ».
+const indexedCities = new Set();
 for (const f of readdirSync('./src/content/destinations')) {
   const d = JSON.parse(readFileSync(`./src/content/destinations/${f}`, 'utf8'));
-  lastmod.set(`/destinations/${f.replace(/\.json$/, '')}/`, d.updatedAt);
+  const slug = f.replace(/\.json$/, '');
+  lastmod.set(`/destinations/${slug}/`, d.updatedAt);
+  for (const c of d.cities ?? []) if (c.index) indexedCities.add(`/destinations/${slug}/${c.slug}/`);
 }
+const isCityPage = (path) => /^\/destinations\/[^/]+\/[^/]+\/$/.test(path) && !path.endsWith('/imprimer/');
 for (const f of readdirSync('./src/content/articles')) {
   const m = readFileSync(`./src/content/articles/${f}`, 'utf8').match(/^updatedAt: "?([0-9-]+)"?/m);
   if (m) lastmod.set(`/blog/${f.replace(/\.md$/, '')}/`, m[1]);
@@ -30,7 +35,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       // Les versions imprimables et les pages techniques ne vont pas dans le plan du site.
-      filter: (page) => !page.includes('/imprimer/') && !page.includes('/404'),
+      filter: (page) => { const path = new URL(page).pathname; return !page.includes('/imprimer/') && !page.includes('/404') && (!isCityPage(path) || indexedCities.has(path)); },
       serialize(item) {
         const path = new URL(item.url).pathname;
         const date = lastmod.get(path) ?? lastmod.get(path.split('/').slice(0, 3).join('/') + '/');

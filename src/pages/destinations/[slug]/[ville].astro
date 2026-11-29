@@ -45,7 +45,7 @@ const jsonLd = [
   },
 ];
 ---
-<Base title={title} description={description} image={c.photo?.src ?? (g.hero ? `/og/${d.id}.jpg` : undefined)} draft={isDraft(d)} jsonLd={jsonLd} type="article">
+<Base title={title} description={description} image={c.photo?.src ?? (g.hero ? `/og/${d.id}.jpg` : undefined)} draft={isDraft(d)} jsonLd={jsonLd} type="article" noindex={!c.index} follow>
   <section class:list={['hero', { 'hero--plain': !c.photo }]}>
     {c.photo && <picture>{webpSet(c.photo.src) && <source type="image/webp" srcset={webpSet(c.photo.src)} sizes="100vw" />}<img src={c.photo.src} alt={c.photo.alt} width="1600" height="1067" fetchpriority="high" /></picture>}
     <div class="hero__inner">
