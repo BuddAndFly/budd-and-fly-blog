@@ -320,5 +320,69 @@
       "q": "Quand voir les baleines à Samaná ?",
       "a": "De mi-janvier à mars, avec un opérateur agréé."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 octobre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/republique-dominicaine/"
+    },
+    "documents": [
+      {
+        "item": "e-ticket (formulaire en ligne avec QR code)",
+        "status": "obligatoire",
+        "note": "Gratuit, à remplir avant le départ ou à l'arrivée pour toute entrée ou sortie, sur eticket.migracion.gob.do ; plus de formulaire papier à l'aéroport, amende de 80 $ sans QR code."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Séjour touristique jusqu'à 30 jours ; prorogation possible auprès de la Direction de l'immigration avant l'expiration des 30 jours (en ligne, avec copie du passeport, billet aller-retour et dernier cachet d'entrée)."
+      },
+      {
+        "item": "Visa long séjour",
+        "status": "selon les cas",
+        "note": "Pour les séjours de plus de 90 jours : visa délivré par un consulat dominicain (travail, résidence, retraité)."
+      },
+      {
+        "item": "Vaccin fièvre jaune",
+        "status": "selon les cas",
+        "note": "Obligatoire pour les voyageurs en provenance de zones d'endémie."
+      },
+      {
+        "item": "Assurance santé et rapatriement",
+        "status": "recommandé",
+        "note": "Aucune convention de protection sociale avec la France ; les hôpitaux privés exigent l'avance des frais ou une preuve d'assurance."
+      }
+    ],
+    "money": [
+      "Monnaie : peso dominicain (DOP).",
+      "Les soins se règlent directement ; les hôpitaux privés ne prennent en charge qu'après avance des frais ou preuve d'assurance.",
+      "Vérifie que ton assurance couvre vols, pertes de documents ou de matériel et fraudes à la carte bancaire par clonage.",
+      "Dépassement du séjour : taxe possible à la sortie au prorata de la durée, et risque de refus d'entrée lors d'un prochain voyage."
+    ],
+    "customs": [
+      "La musique (merengue, bachata) est partout.",
+      "Le baseball est le sport national.",
+      "Tenue correcte hors des plages, notamment dans les églises."
+    ],
+    "laws": [
+      "Drogue : détention et trafic punis de 5 à 20 ans de prison ; la consommation, cannabis compris, même modérée, peut valoir de lourdes peines.",
+      "Vérifie ton bagage avant l'enregistrement à l'aéroport : des substances peuvent y être placées à ton insu.",
+      "Une personne mise en examen peut être placée en détention provisoire plusieurs mois ou interdite de quitter le territoire jusqu'au procès.",
+      "Relations sexuelles avec des mineurs : jusqu'à 20 ans de prison."
+    ],
+    "driving": "Le permis français permet de conduire pendant 3 mois maximum. Circulation urbaine très chaotique : la source conseille de louer avec chauffeur et de ne louer qu'auprès d'agences de renommée internationale.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence",
+        "number": "911"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

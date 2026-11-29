@@ -369,5 +369,80 @@
       "q": "Quand partir en Australie ?",
       "a": "De septembre à avril pour le sud, de mai à octobre pour le nord tropical et Uluru."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/australie/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Le voyageur doit voyager avec le passeport déclaré lors de la demande d'eVisitor ; en cas de nouveau passeport, prévenir les autorités australiennes avant le départ."
+      },
+      {
+        "item": "Carte nationale d'identité",
+        "status": "non exigé",
+        "note": "La source ne mentionne que le passeport pour l'entrée."
+      },
+      {
+        "item": "eVisitor (subclass 651)",
+        "status": "obligatoire",
+        "note": "Autorisation électronique : séjour de 3 mois maximum (tourisme, affaires, visite familiale), demande en ligne, une demande par personne y compris les enfants. Aucune vignette, confirmation par courriel."
+      },
+      {
+        "item": "Visa visitor (subclass 600)",
+        "status": "selon les cas",
+        "note": "À privilégier pour un séjour touristique de plus de 3 mois."
+      },
+      {
+        "item": "Visa de transit 771",
+        "status": "selon les cas",
+        "note": "Pour un transit de 8 à 72 heures ; moins de 8 heures en zone internationale, ni visa ni autorisation."
+      },
+      {
+        "item": "Carte passager à l'arrivée",
+        "status": "obligatoire",
+        "note": "Incoming passenger card, généralement remise dans l'avion, à remplir avec honnêteté et présenter avec le passeport ; dans le doute, déclarer."
+      },
+      {
+        "item": "Vaccin fièvre jaune",
+        "status": "selon les cas",
+        "note": "Obligatoire pour les voyageurs en provenance de zones d'endémie."
+      }
+    ],
+    "money": [
+      "Monnaie : dollar australien (AUD).",
+      "Franchise : 900 A$ de marchandises courantes (450 A$ pour un mineur).",
+      "Au départ, remboursement possible de la GST et de la taxe sur les vins via le Tourist Refund Scheme."
+    ],
+    "customs": [
+      "Le tutoiement et la décontraction sont la norme.",
+      "Respecte les sites sacrés aborigènes et les consignes des parcs.",
+      "Le pourboire n'est pas obligatoire.",
+      "Les règles de biosécurité à l'arrivée sont strictes : déclare toute nourriture."
+    ],
+    "laws": [
+      "La politique d'importation est très stricte, notamment pour les produits alimentaires.",
+      "Franchises pour majeurs : 2,25 litres d'alcool, 25 g de tabac ou 25 cigarettes et un paquet ouvert ; en cas de dépassement, les droits portent sur tous les articles de la catégorie.",
+      "Alcool interdit sur la voie publique et dans les zones signalées (alcohol free zone) ; fumer est interdit dans les lieux publics fermés.",
+      "Stupéfiants (cannabis et ecstasy compris) illégaux : amendes de plusieurs milliers de dollars, prison de 2 ans à la perpétuité.",
+      "L'usage de drones est réglementé (zones, hauteur, vie privée)."
+    ],
+    "driving": "Permis français en cours de validité avec permis international ou traduction officielle en anglais. Conduite à gauche, ceinture obligatoire, alcoolémie limitée à 0,05 % (0 % pour les jeunes conducteurs) avec contrôles réguliers ; location à partir de 21 ans.",
+    "emergency": [
+      {
+        "label": "Police, ambulance, pompiers",
+        "number": "000"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

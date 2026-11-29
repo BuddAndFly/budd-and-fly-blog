@@ -240,5 +240,58 @@
       "q": "La carte d'identité suffit-elle ?",
       "a": "Non, le passeport est indispensable."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "4 octobre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/saint-christophe-et-nieves/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "En cours de validité ; la carte nationale d'identité ne suffit pas, sans aucune dérogation."
+      },
+      {
+        "item": "Autorisation électronique de voyage (AVE)",
+        "status": "obligatoire",
+        "note": "Depuis le 26 mai 2025, pour les voyageurs arrivant par avion ou passant au moins une nuit sur l'île ; à demander de 3 mois à 48 h avant l'arrivée sur knatravelform.kn, payante. Séjour limité à 90 jours avec l'AVE."
+      },
+      {
+        "item": "AVE pour croisiéristes",
+        "status": "non exigé",
+        "note": "Les passagers de bateaux de croisière en escale d'une journée, sans nuit à terre, en sont dispensés."
+      },
+      {
+        "item": "Certificat de vaccination contre la fièvre jaune",
+        "status": "selon les cas",
+        "note": "Obligatoire pour les voyageurs en provenance de zones d'endémie."
+      },
+      {
+        "item": "Formalités de douane et de police pour plaisanciers",
+        "status": "selon les cas",
+        "note": "À l'entrée comme à la sortie du territoire."
+      }
+    ],
+    "money": [
+      "Monnaie : le dollar des Caraïbes orientales (XCD)."
+    ],
+    "customs": [
+      "On roule à gauche.",
+      "Tout comportement jugé irrespectueux ou désinvolte envers l'autorité ou ses représentants est sévèrement sanctionné."
+    ],
+    "laws": [
+      "La possession et le trafic de stupéfiants sont passibles de lourdes amendes ou de prison.",
+      "L'homosexualité peut être considérée comme un délit."
+    ],
+    "driving": "On conduit à gauche. Les routes sont en général en bon état mais sinueuses, et les excès de vitesse fréquents. Une assurance tous risques est conseillée pour une location.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

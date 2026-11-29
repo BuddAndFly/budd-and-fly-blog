@@ -324,5 +324,73 @@
       "q": "Les Seychelles sont-elles sûres ?",
       "a": "L'archipel est paisible, mais l'ambassade a des capacités limitées : vérifie ton assurance avant de partir."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/seychelles/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Valide ; la source ne précise pas de durée minimale."
+      },
+      {
+        "item": "Autorisation de voyage en ligne (Seychelles Island Travel Authorization)",
+        "status": "obligatoire",
+        "note": "Demande payante avant l'embarquement ; l'autorisation reçue par e-mail se présente à l'embarquement et à l'arrivée à Mahé."
+      },
+      {
+        "item": "Visa de court séjour",
+        "status": "obligatoire",
+        "note": "Délivré à l'arrivée par la police de l'aéroport grâce à l'autorisation de voyage ; prorogeable jusqu'à trois mois."
+      },
+      {
+        "item": "Réservation d'hébergement ou attestation d'hébergement",
+        "status": "obligatoire",
+        "note": "Pour toute la durée du séjour, nécessaire à l'autorisation de voyage."
+      },
+      {
+        "item": "Billet retour ou de continuation",
+        "status": "obligatoire",
+        "note": "Exigé pour obtenir l'autorisation de voyage."
+      },
+      {
+        "item": "Justificatif de ressources",
+        "status": "obligatoire",
+        "note": "Moyens suffisants pour couvrir les frais de séjour."
+      },
+      {
+        "item": "Certificat de vaccination contre la fièvre jaune",
+        "status": "selon les cas",
+        "note": "Exigé si tu viens d'un pays à risque, sauf transit de moins de 12 h sans quitter le terminal."
+      }
+    ],
+    "money": [
+      "Monnaie : roupie seychelloise (SCR) ; euros acceptés.",
+      "Le change se fait en banque, à l'aéroport, chez les opérateurs agréés ou à la caisse des hôtels.",
+      "Distributeurs à Mahé, Praslin et La Digue : cartes Visa acceptées ; Mastercard uniquement aux distributeurs de la MCB.",
+      "De nombreux hôtels, guest-houses, restaurants et commerçants acceptent les cartes internationales."
+    ],
+    "customs": [
+      "Il n'y a pas de religion officielle ; la liberté de culte est totale.",
+      "Le coco de mer est protégé : son export demande un certificat officiel.",
+      "Le créole seychellois est proche du créole mauricien ; le français est souvent compris.",
+      "Le rythme est lent : « lentement, lentement »."
+    ],
+    "laws": [
+      "Stupéfiants : détention, consommation et trafic jusqu'à 30 ans de prison et 500 000 roupies d'amende.",
+      "L'homosexualité est dépénalisée depuis 2016 ; les mariages entre personnes de même sexe ne sont pas reconnus."
+    ],
+    "driving": "Le permis français et le permis international sont reconnus ; on roule à gauche. À la location, ne signe jamais de bordereau de carte bancaire en blanc.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

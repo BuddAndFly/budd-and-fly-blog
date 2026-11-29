@@ -360,5 +360,60 @@
       "q": "Quand partir au Guatemala ?",
       "a": "De novembre à avril, en saison sèche."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "16 novembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/guatemala/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "En cours de validité."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour un séjour de moins de trois mois ; au-delà, un visa de long séjour est à demander à l'ambassade du Guatemala."
+      },
+      {
+        "item": "Déclaration de douane en ligne (declaración jurada)",
+        "status": "obligatoire",
+        "note": "À remplir en ligne à l'entrée comme à la sortie pour obtenir un QR code."
+      }
+    ],
+    "money": [
+      "Monnaie : quetzal (GTQ).",
+      "Toute somme supérieure à 10 000 USD se déclare à l'entrée."
+    ],
+    "customs": [
+      "Plus de 40 % de la population est maya : demande toujours avant de photographier ou filmer.",
+      "Les textiles traditionnels (huipiles) diffèrent d'un village à l'autre.",
+      "Un minimum d'espagnol facilite beaucoup les échanges."
+    ],
+    "laws": [
+      "La consommation ponctuelle de drogue, sans détention, y compris le cannabis, est punie pénalement.",
+      "Il est interdit de sortir du pays tout objet antérieur à 1820 (antiquités précolombiennes ou coloniales).",
+      "Demande systématiquement l'autorisation de photographier, surtout des enfants dans les régions isolées (risque de suspicion de rapt)."
+    ],
+    "driving": "Le permis français traduit en espagnol, ou le permis international, est reconnu. L'assurance au tiers n'est pas obligatoire et de nombreux conducteurs ne sont pas assurés.",
+    "emergency": [
+      {
+        "label": "Police",
+        "number": "110 ou 120"
+      },
+      {
+        "label": "Police touristique",
+        "number": "1500"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

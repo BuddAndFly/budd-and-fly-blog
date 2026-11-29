@@ -388,5 +388,71 @@
       "q": "Quand partir en Nouvelle-Zélande ?",
       "a": "De novembre à avril, pendant l'été austral ; de juin à septembre pour le ski."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "2 novembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/nouvelle-zelande/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "En cours de validité."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Visite sans visa pour moins de 90 jours."
+      },
+      {
+        "item": "NZeTA (autorisation de voyage électronique)",
+        "status": "obligatoire",
+        "note": "Valable deux ans, incluant la taxe touristique de préservation de la nature ; aussi nécessaire pour les passagers en transit (Immigration New Zealand)."
+      },
+      {
+        "item": "Billet retour ou vers un pays tiers",
+        "status": "obligatoire",
+        "note": "Un billet de retour ou à destination d'un pays tiers est exigé."
+      },
+      {
+        "item": "Visa Vacances-Travail",
+        "status": "selon les cas",
+        "note": "Programme pour les Français de 18 à 30 ans, séjour de 12 mois, demande en ligne sur le site d'Immigration New Zealand."
+      }
+    ],
+    "money": [
+      "Monnaie : dollar néo-zélandais (NZD).",
+      "Les déclarations douanières frauduleuses ou incorrectes peuvent entraîner des amendes immédiates allant jusqu'à 400 NZD."
+    ],
+    "customs": [
+      "Le respect de la nature est une règle : camping libre uniquement aux endroits autorisés, avec un van « self-contained ».",
+      "La culture maorie est très présente : « kia ora » est le salut universel.",
+      "Les contrôles de biosécurité à l'arrivée sont stricts : déclare la nourriture, les produits végétaux et le matériel de randonnée ou de camping déjà utilisé.",
+      "Pour les appareils électroniques, les agents peuvent demander les codes d'accès ; un refus expose à une amende de 5 000 NZD et à un refus d'entrée."
+    ],
+    "laws": [
+      "Sont interdits : viandes de volaille, porc et charcuterie, fruits et légumes frais, miel, fleurs et colliers de fleurs, corail, ivoire, coquillages ; d'autres produits doivent être déclarés.",
+      "Toute personne suspectée de consommer des stupéfiants, même occasionnellement, peut se voir refuser l'entrée ; usage de cannabis interdit, avec amendes et expulsion possibles.",
+      "La législation sur l'alcool au volant est plus sévère qu'en France."
+    ],
+    "driving": "Conduite à gauche, priorité à droite sauf indication contraire. Le permis français est utilisable (voir NZTA) ou un permis international présenté avec le permis original ; location à partir de 21 ans. Alcool : 50 mg/100 ml maximum ; ceinture obligatoire.",
+    "emergency": [
+      {
+        "label": "Urgences",
+        "number": "111"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ambassade de France à Wellington",
+        "detail": "À contacter en cas de séisme si les communications avec l'extérieur sont difficiles."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

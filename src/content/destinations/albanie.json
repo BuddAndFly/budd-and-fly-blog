@@ -493,5 +493,69 @@
       "q": "L'Albanie est-elle sûre ?",
       "a": "Oui, tout le pays est en vigilance normale. Le vrai danger est la route : conduite dangereuse et routes de montagne difficiles de nuit."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/albanie/"
+    },
+    "documents": [
+      {
+        "item": "Passeport ou carte d'identité",
+        "status": "obligatoire",
+        "note": "L'un des deux, valable 3 mois après la date de retour prévue. Un document déclaré perdu ou volé puis retrouvé n'est plus accepté."
+      },
+      {
+        "item": "Carte d'identité prolongée de 5 ans",
+        "status": "selon les cas",
+        "note": "Pour les autorités albanaises, la validité s'arrête à la date inscrite sur la carte, sans la prolongation de 5 ans."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Dispense pour un séjour de 90 jours maximum (90 jours sur une période de 6 mois)."
+      },
+      {
+        "item": "Autorisation parentale (mineur non accompagné)",
+        "status": "obligatoire",
+        "note": "Un mineur seul avec une carte d'identité ou un passeport n'est pas admis sans autorisation parentale ou du tuteur légal."
+      },
+      {
+        "item": "Vaccin fièvre jaune",
+        "status": "selon les cas",
+        "note": "Obligatoire pour les voyageurs en provenance de zones d'endémie."
+      }
+    ],
+    "money": [
+      "Monnaie : lek (ALL) ; l'euro est souvent accepté dans les lieux touristiques.",
+      "La carte bancaire, quand elle est acceptée, peut entraîner des frais élevés.",
+      "À Tirana et dans les villes touristiques, des distributeurs proposent des retraits en euros, avec des frais variables selon les banques.",
+      "La plupart des hôtels peuvent être payés en euros.",
+      "Au-delà d'un million de leks (environ 10 000 euros), les devises doivent être déclarées."
+    ],
+    "customs": [
+      "Adopte une tenue et une attitude correctes dans les lieux de culte, nombreux et de toute confession.",
+      "Un hochement de tête de haut en bas peut vouloir dire non pour certains Albanais, et inversement : en cas de doute, demande.",
+      "L'hospitalité (besa) est une valeur forte : on t'offrira souvent un café ou un raki.",
+      "Le pourboire n'est pas obligatoire mais apprécié."
+    ],
+    "laws": [
+      "Détention, vente et consommation de drogue (CBD compris) : 5 à 15 ans de prison.",
+      "Il est impossible d'entrer avec un passeport ou une carte d'identité signalé perdu ou volé, même retrouvé ensuite."
+    ],
+    "driving": "Le permis français est suffisant et reconnu. Alcool au volant : amende dès 0 à 0,3 mg d'alcool dans le sang, avec retrait de permis de six mois ; les feux de croisement sont obligatoires de jour comme de nuit.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence",
+        "number": "112"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

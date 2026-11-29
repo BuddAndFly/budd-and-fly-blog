@@ -507,5 +507,58 @@
       "q": "Faut-il un 4x4 en Islande ?",
       "a": "Non pour la route 1 en été. Oui pour les routes F des hautes terres (ouvertes seulement en été) et recommandé en hiver, avec une vraie expérience de la conduite sur neige et glace."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "14 octobre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/islande/"
+    },
+    "documents": [
+      {
+        "item": "Carte d'identité ou passeport",
+        "status": "obligatoire",
+        "note": "L'un des deux, valide pour toute la durée du séjour (Islande dans l'espace Schengen, moins de 3 mois)."
+      },
+      {
+        "item": "Carte d'identité prolongée de 5 ans",
+        "status": "selon les cas",
+        "note": "Les CNI de majeurs délivrées entre 2004 et 2013 restent valables 5 ans après la date inscrite, mais un passeport est fortement recommandé ; imprime la notice multilingue du ministère de l'Intérieur si tu voyages avec une CNI seule."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Circulation libre pour un séjour de moins de 3 mois."
+      }
+    ],
+    "money": [
+      "Monnaie : couronne islandaise (ISK) ; la carte bancaire est acceptée presque partout.",
+      "Une taxe kilométrique s'applique depuis le 1er janvier 2026 à tous les véhicules, voitures de location comprises : 6,95 ISK par km réel ou forfait journalier (souvent autour de 1 390 ISK), facturé par le loueur."
+    ],
+    "customs": [
+      "Dans les piscines et bains, on se douche entièrement nu avant d'entrer dans l'eau : règle stricte.",
+      "Le camping sauvage en voiture ou en camping-car est interdit hors des campings.",
+      "Le hors-piste en voiture est interdit et lourdement sanctionné.",
+      "Le pourboire n'est pas attendu.",
+      "L'eau du robinet est excellente."
+    ],
+    "laws": [
+      "Alcool au volant : tolérance quasi nulle (0,02 g/l), contrôles fréquents et amendes élevées.",
+      "Stupéfiants : jusqu'à 6 ans de prison pour possession.",
+      "Camping hors zones dédiées interdit."
+    ],
+    "driving": "Le permis français est suffisant ; conduite à droite, feux allumés en permanence de jour comme de nuit, limites de 90 km/h sur route, 50 km/h en ville. Les pistes F exigent un véhicule tout terrain ; pneus neige ou cloutés obligatoires de novembre à avril.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence",
+        "number": "112"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

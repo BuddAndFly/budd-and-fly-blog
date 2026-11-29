@@ -427,5 +427,74 @@
       "q": "Faut-il louer une voiture en Irlande ?",
       "a": "Pour la côte ouest, c'est le plus pratique. On roule à gauche, sur des routes souvent étroites. Sans voiture, les excursions en car depuis Dublin ou Galway sont une bonne alternative."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/irlande/"
+    },
+    "documents": [
+      {
+        "item": "Carte nationale d'identité ou passeport",
+        "status": "obligatoire",
+        "note": "L'un des deux, valable pendant tout le séjour, car certaines compagnies refusent l'embarquement avec un document périmé."
+      },
+      {
+        "item": "CNI prolongée (délivrée aux majeurs entre 2004 et 2013)",
+        "status": "selon les cas",
+        "note": "L'Irlande tolère cette prolongation non visible, mais un document en cours de validité évite les ennuis."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Les Français sont exemptés de visa et peuvent séjourner jusqu'à 3 mois."
+      },
+      {
+        "item": "Passeport pour l'Irlande du Nord",
+        "status": "obligatoire",
+        "note": "Pour franchir la frontière vers l'Irlande du Nord (Royaume-Uni), un passeport valide est nécessaire : la CNI n'est plus acceptée par les autorités britanniques."
+      },
+      {
+        "item": "Autorisation de sortie du territoire pour mineurs",
+        "status": "selon les cas",
+        "note": "Nécessaire pour un mineur résidant en France ; à défaut, lettre manuscrite signée et datée d'un parent avec copie de sa pièce d'identité."
+      }
+    ],
+    "money": [
+      "Monnaie : l'euro (EUR).",
+      "Pas de restriction pour les achats à usage personnel faits en France, hors moyens de transport neufs, alcool et tabac ; aucune taxe supplémentaire à l'arrivée.",
+      "Le pourboire au restaurant est de 10 à 15 % si le service n'est pas compris."
+    ],
+    "customs": [
+      "Au pub, on paie au comptoir ; quand on boit en groupe, chacun paie une tournée (« a round »).",
+      "Les Irlandais aiment bavarder : la discussion au pub fait partie du voyage.",
+      "Ne présente pas un document déclaré perdu ou volé : il peut être confisqué à l'arrivée."
+    ],
+    "laws": [
+      "Le taux d'alcoolémie doit rester sous 0,5 g/l de sang, et sous 0,2 g/l pour les jeunes conducteurs ; les amendes vont de 200 € à une suspension du permis.",
+      "Un véhicule en infraction de stationnement est immobilisé par un sabot, avec une amende souvent supérieure à 100 €."
+    ],
+    "driving": "On conduit à gauche. Limites : 50 km/h en ville (parfois 30), 100 km/h sur routes secondaires, 120 km/h sur autoroute. Alcool : moins de 0,5 g/l de sang.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence",
+        "number": "112"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "France Consulaire (plateforme téléphonique)",
+        "detail": "+353 1 699 0984, du lundi au vendredi de 8 h à 16 h (heure irlandaise), hors jours fériés en France."
+      },
+      {
+        "label": "Ambassade de France en Irlande (section consulaire)",
+        "detail": "Joignable par courriel, en français."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

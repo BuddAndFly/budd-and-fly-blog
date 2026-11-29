@@ -328,5 +328,74 @@
       "q": "Quand voir les gorilles en Ouganda ?",
       "a": "Toute l'année, mais les saisons sèches (juin-septembre, décembre-février) rendent la marche plus facile."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/ouganda/"
+    },
+    "documents": [
+      {
+        "item": "Visa électronique (e-visa)",
+        "status": "obligatoire",
+        "note": "50 USD pour une entrée simple, demandé en ligne sur le site officiel Uganda E-Immigration System ; imprime la réponse et remets-la à l'immigration. Le visa à l'arrivée est suspendu depuis le 1er juillet 2021, et des sites frauduleux existent."
+      },
+      {
+        "item": "Visa unique Kenya, Ouganda, Rwanda",
+        "status": "selon les cas",
+        "note": "L'East African Tourist Visa existe, au prix de 100 USD."
+      },
+      {
+        "item": "Fièvre jaune (certificat de vaccination)",
+        "status": "obligatoire",
+        "note": "La présentation du certificat est obligatoire à l'entrée ; vaccin à faire dans un centre agréé."
+      },
+      {
+        "item": "Permis international",
+        "status": "selon les cas",
+        "note": "Le permis français doit être accompagné du permis international, demandé avant le départ sur le site de l'ANTS, pour conduire temporairement."
+      },
+      {
+        "item": "Assurance santé / assistance",
+        "status": "recommandé",
+        "note": "La source juge impératif un contrat d'assistance couvrant frais médicaux, hospitalisation et rapatriement sanitaire."
+      }
+    ],
+    "money": [
+      "La monnaie est le shilling ougandais (UGX) ; les dollars servent pour les permis.",
+      "Les cartes de crédit ne sont pas acceptées partout, même dans les grandes villes.",
+      "Les distributeurs des grandes villes délivrent des shillings mais n'acceptent pas toutes les cartes.",
+      "La source conseille d'emporter des devises, échangeables dans les bureaux de change et les banques."
+    ],
+    "customs": [
+      "Les Ougandais sont réputés pour leur accueil.",
+      "Les sacs plastiques sont interdits.",
+      "Demande avant de photographier quelqu'un.",
+      "La population est en majorité chrétienne et pratiquante ; les fêtes musulmanes sont observées et fériées."
+    ],
+    "laws": [
+      "Les relations entre personnes de même sexe sont illégales et passibles, dans certaines conditions, de la peine de mort (moratoire de fait depuis 2005) ; promouvoir l'homosexualité expose jusqu'à 20 ans de prison.",
+      "L'usage de stupéfiants est interdit.",
+      "Il est interdit de fumer dans les lieux publics, et dans la rue à moins de 50 mètres d'une administration, école, restaurant ou arrêt de bus.",
+      "Il est interdit de photographier les bâtiments officiels."
+    ],
+    "driving": "Le permis français est accepté temporairement avec le permis international. Limites de 100 km/h sur route et 50 km/h en agglomération ; la source déconseille de rouler la nuit.",
+    "emergency": [
+      {
+        "label": "Police",
+        "number": "999 ou 112"
+      },
+      {
+        "label": "Police de la route (accidents)",
+        "number": "0 800 199 099"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

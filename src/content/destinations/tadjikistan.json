@@ -332,5 +332,82 @@
       "q": "Quand partir au Tadjikistan ?",
       "a": "De juin à septembre pour la montagne."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/tadjikistan/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Doit rester valable 6 mois après la date de dépôt de la demande de visa."
+      },
+      {
+        "item": "Visa",
+        "status": "selon les cas",
+        "note": "Non exigé pour un séjour touristique de 30 jours maximum ; au-delà, visa obligatoire, demandé en ligne sur evisa.tj (ambassade ou arrivée à l'aéroport). Un visa de 90 jours ne permet pas de rester plus de 60 jours sur place."
+      },
+      {
+        "item": "Enregistrement auprès du ministère de l'Intérieur (OVIR)",
+        "status": "selon les cas",
+        "note": "À faire dans les dix jours ouvrés suivant l'arrivée, sauf visa touristique délivré à l'aéroport ou e-visa evisa.tj, ou séjour de moins de 10 jours ouvrables. Une infraction est sanctionnée au départ : amende, immobilisation de quelques jours, voire expulsion avec interdiction de retour."
+      },
+      {
+        "item": "Autorisation spéciale pour le Haut-Badakhchan (GBAO)",
+        "status": "selon les cas",
+        "note": "Document distinct du visa, obtenu dans la demande d'e-visa (70 USD au lieu de 50 USD en entrée simple) ou auprès de l'OVIR (Douchanbé, Khoudjand, Bokhtar, Kulob) pour les autres voyageurs."
+      },
+      {
+        "item": "Déclaration d'importation temporaire de véhicule",
+        "status": "selon les cas",
+        "note": "Pour l'arrivée par la route : 25 USD, valable 60 jours calendaires, à présenter à la sortie ; pénalité en cas de dépassement."
+      },
+      {
+        "item": "Enregistrement du téléphone mobile (IMEI)",
+        "status": "recommandé",
+        "note": "Les appareils étrangers acceptant une carte SIM doivent être enregistrés à l'entrée (imei.tj ou magasins Tcell, Megafon), sinon ils risquent de ne plus fonctionner avec la SIM locale au-delà de 30 jours."
+      },
+      {
+        "item": "Assurance incluant le rapatriement",
+        "status": "recommandé",
+        "note": "France Diplomatie rappelle l'impérieuse nécessité d'en souscrire une avant le départ et d'en garder le numéro sur soi."
+      }
+    ],
+    "money": [
+      "Monnaie : somoni (TJS).",
+      "Les paiements se font très majoritairement en espèces en somoni ; la carte n'est possible que dans les grands hôtels internationaux, et de façon aléatoire.",
+      "Le change (euros, dollars) se fait à l'aéroport de Douchanbé, en banque et en bureau de change ; les bureaux sont plus rares ailleurs.",
+      "Privilégie une carte Visa à une Mastercard, moins répandue."
+    ],
+    "customs": [
+      "L'hospitalité est très importante : on te proposera souvent du thé.",
+      "Porte une tenue décente et couvrante, surtout dans les villages ; la nudité est à proscrire et le short, plus encore le torse nu, est déconseillé.",
+      "Retire tes chaussures en entrant chez quelqu'un.",
+      "Dans les lieux de culte, jambes et épaules doivent être couvertes ; en zone rurale, évite de te baigner en maillot près des habitations.",
+      "Respecte les égards dus aux femmes (pays laïc, très majoritairement musulman)."
+    ],
+    "laws": [
+      "L'alcool est rigoureusement interdit aux conducteurs.",
+      "Toute infraction à l'enregistrement des étrangers est sanctionnée au départ ; le tribunal dispose de 20 jours pour statuer et la sanction peut aller de l'amende à l'expulsion avec interdiction de retour de plusieurs années."
+    ],
+    "driving": "La consommation d'alcool est rigoureusement interdite aux conducteurs. Évite de rouler de nuit ; en hiver, prévois carburant, chaînes et équipement grand froid, et évite le tunnel d'Anzob / d'Istiqlol en hiver et au printemps. La source ne précise pas la reconnaissance du permis français.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Ambassade de France à Douchanbé",
+        "detail": "Les Français sont invités à s'y signaler dès leur arrivée ; elle peut émettre un laissez-passer en cas de perte ou vol de passeport."
+      },
+      {
+        "label": "Ambassade de France à Tachkent (Ouzbékistan)",
+        "detail": "Compétente pour les autres démarches administratives : consulat.tachkent-amba@diplomatie.gouv.fr."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

@@ -330,5 +330,72 @@
       "q": "Les Fidji sont-elles sûres ?",
       "a": "L'archipel est paisible, mais l'ambassade a des capacités d'aide limitées : vérifie ton assurance."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/iles-fidji/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Valable au moins six mois après la fin de validité du visa délivré."
+      },
+      {
+        "item": "Visa de tourisme",
+        "status": "obligatoire",
+        "note": "Délivré gratuitement à l'arrivée, pour quatre mois maximum."
+      },
+      {
+        "item": "Billet d'avion retour",
+        "status": "obligatoire",
+        "note": "Des difficultés ont été constatées à l'aéroport de Nadi sans billet retour."
+      },
+      {
+        "item": "Justificatifs du séjour",
+        "status": "obligatoire",
+        "note": "Hébergement ou tour-opérateur."
+      },
+      {
+        "item": "Vaccin fièvre jaune",
+        "status": "selon les cas",
+        "note": "Obligatoire pour les voyageurs en provenance de zones d'endémie y ayant résidé dans les six jours précédents (sauf transit)."
+      }
+    ],
+    "money": [
+      "Monnaie : dollar fidjien (FJD).",
+      "L'euro est accepté sans difficulté par les bureaux de change.",
+      "Les principales cartes sont acceptées dans les lieux touristiques et la capitale ; dans les petits commerces, l'espèce est préférée.",
+      "La plupart des commerces ajoutent 2 % à 5 % pour un paiement par carte ; piratage de cartes signalé, surveille ton relevé.",
+      "Les sommes de plus de 10 000 dollars fidjiens se déclarent aux douanes, à l'arrivée comme au départ."
+    ],
+    "customs": [
+      "Dans les villages : épaules et genoux couverts, pas de chapeau, et on offre du kava (racine de yaqona) au chef ; renseigne-toi avant la visite.",
+      "« Bula ! » est le salut universel, toujours enthousiaste.",
+      "Le « Fiji time » : le temps s'écoule lentement.",
+      "Le topless et le monokini ne sont pas autorisés sur les plages."
+    ],
+    "laws": [
+      "Drogues, même douces et en quantité minime : jusqu'à six ans de détention et amendes.",
+      "Importation interdite de viandes et produits laitiers, graines et plantes, armes à feu, certaines armes blanches ; tabac et alcool soumis à restriction."
+    ],
+    "driving": "Vitesses maximales : 50 km/h en agglomération, 60 km/h aux abords, 80 km/h ailleurs ; routes souvent en mauvais état et secours quasi inexistants hors des agglomérations.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Ambassade de France à Suva",
+        "detail": "+679 331 05 26 aux heures ouvrables ; +679 992 17 52 (urgence) hors horaires. 2nd Floor, Pacific House, Private Mail Bag, Butt Street, Suva. Elle délivre un laissez-passer en cas d'urgence avérée, mais pas de passeport."
+      },
+      {
+        "label": "Consulat général de France à Sydney",
+        "detail": "+61 2 9268 2400, du lundi au jeudi de 9h à 17h, le vendredi de 9h à 12h30 ; compétent pour les autres démarches administratives."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

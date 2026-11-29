@@ -362,5 +362,88 @@
       "q": "Quand partir en Namibie ?",
       "a": "De mai à octobre, en saison sèche, idéale pour Etosha."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/namibie/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Valable au moins 6 mois après la fin du séjour, avec au moins trois pages vierges."
+      },
+      {
+        "item": "Visa de court séjour",
+        "status": "obligatoire",
+        "note": "Obligatoire depuis le 1er avril 2025 ; « visa on arrival » aux aéroports de Windhoek et Walvis Bay et à plusieurs postes-frontières, ou en ligne sur eservices.mhaiss.gov.na (option « visa on arrival », pas « holiday visa »). Les autres postes-frontières n'ont pas toujours l'équipement pour le délivrer."
+      },
+      {
+        "item": "Tampon de la police à l'arrivée",
+        "status": "recommandé",
+        "note": "Vérifie les dates : les erreurs sont fréquentes, et rester après l'expiration expose à arrestation, détention et forte amende. Prolongation à demander avant l'expiration au Ministry of Home Affairs and Immigration à Windhoek."
+      },
+      {
+        "item": "Visa de travail",
+        "status": "selon les cas",
+        "note": "Même pour un stagiaire non rémunéré, à obtenir avant l'arrivée (valable 3 mois maximum) ; le visa de court séjour n'autorise pas à travailler, même bénévolement."
+      },
+      {
+        "item": "Documents pour un mineur",
+        "status": "selon les cas",
+        "note": "Copie intégrale de l'acte de naissance traduite par traducteur assermenté ou extrait plurilingue, plus attestation(s) parentale(s) en anglais selon la situation (autre adulte, un seul parent, mineur seul)."
+      },
+      {
+        "item": "Vaccin contre la fièvre jaune",
+        "status": "selon les cas",
+        "note": "Obligatoire pour les voyageurs en provenance de zones d'endémie."
+      },
+      {
+        "item": "Permis de drone",
+        "status": "selon les cas",
+        "note": "À demander avant l'arrivée à la Namibia Civil Aviation Authority (rpas@ncaa.na), plusieurs semaines possibles ; importation du drone interdite sans ce document."
+      },
+      {
+        "item": "Assurance santé / assistance rapatriement",
+        "status": "recommandé",
+        "note": "France Diplomatie la juge impérative : les frais d'hospitalisation ou d'évacuation peuvent être très élevés."
+      }
+    ],
+    "money": [
+      "Monnaie : dollar namibien (NAD), à parité avec le rand sud-africain, accepté en Namibie ; l'inverse n'est pas vrai en Afrique du Sud.",
+      "Aux distributeurs, privilégie ceux des centres commerciaux ou des banques, fais de petits retraits et ne communique jamais ton code secret.",
+      "Ne te sépare pas de ta carte bancaire, au restaurant par exemple."
+    ],
+    "customs": [
+      "Le pays est très peu peuplé : respecte les communautés himba et herero en passant par des visites encadrées.",
+      "On conduit à gauche.",
+      "La pénurie d'eau est un risque constant : fais un usage modéré de l'eau.",
+      "Ne rapporte aucune plante, animal ou vestige historique : de nombreux types sont protégés."
+    ],
+    "laws": [
+      "Aucune alcoolémie n'est tolérée au volant ; une nuit en garde à vue et une amende sont généralement appliquées.",
+      "Les drones exigent un permis préalable ; le survol des agglomérations et parcs nationaux demande des autorisations spécifiques.",
+      "Vestiges, espèces animales et végétales protégés sont soumis à une autorisation de sortie du territoire ; la violation peut mener à la prison.",
+      "L'accès à certaines zones est réglementé, comme la « Diamond Restricted Area » entre Lüderitz et Oranjemund, ou certaines parties de parcs naturels (permis préalable).",
+      "Une fausse déclaration sur les motifs du séjour peut conduire à l'incarcération."
+    ],
+    "driving": "Il faut un permis international accompagné du permis français, ou le permis français avec traduction officielle en anglais. On conduit à gauche, ceinture obligatoire, alcoolémie zéro ; en dehors des axes principaux, prévois eau (5 litres par personne), carburant, seconde roue et un moyen de localisation par satellite.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Ambassade de France à Windhoek",
+        "detail": "+264 61 27 67 00 pendant les horaires d'ouverture (8h-12h30 et 14h-17h45, vendredi 8h-13h). Elle peut délivrer un laissez-passer en cas de perte ou vol de passeport."
+      },
+      {
+        "label": "Consulat général de France à Johannesburg",
+        "detail": "+27 82 467 2588 en cas d'urgence hors horaires ; compétent pour les autres démarches administratives."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

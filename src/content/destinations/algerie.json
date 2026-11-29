@@ -287,5 +287,62 @@
       "q": "Peut-on visiter le Sahara algérien ?",
       "a": "Oui, mais uniquement avec un guide et une agence agréée, sur les parcours autorisés."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/algerie/"
+    },
+    "documents": [
+      {
+        "item": "Visa",
+        "status": "obligatoire",
+        "note": "À demander au consulat algérien de ton lieu de résidence ; il y a 18 consulats en France."
+      },
+      {
+        "item": "Visa touristique pour le Grand Sud",
+        "status": "selon les cas",
+        "note": "Pour un voyage en groupe via une agence agréée : visa délivré à l'arrivée, valable 30 jours au maximum, après une autorisation d'embarquement avec QR code envoyée par l'agence."
+      },
+      {
+        "item": "Vaccin contre la fièvre jaune",
+        "status": "selon les cas",
+        "note": "Obligatoire seulement pour les voyageurs en provenance d'un pays à risque de transmission."
+      },
+      {
+        "item": "Assurance santé / assistance rapatriement",
+        "status": "recommandé",
+        "note": "France Diplomatie la juge impérative : les frais médicaux peuvent être très élevés et l'ambassade ne les prend pas en charge."
+      }
+    ],
+    "money": [
+      "Monnaie : dinar algérien (DZD).",
+      "Les billets et instruments négociables en devises d'un montant égal ou supérieur à 1 000 euros se déclarent à la douane à l'entrée et à la sortie.",
+      "Seuls les résidents peuvent faire entrer ou sortir des dinars, dans la limite de 10 000 DZD.",
+      "Un non-résident peut ressortir ses devises non utilisées sur présentation du formulaire de déclaration d'importation visé par une banque ou un bureau de change."
+    ],
+    "customs": [
+      "Pays majoritairement musulman : adopte une tenue et un comportement discrets, surtout hors des grandes villes.",
+      "Les femmes étrangères ne sont pas obligées de porter le voile, sauf pour visiter les mosquées.",
+      "Dans les lieux de culte, épaules et jambes doivent être couvertes ; les femmes se couvrent aussi la tête.",
+      "Pendant le ramadan, il est interdit de manger, boire et fumer en public du lever au coucher du soleil.",
+      "Le repos hebdomadaire est le vendredi et le samedi, mais supermarchés, boutiques et postes ouvrent le samedi."
+    ],
+    "laws": [
+      "La possession et la consommation de toute drogue sont pénalisées.",
+      "Sur les plages, le nudisme et le monokini sont strictement interdits.",
+      "L'exportation d'antiquités du patrimoine national est interdite.",
+      "Ne photographie pas les bâtiments officiels ni les ambassades ou consulats ; drones, jumelles et GPS sont soumis à des autorisations très restrictives.",
+      "Publier du contenu en ligne (blog, réseaux sociaux) peut être assimilé à du journalisme : déclare-le dès ta demande de visa."
+    ],
+    "driving": "Les touristes français peuvent conduire, y compris un véhicule de location, avec leur permis français pendant 90 jours maximum. Arrivée par bateau : assurance automobile et titre de passage en douane (90 jours) à obtenir au port.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

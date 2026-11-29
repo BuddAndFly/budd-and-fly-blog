@@ -371,5 +371,71 @@
       "q": "Bruges ou Gand ?",
       "a": "Bruges pour le charme intact, Gand pour une ville vivante et moins touristique. Elles sont à 25 minutes de train : fais les deux."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "21 octobre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/belgique/"
+    },
+    "documents": [
+      {
+        "item": "Carte nationale d'identité",
+        "status": "selon les cas",
+        "note": "Suffit avec un passeport, à condition d'être en cours de validité : la Belgique ne reconnaît pas la prolongation automatique de la carte française 10+5 (cartes émises entre le 2 janvier 2004 et le 31 décembre 2013 à des majeurs)."
+      },
+      {
+        "item": "Passeport",
+        "status": "selon les cas",
+        "note": "Peut remplacer la carte d'identité, mais doit être en cours de validité ; un document périmé peut entraîner une sanction financière."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "La Belgique est membre de l'Union européenne."
+      },
+      {
+        "item": "Assurance santé / assistance rapatriement",
+        "status": "recommandé",
+        "note": "France Diplomatie la juge impérative : les frais médicaux peuvent être très élevés et l'ambassade ne les prend pas en charge."
+      },
+      {
+        "item": "Enregistrement du véhicule (zones de basses émissions)",
+        "status": "selon les cas",
+        "note": "Un véhicule immatriculé à l'étranger doit s'enregistrer gratuitement avant d'entrer à Bruxelles (lez.brussels), à Anvers et à Gand."
+      }
+    ],
+    "money": [
+      "Monnaie : euro (€).",
+      "Garde des espèces en quantité suffisante pour payer une amende de circulation : faute de paiement immédiat, un véhicule immatriculé à l'étranger est immobilisé."
+    ],
+    "customs": [
+      "Dans les Flandres, commence en anglais plutôt qu'en français si tu ne parles pas néerlandais.",
+      "Chaque bière se sert dans son propre verre.",
+      "Les Belges disent septante et nonante pour 70 et 90.",
+      "Les produits achetés dans un autre pays de l'Union européenne se rapportent sans droits s'ils sont pour usage personnel (limites indicatives pour tabac et alcool, par exemple 800 cigarettes, 110 litres de bière, 90 litres de vin)."
+    ],
+    "laws": [
+      "Alcool au volant : taux maximum de 0,5 g par litre de sang.",
+      "Conduire sous l'emprise de cannabis, cocaïne, amphétamines ou autres substances citées est passible de quinze jours à six mois de prison et d'une amende ; refuser le test est puni pareillement.",
+      "Un véhicule non enregistré dans la zone de basses émissions de Bruxelles risque 150 euros d'amende, et 350 euros en cas de non-respect des règles d'accès."
+    ],
+    "driving": "Le permis de conduire français est reconnu et l'assurance automobile est obligatoire. Limites : 50 km/h en agglomération, 90 km/h sur route (70 km/h en Flandre), 120 km/h sur autoroute, 30 km/h dans toute la Région de Bruxelles-Capitale ; attention à la priorité à droite.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence européen",
+        "number": "112"
+      },
+      {
+        "label": "Accident grave",
+        "number": "100 ou 101"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

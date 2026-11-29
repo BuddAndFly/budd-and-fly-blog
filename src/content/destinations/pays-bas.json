@@ -332,5 +332,68 @@
       "q": "Amsterdam est-elle sûre ?",
       "a": "Oui, le pays est en vigilance normale. Méfie-toi des pickpockets dans le centre, près de la gare et à Schiphol."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "16 octobre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/pays-bas/"
+    },
+    "documents": [
+      {
+        "item": "Passeport ou carte nationale d'identité",
+        "status": "obligatoire",
+        "note": "Un document en cours de validité permet d'entrer librement. Ne pas avoir sur soi une pièce valide en cas de contrôle est passible d'une amende."
+      },
+      {
+        "item": "Carte d'identité prolongée (2004-2013)",
+        "status": "selon les cas",
+        "note": "Une carte dont la date au verso est dépassée n'est pas acceptée lors d'un contrôle néerlandais : prends un passeport ou une carte valide. Les cartes des mineurs gardent 10 ans de validité."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pays de l'Union européenne : les Français entrent librement."
+      },
+      {
+        "item": "Passeport pour les îles néerlandaises d'outre-mer",
+        "status": "obligatoire",
+        "note": "Exigé pour Curaçao, Sint Maarten, Aruba, Bonaire, Saba et Saint-Eustache, et pour rejoindre Saint-Martin par avion (aéroport côté néerlandais)."
+      },
+      {
+        "item": "Assurance santé / assistance",
+        "status": "recommandé",
+        "note": "La source juge impératif un contrat d'assistance couvrant frais médicaux, hospitalisation et rapatriement sanitaire."
+      }
+    ],
+    "money": [
+      "La monnaie est l'euro.",
+      "La carte bancaire est acceptée presque partout, parfois exigée ; certains magasins n'acceptent que les espèces et les cartes à débit immédiat de type Maestro ou VPay, d'où l'intérêt d'avoir plusieurs moyens de paiement.",
+      "Les pièces de 1 et 2 centimes sont rarement acceptées : les sommes sont souvent arrondies."
+    ],
+    "customs": [
+      "Les Néerlandais sont directs : ce n'est pas de l'impolitesse.",
+      "On partage souvent l'addition entre amis (« going Dutch »).",
+      "Les cyclistes s'estiment toujours prioritaires : regarde bien autour de toi avant de t'engager, à pied comme en voiture."
+    ],
+    "laws": [
+      "Le cannabis est toléré dans les coffee shops (5 g maximum) ; au-delà de 30 g, jusqu'à 2 ans de prison et 22 500 euros d'amende. L'exportation, même en petite quantité, est répréhensible.",
+      "Les drogues dures et de synthèse sont illégales : 0,5 g ou un seul comprimé donne lieu à saisie.",
+      "Il est interdit de porter des couteaux à lame de plus de 28 cm ainsi que des bombes lacrymogènes.",
+      "La police exige souvent le paiement immédiat des amendes, quitte à escorter le contrevenant à un distributeur."
+    ],
+    "driving": "Le permis français en cours de validité permet de conduire. Alcool au volant : 0,5 pour mille (0,2 pour les permis de moins de 5 ans) ; téléphone interdit sans kit mains libres.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence unique",
+        "number": "112"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

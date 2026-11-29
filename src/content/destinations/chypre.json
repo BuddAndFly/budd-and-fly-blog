@@ -407,5 +407,67 @@
       "q": "Quand partir à Chypre ?",
       "a": "D'avril à juin et en septembre-octobre : il fait chaud sans excès et la mer est agréable. Juillet et août sont très chauds."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "17 novembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/chypre/"
+    },
+    "documents": [
+      {
+        "item": "Carte nationale d'identité ou passeport",
+        "status": "obligatoire",
+        "note": "Un des deux, en cours de validité, suffit pour le sud ; les mêmes documents permettent 90 jours dans le nord."
+      },
+      {
+        "item": "CNI prolongée (délivrée aux majeurs entre 2004 et 2013)",
+        "status": "selon les cas",
+        "note": "Officiellement acceptée, mais un passeport valide est fortement recommandé ; avec une CNI périmée, tu risques d'être bloqué aux points de passage vers le nord puis le sud."
+      },
+      {
+        "item": "Autorisation de sortie du territoire pour mineurs",
+        "status": "selon les cas",
+        "note": "Exigée pour les mineurs non accompagnés de leurs parents."
+      },
+      {
+        "item": "Certificat d'enregistrement (yellow slip)",
+        "status": "non exigé",
+        "note": "Seulement au-delà de 4 mois de séjour ; pas de formalité pour un court séjour."
+      }
+    ],
+    "money": [
+      "Monnaie : l'euro au sud ; livre turque au nord.",
+      "Dans le nord, sois très vigilant avec la carte bancaire : les sommes débitées peuvent être bien supérieures au montant attendu, et les rectifications sont aléatoires.",
+      "Retour du nord vers le sud : 260 € d'achats, 1 litre d'alcool et 40 cigarettes au maximum."
+    ],
+    "customs": [
+      "Le sujet de la division de l'île est sensible : reste neutre, notamment sur la partition, la Turquie ou la « RTCN ».",
+      "Tenue correcte exigée dans les monastères et lieux de culte, dont certains sont interdits aux femmes.",
+      "Le meze se compose de nombreux petits plats : prévois de l'appétit."
+    ],
+    "laws": [
+      "Tolérance zéro pour les stupéfiants, y compris en petite quantité, au sud comme au nord.",
+      "Le CBD, autorisé au sud, est formellement interdit dans la partie nord.",
+      "Séjourner dans un hôtel ayant appartenu à des Chypriotes grecs avant 1974 peut donner lieu à des poursuites (jusqu'à 7 ans de prison).",
+      "Le passage d'objets contrefaits entre le nord et le sud est strictement interdit."
+    ],
+    "driving": "On conduit à gauche. Une assurance complémentaire est impérative pour aller dans le nord (assurance au tiers, vendue aux points de passage). Le seuil d'alcool est de 22 microgrammes par 100 ml d'air expiré.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence",
+        "number": "112"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ambassade de France",
+        "detail": "Elle ne peut garantir la protection consulaire dans la partie nord de l'île."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

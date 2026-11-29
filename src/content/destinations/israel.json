@@ -263,5 +263,78 @@
   "advisory": {
     "level": "deconseille",
     "text": "France Diplomatie recommande actuellement de ne se rendre en Israël que pour une raison impérative, et d'éviter le Golan, la frontière libanaise et les abords de Gaza."
+  },
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs (Israël et Territoires palestiniens)",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/israel-palestine/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Doit avoir au moins 6 mois de validité à la date de la demande d'autorisation électronique."
+      },
+      {
+        "item": "Autorisation électronique de voyage (ETA-IL)",
+        "status": "obligatoire",
+        "note": "Obligatoire avant toute arrivée en Israël depuis le 1er janvier 2025 ; à demander uniquement sur le site de l'autorité de la population et de l'immigration (25 shekels par carte bancaire), valable 2 ans. Elle ne garantit pas l'entrée : l'officier d'immigration décide à l'arrivée."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour un séjour touristique de trois mois maximum, prolongeable de trois mois sur demande justifiée."
+      },
+      {
+        "item": "Vignette papier bleue de la police des frontières",
+        "status": "obligatoire",
+        "note": "Les passeports français ne sont pas tamponnés ; garde la vignette remise à l'arrivée pendant tout le séjour."
+      },
+      {
+        "item": "Visa correspondant à l'activité (volontaires, ONG)",
+        "status": "selon les cas",
+        "note": "Exercer une activité sous couvert d'un visa de tourisme renouvelé est de plus en plus réprimé (visa réduit, expulsion) ; demande un visa adapté au consulat d'Israël."
+      },
+      {
+        "item": "Assurance santé / assistance rapatriement",
+        "status": "recommandé",
+        "note": "France Diplomatie la juge impérative : les frais médicaux peuvent être très élevés et l'ambassade ne les prend pas en charge."
+      }
+    ],
+    "money": [
+      "Monnaie : nouveau shekel (ILS).",
+      "Le seul site habilité pour l'ETA-IL prévoit un paiement en ligne par carte bancaire de 25 shekels.",
+      "À titre d'exemple d'amende : 1 000 shekels (environ 250 euros) pour consommation de cannabis en Israël."
+    ],
+    "customs": [
+      "Pendant le shabbat, la vie ralentit : plus de trains et, dans les grandes villes, plus de bus municipaux du vendredi en fin d'après-midi au samedi soir.",
+      "Porte une tenue couvrante dans les lieux saints et les quartiers religieux, et respecte les usages de chaque religion dans les lieux de culte.",
+      "Pendant le shabbat et les fêtes juives, évite de circuler en voiture dans les quartiers religieux et sois discret.",
+      "Pendant le ramadan, évite de fumer, boire et manger en public dans les quartiers musulmans, du lever au coucher du soleil.",
+      "Dans les quartiers ultra-orthodoxes, sois discret avec l'appareil photo."
+    ],
+    "laws": [
+      "En Israël, la détention de stupéfiants est réprimée.",
+      "En Palestine, détention et consommation de stupéfiants sont sévèrement réprimées ; l'alcool n'est pas illégal mais limité à certains lieux (bars, restaurants), évite d'en boire en public ailleurs.",
+      "Les abus sexuels sur les personnes de moins de 16 ans sont très lourdement punis en Palestine.",
+      "À l'aéroport Ben Gourion, les contacts du téléphone et les disques durs peuvent être examinés pour raisons de sécurité."
+    ],
+    "driving": "Une assurance est obligatoire (normalement incluse dans la location). Les locations conclues en Israël n'ont en général pas de double assurance : le véhicule n'est pas couvert en Palestine. Feux allumés en journée en hiver sur les trajets interurbains.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Consulats généraux de France à Tel Aviv et à Jérusalem",
+        "detail": "Leurs sites donnent des informations sur la situation ; signale-toi aussi au consulat général de Jérusalem."
+      },
+      {
+        "label": "Croissant rouge palestinien",
+        "detail": "En cas d'accident en Palestine, téléphone à son numéro d'urgence."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
   }
 }

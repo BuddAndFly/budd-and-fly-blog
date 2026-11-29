@@ -386,5 +386,86 @@
       "q": "Quand partir en Inde ?",
       "a": "D'octobre à mars pour la plupart des régions. De juin à septembre, la mousson ; seul le Ladakh est alors idéal."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "23 novembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/inde/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Valable au moins 6 mois après la fin du visa, avec deux pages vierges (d'après le guide du site). Garde une photocopie du passeport, du visa et du cachet d'entrée."
+      },
+      {
+        "item": "Visa ou e-visa",
+        "status": "obligatoire",
+        "note": "Les Français sont soumis à visa ; sans visa ou e-visa valide, ils sont refoulés. L'e-visa (ETA) se demande en ligne sur indianvisaonline.gov.in, entre 4 et 120 jours avant le départ pour les visas de 1 ou 5 ans, entre 4 et 30 jours pour le visa de 30 jours."
+      },
+      {
+        "item": "e-Visa tourist 30 jours",
+        "status": "selon les cas",
+        "note": "Valable 30 jours à compter de la première arrivée, une, deux ou plus rarement plusieurs entrées ; non renouvelable ni convertible."
+      },
+      {
+        "item": "e-Visa tourist 1 an ou 5 ans",
+        "status": "selon les cas",
+        "note": "Entrées multiples en général ; 180 jours maximum par année civile et 90 jours maximum par séjour, sans enregistrement au FRRO."
+      },
+      {
+        "item": "e-Arrival Card",
+        "status": "obligatoire",
+        "note": "Formulaire en ligne depuis le 1er octobre 2025 (indianvisaonline.gov.in/earrival ou application Indian Visa Su-Swagatam), à remplir à partir de 72 heures avant le vol."
+      },
+      {
+        "item": "Permis spéciaux (zones protégées)",
+        "status": "selon les cas",
+        "note": "Requis pour certaines zones (Arunachal Pradesh, Sikkim, Manipur, Mizoram, Nagaland et certaines zones d'autres États) ; l'e-visa ne suffit pas, ni pour certaines îles Andaman et Nicobar."
+      },
+      {
+        "item": "Visa de transit",
+        "status": "selon les cas",
+        "note": "Escale de moins de 24 h en zone internationale avec un seul PNR : en général pas de visa ; au-delà ou si tu sors de la zone (même pour récupérer tes bagages) : visa valide nécessaire."
+      },
+      {
+        "item": "Vaccin fièvre jaune",
+        "status": "selon les cas",
+        "note": "Obligatoire pour les voyageurs en provenance de zones d'endémie."
+      }
+    ],
+    "money": [
+      "Monnaie : roupie indienne (INR).",
+      "Toute somme supérieure à l'équivalent de 10 000 USD doit être déclarée à l'arrivée à l'aéroport (risque d'emprisonnement d'au moins deux mois).",
+      "Assurance française recommandée pour couvrir l'évacuation éventuelle, y compris le secours en montagne."
+    ],
+    "customs": [
+      "On mange et on donne avec la main droite.",
+      "Enlève tes chaussures dans les temples et les maisons ; épaules et jambes couvertes.",
+      "Le bœuf est sacré pour les hindous et le porc évité par les musulmans.",
+      "Les voyageuses gagnent à adopter une tenue couvrante et à rester prudentes le soir.",
+      "En couple, grande discrétion sur les gestes d'affection en public.",
+      "Une donation au temple est souvent demandée aux touristes, à des montants majorés (500 à 1 000 roupies contre 20 à 50 pour les locaux), à ta discrétion."
+    ],
+    "laws": [
+      "Cigarettes électroniques et vapotage interdits : possession et usage passibles d'une amende d'au moins 1 300 € et d'un an de prison, y compris en transit.",
+      "Stupéfiants : très grande sévérité ; la détention de 100 g de haschich peut entraîner jusqu'à 6 mois de prison avec travaux forcés.",
+      "Téléphones satellites, balises et pagers sans autorisation, et appareils GPS dédiés interdits (GPS confisqués, amende de 50 000 roupies minimum) ; les téléphones avec application GPS ne sont pas concernés.",
+      "Les étrangers ne peuvent pas piloter de drones de loisir.",
+      "Alcool interdit au Gujarat, au Bihar, au Nagaland et à Lakshadweep ; photographier aéroports et sites stratégiques (ponts, bâtiments militaires) est interdit."
+    ],
+    "driving": "Jusqu'à un an, permis français accompagné du permis international à demander avant le départ ; le permis français seul ne suffit pas.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "FRRO de New Delhi (perte du passeport)",
+        "detail": "En cas de perte ou de vol : déclaration à la police locale, passeport d'urgence ou laissez-passer au consulat de France, puis « exit permit for loss of passport » sur indianfrro.gov.in (délai d'environ une semaine). FRRO Delhi : +91 11 26 71 10 74."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

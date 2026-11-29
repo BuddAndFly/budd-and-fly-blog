@@ -367,5 +367,65 @@
       "q": "Quand partir en Suisse ?",
       "a": "De juin à septembre pour la montagne et les lacs, de décembre à mars pour le ski."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/suisse/"
+    },
+    "documents": [
+      {
+        "item": "Carte nationale d'identité ou passeport",
+        "status": "obligatoire",
+        "note": "En cours de validité ou périmé depuis moins de 5 ans."
+      },
+      {
+        "item": "CNI prolongée (délivrée aux majeurs entre 2004 et 2013)",
+        "status": "selon les cas",
+        "note": "Valable 5 ans après la date inscrite et officiellement acceptée par la Suisse ; un document plus récent est recommandé, notice multilingue à imprimer."
+      },
+      {
+        "item": "Passeport en cas d'escale",
+        "status": "selon les cas",
+        "note": "Indispensable avant l'embarquement vers une destination hors Schengen, avec une validité supérieure de 3 ou 6 mois à la date de retour selon le pays."
+      },
+      {
+        "item": "Autorisation de sortie du territoire pour mineurs seuls",
+        "status": "selon les cas",
+        "note": "Un mineur qui voyage seul a besoin d'un passeport ou d'une CNI valide et d'une autorisation signée par un titulaire de l'autorité parentale."
+      },
+      {
+        "item": "Vignette autoroutière",
+        "status": "obligatoire",
+        "note": "40 CHF pour circuler sur les autoroutes, vendue aux frontières, bureaux de poste et commissariats ; paiement possible en euros ou par carte."
+      }
+    ],
+    "money": [
+      "Monnaie : le franc suisse (CHF).",
+      "Les euros sont souvent acceptés, mais la monnaie est rendue en francs.",
+      "La vignette autoroutière peut se payer en euros ou par les cartes de crédit et de débit courantes."
+    ],
+    "customs": [
+      "La ponctualité est une valeur : les trains partent à la minute près.",
+      "Le tri des déchets est strict, et le silence est de rigueur le soir et le dimanche."
+    ],
+    "laws": [
+      "Le trafic de stupéfiants est sévèrement réprimé.",
+      "Un document perdu ou volé est signalé au niveau international : s'il est retrouvé, ne le réutilise pas."
+    ],
+    "driving": "Limites : 120 km/h sur autoroute, 80 km/h sur routes principales, 50 km/h en localité ; les radars sont fréquents et le retrait de permis est d'usage au-delà de 25 km/h de dépassement (30 sur autoroute). Phares allumés de jour comme de nuit. Alcool : 0,25 mg par litre d'air expiré au maximum.",
+    "emergency": [
+      {
+        "label": "Police",
+        "number": "117"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

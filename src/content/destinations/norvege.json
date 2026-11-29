@@ -435,5 +435,78 @@
       "q": "Quand partir pour les fjords ?",
       "a": "De juin à août, quand les routes de montagne sont ouvertes et les journées très longues. Mai et septembre sont plus calmes mais certaines routes peuvent être fermées."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/norvege/"
+    },
+    "documents": [
+      {
+        "item": "Passeport ou carte nationale d'identité",
+        "status": "obligatoire",
+        "note": "Un des deux, en cours de validité, est exigé pour l'entrée et le séjour malgré l'absence de contrôle Schengen."
+      },
+      {
+        "item": "Carte d'identité à validité prolongée (délivrée 2004-2013)",
+        "status": "non exigé",
+        "note": "La Norvège ne reconnaît pas la prolongation de 5 ans : si la date imprimée est dépassée, un passeport valide est impératif."
+      },
+      {
+        "item": "Passeport pour les démarches (banques)",
+        "status": "selon les cas",
+        "note": "Certains organismes, notamment les banques, exigent un passeport."
+      },
+      {
+        "item": "Pièce d'identité pour le Svalbard",
+        "status": "obligatoire",
+        "note": "Le Svalbard est hors Schengen : une CNI valide est obligatoire ; un passeport est fortement recommandé, car parfois demandé."
+      },
+      {
+        "item": "Permis de chasse (fusil de chasse)",
+        "status": "selon les cas",
+        "note": "Autorisation préalable des douanes et permis de chasse en cours de validité."
+      }
+    ],
+    "money": [
+      "Monnaie : couronne norvégienne (NOK) ; la carte bancaire est acceptée presque partout.",
+      "Le pourboire n'est pas attendu.",
+      "Péages à l'entrée de la plupart des agglomérations : avec ton propre véhicule, inscris-toi avant sur Autopass."
+    ],
+    "customs": [
+      "Le droit d'accès à la nature (allemannsretten) permet de camper presque partout, avec respect et à distance des habitations.",
+      "Ne cueille pas, ne laisse aucun déchet, n'allume pas de feu près des forêts en été.",
+      "L'alcool est très cher et vendu seulement dans les magasins d'État (Vinmonopolet) au-delà de la bière.",
+      "Les Norvégiens sont très attachés à la protection de l'environnement : très fortes amendes en cas de non-respect."
+    ],
+    "laws": [
+      "Drogues : possession, quelle qu'en soit la quantité, passible d'amende ou de prison ; expulsion immédiate et interdiction de séjour pour les étrangers.",
+      "Punitions corporelles contre les enfants (gifle, fessée) : loi strictement appliquée, signalement à la police.",
+      "L'achat de services sexuels est illégal.",
+      "Drones : utilisation très strictement encadrée, sévèrement appliquée.",
+      "Franchir la frontière terrestre russe hors du poste de Storskog, même par inadvertance, est sévèrement puni."
+    ],
+    "driving": "Alcoolémie autorisée : 0,2 g, contrôles fréquents (amende et suspension immédiate du permis). Pneus d'hiver obligatoires du 1er novembre au 15 avril ; assurance obligatoire.",
+    "emergency": [
+      {
+        "label": "SAMU et secours",
+        "number": "113"
+      },
+      {
+        "label": "Police",
+        "number": "112"
+      },
+      {
+        "label": "Pompiers",
+        "number": "110"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

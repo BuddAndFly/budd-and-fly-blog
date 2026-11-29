@@ -81,6 +81,18 @@ const destinations = defineCollection({
     /** Avis de France Diplomatie quand le pays est déconseillé : bandeau d'alerte, et le guide sort des suggestions « Où partir ». */
     advisory: z.object({ level: z.enum(['deconseille', 'formellement-deconseille']), text: z.string() }).nullable().default(null),
     freeTip: z.object({ title: z.string(), text: z.string() }).nullable().default(null),
+    // Infos pratiques tirées des conseils aux voyageurs (France Diplomatie) : papiers, argent, savoir-vivre, urgences.
+    practical: z.object({
+      updated: z.string().nullable().default(null),
+      source: z.object({ label: z.string(), url: z.url() }),
+      documents: z.array(z.object({ item: z.string(), status: z.enum(['obligatoire', 'recommandé', 'non exigé', 'selon les cas']), note: z.string() })).default([]),
+      money: z.array(z.string()).default([]),
+      customs: z.array(z.string()).default([]),
+      laws: z.array(z.string()).default([]),
+      driving: z.string().nullable().default(null),
+      emergency: z.array(z.object({ label: z.string(), number: z.string() })).default([]),
+      contacts: z.array(z.object({ label: z.string(), detail: z.string() })).default([]),
+    }).nullable().default(null),
     cities: z.array(city).min(1),
     itineraries: z.array(z.object({
       days: z.number().int(),

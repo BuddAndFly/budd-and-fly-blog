@@ -282,5 +282,60 @@
       "q": "Quand partir au Honduras ?",
       "a": "La meilleure période : février à mai. Le détail mois par mois est dans la rubrique « Quand partir »."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/honduras/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Valable au moins 6 mois à la date d'entrée au Honduras."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Séjour continu sans visa limité à 90 jours au total dans l'espace C4 (Honduras, Guatemala, Nicaragua, Salvador)."
+      },
+      {
+        "item": "Déclaration douanière de valeur en ligne",
+        "status": "obligatoire",
+        "note": "À remplir en ligne ; aux frontières C4, présente le passeport et remplis le formulaire de migration."
+      },
+      {
+        "item": "Prolongation de séjour",
+        "status": "selon les cas",
+        "note": "Possible auprès de la Direction générale de l'immigration (90 jours maximum) ; après 90 jours, amende, puis prolongation unique de 30 jours pour 20 USD."
+      }
+    ],
+    "money": [
+      "Monnaie : lempira (HNL).",
+      "L'euro est convertible en monnaie locale dans la majorité des banques.",
+      "De nombreuses agences Western Union permettent les transferts d'urgence.",
+      "Une taxe d'aéroport d'environ 35 USD est incluse dans le prix du billet."
+    ],
+    "customs": [
+      "Sur les îles de la Baie, beaucoup d'habitants parlent anglais.",
+      "Couvre-toi pour visiter les églises."
+    ],
+    "laws": [
+      "La vente et la consommation de stupéfiants (cannabis inclus) sont interdites et passibles d'emprisonnement, parfois très long."
+    ],
+    "driving": "Après un accident : ne pas déplacer le véhicule, appeler la police routière au 911 et attendre sa venue ; vérifie les clauses d'assurance de la voiture de location.",
+    "emergency": [
+      {
+        "label": "Police routière",
+        "number": "911"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

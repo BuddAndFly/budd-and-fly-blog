@@ -370,5 +370,81 @@
       "q": "Rovaniemi ou Saariselkä ?",
       "a": "Rovaniemi pour l'accès facile, le village du Père Noël et beaucoup d'activités ; Saariselkä et Inari pour plus de nature, de calme et de chances d'aurores loin des lumières."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/finlande/"
+    },
+    "documents": [
+      {
+        "item": "Carte nationale d'identité ou passeport",
+        "status": "obligatoire",
+        "note": "L'un des deux en cours de validité suffit (pays membre de l'Union européenne)."
+      },
+      {
+        "item": "Passeport",
+        "status": "recommandé",
+        "note": "Vivement recommandé plutôt qu'une carte d'identité portant une date de fin de validité dépassée (cartes de majeurs délivrées de 2004 à 2013, prolongées de 5 ans)."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Les Français entrent librement en Finlande."
+      },
+      {
+        "item": "Autorisation de sortie du territoire pour mineur",
+        "status": "selon les cas",
+        "note": "Pour un mineur domicilié en France voyageant seul ou avec une personne sans autorité parentale : autorisation de sortie du territoire et photocopie du titre d'identité d'un parent."
+      },
+      {
+        "item": "Déclaration de présence à la police locale",
+        "status": "selon les cas",
+        "note": "Nécessaire pour un séjour de plus de trois mois, préalable à l'enregistrement comme résident."
+      },
+      {
+        "item": "Passeport européen pour animaux",
+        "status": "selon les cas",
+        "note": "Chiens, chats et furets : identification par puce ou tatouage, vaccin antirabique ; traitement contre les échinocoques dans les 30 jours avant l'entrée pour les chiens."
+      },
+      {
+        "item": "Assurance santé / assistance rapatriement",
+        "status": "recommandé",
+        "note": "France Diplomatie la juge impérative : les frais médicaux peuvent être très élevés et l'ambassade ne les prend pas en charge."
+      }
+    ],
+    "money": [
+      "Monnaie : euro (EUR).",
+      "Les paiements par carte bancaire ou par téléphone sont très fréquents ; une carte de crédit française fonctionne.",
+      "Les retraits d'argent exposent à des frais supplémentaires."
+    ],
+    "customs": [
+      "Le sauna est une institution : il y en a plus de deux millions dans le pays, on s'y rend nu.",
+      "Les Finlandais apprécient le silence : pas besoin de remplir chaque blanc dans une conversation.",
+      "Le pourboire n'est pas attendu.",
+      "Les prises sont en 230 V comme en France : pas besoin d'adaptateur."
+    ],
+    "laws": [
+      "Les points de passage entre la Finlande et la Russie sont fermés jusqu'à nouvel ordre.",
+      "Les contrôles d'alcoolémie sont très fréquents et systématiques lors de toute intervention de la police, y compris pour les motoneiges."
+    ],
+    "driving": "Excès de vitesse sévèrement sanctionnés (amendes selon les revenus, souvent plusieurs milliers d'euros) ; alcool au volant : suspension immédiate au-delà de 0,5 g/l. Feux de croisement de jour comme de nuit, pneus d'hiver obligatoires de décembre à février. La source ne précise pas la reconnaissance du permis français.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence unique",
+        "number": "112"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Accident avec un animal sur la route",
+        "detail": "À signaler au 112 (élans, rennes)."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

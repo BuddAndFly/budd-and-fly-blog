@@ -7,6 +7,8 @@ import MonthPicker from '@/components/MonthPicker.astro';
 import Sourced from '@/components/Sourced.astro';
 import Share from '@/components/Share.astro';
 import GuideCard from '@/components/GuideCard.astro';
+import { buildProgram, stepsLine } from '@/lib/program';
+import { MONTHS, RATING_LABEL } from '@/data/site';
 import { getArticles, getDestinations, isDraft, profileLabel, frDate, missingChecks, type Destination } from '@/lib/content';
 import { SITE } from '@/data/site';
 import { PROFILES } from '@/data/visa';
@@ -39,6 +41,17 @@ const alpha = sameContinent.filter((x) => !x.data.advisory || x.id === d.id).sor
 const at = alpha.findIndex((x) => x.id === d.id);
 const neighbours = alpha.length > 1 ? [1, 2, 3, 4].map((k) => alpha[(at + k) % alpha.length]!).filter((x, i, arr) => x.id !== d.id && arr.findIndex((y) => y.id === x.id) === i) : [];
 const continentIn = continentOf(g.continent)?.in ?? `en ${g.continent}`;
+// Planificateur « période + durée » : données des étapes, programme par défaut calculé au build (visible sans JS).
+const progData = {
+  cities: g.cities.map((c) => ({ name: c.name, nights: c.nights, for: c.for, see: c.see.map((x) => x.name), hidden: c.hidden.map((x) => x.name) })),
+  itineraries: g.itineraries.map((it) => ({ days: it.days, places: it.steps.map((st) => st.place) })),
+};
+const planMonth = (new Date().getMonth() + 1) % 12;
+const planDays = 10;
+const defaultProg = buildProgram(progData, planDays);
+const mustSee = g.cities.slice(0, 4).flatMap((c) => c.see.slice(0, 2).map((x) => ({ city: c.name, ...x })));
+const P = g.practical;
+const statusClass = (st: string) => ({ obligatoire: 'st-req', 'recommandé': 'st-rec', 'non exigé': 'st-no', 'selon les cas': 'st-case' })[st] ?? '';
 const related = (await getArticles()).filter((a) => a.data.destinations.includes(d.id)).slice(0, 4);
 
 const jsonLd = [
@@ -134,6 +147,34 @@ const essentials = [
         <MonthPicker months={g.months} name={g.name} prep={g.prep} />
       </section>
 
+      {defaultProg && (
+        <section id="planifier" class="block planner" data-planner>
+          <h2>Ton voyage sur mesure</h2>
+          <p class="muted">Choisis ton mois de départ et ta durée : on te dit si c'est la bonne saison, quoi ne pas manquer et on te propose un programme jour par jour.</p>
+          <form class="planner__form" data-planner-form>
+            <label class="field">Mois de départ
+              <select name="mois">{MONTHS.map((m, i) => <option value={i} selected={i === planMonth}>{m.name[0]!.toUpperCase() + m.name.slice(1)}</option>)}</select>
+            </label>
+            <label class="field">Durée
+              <select name="duree">{[5, 7, 10, 14, 21].map((n) => <option value={n} selected={n === planDays}>{n} jours</option>)}</select>
+            </label>
+          </form>
+          <div class="planner__season" data-season>
+            <span class={`rating r${g.months[planMonth]!.rating}`} data-season-label>{RATING_LABEL[g.months[planMonth]!.rating]}</span>
+            <p data-season-note>{g.months[planMonth]!.note}</p>
+          </div>
+          <h3 class="planner__h">Les incontournables</h3>
+          <ul class="planner__must">{mustSee.map((m) => <li><strong>{m.name}</strong> <span class="muted">({m.city})</span> : {m.note}</li>)}</ul>
+          <h3 class="planner__h" data-prog-title>Ton programme sur {defaultProg.days} jours</h3>
+          <p class="muted small" data-prog-steps>{stepsLine(defaultProg)}</p>
+          <div class="table-wrap">
+            <table class="progt"><tbody data-prog>{defaultProg.rows.map((r) => <tr><td class="pd">Jour {r.day}</td><td class="pp">{r.place}</td><td>{r.text}</td></tr>)}</tbody></table>
+          </div>
+          <a class="btn btn--accent" data-prog-pdf href={`/destinations/${d.id}/imprimer/?duree=${planDays}&mois=${planMonth}`}>Télécharger ce programme en PDF</a>
+          <script type="application/json" id="plan-data" set:html={JSON.stringify({ prog: progData, months: g.months.map((m) => ({ rating: m.rating, note: m.note })), labels: RATING_LABEL }).replace(/</g, '\\u003c')} />
+        </section>
+      )}
+
       {g.freeTip && (
         <aside class="freetip" id="bon-plan" aria-label="Le bon plan gratuit">
           <span class="freetip__kicker">Le bon plan gratuit</span>
@@ -143,7 +184,7 @@ const essentials = [
       )}
 
       <section id="villes" class="block">
-        <h2>Les villes à ne pas manquer</h2>
+        <h2>Les étapes à ne pas manquer</h2>
         <div class="cities">
           {g.cities.map((c) => (
             <a class="city" href={`/destinations/${d.id}/${c.slug}/`}>
@@ -192,6 +233,39 @@ const essentials = [
       <div class="block"><Sourced id="formalites" title="Entrée et formalités" block={g.entry} /></div>
       <div class="block"><Sourced id="sante" title="Santé" block={g.health} /></div>
       {g.safety && <div class="block"><Sourced id="securite" title="Sécurité" block={g.safety} /></div>}
+
+      {P && (
+        <section id="infos-pratiques" class="block practical">
+          <h2>Infos pratiques {g.prep}</h2>
+          {P.documents.length > 0 && (
+            <div class="pcard">
+              <h3>Papiers à prévoir</h3>
+              <div class="table-wrap"><table class="docs">
+                <tbody>{P.documents.map((x) => <tr><th scope="row">{x.item}</th><td><span class={`st ${statusClass(x.status)}`}>{x.status}</span></td><td>{x.note}</td></tr>)}</tbody>
+              </table></div>
+            </div>
+          )}
+          {P.money.length > 0 && <div class="pcard"><h3>Argent et paiement</h3><ul class="bullets">{P.money.map((x) => <li>{x}</li>)}</ul></div>}
+          {(P.customs.length > 0 || P.laws.length > 0) && (
+            <div class="pcard">
+              <h3>Savoir-vivre et lois locales</h3>
+              <ul class="bullets">{P.customs.map((x) => <li>{x}</li>)}</ul>
+              {P.laws.length > 0 && <p class="sublabel">Lois locales à connaître</p>}
+              {P.laws.length > 0 && <ul class="bullets laws">{P.laws.map((x) => <li>{x}</li>)}</ul>}
+            </div>
+          )}
+          {P.driving && <div class="pcard"><h3>Conduire sur place</h3><p>{P.driving}</p></div>}
+          {(P.emergency.length > 0 || P.contacts.length > 0 || g.essentials.emergency) && (
+            <div class="pcard">
+              <h3>Urgences et contacts utiles</h3>
+              {P.emergency.length === 0 && g.essentials.emergency && <p>Numéros d'urgence : {g.essentials.emergency}</p>}
+              {P.emergency.length > 0 && <dl class="ess">{P.emergency.map((e) => <div class="kv"><dt>{e.label}</dt><dd><a href={`tel:${e.number.replace(/[^0-9+]/g, '')}`}>{e.number}</a></dd></div>)}</dl>}
+              {P.contacts.length > 0 && <ul class="bullets">{P.contacts.map((c) => <li><strong>{c.label}</strong> : {c.detail}</li>)}</ul>}
+            </div>
+          )}
+          <p class="src">Source : <a href={P.source.url} rel="noopener">{P.source.label}</a>{P.updated && <>, mise à jour du {P.updated}</>}. Vérifie toujours la fiche officielle juste avant de partir.</p>
+        </section>
+      )}
 
       <section id="transports" class="block">
         <h2>Se déplacer</h2>
@@ -263,9 +337,9 @@ const essentials = [
 
       <nav class="toc" aria-label="Sommaire">
         <span class="kicker kicker--ink">Sommaire</span>
-        <a href="#essentiel">L'essentiel</a><a href="#quand-partir">Quand partir</a><a href="#villes">Les villes</a>
+        <a href="#essentiel">L'essentiel</a><a href="#quand-partir">Quand partir</a>{defaultProg && <a href="#planifier">Ton voyage sur mesure</a>}<a href="#villes">Les étapes</a>
         {g.itineraries.length > 0 && <a href="#itineraires">Itinéraires</a>}
-        {g.budget && <a href="#budget">Budget</a>}<a href="#formalites">Entrée et formalités</a><a href="#sante">Santé</a>{g.safety && <a href="#securite">Sécurité</a>}<a href="#transports">Se déplacer</a><a href="#faq">Questions fréquentes</a>
+        {g.budget && <a href="#budget">Budget</a>}<a href="#formalites">Entrée et formalités</a><a href="#sante">Santé</a>{g.safety && <a href="#securite">Sécurité</a>}{P && <a href="#infos-pratiques">Infos pratiques</a>}<a href="#transports">Se déplacer</a>{g.culture.length > 0 && <a href="#savoir-vivre">Savoir-vivre</a>}{g.phrases.length > 0 && <a href="#phrases">Mots utiles</a>}{g.checklist.length > 0 && <a href="#check-list">Check-list</a>}<a href="#faq">Questions fréquentes</a>
       </nav>
 
       <div class="app">
@@ -277,6 +351,55 @@ const essentials = [
     </aside>
   </div>
 </Base>
+
+<script>
+  // Planificateur : recalcule saison, programme et lien PDF selon le mois et la durée choisis.
+  import { buildProgram, stepsLine, type ProgData } from '@/lib/program';
+  const box = document.querySelector<HTMLElement>('[data-planner]');
+  const raw = document.getElementById('plan-data')?.textContent;
+  if (box && raw) {
+    const { prog, months, labels } = JSON.parse(raw) as { prog: ProgData; months: { rating: number; note: string }[]; labels: Record<string, string> };
+    const form = box.querySelector<HTMLFormElement>('[data-planner-form]')!;
+    const monthSel = form.elements.namedItem('mois') as HTMLSelectElement;
+    const daysSel = form.elements.namedItem('duree') as HTMLSelectElement;
+    // Par défaut : le mois prochain, au moment de la visite.
+    monthSel.value = String((new Date().getMonth() + 1) % 12);
+    const update = () => {
+      const m = Number(monthSel.value);
+      const n = Number(daysSel.value);
+      const info = months[m];
+      const label = box.querySelector<HTMLElement>('[data-season-label]')!;
+      if (info) {
+        label.textContent = labels[info.rating] ?? '';
+        label.className = `rating r${info.rating}`;
+        box.querySelector('[data-season-note]')!.textContent = info.note;
+      }
+      const p = buildProgram(prog, n);
+      if (!p) return;
+      box.querySelector('[data-prog-title]')!.textContent = `Ton programme sur ${p.days} jours`;
+      box.querySelector('[data-prog-steps]')!.textContent = stepsLine(p);
+      const body = box.querySelector('[data-prog]')!;
+      body.textContent = '';
+      for (const r of p.rows) {
+        const tr = document.createElement('tr');
+        for (const [cls, txt] of [['pd', `Jour ${r.day}`], ['pp', r.place], ['', r.text]]) {
+          const td = document.createElement('td');
+          if (cls) td.className = cls;
+          td.textContent = txt!;
+          tr.append(td);
+        }
+        body.append(tr);
+      }
+      const a = box.querySelector<HTMLAnchorElement>('[data-prog-pdf]')!;
+      const u = new URL(a.href, location.href);
+      u.searchParams.set('duree', String(n));
+      u.searchParams.set('mois', String(m));
+      a.href = u.pathname + u.search;
+    };
+    form.addEventListener('change', update);
+    update();
+  }
+</script>
 
 <style>
   .related { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
@@ -352,4 +475,32 @@ const essentials = [
   .app p:not(.app__title) { font-size: 15px; opacity: .9; }
   @media (max-width: 960px) { .side { position: static; } }
   @media (max-width: 560px) { .lead { font-size: 20px; } .city { flex-direction: column; align-items: stretch; } .city img { width: 100%; height: 190px; } .city__empty { display: none; } .itin li { grid-template-columns: 1fr; } .itin li span:last-child { grid-column: 1; } }
+
+  .planner__form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 12px 20px; margin: 14px 0; }
+  .planner__season { display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; background: var(--sand); margin: 6px 0 18px; }
+  .planner__season p { margin: 0; }
+  .rating { flex-shrink: 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: var(--line); color: var(--ink); }
+  .rating.r2 { background: var(--accent); color: var(--accent-ink); }
+  .rating.r0 { background: #e9e2d8; color: var(--muted); }
+  .planner__h { font-family: var(--sans); font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin: 20px 0 8px; }
+  .planner__must { padding-left: 1.1em; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+  .progt { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
+  .progt td { border-top: 1px solid var(--line); padding: 8px 10px 8px 0; vertical-align: top; }
+  .progt .pd { white-space: nowrap; font-weight: 700; color: var(--accent); }
+  .progt .pp { font-weight: 600; min-width: 110px; }
+  .small { font-size: 14px; }
+  .practical .pcard { border-top: 1px solid var(--line); padding: 14px 0 6px; }
+  .practical h3 { font-family: var(--sans); font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 10px; }
+  .docs { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .docs th, .docs td { text-align: left; vertical-align: top; padding: 8px 10px 8px 0; border-top: 1px solid var(--line); }
+  .docs tr:first-child th, .docs tr:first-child td { border-top: 0; }
+  .docs th { font-weight: 600; min-width: 120px; }
+  .st { display: inline-block; white-space: nowrap; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); }
+  .st-req { background: #f3d9cf; color: #7a2e12; }
+  .st-rec { background: #dcebdf; color: #1f5a35; }
+  .st-no { background: #ecebe7; color: var(--muted); }
+  .st-case { background: #f2ead2; color: #6a5212; }
+  .laws li { color: var(--ink-soft); }
+  .sublabel { font-weight: 700; margin: 14px 0 4px; }
+  @media (max-width: 600px) { .docs th { min-width: 0; } .progt .pp { min-width: 0; } }
 </style>

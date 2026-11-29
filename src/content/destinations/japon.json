@@ -571,5 +571,79 @@
       "q": "Peut-on payer par carte partout ?",
       "a": "Presque partout dans les villes. Garde des espèces pour les petits restaurants, les temples et la campagne. Les distributeurs des supérettes (konbini) acceptent les cartes étrangères."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "24 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/japon/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "En cours de validité et jamais déclaré perdu ou volé (même retrouvé) : sinon refus d'admission et renvoi par le premier vol."
+      },
+      {
+        "item": "Passeport individuel pour les enfants",
+        "status": "obligatoire",
+        "note": "Les mineurs doivent avoir leur propre passeport."
+      },
+      {
+        "item": "Carte nationale d'identité",
+        "status": "non exigé",
+        "note": "Refusée : l'entrée est refusée avec une CNI, un permis de conduire ou un livret de famille."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour un court séjour de 90 jours maximum ; au-delà, visa obligatoire."
+      },
+      {
+        "item": "Formulaire en ligne Visit Japan Web",
+        "status": "recommandé",
+        "note": "À remplir avant l'arrivée pour faciliter l'immigration et la douane."
+      },
+      {
+        "item": "Déclaration douanière (formulaire jaune)",
+        "status": "selon les cas",
+        "note": "Pour animaux, produits à base de viande et végétaux, après contrôle sanitaire en France ; charcuterie sans certificat sanitaire interdite."
+      }
+    ],
+    "money": [
+      "Monnaie : yen (JPY).",
+      "La carte de crédit est répandue, mais certains petits commerces, surtout hors des grandes villes, n'acceptent que les espèces.",
+      "Les distributeurs des commerces de type konbini permettent de retirer des espèces.",
+      "Opposition de carte : Visa +81 1 20 133 163 ; Mastercard +1-800-622-7747."
+    ],
+    "customs": [
+      "On se déchausse dans les temples, de nombreux lieux de visite, les restaurants traditionnels et chez l'habitant.",
+      "Garde en toutes circonstances un comportement réservé et respectueux dans les lieux publics.",
+      "Pas de pourboire : il peut même gêner.",
+      "Dans les transports, on parle bas et on ne téléphone pas.",
+      "Aux onsen, on se lave entièrement avant d'entrer dans l'eau, et on y entre nu.",
+      "Les poubelles publiques sont rares : garde tes déchets jusqu'à ton hôtel ou une supérette."
+    ],
+    "laws": [
+      "Couteaux : le port en public est interdit, canifs et couteaux suisses compris, même rangés dans un sac.",
+      "Drogues : tolérance très faible ; le cannabis en très petite quantité peut valoir plusieurs mois de détention.",
+      "Alcool et tabac interdits aux moins de 20 ans.",
+      "Fin de séjour dépassée, même de 24 h : risque d'arrestation.",
+      "Trouble à l'ordre public ou altercation : garde à vue possible jusqu'à 72 h, puis 10 jours renouvelables.",
+      "L'exploration urbaine (urbex) est strictement interdite."
+    ],
+    "driving": "Le permis international délivré en France n'est pas reconnu : il faut le permis français avec traduction japonaise de la JAF, valable 12 mois après l'entrée. On roule à gauche ; alcoolémie tolérée : 0 g/L.",
+    "emergency": [
+      {
+        "label": "Accident",
+        "number": "119"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

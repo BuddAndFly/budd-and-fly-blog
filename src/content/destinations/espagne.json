@@ -525,5 +525,73 @@
       "q": "Barcelone ou Madrid ?",
       "a": "Barcelone pour Gaudí, la mer et l'ambiance méditerranéenne ; Madrid pour les grands musées, les parcs et les excursions à Tolède et Ségovie. Les deux villes sont à 2 h 30 de train rapide l'une de l'autre."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "20 octobre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/espagne/"
+    },
+    "documents": [
+      {
+        "item": "Passeport ou carte nationale d'identité",
+        "status": "obligatoire",
+        "note": "Un document en cours de validité permet d'entrer librement ; des contrôles d'identité restent possibles."
+      },
+      {
+        "item": "Carte d'identité prolongée (2004-2013)",
+        "status": "selon les cas",
+        "note": "Valable 5 ans après la date inscrite au verso, mais un passeport valide est recommandé, ou à défaut la notice multilingue officielle."
+      },
+      {
+        "item": "Passeport pour le Maroc via Ceuta, Melilla ou Tanger",
+        "status": "obligatoire",
+        "note": "Sans passeport en cours de validité, tu es refoulé à la frontière ou rembarqué vers l'Espagne."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pays de l'Union européenne : les Français entrent librement."
+      },
+      {
+        "item": "Laissez-passer consulaire",
+        "status": "selon les cas",
+        "note": "En cas de perte ou de vol des papiers, certaines compagnies (dont Ryanair) refusent la déclaration de la police espagnole et peuvent exiger un laissez-passer consulaire de 50 €."
+      },
+      {
+        "item": "Assurance santé / assistance",
+        "status": "recommandé",
+        "note": "La source juge impératif un contrat d'assistance couvrant frais médicaux, hospitalisation et rapatriement sanitaire."
+      }
+    ],
+    "money": [
+      "La monnaie est l'euro.",
+      "La carte bancaire et Apple Pay sont d'usage généralisé ; une carte bancaire internationale est recommandée.",
+      "Les chèques français en euros ne sont jamais acceptés."
+    ],
+    "customs": [
+      "Les repas sont décalés : déjeuner vers 14 h, dîner vers 21 h 30.",
+      "Les tapas se partagent ; à Grenade et dans une partie de l'Andalousie, une tapa est souvent offerte avec la boisson.",
+      "Le pourboire n'est pas obligatoire : on laisse quelques pièces si le service a été bon.",
+      "En Catalogne, on parle catalan : quelques mots font toujours plaisir."
+    ],
+    "laws": [
+      "Drogues : possession et consommation passibles de trois à neuf ans de prison ; cannabis non légal, amende administrative jusqu'à 600 euros dans un lieu public.",
+      "Hôtels et locations touristiques doivent enregistrer les données d'identité des voyageurs, faute de quoi l'accès au logement peut être refusé.",
+      "Les infractions routières se règlent immédiatement en espèces pour les non-résidents, et l'enlèvement des véhicules mal garés est systématique."
+    ],
+    "driving": "Gilet fluorescent dans l'habitacle et deux triangles obligatoires (amende de 90 €). Alcool au volant : 0,5 g/l maximum ; vitesse maximale de 120 km/h sur autoroute, 100 sur route nationale, 50 en ville.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence unique",
+        "number": "112"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

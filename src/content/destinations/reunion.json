@@ -328,5 +328,41 @@
       "q": "Y a-t-il du paludisme à La Réunion ?",
       "a": "Non, l'île est certifiée exempte de paludisme depuis 1979. Il faut toutefois se protéger des moustiques."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "26 août 2025",
+    "source": {
+      "label": "Service-public.gouv.fr, Avec quels documents un Français peut-il se rendre dans les Drom ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F398"
+    },
+    "documents": [
+      {
+        "item": "Carte nationale d'identité ou passeport",
+        "status": "obligatoire",
+        "note": "Pour un majeur, l'un des deux en cours de validité suffit ; un mineur doit aussi avoir l'un des deux."
+      },
+      {
+        "item": "Passeport",
+        "status": "selon les cas",
+        "note": "Nécessaire en cas de transit par un pays hors Union européenne ou hors Schengen, même sans sortir de la zone internationale ; certaines compagnies peuvent l'exiger."
+      },
+      {
+        "item": "Autorisation de sortie du territoire pour mineurs",
+        "status": "selon les cas",
+        "note": "Nécessaire seulement en cas d'escale à l'étranger."
+      }
+    ],
+    "money": [
+      "Monnaie : l'euro."
+    ],
+    "customs": [
+      "Une île métissée : cultures créole, tamoule, chinoise, comorienne et européenne se côtoient.",
+      "Le maloya, musique classée à l'Unesco, résonne dans les kabars.",
+      "Respecte les temples et les fêtes religieuses."
+    ],
+    "laws": [],
+    "driving": null,
+    "emergency": [],
+    "contacts": []
+  }
 }

@@ -307,5 +307,41 @@
       "q": "Quelle est la meilleure plage de Martinique ?",
       "a": "Les Salines au sud, et les Anses-d'Arlet pour nager avec les tortues."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "26 août 2025",
+    "source": {
+      "label": "Service-public.gouv.fr, Avec quels documents un Français peut-il se rendre dans les Drom ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F398"
+    },
+    "documents": [
+      {
+        "item": "Carte nationale d'identité ou passeport",
+        "status": "obligatoire",
+        "note": "Pour un majeur, l'un des deux en cours de validité suffit."
+      },
+      {
+        "item": "Passeport",
+        "status": "selon les cas",
+        "note": "Nécessaire en cas de transit par un pays hors Union européenne ou hors Schengen ; certaines compagnies peuvent aussi l'exiger, renseigne-toi auprès du transporteur."
+      },
+      {
+        "item": "Autorisation de sortie du territoire pour mineurs",
+        "status": "selon les cas",
+        "note": "Requise seulement en cas d'escale à l'étranger."
+      }
+    ],
+    "money": [
+      "Monnaie : l'euro."
+    ],
+    "customs": [
+      "L'île d'Aimé Césaire, berceau de la négritude.",
+      "Le carnaval culmine avec le Mardi gras et le Mercredi des Cendres.",
+      "Les yoles rondes, voiliers traditionnels, sont classées à l'Unesco."
+    ],
+    "laws": [],
+    "driving": null,
+    "emergency": [],
+    "contacts": []
+  }
 }

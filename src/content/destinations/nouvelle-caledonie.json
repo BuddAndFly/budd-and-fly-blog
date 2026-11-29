@@ -319,5 +319,36 @@
       "q": "Peut-on visiter les tribus ?",
       "a": "Oui, en accueil en tribu, en respectant la coutume : on se présente par l'intermédiaire de l'hébergeur."
     }
-  ]
+  ],
+  "practical": {
+    "updated": null,
+    "source": {
+      "label": "Service-public.gouv.fr, Documents d'identité nécessaires pour voyager en avion",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F591"
+    },
+    "documents": [
+      {
+        "item": "Document d'identité en cours de validité",
+        "status": "obligatoire",
+        "note": "Une carte d'identité suffit pour voyager en outre-mer."
+      },
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Le vol depuis la métropole fait escale dans un pays étranger : un passeport en cours de validité est alors obligatoire, avec les formalités du pays de transit. Vérifie l'itinéraire de ton vol."
+      }
+    ],
+    "money": [
+      "Monnaie : le franc Pacifique (XPF)."
+    ],
+    "customs": [
+      "La coutume kanak organise la vie des tribus : on présente un geste coutumier en arrivant.",
+      "Demande toujours avant de photographier une personne ou un lieu.",
+      "La Nouvelle-Calédonie a un statut particulier au sein de la République."
+    ],
+    "laws": [],
+    "driving": null,
+    "emergency": [],
+    "contacts": []
+  }
 }

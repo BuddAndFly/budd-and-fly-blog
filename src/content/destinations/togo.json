@@ -323,5 +323,63 @@
       "q": "Quand partir au Togo ?",
       "a": "La meilleure période : novembre à février. Le détail mois par mois est dans la rubrique « Quand partir »."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/togo/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Valable au moins six mois après la date de retour prévue."
+      },
+      {
+        "item": "Visa électronique",
+        "status": "obligatoire",
+        "note": "Inscription et demande sur voyage.gouv.tg au moins 5 jours avant le départ, avec code de confirmation obtenu avant de partir. Le mode express est suspendu depuis le 12 avril 2024 : pas de visa de dernière minute ni à l'arrivée."
+      },
+      {
+        "item": "Carnet de vaccination fièvre jaune",
+        "status": "obligatoire",
+        "note": "Vaccination obligatoire pour entrer au Togo, à faire avant le départ dans un centre agréé."
+      },
+      {
+        "item": "Prolongation de visa",
+        "status": "selon les cas",
+        "note": "Les visas de 48 heures ou 7 jours se prolongent jusqu'à un mois à Lomé ; au-delà de 90 jours, visa de long séjour."
+      }
+    ],
+    "money": [
+      "Monnaie : franc CFA (XOF), à parité fixe avec l'euro.",
+      "Seules les cartes bancaires du réseau Visa sont utilisables pour les retraits ou les paiements.",
+      "Ne verse jamais d'argent à un inconnu rencontré sur Internet ou à une prétendue administration ; signale-le à l'ambassade de France."
+    ],
+    "customs": [
+      "Porte des vêtements couvrants et respecte les coutumes locales.",
+      "Le vaudou est très présent dans le sud : respect et discrétion lors des cérémonies.",
+      "Les salutations sont importantes avant toute demande.",
+      "Demande l'accord des personnes avant de les photographier."
+    ],
+    "laws": [
+      "Stupéfiants (cannabis compris) : usage, détention, transport et trafic réprimés, jusqu'à 20 ans de prison.",
+      "Photographier les établissements publics et militaires ou le personnel militaire et policier est interdit.",
+      "Drone : autorisation requise pour les prises de vue.",
+      "Alcool : pas de législation particulière, mais méfie-toi des produits frelatés."
+    ],
+    "driving": "Le permis français ou international est accepté pour un séjour de 3 mois maximum. En cas d'accident avec attroupement, rejoins le poste de police ou de gendarmerie le plus proche.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Ambassade de France à Lomé",
+        "detail": "contact.lome-amba@diplomatie.gouv.fr ; informer l'ambassade des difficultés rencontrées."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

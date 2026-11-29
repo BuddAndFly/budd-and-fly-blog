@@ -321,5 +321,73 @@
       "q": "L'île Maurice est-elle sûre ?",
       "a": "Oui, tout le pays est en vigilance normale. Le principal risque est cyclonique."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/maurice/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Valide pour toute la durée du séjour ; un passeport périmé, perdu ou déclaré volé entraîne un refus d'entrée."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour moins de 3 mois ; le tampon d'entrée fixe la durée (3 mois maximum, à la discrétion de l'immigration, parfois réduite pour un séjour chez l'habitant)."
+      },
+      {
+        "item": "Formulaire « Mauritius All in One Travel Form »",
+        "status": "recommandé",
+        "note": "Formulaire numérique à remplir avant le départ."
+      },
+      {
+        "item": "Visa pour stage ou formation",
+        "status": "obligatoire",
+        "note": "À obtenir avant l'arrivée auprès des autorités consulaires mauriciennes, même pour moins de 3 mois."
+      },
+      {
+        "item": "Carte d'identité (résidents de La Réunion)",
+        "status": "selon les cas",
+        "note": "Les Français résidant à La Réunion peuvent entrer avec leur seule CNI pour un séjour touristique de plus de 2 nuits, avec billet aller-retour, assurance voyage, ressources suffisantes et réservation d'hébergement."
+      },
+      {
+        "item": "Vaccin fièvre jaune",
+        "status": "selon les cas",
+        "note": "Peut être exigé pour les voyageurs en provenance de pays où elle est endémique."
+      }
+    ],
+    "money": [
+      "Monnaie : roupie mauricienne (MUR)."
+    ],
+    "customs": [
+      "Île multiculturelle : hindous, musulmans, chrétiens et bouddhistes se côtoient.",
+      "Le français est compris partout, le créole est la langue du quotidien.",
+      "Tenue couvrante dans les temples.",
+      "Par courtoisie, demande l'accord des personnes avant de les photographier."
+    ],
+    "laws": [
+      "Papier à rouler, cigarettes électroniques (liquide ou appareil) et CBD sont interdits, y compris à l'importation pour usage personnel (amende de 5 000 à 10 000 roupies et prison possible).",
+      "Drogues : tolérance zéro, prison ferme sans remise de peine ; importation de très petites quantités lourdement punie.",
+      "Opiacés à usage thérapeutique : ordonnance obligatoire et déclaration à la douane dès l'arrivée.",
+      "Importation d'armes interdite, même jouets ou tir sportif ; certaines plantes exigent un permis d'importation.",
+      "Les relations homosexuelles sont dépénalisées depuis octobre 2023, mais la société reste relativement conservatrice."
+    ],
+    "driving": "Le permis français est accepté pour un séjour touristique ; un permis international (ANTS) est recommandé par précaution. Conduite à gauche, tolérance zéro pour l'alcool au volant.",
+    "emergency": [
+      {
+        "label": "Police",
+        "number": "999"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

@@ -402,5 +402,72 @@
       "q": "Quand partir en Autriche ?",
       "a": "De juin à septembre pour les lacs et la montagne ; de décembre à mars pour le ski et les marchés de Noël."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/autriche/"
+    },
+    "documents": [
+      {
+        "item": "Passeport ou carte nationale d'identité",
+        "status": "obligatoire",
+        "note": "Un des deux, en cours de validité, suffit pour entrer librement."
+      },
+      {
+        "item": "Carte d'identité délivrée à un majeur entre 2004 et 2013",
+        "status": "selon les cas",
+        "note": "Elle reste valable 15 ans même si la date imprimée est dépassée ; un passeport valide reste recommandé pour éviter tout désagrément."
+      },
+      {
+        "item": "Enregistrement auprès de la commune (Meldezettel)",
+        "status": "obligatoire",
+        "note": "Au-delà de trois jours au même endroit ; pour les touristes, l'hôtel ou la pension s'en charge."
+      },
+      {
+        "item": "Attestation d'enregistrement (Anmeldebescheinigung)",
+        "status": "selon les cas",
+        "note": "Pour un séjour de plus de trois mois, à demander dans les quatre mois suivant le Meldezettel."
+      }
+    ],
+    "money": [
+      "Monnaie : euro (€)."
+    ],
+    "customs": [
+      "On salue avec « Grüß Gott » plutôt que « Guten Tag », surtout à l'ouest.",
+      "Les cafés viennois sont une institution : on peut y rester des heures avec un seul café.",
+      "Le dimanche, presque tous les magasins sont fermés.",
+      "Depuis l'Union européenne, tu peux importer notamment 800 cigarettes, 10 litres de spiritueux, 90 litres de vin et 110 litres de bière."
+    ],
+    "laws": [
+      "Ne pas s'enregistrer au-delà de trois jours expose à une amende pouvant aller jusqu'à 250 €.",
+      "Dans l'espace public, les chiens sont soumis à une réglementation qui varie selon les communes ; à Vienne, ils sont tenus en laisse et/ou muselés, y compris dans les transports."
+    ],
+    "driving": "Le permis français en cours de validité (rose ou carte) est accepté, mais pas sa seule version dématérialisée ; carte verte, assurance au tiers et vignette d'autoroute sont obligatoires. La législation sur l'alcool et les stupéfiants au volant est comparable à la française.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence européen",
+        "number": "112"
+      },
+      {
+        "label": "Samu",
+        "number": "144"
+      },
+      {
+        "label": "Police",
+        "number": "133"
+      },
+      {
+        "label": "Médecin de garde",
+        "number": "141"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

@@ -498,5 +498,78 @@
       "q": "La Turquie est-elle sûre ?",
       "a": "Les régions touristiques sont en vigilance renforcée, comme la majeure partie du pays. Le sud-est, près des frontières syrienne et irakienne, est déconseillé. Évite les rassemblements et inscris-toi sur Ariane."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/turquie/"
+    },
+    "documents": [
+      {
+        "item": "Carte nationale d'identité ou passeport",
+        "status": "obligatoire",
+        "note": "Dispense de visa pour 90 jours sur 180 ; le document doit être en bon état et valable au moins 150 jours après la date d'entrée. Un passeport périmé n'est pas admis."
+      },
+      {
+        "item": "CNI prolongée (délivrée aux majeurs entre 2004 et 2013)",
+        "status": "selon les cas",
+        "note": "Officiellement acceptée par la Turquie, mais un passeport valide est fortement recommandé ; la validité (prolongation comprise) doit dépasser de 150 jours la date d'entrée."
+      },
+      {
+        "item": "Autorisation de voyage pour mineurs",
+        "status": "selon les cas",
+        "note": "Pour un mineur voyageant sans l'un de ses parents : pièce d'identité valable 150 jours après l'entrée et autorisation (aller et retour) signée par le ou les parents ; attestation du chef d'établissement en voyage scolaire."
+      },
+      {
+        "item": "Document de voyage français pour les binationaux franco-turcs",
+        "status": "selon les cas",
+        "note": "À avoir en cours de validité pour le retour en France, sinon il faut attendre un nouveau document du consulat."
+      },
+      {
+        "item": "Ordonnance et certificat médical",
+        "status": "selon les cas",
+        "note": "Prends l'ordonnance pour tes médicaments (quantité correspondant à la durée du traitement ou à trois mois) ; un certificat médical, si possible en anglais, pour aiguilles, seringues ou stylos injecteurs."
+      }
+    ],
+    "money": [
+      "Monnaie : la livre turque (TRY).",
+      "Taxis : vérifie le compteur visible et le montant prélevé en cas de paiement par carte, les arnaques étant en hausse.",
+      "Contrefaçons : illégales en Turquie et saisies au retour en France, avec amende d'une à deux fois la valeur authentique."
+    ],
+    "customs": [
+      "Dans les mosquées : chaussures retirées, épaules et genoux couverts, foulard pour les femmes ; évite les heures de prière.",
+      "Le thé (çay) est servi partout et souvent offert : l'accepter est un signe de politesse.",
+      "Le marchandage est normal dans les bazars, pas dans les magasins à prix affichés.",
+      "Pendant le ramadan, évite de manger ou de boire ostensiblement en public dans les quartiers conservateurs."
+    ],
+    "laws": [
+      "Il est interdit de photographier tout bâtiment officiel ou militaire.",
+      "Cigarette électronique et produits de vapotage : interdits à l'importation et à la détention, avec saisie et amende.",
+      "Exporter des antiquités (de plus de cent ans environ), pièces anciennes ou fossiles est sévèrement puni : 5 à 10 ans de prison et cautions jusqu'à 9 000 €.",
+      "Drones de 500 g ou plus : enregistrement et approbation de l'aviation civile ; les douanes peuvent les saisir.",
+      "Alcool et tabac importés limités : 200 cigarettes (ou 200 g de tabac, ou 50 cigares), 1 litre d'alcool ou 2 x 0,70 l."
+    ],
+    "driving": "Le code de la route est analogue à celui des pays européens. En état d'ébriété, le permis est immédiatement retiré ; après un accident mortel, les conducteurs sont incarcérés jusqu'au jugement. En cas d'accident, ne déplace pas le véhicule avant le constat de la police. Pour le permis, la source renvoie au site de l'ambassade de France en Turquie.",
+    "emergency": [
+      {
+        "label": "Police",
+        "number": "155"
+      },
+      {
+        "label": "Jandarma",
+        "number": "156"
+      },
+      {
+        "label": "Postes de secours routiers",
+        "number": "159"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

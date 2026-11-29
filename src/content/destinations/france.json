@@ -387,5 +387,63 @@
       "q": "Où partir en France pour une semaine ?",
       "a": "Paris et la Provence, la Bretagne, les Alpes ou le Pays basque : chaque région tient en une semaine."
     }
-  ]
+  ],
+  "practical": {
+    "updated": null,
+    "source": {
+      "label": "Service-public.gouv.fr, documents d'identité nécessaires pour voyager en avion",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F591"
+    },
+    "documents": [
+      {
+        "item": "Document d'identité avec photo (vol en France)",
+        "status": "obligatoire",
+        "note": "Carte d'identité, passeport, titre de séjour ou permis de conduire (si tu es reconnaissable sur la photo)."
+      },
+      {
+        "item": "Livret de famille ou justificatif de demande de papiers sans photo",
+        "status": "non exigé",
+        "note": "Ces documents sans photo sont refusés."
+      },
+      {
+        "item": "Carte d'identité numérique (application France Identité)",
+        "status": "selon les cas",
+        "note": "Acceptée au dépôt des bagages et à l'embarquement dans les aéroports français depuis le 24 juin 2026."
+      },
+      {
+        "item": "Carte d'identité délivrée à un majeur entre 2004 et 2013",
+        "status": "selon les cas",
+        "note": "Prolongée de 5 ans sous conditions."
+      }
+    ],
+    "money": [
+      "La monnaie est l'euro (€)."
+    ],
+    "customs": [
+      "On dit « bonjour » en entrant dans un commerce.",
+      "Le service est compris au restaurant ; un pourboire reste apprécié.",
+      "Le déjeuner se prend souvent entre 12 h et 14 h ; beaucoup de cuisines ferment ensuite."
+    ],
+    "laws": [],
+    "driving": null,
+    "emergency": [
+      {
+        "label": "Numéro d'urgence unique",
+        "number": "112"
+      },
+      {
+        "label": "SAMU",
+        "number": "15"
+      },
+      {
+        "label": "Police",
+        "number": "17"
+      },
+      {
+        "label": "Pompiers",
+        "number": "18"
+      }
+    ],
+    "contacts": []
+  }
 }

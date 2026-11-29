@@ -264,5 +264,85 @@
   "advisory": {
     "level": "formellement-deconseille",
     "text": "France Diplomatie déconseille actuellement de se rendre en Russie."
+  },
+  "practical": {
+    "updated": "16 octobre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/russie/"
+    },
+    "documents": [
+      {
+        "item": "Visa",
+        "status": "obligatoire",
+        "note": "Obligatoire pour séjourner ou transiter, à demander aux autorités consulaires russes du pays de résidence. Pour transiter vers le Caucase ou l'Asie centrale, un visa de transit russe est nécessaire ; en cas de retour via la Russie, un visa deux entrées ou multiples."
+      },
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "En cours de validité, avec au moins deux pages vierges accolées, et expirant au moins 6 mois après la date de validité du visa demandé."
+      },
+      {
+        "item": "Carte de migration",
+        "status": "obligatoire",
+        "note": "À remplir à l'arrivée et visée par les gardes-frontières ; elle est rendue à la sortie. Sans elle, l'accès aux hôtels peut être refusé, avec risque d'amende et d'interdiction de territoire. En cas de perte, déclare-le sous trois jours au MVD pour un duplicata gratuit."
+      },
+      {
+        "item": "Enregistrement du séjour",
+        "status": "obligatoire",
+        "note": "Présente ton passeport et ta carte de migration à l'hébergeur ; en hôtel, c'est l'hôtel qui notifie ton arrivée. Garde la partie détachable de la notification. Sans enregistrement, la sortie peut être bloquée."
+      },
+      {
+        "item": "Copie du passeport et du visa",
+        "status": "obligatoire",
+        "note": "À avoir toujours sur toi : sans elle, la police peut te placer en garde à vue jusqu'à 3 heures pour établir ton identité."
+      },
+      {
+        "item": "Données biométriques",
+        "status": "selon les cas",
+        "note": "À titre expérimental du 1er décembre 2024 au 30 juin 2026, photo et empreintes étaient relevées dans les aéroports de Moscou et au poste de Machtakovo ; vérifie la situation actuelle."
+      },
+      {
+        "item": "Ordonnance ou attestation notariée (médicaments)",
+        "status": "selon les cas",
+        "note": "Pour les médicaments à base d'opiacés comme la codéine ou les anxiolytiques : ordonnance ou attestation certifiée par un notaire, traduction russe certifiée, et déclaration en douane."
+      },
+      {
+        "item": "Assurance santé / assistance",
+        "status": "recommandé",
+        "note": "La source juge impératif un contrat d'assistance couvrant frais médicaux, hospitalisation et rapatriement sanitaire."
+      }
+    ],
+    "money": [
+      "La monnaie est le rouble (RUB).",
+      "Les cartes de crédit émises en Europe ne sont plus acceptées ; les chèques de voyage ne sont pas reconnus et les chèques bancaires ne sont pas utilisés.",
+      "Les euros et dollars se changent dans les nombreux bureaux de change ; la source préfère de petites coupures neuves.",
+      "Les devises de moins de 10 000 USD ne sont pas à déclarer ; l'exportation de plus de 10 000 USD est temporairement interdite depuis le 22 mars 2022."
+    ],
+    "customs": [
+      "Évite les sujets politiques en public.",
+      "Retire tes chaussures en entrant chez quelqu'un.",
+      "Les personnes identifiées comme non européennes peuvent subir des comportements racistes ou xénophobes.",
+      "La Russie est majoritairement orthodoxe (61 %) et musulmane (12 %) ; l'État est non confessionnel."
+    ],
+    "laws": [
+      "Tolérance zéro pour les stupéfiants, y compris pour les consommateurs : pas de drogue douce, détention jusqu'à 3 ans de prison.",
+      "Alcool au volant : taux zéro. La consommation d'alcool dans la rue est interdite et la vente est généralement interdite de 23 h à 8 h (horaires différents à Moscou et Saint-Pétersbourg).",
+      "L'homosexualité n'est pas illégale, mais la loi sur la « promotion des relations sexuelles non traditionnelles auprès des mineurs » prévoit amende et 15 jours de détention avant expulsion pour un étranger.",
+      "Il est interdit de fumer dans aéroports, gares, métro, écoles, hôpitaux et centres culturels ou sportifs.",
+      "Le caviar russe ne peut pas être rapporté dans l'UE, et l'exportation d'objets antérieurs à 1945 est illégale."
+    ],
+    "driving": "Le permis français est reconnu pour un court séjour, mais un permis international est vivement recommandé. Taux d'alcoolémie à zéro ; ne déplace pas ton véhicule après un accrochage, même mineur, sous peine d'amende.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Ambassade de France en Russie",
+        "detail": "Dispose d'un médecin conseil joignable via le service consulaire ; les autorités consulaires délivrent un laissez-passer (environ 55 euros en roubles) après déclaration de perte ou de vol du passeport. Numéros non donnés dans les sections consultées."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
   }
 }

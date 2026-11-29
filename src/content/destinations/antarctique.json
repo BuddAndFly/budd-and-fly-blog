@@ -327,5 +327,57 @@
       "q": "Quand partir en Antarctique ?",
       "a": "De novembre à mars, pendant l'été austral."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/antarctique/"
+    },
+    "documents": [
+      {
+        "item": "Passeport / visa",
+        "status": "non exigé",
+        "note": "Aucune formalité pour l'Antarctique, mais elles peuvent être nécessaires dans les pays d'escale ou de transit : renseigne-toi auprès de leurs représentations diplomatiques."
+      },
+      {
+        "item": "Opérateur titulaire d'un permis d'activité",
+        "status": "recommandé",
+        "note": "Choisis un tour-opérateur muni d'un permis délivré par une partie consultative du Traité sur l'Antarctique ; les membres de l'IAATO respectent en principe ces règles."
+      },
+      {
+        "item": "Autorisation d'activité (voyageur indépendant)",
+        "status": "selon les cas",
+        "note": "À obtenir avant le départ ; pour la France, auprès de l'administration des Terres australes et antarctiques françaises (TAAF)."
+      },
+      {
+        "item": "Assurance assistance et rapatriement",
+        "status": "recommandé",
+        "note": "Indispensable pour couvrir frais médicaux et rapatriement sanitaire ; renseigne-toi sur les conditions de rapatriement dans la zone du Traité."
+      }
+    ],
+    "money": [],
+    "customs": [
+      "Le Traité sur l'Antarctique consacre le continent à la paix et à la science.",
+      "On ne laisse rien et on ne prélève rien : ni pierre, ni plume.",
+      "Les bottes et vêtements sont désinfectés avant chaque débarquement.",
+      "Respecte les « Directives pour les visiteurs de l'Antarctique » et les règles propres à chaque zone visitée."
+    ],
+    "laws": [
+      "L'accès aux zones spécialement protégées est interdit sans permis d'une autorité nationale compétente.",
+      "Les ressortissants français doivent aussi respecter les règles nationales (Code de l'environnement)."
+    ],
+    "driving": null,
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Service d'urgence",
+        "detail": "Il n'en existe aucun en Antarctique : tu ne peux compter que sur ton groupe ou ton opérateur, parfois plusieurs jours avant l'arrivée des secours."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

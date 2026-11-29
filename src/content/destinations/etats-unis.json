@@ -502,5 +502,71 @@
       "q": "Quelle assurance pour les États-Unis ?",
       "a": "Une assurance avec des plafonds de frais médicaux très élevés et le rapatriement : une hospitalisation peut coûter des dizaines de milliers de dollars. Vérifie les plafonds de ta carte bancaire, souvent insuffisants pour ce pays."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "18 novembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/etats-unis/"
+    },
+    "documents": [
+      {
+        "item": "Passeport électronique ou biométrique",
+        "status": "obligatoire",
+        "note": "Seul ce type de passeport permet l'entrée sans visa ; le passeport d'urgence ne le permet pas. Il doit couvrir la durée du séjour (6 mois de validité au-delà du départ conseillés par précaution)."
+      },
+      {
+        "item": "ESTA (autorisation électronique de voyage)",
+        "status": "obligatoire",
+        "note": "À demander en ligne avant le départ, au moins 72 h conseillées, sur le seul site officiel ; valable 2 ans, à refaire si le nom, le passeport ou tes réponses changent. Elle ne garantit pas l'entrée."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour 90 jours maximum en tourisme ou affaires avec l'ESTA ; il en faut un si tu es allé à Cuba depuis le 12 janvier 2021, ou en Iran, Irak, Syrie, Libye, Somalie, Yémen ou Soudan depuis le 1er mars 2011, ou si tu arrives par avion ou bateau privé."
+      },
+      {
+        "item": "Déclaration de sommes d'argent",
+        "status": "selon les cas",
+        "note": "Les sommes supérieures à 10 000 USD doivent être déclarées à la douane."
+      }
+    ],
+    "money": [
+      "Monnaie : le dollar américain (USD).",
+      "Les sommes supérieures à 10 000 USD doivent être déclarées à la douane.",
+      "Le pourboire est obligatoire de fait : 18 à 20 % au restaurant, 1 à 2 $ par boisson au bar, aussi pour les taxis et les femmes de chambre.",
+      "Les prix affichés n'incluent pas les taxes, ajoutées au moment de payer."
+    ],
+    "customs": [
+      "Avec la police, ne fais pas de fausses déclarations, ne hausse pas la voix et évite les gestes brusques.",
+      "Ne plaisante pas avec les agents des douanes (CBP), de la police ou de la sécurité aéroportuaire.",
+      "Les Américains sont très tolérants sur la tenue, mais les enfants, bébés compris, doivent porter un maillot.",
+      "Le « small talk » (bavardage poli) est une norme : on te demandera souvent comment tu vas.",
+      "Dans de nombreux États, les armes à feu sont autorisées : garde ton calme en toutes circonstances."
+    ],
+    "laws": [
+      "Alcool interdit avant 21 ans, souvent aussi en public (rue, véhicule, terrasses) ; transporte les bouteilles dans un sac opaque.",
+      "Vente de tabac interdite aux moins de 21 ans ; il est interdit de fumer dans de nombreux lieux publics.",
+      "Les stupéfiants, même en très petite quantité, exposent à l'arrestation, l'expulsion et une interdiction d'entrée pendant des années.",
+      "Les produits alimentaires non stérilisés (fromages, charcuterie), fruits et plantes vertes sont interdits à l'entrée.",
+      "Travailler, même sans rémunération (wwoofing, au pair), est interdit avec l'ESTA ou un visa touristique ; tout dépassement de séjour entraîne le refoulement."
+    ],
+    "driving": "Sur l'autoroute, on peut doubler indistinctement à gauche ou à droite ; la priorité à droite n'existe pas en ville. Si la police te suit gyrophare allumé, range-toi et reste dans la voiture, mains sur le volant. La conduite en état d'ivresse est sévèrement punie ; le taux autorisé varie selon les États.",
+    "emergency": [
+      {
+        "label": "Urgences (police, secours)",
+        "number": "911"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Consulats généraux de France",
+        "detail": "Miami, Atlanta, La Nouvelle-Orléans, Houston et Chicago ; en cas de litige avec la police, alerte le consulat compétent."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

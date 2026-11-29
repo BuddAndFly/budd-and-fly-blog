@@ -239,5 +239,64 @@
       "q": "Quand partir à la Grenade ?",
       "a": "De décembre à avril, hors saison des ouragans."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/grenade/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Il doit être valable au moins 6 mois après la date de sortie de Grenade."
+      },
+      {
+        "item": "Carte nationale d'identité",
+        "status": "non exigé",
+        "note": "Elle ne suffit pas pour entrer."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Aucun visa pour un séjour de moins de 90 jours ; au-delà, contacte l'Immigration Office (immigrationgnd@spiceisle.com, +1 473 440 2456 ou +1 473 440 4765)."
+      },
+      {
+        "item": "Fièvre jaune (vaccin)",
+        "status": "selon les cas",
+        "note": "Obligatoire pour les voyageurs en provenance de zones d'endémie."
+      },
+      {
+        "item": "Assurance santé / assistance",
+        "status": "recommandé",
+        "note": "La source juge impératif un contrat d'assistance couvrant frais médicaux, hospitalisation et rapatriement sanitaire."
+      }
+    ],
+    "money": [
+      "La monnaie est le dollar des Caraïbes orientales (XCD).",
+      "Sois vigilant lors des retraits aux distributeurs."
+    ],
+    "customs": [
+      "On roule à gauche.",
+      "Tout comportement irrespectueux ou désinvolte envers l'autorité ou ses représentants peut être sévèrement sanctionné.",
+      "L'importation de produits alimentaires périssables est interdite."
+    ],
+    "laws": [
+      "La possession et le trafic de stupéfiants sont passibles de lourdes peines de prison.",
+      "L'homosexualité peut être considérée comme un délit."
+    ],
+    "driving": "Un permis de conduire local est nécessaire, à obtenir auprès des loueurs ou du commissariat. On conduit à gauche, sur des routes étroites et sinueuses.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Ambassade de France à Sainte-Lucie (compétente pour Grenade)",
+        "detail": "+1 758 455 60 60 aux heures ouvrables ; urgence avérée : +1 758 484 31 67."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

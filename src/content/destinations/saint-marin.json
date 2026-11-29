@@ -246,5 +246,62 @@
       "q": "Combien de temps rester à Saint-Marin ?",
       "a": "Une journée suffit pour l'essentiel ; une nuit permet de profiter des remparts au calme."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/saint-marin/"
+    },
+    "documents": [
+      {
+        "item": "Passeport ou carte d'identité",
+        "status": "obligatoire",
+        "note": "Un document valide ; Saint-Marin n'est pas dans l'espace Schengen mais les frontières avec l'Italie sont ouvertes."
+      },
+      {
+        "item": "Carte d'identité prolongée de 5 ans",
+        "status": "selon les cas",
+        "note": "Passeport valide fortement recommandé pour les CNI de majeurs délivrées entre 2004 et 2013 et prolongées ; notice multilingue à imprimer."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Séjour jusqu'à 30 jours sur une période de six mois ; au-delà, permis de séjour touristique de trois mois maximum à demander à la Gendarmerie."
+      },
+      {
+        "item": "Autorisation de sortie du territoire (mineurs résidant en France)",
+        "status": "selon les cas",
+        "note": "Exigée par la France pour un mineur vivant en France qui voyage sans l'un de ses parents."
+      }
+    ],
+    "money": [
+      "Monnaie : euro.",
+      "Saint-Marin n'étant pas dans l'UE, les frais de roaming peuvent être considérables : vérifie ton abonnement avant le voyage."
+    ],
+    "customs": [
+      "Saint-Marin se présente comme l'une des plus anciennes républiques du monde.",
+      "La protection contre la discrimination fondée sur l'orientation sexuelle a un statut constitutionnel."
+    ],
+    "laws": [
+      "Le centre historique est une zone à trafic limité (ZTL) : les véhicules extérieurs non autorisés sont verbalisés, avec une amende qui peut être très élevée."
+    ],
+    "driving": null,
+    "emergency": [
+      {
+        "label": "Urgences",
+        "number": "113"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Consulat général de France à Rome",
+        "detail": "À contacter si les communications avec l'étranger sont impossibles après une catastrophe ou un événement imprévu."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

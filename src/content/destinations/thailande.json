@@ -521,5 +521,73 @@
       "q": "Quelles régions éviter en Thaïlande ?",
       "a": "France Diplomatie déconseille formellement l'extrême sud (Narathiwat, Pattani, Yala, Songkhla), la frontière birmane sauf Mae Sot, et une bande de 50 km le long de la frontière cambodgienne. Les zones touristiques habituelles ne sont pas concernées."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "7 octobre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/thailande/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Valable au moins 6 mois à compter de l'entrée, en bon état (ni déchiré ni abîmé) ; un passeport déclaré perdu ou volé, même retrouvé, entraîne un refus d'entrée ou de sortie."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Depuis le 15 septembre 2026, 30 jours sans visa pour le tourisme (60 jours auparavant) ; deux entrées sans visa par année civile ; au-delà de 30 jours, visa délivré par un consulat de Thaïlande à l'étranger."
+      },
+      {
+        "item": "Carte d'arrivée numérique (TDAC)",
+        "status": "obligatoire",
+        "note": "À remplir en ligne sur tdac.immigration.go.th dans les trois jours précédant l'arrivée, par air, terre ou mer."
+      },
+      {
+        "item": "Justificatif de ressources",
+        "status": "selon les cas",
+        "note": "L'immigration peut demander l'équivalent de 20 000 THB par personne en espèces."
+      },
+      {
+        "item": "Assurance",
+        "status": "recommandé",
+        "note": "Contrat couvrant la totalité du séjour fortement recommandé."
+      }
+    ],
+    "money": [
+      "Monnaie : baht (THB).",
+      "L'immigration peut demander 20 000 THB par personne en espèces comme preuve de ressources.",
+      "À l'aéroport, utilise les taxis agréés (course au compteur), la navette ferroviaire, les transports publics ou les limousines."
+    ],
+    "customs": [
+      "On ne critique jamais la famille royale : respecte l'image du Roi, y compris sur les billets, et des représentations du Bouddha.",
+      "Dans les temples, épaules et genoux couverts, chaussures retirées avant d'entrer dans les bâtiments.",
+      "On ne touche pas la tête de quelqu'un et on ne pointe pas les pieds vers une personne ou un Bouddha.",
+      "Le salut traditionnel, mains jointes (« wai »), est apprécié mais pas obligatoire pour les étrangers.",
+      "Reste calme en toutes circonstances : élever la voix fait perdre la face.",
+      "Le pourboire n'est pas obligatoire, mais arrondir l'addition se fait volontiers."
+    ],
+    "laws": [
+      "Lèse-majesté : les propos contre le Roi ou la famille royale, même un simple partage sur les réseaux, peuvent entraîner de lourdes sanctions.",
+      "Drogues : même en très petite quantité, prison ferme ; ne transporte jamais de cannabis ni de bagage pour un tiers.",
+      "Cigarette électronique : interdite (jusqu'à 5 ans de prison pour la détention, 10 pour l'importation).",
+      "Alcool : achat et consommation interdits de minuit à 11 h hors lieux autorisés (amende de 10 000 THB ou plus).",
+      "Fumer est interdit sur plusieurs plages (Phuket, Pattaya, Koh Samui, Krabi...) : amende pouvant atteindre 100 000 THB.",
+      "Tabac : 200 cigarettes (une cartouche) et 1 litre d'alcool par personne à l'importation ; l'exportation de statues du Bouddha est interdite."
+    ],
+    "driving": null,
+    "emergency": [
+      {
+        "label": "Police touristique",
+        "number": "1155"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

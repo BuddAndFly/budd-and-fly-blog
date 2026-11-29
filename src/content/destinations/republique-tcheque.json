@@ -360,5 +360,75 @@
       "q": "Quand partir en République tchèque ?",
       "a": "Au printemps (avril-juin) et à l'automne (septembre-octobre). Décembre pour les marchés de Noël."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/republique-tcheque/"
+    },
+    "documents": [
+      {
+        "item": "Passeport ou carte nationale d'identité",
+        "status": "obligatoire",
+        "note": "L'un des deux, en cours de validité, est indispensable pour entrer, circuler et quitter le pays."
+      },
+      {
+        "item": "Carte d'identité à date dépassée mais prolongée",
+        "status": "selon les cas",
+        "note": "Acceptable avec la prolongation de 5 ans ; imprime la notice multilingue officielle."
+      },
+      {
+        "item": "Document déclaré perdu ou volé",
+        "status": "non exigé",
+        "note": "Interdit de voyager avec : les autorités tchèques le confisquent lors des contrôles."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour moins de 3 mois."
+      },
+      {
+        "item": "Enregistrement auprès de la police des étrangers",
+        "status": "selon les cas",
+        "note": "Pour un séjour de plus de 30 jours, dans les 30 jours suivant l'arrivée (hors moins de 15 ans)."
+      },
+      {
+        "item": "E-vignette autoroute",
+        "status": "obligatoire",
+        "note": "En voiture : à acheter sur edalnice.cz ; assurance au tiers obligatoire."
+      }
+    ],
+    "money": [
+      "Monnaie : couronne tchèque (CZK), le pays n'étant pas dans la zone euro.",
+      "Avant tout change, demande le taux et les commissions : bureaux de change de l'aéroport particulièrement coûteux.",
+      "Les distributeurs affichant plusieurs devises (CZK-EUR-USD) sont des bureaux de change automatisés aux commissions excessives.",
+      "Préfère les distributeurs liés à une banque."
+    ],
+    "customs": [
+      "Les Tchèques sont parmi les plus grands buveurs de bière du monde : la pression est une institution.",
+      "On salue en entrant dans un petit commerce.",
+      "Pourboire d'environ 10 % au restaurant.",
+      "Les tramways ont priorité sur tous les véhicules et piétons, même sur un passage piéton."
+    ],
+    "laws": [
+      "Alcool au volant : tolérance zéro (retrait de permis, amende, prison en cas de récidive).",
+      "Stupéfiants : production et détention interdites, jusqu'à 2 ans de prison et amende.",
+      "Graffitis et dégradations de biens publics : comparution immédiate possible.",
+      "Le stationnement en centre de Prague est réglementé ; sabots et enlèvements sont fréquents."
+    ],
+    "driving": "Le code de la route est pratiquement identique au français ; phares allumés en plein jour toute l'année, pneus d'hiver du 1er novembre au 31 mars en cas de gel ou de neige, triangle et trousse de secours obligatoires.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence européen",
+        "number": "112"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

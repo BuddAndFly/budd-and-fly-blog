@@ -484,5 +484,88 @@
       "q": "Quand partir en Écosse ?",
       "a": "De mai à septembre, quand les journées sont longues et les routes des Highlands ouvertes. Mai et septembre ont souvent le meilleur temps avec moins de moucherons qu'en plein été."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "28 octobre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/royaume-uni/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Les voyageurs français et européens doivent avoir un passeport valide ; la carte d'identité n'est plus utilisable que par les résidents bénéficiaires du statut settled ou pre-settled."
+      },
+      {
+        "item": "Carte nationale d'identité",
+        "status": "non exigé",
+        "note": "Acceptée uniquement pour les résidents avec le statut settled ou pre-settled, jusqu'à nouvel ordre."
+      },
+      {
+        "item": "Autorisation électronique de voyage (ETA)",
+        "status": "obligatoire",
+        "note": "20 £, valable deux ans ou jusqu'à l'expiration du passeport, pour plusieurs séjours de 6 mois maximum ; à demander sur le site officiel du gouvernement britannique ou l'application « UK ETA », sans payer davantage. Aussi exigée pour les dépendances de la Couronne ; Gibraltar a ses propres règles."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour 6 mois maximum en séjour touristique, visite à des proches ou la plupart des déplacements professionnels ponctuels ; un visa de long séjour est nécessaire pour travailler, étudier ou s'installer."
+      },
+      {
+        "item": "Passeport déclaré perdu ou volé",
+        "status": "selon les cas",
+        "note": "Il est systématiquement retiré par la Border Force : ne voyage jamais avec un titre déclaré perdu ou volé."
+      },
+      {
+        "item": "Assurance santé / assistance rapatriement",
+        "status": "recommandé",
+        "note": "France Diplomatie la juge impérative : les frais médicaux peuvent être très élevés et l'ambassade ne les prend pas en charge."
+      }
+    ],
+    "money": [
+      "Monnaie : livre sterling (GBP).",
+      "L'ETA coûte 20 £ : ne paie pas davantage sur un site marchand.",
+      "Ne fais jamais de virement bancaire ou Western Union pour un logement ou un service avant d'être sûr qu'il existe (fraudes régulières) ; signalement possible sur ActionFraud.",
+      "Une mise en fourrière coûte plus de 150 euros, en plus des autres contraventions."
+    ],
+    "customs": [
+      "On fait la queue partout, dans l'ordre : la doubler est très mal vu.",
+      "Dans les escalators du métro londonien, on se tient à droite pour laisser passer à gauche.",
+      "Au pub, on commande et on paie au comptoir ; pas de service à table.",
+      "Le pourboire au restaurant est souvent inclus (« service charge ») : vérifie l'addition avant d'en laisser un.",
+      "« Sorry » s'utilise en permanence, même quand ce n'est pas ta faute."
+    ],
+    "laws": [
+      "Détention et usage de stupéfiants, drogues douces comprises, sont passibles d'amendes ou de prison.",
+      "La possession de certaines armes blanches (couteaux de poche compris) et de bombes lacrymogènes est interdite et pénalement réprimée.",
+      "L'achat et la consommation d'alcool dans les lieux publics sont interdits aux moins de 18 ans.",
+      "Les relations sexuelles entre un majeur et un mineur de moins de 16 ans sont interdites."
+    ],
+    "driving": "On conduit à gauche ; limites en miles par heure : 30 en ville, 60 sur route, 70 sur autoroute. Alcoolémie maximale de 0,8 g/l (0,5 g/l en Écosse) ; gare-toi de préférence dans des parkings, car les places de rue sont souvent réservées aux résidents. La source ne précise pas la reconnaissance du permis français.",
+    "emergency": [
+      {
+        "label": "Urgence absolue (police et secours)",
+        "number": "999 (le 112 fonctionne aussi)"
+      },
+      {
+        "label": "Police hors urgence",
+        "number": "101"
+      },
+      {
+        "label": "Conseils médicaux gratuits (NHS)",
+        "number": "111"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Consulat de France à Londres",
+        "detail": "Son site propose une liste de médecins généralistes de notoriété à Londres."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

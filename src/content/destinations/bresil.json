@@ -370,5 +370,68 @@
       "q": "Le Brésil est-il sûr ?",
       "a": "La criminalité est élevée dans les grandes villes : métro et VTC, discrétion. La frontière vénézuélienne est formellement déconseillée."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/bresil/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Il doit être valide au minimum six mois après la date de retour du voyage."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour un séjour de moins de 90 jours, limité à 90 jours sur 180, sans renouvellement possible."
+      },
+      {
+        "item": "Billet retour ou de sortie",
+        "status": "obligatoire",
+        "note": "Tout voyageur doit avoir un billet de retour ou de sortie du territoire brésilien."
+      },
+      {
+        "item": "Fièvre jaune (vaccin)",
+        "status": "recommandé",
+        "note": "La vaccination est recommandée avant tout déplacement au Brésil."
+      },
+      {
+        "item": "Autorisation de sortie pour mineur franco-brésilien",
+        "status": "selon les cas",
+        "note": "Un enfant franco-brésilien qui voyage seul ou avec un seul parent doit avoir l'autorisation des deux parents ou du parent absent."
+      }
+    ],
+    "money": [
+      "La monnaie est le real (BRL).",
+      "Les fraudes à la carte bancaire, notamment par clonage, sont fréquentes : garde ta carte toujours à vue.",
+      "Retire de l'argent dans les distributeurs situés à l'intérieur de centres commerciaux ou d'agences bancaires."
+    ],
+    "customs": [
+      "Les Brésiliens sont chaleureux et tactiles.",
+      "Le geste « OK » avec le pouce et l'index est insultant ; le pouce levé est la norme.",
+      "Le football est une religion."
+    ],
+    "laws": [
+      "Le trafic de drogue (achat, vente, détention, transport) est puni de 3 à 15 ans de prison, purgés sur place.",
+      "Les étrangers condamnés pour des affaires de stupéfiants sont expulsés après leur peine, avec au moins cinq ans d'interdiction de séjour.",
+      "L'outrage à un agent de la force publique est sévèrement puni.",
+      "Les rapports sexuels avec un mineur de moins de 18 ans sont un crime passible de jusqu'à 10 ans de prison."
+    ],
+    "driving": "La source ne précise pas la reconnaissance du permis. En cas d'accident, il est conseillé de déposer plainte (boletim de ocorrência) au commissariat le plus proche dans les 48 heures.",
+    "emergency": [
+      {
+        "label": "Police",
+        "number": "190"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

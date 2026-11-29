@@ -514,5 +514,89 @@
       "q": "Peut-on louer une moto au Vietnam ?",
       "a": "C'est courant mais risqué : circulation dangereuse, casques locaux de qualité aléatoire. France Diplomatie conseille un casque aux normes européennes, pas de conduite de nuit, et un permis adapté à la cylindrée. Vérifie que ton assurance te couvre."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/vietnam/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Il doit être valide au moins six mois à la date d'entrée."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Dispense pour un séjour de 45 jours maximum, jours d'entrée et de sortie inclus. Au-delà, un visa est obligatoire."
+      },
+      {
+        "item": "Visa électronique (e-visa)",
+        "status": "selon les cas",
+        "note": "Pour plus de 45 jours : e-visa jusqu'à 90 jours à entrées multiples, via le portail national de l'immigration. Ni l'exemption ni l'e-visa ne sont prorogeables sur place, et tout dépassement est sanctionné."
+      },
+      {
+        "item": "Visa de sortie",
+        "status": "selon les cas",
+        "note": "Nécessaire en cas de perte du passeport : au moins 5 jours ouvrés, parfois plusieurs semaines si le droit au séjour est dépassé."
+      },
+      {
+        "item": "Ordonnance nominative (médicaments)",
+        "status": "recommandé",
+        "note": "La loi est sévère sur certains produits pharmaceutiques : voyage avec l'ordonnance du médecin et les doses nécessaires au séjour."
+      },
+      {
+        "item": "Permis international",
+        "status": "selon les cas",
+        "note": "Nécessaire pour conduire, joint au permis français, avec une assurance du véhicule."
+      },
+      {
+        "item": "Assurance santé / assistance",
+        "status": "recommandé",
+        "note": "La source juge impératif un contrat d'assistance couvrant frais médicaux, hospitalisation et rapatriement sanitaire."
+      }
+    ],
+    "money": [
+      "La monnaie est le dong (VND).",
+      "Sois vigilant quand tu retires de l'argent aux distributeurs des quartiers touristiques.",
+      "Pendant le Têt, les banques et agences de transfert d'argent ferment et les distributeurs ne sont pas réapprovisionnés.",
+      "Laisse les passeports dans le coffre de l'hôtel et circule avec une photocopie."
+    ],
+    "customs": [
+      "Retire tes chaussures avant d'entrer dans une maison ou certains temples.",
+      "Couvre jambes et épaules dans les temples et pagodes ; le nudisme est proscrit, plages comprises.",
+      "On ne montre pas sa colère : rester calme permet de régler les problèmes.",
+      "Le pourboire n'est pas une tradition, mais il est apprécié dans les lieux touristiques.",
+      "Le Têt (nouvel an lunaire, entre le 21 janvier et le 20 février) met le pays au ralenti pendant environ 10 jours : administrations, musées et transports sont perturbés."
+    ],
+    "laws": [
+      "La législation sur les stupéfiants est l'une des plus sévères au monde : prison même pour de petites quantités, perpétuité et peine de mort fréquemment prononcées.",
+      "Le recours à la prostitution est puni.",
+      "L'accès à certaines zones frontalières peut être restreint et soumis à autorisation.",
+      "Alcool au volant : seuil à 0 mg/L ; casque obligatoire à moto."
+    ],
+    "driving": "Le permis international est nécessaire, joint au permis français, avec une assurance du véhicule. Alcool au volant interdit (seuil de 0 mg/L), casque obligatoire à moto.",
+    "emergency": [
+      {
+        "label": "Police",
+        "number": "113"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ambassade de France à Hanoï",
+        "detail": "+84 24 39 44 57 00. Fermée en tout ou partie pendant le Têt, seules les urgences sont traitées."
+      },
+      {
+        "label": "Consulat général de France à Hô Chi Minh-Ville",
+        "detail": "+84 28 35 20 68 00. Même fonctionnement réduit pendant le Têt."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

@@ -376,5 +376,73 @@
       "q": "Peut-on payer en euros au Danemark ?",
       "a": "Rarement : la monnaie est la couronne danoise. La carte bancaire est acceptée presque partout, y compris pour de petits montants."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/danemark/"
+    },
+    "documents": [
+      {
+        "item": "Passeport ou carte nationale d'identité",
+        "status": "obligatoire",
+        "note": "Un document en cours de validité permet d'entrer librement pour un séjour de moins de 3 mois, îles Féroé comprises."
+      },
+      {
+        "item": "Passeport pour le Groenland",
+        "status": "obligatoire",
+        "note": "Pour le Groenland, un passeport en cours de validité est exigé."
+      },
+      {
+        "item": "Carte d'identité prolongée (2004-2013)",
+        "status": "selon les cas",
+        "note": "Valable 5 ans après la date inscrite au verso, mais la source recommande d'utiliser un passeport valide, ou d'imprimer la notice multilingue officielle."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour les Français ; au-delà de 3 mois, une demande de titre de séjour est à déposer dans les 3 mois suivant l'arrivée."
+      },
+      {
+        "item": "Assurance santé / assistance",
+        "status": "recommandé",
+        "note": "La source juge impératif un contrat d'assistance couvrant frais médicaux, hospitalisation et rapatriement sanitaire."
+      }
+    ],
+    "money": [
+      "La monnaie est la couronne danoise (DKK).",
+      "La carte bancaire est acceptée presque partout."
+    ],
+    "customs": [
+      "Le « hygge » : l'art du confort et des moments chaleureux, surtout l'hiver.",
+      "Les Danois sont ponctuels et directs.",
+      "Le service est inclus : le pourboire n'est pas attendu."
+    ],
+    "laws": [
+      "La consommation de stupéfiants est prohibée.",
+      "L'usage de drone, privé ou professionnel, demande une autorisation de la police locale ; une infraction entraîne une amende et parfois la confiscation de l'appareil."
+    ],
+    "driving": "Le permis français nouveau format est reconnu, s'il est valable. Alcool au volant : 0,5 g/l maximum ; les cyclistes sont prioritaires aux intersections.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence unique",
+        "number": "112"
+      },
+      {
+        "label": "Urgences non vitales",
+        "number": "1813"
+      },
+      {
+        "label": "Police",
+        "number": "114"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

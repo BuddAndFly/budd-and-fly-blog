@@ -366,5 +366,88 @@
       "q": "Quand partir à Taïwan ?",
       "a": "D'octobre à avril. L'été est chaud et exposé aux typhons."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "4 novembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/taiwan/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Sa validité restante doit être supérieure à 6 mois à la date d'entrée."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour un séjour de moins de 90 jours ; pour plus long, il se demande au Bureau de représentation de Taipei en France."
+      },
+      {
+        "item": "Billet retour ou vers un pays tiers",
+        "status": "obligatoire",
+        "note": "Billet retour, ou vers un pays tiers avec visa valide : sans lui, l'interdiction d'entrée est systématique."
+      },
+      {
+        "item": "Taiwan Arrival Card (TWAC)",
+        "status": "obligatoire",
+        "note": "Carte d'arrivée en ligne gratuite, à remplir sur le site officiel dans les trois jours précédant l'arrivée ; elle remplace la carte papier depuis le 1er octobre 2025."
+      },
+      {
+        "item": "Ordonnance et déclaration (médicaments réglementés)",
+        "status": "selon les cas",
+        "note": "À l'arrivée comme au départ, présente l'ordonnance et l'imprimé de déclaration (en anglais) à un guichet douanier dédié."
+      },
+      {
+        "item": "Fièvre jaune (vaccin)",
+        "status": "selon les cas",
+        "note": "Obligatoire pour les voyageurs en provenance de zones d'endémie."
+      },
+      {
+        "item": "Assurance santé / assistance",
+        "status": "recommandé",
+        "note": "La source juge impératif un contrat d'assistance couvrant frais médicaux, hospitalisation et rapatriement sanitaire."
+      }
+    ],
+    "money": [
+      "La monnaie est le nouveau dollar de Taïwan (TWD).",
+      "Le site des douanes de Taipei renseigne sur les remboursements de TVA au départ de l'île."
+    ],
+    "customs": [
+      "Les Taïwanais sont réputés pour leur gentillesse envers les voyageurs.",
+      "Ne mange pas et ne bois pas dans le métro : c'est interdit.",
+      "Fais la queue sagement : les files sont respectées partout.",
+      "L'importation de viandes, crues, cuites ou mi-cuites, est interdite (contrôles aux rayons X, amende jusqu'à 1 million de dollars taïwanais)."
+    ],
+    "laws": [
+      "Alcool au volant : des sanctions existent dès 0,3 g/L, jusqu'à 3 millions de NT$ (environ 95 000 euros) et des peines de prison pouvant aller jusqu'à la perpétuité.",
+      "Le casque est obligatoire en deux-roues ; il est interdit de tourner à gauche à un croisement et de rouler hors de certaines voies."
+    ],
+    "driving": "Le seul permis français ne permet pas de conduire à Taïwan ; les alternatives dépendent de la durée du séjour (voir le Bureau français de Taipei). Beaucoup d'accidents concernent les scooters.",
+    "emergency": [
+      {
+        "label": "Police",
+        "number": "110"
+      },
+      {
+        "label": "Pompiers et ambulance",
+        "number": "119"
+      },
+      {
+        "label": "Infos pour les étrangers (24 h/24, en anglais)",
+        "number": "1990"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Bureau français de Taipei",
+        "detail": "Il détaille les démarches pour conduire à Taïwan. Coordonnées non données dans les sections consultées."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

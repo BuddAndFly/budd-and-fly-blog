@@ -436,5 +436,67 @@
       "q": "Quand partir en Allemagne ?",
       "a": "De mai à septembre pour les villes et les paysages, et en décembre pour les marchés de Noël."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/allemagne/"
+    },
+    "documents": [
+      {
+        "item": "Passeport ou carte nationale d'identité",
+        "status": "obligatoire",
+        "note": "Pays de l'Union européenne : un passeport, une carte d'identité récente ou une ancienne carte plastifiée bleue permet d'entrer librement."
+      },
+      {
+        "item": "Passeport périmé",
+        "status": "selon les cas",
+        "note": "Un passeport français valide ou périmé depuis moins de 5 ans est accepté entre la France et l'Allemagne."
+      },
+      {
+        "item": "Ancienne carte d'identité prolongée",
+        "status": "selon les cas",
+        "note": "Une carte délivrée entre le 2 janvier 2004 et le 31 décembre 2013 à un majeur, prolongée de 5 ans, est acceptée sous conditions même si elle semble périmée."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Les ressortissants français entrent librement en Allemagne."
+      },
+      {
+        "item": "Assurance santé / assistance",
+        "status": "recommandé",
+        "note": "La source juge impératif un contrat d'assistance couvrant frais médicaux, hospitalisation et rapatriement sanitaire."
+      }
+    ],
+    "money": [
+      "La monnaie est l'euro (€).",
+      "Le paiement par carte et sans contact est largement répandu dans les commerces et services.",
+      "Les espèces restent très courantes : certains établissements, surtout des restaurants, n'acceptent que ce mode de paiement.",
+      "Les distributeurs situés dans une banque ou une galerie commerciale sont préférables à ceux de la rue."
+    ],
+    "customs": [
+      "La ponctualité est importante, et l'on attend le feu vert pour traverser.",
+      "Les bouteilles consignées (Pfand) se rapportent en magasin contre quelques centimes.",
+      "Le dimanche, les magasins sont fermés : prévois tes courses."
+    ],
+    "laws": [
+      "Le cannabis récréatif est légalisé sous conditions depuis 2024, mais il reste un stupéfiant en France, avec des sanctions possibles au retour.",
+      "Au volant, le taux de THC dans le sang doit être nul, même avec du cannabis légal ou du CBD."
+    ],
+    "driving": "Le permis de conduire français est accepté. Alcool au volant : 0,5 g maximum, et le téléphone tenu en main est interdit.",
+    "emergency": [
+      {
+        "label": "Numéro d'urgence unique",
+        "number": "112"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

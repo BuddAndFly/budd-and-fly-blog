@@ -63,7 +63,7 @@ const progData = {
       <table class="progt"><tbody data-prog></tbody></table>
       <p class="small">Les nuits par étape suivent nos conseils pour chaque ville ; les visites sont détaillées dans les pages des villes de ce guide. Adapte les trajets selon les horaires réels.</p>
     </section>
-    <script type="application/json" id="prog-data" set:html={JSON.stringify(progData)} />
+    <script type="application/json" id="prog-data" set:html={JSON.stringify(progData).replace(/</g, '\\u003c')} />
 
     <!-- L'essentiel + formalités -->
     <section class="page">
@@ -95,6 +95,29 @@ const progData = {
         </div>
       </div>
     </section>
+
+    <!-- Infos pratiques (France Diplomatie) -->
+    {g.practical && (
+      <section class="page">
+        <header class="ph"><span>{g.name}</span><span>Infos pratiques</span></header>
+        <h2>Papiers, argent, savoir-vivre, urgences</h2>
+        {g.practical.documents.length > 0 && <table class="docs"><tbody>{g.practical.documents.map((x) => <tr><th>{x.item}</th><td class="dst">{x.status}</td><td>{x.note}</td></tr>)}</tbody></table>}
+        <div class="two">
+          <div>
+            {g.practical.money.length > 0 && <><h3>Argent et paiement</h3><ul>{g.practical.money.map((x) => <li>{x}</li>)}</ul></>}
+            {g.practical.driving && <><h3>Conduire</h3><p>{g.practical.driving}</p></>}
+            <h3>Urgences</h3>
+            {g.practical.emergency.length > 0 ? <ul>{g.practical.emergency.map((e) => <li>{e.label} : <strong>{e.number}</strong></li>)}</ul> : g.essentials.emergency && <p>{g.essentials.emergency}</p>}
+            {g.practical.contacts.length > 0 && <ul>{g.practical.contacts.map((c) => <li><strong>{c.label}</strong> : {c.detail}</li>)}</ul>}
+          </div>
+          <div>
+            {g.practical.customs.length > 0 && <><h3>Savoir-vivre</h3><ul>{g.practical.customs.map((x) => <li>{x}</li>)}</ul></>}
+            {g.practical.laws.length > 0 && <><h3>Lois locales</h3><ul>{g.practical.laws.map((x) => <li>{x}</li>)}</ul></>}
+          </div>
+        </div>
+        <p class="srcline">Source : {g.practical.source.label}{g.practical.updated && `, mise à jour du ${g.practical.updated}`}.</p>
+      </section>
+    )}
 
     <!-- Sécurité + quand partir -->
     <section class="page">
@@ -208,11 +231,13 @@ const progData = {
 
 <script>
   import { PROFILES } from '@/data/visa';
+  import { buildProgram, clampDays, stepsLine, type ProgData } from '@/lib/program';
   const MONTH_NAMES = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   const q = new URLSearchParams(location.search);
   const profile = q.get('profil') ?? '';
   const month = q.get('mois');
-  const days = q.get('duree') ?? '10';
+  const N = clampDays(q.get('duree'));
+  const days = String(N);
   const parts: string[] = [];
   if (profile && profile in PROFILES) parts.push(`Pour un ${PROFILES[profile as keyof typeof PROFILES].name.toLowerCase()}`);
   parts.push(`${days} jours`);
@@ -232,77 +257,22 @@ const progData = {
     const f = (el.dataset.cityFor ?? '').split(' ');
     el.classList.toggle('match', !!profile && (f.includes(profile) || f.includes('tous')));
   });
-  // Programme jour par jour pour exactement la durée choisie.
-  type PC = { name: string; nights: string; for: string[]; see: string[]; hidden: string[] };
-  const data = JSON.parse(document.getElementById('prog-data')?.textContent ?? '{}') as { cities: PC[]; itineraries: { days: number; places: string[] }[] };
-  const N = Math.max(2, Math.min(30, Number(days) || 10));
-  const nightsOf = (t: string) => {
-    const n = (t.match(/\d+/g) ?? []).map(Number);
-    if (!n.length) return { min: 1, max: 1 };
-    return { min: Math.max(1, n[0]!), max: Math.max(1, n[1] ?? n[0]!) };
-  };
-  const norm = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  if (data.cities?.length) {
-    // Ordre : celui de l'itinéraire type le plus long (il couvre le plus d'étapes), puis les autres étapes du guide.
-    const ref = [...(data.itineraries ?? [])].sort((a, b) => b.places.length - a.places.length || b.days - a.days)[0];
-    const rank = (c: PC) => {
-      // Premier mot significatif du nom (sans les articles) : « La côte sud (Vík) » -> « cote ».
-      const STOP = new Set(['le', 'la', 'les', 'l', 'de', 'du', 'des', 'd', 'et', 'parc', 'national', 'ile', 'iles', 'lac']);
-      const words = norm(c.name.replace(/\(.*?\)/g, '')).split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w));
-      const key = words[0] ?? norm(c.name);
-      const i = ref ? ref.places.findIndex((p) => norm(p).includes(key)) : -1;
-      return i < 0 ? 100 : i;
-    };
-    let order = data.cities.map((c, i) => ({ c, i, r: rank(c) }));
-    // Pour un profil choisi, les étapes qui lui correspondent passent devant à rang égal.
-    const fits = (c: PC) => !profile || c.for.includes(profile) || c.for.includes('tous');
-    order.sort((a, b) => a.r - b.r || Number(fits(b.c)) - Number(fits(a.c)) || a.i - b.i);
-    const nights = N - 1;
-    const plan: { c: PC; n: number; max: number }[] = [];
-    let used = 0;
-    for (const o of order) {
-      const { min, max } = nightsOf(o.c.nights);
-      if (used + min <= nights) { plan.push({ c: o.c, n: min, max }); used += min; }
-    }
-    if (!plan.length) { const c = order[0]!.c; plan.push({ c, n: nights, max: nights }); used = nights; }
-    // Nuits restantes : d'abord jusqu'au maximum conseillé, puis réparties à tour de rôle.
-    for (const capped of [true, false]) {
-      let moved = true;
-      while (used < nights && moved) {
-        moved = false;
-        for (const p of plan) { if (used >= nights) break; if (!capped || p.n < p.max) { p.n++; used++; moved = true; } }
-      }
-    }
-    // Remet les étapes dans l'ordre du voyage.
-    plan.sort((a, b) => order.findIndex((o) => o.c === a.c) - order.findIndex((o) => o.c === b.c));
-    const rows: [string, string, string][] = [];
-    let d = 1;
-    plan.forEach((p, pi) => {
-      const pool = [...p.c.see];
-      const extra = [...p.c.hidden];
-      const per = Math.max(1, Math.ceil(pool.length / p.n));
-      for (let k = 0; k < p.n; k++) {
-        let acts = pool.splice(0, per);
-        if (!acts.length && extra.length) acts = ['Moins connu : ' + extra.splice(0, 2).join(', ')];
-        if (!acts.length) acts = ['Journée libre, à ton rythme'];
-        const head = k === 0 && pi > 0 ? 'Trajet et installation. ' : k === 0 && pi === 0 ? 'Arrivée et installation. ' : '';
-        rows.push([d === 1 ? 'Jour 1' : `Jour ${d}`, p.c.name, head + acts.join(' · ')]);
-        d++;
-      }
-    });
-    rows.push([`Jour ${N}`, 'Départ', `Retour depuis ${plan[plan.length - 1]!.c.name} ou la ville de ton vol.`]);
+  // Programme jour par jour pour exactement la durée choisie (src/lib/program.ts).
+  const data = JSON.parse(document.getElementById('prog-data')?.textContent ?? '{}') as ProgData;
+  const prog = buildProgram(data, N, profile);
+  if (prog) {
     const body = document.querySelector('[data-prog]');
-    if (body) {
-      for (const [a, b, c] of rows) {
-        const tr = document.createElement('tr');
-        for (const [cls, txt] of [['pd', a], ['pp', b], ['pa', c]]) { const td = document.createElement('td'); td.className = cls!; td.textContent = txt!; tr.append(td); }
-        body.append(tr);
-      }
+    for (const r of prog.rows) {
+      const tr = document.createElement('tr');
+      for (const [cls, txt] of [['pd', `Jour ${r.day}`], ['pp', r.place], ['pa', r.text]]) { const td = document.createElement('td'); td.className = cls!; td.textContent = txt!; tr.append(td); }
+      body?.append(tr);
     }
     const t = document.querySelector('[data-prog-title]');
-    if (t) t.textContent = `Ton programme sur ${N} jours`;
+    if (t) t.textContent = `Ton programme sur ${prog.days} jours`;
     const intro = document.querySelector('[data-prog-intro]');
-    if (intro) intro.textContent = plan.map((p) => `${p.c.name} (${p.n} nuit${p.n > 1 ? 's' : ''})`).join(' → ');
+    if (intro) intro.textContent = stepsLine(prog);
+    // Le programme personnalisé remplace l'itinéraire type (pas deux itinéraires contradictoires).
+    document.querySelector('[data-itin]')?.closest('.page')?.remove();
   } else {
     document.querySelector('.prog')?.remove();
   }
@@ -359,6 +329,9 @@ const progData = {
   .itin li { display: grid; grid-template-columns: 30mm 1fr; gap: 0 10px; padding: 8px 0; border-top: 1px solid var(--line); }
   .itin li span { color: var(--muted); grid-row: span 2; }
   .itin li em { color: var(--ink-soft); font-style: normal; }
+  .docs { width: 100%; border-collapse: collapse; font-size: 9pt; margin-bottom: 8px; }
+  .docs th, .docs td { text-align: left; vertical-align: top; border-top: 1px solid var(--line); padding: 5px 8px 5px 0; }
+  .docs .dst { white-space: nowrap; font-weight: 700; color: var(--accent); }
   .progt { width: 100%; border-collapse: collapse; margin: 8px 0 10px; font-size: 9.5pt; }
   .progt td { border-top: 1px solid var(--line); padding: 6px 8px 6px 0; vertical-align: top; }
   .progt .pd { width: 18mm; font-weight: 700; color: var(--accent); white-space: nowrap; }
@@ -389,9 +362,13 @@ const progData = {
     :global(body) { background: #fff; }
     .toolbar { display: none; }
     .doc { padding: 0; gap: 0; display: block; }
-    .page { box-shadow: none; width: 210mm; min-height: 297mm; height: auto; overflow: visible; page-break-after: always; break-after: page; }
-    .cover { height: 297mm; overflow: hidden; }
-    .progt tr { break-inside: avoid; }
+    /* Flux continu : les sections s'enchaînent au lieu de commencer chacune une nouvelle feuille. */
+    .page { box-shadow: none; width: 210mm; min-height: 0; height: auto; overflow: visible; padding: 10mm 16mm; page-break-after: auto; break-after: auto; }
+    .cover { height: 297mm; overflow: hidden; padding: 0; break-after: page; page-break-after: always; }
+    .ph { break-after: avoid; }
+    .page h2, .page h3 { break-after: avoid; }
+    .sbox, .titem, .kvs div, .progt tr, .months tr, .budget tr, .city__img, .tipline { break-inside: avoid; }
+    .city__img { height: 55mm; }
     .page:last-child { page-break-after: auto; break-after: auto; }
     * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   }

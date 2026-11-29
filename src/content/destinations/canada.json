@@ -384,5 +384,68 @@
       "q": "Quand partir au Canada ?",
       "a": "De juin à septembre pour les grands espaces, fin septembre-octobre pour l'été indien, et l'hiver pour la neige."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/canada/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Pas de validité de six mois exigée à l'arrivée, mais il doit être valide pendant tout le séjour."
+      },
+      {
+        "item": "Autorisation de voyage électronique (AVE)",
+        "status": "obligatoire",
+        "note": "Pour un séjour touristique ou d'affaires de moins de six mois sans visa ; valable cinq ans, liée au passeport. À demander à l'avance sur le site officiel du gouvernement du Canada, car des sites frauduleux existent. Arrivée par voie terrestre ou maritime non concernée."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour un séjour touristique ou d'affaires de moins de six mois."
+      },
+      {
+        "item": "Permis de travail ou d'études",
+        "status": "selon les cas",
+        "note": "Requis pour toute activité professionnelle ou stage, même non rémunéré, et pour des études ; l'AVE n'en tient pas lieu."
+      },
+      {
+        "item": "Passeport canadien (binationaux)",
+        "status": "selon les cas",
+        "note": "Les binationaux franco-canadiens doivent impérativement avoir un passeport canadien valide."
+      },
+      {
+        "item": "Assurance santé / assistance rapatriement",
+        "status": "recommandé",
+        "note": "France Diplomatie la juge impérative : les frais médicaux peuvent être très élevés et l'ambassade ne les prend pas en charge."
+      }
+    ],
+    "money": [
+      "Monnaie : dollar canadien (CAD).",
+      "Les taxes s'ajoutent au prix affiché en caisse.",
+      "Le pourboire de 15 à 20 % est attendu au restaurant."
+    ],
+    "customs": [
+      "Le pourboire de 15 à 20 % est attendu au restaurant.",
+      "Au Québec, le français a ses expressions : « magasiner », « char », « bienvenue » pour « de rien ».",
+      "Le pays est très divers et tolérant, mais ses lois et règlements doivent être respectés scrupuleusement.",
+      "Les agents d'immigration posent des questions précises sur le motif du séjour : réponds de façon cohérente avec un séjour touristique."
+    ],
+    "laws": [
+      "Les agents d'immigration peuvent refouler immédiatement et interdire le territoire en cas de doute sur le motif du séjour (recherche d'emploi, études ou installation hors procédure) ; les services consulaires français ne peuvent pas intervenir.",
+      "Depuis 2005, l'Ontario interdit l'importation de pit-bulls.",
+      "Avec un animal de compagnie : il faut le déclarer à l'entrée ; un chien ou un chat de plus de 3 mois doit avoir un certificat original de vaccination contre la rage."
+    ],
+    "driving": "Un permis étranger est utilisable pour une courte période, variable selon la province (60 jours en Ontario, six mois au Québec) ; au Québec, le permis international devient obligatoire au-delà de six mois. Pneus neige obligatoires en hiver dans de nombreuses provinces ; assurance tous risques à souscrire auprès du loueur.",
+    "emergency": [],
+    "contacts": [
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

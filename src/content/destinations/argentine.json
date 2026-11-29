@@ -372,5 +372,80 @@
       "q": "Quand partir en Argentine ?",
       "a": "D'octobre à avril pour la Patagonie ; le nord se visite toute l'année."
     }
-  ]
+  ],
+  "practical": {
+    "updated": "15 septembre 2026",
+    "source": {
+      "label": "France Diplomatie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/argentine/"
+    },
+    "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "Doit être valable pour toute la durée du séjour en Argentine."
+      },
+      {
+        "item": "Visa",
+        "status": "non exigé",
+        "note": "Pas de visa pour un séjour de moins de trois mois ; au-delà, il faut un visa correspondant au motif réel du séjour, sinon refus d'admission possible."
+      },
+      {
+        "item": "Autorisation de voyager pour mineur",
+        "status": "selon les cas",
+        "note": "Concerne les mineurs nés ou résidant en Argentine voyageant seuls ou avec un seul parent : permis argentin obtenu avant le départ auprès d'un notaire, sans quoi les compagnies refusent l'embarquement."
+      },
+      {
+        "item": "Vaccin contre la fièvre jaune",
+        "status": "recommandé",
+        "note": "Conseillé, surtout pour la province de Misiones (chutes d'Iguazú), à faire avant le départ dans un centre agréé."
+      },
+      {
+        "item": "Assurance santé / assistance rapatriement",
+        "status": "recommandé",
+        "note": "France Diplomatie la juge impérative : les frais médicaux peuvent être très élevés et l'ambassade ne les prend pas en charge."
+      }
+    ],
+    "money": [
+      "Monnaie : peso argentin (ARS).",
+      "L'usage de toute autre monnaie n'est pas autorisé, même si c'est une pratique courante.",
+      "Reste vigilant lors des retraits aux distributeurs, de jour comme de nuit."
+    ],
+    "customs": [
+      "Le maté se partage en cercle : refuser n'est pas impoli, mais dire « merci » signifie qu'on n'en veut plus.",
+      "On se salue d'une bise, même entre hommes.",
+      "Le dîner commence rarement avant 21 h.",
+      "Évite les signes extérieurs de richesse (bijoux, appareils photo)."
+    ],
+    "laws": [
+      "La possession et le trafic de stupéfiants sont passibles de lourdes peines de prison.",
+      "La chasse d'espèces protégées et le transport non autorisé d'oiseaux sont des délits ; des tentatives d'export d'oiseaux ont mené à des détentions.",
+      "Il n'y a pas de convention de transfèrement avec la France : une peine de prison se purge en Argentine."
+    ],
+    "driving": "L'assurance des véhicules est obligatoire. Hors des axes principaux, de nombreuses pistes non asphaltées (« ripio ») demandent une conduite très prudente ; à Buenos Aires, la circulation est dense et dangereuse.",
+    "emergency": [
+      {
+        "label": "Police",
+        "number": "911"
+      },
+      {
+        "label": "Pompiers",
+        "number": "100"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Consulat général de France à Buenos Aires (ligne d'urgence 24h/24)",
+        "detail": "+54 9 11 4470 3202, à contacter en cas d'agression, après être passé à l'hôpital et avant de porter plainte."
+      },
+      {
+        "label": "Police touristique de Mendoza",
+        "detail": "Joignable via le 911 ou au +0261 413.21.35."
+      },
+      {
+        "label": "Ariane (inscription des voyageurs)",
+        "detail": "Inscris ton voyage sur pastel.diplomatie.gouv.fr/fildariane pour recevoir les alertes."
+      }
+    ]
+  }
 }

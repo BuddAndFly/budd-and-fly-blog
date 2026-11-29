@@ -237,5 +237,35 @@
       "q": "Quand partir à Wallis-et-Futuna ?",
       "a": "De mai à octobre, en saison sèche."
     }
-  ]
+  ],
+  "practical": {
+    "updated": null,
+    "source": {
+      "label": "Service-public.gouv.fr, documents d'identité pour voyager en avion",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F591"
+    },
+    "documents": [
+      {
+        "item": "Document d'identité",
+        "status": "obligatoire",
+        "note": "Un document d'identité en cours de validité ; une carte d'identité suffit."
+      },
+      {
+        "item": "Passeport",
+        "status": "selon les cas",
+        "note": "Obligatoire si ton vol transite par un pays étranger, avec les formalités du pays de transit ; vérifie l'itinéraire du vol avant de partir."
+      }
+    ],
+    "money": [
+      "Monnaie : franc pacifique (XPF)."
+    ],
+    "customs": [
+      "La coutume et les rois coutumiers tiennent une place importante.",
+      "Tenue couvrante dans les villages et le dimanche."
+    ],
+    "laws": [],
+    "driving": null,
+    "emergency": [],
+    "contacts": []
+  }
 }
