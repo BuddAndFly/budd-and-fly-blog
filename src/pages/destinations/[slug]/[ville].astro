@@ -26,7 +26,7 @@ const aName = (n: string) => {
 const at = aName(c.name);
 // Titre : la requête « que faire à … » d'abord, puis la gratuité si la place le permet (~60 caractères avec « | Budd&Fly »).
 const title = [`Que faire ${at} : visites, où dormir (guide gratuit)`, `Que faire ${at} : guide gratuit`, `Que faire ${at}`].find((t) => t.length <= 50) ?? `${c.name} : que faire, que voir`.replace(/ \(.*?\)/, '');
-const baseDesc = `${c.name} (${g.name}) : où dormir, que voir, nos lieux moins connus, où manger et comment se déplacer. ${c.nights} conseillées.`;
+const baseDesc = `${c.name} (${g.name}) : où dormir, que voir, nos lieux moins connus, où manger et comment se déplacer. Durée conseillée : ${c.nights.toLowerCase()}.`;
 const description = (baseDesc.length <= 140 ? `${baseDesc} Guide PDF gratuit.` : baseDesc).slice(0, 158);
 const url = new URL(`/destinations/${d.id}/${c.slug}/`, SITE.url).href;
 const jsonLd = [

@@ -323,10 +323,10 @@ const essentials = [
           <select name="duree">{[5, 7, 10, 14, 21].map((n) => <option value={n} selected={n === 10}>{n} jours</option>)}</select>
         </label>
         <label class="field">Mois de départ
-          <select name="mois">{g.months.map((_, i) => <option value={i}>{['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'][i]}</option>)}</select>
+          <select name="mois" data-next-month>{g.months.map((_, i) => <option value={i} selected={i === planMonth}>{['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'][i]}</option>)}</select>
         </label>
         <label class="field">Ton style
-          <select name="profil">{Object.entries(PROFILES).map(([id, p]) => <option value={id}>{p.name}</option>)}</select>
+          <select name="profil"><option value="">Peu importe</option>{Object.entries(PROFILES).map(([id, p]) => <option value={id}>{p.name}</option>)}</select>
         </label>
         <a href="/visa-voyageur/" class="small-link">Je ne sais pas : passer le Visa (2 min)</a>
         <button class="btn btn--accent btn--block" type="submit">
@@ -362,8 +362,10 @@ const essentials = [
     const form = box.querySelector<HTMLFormElement>('[data-planner-form]')!;
     const monthSel = form.elements.namedItem('mois') as HTMLSelectElement;
     const daysSel = form.elements.namedItem('duree') as HTMLSelectElement;
-    // Par défaut : le mois prochain, au moment de la visite.
+    // Par défaut : le mois prochain, au moment de la visite (planificateur et formulaire PDF).
     monthSel.value = String((new Date().getMonth() + 1) % 12);
+    const pdfMonth = document.querySelector<HTMLSelectElement>('[data-next-month]');
+    if (pdfMonth) pdfMonth.value = monthSel.value;
     const update = () => {
       const m = Number(monthSel.value);
       const n = Number(daysSel.value);

@@ -22,6 +22,8 @@ export const legacyRedirects = {
   '/pays': '/destinations/',
   '/recherche': '/destinations/',
   '/quiz': '/visa-voyageur/',
+  // Index des pages continent : la liste complète des guides gratuits.
+  '/guides-gratuits': '/destinations/',
   // Le profil « Voyageur lent » s'appelle désormais « Flâneur ».
   '/visa-voyageur/lent': '/visa-voyageur/flaneur/',
   '/rejoindre': '/app',

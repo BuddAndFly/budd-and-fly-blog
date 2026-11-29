@@ -37,7 +37,7 @@ const jsonLd = [
     mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   },
 ];
-const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’'\-]/g, ' ').replace(/\s+/g, ' ').trim();
 ---
 <Base title={`Guides de voyage gratuits en PDF : ${destinations.length} destinations`} description={`${destinations.length} guides de voyage gratuits en PDF, sans inscription : formalités vérifiées, meilleure saison, villes et itinéraires. À lire en ligne ou à imprimer.`} jsonLd={jsonLd}>
   <section class="hero hero--plain head">
@@ -89,7 +89,7 @@ const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCa
   const groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
   const count = document.querySelector('[data-count]');
   const months = ['janvier','fevrier','mars','avril','mai','juin','juillet','aout','septembre','octobre','novembre','decembre'];
-  const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’'\-]/g, ' ').replace(/\s+/g, ' ').trim();
   if (form) {
     const params = new URLSearchParams(location.search);
     (form.elements.namedItem('q') as HTMLInputElement).value = params.get('q') ?? '';

@@ -10,8 +10,15 @@ const picks = Object.fromEntries(
   Object.keys(PROFILES).map((p) => [
     p,
     all
-      .map((d) => ({ slug: d.id, name: d.data.name, img: d.data.hero?.src ?? null, cities: d.data.cities.filter((c) => c.for.includes(p as never) || c.for.includes('tous')).map((c) => c.name) }))
+      .filter((d) => !d.data.advisory)
+      .map((d) => {
+        const own = d.data.cities.filter((c) => c.for.includes(p as never));
+        const shared = d.data.cities.filter((c) => c.for.includes('tous'));
+        // Score : étapes pensées pour ce profil (fortement), puis étapes « tous les profils ».
+        return { slug: d.id, name: d.data.name, img: d.data.hero?.src?.replace(/\.jpe?g$/i, '-400.webp') ?? null, fallback: d.data.hero?.src ?? null, cities: [...own, ...shared].map((c) => c.name).slice(0, 3), score: own.length * 3 + shared.length - d.data.priority / 1000 };
+      })
       .filter((x) => x.cities.length > 0)
+      .sort((a, b) => b.score - a.score)
       .slice(0, 4),
   ]),
 );
@@ -77,7 +84,7 @@ const picks = Object.fromEntries(
       <button type="button" class="back" data-restart>Recommencer le test</button>
     </section>
   </div>
-  <script type="application/json" id="visa-picks" set:html={JSON.stringify(picks)} />
+  <script type="application/json" id="visa-picks" set:html={JSON.stringify(picks).replace(/</g, '\\u003c')} />
 </Base>
 
 <script>
@@ -86,7 +93,7 @@ const picks = Object.fromEntries(
   const root = document.querySelector<HTMLElement>('[data-visa]')!;
   const screens = [...root.querySelectorAll<HTMLElement>('[data-screen]')];
   const bar = root.querySelector<HTMLElement>('[data-bar]')!;
-  const picks = JSON.parse(document.getElementById('visa-picks')!.textContent ?? '{}') as Record<string, { slug: string; name: string; img: string | null; cities: string[] }[]>;
+  const picks = JSON.parse(document.getElementById('visa-picks')!.textContent ?? '{}') as Record<string, { slug: string; name: string; img: string | null; fallback: string | null; cities: string[] }[]>;
   const answers: (Option | undefined)[] = [];
 
   const show = (id: string) => {
@@ -124,6 +131,7 @@ const picks = Object.fromEntries(
       if (d.img) {
         const img = document.createElement('img');
         img.src = d.img; img.alt = ''; img.loading = 'lazy';
+        if (d.fallback) img.onerror = () => { img.onerror = null; img.src = d.fallback!; };
         a.append(img);
       }
       const span = document.createElement('span');
@@ -162,8 +170,11 @@ const picks = Object.fromEntries(
     const name = root.querySelector('[data-r-name]')!.textContent;
     const url = new URL(root.querySelector<HTMLAnchorElement>('[data-r-link]')!.href, location.href).href;
     const text = `Mon Visa Budd&Fly : ${name}. Et toi, quel voyageur es-tu ?`;
-    if (navigator.share) { try { await navigator.share({ title: 'Mon Visa Budd&Fly', text, url }); } catch { /* annulé */ } }
-    else { await navigator.clipboard.writeText(`${text} ${url}`); (root.querySelector('[data-share]') as HTMLElement).textContent = 'Lien copié'; }
+    const btn = root.querySelector('[data-share]') as HTMLElement;
+    try {
+      if (navigator.share) await navigator.share({ title: 'Mon Visa Budd&Fly', text, url });
+      else { await navigator.clipboard.writeText(`${text} ${url}`); btn.textContent = 'Lien copié ✓'; setTimeout(() => (btn.textContent = 'Partager mon Visa'), 2000); }
+    } catch { /* partage annulé ou presse-papiers refusé */ }
   });
 </script>
 
