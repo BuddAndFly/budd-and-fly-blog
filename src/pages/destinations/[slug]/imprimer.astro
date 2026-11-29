@@ -5,6 +5,7 @@
  * Non indexée : c'est la page guide qui doit apparaître dans Google.
  */
 import QRCode from 'qrcode';
+import { smallSrc } from '@/lib/img';
 import Base from '@/layouts/Base.astro';
 import { getDestinations, profileLabel, frDate, type Destination } from '@/lib/content';
 import { MONTHS, RATING_LABEL, SITE } from '@/data/site';
@@ -29,7 +30,7 @@ const progData = {
   itineraries: g.itineraries.map((it) => ({ days: it.days, places: it.steps.map((st) => st.place) })),
 };
 ---
-<Base title={`Guide ${g.name} à imprimer`} description={g.seo.description} noindex bare>
+<Base title={`Guide de voyage ${g.name} gratuit (PDF)`} description={g.seo.description} noindex bare>
   <div class="toolbar">
     <div>
       <strong>Ton guide {g.name} est prêt.</strong>
@@ -44,7 +45,7 @@ const progData = {
   <div class="doc" data-guide data-profile="" data-month="">
     <!-- Couverture -->
     <section class="page cover">
-      {g.hero && <img src={g.hero.src} alt={g.hero.alt} class="cover__img" />}
+      {g.hero && <img src={smallSrc(g.hero.src)} alt={g.hero.alt} class="cover__img" />}
       <div class="cover__shade"></div>
       <div class="cover__top"><span class="cover__brand"><img src="/logo-buddfly.png" alt="" width="34" height="34" />Budd&amp;Fly</span><span>Guide gratuit · mis à jour le {updated}</span></div>
       <div class="cover__title">
@@ -169,7 +170,7 @@ const progData = {
     {g.cities.map((c) => (
       <section class="page city" data-city-for={c.for.join(' ')}>
         <header class="ph"><span>{g.name}</span><span>{c.name}</span></header>
-        {c.photo && <img src={c.photo.src} alt={c.photo.alt} class="city__img" />}
+        {c.photo && <img src={smallSrc(c.photo.src)} alt={c.photo.alt} class="city__img" />}
         <div class="city__head"><h2>{c.name}</h2><span class="badge" data-match>Pour toi</span></div>
         <p class="small">{c.nights} · idéal pour : {c.for.map(profileLabel).join(', ')}{c.photo?.credit && <> · photo {c.photo.credit.author}, {c.photo.credit.license}</>}</p>
         <p class="lead lead--sm">{c.summary}</p>

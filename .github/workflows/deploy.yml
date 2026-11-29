@@ -26,12 +26,23 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Navigateur sans interface, pour générer les PDF des guides (scripts/pdf.mjs).
+      - run: npx playwright-core install --with-deps chromium-headless-shell
       # Images de partage (scripts/og.mjs) : réutilisées d'un déploiement à l'autre, seules les nouvelles sont générées.
       - uses: actions/cache@v4
         with:
           path: public/og
           key: og-${{ hashFiles('scripts/og.mjs', 'src/content/destinations/**', 'public/images/destinations/**') }}
           restore-keys: og-
+      # Variantes d'images (WebP, JPEG d'impression) et PDF des guides : réutilisés d'un déploiement à l'autre.
+      - uses: actions/cache@v4
+        with:
+          path: |
+            public/images/**/*.webp
+            public/images/**/*-print.jpg
+            .cache
+          key: media-${{ hashFiles('scripts/images.mjs', 'scripts/pdf.mjs', 'public/images/**/*.jpg', 'src/content/destinations/**', 'src/pages/destinations/**', 'src/lib/**', 'src/styles/**') }}
+          restore-keys: media-
       - name: Compiler le site
         run: npm run build
         env:

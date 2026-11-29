@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/images.mjs && node scripts/og.mjs && astro build",
+    "build": "node scripts/images.mjs && node scripts/og.mjs && astro build && node scripts/pdf.mjs",
     "preview": "astro preview",
     "check": "astro check",
     "images": "node scripts/images.mjs"
@@ -21,6 +21,7 @@
     "@expo-google-fonts/dm-serif-display": "^0.4.2",
     "@expo-google-fonts/plus-jakarta-sans": "^0.4.2",
     "@resvg/resvg-js": "^2.6.2",
+    "playwright-core": "1.63.0",
     "sharp": "^0.35.6"
   }
 }

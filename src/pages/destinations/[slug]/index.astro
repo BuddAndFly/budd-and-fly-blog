@@ -352,8 +352,9 @@ const essentials = [
         <a href="/visa-voyageur/" class="small-link">Je ne sais pas : passer le Visa (2 min)</a>
         <button class="btn btn--accent btn--block" type="submit">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>
-          Télécharger le guide gratuit
+          Créer mon guide personnalisé
         </button>
+        <a class="btn btn--outline btn--block" href={`/pdf/${d.id}.pdf`} download={`guide-${d.id}-budd-and-fly.pdf`}>Télécharger le PDF prêt (10 jours)</a>
       </form>
 
       <nav class="toc" aria-label="Sommaire">

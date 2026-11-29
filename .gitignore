@@ -18,3 +18,7 @@ public/images/blog/*-[0-9]-1600.webp
 
 # Images de partage générées au build (scripts/og.mjs)
 public/og/
+
+# PDF générés au build (scripts/pdf.mjs)
+.cache/
+public/images/**/*-print.jpg
