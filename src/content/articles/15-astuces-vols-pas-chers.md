@@ -1,7 +1,7 @@
 ---
 title: "Vols pas chers : 15 astuces pour payer moins cher son billet"
 seoTitle: "Vols pas chers : 15 astuces qui fonctionnent vraiment"
-description: "Dates souples, alertes de prix, escales, bagages, droits des passagers : 15 astuces concrètes pour payer ton billet d'avion moins cher, sans mauvaise surprise."
+description: "Dates souples, alertes de prix, escales, bagages, droits des passagers : 15 astuces concrètes pour payer ton billet d'avion moins cher."
 category: "Petits budgets"
 status: "valide"
 publishedAt: "2026-11-25"
