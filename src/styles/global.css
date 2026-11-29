@@ -83,6 +83,8 @@ p { margin: 0; }
 .hero__date::before, .hero__date::after { content: ''; width: 36px; height: 1px; background: currentColor; }
 .credit { position: absolute; right: 14px; bottom: 10px; z-index: 1; font-size: 12px; color: #fff; opacity: .92; }
 .credit a { color: #fff; }
+/* Accueil sur mobile : le formulaire de recherche chevauche le bas de la photo, le crédit passe en haut. */
+@media (max-width: 700px) { .home-hero .credit { top: 10px; bottom: auto; } }
 
 /* Tuiles photo encadrées d'un liseré blanc */
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px; }

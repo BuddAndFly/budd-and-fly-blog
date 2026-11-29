@@ -65,10 +65,11 @@ const jsonLd = [
     dateModified: g.updatedAt,
     mainEntityOfPage: url,
     image: g.hero ? new URL(g.hero.src, SITE.url).href : undefined,
-    author: g.author ? { '@type': 'Person', name: g.author.name } : { '@type': 'Organization', name: SITE.name },
-    publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: new URL('/logo-buddfly.png', SITE.url).href } },
-    about: { '@type': 'TouristDestination', name: g.name, containedInPlace: { '@type': 'Place', name: g.continent }, touristType: ['Voyageurs solo', 'Couples', 'Petits budgets', 'Familles'] },
-    keywords: ['guide de voyage ' + g.name + ' gratuit', 'guide ' + g.name + ' PDF gratuit', 'voyage ' + g.name, 'guide de voyage ' + g.name, 'que voir ' + g.prep, 'quand partir ' + g.prep, 'visa ' + g.name].join(', '),
+    author: g.author ? { '@type': 'Person', name: g.author.name } : { '@id': `${SITE.url}/#organisation` },
+    editor: { '@id': `${SITE.url}/#kelly-assouline` },
+    publisher: { '@id': `${SITE.url}/#organisation` },
+    citation: [g.entry.source.url, g.health.source.url, ...(g.safety ? [g.safety.source.url] : [])].filter((u, i, a) => a.indexOf(u) === i),
+    about: { '@type': 'TouristDestination', name: g.name, containedInPlace: { '@type': 'Place', name: g.continent } },
   },
   {
     '@context': 'https://schema.org',
@@ -128,7 +129,7 @@ const essentials = [
       )}
       <div class="intro">
         <p class="byline">
-          {g.author ? <>Par <strong>{g.author.name}</strong>, {g.author.role}</> : <>Par <strong>la rédaction Budd&amp;Fly</strong></>}
+          {g.author ? <>Par <strong>{g.author.name}</strong>, {g.author.role}</> : <>Par <a href="/a-propos/"><strong>la rédaction Budd&amp;Fly</strong></a> · sources officielles citées et datées</>}
           {g.reviewer && <> · Relu par {g.reviewer.name} le {frDate(g.reviewer.date)}</>}
         </p>
         <p class="lead">{g.summary}</p>

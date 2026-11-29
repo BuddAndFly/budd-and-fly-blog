@@ -18,6 +18,14 @@ export const SITE = {
 export const VERIFY = { google: '', bing: '', pinterest: '' } as const;
 
 /**
+ * Mesure d'audience sans cookie (pas de bandeau de consentement nécessaire, selon la configuration CNIL de l'outil).
+ * Plausible : mettre le domaine dans plausible ('buddandfly.com'). Umami : mettre le « Website ID » dans umami.
+ * Tant que les deux sont vides, aucun script n'est chargé et rien n'est mesuré.
+ * Événements envoyés : « Testeur » (clic vers l'inscription), « PDF » (téléchargement), « Visa » (test terminé, avec le profil).
+ */
+export const ANALYTICS = { plausible: '', umami: '' } as const;
+
+/**
  * Les brouillons sont visibles seulement quand SHOW_DRAFTS=true (aperçu de relecture).
  * En production, seuls les guides validés par une personne sont publiés et indexés.
  */

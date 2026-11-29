@@ -44,8 +44,9 @@ const jsonLd = [
     '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.description, inLanguage: 'fr', isAccessibleForFree: true,
     datePublished: p.publishedAt, dateModified: p.updatedAt, mainEntityOfPage: url,
     image: p.hero ? new URL(p.hero.src, SITE.url).href : undefined,
-    author: p.author ? { '@type': 'Person', name: p.author.name } : { '@type': 'Organization', name: SITE.name },
-    publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: new URL('/logo-buddfly.png', SITE.url).href } },
+    author: p.author ? { '@type': 'Person', name: p.author.name } : { '@id': `${SITE.url}/#organisation` },
+    editor: { '@id': `${SITE.url}/#kelly-assouline` },
+    publisher: { '@id': `${SITE.url}/#organisation` },
   },
   ...(p.faq.length ? [{
     '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -65,7 +66,7 @@ const jsonLd = [
     <nav aria-label="Fil d'Ariane" class="kicker"><a href="/blog/">Le blog</a> / <a href={`/blog/categorie/${cat.slug}/`}>{p.category}</a></nav>
     <h1>{p.title}</h1>
     <p class="meta">
-      {p.author ? <>Par <strong>{p.author.name}</strong></> : <>Par <strong>la rédaction Budd&amp;Fly</strong></>}
+      {p.author ? <>Par <strong>{p.author.name}</strong></> : <>Par <a href="/a-propos/"><strong>la rédaction Budd&amp;Fly</strong></a></>}
       {' · '}Mis à jour le {frDate(p.updatedAt)}
     </p>
   </header>

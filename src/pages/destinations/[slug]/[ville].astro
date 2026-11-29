@@ -25,7 +25,10 @@ const aName = (n: string) => {
 };
 const at = aName(c.name);
 // Titre : la requête « que faire à … » d'abord, puis la gratuité si la place le permet (~60 caractères avec « | Budd&Fly »).
-const title = [`Que faire ${at} : visites, où dormir (guide gratuit)`, `Que faire ${at} : guide gratuit`, `Que faire ${at}`].find((t) => t.length <= 50) ?? `${c.name} : que faire, que voir`.replace(/ \(.*?\)/, '');
+// Noms génériques (« Grande-Terre », « La côte est ») : on ajoute le pays pour un titre unique.
+const generic = !c.name.toLowerCase().includes(g.name.toLowerCase()) && /^(la |le |les |l')?(côte|grande|petite|nord|sud|est|ouest|centre|îles?|plages?)/i.test(c.name);
+const at2 = generic ? `${at} (${g.name})` : at;
+const title = [`Que faire ${at2} : visites, où dormir (guide gratuit)`, `Que faire ${at2} : guide gratuit`, `Que faire ${at2}`].find((t) => t.length <= 50) ?? `${c.name.replace(/ \(.*?\)/, '')} (${g.name}) : que faire`.slice(0, 55);
 const baseDesc = `${c.name} (${g.name}) : où dormir, que voir, nos lieux moins connus, où manger et comment se déplacer. Durée conseillée : ${c.nights.toLowerCase()}.`;
 const description = (baseDesc.length <= 140 ? `${baseDesc} Guide PDF gratuit.` : baseDesc).slice(0, 158);
 const url = new URL(`/destinations/${d.id}/${c.slug}/`, SITE.url).href;
@@ -33,7 +36,8 @@ const jsonLd = [
   {
     '@context': 'https://schema.org', '@type': 'Article', headline: title, description, inLanguage: 'fr', isAccessibleForFree: true, dateModified: g.updatedAt, mainEntityOfPage: url,
     image: c.photo ? new URL(c.photo.src, SITE.url).href : undefined,
-    author: g.author ? { '@type': 'Person', name: g.author.name } : { '@type': 'Organization', name: SITE.name },
+    author: g.author ? { '@type': 'Person', name: g.author.name } : { '@id': `${SITE.url}/#organisation` },
+    publisher: { '@id': `${SITE.url}/#organisation` },
     about: { '@type': 'City', name: c.name, containedInPlace: { '@type': 'Country', name: g.name } },
   },
   {

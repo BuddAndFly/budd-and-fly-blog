@@ -156,6 +156,7 @@ const picks = Object.fromEntries(
         const { profile, scores } = computeVisa(answers.filter(Boolean) as Option[]);
         render(profile, scores);
         show('result');
+        document.dispatchEvent(new CustomEvent('visa:result', { detail: profile }));
       }
     }),
   );
