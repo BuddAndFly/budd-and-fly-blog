@@ -127,7 +127,10 @@ const articles = defineCollection({
     enBref: z.array(z.string()).default([]),
     conseil: z.string().nullable().default(null),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
-    images: z.array(photo).max(3).default([]),
+    images: z.array(photo).max(6).default([]),
+    /** Galerie en mosaïque affichée après « En bref » (titre dans galleryTitle). */
+    gallery: z.array(photo).max(9).default([]),
+    galleryTitle: z.string().nullable().default(null),
     /** Article mis en avant en tête du blog et sur l'accueil. */
     featured: z.boolean().default(false),
   }),
