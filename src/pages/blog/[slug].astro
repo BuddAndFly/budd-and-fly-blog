@@ -161,6 +161,9 @@ const jsonLd = [
         <div class="rows">{related.map((r) => <a class="row" href={`/blog/${r.id}/`}><span class="row__title">{r.data.title}</span><span class="tag">Lire</span></a>)}</div>
       </section>
     )}
+    {p.legal.length > 0 && (
+      <p class="legal-note">{p.legal.map((l, i) => <>{i > 0 && ' · '}{l.href ? <a href={l.href}>{l.label}</a> : l.label}</>)}</p>
+    )}
   </div>
 </Base>
 
@@ -199,4 +202,7 @@ const jsonLd = [
   .gallery__item--wide img { aspect-ratio: 16 / 9; }
   .gallery__item figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 10px 8px; font-size: 12.5px; line-height: 1.35; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.72)); }
   .gallery__credit, .gallery__credit a { color: rgba(255,255,255,.85); }
+
+  .legal-note { margin: 40px 0 0; font-size: 11px; line-height: 1.5; color: var(--muted); }
+  .legal-note a { color: inherit; }
 </style>

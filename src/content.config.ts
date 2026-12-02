@@ -131,6 +131,8 @@ const articles = defineCollection({
     /** Galerie en mosaïque affichée après « En bref » (titre dans galleryTitle). */
     gallery: z.array(photo).max(9).default([]),
     galleryTitle: z.string().nullable().default(null),
+    /** Mentions et liens légaux affichés en tout petit en bas de la page. */
+    legal: z.array(z.object({ label: z.string(), href: z.string().nullable().default(null) })).default([]),
     /** Article mis en avant en tête du blog et sur l'accueil. */
     featured: z.boolean().default(false),
   }),
