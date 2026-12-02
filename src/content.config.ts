@@ -128,6 +128,8 @@ const articles = defineCollection({
     conseil: z.string().nullable().default(null),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     images: z.array(photo).max(3).default([]),
+    /** Article mis en avant en tête du blog et sur l'accueil. */
+    featured: z.boolean().default(false),
   }),
 });
 

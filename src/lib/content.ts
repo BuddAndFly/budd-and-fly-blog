@@ -17,7 +17,7 @@ export async function getArticles() {
   const all = await getCollection('articles');
   return all
     .filter((a) => SHOW_DRAFTS || a.data.status === 'valide')
-    .sort((a, b) => b.data.publishedAt.localeCompare(a.data.publishedAt));
+    .sort((a, b) => Number(b.data.featured) - Number(a.data.featured) || b.data.publishedAt.localeCompare(a.data.publishedAt));
 }
 
 export const isDraft = (e: { data: { status: string } }) => e.data.status !== 'valide';

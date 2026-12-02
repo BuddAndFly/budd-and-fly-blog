@@ -3,6 +3,7 @@ import { EARLY_ACCESS } from '@/data/early-access.mjs';
 import { webpSet } from '@/lib/img';
 import Base from '@/layouts/Base.astro';
 import GuideCard from '@/components/GuideCard.astro';
+import ContestBanner from '@/components/ContestBanner.astro';
 import { getDestinations, getArticles, frDate } from '@/lib/content';
 import { MONTHS, SITE, CATEGORIES } from '@/data/site';
 import { PROFILES } from '@/data/visa';
@@ -59,6 +60,8 @@ const jsonLd: object[] = [];
       <button class="btn btn--accent" type="submit">Chercher</button>
     </form>
   </div>
+
+  <div class="wrap section home-contest"><ContestBanner /></div>
 
   <section class="wrap section">
     <div class="rule-title"><h2>Quel voyage te ressemble ?</h2></div>

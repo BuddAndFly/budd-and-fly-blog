@@ -1,6 +1,7 @@
 ---
 import Base from '@/layouts/Base.astro';
 import PostList from '@/components/PostList.astro';
+import ContestBanner from '@/components/ContestBanner.astro';
 import { getArticles } from '@/lib/content';
 import { CATEGORIES } from '@/data/site';
 const articles = await getArticles();
@@ -14,10 +15,12 @@ const articles = await getArticles();
       <nav class="cats" aria-label="Catégories">{CATEGORIES.map((c) => <a href={`/blog/categorie/${c.slug}/`}>{c.name}</a>)}</nav>
     </div>
   </section>
+  <div class="wrap section featured"><ContestBanner /></div>
   <div class="wrap section"><PostList articles={articles} /></div>
 </Base>
 <style>
   .head { min-height: 0; }
+  .featured { padding-bottom: 0; }
   .blog-intro { max-width: 620px; margin: 0 auto; color: var(--muted); font-size: 17px; }
   .cats { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
   .cats a { border: 1px solid var(--line-strong); padding: 8px 16px; text-decoration: none; font-size: 14px; font-weight: 600; }

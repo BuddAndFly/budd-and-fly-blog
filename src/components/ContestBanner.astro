@@ -1,0 +1,40 @@
+---
+// Mise en avant du jeu-concours Londres (accueil et blog). Masquée automatiquement après la clôture.
+import { webpSet } from '@/lib/img';
+import { CONTEST } from '@/data/contest';
+const over = Date.now() > Date.parse(CONTEST.end);
+const img = '/images/blog/londres-studio-harry-potter-noel-jeu-concours-hero.jpg';
+---
+{!over && (
+  <a class="contest" href={CONTEST.article} data-contest-end={CONTEST.end}>
+    <span class="contest__img">
+      <picture>{webpSet(img) && <source type="image/webp" srcset={webpSet(img)} sizes="(max-width: 700px) 100vw, 560px" />}<img src={img} alt="Les illuminations de Noël de Regent Street, à Londres" loading="lazy" width="800" height="533" /></picture>
+      <span class="contest__ribbon">Jeu-concours</span>
+    </span>
+    <span class="contest__body">
+      <span class="kicker">Spécial Noël · jusqu'au 9 janvier 2027</span>
+      <span class="contest__title">Londres et le Studio Harry Potter : gagne ton séjour pour 2</span>
+      <span class="contest__text">Aller-retour, une nuit d'hôtel et 2 billets pour le Warner Bros. Studio Tour London, d'une valeur de 1 000 € TTC. Et notre guide pour y aller avec un budget mini.</span>
+      <span class="contest__cta">Découvrir et participer →</span>
+    </span>
+  </a>
+)}
+<script>
+  // Le site n'est pas forcément republié à la clôture : on masque aussi le bandeau côté navigateur.
+  document.querySelectorAll<HTMLElement>('[data-contest-end]').forEach((el) => {
+    if (Date.now() > Date.parse(el.dataset.contestEnd ?? '')) el.remove();
+  });
+</script>
+<style>
+  .contest { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 0; background: var(--night); color: #fff; text-decoration: none; overflow: hidden; border-radius: 6px; }
+  .contest__img { position: relative; display: block; min-height: 240px; }
+  .contest__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .contest__ribbon { position: absolute; top: 14px; left: 14px; padding: 6px 12px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+  .contest__body { display: flex; flex-direction: column; gap: 10px; padding: 28px; justify-content: center; }
+  .contest__body .kicker { color: #cfe6d6; }
+  .contest__title { font-family: var(--serif); font-size: clamp(24px, 3vw, 34px); line-height: 1.15; }
+  .contest__text { opacity: .9; }
+  .contest__cta { font-weight: 700; color: #fff; text-decoration: underline; }
+  .contest:hover .contest__cta { color: #cfe6d6; }
+  @media (max-width: 700px) { .contest { grid-template-columns: 1fr; } .contest__img { min-height: 200px; } .contest__body { padding: 20px; } }
+</style>

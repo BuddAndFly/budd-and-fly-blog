@@ -1,0 +1,43 @@
+---
+import Page from '@/layouts/Page.astro';
+import { CONTEST } from '@/data/contest';
+---
+<Page title="Jeu-concours : un séjour à Londres pour 2 à gagner" heading="Gagne un séjour à Londres pour 2" kicker="Jeu-concours Budd&Fly" description="Jeu-concours Budd&Fly du 3 décembre 2026 au 9 janvier 2027 : un séjour pour 2 à Londres avec 2 billets pour le Studio Tour Harry Potter. Conditions et règlement.">
+  <p class="muted" slot="intro">Du 3 décembre 2026 au 9 janvier 2027 · Tirage au sort le 10 janvier 2027 · Participation gratuite</p>
+
+  <h2>Le lot</h2>
+  <p>Un séjour à Londres pour 2 personnes, d'une valeur estimée de 1 000 € TTC, comprenant :</p>
+  <ul>
+    <li>l'aller-retour depuis la France métropolitaine ;</li>
+    <li>une nuit d'hôtel ;</li>
+    <li>2 billets pour le Warner Bros. Studio Tour London – The Making of Harry Potter.</li>
+  </ul>
+  <p>Le séjour est valable 6 mois, jusqu'au 30 juin 2027.</p>
+
+  <h2>Comment participer</h2>
+  <ol>
+    <li>Abonne-toi à <a href={CONTEST.instagram} target="_blank" rel="noopener">@buddandfly sur Instagram</a>.</li>
+    <li>Aime le post du jeu-concours.</li>
+    <li>Partage-le en story ou sur ton profil.</li>
+    <li>Commente <strong>LONDRES</strong> (ou LONDRE) en identifiant 2 ami(e)s : tu reçois en message privé le lien du formulaire et nos guides gratuits.</li>
+    <li>Remplis le <a href={CONTEST.form} target="_blank" rel="noopener">formulaire de participation</a>.</li>
+  </ol>
+  <p><strong>Plus de chances :</strong> chaque nouveau commentaire avec 2 nouveaux amis identifiés et chaque partage supplémentaire compte comme une participation de plus.</p>
+  <p><a class="btn btn--accent" href={CONTEST.form} target="_blank" rel="noopener">Remplir le formulaire de participation</a></p>
+
+  <h2 id="conditions">Conditions essentielles du règlement</h2>
+  <ul>
+    <li><strong>Organisateur</strong> : BUDDANDFLY SAS, RCS Nice 101 256 006, 18 rue Masséna, bureau 3, 06000 Nice.</li>
+    <li><strong>Dates</strong> : du 3 décembre 2026 au 9 janvier 2027 inclus. Tirage au sort le 10 janvier 2027 parmi les participations valides.</li>
+    <li><strong>Qui peut participer</strong> : les personnes physiques majeures (18 ans et plus) résidant en France métropolitaine, à l'exception du personnel de Budd&amp;Fly et de leurs familles.</li>
+    <li><strong>Participation gratuite</strong>, sans obligation d'achat.</li>
+    <li><strong>Gagnant</strong> : contacté par message privé Instagram et par e-mail, avec l'adresse indiquée dans le formulaire.</li>
+    <li><strong>Lot</strong> : il ne peut être ni échangé, ni remboursé contre sa valeur en argent. Les formalités d'entrée au Royaume-Uni (passeport, autorisation électronique ETA) restent à la charge des voyageurs.</li>
+    <li><strong>Données personnelles</strong> : les informations du formulaire sont utilisées par BUDDANDFLY pour gérer le jeu-concours et, si tu le choisis, ton inscription comme testeur de l'appli. Tu peux y accéder, les rectifier ou demander leur suppression en écrivant à <a href="mailto:contact@buddandfly.com">contact@buddandfly.com</a>. Voir aussi notre page <a href="/confidentialite/">Confidentialité</a>.</li>
+  </ul>
+  <p>Le règlement complet peut être obtenu sur simple demande à <a href="mailto:contact@buddandfly.com">contact@buddandfly.com</a>.</p>
+  <p class="muted">Ce jeu n'est ni organisé, ni parrainé, ni géré par Instagram ou Meta, qui ne sont pas responsables de son déroulement. Budd&amp;Fly n'est pas affilié à Warner Bros. Entertainment ; Harry Potter et Warner Bros. Studio Tour London sont des marques de leurs propriétaires respectifs.</p>
+
+  <h2>Préparer ton voyage à Londres</h2>
+  <p>Accès au Studio Tour, prix officiels des billets, budget minimum et papiers : tout est dans notre article <a href="/blog/londres-studio-harry-potter-noel-jeu-concours/">Londres et le Studio Harry Potter à Noël</a>, et dans le <a href="/destinations/royaume-uni/">guide gratuit du Royaume-Uni</a>.</p>
+</Page>
