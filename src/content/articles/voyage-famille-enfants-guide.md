@@ -11,7 +11,7 @@ hero:
   src: "/images/blog/voyage-famille-enfants-guide-hero.jpg"
   alt: "La plage de Dona Ana et ses falaises dorées au-dessus d'une eau turquoise, en Algarve"
   credit:
-    author: "Chrismatos ♥90% OFF, sorry"
+    author: "Chrismatos"
     license: "CC BY 2.0"
     url: "https://www.flickr.com/photos/31318464@N02/9027664054"
 destinations: ["portugal", "espagne", "croatie", "japon", "costa-rica", "ile-maurice", "canada"]
