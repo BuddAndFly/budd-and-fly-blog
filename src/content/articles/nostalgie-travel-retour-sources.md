@@ -7,13 +7,7 @@ status: "valide"
 publishedAt: "2026-02-03"
 updatedAt: "2026-12-03"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
-hero:
-  src: "/images/destinations/belgique/hero.jpg"
-  alt: "Le quai du Rosaire à Bruges"
-  credit:
-    author: "Ank Kumar"
-    license: "CC BY-SA 4.0"
-    url: "https://commons.wikimedia.org/wiki/File:Rozenhoedkaai_(canal)_and_Belfry_of_Bruges,_Bruges,_Belgium_(Ank_Kumar,_Infosys_Limited)_09.jpg"
+hero: null
 destinations: ["belgique", "luxembourg", "suisse", "pays-bas"]
 images: [{"src": "/images/destinations/luxembourg/hero.jpg", "alt": "Le quartier du Grund vu de la Corniche, à Luxembourg", "credit": {"author": "Cayambe", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/w/index.php?curid=69103916"}}, {"src": "/images/destinations/suisse/hero.jpg", "alt": "Le Cervin au-dessus de Zermatt", "credit": {"author": "Roy Egloff", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:CH.VS.Zermatt_2021-10-17_Matterhorn_8726.jpg"}}, {"src": "/images/destinations/pays-bas/hero.jpg", "alt": "Les canaux d'Amsterdam", "credit": {"author": "Basile Morin", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Water_reflection_of_canal_houses_at_blue_hour_in_Damrak_Amsterdam_the_Netherlands.jpg"}}]
 enBref: ["Revenir sur les lieux de son enfance est un voyage à part entière, qui mérite d'être préparé comme n'importe quel autre.", "La Belgique, le Luxembourg, la Suisse et les Pays-Bas se rejoignent en train et dépaysent bien plus qu'on ne l'imagine, avec une meilleure période d'avril à septembre (et l'hiver pour le ski en Suisse).", "Attention, la Belgique ne reconnaît pas les cartes d'identité françaises prolongées de 5 ans, selon France Diplomatie (21 octobre 2026).", "Au Luxembourg, bus, trams et trains en 2e classe sont gratuits dans tout le pays."]
