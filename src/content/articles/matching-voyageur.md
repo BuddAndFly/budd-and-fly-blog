@@ -1,11 +1,11 @@
 ---
 title: "Comment Budd&Fly trouvera le compagnon de voyage qui te ressemble"
 seoTitle: "Trouver un co-voyageur compatible : le matching Budd&Fly"
-description: "Visa voyageur, profils vérifiés, indice de compatibilité : comment l'appli Budd&Fly, en test, mettra en relation des voyageurs qui se ressemblent."
+description: "Visa voyageur, profils vérifiés, indice de compatibilité : comment l'appli Budd&Fly, encore en test, mettra en relation des voyageurs qui se ressemblent."
 category: "Partir à deux"
 status: "valide"
 publishedAt: "2026-03-03"
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-03"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/compagnon-de-voyage.jpg"
@@ -16,82 +16,68 @@ hero:
     url: "https://commons.wikimedia.org/wiki/File:Two_hikers_on_the_Grotto_Falls_trail_-432_Custer_Gallatin_NF_3W6A3459_(53255614730).jpg"
 destinations: []
 images: [{"src": "/images/blog/matching-voyageur-img1.jpg", "alt": "Coucher de soleil sur la mer", "credit": {"author": "Dawn Huczek", "license": "CC BY 2.0", "url": "https://www.flickr.com/photos/31064702@N05/3700284435"}}]
-enBref: ["L'appli Budd&Fly est en phase de test : elle n'est pas encore disponible au public.", "Elle partira de ta façon de voyager, mesurée par le Visa voyageur : dix questions, six jauges, quatre profils.", "Chaque membre devra vérifier son profil par selfie, une étape qui vise à réduire les faux profils.", "L'appli affichera un indice de compatibilité avec chaque voyage publié, en rendant les écarts visibles.", "Elle ne remplacera ni une vraie discussion avant le départ, ni la prudence."]
-conseil: "Fais dès maintenant le Visa voyageur et garde ton profil : il servira de base à ta compatibilité dans l'appli, et il t'aide déjà à poser les bonnes questions à un futur compagnon de route."
-faq: [{"q": "L'application Budd&Fly est-elle disponible ?", "a": "Pas encore : l'appli Budd&Fly est en phase de test. Tu peux t'inscrire comme testeur via le formulaire du site pour obtenir un accès anticipé gratuit, dans la limite des places."}, {"q": "Comment fonctionnera la compatibilité sur Budd&Fly ?", "a": "L'appli comparera les six jauges du Visa voyageur (rythme, organisation, confort, vie en groupe, horaires, soirées) et les voyages publiés, puis affichera un indice de compatibilité. Les écarts seront visibles, pour savoir tout de suite de quoi parler avant de partir."}, {"q": "Les profils seront-ils vérifiés ?", "a": "Oui, chaque membre devra vérifier son profil par selfie. Cette étape vise à réduire les faux profils, mais elle ne remplace pas la prudence : échange par messagerie, puis en appel vidéo, et rencontre la personne dans un lieu public avant de partir."}, {"q": "Qu'est-ce que le Visa voyageur ?", "a": "C'est un test gratuit de dix questions, disponible sur le site, qui place ta façon de voyager sur six jauges et en déduit l'un des quatre profils : explorateur libre, énergique, flâneur ou stratège. Il prend quelques minutes."}]
+enBref: ["L'appli Budd&Fly est encore en phase de test et n'est pas disponible au public pour l'instant.", "Elle partira de ta façon de voyager, mesurée par le Visa voyageur en dix questions, six jauges et quatre profils.", "Chaque membre devra vérifier son profil par selfie, et l'appli affichera un indice de compatibilité avec chaque voyage publié, en montrant clairement les écarts.", "Elle ne remplacera jamais une vraie discussion avant le départ, ni ta prudence."]
+conseil: "Fais le Visa voyageur dès maintenant et garde ton résultat : il servira de base à ta compatibilité dans l'appli, et il t'aide déjà à poser les bonnes questions à quelqu'un avec qui tu envisages de partir."
+faq: [{"q": "L'application Budd&Fly est-elle disponible ?", "a": "Pas encore : elle est en phase de test. Tu peux t'inscrire comme testeur via le formulaire du site pour obtenir un accès anticipé gratuit, dans la limite des places disponibles."}, {"q": "Comment fonctionnera la compatibilité sur Budd&Fly ?", "a": "L'appli comparera les six jauges du Visa voyageur (rythme, organisation, confort, vie en groupe, horaires, soirées) ainsi que les voyages publiés, puis affichera un indice de compatibilité. Les écarts seront visibles, pour que tu saches tout de suite de quoi parler avant de partir."}, {"q": "Les profils seront-ils vérifiés ?", "a": "Oui, chaque membre devra vérifier son profil par selfie, ce qui vise à réduire les faux profils. Ça ne remplace pas la prudence : échange d'abord par messagerie, puis en appel vidéo, et rencontre la personne dans un lieu public avant de partir."}, {"q": "Qu'est-ce que le Visa voyageur ?", "a": "C'est un test gratuit de dix questions, disponible sur le site, qui place ta façon de voyager sur six jauges et en déduit l'un des quatre profils : explorateur libre, énergique, flâneur ou stratège. Il ne prend que quelques minutes."}]
 ---
 
-**L'appli Budd&Fly, aujourd'hui en phase de test, mettra en relation des voyageurs qui voyagent de la même façon, et pas seulement qui vont au même endroit.** Elle s'appuiera sur le Visa voyageur, un test de dix questions qui place ta façon de voyager sur six jauges, puis affichera un indice de compatibilité avec chaque voyage publié. Les profils devront être vérifiés par selfie, mais la décision de partir ensemble restera la tienne, après une vraie discussion.
+Trouver quelqu'un avec qui partir, c'est facile. Trouver quelqu'un avec qui on voyage bien, c'est une tout autre histoire. Tu connais sûrement ce scénario : deux personnes adorables, amies depuis des années, qui reviennent d'une semaine ensemble en se parlant à peine. Pas parce qu'elles se sont disputées sur un sujet grave, mais parce que l'une voulait tout voir et l'autre lire au bord de la piscine.
 
-Voici pourquoi la compatibilité compte plus que la destination, comment fonctionne le Visa voyageur, les étapes prévues du matching dans l'appli, ce qu'elle ne fera pas à ta place côté sécurité, et comment devenir testeur dès maintenant.
+C'est exactement le problème qu'on veut résoudre avec Budd&Fly. L'appli, encore en phase de test, mettra en relation des voyageurs qui voyagent de la même façon, et pas seulement qui vont au même endroit. Je t'explique comment on a pensé tout ça, et aussi, honnêtement, ce qu'elle ne fera pas à ta place.
 
-## Pourquoi la compatibilité compte plus que la destination
+## Le même endroit ne suffit pas
 
-Trouver quelqu'un avec qui partir est facile. Trouver quelqu'un avec qui on voyage bien est une autre histoire. Deux personnes très sympathiques peuvent former un duo de voyage désastreux si l'une veut tout voir et l'autre se reposer, si l'une réserve chaque nuit et l'autre improvise, ou si l'une compte chaque euro et l'autre non.
+Deux personnes très sympathiques peuvent former un duo de voyage désastreux. Il suffit que l'une réserve chaque nuit et que l'autre improvise. Ou que l'une compte chaque euro et que l'autre non. Ce n'est la faute de personne, c'est juste une question de compatibilité.
 
-La plupart des tensions en voyage viennent de quelques sujets toujours les mêmes :
+Et quand on y regarde de près, les tensions viennent presque toujours des mêmes sujets. Le rythme d'abord : combien de visites par jour, à quelle heure on se lève, combien de temps on accepte de passer dans les transports. Le budget ensuite, qui décide du type d'hébergement, des restaurants et des activités payantes. Il y a aussi le besoin de temps seul, souvent sous-estimé : certains ont besoin d'une demi-journée sans personne, d'autres veulent tout partager. Les soirées, entre ceux qui sortent tard et ceux qui se couchent tôt pour partir à l'aube. Et l'organisation, entre tout prévoir et laisser de la place à l'imprévu.
 
-- **Le rythme** : nombre de visites par jour, heure du réveil, temps passé dans les transports.
-- **Le budget** : type d'hébergement, restaurants, activités payantes.
-- **Le besoin de temps seul** : certains ont besoin d'une demi-journée sans personne, d'autres veulent tout partager.
-- **Les soirées** : sortir tard ou se coucher tôt pour partir à l'aube.
-- **L'organisation** : tout prévoir ou garder de la place pour l'imprévu.
+Voilà pourquoi Budd&Fly part de ta façon de voyager. La destination et les dates restent indispensables, bien sûr, mais elles ne suffisent pas à prédire si un voyage à deux se passera bien. Si tu cherches déjà quelqu'un, notre guide [trouver un compagnon de voyage](/blog/trouver-un-compagnon-de-voyage/) détaille les questions à poser avant de s'engager.
 
-C'est pour cela que Budd&Fly part de la façon de voyager. La destination et les dates restent indispensables, mais elles ne suffisent pas à prédire si un voyage à deux se passera bien. Notre guide [trouver un compagnon de voyage](/blog/trouver-un-compagnon-de-voyage/) détaille les questions à poser avant de s'engager.
+## Six jauges, quatre profils
 
-## Le Visa voyageur : six jauges et quatre profils
-
-Le [Visa voyageur](/visa-voyageur/) est déjà disponible gratuitement sur le site. En dix questions et quelques minutes, il place ta façon de voyager sur six jauges, chacune allant d'un extrême à l'autre :
+Le [Visa voyageur](/visa-voyageur/) existe déjà, et il est gratuit sur le site. En dix questions et quelques minutes, il place ta façon de voyager sur six jauges, chacune allant d'un extrême à l'autre. Et chacune compte à sa manière quand on part à deux :
 
 | Jauge | D'un côté | De l'autre | Pourquoi ça compte à deux |
 |---|---|---|---|
-| **Rythme** | Lent | Intense | Le premier sujet de friction : nombre de visites et de changements d'étape |
-| **Organisation** | Tout planifié | Improvisé | Réserver chaque nuit ou décider sur place |
-| **Confort** | Simple | Confort | Dortoir ou hôtel de charme : c'est aussi une question de budget |
-| **Vie en groupe** | Entre nous | En groupe | Partir à deux ou s'ouvrir aux rencontres |
-| **Horaires** | Lève-tôt | Couche-tard | Le lever du soleil ou la grasse matinée |
-| **Soirées** | Calmes | Festives | Un verre tranquille ou une nuit dehors |
+| Rythme | Lent | Intense | Le premier sujet de friction : nombre de visites et de changements d'étape |
+| Organisation | Tout planifié | Improvisé | Réserver chaque nuit ou décider sur place |
+| Confort | Simple | Confort | Dortoir ou hôtel de charme : c'est aussi une question de budget |
+| Vie en groupe | Entre nous | En groupe | Partir à deux ou s'ouvrir aux rencontres |
+| Horaires | Lève-tôt | Couche-tard | Le lever du soleil ou la grasse matinée |
+| Soirées | Calmes | Festives | Un verre tranquille ou une nuit dehors |
 
-À partir de ces jauges, le test te rattache au profil le plus proche parmi quatre :
+À partir de là, le test te rattache au profil le plus proche parmi quatre. L'explorateur libre part avec un billet et un sac, et décide du reste sur place. L'énergique aime les journées pleines, et les soirées aussi. Le flâneur préfère trois villes bien vécues à huit survolées. Et le stratège a tout prévu, ce qui explique pourquoi tout se passe bien.
 
-- **Explorateur libre** : un billet, un sac, et le reste se décide sur place.
-- **Énergique** : des journées pleines, des soirées aussi.
-- **Flâneur** : trois villes bien vécues plutôt que huit survolées.
-- **Stratège** : tout est prévu, et c'est pour ça que tout se passe bien.
+Mais attention, le profil n'est pas une étiquette figée. Deux personnes du même profil peuvent avoir de vrais écarts sur une jauge précise, et deux profils différents peuvent très bien se compléter. Un stratège et un explorateur libre, par exemple, s'entendent souvent bien si le premier aime organiser et que le second accepte un minimum de cadre. C'est ce même modèle qui servira dans l'appli, pour que ton profil te suive.
 
-Le profil n'est pas une étiquette figée : deux personnes du même profil peuvent avoir des écarts sur une jauge précise, et deux profils différents peuvent très bien se compléter. Un stratège et un explorateur libre, par exemple, s'entendent souvent si le premier aime organiser et que le second accepte un minimum de cadre. Le même modèle servira dans l'appli, pour que ton profil te suive.
+## Ce qui se passera dans l'appli
 
-## Comment fonctionnera le matching dans l'appli
+Les étapes, telles qu'on les prévoit aujourd'hui. L'appli étant en test, certains détails peuvent encore bouger :
 
-Voici les étapes prévues dans l'appli Budd&Fly. Comme elle est en test, certains détails peuvent encore évoluer.
+1. Tu reprends ton Visa voyageur et tes six jauges, ou tu passes le test directement dans l'appli.
+2. Tu vérifies ton profil par selfie, comme chaque membre, une étape qui vise à réduire les faux profils sans remplacer ta vigilance.
+3. Tu publies ton voyage : destination, dates, budget approximatif, ce que tu as envie de faire sur place. Tu peux aussi parcourir les voyages des autres et voir qui part aux mêmes dates.
+4. L'appli compare vos jauges et vos voyages et affiche un indice de compatibilité, en rendant les écarts visibles : si vous êtes proches sur tout sauf les soirées, tu sais tout de suite de quoi parler.
+5. Vous faites connaissance par étapes, messagerie d'abord, appel vidéo ensuite, puis rencontre dans un lieu public avant de partir. Un week-end court ensemble avant un long voyage reste, pour moi, le meilleur test.
 
-1. **Ton Visa voyageur.** Tu reprendras ton profil et tes six jauges, ou tu passeras le test dans l'appli.
-2. **Un profil vérifié.** Chaque membre devra vérifier son profil par selfie. Cette étape vise à réduire les faux profils ; elle ne remplace pas ta vigilance.
-3. **Tu publies ton voyage.** Destination, dates, budget approximatif, ce que tu veux faire sur place. Tu pourras aussi parcourir les voyages publiés par d'autres et voir qui part aux mêmes dates.
-4. **L'indice de compatibilité.** L'appli comparera vos jauges et vos voyages et affichera un indice de compatibilité. Surtout, les écarts seront visibles : si vous êtes proches sur tout sauf les soirées, tu sauras tout de suite de quoi parler.
-5. **Faire connaissance.** Messagerie d'abord, puis appel vidéo, puis rencontre dans un lieu public avant de partir. Un week-end court ensemble avant un long voyage reste le meilleur test.
+Pour que ce soit plus parlant, imagine deux voyageuses qui publient chacune un voyage au Portugal en mai. La première est flâneuse : trois bases, des matinées tranquilles, des hôtels de charme. La seconde est énergique : une ville par jour, des sorties le soir, des auberges. Sur le papier, même destination, mêmes dates. Dans les faits ? Un voyage probablement tendu. L'indice de compatibilité le montrera d'emblée, avec les écarts sur le rythme, le confort et les soirées. À l'inverse, deux personnes de profils différents mais proches sur le rythme et le budget pourront très bien s'entendre, à condition de régler le reste avant de partir.
 
-**Un exemple concret.** Imagine deux voyageuses qui publient chacune un voyage au Portugal en mai. La première est flâneuse : trois bases, des matinées tranquilles, des hôtels de charme. La seconde est énergique : une ville par jour, des sorties le soir, des auberges. Sur le papier, même destination et mêmes dates ; dans les faits, un voyage à deux probablement tendu. L'indice de compatibilité le montrera d'emblée, avec les écarts sur le rythme, le confort et les soirées. À l'inverse, deux personnes de profils différents mais proches sur le rythme et le budget pourront très bien s'entendre, à condition de régler les autres points avant de partir.
+Le principe vaudra pour tous les âges et toutes les situations : un senior qui cherche quelqu'un pour partager la conduite d'un road trip, une voyageuse qui préfère partir avec une autre femme, un étudiant qui veut diviser les frais d'une auberge. Les filtres de dates et de destination feront le premier tri, et la compatibilité aidera à choisir parmi les profils restants.
 
-Le même principe vaudra pour tous les âges et toutes les situations : un senior qui cherche quelqu'un pour partager la conduite d'un road trip, une voyageuse qui préfère partir avec une autre femme, un étudiant qui veut diviser les frais d'une auberge. Les filtres de dates et de destination feront le premier tri ; la compatibilité aidera à choisir entre les profils restants.
+Le binôme parfait n'existe pas, et ce n'est pas ce qu'on cherche. L'idée, c'est de repérer vite les incompatibilités majeures, et de partir avec des règles claires sur les points sensibles.
 
-L'idée n'est pas de trouver le binôme parfait, qui n'existe pas, mais de repérer vite les incompatibilités majeures et de partir avec des règles claires sur les points sensibles.
+## Ce que l'appli ne fera jamais à ta place
 
-## Ce que l'appli ne fera pas à ta place
+Je préfère être franche : aucun algorithme ne garantit qu'un voyage se passera bien. L'indice de compatibilité t'aidera à choisir, pas à décider.
 
-Aucun algorithme ne garantit qu'un voyage se passera bien. L'indice de compatibilité aidera à choisir, pas à décider. Avant de partir, il restera indispensable de :
+Il faudra toujours parler concrètement de budget, de rythme et de règles : qui réserve quoi, comment on partage les frais, ce qui se passe si l'un veut rentrer plus tôt. Notre [contrat de voyage à deux](/blog/co-voyageur-survie/) est fait exactement pour ça. Il faudra aussi rester prudent. La vérification par selfie confirme qu'une personne ressemble à ses photos, pas qu'elle est fiable. Méfie-toi de quelqu'un qui te demande de l'argent avant le départ, refuse l'appel vidéo, te presse de réserver ou veut quitter la messagerie très vite.
 
-- **Parler budget, rythme et règles** concrètement : qui réserve quoi, comment on partage les frais, ce qui se passe si l'un veut rentrer plus tôt. Notre [contrat de voyage à deux](/blog/co-voyageur-survie/) est fait pour ça.
-- **Rester prudent.** La vérification par selfie confirme qu'une personne correspond à ses photos, pas qu'elle est fiable. Méfie-toi de quelqu'un qui demande de l'argent avant le départ, refuse l'appel vidéo, presse pour réserver ou veut quitter la messagerie très vite.
-- **Garder ton autonomie** : ton propre moyen de paiement, une copie de tes papiers, ton assurance, et la possibilité de te séparer si ça se passe mal.
-- **Prévenir un proche** de ton itinéraire et de l'identité de ton compagnon de route.
+Garde aussi ton autonomie : ton propre moyen de paiement, une copie de tes papiers, ton assurance, et la possibilité de te séparer si ça se passe mal. Et préviens toujours un proche de ton itinéraire et de l'identité de ton compagnon de route. Ces règles valent encore plus si tu es une voyageuse seule ; notre [guide sécurité de la femme qui voyage seule](/blog/femme-solo-guide-securite/) les détaille.
 
-Ces règles valent encore plus pour une voyageuse seule ; notre [guide sécurité de la femme qui voyage seule](/blog/femme-solo-guide-securite/) les détaille.
+## Devenir testeur (et trouver quelqu'un en attendant)
 
-## Devenir testeur et trouver un binôme en attendant
+L'appli n'est pas encore sortie, mais tu peux déjà participer à sa phase de test. L'inscription donne un accès anticipé gratuit, dans la limite des places : [inscris-toi comme testeur de l'appli Budd&Fly](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header). Honnêtement, ce sont les retours des testeurs qui vont façonner la suite.
 
-L'appli n'est pas encore sortie, mais tu peux déjà participer à sa phase de test : l'inscription donne un accès anticipé gratuit, dans la limite des places. [Inscris-toi comme testeur de l'appli Budd&Fly](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header).
+En attendant, il existe d'autres pistes pour trouver un compagnon de route : les forums et groupes de voyageurs organisés par destination, les auberges et leurs espaces communs, les treks et activités en petit groupe. On les compare dans notre guide [trouver un compagnon de voyage](/blog/trouver-un-compagnon-de-voyage/) et dans notre sélection de [lieux où rencontrer des voyageurs](/blog/lieux-rencontres-voyage/).
 
-En attendant, d'autres pistes existent pour trouver un compagnon de route : les forums et groupes de voyageurs organisés par destination, les auberges et leurs espaces communs, les treks et activités en petit groupe. Nous les comparons dans notre guide [trouver un compagnon de voyage](/blog/trouver-un-compagnon-de-voyage/) et dans notre sélection de [lieux où rencontrer des voyageurs](/blog/lieux-rencontres-voyage/).
-
-Et pour bien préparer le départ une fois ton binôme trouvé, choisis ensemble la destination selon la saison avec la page [où partir selon le mois](/ou-partir/mars/), puis suis notre rétroplanning pour [préparer le voyage](/preparer/).
+Et le jour où tu as trouvé ton binôme, choisissez ensemble la destination selon la saison avec la page [où partir selon le mois](/ou-partir/mars/), puis suivez notre rétroplanning pour [préparer le voyage](/preparer/). Le plus dur sera fait : vous savez déjà que vous vous lèverez à la même heure.
