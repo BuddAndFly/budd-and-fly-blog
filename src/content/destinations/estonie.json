@@ -21,7 +21,7 @@
       "url": "https://commons.wikimedia.org/w/index.php?curid=58178839"
     }
   },
-  "summary": "L'Estonie se visite de mai à septembre, sous les longues journées du Nord, et en décembre pour le marché de Noël de Tallinn. Une carte d'identité suffit. Le pays est sûr, mais les autorités ont mis en place des alertes aux drones : installe l'application officielle. Tallinn médiévale, les forêts de Lahemaa et les îles se combinent en une semaine.",
+  "summary": "L'Estonie se visite de mai à septembre, pour profiter des longues journées du Nord, ou en décembre pour le marché de Noël de Tallinn. Une simple carte d'identité suffit. Le pays est sûr, mais les autorités ont mis en place des alertes aux drones, alors installe l'application officielle. Tallinn la médiévale, les forêts de Lahemaa et les îles se combinent très bien en une semaine.",
   "essentials": {
     "bestPeriod": "Mai à septembre",
     "languages": "Estonien (anglais très répandu, russe parlé)",
@@ -120,7 +120,7 @@
   },
   "freeTip": {
     "title": "Les points de vue de la colline de Toompea à Tallinn",
-    "text": "Les belvédères Kohtuotsa et Patkuli donnent une vue sur les toits rouges de la vieille ville et le port."
+    "text": "Pas besoin de payer pour la plus belle vue de Tallinn : les belvédères Kohtuotsa et Patkuli donnent sur les toits rouges de la vieille ville et le port."
   },
   "cities": [
     {
@@ -131,26 +131,26 @@
         "tous",
         "stratege"
       ],
-      "summary": "Une vieille ville hanséatique fortifiée, parmi les mieux conservées d'Europe, au cœur d'une capitale très numérique.",
+      "summary": "Une vieille ville hanséatique fortifiée, parmi les mieux conservées d'Europe, au cœur d'une capitale ultra-numérique. Le contraste est savoureux.",
       "sleep": "Dans la vieille ville ou à Kalamaja, quartier de maisons en bois.",
       "see": [
         {
           "name": "La vieille ville",
-          "note": "Classée à l'Unesco, remparts et tours."
+          "note": "Classée à l'Unesco, avec ses remparts et ses tours."
         },
         {
           "name": "La colline de Toompea",
-          "note": "Les belvédères sur les toits rouges."
+          "note": "Les belvédères sur les toits rouges, pour la photo qu'on attend tous."
         },
         {
           "name": "Telliskivi",
-          "note": "Un quartier créatif dans d'anciennes usines."
+          "note": "Un quartier créatif installé dans d'anciennes usines."
         }
       ],
       "hidden": [
         {
           "name": "Le musée maritime de Lennusadam",
-          "note": "Dans des hangars d'hydravions, avec un sous-marin."
+          "note": "Un musée installé dans des hangars d'hydravions, avec un sous-marin dedans."
         },
         {
           "name": "Le parc de Kadriorg",
@@ -159,7 +159,7 @@
       ],
       "eat": "Le pain noir, le hareng et les plats de la nouvelle cuisine nordique.",
       "getAround": "À pied, tram et bus.",
-      "tip": "Helsinki est à 2 h de ferry : facile à combiner."
+      "tip": "Helsinki n'est qu'à 2 h de ferry, de quoi caser une petite escapade."
     },
     {
       "slug": "lahemaa",
@@ -169,12 +169,12 @@
         "explorateur",
         "flaneur"
       ],
-      "summary": "Forêts, tourbières, blocs erratiques et manoirs baltes, à une heure de Tallinn.",
+      "summary": "Forêts, tourbières, blocs erratiques et manoirs baltes, à une heure seulement de Tallinn. La bouffée d'air frais du voyage.",
       "sleep": "Dans une guesthouse d'un village côtier ou d'un manoir restauré.",
       "see": [
         {
           "name": "Le sentier de la tourbière de Viru",
-          "note": "Sur des planches de bois, avec une tour d'observation."
+          "note": "On marche sur des planches de bois jusqu'à une tour d'observation."
         },
         {
           "name": "Le manoir de Palmse",
@@ -182,13 +182,13 @@
         },
         {
           "name": "Les villages de pêcheurs d'Altja et Käsmu",
-          "note": "Maisons en bois au bord de la mer."
+          "note": "Des maisons en bois au bord de la mer."
         }
       ],
       "hidden": [],
       "eat": "Les poissons fumés des villages côtiers.",
       "getAround": "Voiture recommandée ; bus limités.",
-      "tip": "Le sentier de Viru est magnifique au lever du soleil, dans la brume."
+      "tip": "Le sentier de Viru est magnifique au lever du soleil, quand la brume flotte encore."
     },
     {
       "slug": "saaremaa",
@@ -198,31 +198,31 @@
         "flaneur",
         "explorateur"
       ],
-      "summary": "La plus grande île du pays : moulins à vent, genévriers, falaises et une ambiance hors du temps.",
+      "summary": "La plus grande île du pays, entre moulins à vent, genévriers et falaises. L'ambiance y est hors du temps.",
       "sleep": "À Kuressaare ou dans une ferme de l'île.",
       "see": [
         {
           "name": "Le château de Kuressaare",
-          "note": "Une forteresse épiscopale intacte."
+          "note": "Une forteresse épiscopale restée intacte."
         },
         {
           "name": "Les moulins d'Angla",
-          "note": "Une rangée de moulins à vent."
+          "note": "Toute une rangée de moulins à vent, très photogénique."
         },
         {
           "name": "Le cratère de Kaali",
-          "note": "Un lac formé par une météorite."
+          "note": "Un lac formé par une météorite, rien que ça."
         }
       ],
       "hidden": [
         {
           "name": "Les falaises de Panga",
-          "note": "Les plus hautes de l'île, au coucher du soleil."
+          "note": "Les plus hautes de l'île, à voir au coucher du soleil."
         }
       ],
       "eat": "La bière artisanale de l'île et le pain local.",
       "getAround": "Ferry depuis Virtsu puis voiture.",
-      "tip": "Réserve le ferry en été, les créneaux partent vite."
+      "tip": "En été, réserve le ferry : les créneaux partent vite."
     },
     {
       "slug": "tartu",
@@ -237,21 +237,21 @@
       "see": [
         {
           "name": "Le musée national estonien",
-          "note": "Un bâtiment spectaculaire sur une ancienne piste militaire."
+          "note": "Un bâtiment spectaculaire, posé sur une ancienne piste militaire."
         },
         {
           "name": "La colline de Toome",
-          "note": "Ruines de cathédrale et parcs."
+          "note": "Des ruines de cathédrale et des parcs pour flâner."
         },
         {
           "name": "Le quartier de Supilinn",
-          "note": "Maisons en bois du quartier « de la soupe »."
+          "note": "Les maisons en bois du quartier « de la soupe ». Rien que pour le nom !"
         }
       ],
       "hidden": [],
       "eat": "Les cafés étudiants du centre.",
       "getAround": "À pied ; train ou bus depuis Tallinn (environ 2 h).",
-      "tip": "Le marché couvert et les terrasses du bord de l'Emajõgi sont animés en été."
+      "tip": "En été, le marché couvert et les terrasses au bord de l'Emajõgi sont pleins de vie."
     }
   ],
   "itineraries": [
@@ -317,7 +317,7 @@
     },
     {
       "title": "En voiture",
-      "text": "Indispensable pour les îles et les parcs ; feux de croisement obligatoires de jour."
+      "text": "Indispensable pour les îles et les parcs. Les feux de croisement sont obligatoires de jour."
     },
     {
       "title": "Les ferries",
@@ -325,7 +325,7 @@
     }
   ],
   "culture": [
-    "Les Estoniens sont réservés mais chaleureux une fois le contact établi.",
+    "Les Estoniens sont réservés, mais chaleureux une fois la glace brisée.",
     "Le sauna est une tradition importante.",
     "Le paiement par carte et par téléphone est accepté partout."
   ],
