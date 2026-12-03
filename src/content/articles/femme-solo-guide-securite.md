@@ -1,11 +1,11 @@
 ---
-title: "Voyager seule quand on est une femme : destinations et sécurité"
+title: "Voyager seule quand on est une femme : où aller, comment oser"
 seoTitle: "Voyager seule en tant que femme : conseils et destinations"
-description: "Voyager seule en tant que femme : destinations pour un premier voyage, pays plus exigeants, hébergement, transports, soirées et réflexes de sécurité."
+description: "Voyager seule en tant que femme : les pays parfaits pour un premier départ, ceux qui demandent plus de vigilance, et les réflexes qui rassurent."
 category: "Voyager seul"
 status: "valide"
 publishedAt: "2026-03-08"
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-03"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/portugal/hero.jpg"
@@ -16,18 +16,17 @@ hero:
     url: "https://commons.wikimedia.org/wiki/File:Alfama,_Lisbon_(DSC03371).jpg"
 destinations: ["portugal", "slovenie", "irlande", "islande", "taiwan"]
 images: [{"src": "/images/destinations/slovenie/hero.jpg", "alt": "Le lac de Bled et son île", "credit": {"author": "Jakub Hałun", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Bled_Island_in_Lake_Bled,_Slovenia,_20240504_0901_8297.jpg"}}, {"src": "/images/destinations/islande/hero.jpg", "alt": "Le mont Kirkjufell et sa cascade, en Islande", "credit": {"author": "Jakub Hałun", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Kirkjufell,_Iceland,_20240714_1631_0713.jpg"}}, {"src": "/images/destinations/taiwan/hero.jpg", "alt": "Les gorges de Taroko", "credit": {"author": "CEphoto, Uwe Aranas", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Taroko-Gorge_Hualien_Taiwan_Pudu-Bridge-at-Taroko-National-Park-01.jpg"}}]
-enBref: ["La plupart des voyages en solo se passent sans encombre, à condition de bien choisir sa destination et de garder quelques réflexes.", "Pour un premier voyage seule, vise un pays en vigilance normale : Danemark, Portugal, Slovénie, Irlande, Islande, Japon ou Taïwan.", "France Diplomatie signale du harcèlement de rue envers les femmes dans certains pays (Maroc, Sri Lanka, Égypte) et des boissons droguées dans d'autres (Pologne, Corée du Sud, Japon, Cuba).", "Arrive de jour, dors dans un quartier central, partage ton itinéraire et ne quitte jamais ton verre des yeux.", "Le 112 est le numéro d'urgence unique dans l'Union européenne ; ailleurs, note le numéro local avant de partir."]
-conseil: "Pour ton premier voyage seule, choisis un pays en vigilance normale, réserve tes trois premières nuits dans un quartier central et animé, et programme ton arrivée avant la tombée de la nuit."
-faq: [{"q": "Quel pays choisir pour un premier voyage seule en tant que femme ?", "a": "Un pays en vigilance normale selon France Diplomatie, facile à parcourir et fréquenté par d'autres voyageurs : le Danemark, que la fiche officielle décrit comme très sûr y compris pour les femmes seules, le Portugal, la Slovénie, l'Irlande ou le Japon. Pars à la bonne saison pour profiter des lieux animés."}, {"q": "Est-ce dangereux de voyager seule quand on est une femme ?", "a": "La plupart des voyages se passent sans encombre. Les risques les plus fréquents sont les vols, le harcèlement de rue dans certains pays et, plus rarement, les boissons droguées dans les quartiers de sortie. Une destination bien choisie et quelques réflexes réduisent fortement ces risques."}, {"q": "Faut-il se couvrir pour voyager seule au Maroc ou en Égypte ?", "a": "Nos guides, fondés sur France Diplomatie, conseillent des vêtements amples au Maroc et une tenue couvrant épaules et genoux en Égypte, surtout hors des stations balnéaires, avec un foulard pour entrer dans les mosquées. Cela limite aussi l'attention insistante signalée dans ces deux pays."}, {"q": "Comment rester en sécurité le soir quand on voyage seule ?", "a": "Ne quitte jamais ton verre des yeux et refuse les boissons offertes par des inconnus, rentre en taxi officiel ou en VTC géolocalisé, et ne dis pas où tu dors. Préviens un proche de ton heure de retour."}]
+enBref: ["La grande majorité des voyages en solo se passent sans encombre, pour peu qu'on choisisse bien sa destination et qu'on garde quelques réflexes.", "Pour un premier voyage seule, mieux vaut un pays en vigilance normale, comme le Danemark, le Portugal, la Slovénie, l'Irlande, l'Islande, le Japon ou Taïwan.", "France Diplomatie signale du harcèlement de rue envers les femmes dans certains pays, comme le Maroc, le Sri Lanka ou l'Égypte, et des boissons droguées dans d'autres, comme la Pologne, la Corée du Sud, le Japon ou Cuba.", "Arriver de jour, dormir dans un quartier central, partager son itinéraire et surveiller son verre restent les meilleures protections, avec le 112 comme numéro d'urgence dans toute l'Union européenne."]
+conseil: "Pour ta première fois seule, prends un pays en vigilance normale, réserve tes trois premières nuits dans un quartier central et vivant, et débrouille-toi pour arriver avant la nuit."
+faq: [{"q": "Quel pays choisir pour un premier voyage seule en tant que femme ?", "a": "Un pays en vigilance normale selon France Diplomatie, facile à parcourir et où l'on croise d'autres voyageurs. Le Danemark, que la fiche officielle décrit comme très sûr y compris pour les femmes seules, le Portugal, la Slovénie, l'Irlande ou le Japon sont parfaits, surtout à la bonne saison, quand les lieux sont animés."}, {"q": "Est-ce dangereux de voyager seule quand on est une femme ?", "a": "Dans l'immense majorité des cas, tout se passe bien. Les risques les plus fréquents sont les vols, le harcèlement de rue dans certains pays et, plus rarement, les boissons droguées dans les quartiers de sortie. Une destination bien choisie et quelques réflexes simples les réduisent nettement."}, {"q": "Faut-il se couvrir pour voyager seule au Maroc ou en Égypte ?", "a": "Nos guides, qui s'appuient sur France Diplomatie, conseillent des vêtements amples au Maroc et une tenue couvrant épaules et genoux en Égypte, surtout hors des stations balnéaires, avec un foulard pour entrer dans les mosquées. Ça limite aussi l'attention insistante signalée dans ces deux pays."}, {"q": "Comment rester en sécurité le soir quand on voyage seule ?", "a": "Ne quitte jamais ton verre des yeux et refuse les boissons offertes par des inconnus. Rentre en taxi officiel ou en VTC géolocalisé, ne dis pas où tu dors, et préviens un proche de l'heure à laquelle tu comptes rentrer."}]
 ---
+Combien de fois as-tu entendu « mais tu pars toute seule ? », avec ce petit froncement de sourcils ? Alors je le dis franchement : oui, on peut voyager seule quand on est une femme, et la plupart de ces voyages se passent sans la moindre histoire. Le secret n'en est pas vraiment un. Il tient en deux choses : bien choisir sa destination, surtout la première fois, et garder quelques réflexes qui finissent par devenir naturels.
 
-**Oui, on peut voyager seule en tant que femme en toute sérénité : la plupart des voyages se passent sans encombre, à condition de bien choisir sa destination et de garder quelques réflexes simples.** Pour un premier voyage, vise un pays en vigilance normale selon France Diplomatie, comme le Danemark, le Portugal, la Slovénie, l'Irlande ou le Japon. Ailleurs, la fiche officielle de chaque pays dit précisément à quoi faire attention : harcèlement de rue, boissons droguées, quartiers à éviter la nuit.
+Pour commencer, vise un pays en vigilance normale selon France Diplomatie, comme le Danemark, le Portugal, la Slovénie, l'Irlande ou le Japon. Pour les autres, la fiche officielle de chaque pays dit précisément à quoi faire attention, qu'il s'agisse de harcèlement de rue, de boissons droguées ou de quartiers à éviter la nuit. Toutes les mises en garde de cet article en viennent, résumées et datées dans nos guides.
 
-Voici, dans l'ordre : les destinations faciles pour commencer (avec saison et papiers), les pays qui demandent plus de vigilance et pourquoi, le choix de l'hébergement et des transports, les réflexes du quotidien et du soir, puis comment rencontrer d'autres voyageuses. Toutes les mises en garde citées viennent des fiches de France Diplomatie, résumées et datées dans nos guides.
+## Les pays parfaits pour une première fois
 
-## Les meilleures destinations pour un premier voyage seule
-
-Le premier critère, c'est le niveau de vigilance de France Diplomatie. Le second, la facilité : transports lisibles, anglais répandu, voyageurs nombreux. Ces pays cochent les deux cases.
+Mes deux critères sont simples. D'abord le niveau de vigilance de France Diplomatie. Ensuite la facilité : des transports qu'on comprend du premier coup d'œil, de l'anglais un peu partout, et assez de voyageurs pour ne jamais se sentir perdue. Ces sept pays cochent les deux cases.
 
 | Destination | Vigilance (France Diplomatie) | Meilleure saison | Papiers | Bon à savoir |
 |---|---|---|---|---|
@@ -39,57 +38,59 @@ Le premier critère, c'est le niveau de vigilance de France Diplomatie. Le secon
 | [Japon](/destinations/japon/) | Décrit par notre guide comme l'un des pays les plus sûrs, y compris seule et à toute heure | Mars à mai, octobre-novembre | Passeport, 90 jours sans visa | Boissons droguées signalées dans certains quartiers de nuit de Tokyo |
 | [Taïwan](/destinations/taiwan/) | Normale | Octobre à avril | Passeport valable 6 mois, billet retour obligatoire | Risques surtout naturels : séismes, typhons de juillet à octobre |
 
-En Europe, la carte d'identité suffit souvent, mais les cartes délivrées entre 2004 et 2013 et prolongées de 5 ans posent problème en Irlande et parfois en Islande selon nos guides, et notre guide Danemark conseille aussi un passeport : pars avec un passeport valide si la date de ta carte est dépassée. Pour comparer d'autres pays d'Europe, la page [Europe](/guides-gratuits/europe/) rassemble tous nos guides.
+Un détail qui piège encore pas mal de monde : en Europe, la carte d'identité suffit souvent, mais celles délivrées entre 2004 et 2013 et prolongées de cinq ans posent problème en Irlande, et parfois en Islande, selon nos guides. Notre guide Danemark conseille lui aussi le passeport. Si la date imprimée sur ta carte est dépassée, prends ton passeport, tout simplement. Et pour comparer d'autres pays, la page [Europe](/guides-gratuits/europe/) rassemble tous nos guides.
 
-## Les pays qui demandent plus de vigilance aux voyageuses
+## Là où il faut ouvrir l'œil
 
-Certaines fiches de France Diplomatie mentionnent explicitement des risques pour les femmes. Ce n'est pas une raison d'y renoncer, mais une raison de s'y préparer, ou de garder ces pays pour un deuxième voyage.
+Certaines fiches de France Diplomatie parlent explicitement des risques pour les femmes. Ce n'est pas une raison pour rayer ces pays de ta carte. C'est une raison de t'y préparer, ou de les garder pour un deuxième voyage, quand tu auras pris tes marques.
 
-- **[Maroc](/destinations/maroc/)** : selon nos guides, les femmes seules y font souvent l'objet d'une attention insistante, parfois de harcèlement, et seront plus tranquilles avec des vêtements amples. Vols à l'arraché fréquents à Marrakech et Casablanca (France Diplomatie, 18 novembre 2026).
-- **[Sri Lanka](/destinations/sri-lanka/)** : France Diplomatie (27 septembre 2026) signale un harcèlement de rue fréquent envers les femmes et des agressions, avec une vigilance particulière dans les transports et près des gares et des ports.
-- **[Égypte](/destinations/egypte/)** : le harcèlement de rue est décrit comme répandu, bien qu'en diminution. Tenue couvrant épaules et genoux hors des stations balnéaires, foulard dans les mosquées.
-- **[Inde](/destinations/inde/)** : nos guides conseillent aux voyageuses une tenue couvrante et de la prudence le soir.
-- **[Pérou](/destinations/perou/)** : des agressions sexuelles contre des voyageuses ont eu lieu en auberge de jeunesse et lors de « retraites spirituelles ». La fiche conseille d'éviter les dortoirs mixtes et de se renseigner sérieusement avant toute cérémonie (France Diplomatie, 21 septembre 2026).
-- **Boissons droguées** : France Diplomatie le signale en [Pologne](/destinations/pologne/) (« des Français ont été drogués à leur insu »), en [Corée du Sud](/destinations/coree-du-sud/) dans les quartiers de sortie de Séoul et Busan, au Japon dans certains quartiers de nuit de Tokyo, et à Cuba, où les voyages non essentiels sont actuellement déconseillés.
+Au [Maroc](/destinations/maroc/), nos guides indiquent que les femmes seules font souvent l'objet d'une attention insistante, parfois de harcèlement, et qu'elles sont plus tranquilles en vêtements amples. Les vols à l'arraché sont fréquents à Marrakech et Casablanca, d'après la fiche du 18 novembre 2026. Au [Sri Lanka](/destinations/sri-lanka/), France Diplomatie signale dans sa mise à jour du 27 septembre 2026 un harcèlement de rue fréquent envers les femmes et des agressions, avec une vigilance particulière dans les transports et près des gares et des ports. En [Égypte](/destinations/egypte/), le harcèlement de rue est décrit comme répandu, même s'il diminue : on couvre épaules et genoux hors des stations balnéaires, et on prend un foulard pour les mosquées. En [Inde](/destinations/inde/), nos guides conseillent aux voyageuses une tenue couvrante et de la prudence le soir.
 
-Dans tous les cas, lis la rubrique « Sécurité » du guide juste avant de partir et regarde sa date de mise à jour : ces fiches évoluent.
+Le cas du [Pérou](/destinations/perou/) mérite qu'on s'y arrête. Des agressions sexuelles contre des voyageuses y ont eu lieu en auberge de jeunesse et lors de « retraites spirituelles ». La fiche du 21 septembre 2026 conseille d'éviter les dortoirs mixtes et de se renseigner sérieusement avant toute cérémonie. Je ne peux qu'approuver.
 
-## Hébergement, tenue et transports
+Reste la question des boissons droguées, qui n'épargne pas des pays réputés tranquilles. France Diplomatie la signale en [Pologne](/destinations/pologne/) (« des Français ont été drogués à leur insu »), en [Corée du Sud](/destinations/coree-du-sud/) dans les quartiers de sortie de Séoul et Busan, au Japon dans certains quartiers de nuit de Tokyo, et à Cuba, où les voyages non essentiels sont d'ailleurs déconseillés en ce moment.
 
-**L'hébergement.** Choisis un quartier central et animé, pour ne pas rentrer seule tard dans des rues désertes. Lis les avis d'autres voyageuses, qui mentionnent souvent la sécurité du quartier et l'accueil. Beaucoup d'auberges proposent des dortoirs non mixtes : au Pérou, c'est même la recommandation de la fiche officielle. Vérifie la serrure de ta chambre, utilise le casier et garde ton passeport au coffre quand c'est possible (au Vietnam, nos guides conseillent de circuler avec une photocopie). Ne donne jamais l'adresse de ton hébergement à des inconnus, même sympathiques.
+Quel que soit le pays, relis la rubrique « Sécurité » du guide juste avant de partir, et regarde sa date de mise à jour. Ces fiches bougent.
 
-**La tenue.** Dans de nombreux pays, une tenue couvrant épaules et genoux est demandée dans les lieux religieux, et parfois au-delà : en Égypte hors des stations balnéaires, en Jordanie hors des hôtels, au Népal pour tout le monde. Nos guides le précisent dans leur rubrique « Savoir-vivre ». Un grand foulard léger dans le sac règle la plupart des situations : il couvre les épaules dans un temple, les cheveux dans une mosquée, et protège du soleil.
+## Bien dormir, bien s'habiller, bien circuler
 
-**Les transports.** Arrive de jour dans une ville inconnue, surtout la première fois : c'est le conseil qui évite le plus de situations désagréables. Réserve ton transfert depuis l'aéroport, ou utilise les taxis officiels et les applications de VTC géolocalisées. Partage ton trajet en temps réel avec un proche. Dans les pays où la route est le principal danger (Thaïlande, Vietnam, Sri Lanka selon nos guides), évite de louer un deux-roues sans expérience. Dans les trains de nuit, préfère les compartiments réservés aux femmes quand ils existent.
+Pour l'hébergement, mon premier réflexe, c'est un quartier central et animé. Rentrer seule à minuit dans une rue déserte n'est agréable nulle part, même dans le pays le plus sûr du monde. Lis les avis d'autres voyageuses, qui parlent souvent de l'ambiance du quartier et de l'accueil. Beaucoup d'auberges proposent des dortoirs non mixtes (au Pérou, c'est même la recommandation officielle). Une fois sur place, vérifie la serrure, utilise le casier et laisse ton passeport au coffre quand c'est possible ; au Vietnam, nos guides conseillent de circuler avec une photocopie. Et l'adresse de ton logement, tu la gardes pour toi, même face à quelqu'un de très sympathique.
 
-**L'assurance.** Prends un contrat avec assistance 24 h/24, frais médicaux et rapatriement : France Diplomatie le juge indispensable dans de nombreux pays, et obligatoire dans certains, comme le Cambodge. Notre page [Préparer son voyage](/preparer/) détaille les démarches.
+Côté tenue, dans beaucoup de pays on demande de couvrir épaules et genoux dans les lieux religieux, parfois au-delà : en Égypte hors des stations balnéaires, en Jordanie hors des hôtels, au Népal pour tout le monde. Nos guides le précisent dans leur rubrique « Savoir-vivre ». Mon objet fétiche pour ça, c'est un grand foulard léger au fond du sac. Il couvre les épaules dans un temple, les cheveux dans une mosquée, et il protège du soleil le reste du temps.
 
-## Les réflexes de sécurité, le jour et le soir
+Pour les transports, s'il n'y avait qu'un conseil à retenir, ce serait celui-ci : arrive de jour dans une ville que tu ne connais pas, surtout la première fois. C'est ce qui évite le plus de situations désagréables. Réserve ton transfert depuis l'aéroport, ou prends un taxi officiel ou un VTC géolocalisé, et partage ton trajet en temps réel avec un proche. Dans les pays où la route est le premier danger (la Thaïlande, le Vietnam, le Sri Lanka selon nos guides), oublie le deux-roues de location si tu n'en as jamais conduit. Et dans les trains de nuit, prends les compartiments réservés aux femmes quand ils existent.
 
-1. **Inscris-toi sur Ariane**, le service de France Diplomatie qui envoie des alertes aux voyageurs inscrits, et donne ton itinéraire à un proche.
-2. **Ne quitte jamais ton verre des yeux** et refuse les boissons offertes par des inconnus. C'est le conseil répété par les fiches de Pologne, de Corée du Sud et du Japon.
-3. **Vérifie l'addition et les tarifs** avant de commander dans les bars de nuit : en Pologne, France Diplomatie signale des additions démesurées et des usages frauduleux de cartes bancaires.
-4. **Rentre en taxi officiel** ou en VTC, et préviens quelqu'un de ton heure de retour.
-5. **Note les numéros d'urgence** : le 112 fonctionne dans toute l'Union européenne ; au Japon, le 119 pour un accident ; à Taïwan, le 110 pour la police et le 1990 pour une ligne d'information en anglais 24 h/24 ; en Thaïlande, le 1155 pour la police touristique. Nos guides donnent ces numéros quand une source officielle les confirme.
-6. **Garde une copie de tes papiers** hors ligne et ne transporte pas tout ton argent dans le même sac.
-7. **Une alliance ou un « mari qui arrive demain »** coupe court à certaines conversations insistantes, si tu es à l'aise avec ce mensonge.
-8. **Fais confiance à ton instinct** : tu n'as jamais besoin de justifier un départ, un refus ou un changement de plan.
+Dernier point, l'assurance. Choisis un contrat avec assistance 24 h/24, frais médicaux et rapatriement : France Diplomatie le juge indispensable dans de nombreux pays, et il est même obligatoire dans certains, comme au Cambodge. Toutes les démarches sont sur notre page [Préparer son voyage](/preparer/).
 
-Notre article [protocole anti-galère](/blog/protocole-anti-galere/) détaille la marche à suivre en cas de vol, de perte de passeport ou de problème de santé.
+## Les bons réflexes, de jour comme de nuit
 
-## Rencontrer d'autres voyageuses et partir l'esprit tranquille
+Ce sont des petites choses, mais mises bout à bout, elles changent tout :
 
-Voyager seule ne veut pas dire rester seule. Les visites à pied en groupe, les cours de cuisine, les randonnées encadrées et les espaces communs des auberges sont les façons les plus simples de croiser du monde, en journée et dans un cadre collectif. Pour une première rencontre, choisis toujours un lieu public. Méfie-toi des invitations trop insistantes et des offres d'emploi sur les réseaux sociaux : en Thaïlande, nos guides rappellent qu'elles servent parfois à recruter pour des centres d'escroquerie.
+1. Inscris-toi sur Ariane, le service de France Diplomatie qui envoie des alertes aux voyageurs, et donne ton itinéraire à un proche.
+2. Ne quitte jamais ton verre des yeux et refuse les boissons offertes par des inconnus, comme le répètent les fiches de la Pologne, de la Corée du Sud et du Japon.
+3. Vérifie les tarifs avant de commander dans un bar de nuit : en Pologne, France Diplomatie signale des additions démesurées et des usages frauduleux de cartes bancaires.
+4. Rentre en taxi officiel ou en VTC, et préviens quelqu'un de ton heure de retour.
+5. Enregistre les numéros d'urgence : le 112 dans toute l'Union européenne, le 119 pour un accident au Japon, le 110 pour la police à Taïwan (et le 1990 pour une ligne d'information en anglais 24 h/24), le 1155 pour la police touristique en Thaïlande. Nos guides ne donnent ces numéros que lorsqu'une source officielle les confirme.
+6. Garde une copie de tes papiers hors ligne, et ne mets pas tout ton argent dans le même sac.
 
-L'appli Budd&Fly, actuellement en test, permettra de trouver des voyageuses partant aux mêmes dates et vise à réduire les faux profils grâce à une vérification. Tu peux [t'inscrire comme testeuse](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header). En attendant, nos articles sur le [voyage solo](/blog/voyage-solo-guide-ultime/) et sur [les façons de trouver un compagnon de voyage](/blog/trouver-un-compagnon-de-voyage/) donnent d'autres pistes.
+Deux choses encore, plus personnelles. Une fausse alliance ou un « mari qui me rejoint demain » coupe court à certaines conversations insistantes, si tu es à l'aise avec ce petit mensonge (moi, je trouve ça très pratique). Et surtout, fais confiance à ton instinct. Tu n'as jamais à te justifier de partir, de refuser ou de changer de plan.
 
-**Ta check-list avant le départ** :
-- fiche France Diplomatie relue la semaine du départ ;
-- inscription sur Ariane et itinéraire envoyé à un proche ;
-- assurance avec assistance 24 h/24 ;
-- foulard léger et tenue adaptée au pays ;
-- trois premières nuits réservées dans un quartier central, arrivée prévue de jour ;
-- numéros d'urgence du pays enregistrés ;
-- copie des papiers accessible hors ligne.
+Si un pépin arrive quand même, notre [protocole anti-galère](/blog/protocole-anti-galere/) explique quoi faire en cas de vol, de perte de passeport ou de problème de santé.
 
-Et pour trouver une destination qui correspond à ta façon de voyager, fais le [test du Visa voyageur](/visa-voyageur/).
+## Seule, mais jamais vraiment seule
+
+Voyager seule ne veut pas dire rester seule, et c'est peut-être la plus belle surprise. Les visites à pied en groupe, les cours de cuisine, les randonnées encadrées et les espaces communs des auberges sont les façons les plus simples de croiser du monde, en journée et dans un cadre collectif. Pour une première rencontre, choisis toujours un lieu public. Et méfie-toi des invitations trop insistantes comme des offres d'emploi sur les réseaux sociaux : en Thaïlande, nos guides rappellent qu'elles servent parfois à recruter pour des centres d'escroquerie.
+
+C'est aussi pour ça qu'on construit l'appli Budd&Fly, encore en test. Elle permettra de trouver des voyageuses qui partent aux mêmes dates, avec une vérification des profils pour limiter les faux comptes. Si tu veux l'essayer parmi les premières, tu peux [t'inscrire comme testeuse](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header). En attendant, nos articles sur le [voyage solo](/blog/voyage-solo-guide-ultime/) et sur [les façons de trouver un compagnon de voyage](/blog/trouver-un-compagnon-de-voyage/) te donneront d'autres pistes.
+
+Avant de boucler ta valise, la petite check-list à cocher :
+
+- la fiche France Diplomatie relue la semaine du départ ;
+- l'inscription sur Ariane et l'itinéraire envoyé à un proche ;
+- une assurance avec assistance 24 h/24 ;
+- un foulard léger et une tenue adaptée au pays ;
+- les trois premières nuits réservées dans un quartier central, avec une arrivée de jour ;
+- les numéros d'urgence du pays enregistrés ;
+- une copie des papiers accessible hors ligne.
+
+Et si tu ne sais pas encore où aller, le [test du Visa voyageur](/visa-voyageur/) t'aidera à trouver le pays qui te ressemble. Le plus dur, c'est de réserver le billet. Après, tu verras, on y prend vite goût.
