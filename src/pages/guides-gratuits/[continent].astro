@@ -81,12 +81,12 @@ const title = `Guides de voyage gratuits ${c.in} (PDF) : ${n} pays`;
     {bestMonths.length > 0 && (
       <section class="section" id="quand-partir">
         <div class="rule-title"><h2>Quand partir {c.in} ?</h2></div>
-        <p class="intro">Les destinations notées « idéal » dans nos guides, mois par mois.</p>
+        <p class="intro">Mois par mois, les destinations où c'est vraiment le bon moment, d'après nos guides.</p>
         <dl class="months">
           {byMonth.map((x) => (
             <div class="months__row">
               <dt><a href={`/ou-partir/${x.m.slug}/`}>{x.m.name[0]!.toUpperCase() + x.m.name.slice(1)}</a></dt>
-              <dd>{x.ideal.length ? <>{x.ideal.slice(0, 10).map((g, i) => <>{i > 0 && ', '}<a href={`/destinations/${items.find((d) => d.data === g)!.id}/`}>{g.name}</a></>)}{x.ideal.length > 10 && <> · <a href={`/ou-partir/${x.m.slug}/`}>+ {x.ideal.length - 10} autres</a></>}</> : <span class="muted">Pas de destination idéale ce mois-ci</span>}</dd>
+              <dd>{x.ideal.length ? <>{x.ideal.slice(0, 10).map((g, i) => <>{i > 0 && ', '}<a href={`/destinations/${items.find((d) => d.data === g)!.id}/`}>{g.name}</a></>)}{x.ideal.length > 10 && <> · <a href={`/ou-partir/${x.m.slug}/`}>+ {x.ideal.length - 10} autres</a></>}</> : <span class="muted">Rien d'idéal ce mois-ci : regarde plutôt ailleurs</span>}</dd>
             </div>
           ))}
         </dl>

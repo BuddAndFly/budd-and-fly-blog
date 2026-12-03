@@ -11,7 +11,7 @@ const articles = await getArticles();
     <div class="hero__inner">
       <span class="kicker">Le blog</span>
       <h1>Des conseils de voyage qui servent vraiment</h1>
-      <p class="blog-intro">Voyager seul ou à deux, trouver avec qui partir, dépenser moins, choisir où aller : du concret, vérifié, sans blabla.</p>
+      <p class="blog-intro">Partir seul ou à deux, trouver avec qui, dépenser moins, choisir où aller : je te dis tout, franchement, et sans blabla.</p>
       <nav class="cats" aria-label="Catégories">{CATEGORIES.map((c) => <a href={`/blog/categorie/${c.slug}/`}>{c.name}</a>)}</nav>
     </div>
   </section>

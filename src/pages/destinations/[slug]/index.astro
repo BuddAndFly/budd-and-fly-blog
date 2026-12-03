@@ -65,7 +65,7 @@ const jsonLd = [
     dateModified: g.updatedAt,
     mainEntityOfPage: url,
     image: g.hero ? new URL(g.hero.src, SITE.url).href : undefined,
-    author: g.author ? { '@type': 'Person', name: g.author.name } : { '@id': `${SITE.url}/#organisation` },
+    author: g.author ? { '@type': 'Person', name: g.author.name } : { '@id': `${SITE.url}/#kelly-assouline` },
     editor: { '@id': `${SITE.url}/#kelly-assouline` },
     publisher: { '@id': `${SITE.url}/#organisation` },
     citation: [g.entry.source.url, g.health.source.url, ...(g.safety ? [g.safety.source.url] : [])].filter((u, i, a) => a.indexOf(u) === i),
@@ -129,7 +129,7 @@ const essentials = [
       )}
       <div class="intro">
         <p class="byline">
-          {g.author ? <>Par <strong>{g.author.name}</strong>, {g.author.role}</> : <>Par <a href="/a-propos/"><strong>la rédaction Budd&amp;Fly</strong></a> · sources officielles citées et datées</>}
+          {g.author ? <>Par <strong>{g.author.name}</strong>, {g.author.role}</> : <>Par <a href="/a-propos/#kelly"><strong>Kelly</strong></a>, fondatrice de Budd&amp;Fly · sources officielles citées et datées</>}
           {g.reviewer && <> · Relu par {g.reviewer.name} le {frDate(g.reviewer.date)}</>}
         </p>
         <p class="lead">{g.summary}</p>
