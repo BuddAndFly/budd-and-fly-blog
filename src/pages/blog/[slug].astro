@@ -89,7 +89,7 @@ const jsonLd = [
         <EarlyAccess />
         {p.enBref.length > 0 && (
           <aside class="enbref" aria-label="En bref">
-            <span class="enbref__title">En bref</span>
+            <span class="enbref__title">Si tu n'as que 30 secondes</span>
             <ul>{p.enBref.map((b) => <li>{b}</li>)}</ul>
           </aside>
         )}
@@ -115,7 +115,7 @@ const jsonLd = [
         {leftover.map((ph) => <ArticlePhoto photo={ph} />)}
         {p.conseil && (
           <aside class="conseil" aria-label="Le conseil Budd&Fly">
-            <span class="conseil__title">Le conseil Budd&amp;Fly</span>
+            <span class="conseil__title">Notre petit conseil</span>
             <p>{p.conseil}</p>
           </aside>
         )}

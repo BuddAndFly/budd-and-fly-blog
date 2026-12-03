@@ -17,138 +17,75 @@ hero:
     url: "https://commons.wikimedia.org/w/index.php?curid=142947901"
 destinations: ["royaume-uni"]
 images: [{"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-img1.jpg", "alt": "Les boules de Noël géantes du marché couvert de Covent Garden", "credit": {"author": "garryknight", "license": "CC BY 2.0", "url": "https://www.flickr.com/photos/8176740@N05/16286208401"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-img2.jpg", "alt": "Le Poudlard Express au Warner Bros. Studio Tour London", "credit": {"author": "Martin Pettitt", "license": "CC BY 2.0", "url": "https://www.flickr.com/photos/95012874@N00/26834088804"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-img3.jpg", "alt": "Leadenhall Market illuminé, la nuit", "credit": {"author": "chas679", "license": "CC BY 2.0", "url": "https://www.flickr.com/photos/128863823@N04/22944968453"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-img4.jpg", "alt": "Le Tower Bridge au coucher du soleil", "credit": {"author": "Trodel", "license": "CC BY-SA 2.0", "url": "https://www.flickr.com/photos/31290768@N06/3598490051"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-img5.jpg", "alt": "Westminster et Big Ben de nuit, depuis la Tamise", "credit": {"author": "britsinvade", "license": "CC BY 2.0", "url": "https://www.flickr.com/photos/26227335@N02/8243094279"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-img6.jpg", "alt": "Les anges de Noël au-dessus de Regent Street", "credit": {"author": "Alex Liivet from Chester, United Kingdom", "license": "CC0", "url": "https://commons.wikimedia.org/w/index.php?curid=112510073"}}]
-enBref: ["Du 4 au 31 décembre 2026, il neige sur la Piazza de Covent Garden toutes les heures de midi à 21 h, gratuitement.", "Au Studio Tour Harry Potter, « Hogwarts in the Snow » décore la Grande Salle, les salles communes et la maquette de Poudlard jusqu'au 17 janvier 2027.", "Billet adulte du Studio Tour : 58,50 £ en 2026 et 61 £ en 2027, à réserver à l'avance ; navette depuis Watford Junction incluse.", "Budget plancher par adulte : 78,50 £ (ETA + Studio Tour), plus l'Eurostar à partir de 44 €.", "Passeport et autorisation électronique ETA (20 £) obligatoires.", "Jeu-concours : un séjour pour 2 d'une valeur de 1 000 € TTC à gagner jusqu'au 9 janvier 2027."]
-conseil: "Réserve d'abord ton créneau au Studio Tour, puis construis le reste autour : la veille, King's Cross et la neige de Covent Garden ; le lendemain, Borough Market et la South Bank. Et pour Winter Wonderland, achète en ligne avant minuit la veille : c'est jusqu'à 25 % moins cher."
+enBref: ["Il neige sur la Piazza de Covent Garden toutes les heures, de midi à 21 h, du 4 au 31 décembre. C'est gratuit.", "Poudlard est décoré pour Noël au Studio Tour jusqu'au 17 janvier 2027. Le billet coûte 58,50 £ et se réserve à l'avance.", "Compte 78,50 £ minimum par adulte (ETA + Studio), plus l'Eurostar, à partir de 44 €.", "Passeport obligatoire : la carte d'identité ne suffit plus."]
+conseil: "Réserve d'abord ton créneau au Studio, puis organise le reste autour. Et pour Winter Wonderland, achète tes billets en ligne la veille avant minuit : c'est nettement moins cher."
 faq: [{"q": "Où voir la neige à Londres à Noël ?", "a": "Du 4 au 31 décembre 2026, de la neige tombe sur la Piazza de Covent Garden toutes les heures, de midi à 21 h, à côté du grand sapin. C'est gratuit."}, {"q": "Le Studio Harry Potter est-il à Londres ?", "a": "Il se trouve à Leavesden, au nord-ouest de Londres. Prends un train direct de London Euston jusqu'à Watford Junction (environ 20 minutes), puis la navette du Studio Tour (environ 15 minutes), incluse dans le billet."}, {"q": "Combien coûte le Studio Tour Harry Potter ?", "a": "Selon le site officiel, 58,50 £ par adulte en 2026 et 61 £ en 2027, 47 £ puis 48 £ par enfant de 5 à 15 ans, et gratuit pour les moins de 4 ans. Les billets se réservent à l'avance."}, {"q": "Quand voir Poudlard décoré pour Noël ?", "a": "« Hogwarts in the Snow » a lieu du 14 novembre 2026 au 17 janvier 2027 : Grande Salle décorée, salles communes en fête, Forêt interdite givrée et maquette du château sous la neige."}, {"q": "Quels sont les bons plans gratuits à Londres à Noël ?", "a": "La neige de Covent Garden, le British Museum, la National Gallery, la Tate Modern, les galeries du Natural History Museum, le Sky Garden sur réservation, Borough Market et les promenades de nuit le long de la Tamise."}, {"q": "Faut-il un passeport pour Londres ?", "a": "Oui. Selon France Diplomatie (28 octobre 2026), la carte d'identité n'est plus acceptée pour les touristes et il faut demander en ligne une autorisation électronique de voyage (ETA) à 20 £."}, {"q": "Comment participer au jeu-concours Budd&Fly ?", "a": "Du 3 décembre 2026 au 9 janvier 2027 : abonne-toi à @buddandfly, aime et partage le post, commente LONDRES en identifiant 2 ami(e)s, puis remplis le formulaire. Tirage au sort le 10 janvier 2027."}]
 gallery: [{"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-g1.jpg", "alt": "Le London Eye à l'heure bleue", "credit": {"author": "Jerome Dominici", "license": "CC0", "url": "https://commons.wikimedia.org/w/index.php?curid=83080071"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-g2.jpg", "alt": "Le renne lumineux de Covent Garden", "credit": {"author": "Editor5807", "license": "CC BY 3.0", "url": "https://commons.wikimedia.org/w/index.php?curid=26979606"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-g3.jpg", "alt": "Harrods illuminé pour les fêtes", "credit": {"author": "Michael Cavén", "license": "CC BY 2.0", "url": "https://www.flickr.com/photos/29241649@N02/6576280087"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-g4.jpg", "alt": "La façade de Fortnum & Mason et ses sapins", "credit": {"author": "scillystuff", "license": "CC BY 2.0", "url": "https://www.flickr.com/photos/55296256@N00/2131133993"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-g5.jpg", "alt": "Une vitrine de Noël de Fortnum & Mason", "credit": {"author": "garryknight", "license": "CC BY 2.0", "url": "https://www.flickr.com/photos/8176740@N05/11386331784"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-g6.jpg", "alt": "L'allée illuminée au pied du London Eye", "credit": {"author": "mostaque", "license": "CC BY 2.0", "url": "https://www.flickr.com/photos/31626005@N04/5585913570"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-g7.jpg", "alt": "La cathédrale Saint-Paul de nuit", "credit": {"author": "Pablo Recio", "license": "CC BY-SA 2.0", "url": "https://www.flickr.com/photos/78454904@N07/12008327503"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-g8.jpg", "alt": "Le Millennium Bridge au crépuscule", "credit": {"author": "It's No Game", "license": "CC BY 2.0", "url": "https://www.flickr.com/photos/29057345@N04/8553010494"}}, {"src": "/images/blog/londres-studio-harry-potter-noel-jeu-concours-g9.jpg", "alt": "Un manège de marché de Noël à Londres", "credit": {"author": "giancornachini", "license": "CC BY 2.0", "url": "https://www.flickr.com/photos/61163821@N05/17558677820"}}]
 galleryTitle: "Londres à Noël en images"
 legal: [{"label": "Conditions du jeu-concours", "href": "/jeu-concours-londres/#conditions"}, {"label": "Budd&Fly n'est pas affilié à Warner Bros. Entertainment ; Harry Potter et Warner Bros. Studio Tour London sont des marques de leurs propriétaires respectifs. Ce jeu n'est ni organisé, ni parrainé, ni géré par Instagram ou Meta.", "href": null}]
 ---
-**Poudlard sous la neige, la Grande Salle illuminée de bougies flottantes et de sapins géants, la Forêt interdite couverte de givre : jusqu'au 17 janvier 2027, les vrais décors des films Harry Potter fêtent Noël à quelques kilomètres de Londres.** Et la ville elle-même devient un conte : neige qui tombe sur la Piazza de Covent Garden, patinoire au pied d'un sapin géant, rues entières suspendues de lumières. Voici notre guide pour vivre cette magie : le Warner Bros. Studio Tour en version « Hogwarts in the Snow », les plus beaux spots de Noël, un programme sur 3 jours, un budget mini avec les prix officiels et nos bons plans gratuits. Et à la fin, une surprise : un séjour pour deux à gagner.
+Il y a des villes qui se contentent d'accrocher trois guirlandes en décembre. Et puis il y a Londres. Des anges de lumière suspendus au-dessus de Regent Street, des boules rouges géantes sous la verrière de Covent Garden, une patinoire au pied d'un sapin de douze mètres… Et, à une petite heure du centre, la Grande Salle de Poudlard qui sort ses sapins géants et ses bougies flottantes pour Noël. Franchement, difficile de faire plus magique.
 
-Tous les prix et toutes les dates de cet article viennent des sites officiels des lieux cités et de France Diplomatie, consultés le 2 décembre 2026. Les tarifs changent : vérifie-les au moment de réserver.
+On t'a préparé tout ce qu'il faut pour en profiter sans se ruiner : les endroits où aller, le Studio Harry Potter en version hivernale, un programme sur trois jours et ce que ça coûte vraiment. Et comme c'est Noël, on a aussi un séjour à faire gagner. On en parle à la fin.
 
-## Londres à Noël : six expériences qui font rêver
+## Décembre à Londres, ou l'art de faire durer Noël
 
-Londres ne se contente pas de décorer ses rues : en décembre, toute la ville devient un décor de film. Voici les rendez-vous qui valent le voyage, avec leurs dates 2026.
+Si on ne devait garder qu'un moment, ce serait celui-là : Covent Garden à la tombée de la nuit. Du 4 au 31 décembre, des flocons tombent sur la Piazza à chaque heure pile, de midi à 21 h, juste à côté du grand sapin. C'est gratuit et parfaitement kitsch, et c'est exactement pour ça qu'on adore. Le jeudi soir, les boutiques du quartier restent ouvertes plus tard, avec des animations un peu partout. Jette aussi un œil dans le Market Building : il y a une « forêt » de sapins décorés aux couleurs des comédies musicales du West End.
 
-**1. La neige sur la Piazza de Covent Garden.** C'est notre coup de cœur. Du 4 au 31 décembre 2026, de la neige tombe sur la Piazza **toutes les heures, de midi à 21 h**, à côté du grand sapin, et c'est **gratuit**. Tous les jeudis de novembre et décembre, les « Festive Thursdays » prolongent l'ouverture des boutiques avec des animations dans tout le quartier. Dans le Market Building, la « Forest of Theatre » réunit des sapins inspirés des comédies musicales du West End.
+À dix minutes de là, Somerset House transforme sa cour du XVIIIe siècle en patinoire, sous un sapin de 40 pieds, soit à peu près douze mètres. Elle est ouverte du 11 novembre au 10 janvier. Compte entre 13 et 28,50 £ selon le créneau, plus 1,50 £ de frais. Le soir, les sessions « Skate Lates » se font en musique à partir de 20 h. Même si tu tiens debout sur des patins comme un faon qui vient de naître, l'ambiance vaut le détour.
 
-**2. Patiner sous un sapin de 12 mètres à Somerset House.** Du 11 novembre 2026 au 10 janvier 2027, la cour du XVIIIe siècle de Somerset House devient l'une des patinoires en plein air les plus célèbres de Londres, au pied d'un sapin de 40 pieds (environ 12 mètres). Comptez **13 à 28,50 £ par adulte et 11 à 15 £ par enfant**, plus 1,50 £ de frais par billet. Les soirées « Skate Lates » commencent à 20 h, avec de la musique.
+Pour la version fête foraine, Hyde Park Winter Wonderland tourne jusqu'au 3 janvier, avec plus de 150 attractions, une grande roue et des stands de nourriture à perte de vue. Petite astuce qui change tout : réserve en ligne avant minuit la veille, c'est jusqu'à 25 % moins cher. Et si tu prends au moins 25 £ d'activités, l'entrée t'est offerte.
 
-**3. Hyde Park Winter Wonderland.** Du 19 novembre 2026 au 3 janvier 2027, Hyde Park accueille plus de 150 attractions, manèges et spectacles, avec grande roue, marchés et stands gourmands. Le bon plan est expliqué plus bas : réserve avant minuit la veille, et l'entrée peut même devenir gratuite.
+Le reste du temps, laisse-toi porter. Regent Street, Oxford Street et Carnaby Street s'allument vers 16 h, puisqu'il fait nuit tôt en décembre. Les vitrines de Harrods et de Fortnum & Mason valent à elles seules la balade. Et si tu veux voir tout ça d'en haut sans dépenser un penny, réserve un créneau au Sky Garden : c'est gratuit, et la vue sur la Tamise et le Tower Bridge illuminé est l'une des plus belles de la ville.
 
-**4. Les rues illuminées.** Regent Street, Oxford Street et Carnaby Street sortent leurs plus belles illuminations. Le meilleur moment, c'est à la tombée de la nuit, vers 16 h en décembre, quand les vitrines s'allument.
+## Poudlard en habit d'hiver
 
-**5. Les marchés et la South Bank.** Borough Market, l'un des marchés gourmands les plus connus au monde selon son site officiel, est en accès libre (de 10 h à 17 h en semaine, de 9 h à 17 h le samedi et de 10 h à 16 h le dimanche, horaires modifiés autour de Noël). Il est juste à côté de la gare de London Bridge. De là, longe la Tamise par la South Bank jusqu'au marché d'hiver du Southbank Centre et à la Tate Modern.
+Avant tout, une précision : le Warner Bros. Studio Tour n'est pas un parc d'attractions. On marche dans les vrais studios de Leavesden, là où les films ont été tournés, au milieu des décors, des costumes et des accessoires d'origine. Pour les fans, c'est un peu comme entrer dans l'écran.
 
-**6. Londres d'en haut, gratuitement.** Le Sky Garden, un jardin suspendu au sommet d'une tour, est gratuit sur réservation. La vue sur la Tamise, Saint-Paul et le Tower Bridge illuminé est l'une des plus belles de la ville.
+Et jusqu'au 17 janvier 2027, tout est habillé pour Noël. C'est l'événement « Hogwarts in the Snow ». La Grande Salle est éclairée par ses bougies flottantes, décorée de sapins immenses et d'un festin avec puddings flambés, comme dans le premier film. Harry et Ron y jouent même une partie d'échecs version sorcier. Les salles communes de Gryffondor et de Serpentard ont sorti leurs guirlandes. Dans la classe de Défense contre les forces du Mal, on peut s'entraîner à la valse du bal de Noël, comme Neville. Plus loin, la Forêt interdite est givrée, le Chemin de Traverse a des vitrines glacées, et la grande maquette du château disparaît sous la neige de cinéma. Un minuscule bonhomme de neige est caché quelque part dessus : bonne chance.
 
-## Le Studio Tour Harry Potter : Poudlard sous la neige
+En dehors de la magie de Noël, tu croiseras le Poudlard Express sur son quai : une partie du quai 9 ¾ a été reconstruite en studio pour le dernier film. Il y a aussi la banque Gringotts avec ses colonnes de marbre et ses lustres de cristal, la serre du professeur Chourave (où l'on peut arracher une mandragore de son pot), le bureau de Dumbledore et le pont de Poudlard, réinstallé dehors sur le Backlot. Et la Forêt interdite, avec ses dix-neuf arbres de plus de trois mètres de diamètre, impressionne même ceux qui n'ont jamais vu les films.
 
-Le Warner Bros. Studio Tour London, « The Making of Harry Potter », se visite dans les studios de Leavesden où les huit films ont été tournés. Ce n'est pas un parc d'attractions : tu marches dans les vrais décors, au milieu des vrais accessoires et costumes, et tu découvres comment la magie a été fabriquée.
+Côté pratique, trois choses à savoir. Les billets ne se vendent pas sur place : ils sont datés, avec une heure d'entrée, donc il faut réserver à l'avance (58,50 £ par adulte en 2026, 61 £ en 2027). Ensuite, arrive vingt minutes avant ton créneau, le temps de passer le contrôle des sacs : mieux vaut voyager léger. Enfin, pour y aller, c'est simple. Un train direct part de London Euston pour Watford Junction en vingt minutes environ (ta carte Oyster marche sur ce trajet), puis une navette électrique t'emmène au Studio en un quart d'heure. Elle est comprise dans le billet.
 
-**Jusqu'au 17 janvier 2027, c'est « Hogwarts in the Snow ».** D'après le site officiel :
-- **la Grande Salle** s'illumine de ses bougies flottantes, avec des sapins géants, un festin de fête et des puddings flambés, comme dans *Harry Potter à l'école des sorciers*. Cherche Harry et Ron en pleine partie d'échecs version sorciers ;
-- **les salles communes de Gryffondor et de Serpentard** sont décorées de guirlandes, de couronnes et de cartes de Noël fabriquées par l'équipe du tournage ;
-- dans **la classe de Défense contre les forces du Mal**, tu peux répéter les pas de la valse du bal de Noël, comme Neville ;
-- **la Forêt interdite** est givrée, **le Chemin de Traverse** a des vitrines glacées, et **la maquette de Poudlard** est recouverte de neige de cinéma. Un minuscule bonhomme de neige y est caché, à toi de le trouver ;
-- nouveauté 2026 : sur le Backlot, les secrets des bruitages de Noël.
+Et si tu y vas après les fêtes, pas de panique : « Hogwarts House Spirit » prend le relais du 23 janvier au 19 avril 2027, puis il y a un nouvel événement d'été à partir du 13 mai.
 
-**Les décors à ne pas manquer**, toute l'année :
+## Trois jours, sans courir
 
-| Décor | Le détail qui fait la différence |
-|---|---|
-| La Grande Salle | Construite en 2000 pour le premier film, utilisée dans sept autres ensuite |
-| La Forêt interdite | 19 arbres, chacun de plus de 12 pieds (3,6 m) de diamètre |
-| Le quai 9 ¾ et le Poudlard Express | Une partie du quai a été reconstruite en studio pour le dernier film, avec les rails et le train |
-| Le Chemin de Traverse | Des façades légèrement penchées, retouchées tout au long de la saga |
-| La banque Gringotts | Colonnes de marbre, trois lustres de cristal et une vraie feuille de laiton |
-| La serre du professeur Chourave | Tu peux y arracher une mandragore de son pot |
-| Le bureau de Dumbledore | Ses portraits d'anciens directeurs et ses vitrines d'objets magiques |
-| Le pont de Poudlard | La partie réellement construite pour les films, installée sur le Backlot |
+Le premier jour, commence là où tout commence pour Harry : la gare de King's Cross. D'après les Studios, la plupart des scènes du quai 9 ¾ y ont été tournées, et un chariot à moitié enfoncé dans le mur attend tes photos. Ensuite, file au British Museum (gratuit, et parfait s'il pleut), puis rejoins Covent Garden avant la nuit pour la neige de la Piazza. Finis la soirée sous les anges de Regent Street.
 
-**Nos conseils pour la visite :**
-- **Réserve à l'avance** : les billets sont datés, avec un horaire d'entrée, et ne se vendent pas sur place.
-- **Arrive 20 minutes avant ton créneau.** Le Food Hall, le café et les vestiaires sont accessibles avant la visite, mais la boutique n'ouvre qu'à 10 h. Les sacs sont contrôlés à l'entrée : voyage léger.
-- **Pour un moment hors du temps**, il existe un afternoon tea à partir de 42,50 £ par adulte, ou des dîners à thème dans la Grande Salle à certaines dates de décembre 2026.
-- **Après Noël**, d'autres ambiances prennent le relais : « Hogwarts House Spirit » du 23 janvier au 19 avril 2027, puis un nouvel événement d'été du 13 mai au 6 septembre 2027.
+Le deuxième jour est pour Poudlard. Réserve-lui une bonne demi-journée, voire la journée si tu es fan. Le soir, retour en ville pour une session de patin à Somerset House.
 
-**Y aller depuis Londres** : train direct de London Euston jusqu'à Watford Junction (environ 20 minutes, la carte Oyster est valable sur ce trajet), puis la navette électrique du Studio Tour (environ 15 minutes, au moins toutes les 30 minutes à partir de 9 h 20). Elle est **incluse dans le billet**. La dernière navette retour part à la fermeture. Il existe aussi une formule billet + bus depuis le centre de Londres, à partir de 94 £.
+Le troisième jour, va prendre ton petit-déjeuner à Borough Market dès l'ouverture : c'est en accès libre, juste à côté de London Bridge, et c'est l'un des marchés gourmands les plus connus au monde. Longe ensuite la Tamise par la South Bank jusqu'à la Tate Modern (gratuite elle aussi), traverse le Millennium Bridge vers Saint-Paul et termine au Sky Garden pour le coucher du soleil.
 
-## Programme magique de 3 jours (et la version express)
+Tu n'as qu'une nuit sur place ? Garde King's Cross, Covent Garden et les illuminations pour le premier soir, puis le Studio le lendemain matin, avant un dernier tour à Borough Market. Et si tu veux pousser jusqu'à Édimbourg ou les Highlands, notre [guide gratuit du Royaume-Uni](/destinations/royaume-uni/#planifier) te calcule un programme selon le mois et le nombre de jours.
 
-**Jour 1 — Londres en lumières.** Commence par la gare de **King's Cross** : selon les Studios, la plupart des scènes du quai 9 ¾ y ont été tournées, et un chariot à moitié enfoncé dans le mur attend tes photos. Direction ensuite le **British Museum**, gratuit, puis **Covent Garden** pour la tombée de la nuit : neige sur la Piazza à chaque heure pile, sapin, boutiques ouvertes tard le jeudi. Finis par les illuminations de **Regent Street** et de **Carnaby Street**.
+## Ce que ça coûte vraiment (et comment payer moins)
 
-**Jour 2 — Poudlard.** Train à London Euston, puis navette : prévois la matinée ou l'après-midi complet au **Studio Tour**. Le soir, retour dans le centre pour une session de patin à **Somerset House**, sous le grand sapin.
+Soyons honnêtes : Londres n'est pas donnée. Mais le minimum est plus raisonnable qu'on ne le croit.
 
-**Jour 3 — La Tamise et les marchés.** Brunch à **Borough Market** à l'ouverture, balade sur la **South Bank** jusqu'à la **Tate Modern** (gratuite), traversée du **Millennium Bridge** vers Saint-Paul, puis le coucher du soleil au **Sky Garden** (gratuit sur réservation). Le soir, **Hyde Park Winter Wonderland** jusqu'au 3 janvier, ou le **Tower Bridge** illuminé.
+Pour l'aller, Eurostar affiche des billets à partir de 44 € pour cet hiver (prix calculé sur un aller-retour en classe Standard, dans la limite des places disponibles). Sur place, deux dépenses sont incompressibles : l'autorisation électronique de voyage (ETA) à 20 £, valable deux ans, et le billet du Studio à 58,50 £. Ça fait donc 78,50 £ minimum par adulte, plus le train et l'hébergement. Pour les enfants, le Studio coûte 47 £ entre 5 et 15 ans, et il est gratuit pour les moins de 4 ans.
 
-**La version express (1 nuit, comme le séjour à gagner)** : jour 1, King's Cross, Covent Garden et les illuminations ; jour 2, Studio Tour le matin, Borough Market et la South Bank avant le train du retour.
+Pour le reste, Londres est étonnamment généreuse. Le British Museum, la National Gallery, la Tate Modern et les galeries du Natural History Museum sont gratuits. Attention, ils ferment du 24 au 26 décembre, et la National Gallery aussi le 1er janvier. Le Sky Garden ne coûte rien sur réservation, Borough Market non plus, et les balades de nuit le long de la Tamise, entre Westminster et le Tower Bridge illuminé, sont sans doute ce que tu retiendras le plus. Dans le métro, paie directement avec ta carte bancaire sans contact : le tarif est plafonné par jour. Et pour un spectacle du West End, beaucoup de théâtres vendent des places moins chères le jour même.
 
-Pour une semaine complète au Royaume-Uni, avec Édimbourg ou les Highlands, notre [guide gratuit du Royaume-Uni](/destinations/royaume-uni/#planifier) calcule un programme jour par jour selon le mois et la durée de ton choix, avec un PDF prêt à télécharger.
+Le meilleur levier reste encore de partir à deux. La chambre, les trajets et les repas se partagent, et les souvenirs aussi. On a d'ailleurs écrit un article sur l'art de [voyager à deux sans se disputer](/blog/co-voyageur-survie/).
 
-## Budget mini et 15 bons plans gratuits
+## Avant de partir
 
-**Les postes fixes, prix officiels :**
+Petit rappel qui en surprend encore beaucoup : depuis le Brexit, la carte d'identité ne suffit plus. Il te faut un passeport et une ETA, à demander sur le site ou l'appli officiels du gouvernement britannique pour 20 £, pas un centime de plus. Méfie-toi des sites qui la facturent plus cher. Autre piège, signalé par France Diplomatie dans sa mise à jour du 28 octobre 2026 : un passeport que tu as déclaré perdu ou volé est retiré à la frontière, même si tu l'as retrouvé entre-temps. Une assurance santé est vivement conseillée, car les frais médicaux grimpent vite.
 
-| Poste | Prix | Source |
-|---|---|---|
-| Train Paris–Londres en Eurostar | à partir de 44 €* | Eurostar, offre « Un hiver magique à Londres » |
-| Autorisation électronique ETA | 20 £ par voyageur | France Diplomatie, 28 octobre 2026 |
-| Studio Tour, adulte (16 ans et plus) | 58,50 £ en 2026, 61 £ en 2027 | Site officiel du Studio Tour |
-| Studio Tour, enfant (5 à 15 ans) | 47 £ en 2026, 48 £ en 2027 | Site officiel du Studio Tour |
-| Patinoire de Somerset House | 13 à 28,50 £ par adulte (+ 1,50 £ de frais) | Somerset House |
+Sur place, on paie en livres sterling, il y a une heure de moins qu'à Paris, et le numéro d'urgence est le 999 (le 112 marche aussi). Pour le reste, deux règles et tu passeras pour un local : on se tient à droite dans les escalators, et on commande sa pinte au comptoir du pub. Toutes les infos pratiques sont dans le [guide du Royaume-Uni](/destinations/royaume-uni/#infos-pratiques).
 
-*Prix indiqué par Eurostar sur la base d'un billet aller-retour obligatoire en classe Standard, dans la limite des places disponibles.
+## Et si c'était toi qui partais ?
 
-**Le plancher, par adulte : 78,50 £ (ETA + Studio Tour 2026), plus le train à partir de 44 €.** Il reste l'hébergement, les repas et les transports sur place, que tu peux réduire avec nos bons plans.
+On a gardé le meilleur pour la fin. Pour Noël, Budd&Fly t'offre un séjour à Londres pour deux, d'une valeur de 1 000 € : l'aller-retour depuis la France métropolitaine, une nuit d'hôtel et deux billets pour le Warner Bros. Studio Tour London. Tu as jusqu'au 30 juin 2027 pour partir.
 
-**15 bons plans gratuits ou malins :**
-1. **La neige de Covent Garden** : chaque heure de midi à 21 h, du 4 au 31 décembre, gratuite.
-2. **Le British Museum** : collections permanentes gratuites.
-3. **La National Gallery** : entrée gratuite, ouverte tous les jours de 10 h à 18 h, jusqu'à 21 h le vendredi. Fermée du 24 au 26 décembre et le 1er janvier. Un billet gratuit réservé en ligne permet un accès plus rapide.
-4. **La Tate Modern** : entrée gratuite.
-5. **Le Natural History Museum** : galeries gratuites (billet gratuit à réserver), ouvert tous les jours de 10 h à 17 h 50, fermé du 24 au 26 décembre.
-6. **Le Sky Garden** : vue panoramique gratuite sur réservation.
-7. **Borough Market** : entrée libre, idéal pour goûter sans s'asseoir au restaurant.
-8. **Hyde Park** : le lac Serpentine, et le Speakers' Corner, où, de Karl Marx à George Orwell, on est venu prendre la parole librement.
-9. **Winter Wonderland moins cher** : jusqu'à 25 % d'économie en réservant avant 23 h 59 la veille, et l'entrée devient gratuite dès 25 £ d'activités achetées en une fois.
-10. **Les transports plafonnés** : paie le métro avec ta carte bancaire sans contact, le tarif est plafonné par jour.
-11. **La carte Oyster jusqu'au Studio Tour** : elle fonctionne entre Euston et Watford Junction, puis la navette est incluse dans le billet.
-12. **Les moins de 4 ans entrent gratuitement** au Studio Tour, et l'accompagnant d'une personne qui en a besoin bénéficie d'un billet gratuit.
-13. **Le parking est gratuit** au Studio Tour si tu viens en voiture.
-14. **Les billets du jour dans le West End** : beaucoup de théâtres vendent des places à prix réduit le jour même.
-15. **Les promenades de nuit** : la South Bank, Westminster, Big Ben et le Tower Bridge illuminés ne coûtent rien.
+Tu pars avec ton +1, ton meilleur ami ou ta sœur… ou avec quelqu'un qui voyage exactement comme toi. C'est un peu notre obsession chez Budd&Fly. Le [Visa voyageur](/visa-voyageur/) te dit en deux minutes quel genre de voyageur tu es, et notre appli, encore en test, permettra bientôt de trouver des compagnons de route compatibles. Les 100 premiers bêta-testeurs y auront accès en avant-première.
 
-Et le meilleur levier reste de **partir à deux** : la chambre, les trajets et les repas se partagent. On en parle dans [voyager à deux sans se disputer](/blog/co-voyageur-survie/).
-
-## Papiers et infos pratiques
-
-Selon France Diplomatie (mise à jour du 28 octobre 2026) :
-- **Passeport obligatoire.** La carte d'identité n'est plus acceptée pour les touristes, sauf pour les résidents européens au Royaume-Uni.
-- **ETA obligatoire** : 20 £, à demander sur le site ou l'application officiels du gouvernement britannique. Ne paie pas davantage sur un site marchand.
-- **Passeport déclaré perdu ou volé** : il est retiré à la frontière, même si tu l'as retrouvé.
-- **Assurance santé et rapatriement** : fortement recommandée, les frais médicaux peuvent être très élevés.
-
-Sur place, la monnaie est la **livre sterling**, le numéro d'urgence est le **999** (le 112 fonctionne aussi), et il y a **une heure de moins qu'à Paris**. Dans les escalators du métro, on se tient à droite. Au pub, on commande au comptoir. Au restaurant, vérifie si le service est déjà compté avant de laisser un pourboire. Tout le reste est dans les [infos pratiques du guide Royaume-Uni](/destinations/royaume-uni/#infos-pratiques).
-
-## Jeu-concours : gagne ton séjour à Londres pour 2
-
-Et si tu vivais tout ça… sans le payer ? Pour Noël, Budd&Fly offre **un séjour à Londres pour 2 personnes, d'une valeur de 1 000 € TTC** :
-- l'**aller-retour** depuis la France métropolitaine ;
-- **une nuit d'hôtel** ;
-- **2 billets pour le Warner Bros. Studio Tour London – The Making of Harry Potter** ;
-- à utiliser jusqu'au **30 juin 2027**.
-
-Avec qui partir ? Avec ton +1… ou avec un compagnon de voyage qui te ressemble vraiment. Passe le [Visa voyageur](/visa-voyageur/) en deux minutes pour découvrir ton profil : l'appli Budd&Fly, en test, permettra ensuite de trouver des voyageurs compatibles. **Les 100 premiers bêta-testeurs y auront accès en avant-première.**
-
-**Pour participer, du 3 décembre 2026 au 9 janvier 2027 :**
+Pour tenter ta chance d'ici au 9 janvier 2027 :
 1. Abonne-toi à [@buddandfly sur Instagram](https://www.instagram.com/buddandfly/).
-2. Aime le post du concours.
-3. Partage-le en story ou sur ton profil.
-4. Commente **LONDRES** en identifiant 2 ami(e)s : tu reçois aussitôt en message privé le lien du formulaire et nos guides gratuits.
-5. Remplis le [formulaire de participation](https://forms.gle/z4BTSJYBGzXeDfzW8).
+2. Like le post du concours et partage-le en story.
+3. Commente **LONDRES** en identifiant deux ami(e)s : tu recevras directement en message le lien du formulaire, et nos guides en bonus.
+4. Remplis le [formulaire de participation](https://forms.gle/z4BTSJYBGzXeDfzW8).
 
-**Multiplie tes chances** : chaque nouveau commentaire avec 2 nouveaux amis identifiés et chaque partage supplémentaire comptent comme une participation de plus. Tirage au sort le **10 janvier 2027**.
-
+Chaque nouveau commentaire avec deux nouveaux amis et chaque partage supplémentaire te donnent une chance de plus. Tirage au sort le 10 janvier. On croise les doigts pour toi.
