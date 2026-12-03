@@ -1,5 +1,5 @@
 ---
-title: "Les Açores : déconnecter pour de vrai au milieu de l'Atlantique"
+title: "Les Açores : lacs de cratère, volcans et baleines en plein Atlantique"
 seoTitle: "Les Açores : quelles îles, quand partir, conseils"
 description: "Partir aux Açores : São Miguel, Pico, Faial ou Flores, combien de jours prévoir, quand partir, comment passer d'une île à l'autre, quels papiers emporter."
 category: "Idées de voyage"
