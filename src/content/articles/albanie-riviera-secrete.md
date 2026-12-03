@@ -4,9 +4,9 @@ seoTitle: "Riviera albanaise : saison, itinéraire et formalités"
 description: "Ksamil, Himarë, Dhërmi, Butrint : quand partir sur la Riviera albanaise, un itinéraire de 7 ou 10 jours, les papiers pour un Français et la sécurité."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-01-22"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/albanie-riviera-secrete-hero.jpg"
   alt: "Une rue fleurie de la vieille ville de Gjirokastër, en Albanie"

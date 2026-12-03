@@ -4,9 +4,9 @@ seoTitle: "Bali ou Thaïlande, Pérou ou Mexique : 10 duels pour choisir"
 description: "Bali ou Thaïlande, Pérou ou Mexique, Kenya ou Tanzanie : dix duels de destinations comparés par saison, style de voyage et formalités d'entrée."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-20"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/indonesie/hero.jpg"
   alt: "Les rizières en terrasses de Bali"

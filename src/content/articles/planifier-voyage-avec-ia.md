@@ -4,9 +4,9 @@ seoTitle: "Planifier un voyage avec l'IA et les applis : la méthode"
 description: "Utiliser l'IA et les applis pour préparer un voyage : ce qu'elles font bien, où elles se trompent, des exemples de prompts et comment vérifier."
 category: "Préparer"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-14"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/planifier-voyage-avec-ia-hero.jpg"
   alt: "Une route vue dans un rétroviseur"

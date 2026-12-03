@@ -4,9 +4,9 @@ seoTitle: "Voyager avec des enfants : destinations, papiers, conseils"
 description: "Destinations faciles avec des enfants, papiers et autorisation de sortie du territoire, santé, rythme et valise : le guide pour voyager en famille sereinement."
 category: "Préparer"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-23"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/portugal/hero.jpg"
   alt: "Les toits de l'Alfama à Lisbonne"

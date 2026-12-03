@@ -4,9 +4,9 @@ seoTitle: "Maroc en 10 jours : itinéraire Marrakech, désert et Fès"
 description: "Itinéraire de 10 jours au Maroc : Marrakech, l'Atlas, le désert de Merzouga et Fès, avec la meilleure saison, le passeport et les étapes hors des sentiers."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-02-25"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/maroc/hero.jpg"
   alt: "Une ruelle bleue de Chefchaouen"

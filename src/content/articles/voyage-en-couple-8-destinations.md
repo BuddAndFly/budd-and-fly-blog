@@ -4,9 +4,9 @@ seoTitle: "Voyage en couple : 8 destinations romantiques et faciles"
 description: "Slovénie, Portugal, Grèce, Japon, Seychelles, Sri Lanka, île Maurice, Nouvelle-Zélande : saison, durée et formalités pour un voyage en couple réussi."
 category: "Partir à deux"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-27"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/portugal/hero.jpg"
   alt: "Les toits de l'Alfama à Lisbonne"

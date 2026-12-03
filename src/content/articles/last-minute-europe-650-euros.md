@@ -4,9 +4,9 @@ seoTitle: "Voyage dernière minute en Europe : 7 jours petit budget"
 description: "Partir une semaine en Europe en dernière minute sans se ruiner : méthode de réservation, 8 destinations selon la saison, papiers et pièges à éviter."
 category: "Petits budgets"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-02-13"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/portugal/hero.jpg"
   alt: "Les toits de l'Alfama à Lisbonne"

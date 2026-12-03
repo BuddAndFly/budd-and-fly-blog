@@ -4,9 +4,9 @@ seoTitle: "Error fares : repérer les vols à prix cassés sans risque"
 description: "Ce qu'est une error fare, où la repérer, comment la réserver sans engager d'argent pour rien et ce qui se passe si la compagnie annule le billet."
 category: "Petits budgets"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-02-18"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/error-fares-prix-casses-hero.jpg"
   alt: "L'aile d'un avion au-dessus des nuages, au coucher du soleil"

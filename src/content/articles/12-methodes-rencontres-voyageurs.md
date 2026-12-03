@@ -4,9 +4,9 @@ seoTitle: "Se faire des amis en voyage : 12 méthodes qui marchent"
 description: "Auberges, cours, excursions, bénévolat, premier pas : 12 méthodes pour rencontrer voyageurs et habitants, avec conseils femme, senior et sécurité."
 category: "Voyager seul"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-05"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/compagnon-de-voyage.jpg"
   alt: "Deux randonneuses sur un sentier de montagne"

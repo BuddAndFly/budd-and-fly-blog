@@ -4,9 +4,9 @@ seoTitle: "Test de personnalité voyageur : le Visa voyageur Budd&Fly"
 description: "Dix questions, quelques minutes, six jauges et quatre profils : comment marche le test gratuit du Visa voyageur et ce que ton résultat t'apporte."
 category: "Préparer"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-01"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/quiz-adn-voyageur-hero.jpg"
   alt: "Le Grand Canyon, aux États-Unis"

@@ -4,9 +4,9 @@ seoTitle: "Les 4 profils de voyageurs : lequel es-tu ?"
 description: "Explorateur libre, énergique, flâneur ou stratège : les 4 profils du Visa voyageur, leurs forces, leurs pièges, leurs destinations et leurs duos."
 category: "Partir à deux"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-05"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/thailande/hero.jpg"
   alt: "Le temple Wat Arun au bord du Chao Phraya, à Bangkok"

@@ -4,9 +4,9 @@ seoTitle: "Où partir une semaine : 15 destinations par saison"
 description: "Où partir 7 jours selon la saison : 15 destinations avec la meilleure période, l'itinéraire d'une semaine et les papiers à prévoir pour chacune."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-22"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/portugal/hero.jpg"
   alt: "Les toits de l'Alfama à Lisbonne"

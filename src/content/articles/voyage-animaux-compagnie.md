@@ -4,9 +4,9 @@ seoTitle: "Voyager avec son chien ou son chat : formalités et conseils"
 description: "Puce, vaccin antirabique, passeport européen, titrage, règles hors UE, avion et train : comment voyager avec ton chien ou ton chat sans surprise."
 category: "Préparer"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-24"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/voyage-animaux-compagnie-hero.jpg"
   alt: "Deux chiens installés en voiture pour un road trip"

@@ -4,9 +4,9 @@ seoTitle: "Nomade numérique : 10 villes pour travailler au soleil"
 description: "Lisbonne, Tbilissi, Chiang Mai, Medellín, Mindelo… 10 villes pour nomades numériques, avec saison, séjour sans visa, décalage horaire et points à vérifier."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-01-30"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/portugal/hero.jpg"
   alt: "Les toits de l'Alfama à Lisbonne"

@@ -4,9 +4,9 @@ seoTitle: "Homme voyageant seul : rencontres, sécurité et arnaques"
 description: "Homme et voyageur solo : où rencontrer du monde, quelles destinations choisir, et comment déjouer les arnaques signalées par France Diplomatie."
 category: "Voyager seul"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-06"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/vietnam/hero.jpg"
   alt: "La baie d'Ha Long et ses pitons calcaires"

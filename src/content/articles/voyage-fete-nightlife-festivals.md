@@ -4,9 +4,9 @@ seoTitle: "Faire la fête en voyage : 10 villes et les bons réflexes"
 description: "Berlin, Budapest, Belgrade, Buenos Aires, Séoul : 10 villes réputées pour leur vie nocturne, les festivals mois par mois et les réflexes de sécurité."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-22"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/allemagne/hero.jpg"
   alt: "Le château de Neuschwanstein en Bavière"

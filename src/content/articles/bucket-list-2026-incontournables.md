@@ -4,9 +4,9 @@ seoTitle: "Bucket list voyage : 10 lieux à voir une fois dans sa vie"
 description: "Machu Picchu, Angkor, Petra, chutes Victoria, aurores boréales : 10 lieux mythiques, leur meilleure saison, les papiers et l'astuce pour éviter la foule."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-26"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/perou/hero.jpg"
   alt: "Le site inca du Machu Picchu"

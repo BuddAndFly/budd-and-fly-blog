@@ -6,7 +6,7 @@ category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-12-02"
 updatedAt: "2026-12-02"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 featured: true
 hero:
   src: "/images/blog/londres-studio-harry-potter-noel-jeu-concours-hero.jpg"

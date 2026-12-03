@@ -4,9 +4,9 @@ seoTitle: "10 destinations calmes et authentiques, loin de la foule"
 description: "Slovénie, Laos, Cap-Vert, Bhoutan, Uruguay… 10 destinations calmes et authentiques, avec la meilleure saison et les formalités pour chacune."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-02-22"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/laos/hero.jpg"
   alt: "Les cascades de Kuang Si près de Luang Prabang"

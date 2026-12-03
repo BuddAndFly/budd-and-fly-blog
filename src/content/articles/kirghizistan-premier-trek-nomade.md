@@ -4,9 +4,9 @@ seoTitle: "Kirghizistan : premier trek, yourtes et lacs d'altitude"
 description: "Préparer un premier trek au Kirghizistan : saison de juin à septembre, lacs Song-Kul et Ala-Kul, itinéraire de 12 jours, équipement et formalités."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-01-24"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/kazakhstan/hero.jpg"
   alt: "Le grand lac d'Almaty vu depuis le col"

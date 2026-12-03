@@ -4,9 +4,9 @@ seoTitle: "Voyager à deux sans se disputer : le contrat en 8 points"
 description: "Budget, rythme, temps seul, soirées, imprévus : les 8 sujets à régler avant de partir à deux, avec un modèle de contrat de voyage à remplir ensemble."
 category: "Partir à deux"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-02-28"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/compagnon-de-voyage.jpg"
   alt: "Deux randonneuses sur un sentier de montagne"

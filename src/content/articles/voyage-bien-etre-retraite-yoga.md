@@ -4,9 +4,9 @@ seoTitle: "Voyage bien-être et yoga : 12 destinations et saisons"
 description: "Bali, Kerala, onsen au Japon, sauna finlandais, bains de Budapest : 12 destinations bien-être, leur saison, leurs papiers et bien choisir sa retraite."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-21"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/indonesie/hero.jpg"
   alt: "Les rizières en terrasses de Bali"

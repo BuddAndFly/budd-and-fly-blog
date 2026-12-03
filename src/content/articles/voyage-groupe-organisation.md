@@ -4,9 +4,9 @@ seoTitle: "Voyage en groupe entre amis : organiser sans stress"
 description: "Organisateurs, budget, vote, acompte, annulations et désistements, cagnotte : la méthode pas à pas pour organiser un voyage en groupe entre amis."
 category: "Partir à deux"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-26"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/croatie/hero.jpg"
   alt: "Les remparts et la vieille ville de Dubrovnik"

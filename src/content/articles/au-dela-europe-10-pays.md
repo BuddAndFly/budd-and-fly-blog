@@ -4,9 +4,9 @@ seoTitle: "Voyage lointain : 10 pays qui valent les heures de vol"
 description: "Japon, Pérou, Namibie, Nouvelle-Zélande, Népal… 10 pays lointains avec la meilleure saison, la durée conseillée, le décalage et la formalité clé."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-24"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/japon/hero.jpg"
   alt: "La pagode Chureito et le mont Fuji au coucher du soleil"

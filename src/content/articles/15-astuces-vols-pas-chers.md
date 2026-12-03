@@ -4,9 +4,9 @@ seoTitle: "Vols pas chers : 15 astuces qui fonctionnent vraiment"
 description: "Dates souples, alertes de prix, escales, bagages, droits des passagers : 15 astuces concrètes pour payer ton billet d'avion moins cher."
 category: "Petits budgets"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-02-07"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/15-astuces-vols-pas-chers-hero.jpg"
   alt: "Le tableau des départs d'un aéroport"

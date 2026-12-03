@@ -4,9 +4,9 @@ seoTitle: "Voyager près de chez soi : retour aux sources en train"
 description: "Revenir sur les lieux de son enfance, partir en train en Belgique, au Luxembourg, en Suisse ou aux Pays-Bas : idées, saisons et papiers à vérifier."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-02-03"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/belgique/hero.jpg"
   alt: "Le quai du Rosaire à Bruges"

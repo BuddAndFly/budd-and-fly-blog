@@ -4,9 +4,9 @@ seoTitle: "Visa, ESTA, ETA, AVE : les formalités de voyage expliquées"
 description: "Visa, autorisation électronique, visa à l'arrivée, carte d'arrivée en ligne, carte d'identité ou passeport : les formalités expliquées avec 30 pays vérifiés."
 category: "Préparer"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-02-15"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/etats-unis/hero.jpg"
   alt: "Le Grand Canyon depuis la rive sud"

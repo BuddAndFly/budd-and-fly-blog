@@ -4,9 +4,9 @@ seoTitle: "Les Açores : quelles îles, quand partir, conseils"
 description: "Partir aux Açores : São Miguel, Pico, Faial ou Flores, combien de temps rester, quand partir, comment circuler entre les îles et quels papiers emporter."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-01-26"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/portugal/hero.jpg"
   alt: "Les toits de l'Alfama à Lisbonne"

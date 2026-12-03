@@ -4,9 +4,9 @@ seoTitle: "Arnaques et urgences en voyage : le protocole anti-galère"
 description: "Arnaques courantes, vol, passeport perdu, carte bloquée, santé : les réflexes avant le départ et la marche à suivre sur place, d'après France Diplomatie."
 category: "Préparer"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-08"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/protocole-anti-galere-hero.jpg"
   alt: "Des valises bouclées, prêtes au départ"

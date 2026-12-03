@@ -4,9 +4,9 @@ seoTitle: "Voyage aventure : 15 destinations pour trek, surf et plongée"
 description: "Trek, glaciers, volcans, plongée, surf : 15 destinations sportives avec la meilleure saison et les règles d'encadrement des fiches officielles."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-20"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/perou/hero.jpg"
   alt: "Le site inca du Machu Picchu"

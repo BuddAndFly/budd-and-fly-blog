@@ -4,9 +4,9 @@ seoTitle: "Destinations 2026 : nouvelles règles d'entrée par pays"
 description: "Thaïlande, Royaume-Uni, Sri Lanka, Kosovo, Cap-Vert, Malawi : les destinations dont les règles d'entrée changent en 2026, avec les dates et les sources."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-01-15"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/ouzbekistan/hero.jpg"
   alt: "Le Registan de Samarcande"

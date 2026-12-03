@@ -4,9 +4,9 @@ seoTitle: "Voyager longtemps pas cher : la méthode et les leviers"
 description: "Destination, saison, logement, repas, transports, frais bancaires : les leviers pour voyager longtemps avec peu d'argent, et ce qu'il ne faut pas rogner."
 category: "Petits budgets"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-01-28"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/voyage-petit-budget-1000-euros-hero.jpg"
   alt: "Une auberge de jeunesse à Berat, en Albanie"

@@ -4,9 +4,9 @@ seoTitle: "Europe méconnue : 12 pépites des Balkans aux pays baltes"
 description: "Berat, Kotor, Ohrid, Plovdiv, Tallinn, l'isthme de Courlande : 12 destinations européennes méconnues, avec saison, profil et papiers."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-18"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/montenegro/hero.jpg"
   alt: "La baie de Kotor au Monténégro"

@@ -4,9 +4,9 @@ seoTitle: "Où voyager en sécurité : lire la carte de France Diplomatie"
 description: "Les 4 niveaux de vigilance de France Diplomatie, ce qui a changé en 2026 (Oman, Jordanie, Cuba…) et les pays en vigilance normale, avec leur saison."
 category: "Préparer"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-14"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/geopolitique-ou-voyager-2026-hero.jpg"
   alt: "Le tableau des départs de l'aéroport de Singapour-Changi"

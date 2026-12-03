@@ -4,9 +4,9 @@ seoTitle: "Itinéraires 7 jours : Portugal, Japon et Québec"
 description: "Trois itinéraires d'une semaine prêts à suivre au Portugal, au Japon et au Québec : étapes jour par jour, meilleure saison, formalités et transports."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-02-09"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/portugal/hero.jpg"
   alt: "Les toits de l'Alfama à Lisbonne"

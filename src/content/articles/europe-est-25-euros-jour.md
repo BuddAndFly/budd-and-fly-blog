@@ -4,9 +4,9 @@ seoTitle: "Balkans petit budget : un circuit de 3 semaines en bus"
 description: "Un circuit de 3 semaines dans les Balkans en bus et guesthouse : étapes réalistes, saison, papiers pays par pays et leviers concrets pour dépenser moins."
 category: "Petits budgets"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-01-15"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/bosnie-herzegovine/hero.jpg"
   alt: "Le vieux pont de Mostar"

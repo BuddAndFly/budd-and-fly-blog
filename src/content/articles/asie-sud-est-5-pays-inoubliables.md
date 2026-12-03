@@ -4,9 +4,9 @@ seoTitle: "Asie du Sud-Est : itinéraire 5 pays, saisons, formalités"
 description: "Thaïlande, Laos, Vietnam, Cambodge, Malaisie : l'ordre des étapes, la bonne saison, les visas pays par pays et les frontières à éviter."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-01-18"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/thailande/hero.jpg"
   alt: "Le temple Wat Arun au bord du Chao Phraya, à Bangkok"

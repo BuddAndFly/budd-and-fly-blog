@@ -4,9 +4,9 @@ seoTitle: "Voyage accessible, handicap et PMR : bien se préparer"
 description: "Assistance PMR gratuite dans les aéroports de l'UE, médicaments, hébergement vraiment accessible, règles par pays : préparer un voyage avec un handicap."
 category: "Préparer"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-25"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/espagne/hero.jpg"
   alt: "L'Alhambra de Grenade et la Sierra Nevada"

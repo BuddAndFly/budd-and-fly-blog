@@ -4,9 +4,9 @@ seoTitle: "7 destinations insolites : Ouzbékistan, Bhoutan, Mongolie…"
 description: "Ouzbékistan, Bhoutan, Mongolie, Kirghizistan, Oman, Namibie, Bénin : saison, durée, formalités et zones à éviter pour 7 pays hors des sentiers battus."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-25"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/ouzbekistan/hero.jpg"
   alt: "Le Registan de Samarcande"

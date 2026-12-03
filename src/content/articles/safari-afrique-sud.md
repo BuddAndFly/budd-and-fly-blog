@@ -4,9 +4,9 @@ seoTitle: "Safari en Afrique du Sud : Kruger, saison, sécurité"
 description: "Safari au parc Kruger : meilleure saison, papiers et déclaration en ligne, safari autonome ou guidé, camps, paludisme et sécurité sur la route."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-02-20"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/namibie/hero.jpg"
   alt: "Un acacia mort à Deadvlei, en Namibie"

@@ -4,9 +4,9 @@ seoTitle: "Voyager seule en tant que femme : conseils et destinations"
 description: "Voyager seule en tant que femme : destinations pour un premier voyage, pays plus exigeants, hébergement, transports, soirées et réflexes de sécurité."
 category: "Voyager seul"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-08"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/portugal/hero.jpg"
   alt: "Les toits de l'Alfama à Lisbonne"

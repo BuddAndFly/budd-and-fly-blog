@@ -6,7 +6,7 @@ category: "Partir à deux"
 status: "valide"
 publishedAt: "2026-11-23"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/compagnon-de-voyage.jpg"
   alt: "Deux randonneuses sur un sentier de montagne"

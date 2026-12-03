@@ -4,9 +4,9 @@ seoTitle: "15 destinations peu touristiques à découvrir"
 description: "Albanie, Arménie, Kirghizistan, Laos, Uruguay : 15 destinations encore peu fréquentées, avec la meilleure saison, pour qui et la formalité clé de chacune."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-02-10"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/macedoine-du-nord/hero.jpg"
   alt: "L'église Saint-Jean de Kaneo au-dessus du lac d'Ohrid"

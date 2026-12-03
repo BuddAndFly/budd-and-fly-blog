@@ -4,9 +4,9 @@ seoTitle: "Liste de bagages voyage : la checklist selon la destination"
 description: "La checklist de bagages complète : papiers, liquides en cabine, batteries, médicaments et ordonnances, liste enfants et ajouts selon la destination."
 category: "Préparer"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-10"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/checklist-sur-mesure-hero.jpg"
   alt: "Des valises anciennes empilées"

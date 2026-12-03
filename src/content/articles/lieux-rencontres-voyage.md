@@ -4,9 +4,9 @@ seoTitle: "Rencontrer des voyageurs : 20 lieux où ça marche"
 description: "Bangkok, Cusco, Uyuni, Karakol, Queenstown… 20 lieux où rencontrer d'autres voyageurs, avec la bonne saison et les précautions à prendre."
 category: "Voyager seul"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-12"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/thailande/hero.jpg"
   alt: "Le temple Wat Arun au bord du Chao Phraya, à Bangkok"

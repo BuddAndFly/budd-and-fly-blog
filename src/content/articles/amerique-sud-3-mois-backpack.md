@@ -4,9 +4,9 @@ seoTitle: "3 mois en Amérique du Sud : itinéraire sac à dos"
 description: "Trois mois du Pérou au Brésil en passant par la Patagonie : itinéraire semaine par semaine, saisons, formalités, altitude et sécurité, d'après nos guides."
 category: "Idées de voyage"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-01"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/perou/hero.jpg"
   alt: "Le site inca du Machu Picchu"

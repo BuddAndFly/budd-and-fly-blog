@@ -4,9 +4,9 @@ seoTitle: "Trouver un co-voyageur compatible : le matching Budd&Fly"
 description: "Visa voyageur, profils vérifiés, indice de compatibilité : comment l'appli Budd&Fly, en test, mettra en relation des voyageurs qui se ressemblent."
 category: "Partir à deux"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-03"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/compagnon-de-voyage.jpg"
   alt: "Deux randonneuses sur un sentier de montagne"

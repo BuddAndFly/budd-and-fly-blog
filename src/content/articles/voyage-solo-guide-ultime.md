@@ -4,9 +4,9 @@ seoTitle: "Voyager seul : le guide complet pour un premier voyage solo"
 description: "Destination, saison, budget, rencontres, sécurité et solitude : comment réussir un premier voyage en solo, avec des conseils pour les voyageuses."
 category: "Voyager seul"
 status: "valide"
-publishedAt: "2026-11-25"
+publishedAt: "2026-03-10"
 updatedAt: "2026-11-29"
-author: null
+author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/destinations/japon/hero.jpg"
   alt: "La pagode Chureito et le mont Fuji au coucher du soleil"
