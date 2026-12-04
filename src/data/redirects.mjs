@@ -20,7 +20,6 @@ const OLD_TOPICS = { 'quand-partir': 'quand-partir', budget: 'budget', visa: 'fo
 /** @type {Record<string, string>} */
 export const legacyRedirects = {
   '/pays': '/destinations/',
-  '/recherche': '/destinations/',
   '/quiz': '/visa-voyageur/',
   // Index des pages continent : la liste complète des guides gratuits.
   '/guides-gratuits': '/destinations/',

@@ -12,6 +12,10 @@ const articles = await getArticles();
       <span class="kicker">Le blog</span>
       <h1>Des conseils de voyage qui servent vraiment</h1>
       <p class="blog-intro">Partir seul ou à deux, trouver avec qui, dépenser moins, choisir où aller : je te dis tout, franchement, et sans blabla.</p>
+      <form class="blog-search" role="search" action="/recherche/">
+        <input type="search" name="q" placeholder="Chercher un conseil, un pays…" aria-label="Rechercher sur le blog" />
+        <button type="submit" class="btn btn--accent">Rechercher</button>
+      </form>
       <nav class="cats" aria-label="Catégories">{CATEGORIES.map((c) => <a href={`/blog/categorie/${c.slug}/`}>{c.name}</a>)}</nav>
     </div>
   </section>
@@ -22,6 +26,8 @@ const articles = await getArticles();
   .head { min-height: 0; }
   .featured { padding-bottom: 0; }
   .blog-intro { max-width: 620px; margin: 0 auto; color: var(--muted); font-size: 17px; }
+  .blog-search { display: flex; gap: 8px; width: 100%; max-width: 520px; margin: 0 auto; }
+  .blog-search input { flex: 1; min-width: 0; padding: 12px 14px; border: 1px solid var(--line-strong); background: #fff; font: inherit; }
   .cats { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
   .cats a { border: 1px solid var(--line-strong); padding: 8px 16px; text-decoration: none; font-size: 14px; font-weight: 600; }
   .cats a:hover { border-color: var(--ink); }

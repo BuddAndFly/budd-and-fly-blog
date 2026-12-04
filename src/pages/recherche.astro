@@ -1,0 +1,96 @@
+---
+import Base from '@/layouts/Base.astro';
+import { getArticles, getDestinations } from '@/lib/content';
+
+const [articles, destinations] = await Promise.all([getArticles(), getDestinations()]);
+const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’'\-]/g, ' ').replace(/\s+/g, ' ').trim();
+const thumb = (src?: string | null) => (src ? src.replace(/\.jpe?g$/i, '-400.webp') : '');
+const names = new Map(destinations.map((d) => [d.id, d.data.name]));
+
+// Index de recherche : t = type, n = titre, d = description, u = adresse, i = vignette, s = texte cherché.
+const index = [
+  ...destinations.map((d) => ({
+    t: 'Guide', n: d.data.name, d: d.data.summary, u: `/destinations/${d.id}/`, i: thumb(d.data.hero?.src),
+    s: norm([d.data.name, d.data.summary, ...d.data.cities.map((c) => c.name)].join(' ')),
+  })),
+  ...destinations.flatMap((d) => d.data.cities.map((c) => ({
+    t: `Étape · ${d.data.name}`, n: c.name, d: c.summary, u: `/destinations/${d.id}/${c.slug}/`, i: thumb(c.photo?.src),
+    s: norm([c.name, d.data.name, c.summary, ...c.see.map((x) => x.name)].join(' ')),
+  }))),
+  ...articles.map((a) => ({
+    t: `Article · ${a.data.category}`, n: a.data.title, d: a.data.description, u: `/blog/${a.id}/`, i: thumb(a.data.hero?.src),
+    s: norm([a.data.title, a.data.description, a.data.category, ...a.data.enBref, ...a.data.destinations.map((x) => names.get(x) ?? x),
+      ...(a.body ?? '').split('\n').filter((l) => l.startsWith('## ')).map((l) => l.slice(3))].join(' ')),
+  })),
+];
+---
+<Base title="Rechercher sur Budd&Fly" description="Cherche un pays, une ville ou un conseil de voyage parmi les guides gratuits et les articles du blog Budd&Fly." noindex follow>
+  <section class="hero hero--plain head">
+    <div class="hero__inner">
+      <span class="kicker">Recherche</span>
+      <h1>Qu'est-ce que tu cherches&nbsp;?</h1>
+      <form class="search" role="search" action="/recherche/" data-search>
+        <label class="field field--line">Pays, ville ou sujet
+          <input type="search" name="q" placeholder="Japon, Lisbonne, voyager seule, budget…" autocomplete="off" autofocus />
+        </label>
+      </form>
+      <p class="count" data-count aria-live="polite"></p>
+    </div>
+  </section>
+  <div class="wrap section">
+    <ol class="results" data-results></ol>
+  </div>
+  <script type="application/json" id="search-index" set:html={JSON.stringify(index)} />
+</Base>
+
+<script>
+  type Item = { t: string; n: string; d: string; u: string; i: string; s: string };
+  const index: Item[] = JSON.parse(document.getElementById('search-index')?.textContent ?? '[]');
+  const form = document.querySelector<HTMLFormElement>('[data-search]')!;
+  const input = form.elements.namedItem('q') as HTMLInputElement;
+  const list = document.querySelector<HTMLOListElement>('[data-results]')!;
+  const count = document.querySelector('[data-count]')!;
+  const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’'\-]/g, ' ').replace(/\s+/g, ' ').trim();
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+
+  const run = () => {
+    const q = norm(input.value);
+    const words = q.split(' ').filter((w) => w.length > 1);
+    const url = new URL(location.href);
+    q ? url.searchParams.set('q', input.value) : url.searchParams.delete('q');
+    history.replaceState(null, '', url);
+    if (!words.length) { list.innerHTML = ''; count.textContent = ''; return; }
+    const hits = index
+      .filter((it) => words.every((w) => it.s.includes(w)))
+      .map((it) => ({ it, score: (norm(it.n).startsWith(q) ? 4 : 0) + (norm(it.n).includes(q) ? 2 : 0) + (it.t === 'Guide' ? 1 : 0) }))
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 60);
+    count.textContent = hits.length ? `${hits.length === 60 ? '60 premiers' : hits.length} résultat${hits.length > 1 ? 's' : ''}` : 'Aucun résultat. Essaie un autre mot, ou le nom du pays.';
+    list.innerHTML = hits.map(({ it }) => `<li><a class="hit" href="${it.u}">
+      ${it.i ? `<img src="${it.i}" alt="" loading="lazy" width="160" height="110" onerror="this.src='${it.i.replace('-400.webp', '.jpg')}';this.onerror=null">` : '<span class="hit__ph"></span>'}
+      <span><span class="hit__type">${esc(it.t)}</span><strong class="hit__name">${esc(it.n)}</strong><span class="hit__desc">${esc(it.d)}</span></span></a></li>`).join('');
+  };
+  input.value = new URLSearchParams(location.search).get('q') ?? '';
+  input.addEventListener('input', run);
+  form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  run();
+</script>
+
+<style>
+  .head { min-height: 0; }
+  .search { width: 100%; max-width: 640px; margin-top: 8px; text-align: left; }
+  .search input { background: transparent; font-size: 18px; }
+  .count { font-size: 14px; color: var(--muted); min-height: 1.5em; }
+  .results { list-style: none; padding: 0; margin: 0 auto; max-width: 860px; display: grid; gap: 4px; }
+  .results :global(.hit) { display: grid; grid-template-columns: 160px 1fr; gap: 20px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .results :global(.hit:hover .hit__name) { text-decoration: underline; }
+  .results :global(.hit img), .results :global(.hit__ph) { width: 160px; height: 110px; object-fit: cover; background: var(--line); display: block; }
+  .results :global(.hit__type) { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+  .results :global(.hit__name) { display: block; font-family: var(--serif, inherit); font-size: 22px; margin: 2px 0 4px; }
+  .results :global(.hit__desc) { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: var(--ink-soft); font-size: 15px; }
+  @media (max-width: 560px) {
+    .results :global(.hit) { grid-template-columns: 96px 1fr; gap: 14px; }
+    .results :global(.hit img), .results :global(.hit__ph) { width: 96px; height: 72px; }
+    .results :global(.hit__name) { font-size: 18px; }
+  }
+</style>
