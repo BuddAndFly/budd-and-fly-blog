@@ -132,10 +132,23 @@ const jsonLd = [
     <Share url={url} text={a.data.title} label="Partager cet article" />
     <EarlyAccess />
 
-    {dests.length > 0 && (
+    {dests.length > 0 ? (
       <aside class="box guides">
-        <span class="kicker">Les guides liés</span>
-        {dests.map((d) => <a href={`/destinations/${d.id}/`} class="row"><span class="row__title">Guide {d.data.name}</span><span class="tag">PDF gratuit</span></a>)}
+        <span class="kicker">Les guides liés · PDF gratuit, sans inscription</span>
+        {dests.map((d) => (
+          <div class="row">
+            <a href={`/destinations/${d.id}/`} class="row__title">Guide {d.data.name}</a>
+            <a href={`/pdf/${d.id}.pdf`} download={`guide-${d.id}-budd-and-fly.pdf`} class="btn btn--accent dl">Télécharger le PDF</a>
+          </div>
+        ))}
+      </aside>
+    ) : (
+      <aside class="box guides">
+        <span class="kicker">Guides PDF gratuits, sans inscription</span>
+        <div class="row">
+          <a href="/destinations/" class="row__title">Choisis ta destination parmi nos guides gratuits</a>
+          <a href="/destinations/" class="btn btn--accent dl">Voir les guides</a>
+        </div>
       </aside>
     )}
 
@@ -168,6 +181,10 @@ const jsonLd = [
 </Base>
 
 <style>
+  .guides .row__title { text-decoration: none; color: var(--ink); }
+  .guides .row__title:hover { text-decoration: underline; }
+  .guides .dl { min-height: 42px; padding: 0 16px; font-size: 14px; flex: none; }
+  @media (max-width: 560px) { .guides .row { flex-direction: column; align-items: flex-start; gap: 10px; } .guides .row__title { font-size: 20px; } }
   .enbref { margin: 2em 0; padding: 22px 26px; border: 1px solid var(--line); background: #fff; }
   .enbref__title, .conseil__title { display: block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
   .enbref ul { margin: 0; padding-left: 1.1em; }

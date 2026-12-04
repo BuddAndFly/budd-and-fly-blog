@@ -1,4 +1,4 @@
-// Génère un vrai fichier PDF par guide (programme de 10 jours) dans dist/pdf/<pays>.pdf,
+// Génère un vrai fichier PDF par guide (2 à 4 pages A4, programme de 10 jours) dans dist/pdf/<pays>.pdf,
 // à partir de la page imprimable. Lancé après `astro build`.
 // Cache : .cache/pdf/ (un PDF n'est régénéré que si le guide ou le gabarit a changé).
 import { chromium } from 'playwright-core';
@@ -52,6 +52,8 @@ if (todo.length) {
       try {
         await page.goto(`${base}/destinations/${job.s}/imprimer/?duree=10`, { waitUntil: 'networkidle', timeout: 60000 });
         const pdf = await page.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true });
+        const pages = (pdf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) ?? []).length;
+        if (pages > 4) console.warn(`PDF ${job.s} : ${pages} pages (4 maximum attendu)`);
         await writeFile(job.cached, pdf);
         await copyFile(job.cached, join(DIST, 'pdf', `${job.s}.pdf`));
         made++;

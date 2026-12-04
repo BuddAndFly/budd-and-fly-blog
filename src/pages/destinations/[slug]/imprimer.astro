@@ -1,7 +1,8 @@
 ---
 /**
- * Version A4 du guide, à enregistrer en PDF depuis le navigateur.
- * Personnalisée côté navigateur avec ?duree=10&mois=3&profil=flaneur (aucune donnée envoyée).
+ * Guide A4 compact (1 à 4 pages), lisible aussi à l'écran sur téléphone.
+ * Personnalisé dans le navigateur avec ?duree=10&mois=3&profil=flaneur (aucune donnée envoyée).
+ * scripts/pdf.mjs en tire le PDF prêt à télécharger (/pdf/<pays>.pdf, 10 jours).
  * Non indexée : c'est la page guide qui doit apparaître dans Google.
  */
 import QRCode from 'qrcode';
@@ -19,12 +20,13 @@ export async function getStaticPaths() {
 const { d } = Astro.props as { d: Destination };
 const g = d.data;
 const guideUrl = new URL(`/destinations/${d.id}/`, SITE.url).href;
-const appUrl = EARLY_ACCESS.url;
-const qrGuide = await QRCode.toString(guideUrl, { type: 'svg', margin: 0, color: { dark: '#1e2421', light: '#ffffff' } });
-const qrApp = await QRCode.toString(appUrl, { type: 'svg', margin: 0, color: { dark: '#1e2421', light: '#ffffff' } });
+const qr = (u: string) => QRCode.toString(u, { type: 'svg', margin: 0, color: { dark: '#1e2421', light: '#ffffff' } });
+const [qrGuide, qrApp] = await Promise.all([qr(guideUrl), qr(EARLY_ACCESS.url)]);
 const updated = frDate(g.updatedAt);
 const chk = (s: string | null) => (s ? `vérifié le ${frDate(s)}` : 'à vérifier');
-// Données du programme jour par jour, calculé dans le navigateur selon la durée choisie.
+const cut = (s: string, n: number) => (s.length > n ? s.slice(0, s.lastIndexOf(' ', n)) + '…' : s);
+const p = g.practical;
+const emergency = p?.emergency.length ? p.emergency.slice(0, 4).map((e) => `${e.label} : ${e.number}`).join(' · ') : g.essentials.emergency;
 const progData = {
   cities: g.cities.map((c) => ({ name: c.name, nights: c.nights, for: c.for, see: c.see.map((x) => x.name), hidden: c.hidden.map((x) => x.name) })),
   itineraries: g.itineraries.map((it) => ({ days: it.days, places: it.steps.map((st) => st.place) })),
@@ -32,202 +34,146 @@ const progData = {
 ---
 <Base title={`Guide de voyage ${g.name} gratuit (PDF)`} description={g.seo.description} noindex bare>
   <div class="toolbar">
-    <div>
+    <div class="toolbar__text">
       <strong>Ton guide {g.name} est prêt.</strong>
-      <span>Clique sur « Enregistrer en PDF », puis choisis « Enregistrer au format PDF » comme imprimante.</span>
+      <span data-howto>« Enregistrer en PDF », puis choisis « Enregistrer au format PDF » comme imprimante.</span>
     </div>
     <div class="toolbar__actions">
-      <a href={`/destinations/${d.id}/`} class="btn btn--outline">Retour au guide</a>
+      <a href={`/destinations/${d.id}/`} class="btn btn--outline">Retour</a>
+      <a href={`/pdf/${d.id}.pdf`} download={`guide-${d.id}-budd-and-fly.pdf`} class="btn btn--outline">PDF prêt (10 jours)</a>
       <button type="button" class="btn btn--accent" data-print>Enregistrer en PDF</button>
     </div>
   </div>
 
-  <div class="doc" data-guide data-profile="" data-month="">
-    <!-- Couverture -->
-    <section class="page cover">
-      {g.hero && <img src={smallSrc(g.hero.src)} alt={g.hero.alt} class="cover__img" />}
-      <div class="cover__shade"></div>
-      <div class="cover__top"><span class="cover__brand"><img src="/logo-buddfly.png" alt="" width="34" height="34" />Budd&amp;Fly</span><span>Guide gratuit · mis à jour le {updated}</span></div>
-      <div class="cover__title">
-        <span class="kicker">{g.continent}</span>
+  <article class="doc" data-guide>
+    <!-- 1. En-tête et l'essentiel -->
+    <header class="top">
+      {g.hero && <img src={smallSrc(g.hero.src)} alt={g.hero.alt} class="top__img" />}
+      <div class="top__shade"></div>
+      <div class="top__bar"><span class="brand"><img src="/logo-buddfly.png" alt="" width="26" height="26" />Budd&amp;Fly</span><span>Guide gratuit · {updated}</span></div>
+      <div class="top__title">
+        <span class="top__kicker">{g.continent}</span>
         <h1>{g.name}</h1>
-        <p class="cover__for" data-for-line>Le guide pour préparer ton voyage</p>
+        <p data-for-line>Le guide pour préparer ton voyage</p>
       </div>
-      {g.hero?.credit && <span class="cover__credit">Photo : {g.hero.credit.author}, {g.hero.credit.license}</span>}
+      {g.hero?.credit && <span class="top__credit">Photo : {g.hero.credit.author}, {g.hero.credit.license}</span>}
+    </header>
+
+    <p class="lead">{g.summary}</p>
+    {g.advisory && <p class="alert"><strong>France Diplomatie :</strong> {g.advisory.text}</p>}
+
+    <dl class="facts">
+      <div><dt>Meilleure période</dt><dd>{g.essentials.bestPeriod}</dd></div>
+      {g.budget && <div><dt>Budget / jour</dt><dd>{g.budget.totalSolo} seul · {g.budget.totalDuo} à deux</dd></div>}
+      <div><dt>Langue</dt><dd>{g.essentials.languages}</dd></div>
+      <div><dt>Monnaie</dt><dd>{g.essentials.currency}</dd></div>
+      {g.essentials.timeDiff && <div><dt>Décalage</dt><dd>{g.essentials.timeDiff}</dd></div>}
+      {g.essentials.plugs && <div><dt>Prises</dt><dd>{g.essentials.plugs}</dd></div>}
+      {emergency && <div><dt>Urgences</dt><dd>{emergency}</dd></div>}
+    </dl>
+
+    <section class="block">
+      <h2>Quand partir {g.prep}</h2>
+      <ol class="months">
+        {g.months.map((m, i) => (
+          <li class={`r${m.rating}`} data-month={i} title={`${MONTHS[i]!.name} : ${RATING_LABEL[m.rating]}`}><span>{MONTHS[i]!.name.slice(0, 3)}</span></li>
+        ))}
+      </ol>
+      <p class="legend"><i class="r2"></i>Période idéale <i class="r1"></i>Bonne période <i class="r0"></i>À éviter si possible<span data-month-note></span></p>
     </section>
 
-    <!-- Programme jour par jour (rempli selon la durée choisie) -->
-    <section class="page prog">
-      <header class="ph"><span>{g.name}</span><span>Ton programme</span></header>
+    <section class="cols2 block">
+      {[['Entrée et formalités', g.entry], ['Santé', g.health]].map(([t, b]) => {
+        const block = b as typeof g.entry;
+        return (
+          <div class="box">
+            <h3>{t as string}</h3>
+            <p>{cut(block.text, 260)}</p>
+            <ul>{block.points.slice(0, 3).map((x) => <li>{cut(x, 140)}</li>)}</ul>
+            <p class="src">{block.source.label} · {chk(block.checkedAt)}</p>
+          </div>
+        );
+      })}
+    </section>
+
+    {g.freeTip && <p class="tip"><strong>Le bon plan gratuit · {g.freeTip.title}.</strong> {g.freeTip.text}</p>}
+
+    <!-- 2. Programme -->
+    <section class="block prog" data-prog-block>
       <h2 data-prog-title>Ton programme jour par jour</h2>
-      <p class="small" data-prog-intro>Programme construit à partir des étapes et des visites de ce guide.</p>
+      <p class="muted" data-prog-intro></p>
       <table class="progt"><tbody data-prog></tbody></table>
-      <p class="small">Les nuits par étape suivent nos conseils pour chaque ville ; les visites sont détaillées dans les pages des villes de ce guide. Adapte les trajets selon les horaires réels.</p>
     </section>
     <script type="application/json" id="prog-data" set:html={JSON.stringify(progData).replace(/</g, '\\u003c')} />
 
-    <!-- L'essentiel + formalités -->
-    <section class="page">
-      <header class="ph"><span>{g.name}</span><span>L'essentiel</span></header>
-      <p class="lead">{g.summary}</p>
-      <div class="two">
-        <dl class="kvs">
-          <div><dt>Meilleure période</dt><dd>{g.essentials.bestPeriod}</dd></div>
-          {g.budget && <div><dt>Budget / jour</dt><dd>{g.budget.totalSolo} seul<br />{g.budget.totalDuo} à deux</dd></div>}
-          <div><dt>Langue</dt><dd>{g.essentials.languages}</dd></div>
-          <div><dt>Monnaie</dt><dd>{g.essentials.currency}</dd></div>
-          {g.essentials.timeDiff && <div><dt>Décalage</dt><dd>{g.essentials.timeDiff}</dd></div>}
-          {g.essentials.plugs && <div><dt>Prises</dt><dd>{g.essentials.plugs}</dd></div>}
-          {g.essentials.emergency && <div><dt>Urgences</dt><dd>{g.essentials.emergency}</dd></div>}
-        </dl>
-        {g.advisory && <div class="sbox"><h3>Avis de France Diplomatie</h3><p>{g.advisory.text}</p></div>}
-        <div class="stack">
-          {[['Entrée et formalités', g.entry], ['Santé', g.health]].map(([t, b]) => {
-            const block = b as typeof g.entry;
-            return (
-              <div class="sbox">
-                <h3>{t as string}</h3>
-                <p>{block.text}</p>
-                <ul>{block.points.slice(0, 4).map((p) => <li>{p}</li>)}</ul>
-                <p class="srcline">Source : {block.source.label} · {chk(block.checkedAt)}</p>
-              </div>
-            );
-          })}
-        </div>
-      </div>
-    </section>
-
-    <!-- Infos pratiques (France Diplomatie) -->
-    {g.practical && (
-      <section class="page">
-        <header class="ph"><span>{g.name}</span><span>Infos pratiques</span></header>
-        <h2>Papiers, argent, savoir-vivre, urgences</h2>
-        {g.practical.documents.length > 0 && <table class="docs"><tbody>{g.practical.documents.map((x) => <tr><th>{x.item}</th><td class="dst">{x.status}</td><td>{x.note}</td></tr>)}</tbody></table>}
-        <div class="two">
-          <div>
-            {g.practical.money.length > 0 && <><h3>Argent et paiement</h3><ul>{g.practical.money.map((x) => <li>{x}</li>)}</ul></>}
-            {g.practical.driving && <><h3>Conduire</h3><p>{g.practical.driving}</p></>}
-            <h3>Urgences</h3>
-            {g.practical.emergency.length > 0 ? <ul>{g.practical.emergency.map((e) => <li>{e.label} : <strong>{e.number}</strong></li>)}</ul> : g.essentials.emergency && <p>{g.essentials.emergency}</p>}
-            {g.practical.contacts.length > 0 && <ul>{g.practical.contacts.map((c) => <li><strong>{c.label}</strong> : {c.detail}</li>)}</ul>}
-          </div>
-          <div>
-            {g.practical.customs.length > 0 && <><h3>Savoir-vivre</h3><ul>{g.practical.customs.map((x) => <li>{x}</li>)}</ul></>}
-            {g.practical.laws.length > 0 && <><h3>Lois locales</h3><ul>{g.practical.laws.map((x) => <li>{x}</li>)}</ul></>}
-          </div>
-        </div>
-        <p class="srcline">Source : {g.practical.source.label}{g.practical.updated && `, mise à jour du ${g.practical.updated}`}.</p>
-      </section>
-    )}
-
-    <!-- Sécurité + quand partir -->
-    <section class="page">
-      <header class="ph"><span>{g.name}</span><span>{g.safety ? 'Sécurité · Quand partir' : 'Quand partir'}</span></header>
-      {g.safety && (
-        <div class="sbox">
-          <h3>Sécurité</h3>
-          <p>{g.safety.text}</p>
-          <ul>{g.safety.points.map((p) => <li>{p}</li>)}</ul>
-          <p class="srcline">Source : {g.safety.source.label} · {chk(g.safety.checkedAt)}</p>
-        </div>
-      )}
-      <h2>Quand partir {g.prep}</h2>
-      <table class="months">
-        <tbody>
-          {g.months.map((m, i) => (
-            <tr data-month-row={i}><th>{MONTHS[i]!.name}</th><td class={`r r${m.rating}`}>{RATING_LABEL[m.rating]}</td><td>{m.note}</td></tr>
-          ))}
-        </tbody>
-      </table>
-    </section>
-
-    <!-- Budget + transports -->
-    <section class="page">
-      <header class="ph"><span>{g.name}</span><span>{g.budget ? 'Budget · Se déplacer' : 'Se déplacer'}</span></header>
-      {g.budget && <>
-        <h2>Budget, seul ou à deux</h2>
-        <p class="small">{g.budget.currencyNote}</p>
-        <table class="budget">
-          <thead><tr><th>Par jour et par personne</th><th>Seul</th><th>À deux</th></tr></thead>
-          <tbody>
-            {g.budget.rows.map((r) => <tr><td>{r.label}</td><td>{r.solo}</td><td>{r.duo}</td></tr>)}
-            <tr class="total"><td>Total</td><td>{g.budget.totalSolo}</td><td>{g.budget.totalDuo}</td></tr>
-          </tbody>
-        </table>
-        <p class="small">{g.budget.note} ({g.budget.checkedAt ? `prix relevés le ${frDate(g.budget.checkedAt)}` : 'estimation à vérifier'})</p>
-      </>}
-      {g.freeTip && (
-        <div class="sbox freetip">
-          <h3>Le bon plan gratuit · {g.freeTip.title}</h3>
-          <p>{g.freeTip.text}</p>
-        </div>
-      )}
-      <h2>Se déplacer</h2>
-      {g.transport.map((t) => <div class="titem"><h3>{t.title}</h3><p>{t.text}</p></div>)}
-    </section>
-
-    <!-- Villes -->
-    {g.cities.map((c) => (
-      <section class="page city" data-city-for={c.for.join(' ')}>
-        <header class="ph"><span>{g.name}</span><span>{c.name}</span></header>
-        {c.photo && <img src={smallSrc(c.photo.src)} alt={c.photo.alt} class="city__img" />}
-        <div class="city__head"><h2>{c.name}</h2><span class="badge" data-match>Pour toi</span></div>
-        <p class="small">{c.nights} · idéal pour : {c.for.map(profileLabel).join(', ')}{c.photo?.credit && <> · photo {c.photo.credit.author}, {c.photo.credit.license}</>}</p>
-        <p class="lead lead--sm">{c.summary}</p>
-        <div class="two">
-          <div>
-            <h3>À voir</h3>
-            <ul>{c.see.map((s) => <li><strong>{s.name}</strong> : {s.note}</li>)}</ul>
-            {c.hidden.length > 0 && <><h3>Moins connu</h3><ul>{c.hidden.map((s) => <li><strong>{s.name}</strong> : {s.note}</li>)}</ul></>}
-          </div>
-          <div>
-            <h3>Où dormir</h3><p>{c.sleep}</p>
-            <h3>Où manger</h3><p>{c.eat}</p>
-            <h3>Se déplacer</h3><p>{c.getAround}</p>
-            {c.tip && <p class="tipline">{c.tip}</p>}
-          </div>
-        </div>
-      </section>
-    ))}
-
-    <!-- Itinéraire -->
-    {g.itineraries.length > 0 && (
-      <section class="page">
-        <header class="ph"><span>{g.name}</span><span>Itinéraire</span></header>
-        {g.itineraries.map((it) => (
-          <div class="itin" data-itin={it.days}>
-            <h2>Notre itinéraire type · {it.days} jours · {it.title}</h2>
-            <ol>{it.steps.map((s) => <li><span>{s.days}</span><strong>{s.place}</strong><em>{s.note}</em></li>)}</ol>
+    <!-- 3. Étapes -->
+    <section class="block">
+      <h2>Les étapes</h2>
+      <div class="cities">
+        {g.cities.map((c) => (
+          <div class="city" data-city-for={c.for.join(' ')}>
+            {c.photo && <img src={smallSrc(c.photo.src)} alt={c.photo.alt} />}
+            <div>
+              <h3 class="city__name">{c.name} <span class="badge">Pour toi</span></h3>
+              <p class="muted">{c.nights} · {c.for.map(profileLabel).join(', ')}</p>
+              <p>{cut(c.summary, 170)}</p>
+              <p><strong>À voir :</strong> {c.see.map((s) => s.name).join(' · ')}{c.hidden.length > 0 && <> · <em>moins connu : {c.hidden.slice(0, 2).map((s) => s.name).join(', ')}</em></>}</p>
+              <p><strong>Dormir :</strong> {cut(c.sleep, 110)}</p>
+              {c.tip && <p class="city__tip">{cut(c.tip, 160)}</p>}
+            </div>
           </div>
         ))}
-      </section>
-    )}
+      </div>
+    </section>
 
-    <!-- Savoir-vivre, phrases, check-list -->
-    <section class="page">
-      <header class="ph"><span>{g.name}</span><span>Sur place · Check-list</span></header>
-      <div class="two">
+    <!-- 4. Pratique -->
+    <section class="block">
+      <h2>Sur place</h2>
+      <div class="cols2">
         <div>
-          {g.culture.length > 0 && <><h2>Savoir-vivre</h2><ul>{g.culture.map((c) => <li>{c}</li>)}</ul></>}
-          {g.phrases.length > 0 && <><h2>Mots utiles</h2><table class="phr"><tbody>{g.phrases.map((p) => <tr><td>{p.fr}</td><td>{p.local}{p.say && <><br /><em>{p.say}</em></>}</td></tr>)}</tbody></table></>}
+          <h3>Se déplacer</h3>
+          <ul>{g.transport.slice(0, 4).map((t) => <li><strong>{t.title} :</strong> {cut(t.text, 150)}</li>)}</ul>
+          {g.budget && <>
+            <h3>Budget par jour et par personne</h3>
+            <table class="budget">
+              <thead><tr><th></th><th>Seul</th><th>À deux</th></tr></thead>
+              <tbody>
+                {g.budget.rows.map((r) => <tr><td>{r.label}</td><td>{r.solo}</td><td>{r.duo}</td></tr>)}
+                <tr class="total"><td>Total</td><td>{g.budget.totalSolo}</td><td>{g.budget.totalDuo}</td></tr>
+              </tbody>
+            </table>
+            <p class="src">{g.budget.checkedAt ? `Prix relevés le ${frDate(g.budget.checkedAt)}` : 'Estimation à vérifier'}</p>
+          </>}
         </div>
         <div>
-          <h2>Check-list</h2>
-          <ul class="boxes">{g.checklist.map((c) => <li>{c}</li>)}</ul>
+          {g.safety && <>
+            <h3>Sécurité</h3>
+            <p>{cut(g.safety.text, 220)}</p>
+            <ul>{g.safety.points.slice(0, 3).map((x) => <li>{cut(x, 130)}</li>)}</ul>
+            <p class="src">{g.safety.source.label} · {chk(g.safety.checkedAt)}</p>
+          </>}
+          {p && p.money.length > 0 && <><h3>Argent</h3><ul>{p.money.slice(0, 3).map((x) => <li>{cut(x, 130)}</li>)}</ul></>}
+          {(g.culture.length > 0 || (p?.customs.length ?? 0) > 0) && <><h3>Savoir-vivre</h3><ul>{[...g.culture, ...(p?.customs ?? [])].slice(0, 4).map((x) => <li>{cut(x, 130)}</li>)}</ul></>}
         </div>
       </div>
     </section>
 
-    <!-- Dos -->
-    <section class="page back">
-      <header class="ph"><span>{g.name}</span><span>Garder le contact</span></header>
+    <section class="block cols2 last">
+      <div>
+        {g.phrases.length > 0 && <>
+          <h3>Mots utiles</h3>
+          <table class="phr"><tbody>{g.phrases.slice(0, 6).map((ph) => <tr><td>{ph.fr}</td><td>{ph.local}{ph.say && <em> ({ph.say})</em>}</td></tr>)}</tbody></table>
+        </>}
+        <h3>Check-list</h3>
+        <ul class="boxes">{g.checklist.slice(0, 8).map((c) => <li>{c}</li>)}</ul>
+      </div>
       <div class="qrs">
-        <div class="qr"><Fragment set:html={qrGuide} /><p><strong>Le guide en ligne</strong><br />Toujours à jour, avec les liens vers les sources.</p></div>
-        <div class="qr"><Fragment set:html={qrApp} /><p><strong>Envie de partir à deux ?</strong><br />Deviens testeur de l'appli Budd&amp;Fly : accès anticipé gratuit, places limitées.</p></div>
+        <div class="qr"><Fragment set:html={qrGuide} /><p><strong>Le guide en ligne</strong><br />Toujours à jour, avec les sources.</p></div>
+        <div class="qr"><Fragment set:html={qrApp} /><p><strong>Envie de partir à deux&nbsp;?</strong><br />Deviens testeur de l'appli Budd&amp;Fly.</p></div>
+        <p class="legal">Informations vérifiées aux dates indiquées ; les conditions d'entrée et de sécurité peuvent changer : vérifie la page France Diplomatie avant de partir. Guide gratuit, ne peut être vendu. © Budd&amp;Fly · buddandfly.com</p>
       </div>
-      <p class="small legal">Informations vérifiées aux dates indiquées. Les conditions d'entrée et de sécurité peuvent changer : vérifie toujours la page France Diplomatie avant de partir. Guide gratuit, ne peut être vendu. © Budd&amp;Fly, buddandfly.com</p>
     </section>
-  </div>
+  </article>
 </Base>
 
 <script>
@@ -238,144 +184,165 @@ const progData = {
   const profile = q.get('profil') ?? '';
   const month = q.get('mois');
   const N = clampDays(q.get('duree'));
-  const days = String(N);
   const parts: string[] = [];
   if (profile && profile in PROFILES) parts.push(`Pour un ${PROFILES[profile as keyof typeof PROFILES].name.toLowerCase()}`);
-  parts.push(`${days} jours`);
+  parts.push(`${N} jours`);
   if (month !== null && MONTH_NAMES[Number(month)]) parts.push(`en ${MONTH_NAMES[Number(month)]}`);
   const line = document.querySelector('[data-for-line]');
   if (line && (profile || month !== null)) line.textContent = parts.join(' · ');
-  if (month !== null) document.querySelector(`[data-month-row="${Number(month)}"]`)?.classList.add('picked');
-  // Itinéraire : on garde la durée choisie (ou la plus proche).
-  const itins = [...document.querySelectorAll<HTMLElement>('[data-itin]')];
-  if (itins.length) {
-    const want = Number(days);
-    const best = itins.reduce((a, b) => (Math.abs(Number(b.dataset.itin) - want) < Math.abs(Number(a.dataset.itin) - want) ? b : a));
-    itins.forEach((el) => (el.hidden = el !== best));
+  if (month !== null && MONTH_NAMES[Number(month)]) {
+    const cell = document.querySelector(`[data-month="${Number(month)}"]`);
+    cell?.classList.add('picked');
+    const note = document.querySelector('[data-month-note]');
+    if (note && cell) note.textContent = ` · Ton mois : ${cell.getAttribute('title')}`;
   }
-  // Villes : on signale celles qui correspondent au profil.
+  // Étapes qui correspondent au profil choisi.
   document.querySelectorAll<HTMLElement>('[data-city-for]').forEach((el) => {
     const f = (el.dataset.cityFor ?? '').split(' ');
     el.classList.toggle('match', !!profile && (f.includes(profile) || f.includes('tous')));
   });
-  // Programme jour par jour pour exactement la durée choisie (src/lib/program.ts).
+  // Programme jour par jour pour la durée choisie (src/lib/program.ts).
   const data = JSON.parse(document.getElementById('prog-data')?.textContent ?? '{}') as ProgData;
   const prog = buildProgram(data, N, profile);
   if (prog) {
     const body = document.querySelector('[data-prog]');
     for (const r of prog.rows) {
       const tr = document.createElement('tr');
-      for (const [cls, txt] of [['pd', `Jour ${r.day}`], ['pp', r.place], ['pa', r.text]]) { const td = document.createElement('td'); td.className = cls!; td.textContent = txt!; tr.append(td); }
+      for (const [cls, txt] of [['pd', `J${r.day}`], ['pp', r.place], ['pa', r.text]]) { const td = document.createElement('td'); td.className = cls!; td.textContent = txt!; tr.append(td); }
       body?.append(tr);
     }
-    const t = document.querySelector('[data-prog-title]');
-    if (t) t.textContent = `Ton programme sur ${prog.days} jours`;
-    const intro = document.querySelector('[data-prog-intro]');
-    if (intro) intro.textContent = stepsLine(prog);
-    // Le programme personnalisé remplace l'itinéraire type (pas deux itinéraires contradictoires).
-    document.querySelector('[data-itin]')?.closest('.page')?.remove();
+    document.querySelector('[data-prog-title]')!.textContent = `Ton programme sur ${prog.days} jours`;
+    document.querySelector('[data-prog-intro]')!.textContent = stepsLine(prog);
   } else {
-    document.querySelector('.prog')?.remove();
+    document.querySelector('[data-prog-block]')?.remove();
   }
+  // Mode d'emploi selon l'appareil : sur téléphone, l'impression passe par le menu Partager / Imprimer.
+  const howto = document.querySelector('[data-howto]');
+  if (howto && /iPhone|iPad|iPod/.test(navigator.userAgent)) howto.textContent = '« Enregistrer en PDF » ouvre l\'impression : touche Partager puis « Enregistrer dans Fichiers ».';
+  else if (howto && /Android/.test(navigator.userAgent)) howto.textContent = '« Enregistrer en PDF » ouvre l\'impression : choisis « Enregistrer au format PDF » comme imprimante.';
   document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
 </script>
 
 <style>
   :global(body) { background: #eceae5; }
-  .toolbar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; padding: 14px 24px; background: #fff; border-bottom: 1px solid var(--line); font-size: 15px; }
-  .toolbar div:first-child { display: flex; flex-direction: column; }
-  .toolbar span { color: var(--muted); }
-  .toolbar__actions { display: flex; gap: 10px; flex-wrap: wrap; }
-  .doc { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 24px 12px 64px; }
-  .page { width: 210mm; min-height: 297mm; background: #fff; padding: 16mm 16mm 14mm; box-shadow: 0 6px 24px rgba(0,0,0,.08); font-size: 10.5pt; line-height: 1.5; color: var(--ink); position: relative; overflow: hidden; }
-  .page h2 { font-size: 20pt; margin: 14px 0 8px; }
-  .page h3 { font-family: var(--sans); font-size: 9pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin: 12px 0 4px; }
-  .page ul { margin: 4px 0; padding-left: 1.1em; }
-  .page li + li { margin-top: 3px; }
-  .ph { display: flex; justify-content: space-between; font-size: 8pt; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); padding-bottom: 6px; margin-bottom: 14px; }
-  .lead { font-family: var(--serif); font-size: 15pt; line-height: 1.4; margin-bottom: 14px; }
-  .lead--sm { font-size: 13pt; }
-  .small { font-size: 8.5pt; color: var(--muted); }
-  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; }
-  .stack { display: flex; flex-direction: column; gap: 10px; }
-  .kvs { margin: 0; }
-  .kvs div { display: flex; justify-content: space-between; gap: 10px; border-top: 1px solid var(--line); padding: 6px 0; }
-  .kvs dt { color: var(--muted); }
-  .kvs dd { margin: 0; font-weight: 600; text-align: right; }
-  .sbox { background: var(--sand); padding: 10px 12px; }
-  .sbox h3 { margin-top: 0; color: var(--accent); }
-  .srcline { font-size: 7.5pt; color: var(--muted); margin-top: 6px; }
-  .months { width: 100%; border-collapse: collapse; font-size: 9pt; }
-  .months th { text-align: left; text-transform: capitalize; padding: 5px 8px 5px 0; width: 22mm; vertical-align: top; }
-  .months td { padding: 5px 8px 5px 0; border-top: 1px solid var(--line); vertical-align: top; }
-  .months th { border-top: 1px solid var(--line); }
-  .months .r { width: 32mm; font-weight: 600; }
-  .months .r2 { color: var(--accent); }
-  .months .r0 { color: var(--muted); }
-  .months tr.picked th, .months tr.picked td { background: var(--sand); }
-  .budget { width: 100%; border-collapse: collapse; margin: 6px 0; }
-  .budget th, .budget td { text-align: right; padding: 6px 0 6px 8px; border-bottom: 1px solid var(--line); }
-  .budget th:first-child, .budget td:first-child { text-align: left; padding-left: 0; }
-  .budget th { border-bottom-color: var(--ink); }
-  .budget .total td { font-weight: 700; }
-  .titem { border-top: 1px solid var(--line); padding: 4px 0; }
-  .titem h3 { margin-top: 4px; }
-  .city__img { width: 100%; height: 70mm; object-fit: cover; margin-bottom: 8px; }
-  .city__head { display: flex; align-items: center; gap: 12px; }
-  .city__head h2 { margin: 6px 0; }
-  .badge { display: none; font-size: 8pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; background: var(--accent); color: #fff; padding: 2px 8px; }
-  .city.match .badge { display: inline-block; }
-  .tipline { margin-top: 10px; padding: 8px 10px; border-left: 2px solid var(--accent); font-style: italic; }
-  .itin ol { list-style: none; padding: 0; margin: 0; }
-  .itin li { display: grid; grid-template-columns: 30mm 1fr; gap: 0 10px; padding: 8px 0; border-top: 1px solid var(--line); }
-  .itin li span { color: var(--muted); grid-row: span 2; }
-  .itin li em { color: var(--ink-soft); font-style: normal; }
-  .docs { width: 100%; border-collapse: collapse; font-size: 9pt; margin-bottom: 8px; }
-  .docs th, .docs td { text-align: left; vertical-align: top; border-top: 1px solid var(--line); padding: 5px 8px 5px 0; }
-  .docs .dst { white-space: nowrap; font-weight: 700; color: var(--accent); }
-  .progt { width: 100%; border-collapse: collapse; margin: 8px 0 10px; font-size: 9.5pt; }
-  .progt td { border-top: 1px solid var(--line); padding: 6px 8px 6px 0; vertical-align: top; }
-  .progt .pd { width: 18mm; font-weight: 700; color: var(--accent); white-space: nowrap; }
-  .progt .pp { width: 38mm; font-weight: 600; }
-  .phr { width: 100%; border-collapse: collapse; font-size: 9pt; }
-  .phr td { border-top: 1px solid var(--line); padding: 4px 6px 4px 0; vertical-align: top; }
-  .boxes { list-style: none; padding: 0 !important; }
-  .boxes li { padding-left: 18px; position: relative; }
-  .boxes li::before { content: ''; position: absolute; left: 0; top: 3px; width: 10px; height: 10px; border: 1px solid var(--ink); }
-  .cover { padding: 0; color: #fff; display: flex; flex-direction: column; justify-content: space-between; }
-  .cover__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .cover__shade { position: absolute; inset: 0; background: linear-gradient(rgba(20,24,22,.25), rgba(20,24,22,.15) 40%, rgba(20,24,22,.7)); }
-  .cover__top { position: relative; display: flex; justify-content: space-between; align-items: center; padding: 14mm 16mm 0; font-size: 8.5pt; letter-spacing: .18em; text-transform: uppercase; }
-  .cover__brand { display: flex; align-items: center; gap: 8px; font-family: var(--serif); font-size: 16pt; letter-spacing: 0; text-transform: none; }
-  .cover__brand img { border-radius: 9px; }
-  .cover__title { position: relative; padding: 0 16mm 26mm; text-align: center; display: flex; flex-direction: column; gap: 6px; }
-  .cover__title .kicker { color: #fff; }
-  .cover__title h1 { font-size: 64pt; line-height: 1; }
-  .cover__for { font-family: var(--serif); font-style: italic; font-size: 15pt; }
-  .cover__credit { position: absolute; right: 10mm; bottom: 6mm; font-size: 7pt; }
-  .qrs { display: grid; grid-template-columns: 1fr 1fr; gap: 12mm; margin-top: 20mm; }
-  .qr { display: flex; flex-direction: column; gap: 10px; align-items: center; text-align: center; }
-  .qr :global(svg) { width: 40mm; height: 40mm; }
-  .legal { position: absolute; left: 16mm; right: 16mm; bottom: 14mm; }
+  .toolbar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; padding: 12px max(16px, env(safe-area-inset-left, 0px)); background: #fff; border-bottom: 1px solid var(--line); font-size: 14px; }
+  .toolbar__text { display: flex; flex-direction: column; min-width: 0; }
+  .toolbar__text span { color: var(--muted); }
+  .toolbar__actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  .toolbar .btn { min-height: 42px; padding: 0 16px; }
 
-  @page { size: A4; margin: 0; }
+  /* Le document : une feuille A4 à l'écran (pleine largeur sur téléphone), un flux continu à l'impression. */
+  .doc { width: 210mm; max-width: 100%; margin: 24px auto 64px; background: #fff; padding: 12mm 13mm; box-shadow: 0 6px 24px rgba(0,0,0,.08); font-size: 9pt; line-height: 1.42; color: var(--ink); }
+  .doc h2 { font-size: 15pt; margin: 0 0 6px; line-height: 1.15; }
+  .doc h3 { font-family: var(--sans); font-size: 7.5pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 8px 0 3px; }
+  .doc ul { margin: 2px 0; padding-left: 1.05em; }
+  .doc li + li { margin-top: 1px; }
+  .doc p + p { margin-top: 3px; }
+  .block { margin-top: 5mm; }
+  .muted { color: var(--muted); }
+  .src { font-size: 7pt; color: var(--muted); margin-top: 3px; }
+  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+
+  .top { position: relative; height: 62mm; margin: -12mm -13mm 0; color: #fff; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; background: var(--night); }
+  .top__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .top__shade { position: absolute; inset: 0; background: linear-gradient(rgba(20,24,22,.35), rgba(20,24,22,.1) 45%, rgba(20,24,22,.72)); }
+  .top__bar { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 7mm 13mm 0; font-size: 7.5pt; letter-spacing: .14em; text-transform: uppercase; }
+  .brand { display: flex; align-items: center; gap: 7px; font-family: var(--serif); font-size: 13pt; letter-spacing: 0; text-transform: none; }
+  .brand img { border-radius: 7px; }
+  .top__title { position: relative; padding: 0 13mm 8mm; }
+  .top__kicker { font-size: 7.5pt; letter-spacing: .2em; text-transform: uppercase; }
+  .top__title h1 { font-size: 38pt; line-height: 1; margin: 2px 0 3px; }
+  .top__title p { font-family: var(--serif); font-style: italic; font-size: 12pt; }
+  .top__credit { position: absolute; right: 5mm; bottom: 2.5mm; font-size: 6pt; opacity: .85; }
+
+  .lead { font-family: var(--serif); font-size: 12pt; line-height: 1.38; margin-top: 5mm; }
+  .alert { margin-top: 3mm; padding: 6px 9px; background: #fbeaea; border-left: 3px solid #a33; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(42mm, 1fr)); gap: 0 5mm; margin: 4mm 0 0; }
+  .facts div { border-top: 1px solid var(--line); padding: 4px 0; }
+  .facts dt { font-size: 7pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .facts dd { margin: 0; font-weight: 600; }
+
+  .months { list-style: none; padding: 0 !important; margin: 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: 2px; }
+  .months li { margin: 0 !important; text-align: center; padding: 5px 0; font-size: 7.5pt; font-weight: 700; text-transform: capitalize; }
+  .r2 { background: var(--accent); color: #fff; }
+  .r1 { background: #cfe3d6; color: var(--ink); }
+  .r0 { background: #ecebe7; color: var(--muted); }
+  .months li.picked { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 10px; font-size: 7.5pt; color: var(--muted); margin-top: 4px; }
+  .legend i { display: inline-block; width: 9px; height: 9px; margin-right: -6px; }
+
+  .box { background: var(--sand); padding: 7px 9px; }
+  .box h3 { margin-top: 0; }
+  .tip { margin-top: 4mm; padding: 6px 9px; border-left: 3px solid var(--accent); background: #f1f7f3; }
+
+  .progt { width: 100%; border-collapse: collapse; margin-top: 3px; }
+  .progt td { border-top: 1px solid var(--line); padding: 3px 6px 3px 0; vertical-align: top; }
+  .progt :global(.pd) { width: 9mm; font-weight: 700; color: var(--accent); white-space: nowrap; }
+  .progt :global(.pp) { width: 34mm; font-weight: 600; }
+
+  .cities { display: grid; gap: 3mm; }
+  .city { display: grid; grid-template-columns: 36mm 1fr; gap: 4mm; align-items: start; border-top: 1px solid var(--line); padding-top: 3mm; }
+  .city img { width: 36mm; height: 27mm; object-fit: cover; }
+  .city:not(:has(img)) { grid-template-columns: 1fr; }
+  .city__name { font-family: var(--serif) !important; font-size: 12pt !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--ink) !important; margin: 0 !important; }
+  .badge { display: none; font-family: var(--sans); font-size: 6.5pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: var(--accent); color: #fff; padding: 1px 5px; vertical-align: middle; }
+  .city.match .badge { display: inline-block; }
+  .city__tip { font-style: italic; color: var(--ink-soft); }
+
+  .budget { width: 100%; border-collapse: collapse; }
+  .budget th, .budget td { text-align: right; padding: 2px 0 2px 6px; border-bottom: 1px solid var(--line); }
+  .budget th:first-child, .budget td:first-child { text-align: left; padding-left: 0; }
+  .budget .total td { font-weight: 700; border-bottom: 0; }
+  .phr { width: 100%; border-collapse: collapse; }
+  .phr td { border-top: 1px solid var(--line); padding: 2px 6px 2px 0; vertical-align: top; }
+  .boxes { list-style: none; padding: 0 !important; columns: 2; column-gap: 5mm; }
+  .boxes li { padding-left: 14px; position: relative; break-inside: avoid; }
+  .boxes li::before { content: ''; position: absolute; left: 0; top: 3px; width: 8px; height: 8px; border: 1px solid var(--ink); }
+  .qrs { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; align-content: center; }
+  .qr { display: flex; flex-direction: column; gap: 6px; align-items: center; text-align: center; font-size: 8pt; }
+  .qr :global(svg) { width: 26mm; height: 26mm; }
+  .legal { grid-column: 1 / -1; font-size: 6.5pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 3px; }
+
+  @page { size: A4; margin: 10mm 0 10mm; }
+  @page :first { margin-top: 0; }
   @media print {
     :global(body) { background: #fff; }
     .toolbar { display: none; }
-    .doc { padding: 0; gap: 0; display: block; }
-    /* Flux continu : les sections s'enchaînent au lieu de commencer chacune une nouvelle feuille. */
-    .page { box-shadow: none; width: 210mm; min-height: 0; height: auto; overflow: visible; padding: 10mm 16mm; page-break-after: auto; break-after: auto; }
-    .cover { height: 297mm; overflow: hidden; padding: 0; break-after: page; page-break-after: always; }
-    .ph { break-after: avoid; }
-    .page h2, .page h3 { break-after: avoid; }
-    .sbox, .titem, .kvs div, .progt tr, .months tr, .budget tr, .city__img, .tipline { break-inside: avoid; }
-    .city__img { height: 55mm; }
-    .page:last-child { page-break-after: auto; break-after: auto; }
+    .doc { width: 210mm; margin: 0; box-shadow: none; padding: 0 13mm; }
+    .top { margin: 0 -13mm; }
+    .doc h2, .doc h3 { break-after: avoid; }
+    .box, .city, .progt tr, .budget, .phr, .qrs, .tip, .facts div, .months { break-inside: avoid; }
     * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   }
-  @media screen and (max-width: 840px) {
-    .page { width: 100%; min-height: 0; padding: 20px; }
-    .two, .qrs { grid-template-columns: 1fr; }
-    .cover { min-height: 140vw; }
+  @media screen and (max-width: 760px) {
+    .doc { margin: 0; padding: 16px; font-size: 15px; line-height: 1.5; box-shadow: none; }
+    .doc h2 { font-size: 22px; }
+    .doc h3 { font-size: 11px; }
+    .top { height: 220px; margin: -16px -16px 0; }
+    .top__bar { padding: 14px 16px 0; font-size: 10px; }
+    .top__title { padding: 0 16px 16px; }
+    .top__title h1 { font-size: 40px; }
+    .top__title p { font-size: 17px; }
+    .lead { font-size: 18px; margin-top: 18px; }
+    .block { margin-top: 26px; }
+    .cols2, .cities, .qrs { grid-template-columns: 1fr; gap: 16px; }
+    .city { grid-template-columns: 96px 1fr; gap: 12px; padding-top: 12px; }
+    .city img { width: 96px; height: 80px; }
+    .city__name { font-size: 19px !important; }
+    .facts { grid-template-columns: 1fr 1fr; gap: 0 14px; }
+    .facts dt { font-size: 10px; }
+    .months { grid-template-columns: repeat(6, 1fr); }
+    .months li { font-size: 12px; padding: 7px 0; }
+    .legend, .src, .legal { font-size: 11px; }
+    .progt :global(.pd) { width: 34px; }
+    .progt :global(.pp) { width: auto; }
+    .progt :global(tr) { display: grid; grid-template-columns: 34px 1fr; padding: 6px 0; border-top: 1px solid var(--line); }
+    .progt td { border: 0; padding: 0 6px 0 0; }
+    .progt :global(.pa) { grid-column: 2; color: var(--ink-soft); }
+    .boxes { columns: 1; }
+    .qr :global(svg) { width: 110px; height: 110px; }
+    .qr { font-size: 13px; }
+    .toolbar { position: static; }
+    .toolbar .btn { flex: 1 1 auto; }
   }
 </style>
