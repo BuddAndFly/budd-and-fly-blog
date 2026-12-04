@@ -46,9 +46,6 @@ export const MONTHS = [
   { slug: 'decembre', name: 'décembre', short: 'Déc' },
 ] as const;
 
-/** « en avril », « en août » : préposition correcte devant le mois. */
-export const inMonth = (i: number) => `en ${MONTHS[i]!.name}`;
-
 export const RATING_LABEL = ['À éviter si possible', 'Bonne période', 'Période idéale'] as const;
 
 export const NAV = [

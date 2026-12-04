@@ -22,7 +22,8 @@ SHOW_DRAFTS=true npm run build   # aperçu de relecture avec les brouillons
 | `src/content.config.ts` | Le schéma des guides : tout champ manquant bloque la compilation |
 | `src/data/visa.ts` | Le Visa Budd&Fly : 10 questions, 6 jauges, 4 profils (même modèle que l'application) |
 | `src/data/redirects.mjs` | Redirections des anciennes adresses du site |
-| `docs/mise-en-ligne.md` | Mise en ligne sur GitHub Pages et bascule du domaine OVH |
+| `marketing/` | Kit Pinterest (épingles à importer) |
+| `scripts/` | Build : variantes d'images, images de partage, PDF ; IndexNow et Search Console après déploiement |
 | `public/images/` | Photos, toutes sous licence libre et créditées |
 
 ## Règles de fiabilité
