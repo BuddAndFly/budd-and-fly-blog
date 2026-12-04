@@ -1,0 +1,32 @@
+# Bilan hebdomadaire de l'indexation Google (Search Console), page par page.
+# Résultat : onglet Actions › « Bilan d'indexation Google » › dernier passage (résumé + fichiers à télécharger).
+# Ne fait rien tant que le secret GSC_KEY n'existe pas.
+name: Bilan d'indexation Google
+
+on:
+  schedule:
+    - cron: '17 5 * * 1' # chaque lundi vers 6 h, heure de Paris
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/gsc.mjs report
+        env:
+          GSC_KEY: ${{ secrets.GSC_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: indexation-google
+          path: |
+            indexation.md
+            indexation.csv
+          if-no-files-found: ignore
