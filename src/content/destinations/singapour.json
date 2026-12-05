@@ -5,7 +5,7 @@
   "continent": "Asie",
   "priority": 57,
   "status": "valide",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-05",
   "author": null,
   "reviewer": null,
   "seo": {
@@ -85,26 +85,29 @@
     "text": "Pas de visa pour un séjour touristique. Le passeport doit être valable 6 mois après le départ de Singapour, avec un billet retour ou de continuation.",
     "points": [
       "Les autorités appliquent strictement cette règle : un passeport périmé ou valable moins de 6 mois entraîne un refoulement à tes frais.",
+      "Veille à l'état de ton passeport : une page d'identité déchirée, voire écornée, peut suffire à te refuser l'entrée.",
+      "Remplis en ligne la SG Arrival Card, au plus tôt 3 jours avant ton arrivée.",
       "Consulte le site officiel des autorités singapouriennes (Safetravel) pour les formalités d'arrivée et de transit."
     ],
     "source": {
-      "label": "France Diplomatie, Singapour, Entrée / séjour (mise à jour du 15 septembre 2026)",
+      "label": "France Diplomatie, Singapour, Entrée / séjour (mise à jour du 2 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/singapour/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "health": {
     "text": "Aucun vaccin n'est exigé en arrivant de France. La dengue circule : protège-toi des moustiques.",
     "points": [
       "Dengue : protection contre les piqûres, surtout en cas d'épidémie.",
+      "Fièvre jaune : certificat exigé si tu as séjourné dans un pays à risque dans les 6 jours avant l'arrivée, sinon quarantaine. La Guyane française compte comme zone à risque.",
       "Chaleur et humidité permanentes : hydratation.",
       "Les soins sont excellents mais très chers : assurance santé indispensable."
     ],
     "source": {
-      "label": "France Diplomatie, Singapour, Santé (mise à jour du 15 septembre 2026)",
+      "label": "France Diplomatie, Singapour, Santé (mise à jour du 2 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/singapour/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "safety": {
     "text": "Singapour est en vigilance normale : une ville sûre, à la criminalité faible.",
@@ -114,10 +117,10 @@
       "Le risque terroriste, faible, ne peut être totalement exclu."
     ],
     "source": {
-      "label": "France Diplomatie, Singapour, Sécurité (mise à jour du 15 septembre 2026)",
+      "label": "France Diplomatie, Singapour, Sécurité (mise à jour du 2 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/singapour/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "freeTip": {
     "title": "Le spectacle de lumière des Supertrees",
@@ -344,6 +347,7 @@
   "checklist": [
     "Passeport valable 6 mois après le départ de Singapour",
     "Billet retour ou de continuation",
+    "SG Arrival Card remplie (au plus tôt 3 jours avant l'arrivée)",
     "Répulsif anti-moustiques",
     "Vêtements légers et une petite veste pour la climatisation"
   ],

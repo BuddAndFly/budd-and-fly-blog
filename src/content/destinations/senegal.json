@@ -5,7 +5,7 @@
   "continent": "Afrique",
   "priority": 78,
   "status": "valide",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-05",
   "author": null,
   "reviewer": null,
   "seo": {
@@ -82,16 +82,16 @@
   ],
   "budget": null,
   "entry": {
-    "text": "Pas de visa pour moins de 3 mois. Le passeport est obligatoire et doit être valable plus de 6 mois.",
+    "text": "Pas de visa pour moins de 3 mois. Le passeport est obligatoire et doit être valable plus de 6 mois après ta date de sortie prévue du Sénégal.",
     "points": [
       "Au-delà de 3 mois, une carte de résident est obligatoire.",
-      "Avant un passage terrestre vers le Mali, consulte le site de l'ambassade de France à Dakar."
+      "Avant tout déplacement dans les zones frontalières avec le Mali, la Guinée ou la Mauritanie, consulte le site de l'ambassade de France à Dakar."
     ],
     "source": {
-      "label": "France Diplomatie, Sénégal, Entrée / séjour (mise à jour du 29 septembre 2026)",
+      "label": "France Diplomatie, Sénégal, Entrée / séjour (mise à jour du 25 novembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/senegal/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "health": {
     "text": "En arrivant de France, la fièvre jaune et les autres vaccins (DTP, rougeole, hépatites) sont recommandés, pas obligatoires.",
@@ -99,26 +99,27 @@
       "Paludisme : traitement préventif selon avis médical et protection contre les moustiques.",
       "Dengue : protection contre les moustiques.",
       "Rage : recommandé pour les jeunes enfants et les séjours en zone rurale.",
+      "Fièvre typhoïde : vaccin fortement recommandé à tous les voyageurs, quel que soit le séjour. Les cas ramenés en France augmentent depuis 2025.",
       "Assurance santé et rapatriement indispensable."
     ],
     "source": {
-      "label": "France Diplomatie, Sénégal, Santé (mise à jour du 29 septembre 2026)",
+      "label": "France Diplomatie, Sénégal, Santé (mise à jour du 25 novembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/senegal/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "safety": {
     "text": "La plus grande partie du pays ne présente pas de difficulté particulière. Quelques zones frontalières sont déconseillées sauf raison impérative.",
     "points": [
       "Déconseillées sauf raison impérative : les zones frontalières avec le Mali et une partie de la frontière mauritanienne (département de Matam). Si tu dois longer les frontières est, ne roule pas de nuit.",
       "Casamance : les frontières avec la Gambie (hors axes routiers principaux vers Ziguinchor par Bignona) et la Guinée-Bissau (hors axe Ziguinchor-frontière) sont déconseillées sauf raison impérative.",
-      "Des zones forestières frontalières restent à déminer : ne t'écarte pas des routes et pistes fréquentées."
+      "Des zones forestières frontalières restent à déminer : ne t'écarte pas des routes goudronnées et n'entre pas dans les forêts."
     ],
     "source": {
-      "label": "France Diplomatie, Sénégal, Sécurité (mise à jour du 29 septembre 2026)",
+      "label": "France Diplomatie, Sénégal, Sécurité (mise à jour du 25 novembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/senegal/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "cities": [
     {
@@ -339,8 +340,8 @@
     }
   ],
   "checklist": [
-    "Passeport valable plus de 6 mois",
-    "Avis médical (paludisme, fièvre jaune recommandée)",
+    "Passeport valable plus de 6 mois après ta sortie du Sénégal",
+    "Avis médical (paludisme, fièvre jaune et typhoïde recommandées)",
     "Répulsif anti-moustiques et moustiquaire",
     "Tenue correcte",
     "Inscription sur Ariane"
@@ -369,7 +370,7 @@
       {
         "item": "Passeport",
         "status": "obligatoire",
-        "note": "Il doit avoir une validité supérieure à 6 mois."
+        "note": "Il doit avoir une validité supérieure à 6 mois après la date de sortie prévue du Sénégal."
       },
       {
         "item": "Visa",
