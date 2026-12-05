@@ -33,7 +33,7 @@ const catSlug = (name: string) => CATEGORIES.find((c) => c.name === name)?.slug 
 // Le WebSite (avec SearchAction) est déclaré une seule fois dans Base.astro.
 const jsonLd: object[] = [];
 ---
-<Base title="Guides de voyage gratuits en PDF et rencontres entre voyageurs" description={SITE.description} jsonLd={jsonLd}>
+<Base title="Guides de voyage gratuits en PDF et compagnons de voyage" description={SITE.description} jsonLd={jsonLd}>
   <section class="hero home-hero">
     <picture><source type="image/webp" srcset={webpSet("/images/home/hero.jpg")} sizes="100vw" /><img src="/images/home/hero.jpg" alt="Bateaux rabelos face à la Ribeira, à Porto" width="1600" height="1067" fetchpriority="high" /></picture>
     <div class="hero__inner">

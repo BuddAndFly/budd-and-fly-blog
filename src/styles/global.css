@@ -146,6 +146,7 @@ p { margin: 0; }
 .prose ul { padding-left: 1.2em; }
 .prose li + li { margin-top: .4em; }
 .prose table { width: 100%; border-collapse: collapse; font-size: 15px; }
+@media (max-width: 640px) { .prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 14px; } }
 .prose th, .prose td { text-align: left; padding: 10px 8px 10px 0; border-bottom: 1px solid var(--line); }
 .prose th { border-bottom-color: var(--ink); }
 .prose blockquote { margin: 1.6em 0; padding: 0 0 0 20px; border-left: 2px solid var(--accent); font-family: var(--serif); font-style: italic; font-size: 22px; color: var(--ink); }

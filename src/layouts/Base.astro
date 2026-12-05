@@ -51,7 +51,7 @@ const website = {
   inLanguage: 'fr-FR',
   description: SITE.description,
   publisher: { '@id': `${SITE.url}/#organisation` },
-  potentialAction: { '@type': 'SearchAction', target: `${SITE.url}/destinations/?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
+  potentialAction: { '@type': 'SearchAction', target: `${SITE.url}/recherche/?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
 };
 const isHome = Astro.url.pathname === '/';
 ---

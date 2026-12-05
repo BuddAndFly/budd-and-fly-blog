@@ -1,6 +1,6 @@
 ---
 title: "Voyage sportif : 15 destinations pour les accros d'aventure"
-seoTitle: "Voyage aventure : 15 destinations pour trek, surf et plongée"
+seoTitle: "Voyage aventure : 15 destinations trek, surf et plongée"
 description: "Trek, glaciers, volcans, plongée, surf : 15 destinations sportives, la bonne saison et les règles d'encadrement à connaître avant de te lancer."
 category: "Idées de voyage"
 status: "valide"

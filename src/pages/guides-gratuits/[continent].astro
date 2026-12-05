@@ -63,7 +63,7 @@ const jsonLd = [
 ];
 const title = `Guides de voyage gratuits ${c.in} (PDF) : ${n} pays`;
 ---
-<Base title={title.length <= 50 ? title : `Guides de voyage gratuits ${c.in}`} description={`${n} guides de voyage gratuits ${c.in}, en PDF sans inscription : formalités vérifiées, meilleure saison mois par mois, villes et itinéraires.`.slice(0, 160)} jsonLd={jsonLd} image={items[0]?.data.hero ? `/og/${items[0].id}.jpg` : undefined}>
+<Base title={title.length <= 50 ? title : `Guides de voyage gratuits ${c.in}`.length <= 55 ? `Guides de voyage gratuits ${c.in}` : `Guides gratuits ${c.in}`} description={`${n} guides de voyage gratuits ${c.in}, en PDF sans inscription : formalités vérifiées, meilleure saison mois par mois, villes et itinéraires.`.slice(0, 160)} jsonLd={jsonLd} image={items[0]?.data.hero ? `/og/${items[0].id}.jpg` : undefined}>
   <section class="hero hero--plain head">
     <div class="hero__inner">
       <nav aria-label="Fil d'Ariane" class="crumbs"><a href="/destinations/">Guides gratuits</a> / {c.name}</nav>
