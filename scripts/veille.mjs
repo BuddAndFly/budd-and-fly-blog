@@ -2,7 +2,7 @@
 //   node scripts/veille.mjs   → veille.md / veille.csv (+ résumé GitHub)
 // Pour chaque guide : rubriques Entrée/séjour, Santé, Sécurité et Dernières minutes. La date « Dernière mise à jour le »
 // de la page est comparée à la version vérifiée (notée dans le libellé de la source) ou, à défaut, à la date de vérification.
-// Une requête par seconde, robot identifié ; on s'arrête net si le site refuse (403/429) : pas de contournement.
+// Une requête toutes les 2 secondes, robot identifié ; on s'arrête net si le site refuse (403/429) : pas de contournement.
 import { readdirSync, readFileSync, writeFileSync, appendFileSync } from 'node:fs';
 
 const MONTHS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
@@ -18,8 +18,17 @@ let stopped = null;
 
 async function fdDate(url) {
   if (stopped) return null;
-  await wait(1000);
-  const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'fr' }, redirect: 'follow' });
+  await wait(2000);
+  let r;
+  for (let attempt = 0; !r; attempt++) {
+    try {
+      r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'fr' }, redirect: 'follow', signal: AbortSignal.timeout(30000) });
+    } catch (e) {
+      // Coupure réseau : une seule nouvelle tentative 30 s plus tard, puis arrêt propre avec rapport partiel.
+      if (attempt >= 1) { stopped = `France Diplomatie ne répond plus (${e.cause?.code ?? e.message}) : veille interrompue, rapport partiel.`; return null; }
+      await wait(30000);
+    }
+  }
   if (r.status === 403 || r.status === 429) { stopped = `France Diplomatie a répondu ${r.status} : veille interrompue.`; return null; }
   if (!r.ok) return { error: r.status };
   const html = await r.text();
