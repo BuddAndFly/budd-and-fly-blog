@@ -1,7 +1,7 @@
-# Bilan hebdomadaire de l'indexation Google (Search Console), page par page.
-# Résultat : onglet Actions › « Bilan d'indexation Google » › dernier passage (résumé + fichiers à télécharger).
-# Ne fait rien tant que le secret GSC_KEY n'existe pas.
-name: Bilan d'indexation Google
+# Bilan SEO hebdomadaire : indexation Google, mots-clés (+ visites Umami) et veille France Diplomatie.
+# Résultat : onglet Actions › « Bilan SEO hebdomadaire » › dernier passage (résumés + fichiers à télécharger).
+# Les étapes Google ne font rien tant que le secret GSC_KEY n'existe pas ; Umami est ajouté si UMAMI_API_KEY existe.
+name: Bilan SEO hebdomadaire
 
 on:
   schedule:
@@ -12,21 +12,48 @@ permissions:
   contents: read
 
 jobs:
-  report:
+  google:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/gsc.mjs report
+      - name: Mots-clés Google et visites
+        run: node scripts/gsc.mjs perf
+        continue-on-error: true
+        env:
+          GSC_KEY: ${{ secrets.GSC_KEY }}
+          UMAMI_API_KEY: ${{ secrets.UMAMI_API_KEY }}
+      - name: Indexation page par page
+        run: node scripts/gsc.mjs report
         env:
           GSC_KEY: ${{ secrets.GSC_KEY }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: indexation-google
+          name: bilan-google
           path: |
             indexation.md
             indexation.csv
+            mots-cles.md
+            mots-cles.csv
+          if-no-files-found: ignore
+
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Veille France Diplomatie
+        run: node scripts/veille.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: veille-france-diplomatie
+          path: |
+            veille.md
+            veille.csv
           if-no-files-found: ignore

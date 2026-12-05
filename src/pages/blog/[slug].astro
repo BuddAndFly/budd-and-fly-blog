@@ -6,7 +6,7 @@ import Base from '@/layouts/Base.astro';
 import Credit from '@/components/Credit.astro';
 import EarlyAccess from '@/components/EarlyAccess.astro';
 import ArticlePhoto from '@/components/ArticlePhoto.astro';
-import { getArticles, getDestinations, isDraft, frDate, type Article } from '@/lib/content';
+import { getArticles, getDestinations, isDraft, frDate, mentions, type Article } from '@/lib/content';
 import { CATEGORIES, SITE } from '@/data/site';
 import Share from '@/components/Share.astro';
 
@@ -36,6 +36,8 @@ const leftover = p.images.filter((_, i) => ![...slots.values()].includes(i));
 const all = await getArticles();
 const related = all.filter((x) => x.id !== a.id && x.data.category === p.category).slice(0, 3);
 const dests = (await getDestinations()).filter((d) => p.destinations.includes(d.id));
+// Étapes des guides liés citées dans l'article : liens directs vers leurs pages.
+const citedCities = dests.flatMap((d) => d.data.cities.filter((c) => mentions(a.body ?? '', c.name)).map((c) => ({ d, c }))).slice(0, 12);
 const cat = CATEGORIES.find((c) => c.name === p.category)!;
 const url = new URL(`/blog/${a.id}/`, SITE.url).href;
 const toc = headings.filter((h) => h.depth === 2);
@@ -152,6 +154,13 @@ const jsonLd = [
       </aside>
     )}
 
+    {citedCities.length > 0 && (
+      <nav class="cited" aria-label="Les étapes citées dans cet article">
+        <span class="kicker">Les étapes citées dans cet article</span>
+        <ul>{citedCities.map(({ d, c }) => <li><a href={`/destinations/${d.id}/${c.slug}/`}>{c.name}</a> <span class="muted">({d.data.name})</span></li>)}</ul>
+      </nav>
+    )}
+
     <aside class="next">
       {p.category === 'Partir à deux' || p.category === 'Voyager seul' ? (
         <>
@@ -181,6 +190,11 @@ const jsonLd = [
 </Base>
 
 <style>
+  .cited { margin: 32px 0; }
+  .cited ul { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 8px 10px; }
+  .cited li a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line-strong); text-decoration: none; font-weight: 600; font-size: 15px; }
+  .cited li a:hover { border-color: var(--ink); }
+  .cited .muted { font-size: 13px; }
   .guides .row__title { text-decoration: none; color: var(--ink); }
   .guides .row__title:hover { text-decoration: underline; }
   .guides .dl { min-height: 42px; padding: 0 16px; font-size: 14px; flex: none; }

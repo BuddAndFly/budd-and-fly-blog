@@ -2,7 +2,7 @@
 import { webpSet } from '@/lib/img';
 import Base from '@/layouts/Base.astro';
 import Credit from '@/components/Credit.astro';
-import { getDestinations, isDraft, profileLabel, frDate, type Destination } from '@/lib/content';
+import { getArticles, getDestinations, isDraft, profileLabel, frDate, mentions, type Destination } from '@/lib/content';
 import { SITE } from '@/data/site';
 import Share from '@/components/Share.astro';
 
@@ -15,6 +15,8 @@ type City = Destination['data']['cities'][number];
 const { d, c } = Astro.props as { d: Destination; c: City };
 const g = d.data;
 const others = g.cities.filter((x) => x.slug !== c.slug);
+// Articles du blog liés au pays qui parlent de cette étape.
+const posts = (await getArticles()).filter((a) => a.data.destinations.includes(d.id) && mentions(a.body ?? '', c.name)).slice(0, 4);
 // « à » + nom, avec contraction de l'article : au Serengeti, aux Alpes, à la côte ouest, à La Paz, à l'île de Pâques.
 const aName = (n: string) => {
   if (/^Le /.test(n)) return `au ${n.slice(3)}`;
@@ -98,6 +100,13 @@ const jsonLd = [
         <a class="btn btn--outline" href={`/destinations/${d.id}/#pdf`}>Le personnaliser</a>
       </div>
     </div>
+
+    {posts.length > 0 && (
+      <section class="posts">
+        <h2>À lire sur le blog</h2>
+        <div class="rows">{posts.map((a) => <a class="row" href={`/blog/${a.id}/`}><span class="row__title">{a.data.title}</span><span class="tag">Lire</span></a>)}</div>
+      </section>
+    )}
 
     {others.length > 0 && (
       <section>

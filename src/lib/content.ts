@@ -42,3 +42,14 @@ export function missingChecks(d: Destination) {
   if (!d.data.reviewer) missing.push('Relecture');
   return missing;
 }
+
+/** Nom court d'une étape pour la repérer dans un texte : « Naples et la côte amalfitaine » -> « Naples », « Ubud (Bali) » -> « Ubud ». */
+export const cityKey = (name: string) => name.replace(/\s*\(.*?\)/g, '').split(/ et | – |, /)[0]!.trim();
+const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+/** Le texte cite-t-il cette étape (mot entier, sans tenir compte des accents) ? */
+export function mentions(text: string, cityName: string) {
+  const k = fold(cityKey(cityName)).replace(/^(le|la|les|l') ?/, '');
+  // Noms trop génériques (« L'est », « La côte sud », « Le nord ») : jamais repérés automatiquement.
+  if (k.length < 3 || /^(est|ouest|nord|sud|centre|cote|ile|iles|plages?)\b/.test(k)) return false;
+  return new RegExp(`(^|[^a-z0-9])${k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^a-z0-9]|$)`).test(fold(text));
+}

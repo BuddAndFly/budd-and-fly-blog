@@ -116,7 +116,7 @@ const isHome = Astro.url.pathname === '/';
         if (!a) return;
         const href = a.getAttribute('href') ?? '';
         if (href.includes('docs.google.com/forms') || href.includes('forms.gle')) track(href.includes('z4BTSJYBGzXeDfzW8') ? 'Concours' : 'Testeur', { page: location.pathname });
-        else if (href.startsWith('/pdf/') || href.includes('/imprimer/')) track('PDF', { guide: href.split('/')[2] ?? '', page: location.pathname });
+        else if (href.startsWith('/pdf/') || href.includes('/imprimer/')) track('PDF', { guide: href.match(/^\/(?:pdf|destinations)\/([^/.]+)/)?.[1] ?? '', page: location.pathname });
       });
       document.addEventListener('visa:result', (ev) => track('Visa', { profil: String((ev as CustomEvent).detail ?? '') }));
     </script>

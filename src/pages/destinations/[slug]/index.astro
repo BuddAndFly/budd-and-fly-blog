@@ -80,6 +80,25 @@ const jsonLd = [
       { '@type': 'ListItem', position: 3, name: g.name, item: url },
     ],
   },
+  // Itinéraires types : un voyage (TouristTrip) par durée, étape par étape, relié aux pages des villes.
+  ...g.itineraries.map((it) => ({
+    '@context': 'https://schema.org',
+    '@type': 'TouristTrip',
+    name: `${g.name} en ${it.days} jours : ${it.title}`,
+    description: it.steps.map((s) => s.place).join(' → '),
+    inLanguage: 'fr',
+    isAccessibleForFree: true,
+    url: `${url}#itineraires`,
+    provider: { '@id': `${SITE.url}/#organisation` },
+    itinerary: {
+      '@type': 'ItemList',
+      numberOfItems: it.steps.length,
+      itemListElement: it.steps.map((s, i) => {
+        const city = g.cities.find((c) => s.place.toLowerCase().includes(c.name.toLowerCase().replace(/ \(.*\)$/, '')) || c.name.toLowerCase().includes(s.place.toLowerCase()));
+        return { '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristDestination', name: s.place, description: `${s.days} : ${s.note}`, ...(city ? { url: `${url}${city.slug}/` } : {}) } };
+      }),
+    },
+  })),
   {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -100,6 +119,7 @@ const essentials = [
 ] as [string, string][];
 ---
 <Base title={seoTitle} description={seoDescription} image={g.hero ? `/og/${d.id}.jpg` : undefined} imageAlt={g.hero?.alt} modified={g.updatedAt} draft={draft} jsonLd={jsonLd} type="article">
+  <link slot="head" rel="alternate" type="text/markdown" title={`Guide ${g.name} en texte`} href={`/destinations/${d.id}.md`} />
   <section class:list={['hero', { 'hero--plain': !g.hero }]}>
     {g.hero && <picture>{webpSet(g.hero.src) && <source type="image/webp" srcset={webpSet(g.hero.src)} sizes="100vw" />}<img src={g.hero.src} alt={g.hero.alt} width="1600" height="1067" fetchpriority="high" /></picture>}
     <div class="hero__inner">
