@@ -1,11 +1,11 @@
 ---
 title: "Voyager seule quand on est une femme : où aller, comment oser"
-seoTitle: "Voyager seule en tant que femme : conseils et destinations"
-description: "Voyager seule en tant que femme : les pays parfaits pour un premier départ, ceux qui demandent plus de vigilance, et les réflexes qui rassurent."
+seoTitle: "Voyage solo femme : où partir seule et voyager en sécurité"
+description: "Voyage en solo quand on est une femme : les pays parfaits pour un premier départ seule, ceux qui demandent plus de vigilance et les réflexes qui rassurent."
 category: "Voyager seul"
 status: "valide"
 publishedAt: "2026-03-08"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-05"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/femme-solo-guide-securite-hero.jpg"
