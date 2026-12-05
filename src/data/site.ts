@@ -23,7 +23,7 @@ export const VERIFY = { google: '', bing: '', pinterest: '' } as const;
  * Tant que les deux sont vides, aucun script n'est chargé et rien n'est mesuré.
  * Événements envoyés : « Testeur » (clic vers l'inscription), « PDF » (téléchargement), « Visa » (test terminé, avec le profil).
  */
-export const ANALYTICS = { plausible: '', umami: '' } as const;
+export const ANALYTICS = { plausible: '', umami: '3f72c1ac-089f-4b40-ba54-70a0bab8eb80' } as const;
 
 /**
  * Les brouillons sont visibles seulement quand SHOW_DRAFTS=true (aperçu de relecture).
