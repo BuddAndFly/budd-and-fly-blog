@@ -109,6 +109,7 @@ if (mode === 'perf') {
   writeFileSync('mots-cles.md', md);
   writeFileSync('mots-cles.csv', 'page;recherche;clics;affichages;ctr;position\n' + pq.map((r) => [short(r.keys[0]), r.keys[1].replace(/;/g, ','), r.clicks, r.impressions, r.ctr.toFixed(4), pos(r.position)].join(';')).join('\n') + '\n');
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, md);
+console.log(md); // aussi dans le journal de l'exécution
   console.log(`${tot.c} clics, ${tot.i} affichages, ${wins.length} victoires faciles.`);
   process.exit(0);
 }
@@ -141,4 +142,5 @@ md += `À faire : dans Search Console, colle les adresses les plus importantes c
 writeFileSync('indexation.md', md);
 writeFileSync('indexation.csv', 'url;verdict;etat;dernier_passage\n' + rows.map((r) => [r.url, r.verdict, r.etat, r.vu].join(';')).join('\n') + '\n');
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, md);
+console.log(md); // aussi dans le journal de l'exécution
 console.log(`${ok.length} indexées, ${ko.length} non indexées.`);

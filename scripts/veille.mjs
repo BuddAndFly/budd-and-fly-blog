@@ -63,4 +63,5 @@ if (errors.length) md += `<details><summary>${errors.length} page(s) sans date l
 writeFileSync('veille.md', md);
 writeFileSync('veille.csv', 'guide;rubrique;version_verifiee;version_actuelle;a_mettre_a_jour\n' + rows.map((r) => [r.guide, r.section, r.ref ?? '', r.fd ?? `erreur ${r.error ?? ''}`, r.changed ? 'oui' : 'non'].join(';')).join('\n') + '\n');
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, md);
+console.log(md); // aussi dans le journal de l'exécution
 console.log(`${byGuide.length} guides à mettre à jour, ${errors.length} pages sans date${stopped ? ` · ${stopped}` : ''}.`);
