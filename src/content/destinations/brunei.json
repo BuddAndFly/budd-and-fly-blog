@@ -5,7 +5,7 @@
   "continent": "Asie",
   "priority": 130,
   "status": "valide",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-05",
   "author": null,
   "reviewer": null,
   "seo": {
@@ -84,14 +84,15 @@
   "entry": {
     "text": "Pas de visa pour un séjour de 90 jours maximum. Avant d'arriver, par avion, par la route ou par la mer, il faut obligatoirement remplir l'e-Arrival card sur le portail officiel, au plus tôt 3 jours avant le départ.",
     "points": [
+      "Ton passeport doit être en excellent état et valable au moins 6 mois après la date de départ du Brunei, sinon tu risques d'être refoulé.",
       "Garde une capture d'écran ou une impression de la référence de ton e-Arrival card.",
       "L'importation d'alcool est strictement réglementée : vérifie les règles avant de partir."
     ],
     "source": {
-      "label": "France Diplomatie, Brunei, Entrée / séjour (mise à jour du 24 novembre 2026)",
+      "label": "France Diplomatie, Brunei, Entrée / séjour (mise à jour du 3 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/brunei/"
     },
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-05"
   },
   "health": {
     "text": "Pas de vaccin obligatoire en arrivant de France ; la fièvre jaune est exigée si tu arrives d'une zone d'endémie.",
@@ -100,21 +101,22 @@
       "Vaccins conseillés selon le séjour : hépatite B, rage, encéphalite japonaise."
     ],
     "source": {
-      "label": "France Diplomatie, Brunei, Santé (mise à jour du 24 novembre 2026)",
+      "label": "France Diplomatie, Brunei, Santé (mise à jour du 3 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/brunei/"
     },
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-05"
   },
   "safety": {
     "text": "Tout le pays est en vigilance normale. L'ambassade de France a des capacités limitées en cas de crise.",
     "points": [
-      "Assure-toi d'avoir une assurance couvrant l'hospitalisation et l'évacuation."
+      "Assure-toi d'avoir une assurance couvrant l'hospitalisation et l'évacuation.",
+      "En forêt ou dans la jungle de Bornéo, pars uniquement avec un guide officiel."
     ],
     "source": {
-      "label": "France Diplomatie, Brunei, Sécurité (mise à jour du 24 novembre 2026)",
+      "label": "France Diplomatie, Brunei, Sécurité (mise à jour du 3 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/brunei/"
     },
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-05"
   },
   "freeTip": {
     "title": "Les mosquées de la capitale",
@@ -279,7 +281,7 @@
     }
   ],
   "checklist": [
-    "Passeport",
+    "Passeport en excellent état, valable 6 mois après le départ",
     "E-Arrival card en ligne",
     "Tenue couvrante",
     "Répulsif anti-moustiques",
@@ -306,6 +308,11 @@
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/brunei/"
     },
     "documents": [
+      {
+        "item": "Passeport",
+        "status": "obligatoire",
+        "note": "En excellent état et valable au moins 6 mois après la date de départ prévue du Brunei, sinon refoulement à l'arrivée."
+      },
       {
         "item": "Visa",
         "status": "non exigé",

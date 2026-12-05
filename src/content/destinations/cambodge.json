@@ -5,7 +5,7 @@
   "continent": "Asie",
   "priority": 30,
   "status": "valide",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-05",
   "author": null,
   "reviewer": null,
   "seo": {
@@ -84,32 +84,32 @@
   "entry": {
     "text": "Un visa est obligatoire. Le passeport doit être valable au moins 6 mois après la fin du visa, et une assurance hospitalisation et rapatriement est indispensable.",
     "points": [
-      "Visa touristique en ligne uniquement sur le site officiel du gouvernement cambodgien, ou à l'arrivée aux aéroports de Phnom Penh et Siem Reap.",
-      "À l'arrivée, remplis d'abord le formulaire de l'application Cambodia e-arrival pour obtenir un QR code.",
-      "Le visa à l'arrivée se paie en espèces, en dollars (environ 40 USD) : la carte bancaire n'est pas toujours acceptée.",
-      "Le visa touristique peut être prolongé une seule fois d'un mois.",
+      "Visa touristique en ligne uniquement sur le site officiel (evisa.gov.kh), auprès d'une ambassade du Cambodge, ou à l'arrivée (aéroports de Phnom Penh et Siem Reap, postes terrestres équipés).",
+      "Même avec un visa, remplis l'application Cambodia e-arrival, idéalement avant l'embarquement : son QR code est demandé à l'immigration des aéroports.",
+      "Pour le visa à l'arrivée, prévois des dollars en espèces : la carte bancaire n'est pas toujours acceptée (environ 40 USD aux postes terrestres venant du Laos ou du Vietnam).",
+      "Le visa touristique se prolonge une seule fois, d'un mois maximum. Chaque jour de dépassement coûte 10 USD, à payer à l'aéroport au départ.",
       "Les postes-frontières terrestres avec la Thaïlande sont actuellement fermés."
     ],
     "source": {
-      "label": "France Diplomatie, Cambodge, Entrée / séjour (mise à jour du 21 septembre 2026)",
+      "label": "France Diplomatie, Cambodge, Entrée / séjour (mise à jour du 2 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/cambodge/"
     },
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-05"
   },
   "health": {
     "text": "Aucun vaccin n'est exigé en arrivant de France. La dengue est présente dans tout le pays, y compris à Phnom Penh.",
     "points": [
       "Assurance hospitalisation et rapatriement indispensable : l'ambassade ne peut prendre aucun frais en charge.",
-      "Rage : recommandé pour les enfants et les séjours en zone rurale.",
+      "Rage présente en ville comme à la campagne : vaccin conseillé pour les enfants et en zone rurale, et en cas de morsure, file à l'Institut Pasteur (Phnom Penh, Battambang ou Kampong Cham).",
       "Dengue partout, avec un pic pendant la saison des pluies : répulsif, vêtements couvrants, moustiquaire.",
       "Paludisme : demande conseil à un médecin, surtout si tu vas dans les zones forestières.",
       "Mets à jour les vaccins du calendrier français."
     ],
     "source": {
-      "label": "France Diplomatie, Cambodge, Santé (mise à jour du 21 septembre 2026)",
+      "label": "France Diplomatie, Cambodge, Santé (mise à jour du 2 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/cambodge/"
     },
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-05"
   },
   "safety": {
     "text": "Les zones touristiques sont accessibles, mais la bande de 30 km le long de la frontière thaïlandaise est formellement déconseillée malgré le cessez-le-feu de décembre 2025.",
@@ -117,13 +117,14 @@
       "Formellement déconseillée : la zone jusqu'à 30 km de la frontière thaïlandaise. Toute visite touristique y est à proscrire, y compris des temples frontaliers comme Preah Vihear.",
       "À Phnom Penh, Siem Reap et Sihanoukville, prudence la nuit, surtout à pied, en tuk-tuk ou en moto-taxi : vols à l'arraché fréquents.",
       "Accidents de deux-roues très fréquents : casque obligatoire, et assurance couvrant aussi les dommages causés aux autres.",
-      "Suis régulièrement les consignes des autorités, la situation frontalière reste fragile."
+      "Suis régulièrement les consignes des autorités, la situation frontalière reste fragile.",
+      "Ne transporte jamais de drogue, même un peu de cannabis, ni le bagage d'un inconnu : les arrestations au départ du Cambodge se multiplient, et la peine peut aller jusqu'à la prison à vie."
     ],
     "source": {
-      "label": "France Diplomatie, Cambodge, Sécurité (mise à jour du 21 septembre 2026)",
+      "label": "France Diplomatie, Cambodge, Sécurité (mise à jour du 2 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/cambodge/"
     },
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-05"
   },
   "cities": [
     {
@@ -473,7 +474,7 @@
   "faq": [
     {
       "q": "Faut-il un visa pour le Cambodge ?",
-      "a": "Oui. Il s'obtient en ligne sur le site officiel du gouvernement cambodgien, ou à l'arrivée aux aéroports de Phnom Penh et Siem Reap (environ 40 USD en espèces), après avoir rempli le formulaire Cambodia e-arrival."
+      "a": "Oui. Il s'obtient en ligne sur le site officiel du gouvernement cambodgien, auprès d'une ambassade, ou à l'arrivée (prévois des dollars en espèces). Dans tous les cas, remplis aussi le formulaire Cambodia e-arrival."
     },
     {
       "q": "Combien de jours pour Angkor ?",
@@ -535,7 +536,7 @@
       "Demande avant de photographier les moines et les habitants."
     ],
     "laws": [
-      "Drogues : usage, détention et trafic punis de 10 à 20 ans de prison.",
+      "Drogues : achat, détention, usage et transport strictement interdits. Transporter du cannabis mène en détention, avec des peines pouvant aller jusqu'à la prison à vie.",
       "Acquisition et exportation illicites de biens culturels (pièces archéologiques) : jusqu'à 10 ans de prison.",
       "Les infractions sexuelles sur mineurs de moins de 15 ans sont punies d'au moins 10 ans de prison ; un Français peut aussi être poursuivi en France."
     ],

@@ -5,7 +5,7 @@
   "continent": "Afrique",
   "priority": 159,
   "status": "valide",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-05",
   "author": null,
   "reviewer": null,
   "seo": {
@@ -28,7 +28,7 @@
     "currency": "Franc CFA (XAF)",
     "timeDiff": "Aucun décalage en hiver, -1 h en été",
     "plugs": null,
-    "emergency": null
+    "emergency": "Police secours 117"
   },
   "months": [
     {
@@ -85,33 +85,36 @@
     "text": "Le visa doit être obtenu avant le départ auprès d'une ambassade du Congo, avec une demande payée en ligne ; aucun visa n'est délivré à l'arrivée. La vaccination contre la fièvre jaune est obligatoire et le carnet peut être contrôlé.",
     "points": [],
     "source": {
-      "label": "France Diplomatie, Congo, Entrée / séjour (mise à jour du 30 octobre 2026)",
+      "label": "France Diplomatie, Congo, Entrée / séjour (mise à jour du 26 novembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/congo/"
     },
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-05"
   },
   "health": {
     "text": "La vaccination contre la fièvre jaune est obligatoire, au moins 10 jours avant le départ. Le paludisme est présent : protection contre les moustiques et traitement préventif selon avis médical.",
     "points": [
-      "Vaccins conseillés selon le séjour : typhoïde, rage."
+      "Nombreux cas de chikungunya, surtout à Pointe-Noire et dans le Kouilou, et aussi à Brazzaville : protège-toi des moustiques.",
+      "Vaccins conseillés selon le séjour : typhoïde, rage (des cas de rage surviennent régulièrement, surtout à Pointe-Noire)."
     ],
     "source": {
-      "label": "France Diplomatie, Congo, Santé (mise à jour du 30 octobre 2026)",
+      "label": "France Diplomatie, Congo, Santé (mise à jour du 26 novembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/congo/"
     },
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-05"
   },
   "safety": {
     "text": "Tout le pays est en vigilance renforcée, en particulier le département du Pool. Les zones frontalières (Centrafrique, RDC, Cabinda) sont déconseillées sauf raison impérative.",
     "points": [
       "Ne franchis jamais une frontière par inadvertance : tu risques l'arrestation.",
-      "Évite de circuler de nuit."
+      "Évite de circuler de nuit. Entre les villes, roule de jour, en convoi d'au moins deux véhicules, sans transports en commun.",
+      "Hors de la ville, garde sur toi l'original de ton passeport avec le visa : sans lui, un contrôle peut finir en garde à vue.",
+      "À Pointe-Noire, évite la plage au-delà de l'ancien wharf, vers le sud, à toute heure."
     ],
     "source": {
-      "label": "France Diplomatie, Congo, Sécurité (mise à jour du 30 octobre 2026)",
+      "label": "France Diplomatie, Congo, Sécurité (mise à jour du 26 novembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/congo/"
     },
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-05"
   },
   "cities": [
     {
@@ -178,7 +181,7 @@
         }
       ],
       "eat": "Les fruits de mer.",
-      "getAround": "Taxi ; vol ou train depuis Brazzaville.",
+      "getAround": "Taxi ; vol depuis Brazzaville.",
       "tip": "Avant de te baigner, renseigne-toi sur les courants.",
       "photo": {
         "src": "/images/destinations/congo/pointe-noire.jpg",
@@ -339,7 +342,12 @@
       "La consommation de stupéfiants est prohibée et réprimée."
     ],
     "driving": "La source ne précise pas la reconnaissance du permis. Ceinture, casque à moto et zéro alcool au volant sont rappelés ; les secours en cas d'accident sont très limités.",
-    "emergency": [],
+    "emergency": [
+      {
+        "label": "Police secours",
+        "number": "117"
+      }
+    ],
     "contacts": [
       {
         "label": "Ambassade de France à Brazzaville",
