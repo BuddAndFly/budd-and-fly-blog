@@ -5,7 +5,7 @@
   "continent": "Amérique centrale et Caraïbes",
   "priority": 98,
   "status": "valide",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-05",
   "author": null,
   "reviewer": null,
   "seo": {
@@ -87,35 +87,38 @@
       "Le formulaire C5 est gratuit : méfie-toi des sites qui le font payer et utilise le site officiel jamaïcain."
     ],
     "source": {
-      "label": "France Diplomatie, Jamaïque, Entrée / séjour (mise à jour du 15 septembre 2026)",
+      "label": "France Diplomatie, Jamaïque, Entrée / séjour (mise à jour du 4 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/jamaique/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "health": {
     "text": "Aucun vaccin n'est obligatoire en arrivant de France ; la fièvre jaune l'est si tu viens d'une zone d'endémie.",
     "points": [
-      "Dengue : protection contre les moustiques.",
+      "Dengue et chikungunya circulent en Jamaïque : protège-toi des moustiques.",
+      "L'aki, fruit national, peut être très toxique s'il est cueilli avant maturité : mange-le au restaurant, pas chez les vendeurs de rue.",
       "Assurance couvrant hospitalisation et évacuation indispensable : l'ambassade ne peut pas prendre en charge les frais."
     ],
     "source": {
-      "label": "France Diplomatie, Jamaïque, Santé et Sécurité (mise à jour du 15 septembre 2026)",
+      "label": "France Diplomatie, Jamaïque, Santé et Sécurité (mise à jour du 4 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/jamaique/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "safety": {
     "text": "Tout le pays est en vigilance renforcée et Spanish Town est formellement déconseillée. L'ambassade de France a des capacités limitées en cas de crise.",
     "points": [
       "Formellement déconseillés : les séjours et transits à Spanish Town (gangs).",
       "À Kingston, ne marche pas de nuit, même à New Kingston, et évite les quartiers du bas de la ville (Trench Town, Tivoli Gardens, Denham Town, etc.).",
+      "Évite les taxis de route et les minibus : préfère les VTC commandés par application ou les taxis officiels (plaques rouges) réservés par l'hôtel.",
+      "Ne saute pas depuis la terrasse du Rick's Café à Negril (accidents graves). L'excursion au Luminous Lagoon de Falmouth est déconseillée.",
       "En cas de perte de passeport, l'ambassade délivre seulement un laissez-passer pour la France, qui ne permet pas de transiter par les États-Unis."
     ],
     "source": {
-      "label": "France Diplomatie, Jamaïque, Sécurité (mise à jour du 15 septembre 2026)",
+      "label": "France Diplomatie, Jamaïque, Sécurité (mise à jour du 4 décembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/jamaique/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "cities": [
     {
@@ -135,7 +138,7 @@
         },
         {
           "name": "Le Rick's Café",
-          "note": "Ici, on plonge depuis les falaises au coucher du soleil. Ou on regarde les autres le faire !"
+          "note": "Le coucher de soleil sur les falaises. Des sauts dans la mer ont causé des accidents graves : regarde, mais ne saute pas."
         },
         {
           "name": "Les YS Falls",
@@ -217,7 +220,7 @@
       "see": [
         {
           "name": "Le Blue Mountain Peak",
-          "note": "On part de nuit pour arriver au lever du soleil."
+          "note": "On part de nuit pour arriver au lever du soleil, avec un guide : les sentiers sont très peu balisés."
         },
         {
           "name": "Une plantation de café",

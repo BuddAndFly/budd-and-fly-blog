@@ -5,7 +5,7 @@
   "continent": "Afrique",
   "priority": 76,
   "status": "valide",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-05",
   "author": null,
   "reviewer": null,
   "seo": {
@@ -84,14 +84,15 @@
   "entry": {
     "text": "Une autorisation électronique de voyage (eTA) est obligatoire, à obtenir sur le site officiel et à présenter avant l'embarquement.",
     "points": [
+      "Lors de la demande d'eTA, tu dois souscrire en ligne une assurance médicale de voyage kényane : elle est obligatoire.",
       "Le séjour touristique est de 3 mois maximum, prolongeable de 3 mois auprès des services d'immigration (50 USD).",
       "Fais ta demande uniquement sur le site officiel de l'eTA kényane."
     ],
     "source": {
-      "label": "France Diplomatie, Kenya, Entrée / séjour (mise à jour du 25 septembre 2026)",
+      "label": "France Diplomatie, Kenya, Entrée / séjour (mise à jour du 25 novembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/kenya/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "health": {
     "text": "La fièvre jaune est endémique au centre et à l'ouest du pays : la vaccination est fortement recommandée, et obligatoire si tu as séjourné avant dans certains pays d'Afrique ou d'Amérique du Sud.",
@@ -99,26 +100,29 @@
       "Paludisme : traitement préventif selon avis médical et protection contre les moustiques.",
       "Dengue : protection contre les moustiques.",
       "Rage : recommandé pour les jeunes enfants et les séjours en zone rurale.",
+      "Choléra : l'épidémie se poursuit, avec des cas réguliers à Nairobi, y compris dans des hôtels. Eau en bouteille et hygiène alimentaire stricte.",
       "Assurance avec évacuation sanitaire indispensable."
     ],
     "source": {
-      "label": "France Diplomatie, Kenya, Santé (mise à jour du 25 septembre 2026)",
+      "label": "France Diplomatie, Kenya, Santé (mise à jour du 25 novembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/kenya/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "safety": {
     "text": "Plusieurs zones frontalières sont formellement déconseillées. Ailleurs, le risque terroriste impose une vigilance renforcée dans les lieux fréquentés.",
     "points": [
       "Formellement déconseillés : la bande de 100 km le long de la frontière somalienne (dont Mandera, Garissa, Dadaab), la partie continentale du comté de Lamu, et les frontières avec l'Éthiopie et le Soudan du Sud.",
-      "Déconseillées sauf raison impérative : les régions excentrées de West Pokot, Turkana, Marsabit et Isiolo.",
-      "À Nairobi, les quartiers d'Eastleigh, Pangani, Kibera et Mathare sont déconseillés ; vigilance dans les centres commerciaux, bars et hôtels de Nairobi, Mombasa et Kisumu."
+      "Déconseillés sauf raison impérative : les régions excentrées de West Pokot, Turkana, Marsabit et Isiolo, l'ouest des comtés de Mandera, Wajir et Garissa, et la côte au nord de Malindi.",
+      "À Nairobi, les quartiers d'Eastleigh, Pangani, Kibera et Mathare sont déconseillés ; vigilance dans les centres commerciaux, bars et hôtels de Nairobi, Mombasa et Kisumu.",
+      "Couvre-feu de 18 h à 6 h dans certaines zones de Turkana, West Pokot, Elgeyo-Marakwet, Baringo, Laikipia et Samburu : renseigne-toi avant d'y aller.",
+      "Les îles de Lamu et de Manda sont en vigilance renforcée, mais n'y va qu'en avion : l'accès par le continent est formellement déconseillé."
     ],
     "source": {
-      "label": "France Diplomatie, Kenya, Sécurité (mise à jour du 25 septembre 2026)",
+      "label": "France Diplomatie, Kenya, Sécurité (mise à jour du 25 novembre 2026)",
       "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/kenya/"
     },
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "cities": [
     {
@@ -381,7 +385,7 @@
     }
   ],
   "checklist": [
-    "eTA obtenue sur le site officiel",
+    "eTA obtenue sur le site officiel, avec l'assurance médicale kényane",
     "Vaccin contre la fièvre jaune (fortement recommandé)",
     "Avis médical pour le paludisme",
     "Assurance avec évacuation sanitaire",
@@ -391,7 +395,7 @@
   "faq": [
     {
       "q": "Faut-il un visa pour le Kenya ?",
-      "a": "Il faut une autorisation électronique de voyage (eTA), obtenue en ligne sur le site officiel avant l'embarquement."
+      "a": "Il faut une autorisation électronique de voyage (eTA), obtenue en ligne sur le site officiel avant l'embarquement. L'assurance médicale de voyage kényane, souscrite pendant la demande, est obligatoire."
     },
     {
       "q": "Le vaccin contre la fièvre jaune est-il obligatoire au Kenya ?",
@@ -413,6 +417,11 @@
         "item": "Autorisation électronique de voyage (eTA)",
         "status": "obligatoire",
         "note": "À obtenir sur le site officiel etakenya.go.ke et à présenter avant l'embarquement."
+      },
+      {
+        "item": "Assurance médicale de voyage kényane",
+        "status": "obligatoire",
+        "note": "À souscrire en ligne lors de la demande d'eTA."
       },
       {
         "item": "Séjour touristique",
