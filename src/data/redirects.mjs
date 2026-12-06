@@ -20,11 +20,16 @@ const OLD_TOPICS = { 'quand-partir': 'quand-partir', budget: 'budget', visa: 'fo
 /** @type {Record<string, string>} */
 export const legacyRedirects = {
   '/pays': '/destinations/',
-  '/quiz': '/visa-voyageur/',
+  '/quiz': '/profil-voyageur/',
   // Index des pages continent : la liste complète des guides gratuits.
   '/guides-gratuits': '/destinations/',
   // Le profil « Voyageur lent » s'appelle désormais « Flâneur ».
-  '/visa-voyageur/lent': '/visa-voyageur/flaneur/',
+  '/visa-voyageur': '/profil-voyageur/',
+  '/visa-voyageur/lent': '/profil-voyageur/souvenirs/',
+  '/visa-voyageur/flaneur': '/profil-voyageur/souvenirs/',
+  '/visa-voyageur/explorateur': '/profil-voyageur/avantgardiste/',
+  '/visa-voyageur/energique': '/profil-voyageur/experimentateur/',
+  '/visa-voyageur/stratege': '/profil-voyageur/technofluenceur/',
   '/rejoindre': '/app',
   '/checklist': '/preparer/',
   '/checklist-sur-mesure': '/preparer/',
@@ -40,12 +45,12 @@ export const legacyRedirects = {
   '/guide/guide-lisbonne': '/destinations/portugal/lisbonne/',
   '/guide/guide-tokyo': '/destinations/japon/tokyo/',
   '/guide/guide-marrakech': '/destinations/maroc/marrakech/',
-  '/profil-voyageur/explorateur': '/visa-voyageur/',
-  '/profil-voyageur/curieux': '/visa-voyageur/',
-  '/profil-voyageur/connecteur': '/visa-voyageur/',
-  '/profil-voyageur/contemplatif': '/visa-voyageur/',
-  '/showcase/quiz': '/visa-voyageur/',
-  '/showcase/profils': '/visa-voyageur/',
+  '/profil-voyageur/explorateur': '/profil-voyageur/',
+  '/profil-voyageur/curieux': '/profil-voyageur/',
+  '/profil-voyageur/connecteur': '/profil-voyageur/',
+  '/profil-voyageur/contemplatif': '/profil-voyageur/',
+  '/showcase/quiz': '/profil-voyageur/',
+  '/showcase/profils': '/profil-voyageur/',
   '/showcase/matching': '/app',
 };
 

@@ -58,7 +58,7 @@ Les disputes en voyage tournent presque toujours autour des mêmes sujets. Alors
 5. Le besoin de solitude : chacun peut-il s'offrir sa journée de temps en temps ?
 6. Les habitudes qui fâchent : tabac, alcool, téléphone, photos, ponctualité.
 
-Pour aller plus vite, le [Visa voyageur](/visa-voyageur/), notre test gratuit en dix questions, mesure justement ces points sur six jauges et te rattache à un profil : explorateur libre, énergique, flâneur ou stratège. Faites-le chacun de votre côté, puis comparez. Les gros écarts, ce sont les sujets à régler avant de partir.
+Pour aller plus vite, le [Visa voyageur](/profil-voyageur/), notre test gratuit en dix questions, mesure justement ces points sur six jauges et te rattache à un profil : explorateur libre, énergique, flâneur ou stratège. Faites-le chacun de votre côté, puis comparez. Les gros écarts, ce sont les sujets à régler avant de partir.
 
 Ensuite, on fait connaissance par étapes, et on ne part jamais pour un long voyage avec quelqu'un qu'on n'a jamais vu. D'abord un appel vidéo, pour vérifier que la personne correspond à son profil et sentir si le courant passe. Puis une rencontre dans un lieu public, autour d'un café ou d'une journée de randonnée. Idéalement, un premier week-end ensemble avant de vous lancer dans plusieurs semaines de voyage : c'est de loin le meilleur test. Et pour ce premier voyage, choisissez une destination simple, avec des trajets courts et une bonne saison ; la page [où partir selon le mois](/ou-partir/avril/) aide à trouver le bon compromis.
 

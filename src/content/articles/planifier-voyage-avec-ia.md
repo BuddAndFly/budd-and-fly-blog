@@ -38,7 +38,7 @@ Elle est aussi redoutable pour les listes. Bagages selon le climat, questions à
 
 Et elle sait comparer et résumer. Tu hésites entre deux destinations ? Elle te sort les avantages de chacune selon tes critères. Tu as un pavé de conditions générales pour une location ? Elle en tire les points clés, comme l'annulation ou la caution. Garde quand même l'original sous les yeux, car un résumé peut zapper une clause importante.
 
-Un dernier usage, plus personnel : avant même de choisir où aller, ça aide de savoir comment tu aimes voyager. Rythme, budget, besoin d'imprévu ou de tout planifier. Le [Visa voyageur](/visa-voyageur/) te donne ton profil en quelques minutes et suggère des destinations qui te ressemblent.
+Un dernier usage, plus personnel : avant même de choisir où aller, ça aide de savoir comment tu aimes voyager. Rythme, budget, besoin d'imprévu ou de tout planifier. Le [Visa voyageur](/profil-voyageur/) te donne ton profil en quelques minutes et suggère des destinations qui te ressemblent.
 
 ## Là où elle se plante (et pourquoi c'est grave)
 

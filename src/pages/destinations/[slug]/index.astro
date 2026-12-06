@@ -375,7 +375,7 @@ const essentials = [
         <label class="field">Ton style
           <select name="profil"><option value="">Peu importe</option>{Object.entries(PROFILES).map(([id, p]) => <option value={id}>{p.name}</option>)}</select>
         </label>
-        <a href="/visa-voyageur/" class="small-link">Je ne sais pas : passer le Visa (2 min)</a>
+        <a href="/profil-voyageur/" class="small-link">Je ne sais pas : faire le test du profil (2 min)</a>
         <button class="btn btn--outline btn--block" type="submit">Créer mon guide personnalisé</button>
       </form>
 
@@ -484,7 +484,7 @@ const essentials = [
   .itin { border-top: 1px solid var(--line); padding: 16px 0; }
   .itin:last-of-type { border-bottom: 1px solid var(--line); }
   .itin summary { cursor: pointer; font-weight: 600; display: flex; gap: 12px; flex-wrap: wrap; align-items: baseline; }
-  .itin summary .serif { font-size: 24px; font-weight: 400; }
+  .itin summary .serif { font-size: 24px; font-weight: 500; }
   .itin ol { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-direction: column; gap: 12px; }
   .itin li { display: grid; grid-template-columns: 120px 1fr; gap: 4px 16px; }
   .itin li span:last-child { grid-column: 2; color: var(--ink-soft); }

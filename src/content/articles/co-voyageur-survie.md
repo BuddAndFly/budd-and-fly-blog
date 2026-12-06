@@ -84,6 +84,6 @@ Recopie ce modèle dans une note partagée et remplissez-le à deux, au calme, u
 - Séparation : si l'un veut rentrer ou continuer seul, nous convenons de : ……
 - Point d'étape : nous refaisons le point sur ce contrat le jour …… du voyage
 
-Pour savoir sur quelles lignes passer le plus de temps, faites chacun de votre côté le [test du Visa voyageur](/visa-voyageur/). Il mesure six jauges (rythme, organisation, confort, vie en groupe, horaires et soirées) et te range dans l'un des quatre profils : explorateur libre, énergique, flâneur ou stratège. Comparez vos résultats, et commencez votre contrat par les jauges les plus éloignées. C'est là que se cachent vos futures disputes.
+Pour savoir sur quelles lignes passer le plus de temps, faites chacun de votre côté le [test du Visa voyageur](/profil-voyageur/). Il mesure six jauges (rythme, organisation, confort, vie en groupe, horaires et soirées) et te range dans l'un des quatre profils : explorateur libre, énergique, flâneur ou stratège. Comparez vos résultats, et commencez votre contrat par les jauges les plus éloignées. C'est là que se cachent vos futures disputes.
 
 Pas encore de compagnon de route ? Notre méthode pour [trouver un compagnon de voyage](/blog/trouver-un-compagnon-de-voyage/) est faite pour toi. Et si vous êtes plus de deux, notre guide pour [organiser un voyage en groupe](/blog/voyage-groupe-organisation/) reprend ces règles à l'échelle de toute la bande. Bon voyage à vous deux, et que le meilleur joker gagne.

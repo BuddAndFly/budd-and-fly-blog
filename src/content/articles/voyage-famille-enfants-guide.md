@@ -48,7 +48,7 @@ Et le Costa Rica, me diras-tu ? Volcans, forêts, animaux : sur le papier, c'est
 
 Quelques idées tirées de nos guides pour faire briller les yeux : en Algarve, Tavira et la lagune protégée de la ria Formosa, avec ses îles-plages ; en Croatie, les passerelles des lacs de Plitvice, dès l'ouverture car elles sont saturées dès 10 h en été (et la baignade y est interdite) ; en Laponie finlandaise, le village du Père Noël pile sur le cercle polaire et une sortie en traîneau, à réserver des mois à l'avance pour Noël ; à l'île Maurice, l'île aux Cerfs en bateau depuis Trou d'Eau Douce ; au Japon, les daims en liberté du parc de Nara, à 45 minutes d'Osaka.
 
-Pense aussi à la saison. En été, l'Espagne connaît de fortes chaleurs, et notre guide recommande d'y protéger particulièrement les enfants. Pour d'autres idées par mois, la carte [Où partir](/ou-partir/) et notre article [15 destinations pour une semaine](/blog/7-jours-15-destinations-parfaites/) t'aident à trancher. Et si tu ne sais pas si ta tribu est plutôt flâneuse ou énergique, le [Visa voyageur](/visa-voyageur/) te le dit en deux minutes.
+Pense aussi à la saison. En été, l'Espagne connaît de fortes chaleurs, et notre guide recommande d'y protéger particulièrement les enfants. Pour d'autres idées par mois, la carte [Où partir](/ou-partir/) et notre article [15 destinations pour une semaine](/blog/7-jours-15-destinations-parfaites/) t'aident à trancher. Et si tu ne sais pas si ta tribu est plutôt flâneuse ou énergique, le [Visa voyageur](/profil-voyageur/) te le dit en deux minutes.
 
 ## Les papiers des enfants, le point à ne pas rater
 

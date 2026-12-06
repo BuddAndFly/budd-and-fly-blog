@@ -78,7 +78,7 @@ On ne prend pas un vol de douze heures comme on prend un train pour Lyon. Quatre
 1. Pars assez longtemps. Le décalage et les trajets mangent deux ou trois jours, donc en dessous de deux semaines, ça se rentabilise mal. Seules la Namibie et la Tanzanie, avec peu de décalage, supportent un séjour un peu plus court.
 2. Combine deux pays voisins : le Pérou et la [Bolivie](/destinations/bolivie/) (sans visa pour moins de 90 jours, saison d'avril à octobre), la Tanzanie et le [Kenya](/destinations/kenya/) (autorisation eTA obligatoire, saison de juillet à octobre et de janvier à mars), le Vietnam et le [Cambodge](/destinations/cambodge/) (visa obligatoire, saison de novembre à février).
 3. Choisis la saison avant le pays. Les pages [où partir en novembre](/ou-partir/novembre/) ou [où partir en juillet](/ou-partir/juillet/) t'aident à trancher.
-4. Évite les étapes de trop. Trois bases bien choisies valent mieux que six hôtels différents : c'est toute la philosophie du profil flâneur du [Visa voyageur](/visa-voyageur/).
+4. Évite les étapes de trop. Trois bases bien choisies valent mieux que six hôtels différents : c'est toute la philosophie du profil flâneur du [Visa voyageur](/profil-voyageur/).
 
 ## Trois vérifications avant de cliquer sur « payer »
 

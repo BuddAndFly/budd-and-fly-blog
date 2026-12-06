@@ -63,7 +63,7 @@ Les transports, c'est le poste qui dérape le plus vite, surtout quand on encha�
 
 L'avion, garde-le pour les très longues distances. Dans les grands pays, un vol intérieur évite parfois une journée et une nuit de route, et nos guides de l'Argentine et du Chili le jugent même indispensable. Compare alors le prix du vol à celui du bus plus une nuit d'hébergement ; le résultat surprend souvent.
 
-Mais le vrai secret, c'est de voyager lentement. Moins de trajets, c'est moins de dépenses, moins de fatigue et des tarifs dégressifs à l'hébergement. Trois nuits minimum par étape, c'est une bonne règle. Le profil flâneur du [Visa voyageur](/visa-voyageur/) en a même fait sa philosophie. Et à deux ou à plusieurs, un taxi, un chauffeur ou une voiture de location se partagent, ce qui fait nettement baisser le coût par personne.
+Mais le vrai secret, c'est de voyager lentement. Moins de trajets, c'est moins de dépenses, moins de fatigue et des tarifs dégressifs à l'hébergement. Trois nuits minimum par étape, c'est une bonne règle. Le profil flâneur du [Visa voyageur](/profil-voyageur/) en a même fait sa philosophie. Et à deux ou à plusieurs, un taxi, un chauffeur ou une voiture de location se partagent, ce qui fait nettement baisser le coût par personne.
 
 Un bémol important, quand même : un trajet très bon marché n'est pas une bonne affaire s'il est dangereux. Nos guides de l'Albanie, de la Bolivie ou du Kirghizistan rappellent que la route est l'un des principaux risques. Choisis des compagnies réputées, et évite de conduire de nuit en montagne.
 

@@ -28,12 +28,12 @@ const picks = Object.fromEntries(
     <div class="visa__bar"><span data-bar></span></div>
 
     <section class="screen intro" data-screen="intro">
-      <span class="kicker">Le Visa Budd&amp;Fly</span>
+      <span class="kicker">Ton profil voyageur</span>
       <h1>Quel voyageur es-tu ?</h1>
       <p class="lead">Dix questions, deux minutes. Pas de bonne ou de mauvaise réponse : ça sert à te proposer les bons guides, et les bons compagnons de voyage.</p>
       <button class="btn btn--accent" type="button" data-start>Commencer</button>
       <p class="muted small">Tes réponses restent dans ton navigateur : rien n'est envoyé ni enregistré.</p>
-      <noscript><p class="box">Le questionnaire a besoin de JavaScript. Tu peux lire les <a href="/visa-voyageur/explorateur/">quatre profils de voyageurs</a>.</p></noscript>
+      <noscript><p class="box">Le questionnaire a besoin de JavaScript. Tu peux lire les <a href="/profil-voyageur/avantgardiste/">quatre profils de voyageurs</a>.</p></noscript>
     </section>
 
     {QUESTIONS.map((q, qi) => (
@@ -54,7 +54,7 @@ const picks = Object.fromEntries(
 
     <section class="screen result" data-screen="result" hidden>
       <div class="pass">
-        <div class="pass__top"><span>VISA BUDD&amp;FLY</span><span>CARTE D'EMBARQUEMENT</span></div>
+        <div class="pass__top"><span>PROFIL VOYAGEUR</span><span>BUDD&amp;FLY</span></div>
         <div class="pass__body">
           <span class="kicker kicker--ink">Ton profil</span>
           <h2 class="pass__name" data-r-name></h2>
@@ -70,9 +70,10 @@ const picks = Object.fromEntries(
           </div>
         ))}
       </div>
-      <div class="tips"><span class="kicker kicker--ink">Tes conseils</span><ul data-r-tips></ul></div>
+      <div class="tips"><span class="kicker kicker--ink">En cinq mots</span><ul data-r-tips></ul></div>
+      <p class="muted small">Ce test est un aperçu. Dans l'appli, le questionnaire complet donne le profil qui sert à calculer ta compatibilité avec les autres voyageurs.</p>
       <div class="share">
-        <button type="button" class="btn btn--outline" data-share>Partager mon Visa</button>
+        <button type="button" class="btn btn--outline" data-share>Partager mon profil</button>
         <a class="btn btn--outline" data-r-link href="#">Lire mon profil en détail</a>
       </div>
       <div class="dests"><span class="kicker kicker--ink">Des guides pour toi</span><div data-r-dests class="dests__list"></div></div>
@@ -112,7 +113,7 @@ const picks = Object.fromEntries(
     root.querySelector('[data-r-line]')!.textContent = p.line;
     root.querySelector('[data-r-text]')!.textContent = p.text;
     root.querySelector('[data-r-tips]')!.innerHTML = '';
-    for (const t of p.tips) {
+    for (const t of p.traits) {
       const li = document.createElement('li');
       li.textContent = t;
       root.querySelector('[data-r-tips]')!.append(li);
@@ -121,7 +122,7 @@ const picks = Object.fromEntries(
       const dot = root.querySelector<HTMLElement>(`[data-axis="${a.id}"]`);
       if (dot) dot.style.left = `${scores[a.id] ?? 50}%`;
     }
-    root.querySelector<HTMLAnchorElement>('[data-r-link]')!.href = `/visa-voyageur/${profile}/`;
+    root.querySelector<HTMLAnchorElement>('[data-r-link]')!.href = `/profil-voyageur/${profile}/`;
     const box = root.querySelector('[data-r-dests]')!;
     box.innerHTML = '';
     for (const d of picks[profile] ?? []) {
@@ -170,11 +171,11 @@ const picks = Object.fromEntries(
   root.querySelector('[data-share]')!.addEventListener('click', async () => {
     const name = root.querySelector('[data-r-name]')!.textContent;
     const url = new URL(root.querySelector<HTMLAnchorElement>('[data-r-link]')!.href, location.href).href;
-    const text = `Mon Visa Budd&Fly : ${name}. Et toi, quel voyageur es-tu ?`;
+    const text = `Mon profil voyageur Budd&Fly : ${name}. Et toi, quel voyageur es-tu ?`;
     const btn = root.querySelector('[data-share]') as HTMLElement;
     try {
-      if (navigator.share) await navigator.share({ title: 'Mon Visa Budd&Fly', text, url });
-      else { await navigator.clipboard.writeText(`${text} ${url}`); btn.textContent = 'Lien copié ✓'; setTimeout(() => (btn.textContent = 'Partager mon Visa'), 2000); }
+      if (navigator.share) await navigator.share({ title: 'Mon profil voyageur Budd&Fly', text, url });
+      else { await navigator.clipboard.writeText(`${text} ${url}`); btn.textContent = 'Lien copié ✓'; setTimeout(() => (btn.textContent = 'Partager mon profil'), 2000); }
     } catch { /* partage annulé ou presse-papiers refusé */ }
   });
 </script>
@@ -208,13 +209,13 @@ const picks = Object.fromEntries(
   .gauge__labels { display: flex; justify-content: space-between; font-size: 14px; color: var(--ink-soft); margin-bottom: 10px; }
   .gauge__track { position: relative; height: 1px; background: var(--line-strong); }
   .gauge__dot { position: absolute; top: -7px; left: 50%; width: 15px; height: 15px; margin-left: -7px; border-radius: 50%; background: var(--accent); transition: left .6s ease; }
-  .tips ul { margin: 10px 0 0; padding-left: 1.2em; color: var(--ink-soft); }
-  .tips li + li { margin-top: 6px; }
+  .tips ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+  .tips li { border: 1px solid var(--line-strong); border-radius: 999px; padding: 6px 14px; font-weight: 600; }
   .share { display: flex; gap: 12px; flex-wrap: wrap; }
   .dests__list { display: flex; flex-direction: column; border-top: 1px solid var(--line); margin-top: 10px; }
   .dests__list :global(.dest) { display: flex; gap: 16px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
   .dests__list :global(img) { width: 72px; height: 72px; object-fit: cover; }
-  .dests__list :global(strong) { font-family: var(--serif); font-weight: 400; font-size: 22px; }
+  .dests__list :global(strong) { font-family: var(--serif); font-weight: 500; font-size: 22px; }
   .dests__list :global(small) { color: var(--muted); font-size: 14px; }
   .app { background: var(--night); color: #fff; padding: 28px 24px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
   .app__title { font-size: 28px; line-height: 1.2; }

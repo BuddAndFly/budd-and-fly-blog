@@ -71,7 +71,7 @@ Si tu es timide, mise sur ce qui fournit le sujet de conversation : un cours, du
 
 En couple, on a tendance à rester dans sa bulle. Les tables partagées, les cours et les événements locaux sont des formats ouverts où un duo s'intègre facilement. Le mieux ? Proposer vous-mêmes une activité à d'autres voyageurs plutôt que d'attendre. Et si le budget est serré, l'auberge, la visite au pourboire et le bénévolat permettent de rencontrer du monde sans dépenser plus. Fixe-toi simplement une limite avant les sorties en groupe, parce que les tournées s'enchaînent vite.
 
-Tu voyages seul et tu crains surtout l'isolement ? Notre article [homme solo : briser la solitude en voyage](/blog/homme-solo-briser-solitude/) a d'autres pistes, et le [guide du voyage en solo](/blog/voyage-solo-guide-ultime/) reprend toute la préparation. Et si ce que tu cherches, c'est quelqu'un pour partager une partie du trajet plutôt qu'une soirée, le [test du Visa voyageur](/visa-voyageur/) te dit lequel des quatre profils tu es (explorateur libre, énergique, flâneur ou stratège) et sur quoi tu dois être compatible avec un compagnon de route.
+Tu voyages seul et tu crains surtout l'isolement ? Notre article [homme solo : briser la solitude en voyage](/blog/homme-solo-briser-solitude/) a d'autres pistes, et le [guide du voyage en solo](/blog/voyage-solo-guide-ultime/) reprend toute la préparation. Et si ce que tu cherches, c'est quelqu'un pour partager une partie du trajet plutôt qu'une soirée, le [test du Visa voyageur](/profil-voyageur/) te dit lequel des quatre profils tu es (explorateur libre, énergique, flâneur ou stratège) et sur quoi tu dois être compatible avec un compagnon de route.
 
 ## Rencontrer, oui, mais les yeux ouverts
 

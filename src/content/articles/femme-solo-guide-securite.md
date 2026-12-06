@@ -97,4 +97,4 @@ Avant de boucler ta valise, la petite check-list à cocher :
 - les numéros d'urgence du pays enregistrés ;
 - une copie des papiers accessible hors ligne.
 
-Et si tu ne sais pas encore où aller, le [test du Visa voyageur](/visa-voyageur/) t'aidera à trouver le pays qui te ressemble. Le plus dur, c'est de réserver le billet. Après, tu verras, on y prend vite goût.
+Et si tu ne sais pas encore où aller, le [test du Visa voyageur](/profil-voyageur/) t'aidera à trouver le pays qui te ressemble. Le plus dur, c'est de réserver le billet. Après, tu verras, on y prend vite goût.

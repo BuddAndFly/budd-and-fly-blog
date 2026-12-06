@@ -1,6 +1,5 @@
 /**
- * Le Visa Budd&Fly : 10 questions, 6 jauges, 4 profils.
- * Le même modèle doit servir à l'application pour que le profil suive la personne.
+ * Le test du profil voyageur : 10 questions, 6 jauges, et les 4 profils de l'application Budd&Fly.
  * Chaque jauge va de 0 (gauche) à 100 (droite).
  */
 export const AXES = [
@@ -15,34 +14,38 @@ export const AXES = [
 export type AxisId = (typeof AXES)[number]['id'];
 export type Scores = Partial<Record<AxisId, number>>;
 
+/**
+ * Les 4 profils de l'application Budd&Fly (ils font foi : mêmes identifiants, noms et textes, tutoyés pour le blog).
+ * `proto` place chaque profil sur les 6 jauges du test du blog, qui reste un aperçu du questionnaire complet de l'appli.
+ */
 export const PROFILES = {
-  explorateur: {
-    name: 'Explorateur libre',
-    line: 'Un billet, un sac, et le reste se décide sur place.',
-    text: "Tu voyages léger et tu laisses une vraie place à l'imprévu. Les lieux peu connus t'attirent plus que les incontournables, et tu préfères un trajet en bus local à un transfert privé.",
-    tips: ['Réserve au moins la première nuit : tu arrives souvent tard.', 'Garde une marge dans ton budget pour les détours.', "Ton binôme idéal accepte de changer de plan en route."],
-    proto: { rythme: 60, organisation: 80, confort: 25, social: 55, horaires: 50, soirees: 45 },
+  avantgardiste: {
+    name: 'Aventurier Avant-Gardiste',
+    line: 'Curieux, organisé, prêt à être surpris.',
+    text: "Tu ne tiens pas en place ! Entre découverte culturelle et expérience enrichissante, tu aimes planifier pour ne rien laisser au hasard, tout en gardant la liberté de te laisser surprendre. Santé, bien-être et sens de l'organisation font partie de ton kit de voyage idéal.",
+    traits: ['Aventureux', 'Culturel', 'Organisé', 'Flexible', 'Autonome'],
+    proto: { rythme: 70, organisation: 25, confort: 40, social: 45, horaires: 30, soirees: 35 },
   },
-  energique: {
-    name: 'Énergique',
-    line: 'Des journées pleines, des soirées aussi.',
-    text: "Tu veux tout voir et tout vivre : visites le jour, sorties le soir, rencontres partout. Tu repars fatigué mais avec mille souvenirs.",
-    tips: ['Prévois une journée calme tous les 4 ou 5 jours.', 'Les auberges et les visites en groupe sont faites pour toi.', 'Ton binôme idéal suit le rythme, ou assume de faire sa journée seul.'],
-    proto: { rythme: 85, organisation: 55, confort: 40, social: 85, horaires: 75, soirees: 85 },
+  experimentateur: {
+    name: 'Expérimentateur Enthousiaste',
+    line: 'Tout est intensité.',
+    text: "Tu vis au rythme de tes émotions, tu sautes dans l'inconnu avec enthousiasme et tu adores briser la routine. Les rencontres, les expériences collectives et l'imprévu font battre ton cœur plus vite.",
+    traits: ['Aventureux', 'Spontané', 'Énergique', 'Social', 'Autonome'],
+    proto: { rythme: 75, organisation: 75, confort: 35, social: 75, horaires: 65, soirees: 70 },
   },
-  flaneur: {
-    name: 'Flâneur',
-    line: 'Trois villes bien vécues plutôt que huit survolées.',
-    text: "Tu prends le temps : moins d'étapes, plus de profondeur. Un bon lit, un café au soleil, une balade sans but : c'est là que le voyage commence pour toi.",
-    tips: ['Choisis 2 ou 3 bases et rayonne autour.', 'Pars hors saison : tu profiteras du calme.', 'Ton binôme idéal ne compte pas les visites.'],
-    proto: { rythme: 25, organisation: 50, confort: 65, social: 35, horaires: 40, soirees: 25 },
+  souvenirs: {
+    name: 'Créateur de Souvenirs',
+    line: 'Savourer chaque instant.',
+    text: "Tu privilégies le confort, la sérénité et la qualité des expériences. Un voyage réussi se mesure aux souvenirs durables et aux moments partagés. Tout est organisé, mais avec le sourire !",
+    traits: ['Zen', 'Organisé', 'Prudent', 'Autonome', 'Confort'],
+    proto: { rythme: 30, organisation: 35, confort: 75, social: 40, horaires: 40, soirees: 30 },
   },
-  stratege: {
-    name: 'Stratège',
-    line: 'Tout est prévu, et c’est pour ça que tout se passe bien.',
-    text: "Tu prépares, tu compares, tu optimises. Tu sais où tu dors chaque soir et combien coûte chaque trajet, ce qui te laisse l'esprit libre une fois sur place.",
-    tips: ['Garde une demi-journée libre par étape pour les découvertes.', 'Partage ton planning : ton binôme appréciera.', "Ton binôme idéal aime qu'on s'occupe de l'organisation."],
-    proto: { rythme: 60, organisation: 15, confort: 55, social: 40, horaires: 30, soirees: 35 },
+  technofluenceur: {
+    name: 'Tech-fluenceur du Voyage',
+    line: "Innover, optimiser, vivre l'unique.",
+    text: "Connecté·e et souvent mobile pour le travail ou les expériences uniques, tu optimises tes déplacements, tu testes les nouveautés et tu vis des voyages différenciants à 100 % !",
+    traits: ['Innovant', 'Organisé', 'Flexible', 'Autonome', 'Énergique'],
+    proto: { rythme: 65, organisation: 50, confort: 75, social: 60, horaires: 75, soirees: 60 },
   },
 } as const;
 
@@ -119,7 +122,7 @@ export function computeVisa(answers: Option[]) {
       return [ax.id, Math.round(vals.reduce((s, v) => s + v, 0) / vals.length)];
     }),
   ) as Record<AxisId, number>;
-  let best: ProfileId = 'explorateur';
+  let best: ProfileId = 'avantgardiste';
   let bestDist = Infinity;
   for (const [id, p] of Object.entries(PROFILES) as [ProfileId, (typeof PROFILES)[ProfileId]][]) {
     const d = AXES.reduce((s, ax) => s + (scores[ax.id] - p.proto[ax.id]) ** 2, 0);

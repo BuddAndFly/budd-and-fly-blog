@@ -93,4 +93,4 @@ Avant de partir, vérifie quand même l'essentiel :
 - une batterie externe et une carte SIM ou eSIM locale ;
 - tes premières nuits réservées, avec une arrivée prévue de jour.
 
-Notre page [Préparer son voyage](/preparer/) reprend chaque point en détail. Et si tu veux savoir quel voyageur tu es, et donc quelles destinations te ressemblent, le [test du Visa voyageur](/visa-voyageur/) prend deux minutes. La première fois fait un peu peur ; la deuxième, tu la prépareras déjà dans l'avion du retour.
+Notre page [Préparer son voyage](/preparer/) reprend chaque point en détail. Et si tu veux savoir quel voyageur tu es, et donc quelles destinations te ressemblent, le [test du Visa voyageur](/profil-voyageur/) prend deux minutes. La première fois fait un peu peur ; la deuxième, tu la prépareras déjà dans l'avion du retour.

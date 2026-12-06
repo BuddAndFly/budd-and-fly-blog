@@ -35,7 +35,7 @@ La deuxième : quand c'est loin, choisis un axe. Au Japon (+7 h en été, +8 h e
 
 La troisième, la plus sous-estimée : la saison d'abord. En sept jours, tu n'as aucun jour de rattrapage si la météo tourne. Je préfère mille fois un pays moins attendu en pleine saison que le Japon en juillet, chaud et humide après la saison des pluies, ou l'Égypte en août, quand Louxor dépasse 40 °C.
 
-Reste ton rythme. Un profil énergique tiendra Tokyo et Kyoto en six jours sans broncher ; un flâneur sera bien plus heureux avec une seule base au Portugal ou en Slovénie. Si tu ne sais pas trop où tu te situes, le [Visa voyageur](/visa-voyageur/) te dit en deux minutes si tu es plutôt explorateur libre, énergique, flâneur ou stratège.
+Reste ton rythme. Un profil énergique tiendra Tokyo et Kyoto en six jours sans broncher ; un flâneur sera bien plus heureux avec une seule base au Portugal ou en Slovénie. Si tu ne sais pas trop où tu te situes, le [Visa voyageur](/profil-voyageur/) te dit en deux minutes si tu es plutôt explorateur libre, énergique, flâneur ou stratège.
 
 ## Au printemps, quand tout fleurit
 

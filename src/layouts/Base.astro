@@ -91,7 +91,7 @@ const isHome = Astro.url.pathname === '/';
     <link rel="alternate" hreflang="x-default" href={canonical} />
     <link rel="alternate" type="application/rss+xml" title="Budd&Fly : le blog" href="/rss.xml" />
     <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
-    <meta name="theme-color" content="#1f6b3f" />
+    <meta name="theme-color" content="#0f6b32" />
     <script type="application/ld+json" set:html={JSON.stringify(org)} />
     {isHome && <script type="application/ld+json" set:html={JSON.stringify(website)} />}
     {jsonLd.map((data) => <script type="application/ld+json" set:html={JSON.stringify(data)} />)}
@@ -119,7 +119,7 @@ const isHome = Astro.url.pathname === '/';
         if (href.includes('docs.google.com/forms') || href.includes('forms.gle')) track(href.includes('z4BTSJYBGzXeDfzW8') ? 'Concours' : 'Testeur', { page: location.pathname });
         else if (href.startsWith('/pdf/') || href.includes('/imprimer/')) track('PDF', { guide: href.match(/^\/(?:pdf|destinations)\/([^/.]+)/)?.[1] ?? '', page: location.pathname });
       });
-      document.addEventListener('visa:result', (ev) => track('Visa', { profil: String((ev as CustomEvent).detail ?? '') }));
+      document.addEventListener('visa:result', (ev) => track('Profil', { profil: String((ev as CustomEvent).detail ?? '') }));
     </script>
   </body>
 </html>

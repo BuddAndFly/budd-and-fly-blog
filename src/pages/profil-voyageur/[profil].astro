@@ -13,10 +13,10 @@ const all = await getDestinations();
 const cities = all.flatMap((d) => d.data.cities.filter((c) => c.for.includes(id)).map((c) => ({ d, c }))).slice(0, 8);
 const others = (Object.keys(PROFILES) as ProfileId[]).filter((x) => x !== id);
 ---
-<Base title={`Profil voyageur : ${p.name}`} description={`${p.name} : ${p.line} Ce qui caractérise ce profil, nos conseils et les destinations qui lui conviennent. Fais le test en 2 minutes.`.slice(0, 158)}>
+<Base title={`Profil voyageur : ${p.name}`} description={`${p.name} : ${p.line} Le profil voyageur de l'appli Budd&Fly, ses traits et les destinations qui lui conviennent. Fais le test en 2 minutes.`.slice(0, 158)}>
   <section class="hero hero--plain head">
     <div class="hero__inner">
-      <nav aria-label="Fil d'Ariane" class="crumbs"><a href="/visa-voyageur/">Visa voyageur</a> / {p.name}</nav>
+      <nav aria-label="Fil d'Ariane" class="crumbs"><a href="/profil-voyageur/">Profil voyageur</a> / {p.name}</nav>
       <h1>{p.name}</h1>
       <p class="line">{p.line}</p>
     </div>
@@ -38,8 +38,8 @@ const others = (Object.keys(PROFILES) as ProfileId[]).filter((x) => x !== id);
     </section>
 
     <section>
-      <h2>Nos conseils</h2>
-      <ul class="tips">{p.tips.map((t) => <li>{t}</li>)}</ul>
+      <h2>En cinq mots</h2>
+      <ul class="traits">{p.traits.map((t) => <li>{t}</li>)}</ul>
     </section>
 
     {cities.length > 0 && (
@@ -59,12 +59,12 @@ const others = (Object.keys(PROFILES) as ProfileId[]).filter((x) => x !== id);
     <div class="box cta">
       <p class="serif">C'est toi ? Vérifie-le.</p>
       <p class="muted">Deux minutes de test, et tu repars avec les guides faits pour ta façon de voyager.</p>
-      <a href="/visa-voyageur/" class="btn btn--accent">Passer mon Visa</a>
+      <a href="/profil-voyageur/" class="btn btn--accent">Faire le test (2 min)</a>
     </div>
 
     <nav aria-label="Les autres profils" class="others">
       <span class="kicker kicker--ink">Les autres profils</span>
-      {others.map((o) => <a href={`/visa-voyageur/${o}/`}>{PROFILES[o].name}</a>)}
+      {others.map((o) => <a href={`/profil-voyageur/${o}/`}>{PROFILES[o].name}</a>)}
     </nav>
   </div>
 </Base>
@@ -81,8 +81,8 @@ const others = (Object.keys(PROFILES) as ProfileId[]).filter((x) => x !== id);
   .gauge__labels { display: flex; justify-content: space-between; font-size: 14px; color: var(--ink-soft); margin-bottom: 10px; }
   .gauge__track { position: relative; height: 1px; background: var(--line-strong); }
   .gauge__dot { position: absolute; top: -7px; width: 15px; height: 15px; margin-left: -7px; border-radius: 50%; background: var(--accent); }
-  .tips { padding-left: 1.2em; color: var(--ink-soft); }
-  .tips li + li { margin-top: 8px; }
+  .traits { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .traits li { border: 1px solid var(--line-strong); border-radius: 999px; padding: 6px 14px; font-weight: 600; }
   .cta { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
   .cta .serif { font-size: 28px; }
   .others { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: baseline; }

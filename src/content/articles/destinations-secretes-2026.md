@@ -92,4 +92,4 @@ Relis aussi la fiche sécurité du guide juste avant le départ, pas trois mois 
 
 En famille, l'Uruguay, la Slovaquie et la Lettonie sont les plus simples. Pour un voyage senior, le Bhoutan organisé ou un séjour lent à Ohrid évitent les longues journées de route.
 
-Tu ne sais pas lequel choisir ? Fais le [test du Visa voyageur](/visa-voyageur/) pour savoir si tu es plutôt explorateur libre, énergique, flâneur ou stratège, puis promène-toi dans nos guides par continent, l'[Europe](/guides-gratuits/europe/) ou l'[Asie](/guides-gratuits/asie/) par exemple. Le plus dur, au fond, ce sera de n'en choisir qu'un.
+Tu ne sais pas lequel choisir ? Fais le [test du Visa voyageur](/profil-voyageur/) pour savoir si tu es plutôt explorateur libre, énergique, flâneur ou stratège, puis promène-toi dans nos guides par continent, l'[Europe](/guides-gratuits/europe/) ou l'[Asie](/guides-gratuits/asie/) par exemple. Le plus dur, au fond, ce sera de n'en choisir qu'un.

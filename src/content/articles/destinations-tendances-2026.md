@@ -93,4 +93,4 @@ Une règle peut changer entre le jour où tu réserves et celui où tu pars. Ces
 4. Vérifie la validité de ton passeport : six mois après l'entrée ou la sortie pour beaucoup de pays d'Asie, trois mois après le séjour au Cap-Vert.
 5. Inscris-toi sur Ariane, le service de France Diplomatie qui envoie des alertes aux voyageurs inscrits.
 
-Pour le panorama complet des formalités, notre [guide des visas, ESTA et ETA](/blog/guide-complet-visas/) et la page [Préparer son voyage](/preparer/) prennent le relais. Et si tu ne sais pas encore où aller, le [test du Visa voyageur](/visa-voyageur/) t'aidera à trouver la destination qui colle à ta façon de voyager. Les papiers, c'est la partie ennuyeuse ; une fois réglés, le reste n'est que du bonheur.
+Pour le panorama complet des formalités, notre [guide des visas, ESTA et ETA](/blog/guide-complet-visas/) et la page [Préparer son voyage](/preparer/) prennent le relais. Et si tu ne sais pas encore où aller, le [test du Visa voyageur](/profil-voyageur/) t'aidera à trouver la destination qui colle à ta façon de voyager. Les papiers, c'est la partie ennuyeuse ; une fois réglés, le reste n'est que du bonheur.

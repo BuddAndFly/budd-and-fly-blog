@@ -87,7 +87,7 @@ Ces sept pays ont des règles très différentes, mais quelques habitudes commun
 
 ## Et toi, lequel te ressemble ?
 
-Soyons honnêtes, ces destinations ne sont pas faites pour tout le monde. Il faut aimer le confort simple et accepter les imprévus. Si tu te reconnais dans l'explorateur libre du [Visa voyageur](/visa-voyageur/), l'Asie centrale va te parler. Le stratège, lui, sera comme un poisson dans l'eau au Bhoutan, où tout est calé à l'avance, ou à Oman, très facile à préparer avec une voiture de location.
+Soyons honnêtes, ces destinations ne sont pas faites pour tout le monde. Il faut aimer le confort simple et accepter les imprévus. Si tu te reconnais dans l'explorateur libre du [Visa voyageur](/profil-voyageur/), l'Asie centrale va te parler. Le stratège, lui, sera comme un poisson dans l'eau au Bhoutan, où tout est calé à l'avance, ou à Oman, très facile à préparer avec une voiture de location.
 
 En famille, Oman et l'Ouzbékistan sont les plus simples, avec des trajets courts et de bonnes routes ou des trains. La Mongolie et la Namibie, c'est plutôt pour des enfants qui ne craignent pas les longues journées de route. Et si tu voyages avec tes parents, préfère les intersaisons (l'Ouzbékistan au printemps, Oman en hiver) et un chauffeur plutôt que la conduite sur piste.
 

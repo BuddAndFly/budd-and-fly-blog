@@ -37,7 +37,7 @@ Voilà pourquoi Budd&Fly part de ta façon de voyager. La destination et les dat
 
 ## Six jauges, quatre profils
 
-Le [Visa voyageur](/visa-voyageur/) existe déjà, et il est gratuit sur le site. En dix questions et quelques minutes, il place ta façon de voyager sur six jauges, chacune allant d'un extrême à l'autre. Et chacune compte à sa manière quand on part à deux :
+Le [Visa voyageur](/profil-voyageur/) existe déjà, et il est gratuit sur le site. En dix questions et quelques minutes, il place ta façon de voyager sur six jauges, chacune allant d'un extrême à l'autre. Et chacune compte à sa manière quand on part à deux :
 
 | Jauge | D'un côté | De l'autre | Pourquoi ça compte à deux |
 |---|---|---|---|

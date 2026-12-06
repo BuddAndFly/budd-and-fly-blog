@@ -35,7 +35,7 @@ Un groupe sans pilote ne décide jamais. Désignez un ou deux organisateurs. Le 
 
 Ensuite, et c'est là que tout se joue, fixez le cadre avant de parler de destination. Trois questions. Les dates : qui peut vraiment se libérer, et quelles sont les dates impossibles pour chacun ? Le type de voyage : fête, nature, culture, détente, sport ? (Un groupe partagé entre randonnée à l'aube et soirées tardives peut très bien fonctionner, à condition de le savoir.) Et surtout, le **budget maximum par personne, transport compris**. Si je ne devais garder qu'une règle de tout cet article, ce serait celle-là. Mieux vaut un voyage un peu moins cher où tout le monde est à l'aise qu'un voyage de rêve que deux personnes paieront à crédit en serrant les dents.
 
-Posez aussi un petit calendrier de décision : une date limite pour répondre, une date de vote, une date d'acompte. Un sondage dans votre groupe de messagerie suffit à chaque étape. Et si vous voulez éviter les mauvaises surprises de rythme, faites chacun le [test du Visa voyageur](/visa-voyageur/) : il fait apparaître les écarts de rythme, d'horaires ou de goût pour les soirées avant qu'ils ne surgissent un matin à 7 h dans la cuisine commune.
+Posez aussi un petit calendrier de décision : une date limite pour répondre, une date de vote, une date d'acompte. Un sondage dans votre groupe de messagerie suffit à chaque étape. Et si vous voulez éviter les mauvaises surprises de rythme, faites chacun le [test du Visa voyageur](/profil-voyageur/) : il fait apparaître les écarts de rythme, d'horaires ou de goût pour les soirées avant qu'ils ne surgissent un matin à 7 h dans la cuisine commune.
 
 ## Trois options, un vote, et on n'en parle plus
 
