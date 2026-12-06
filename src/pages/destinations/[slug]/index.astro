@@ -1,5 +1,5 @@
 ---
-import { EARLY_ACCESS, APP, appLink } from '@/data/early-access.mjs';
+import { EARLY_ACCESS, APP, appLink, appGuideName } from '@/data/early-access.mjs';
 import { webpSet } from '@/lib/img';
 import Base from '@/layouts/Base.astro';
 import Credit from '@/components/Credit.astro';
@@ -390,8 +390,8 @@ const essentials = [
         <img src="/logo-buddfly.png" alt="" width="44" height="44" />
         <p class="serif app__title">Envie de partir {g.prep} à deux ?</p>
         <p>L'appli Budd&amp;Fly arrive : deviens testeur pour trouver des voyageurs qui partent aux mêmes dates et qui te ressemblent.</p>
-        {APP.live
-          ? <a href={appLink('blog-guide', (APP.guideNames as Record<string, string>)[d.id] ?? g.name)} class="btn btn--light btn--block" target="_blank" rel="noopener">Lire ce guide dans l'appli</a>
+        {APP.live && appGuideName(d.id, g.name)
+          ? <a href={appLink('blog-guide', appGuideName(d.id, g.name))} class="btn btn--light btn--block" target="_blank" rel="noopener">Lire ce guide dans l'appli</a>
           : <a href={EARLY_ACCESS.url} class="btn btn--light btn--block" target="_blank" rel="noopener">Devenir testeur de l'appli</a>}
       </div>
     </aside>
