@@ -34,7 +34,7 @@ const emergencyText = (g.emergency?.numbers ?? []).map((e: any) => `${e.label} :
       <div class="badges">
         <span class="badge">Guide Budd&amp;Fly · aperçu du nouveau format</span>
         <span class="badge">{g.country}{g.region ? ` · ${g.region}` : ''}</span>
-        <span class="badge">🕘 {g.timezone?.fromParis}</span>
+        <span class="badge">🕘 {g.timezone?.short ?? g.timezone?.iana}</span>
         <span class="badge">💵 {g.currency?.name} ({g.currency?.code})</span>
       </div>
       <h1>{g.name}</h1>
@@ -56,6 +56,7 @@ const emergencyText = (g.emergency?.numbers ?? []).map((e: any) => `${e.label} :
       <section id="presentation" class="mod">
         <h2>🧭 Présentation</h2>
         <dl class="facts">
+          {g.timezone?.fromParis && <div><dt>Décalage horaire</dt><dd set:html={esc(g.timezone.fromParis) + sup(g.timezone.src)} /></div>}
           <div><dt>Langues</dt><dd>{g.languages?.text ?? g.languages}</dd></div>
           <div><dt>Meilleure période</dt><dd set:html={esc(g.bestPeriod?.text) + sup(g.bestPeriod?.src)} /></div>
           <div><dt>Visa</dt><dd>{g.visa ?? 'Pas de visa pour un séjour touristique de moins de 90 jours, mais une autorisation ESTA obligatoire.'}</dd></div>
