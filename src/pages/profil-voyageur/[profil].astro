@@ -26,11 +26,11 @@ const others = (Object.keys(PROFILES) as ProfileId[]).filter((x) => x !== id);
     <p class="lead">{p.text}</p>
 
     <section>
-      <h2>Ce profil en 6 jauges</h2>
+      <h2>Ce profil en 9 axes</h2>
       <div class="gauges">
         {AXES.map((a) => (
           <div class="gauge">
-            <div class="gauge__labels"><span>{a.left}</span><span>{a.right}</span></div>
+            <div class="gauge__labels"><span>{a.left}</span><strong>{a.name}</strong><span>{a.right}</span></div>
             <div class="gauge__track"><span class="gauge__dot" style={`left:${p.proto[a.id]}%`}></span></div>
           </div>
         ))}
@@ -59,7 +59,7 @@ const others = (Object.keys(PROFILES) as ProfileId[]).filter((x) => x !== id);
     <div class="box cta">
       <p class="serif">C'est toi ? Vérifie-le.</p>
       <p class="muted">Deux minutes de test, et tu repars avec les guides faits pour ta façon de voyager.</p>
-      <a href="/profil-voyageur/" class="btn btn--accent">Faire le test (2 min)</a>
+      <a href="/profil-voyageur/" class="btn btn--accent">Faire le test (3 min)</a>
     </div>
 
     <nav aria-label="Les autres profils" class="others">

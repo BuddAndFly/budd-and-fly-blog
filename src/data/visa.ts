@@ -1,51 +1,52 @@
 /**
- * Le test du profil voyageur : 10 questions, 6 jauges, et les 4 profils de l'application Budd&Fly.
- * Chaque jauge va de 0 (gauche) à 100 (droite).
+ * Le test du profil voyageur : le même questionnaire et le même calcul que l'application Budd&Fly (aucune IA, simple arithmétique).
+ * Le blog reprend les questions qui comptent pour le profil (plus le budget, utile aux suggestions), au tutoiement.
+ * Les questions de l'appli qui ne servent qu'à la compatibilité entre deux voyageurs (tabac, argent, ordre, photos) n'y sont pas.
+ * Chaque axe va de 0 (gauche) à 100 (droite) ; un axe sans réponse reste à 50.
  */
 export const AXES = [
-  { id: 'rythme', left: 'Lent', right: 'Intense' },
-  { id: 'organisation', left: 'Tout planifié', right: 'Improvisé' },
-  { id: 'confort', left: 'Simple', right: 'Confort' },
-  { id: 'social', left: 'Entre nous', right: 'En groupe' },
-  { id: 'horaires', left: 'Lève-tôt', right: 'Couche-tard' },
-  { id: 'soirees', left: 'Soirées calmes', right: 'Fête' },
+  { id: 'aventure', name: 'Aventureux', left: 'Valeurs sûres', right: 'Hors des sentiers battus' },
+  { id: 'organisation', name: 'Organisé', left: 'Spontané', right: 'Tout est planifié' },
+  { id: 'sociabilite', name: 'Social', left: 'Besoin de solitude', right: 'Toujours entouré' },
+  { id: 'rythme', name: 'Rythme', left: 'Zen, slow travel', right: 'Programme intense' },
+  { id: 'confort', name: 'Confort', left: 'Roots et débrouille', right: 'Confort premium' },
+  { id: 'culture', name: 'Culturel', left: 'Peu de visites', right: 'Musées et histoire' },
+  { id: 'autonomie', name: 'Autonome', left: 'Aime être guidé', right: 'Se débrouille seul' },
+  { id: 'eco', name: 'Éco-responsable', left: 'Peu regardant', right: 'Très engagé' },
+  { id: 'festif', name: 'Festif', left: 'Couche-tôt', right: 'Vie nocturne' },
 ] as const;
 
 export type AxisId = (typeof AXES)[number]['id'];
 export type Scores = Partial<Record<AxisId, number>>;
 
-/**
- * Les 4 profils de l'application Budd&Fly (ils font foi : mêmes identifiants, noms et textes, tutoyés pour le blog).
- * `proto` place chaque profil sur les 6 jauges du test du blog, qui reste un aperçu du questionnaire complet de l'appli.
- */
 export const PROFILES = {
   avantgardiste: {
     name: 'Aventurier Avant-Gardiste',
     line: 'Curieux, organisé, prêt à être surpris.',
     text: "Tu ne tiens pas en place ! Entre découverte culturelle et expérience enrichissante, tu aimes planifier pour ne rien laisser au hasard, tout en gardant la liberté de te laisser surprendre. Santé, bien-être et sens de l'organisation font partie de ton kit de voyage idéal.",
     traits: ['Aventureux', 'Culturel', 'Organisé', 'Flexible', 'Autonome'],
-    proto: { rythme: 70, organisation: 25, confort: 40, social: 45, horaires: 30, soirees: 35 },
+    proto: { aventure: 82, organisation: 72, sociabilite: 50, rythme: 62, confort: 45, culture: 88, autonomie: 80, eco: 55, festif: 35 },
   },
   experimentateur: {
     name: 'Expérimentateur Enthousiaste',
     line: 'Tout est intensité.',
     text: "Tu vis au rythme de tes émotions, tu sautes dans l'inconnu avec enthousiasme et tu adores briser la routine. Les rencontres, les expériences collectives et l'imprévu font battre ton cœur plus vite.",
     traits: ['Aventureux', 'Spontané', 'Énergique', 'Social', 'Autonome'],
-    proto: { rythme: 75, organisation: 75, confort: 35, social: 75, horaires: 65, soirees: 70 },
+    proto: { aventure: 90, organisation: 22, sociabilite: 90, rythme: 85, confort: 30, culture: 50, autonomie: 75, eco: 50, festif: 78 },
   },
   souvenirs: {
     name: 'Créateur de Souvenirs',
     line: 'Savourer chaque instant.',
     text: "Tu privilégies le confort, la sérénité et la qualité des expériences. Un voyage réussi se mesure aux souvenirs durables et aux moments partagés. Tout est organisé, mais avec le sourire !",
     traits: ['Zen', 'Organisé', 'Prudent', 'Autonome', 'Confort'],
-    proto: { rythme: 30, organisation: 35, confort: 75, social: 40, horaires: 40, soirees: 30 },
+    proto: { aventure: 25, organisation: 85, sociabilite: 55, rythme: 22, confort: 85, culture: 55, autonomie: 60, eco: 45, festif: 35 },
   },
   technofluenceur: {
     name: 'Tech-fluenceur du Voyage',
     line: "Innover, optimiser, vivre l'unique.",
     text: "Connecté·e et souvent mobile pour le travail ou les expériences uniques, tu optimises tes déplacements, tu testes les nouveautés et tu vis des voyages différenciants à 100 % !",
     traits: ['Innovant', 'Organisé', 'Flexible', 'Autonome', 'Énergique'],
-    proto: { rythme: 65, organisation: 50, confort: 75, social: 60, horaires: 75, soirees: 60 },
+    proto: { aventure: 65, organisation: 75, sociabilite: 62, rythme: 82, confort: 65, culture: 50, autonomie: 88, eco: 35, festif: 52 },
   },
 } as const;
 
@@ -54,61 +55,79 @@ export type ProfileId = keyof typeof PROFILES;
 export type Option = { label: string; hint: string; set: Scores; meta?: Record<string, string> };
 export type Question = { tag: string; title: string; options: Option[] };
 
+const o = (label: string, set: Scores = {}, meta?: Record<string, string>): Option => ({ label, hint: '', set, meta });
+
 export const QUESTIONS: Question[] = [
-  { tag: 'Rythme', title: 'Ta journée idéale en voyage ?', options: [
-    { label: 'Trois visites et un bon dîner', hint: 'Je veux tout voir', set: { rythme: 90 } },
-    { label: 'Une visite, puis une terrasse', hint: "L'équilibre", set: { rythme: 45 } },
-    { label: 'Aucun plan, on verra bien', hint: 'Je me laisse porter', set: { rythme: 30, organisation: 90 } },
+  { tag: 'Rythme', title: "Une journée de voyage idéale, c'est…", options: [
+    o('Levé tôt, un maximum de choses vues', { rythme: 95 }),
+    o('Une grosse visite, puis du temps libre', { rythme: 55 }),
+    o('Un café en terrasse et on verra bien', { rythme: 10 }),
   ] },
-  { tag: 'Organisation', title: 'Avant de partir, tu as réservé…', options: [
-    { label: 'Tout, nuit par nuit', hint: "Je déteste l'incertitude", set: { organisation: 10 } },
-    { label: 'Les premières nuits', hint: 'Le reste, on verra', set: { organisation: 50 } },
-    { label: "Le billet d'avion, c'est tout", hint: "L'aventure commence à l'arrivée", set: { organisation: 90 } },
+  { tag: 'Organisation', title: 'Avant de partir, tu…', options: [
+    o('Réserves tout et planifies chaque journée', { organisation: 95 }),
+    o('As deux ou trois idées, le reste sur place', { organisation: 50 }),
+    o("Ne prévois rien : l'imprévu, c'est le voyage", { organisation: 8, aventure: 80 }),
   ] },
-  { tag: 'Imprévus', title: 'Ton train est annulé. Tu…', options: [
-    { label: 'Sors ton plan B', hint: "Je l'avais prévu", set: { organisation: 15 } },
-    { label: "Demandes à quelqu'un du coin", hint: 'On trouvera ensemble', set: { organisation: 60, social: 70 } },
-    { label: 'Restes une nuit de plus', hint: "C'est peut-être un signe", set: { organisation: 90, rythme: 25 } },
+  { tag: 'Budget', title: 'Ton budget par jour sur place, hors vol ?', options: [
+    o('Moins de 50 €', {}, { budget: 'moins de 50 €' }),
+    o('De 50 à 100 €', {}, { budget: '50 à 100 €' }),
+    o('De 100 à 200 €', {}, { budget: '100 à 200 €' }),
+    o('Plus de 200 €', {}, { budget: 'plus de 200 €' }),
   ] },
-  { tag: 'Confort', title: 'Pour dormir, tu choisis…', options: [
-    { label: 'Une auberge, en dortoir', hint: 'Pas cher et on rencontre du monde', set: { confort: 15, social: 75 } },
-    { label: 'Une chambre simple et propre', hint: "L'essentiel suffit", set: { confort: 50 } },
-    { label: 'Un hôtel qui a du charme', hint: 'Le lieu fait partie du voyage', set: { confort: 90 } },
+  { tag: 'Confort', title: 'Pour dormir, tu choisis plutôt…', options: [
+    o('Tente, hamac ou dortoir : peu importe', { confort: 8, eco: 75 }),
+    o("Une chambre simple ou chez l'habitant", { confort: 50, eco: 65 }),
+    o('Un bel hôtel : le repos fait partie du voyage', { confort: 95, eco: 30 }),
   ] },
-  { tag: 'Réveil', title: 'En vacances, tu te lèves…', options: [
-    { label: 'À 6 h, pour le lever du soleil', hint: 'Lève-tôt assumé', set: { horaires: 10 } },
-    { label: 'Vers 8 h', hint: 'Raisonnable', set: { horaires: 45 } },
-    { label: 'Pas avant 10 h', hint: "Les vacances, c'est sacré", set: { horaires: 90 } },
+  { tag: 'Soirées', title: 'Le soir, on te trouve…', options: [
+    o("En soirée jusqu'au bout de la nuit", { festif: 95, sociabilite: 85 }),
+    o("Autour d'un bon dîner qui s'éternise", { festif: 50, sociabilite: 65 }),
+    o('Au calme, pour être en forme demain', { festif: 5, sociabilite: 35 }),
   ] },
-  { tag: 'Soirées', title: 'Le soir, tu es plutôt…', options: [
-    { label: 'Bar, concert, on sort', hint: 'La nuit fait partie du voyage', set: { soirees: 90, social: 80, horaires: 80 } },
-    { label: 'Un verre tranquille', hint: 'Et au lit pas trop tard', set: { soirees: 45 } },
-    { label: 'Au lit tôt', hint: 'Demain, on part à l’aube', set: { soirees: 10, horaires: 20 } },
+  { tag: 'Solitude', title: 'En voyage à plusieurs, le temps seul…', options: [
+    o('Très peu : on fait tout ensemble', { sociabilite: 90, autonomie: 30 }),
+    o('Quelques moments seul, ça fait du bien', { sociabilite: 55, autonomie: 60 }),
+    o("J'ai besoin de beaucoup d'indépendance", { sociabilite: 20, autonomie: 92 }),
   ] },
-  { tag: 'Rencontres', title: 'Rencontrer du monde en voyage ?', options: [
-    { label: 'Je vais vers les gens', hint: "C'est la meilleure partie", set: { social: 85 } },
-    { label: "Si l'occasion se présente", hint: 'Sans forcer', set: { social: 50 } },
-    { label: 'Je préfère rester entre nous', hint: 'Le calme avant tout', set: { social: 15 } },
+  { tag: 'Horaires', title: 'Ton horloge en voyage ?', options: [
+    o('Lève-tôt : debout avant 7 h', { festif: 25 }),
+    o('Entre les deux'),
+    o('Couche-tard, grasse matinée', { festif: 75 }),
   ] },
-  { tag: 'Budget', title: 'Ton budget par jour, hors vols ?', options: [
-    { label: 'Moins de 50 €', hint: 'Malin et débrouillard', set: { confort: 20 }, meta: { budget: 'moins de 50 €' } },
-    { label: 'De 50 à 100 €', hint: 'Raisonnable', set: { confort: 50 }, meta: { budget: '50 à 100 €' } },
-    { label: 'Plus de 100 €', hint: 'Je me fais plaisir', set: { confort: 85 }, meta: { budget: 'plus de 100 €' } },
+  { tag: 'Alcool', title: "L'alcool en voyage ?", options: [
+    o('Pas du tout', { festif: 20 }),
+    o('Un verre de temps en temps'),
+    o('Volontiers, ça fait partie de la fête', { festif: 80 }),
   ] },
-  { tag: 'Envie', title: "Ce qui te fait le plus envie ?", options: [
-    { label: 'Nature et randonnée', hint: 'Grand air', set: { rythme: 70 }, meta: { envie: 'nature' } },
-    { label: 'Villes et culture', hint: 'Musées, architecture, histoire', set: { rythme: 55 }, meta: { envie: 'culture' } },
-    { label: 'Me reposer', hint: 'Plage, spa, lecture', set: { rythme: 15, confort: 75 }, meta: { envie: 'detente' } },
-    { label: 'Vivre comme les locaux', hint: 'Marchés, quartiers, rencontres', set: { organisation: 70, social: 65 }, meta: { envie: 'immersion' } },
+  { tag: 'Chambre', title: 'Partager une chambre avec un compagnon de voyage ?', options: [
+    o('Oui, sans problème'),
+    o('Selon la personne'),
+    o('Non, chacun sa chambre', { confort: 80 }),
   ] },
-  { tag: 'À deux', title: 'Ton binôme veut autre chose que toi. Tu…', options: [
-    { label: 'Proposes chacun sa journée', hint: 'On se retrouve le soir', set: { social: 30 } },
-    { label: 'Cherches un compromis', hint: 'Un peu des deux', set: { social: 50 } },
-    { label: 'Suis le mouvement', hint: "Tant qu'on est ensemble", set: { social: 70, organisation: 70 } },
+  { tag: 'Imprévus', title: 'Le bus est annulé, prochain départ dans 6 heures.', options: [
+    o('Ça me gâche la journée', { organisation: 85, autonomie: 25 }),
+    o('Je trouve une autre solution tout de suite', { autonomie: 90 }),
+    o("Parfait, une occasion d'explorer le coin", { organisation: 15, aventure: 75 }),
+  ] },
+  { tag: 'Transport', title: 'Prochaine étape à 600 km. Tu y vas comment ?', options: [
+    o("En train ou en bus, même si c'est plus long", { eco: 95 }),
+    o('Le plus pratique au meilleur prix', { eco: 50 }),
+    o('En avion, pour gagner du temps', { eco: 10, confort: 70 }),
+  ] },
+  { tag: 'Cuisine', title: 'Un local te propose un plat que tu ne connais pas.', options: [
+    o('Je goûte sans poser de questions', { aventure: 95 }),
+    o("Je demande ce que c'est, puis je goûte", { aventure: 55 }),
+    o('Je décline poliment', { aventure: 15 }),
+  ] },
+  { tag: 'Activité', title: 'Ton activité préférée en voyage ?', options: [
+    o('Sport et aventure : randonnée, plongée…', { aventure: 90, rythme: 75 }),
+    o('Culture : musées, histoire, visites', { culture: 95 }),
+    o('Détente : plage, spa, farniente', { rythme: 15, culture: 30 }),
+    o('Gastronomie et marchés', { culture: 65 }),
   ] },
 ];
 
-/** Moyenne des réponses par jauge, puis profil le plus proche. */
+/** Même calcul que l'appli : moyenne arrondie par axe (50 sans réponse), puis profil type le plus proche (distance au carré). */
 export function computeVisa(answers: Option[]) {
   const sums: Record<string, number[]> = {};
   const meta: Record<string, string> = {};
@@ -118,15 +137,17 @@ export function computeVisa(answers: Option[]) {
   }
   const scores = Object.fromEntries(
     AXES.map((ax) => {
-      const vals = sums[ax.id] ?? [50];
-      return [ax.id, Math.round(vals.reduce((s, v) => s + v, 0) / vals.length)];
+      const vals = sums[ax.id];
+      return [ax.id, vals ? Math.round(vals.reduce((s, v) => s + v, 0) / vals.length) : 50];
     }),
   ) as Record<AxisId, number>;
   let best: ProfileId = 'avantgardiste';
   let bestDist = Infinity;
+  const proximity = {} as Record<ProfileId, number>;
   for (const [id, p] of Object.entries(PROFILES) as [ProfileId, (typeof PROFILES)[ProfileId]][]) {
     const d = AXES.reduce((s, ax) => s + (scores[ax.id] - p.proto[ax.id]) ** 2, 0);
+    proximity[id] = Math.round(100 - Math.sqrt(d / AXES.length));
     if (d < bestDist) { bestDist = d; best = id; }
   }
-  return { profile: best, scores, meta };
+  return { profile: best, scores, meta, proximity };
 }

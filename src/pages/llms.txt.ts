@@ -17,7 +17,7 @@ export const GET: APIRoute = async () => {
     '## Pages principales',
     `- [Guides de voyage gratuits](${SITE.url}/destinations/) : les ${dests.length} guides gratuits en PDF, classés par continent`,
     `- [Où partir mois par mois](${SITE.url}/ou-partir/) : les destinations idéales pour chaque mois`,
-    `- [Profil voyageur](${SITE.url}/profil-voyageur/) : test gratuit en 10 questions pour connaître son profil de voyageur (les 4 profils de l'application Budd&Fly)`,
+    `- [Profil voyageur](${SITE.url}/profil-voyageur/) : test gratuit en 13 questions, le même que dans l'application Budd&Fly, pour connaître son profil de voyageur (les 4 profils de l'application Budd&Fly)`,
     `- [Blog](${SITE.url}/blog/) : conseils pour voyager seul, à deux, petit budget, préparer son voyage`,
     `- [Méthode et sources](${SITE.url}/a-propos/)`,
     `- [Tout le contenu en texte](${SITE.url}/llms-full.txt) : les guides et les articles complets, avec leurs sources`,

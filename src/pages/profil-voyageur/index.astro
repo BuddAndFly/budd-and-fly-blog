@@ -23,14 +23,14 @@ const picks = Object.fromEntries(
   ]),
 );
 ---
-<Base title="Test gratuit : quel voyageur es-tu ? (2 minutes)" description="Dix questions pour connaître ton profil de voyageur : rythme, organisation, confort, soirées. Avec des destinations et un guide adaptés à ta façon de voyager.">
+<Base title="Test gratuit : quel voyageur es-tu ? (3 minutes)" description="Le questionnaire de l'appli Budd&Fly en 13 questions : découvre ton profil voyageur parmi 4, avec des destinations et un guide adaptés à ta façon de voyager.">
   <div class="visa" data-visa>
     <div class="visa__bar"><span data-bar></span></div>
 
     <section class="screen intro" data-screen="intro">
       <span class="kicker">Ton profil voyageur</span>
       <h1>Quel voyageur es-tu ?</h1>
-      <p class="lead">Dix questions, deux minutes. Pas de bonne ou de mauvaise réponse : ça sert à te proposer les bons guides, et les bons compagnons de voyage.</p>
+      <p class="lead">Le même questionnaire et le même calcul que l'appli Budd&amp;Fly : 13 questions, trois minutes, et tu peux en passer. Pas de bonne ou de mauvaise réponse : ça sert à te proposer les bons guides, et les bons compagnons de voyage.</p>
       <button class="btn btn--accent" type="button" data-start>Commencer</button>
       <p class="muted small">Tes réponses restent dans ton navigateur : rien n'est envoyé ni enregistré.</p>
       <noscript><p class="box">Le questionnaire a besoin de JavaScript. Tu peux lire les <a href="/profil-voyageur/avantgardiste/">quatre profils de voyageurs</a>.</p></noscript>
@@ -48,7 +48,10 @@ const picks = Object.fromEntries(
             </button>
           ))}
         </div>
-        {qi > 0 && <button type="button" class="back" data-back>← Question précédente</button>}
+        <div class="nav">
+          {qi > 0 ? <button type="button" class="back" data-back>← Question précédente</button> : <span></span>}
+          <button type="button" class="back" data-skip={qi}>Passer cette question →</button>
+        </div>
       </section>
     ))}
 
@@ -56,7 +59,7 @@ const picks = Object.fromEntries(
       <div class="pass">
         <div class="pass__top"><span>PROFIL VOYAGEUR</span><span>BUDD&amp;FLY</span></div>
         <div class="pass__body">
-          <span class="kicker kicker--ink">Ton profil</span>
+          <span class="kicker kicker--ink" data-r-prox>Ton profil</span>
           <h2 class="pass__name" data-r-name></h2>
           <p class="pass__line" data-r-line></p>
         </div>
@@ -65,13 +68,13 @@ const picks = Object.fromEntries(
       <div class="gauges">
         {AXES.map((a) => (
           <div class="gauge">
-            <div class="gauge__labels"><span>{a.left}</span><span>{a.right}</span></div>
+            <div class="gauge__labels"><span>{a.left}</span><strong>{a.name}</strong><span>{a.right}</span></div>
             <div class="gauge__track"><span class="gauge__dot" data-axis={a.id}></span></div>
           </div>
         ))}
       </div>
       <div class="tips"><span class="kicker kicker--ink">En cinq mots</span><ul data-r-tips></ul></div>
-      <p class="muted small">Ce test est un aperçu. Dans l'appli, le questionnaire complet donne le profil qui sert à calculer ta compatibilité avec les autres voyageurs.</p>
+      <p class="muted small">Même calcul que dans l'appli : dans l'appli, ce profil sert aussi à calculer ta compatibilité avec les autres voyageurs.</p>
       <div class="share">
         <button type="button" class="btn btn--outline" data-share>Partager mon profil</button>
         <a class="btn btn--outline" data-r-link href="#">Lire mon profil en détail</a>
@@ -107,8 +110,9 @@ const picks = Object.fromEntries(
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const render = (profile: ProfileId, scores: Record<string, number>) => {
+  const render = (profile: ProfileId, scores: Record<string, number>, proximity: Record<string, number>) => {
     const p = PROFILES[profile];
+    root.querySelector('[data-r-prox]')!.textContent = `Ton profil · proche à ${proximity[profile]} %`;
     root.querySelector('[data-r-name]')!.textContent = p.name;
     root.querySelector('[data-r-line]')!.textContent = p.line;
     root.querySelector('[data-r-text]')!.textContent = p.text;
@@ -148,18 +152,22 @@ const picks = Object.fromEntries(
   };
 
   root.querySelector('[data-start]')!.addEventListener('click', () => show('q0'));
+  const next = (qi: number) => {
+    if (qi + 1 < QUESTIONS.length) return show(`q${qi + 1}`);
+    const { profile, scores, proximity } = computeVisa(answers.filter(Boolean) as Option[]);
+    render(profile, scores, proximity);
+    show('result');
+    document.dispatchEvent(new CustomEvent('visa:result', { detail: profile }));
+  };
   root.querySelectorAll<HTMLButtonElement>('.option').forEach((btn) =>
     btn.addEventListener('click', () => {
       const qi = Number(btn.dataset.q);
       answers[qi] = QUESTIONS[qi]!.options[Number(btn.dataset.o)];
-      if (qi + 1 < QUESTIONS.length) show(`q${qi + 1}`);
-      else {
-        const { profile, scores } = computeVisa(answers.filter(Boolean) as Option[]);
-        render(profile, scores);
-        show('result');
-        document.dispatchEvent(new CustomEvent('visa:result', { detail: profile }));
-      }
+      next(qi);
     }),
+  );
+  root.querySelectorAll<HTMLButtonElement>('[data-skip]').forEach((btn) =>
+    btn.addEventListener('click', () => { const qi = Number(btn.dataset.skip); answers[qi] = undefined; next(qi); }),
   );
   root.querySelectorAll<HTMLButtonElement>('[data-back]').forEach((b) =>
     b.addEventListener('click', () => {
@@ -198,6 +206,8 @@ const picks = Object.fromEntries(
   .option:hover .option__dot { background: var(--accent); border-color: var(--accent); }
   .option__text { display: flex; flex-direction: column; }
   .option__label { font-size: 18px; font-weight: 600; }
+  .option__hint:empty { display: none; }
+  .nav { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
   .option__hint { font-size: 14px; color: var(--muted); }
   .back { align-self: flex-start; border: 0; background: none; font: inherit; font-size: 14px; color: var(--muted); text-decoration: underline; cursor: pointer; min-height: 44px; }
   .pass { background: #fff; box-shadow: 0 18px 50px rgba(20,24,22,.12); transform: rotate(-1deg); }
