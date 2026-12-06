@@ -35,7 +35,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       // Les versions imprimables et les pages techniques ne vont pas dans le plan du site.
-      filter: (page) => { const path = new URL(page).pathname; return !page.includes('/imprimer/') && !path.startsWith('/recherche') && !page.includes('/404') && (!isCityPage(path) || indexedCities.has(path)); },
+      filter: (page) => { const path = new URL(page).pathname; return !page.includes('/imprimer/') && !path.startsWith('/recherche') && !path.startsWith('/apercu') && !page.includes('/404') && (!isCityPage(path) || indexedCities.has(path)); },
       serialize(item) {
         const path = new URL(item.url).pathname;
         const date = lastmod.get(path) ?? lastmod.get(path.split('/').slice(0, 3).join('/') + '/');

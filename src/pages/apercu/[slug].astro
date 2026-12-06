@@ -1,0 +1,230 @@
+---
+/**
+ * Aperçu du futur guide « cockpit » (16 rubriques), partagé avec l'application Budd&Fly.
+ * Données : src/data/apercu/<slug>.json (chaque fait renvoie à une source). Non indexé tant que le format est en test.
+ * Le même contenu est servi en JSON pour l'appli : /apercu/<slug>.json
+ */
+import Base from '@/layouts/Base.astro';
+import { PROFILES } from '@/data/visa';
+
+const files = import.meta.glob('/src/data/apercu/*.json', { eager: true }) as Record<string, { default: any }>;
+export function getStaticPaths() {
+  const f = import.meta.glob('/src/data/apercu/*.json', { eager: true }) as Record<string, { default: any }>;
+  return Object.keys(f).map((k) => ({ params: { slug: k.split('/').pop()!.replace('.json', '') } }));
+}
+const g = files[`/src/data/apercu/${Astro.params.slug}.json`]!.default;
+const S = (n: number | undefined) => (n == null ? null : g.sources[n]);
+const sections = [
+  ['presentation', 'Présentation', '🧭'], ['checklist', 'Checklist avant départ', '✅'], ['saisons', 'Saisons', '🌤️'],
+  ['argent', 'Argent et connectivité', '💳'], ['transports', 'Se déplacer', '🚇'], ['hebergement', 'Où dormir', '🛏️'],
+  ['incontournables', 'Incontournables', '📍'], ['gastronomie', 'Gastronomie', '🍽️'], ['culture', 'Culture et savoir-vivre', '🤝'],
+  ['lois', 'Lois et interdits', '⚖️'], ['risques', 'Risques et alertes', '⚠️'], ['urgences', 'Urgences', '🆘'],
+  ['eco', 'Tourisme responsable', '🌱'], ['profils', 'Pour quel voyageur ?', '🧳'], ['notes', 'Mes notes', '📝'], ['ressources', 'Ressources officielles', '🔗'],
+] as const;
+const ICON: Record<string, string> = { metro: '🚇', bus: '🚌', train: '🚆', taxi: '🚕', velo: '🚲', voiture: '🚗', bateau: '⛴️', pied: '🚶' };
+const sup = (n?: number) => (n == null ? '' : `<sup><a href="#src-${n}">[${n + 1}]</a></sup>`);
+const list = (items: { text: string; src?: number }[] = []) => items.map((i) => `<li>${esc(i.text)}${sup(i.src)}</li>`).join('');
+function esc(s: string) { return String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!); }
+const emergencyText = (g.emergency?.numbers ?? []).map((e: any) => `${e.label} : ${e.number}`).join(' · ');
+---
+<Base title={`Guide ${g.name} (aperçu)`} description={g.summary} noindex>
+  <header class="hero">
+    <div class="hero__inner wrap">
+      <a href="/destinations/etats-unis/" class="back">← Guides de voyage</a>
+      <div class="badges">
+        <span class="badge">Guide Budd&amp;Fly · aperçu du nouveau format</span>
+        <span class="badge">{g.country}{g.region ? ` · ${g.region}` : ''}</span>
+        <span class="badge">🕘 {g.timezone?.fromParis}</span>
+        <span class="badge">💵 {g.currency?.name} ({g.currency?.code})</span>
+      </div>
+      <h1>{g.name}</h1>
+      <p class="lead">{g.summary}</p>
+      <div class="themes">{(g.themes ?? []).map((t: string) => <span class="theme">{t}</span>)}</div>
+      <button type="button" class="fav" data-fav={Astro.params.slug} aria-pressed="false">♡ Ajouter à mes favoris</button>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <nav class="toc" aria-label="Sommaire">
+      <ol>{sections.map(([id, label, ic]) => <li><a href={`#${id}`}><span aria-hidden="true">{ic}</span>{label}</a></li>)}</ol>
+      {g.playlist?.url
+        ? <a class="btn btn--outline btn--block" href={g.playlist.url} target="_blank" rel="noopener noreferrer">🎧 Playlist {g.name} sur Spotify</a>
+        : <p class="muted small">🎧 Playlist Spotify : à choisir.</p>}
+    </nav>
+
+    <main class="mods">
+      <section id="presentation" class="mod">
+        <h2>🧭 Présentation</h2>
+        <dl class="facts">
+          <div><dt>Langues</dt><dd>{g.languages?.text ?? g.languages}</dd></div>
+          <div><dt>Meilleure période</dt><dd set:html={esc(g.bestPeriod?.text) + sup(g.bestPeriod?.src)} /></div>
+          <div><dt>Visa</dt><dd>{g.visa ?? 'Pas de visa pour un séjour touristique de moins de 90 jours, mais une autorisation ESTA obligatoire.'}</dd></div>
+        </dl>
+        <h3>Les 3 sites phares</h3>
+        <ul class="cards3">{(g.highlights ?? []).map((h: any) => <li><strong>{h.name}</strong><span set:html={esc(h.note) + sup(h.src)} /></li>)}</ul>
+      </section>
+
+      <section id="checklist" class="mod">
+        <h2>✅ Checklist avant départ</h2>
+        <div class="cols2">
+          <div><h3>Documents</h3><ul class="checks" set:html={list(g.checklist?.documents)} /></div>
+          <div><h3>Santé et sécurité</h3><ul class="checks" set:html={list(g.checklist?.health)} /></div>
+        </div>
+      </section>
+
+      <section id="saisons" class="mod">
+        <h2>🌤️ Saisons</h2>
+        <div class="cols2">
+          <div class="pane pane--ok"><h3>Le bon moment</h3><ul set:html={list(g.seasons?.best)} /></div>
+          <div class="pane pane--warn"><h3>À éviter ou à prévoir</h3><ul set:html={list(g.seasons?.avoid)} /></div>
+        </div>
+      </section>
+
+      <section id="argent" class="mod">
+        <h2>💳 Argent et connectivité</h2>
+        <div class="cols2">
+          <div><h3>Payer</h3><ul set:html={list(g.money)} /></div>
+          <div><h3>Rester connecté</h3><ul set:html={list(g.connectivity)} /></div>
+        </div>
+      </section>
+
+      <section id="transports" class="mod">
+        <h2>🚇 Se déplacer</h2>
+        <ul class="rows">{(g.transport ?? []).map((t: any) => <li><span class="ic" aria-hidden="true">{ICON[t.icon] ?? '•'}</span><div><strong>{t.mode}</strong><p set:html={esc(t.text) + sup(t.src)} /></div></li>)}</ul>
+      </section>
+
+      <section id="hebergement" class="mod">
+        <h2>🛏️ Où dormir</h2>
+        <ul class="rows">{(g.stays ?? []).map((t: any) => <li><div><strong>{t.type}</strong><p set:html={esc(t.note) + sup(t.src)} /></div></li>)}</ul>
+      </section>
+
+      <section id="incontournables" class="mod">
+        <h2>📍 Incontournables</h2>
+        <ul class="grid">{(g.mustSee ?? []).map((h: any) => <li><strong>{h.name}</strong><span set:html={esc(h.note) + sup(h.src)} /></li>)}</ul>
+      </section>
+
+      <section id="gastronomie" class="mod">
+        <h2>🍽️ Gastronomie</h2>
+        <ul class="grid">{(g.food ?? []).map((h: any) => <li><strong>{h.name}</strong><span set:html={esc(h.note) + sup(h.src)} /></li>)}</ul>
+      </section>
+
+      <section id="culture" class="mod"><h2>🤝 Culture et savoir-vivre</h2><ul set:html={list(g.culture)} /></section>
+
+      <section id="lois" class="mod">
+        <h2>⚖️ Lois et interdits</h2>
+        <div class="pane pane--alert"><ul set:html={list(g.laws)} /></div>
+        <a class="btn btn--outline" href="https://www.diplomatie.gouv.fr/fr/information-par-pays/etats-unis/" target="_blank" rel="noopener noreferrer">Conseils aux voyageurs de France Diplomatie</a>
+      </section>
+
+      <section id="risques" class="mod">
+        <h2>⚠️ Risques et alertes</h2>
+        <div class="alerts">{(g.risks ?? []).map((r: any) => <div class="alert"><strong>{r.title}</strong><p set:html={esc(r.text) + sup(r.src)} /></div>)}</div>
+      </section>
+
+      <section id="urgences" class="mod">
+        <h2>🆘 Urgences</h2>
+        <ul class="rows">{(g.emergency?.numbers ?? []).map((e: any) => <li><span class="num">{e.number}</span><div><strong>{e.label}</strong></div></li>)}</ul>
+        <button type="button" class="btn btn--accent" data-copy={emergencyText}>Copier les numéros d'urgence</button>
+        <ul class="contacts">{(g.emergency?.contacts ?? []).map((c: any) => <li><strong>{c.label}</strong><span set:html={esc(c.detail) + sup(c.src)} /></li>)}</ul>
+      </section>
+
+      <section id="eco" class="mod"><h2>🌱 Tourisme responsable</h2><ul set:html={list(g.eco)} /></section>
+
+      <section id="profils" class="mod">
+        <h2>🧳 Pour quel voyageur ?</h2>
+        <ul class="grid">{Object.entries(g.profiles ?? {}).map(([id, txt]) => <li><a href={`/profil-voyageur/${id}/`}><strong>{(PROFILES as any)[id]?.name ?? id}</strong></a><span>{txt as string}</span></li>)}</ul>
+      </section>
+
+      <section id="notes" class="mod">
+        <h2>📝 Mes notes</h2>
+        <label class="sr" for="notes-area">Mes notes pour {g.name}</label>
+        <textarea id="notes-area" rows="5" placeholder="Adresses, idées, réservations…" data-notes={Astro.params.slug}></textarea>
+        <p class="muted small">Tes notes restent sur cet appareil, rien n'est envoyé.</p>
+      </section>
+
+      <section id="ressources" class="mod">
+        <h2>🔗 Ressources officielles</h2>
+        <div class="links">{(g.officialLinks ?? []).map((l: any) => <a class="btn btn--outline" href={l.url} target="_blank" rel="noopener noreferrer">{l.label}</a>)}</div>
+        <h3 class="srch">Sources</h3>
+        <ol class="sources">{(g.sources ?? []).map((s: any, i: number) => <li id={`src-${i}`}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a>, consulté le {s.consultedAt}</li>)}</ol>
+      </section>
+    </main>
+  </div>
+  <div class="toast" role="status" aria-live="polite" hidden></div>
+</Base>
+
+<script>
+  const toast = document.querySelector<HTMLElement>('.toast')!;
+  let t: number | undefined;
+  const say = (m: string) => { toast.textContent = m; toast.hidden = false; clearTimeout(t); t = window.setTimeout(() => (toast.hidden = true), 1800); };
+  document.querySelectorAll<HTMLAnchorElement>('.toc a[href^="#"]').forEach((a) => a.addEventListener('click', () => say(a.textContent?.trim() ?? '')));
+  const copy = document.querySelector<HTMLButtonElement>('[data-copy]');
+  copy?.addEventListener('click', async () => { try { await navigator.clipboard.writeText(copy.dataset.copy ?? ''); say('Numéros copiés'); } catch { say(copy.dataset.copy ?? ''); } });
+  const fav = document.querySelector<HTMLButtonElement>('[data-fav]')!;
+  const read = () => { try { return JSON.parse(localStorage.getItem('favorite-guides') ?? '[]') as string[]; } catch { return []; } };
+  const paint = () => { const on = read().includes(fav.dataset.fav!); fav.setAttribute('aria-pressed', String(on)); fav.textContent = on ? '♥ Dans mes favoris' : '♡ Ajouter à mes favoris'; };
+  fav.addEventListener('click', () => { const l = read(); const i = l.indexOf(fav.dataset.fav!); i < 0 ? l.push(fav.dataset.fav!) : l.splice(i, 1); try { localStorage.setItem('favorite-guides', JSON.stringify(l)); } catch {} paint(); say(i < 0 ? 'Ajouté aux favoris' : 'Retiré des favoris'); });
+  paint();
+  const notes = document.querySelector<HTMLTextAreaElement>('[data-notes]')!;
+  const key = `travel-notes-${notes.dataset.notes}`;
+  try { notes.value = localStorage.getItem(key) ?? ''; } catch {}
+  notes.addEventListener('input', () => { try { localStorage.setItem(key, notes.value); } catch {} });
+</script>
+
+<style>
+  .hero { background: linear-gradient(135deg, #0a4a22, #0f6b32 55%, #4fcb5c); color: #fff; padding: 28px 0 40px; }
+  .back { color: #fff; font-weight: 600; text-decoration: none; font-size: 14px; }
+  .badges, .themes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .badge { background: rgba(255,255,255,.16); border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 600; }
+  .theme { border: 1px solid rgba(255,255,255,.6); border-radius: 999px; padding: 4px 12px; font-size: 13px; }
+  .hero h1 { font-size: clamp(48px, 8vw, 88px); margin-top: 14px; }
+  .lead { font-size: 19px; max-width: 62ch; margin-top: 8px; }
+  .fav { margin-top: 20px; background: #fff; color: #0f6b32; border: 0; border-radius: 12px; padding: 12px 18px; font: inherit; font-weight: 700; cursor: pointer; }
+  .layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 40px; padding-top: 32px; padding-bottom: 64px; }
+  .toc { position: sticky; top: 16px; align-self: start; display: flex; flex-direction: column; gap: 14px; }
+  .toc ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 2px; }
+  .toc a { display: flex; gap: 10px; padding: 7px 10px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: 15px; }
+  .toc a:hover { background: var(--sand); }
+  .mods { display: grid; gap: 22px; min-width: 0; }
+  .mod { border: 1px solid var(--line); border-radius: 20px; padding: 24px; scroll-margin-top: 16px; }
+  .mod h2 { font-size: 28px; margin-bottom: 14px; }
+  .mod h3 { font-family: var(--sans); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 14px 0 6px; }
+  .mod ul { padding-left: 1.1em; margin: 0; display: grid; gap: 6px; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 0; }
+  .facts dt { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+  .facts dd { margin: 2px 0 0; font-weight: 600; }
+  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .cards3, .grid { list-style: none; padding: 0 !important; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px !important; }
+  .cards3 li, .grid li { background: var(--sand); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 4px; }
+  .grid a { color: var(--accent); text-decoration: none; }
+  .checks { list-style: none; padding: 0 !important; }
+  .checks li::before { content: '☐ '; color: var(--accent); font-weight: 700; }
+  .pane { border-radius: 12px; padding: 14px 16px; }
+  .pane h3 { margin-top: 0; }
+  .pane--ok { background: #eef4ee; }
+  .pane--warn, .pane--alert { background: #fdeedf; margin-bottom: 14px; }
+  .rows { list-style: none; padding: 0 !important; }
+  .rows li { display: flex; gap: 14px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .rows p { margin: 2px 0 0; color: var(--ink-soft); }
+  .ic { font-size: 22px; }
+  .num { font-family: var(--serif); font-size: 28px; color: #b42318; min-width: 70px; }
+  .alerts { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  .alert { background: #fff6d6; border: 1px solid #f2d36b; border-radius: 12px; padding: 14px; }
+  .alert p { margin: 4px 0 0; }
+  .contacts { list-style: none; padding: 0 !important; margin-top: 14px !important; }
+  .contacts li { display: flex; flex-direction: column; }
+  textarea { width: 100%; border: 1px solid #b9b9b4; border-radius: 12px; padding: 12px; font: inherit; font-size: 16px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .sources { font-size: 13px; color: var(--muted); display: grid; gap: 4px; }
+  sup a { color: var(--accent); text-decoration: none; font-size: 11px; }
+  .small { font-size: 13px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--ink); color: #fff; padding: 10px 18px; border-radius: 999px; font-weight: 600; z-index: 100; }
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: minmax(0, 1fr); }
+    .toc { position: static; }
+    .toc ol { grid-template-columns: 1fr 1fr; }
+    .cols2 { grid-template-columns: minmax(0, 1fr); }
+    .mod { padding: 18px; }
+  }
+</style>
