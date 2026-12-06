@@ -1,225 +1,248 @@
 ---
 /**
- * Aperçu du futur guide « cockpit » (16 rubriques), partagé avec l'application Budd&Fly.
+ * Guide ville enrichi, en test (premier : Miami). Même mise en page que le guide PDF des pays :
+ * grande photo, l'essentiel en tête, blocs sobres, sources sous chaque bloc. Imprimable en PDF avec filigrane.
  * Données : src/data/apercu/<slug>.json (chaque fait renvoie à une source). Non indexé tant que le format est en test.
  * Le même contenu est servi en JSON pour l'appli : /apercu/<slug>.json
  */
+import { readFileSync } from 'node:fs';
 import Base from '@/layouts/Base.astro';
+import Src from '@/components/SourceLine.astro';
+import { frDate } from '@/lib/content';
 
-const files = import.meta.glob('/src/data/apercu/*.json', { eager: true }) as Record<string, { default: any }>;
 export function getStaticPaths() {
-  const f = import.meta.glob('/src/data/apercu/*.json', { eager: true }) as Record<string, { default: any }>;
+  const f = import.meta.glob('/src/data/apercu/*.json', { eager: true });
   return Object.keys(f).map((k) => ({ params: { slug: k.split('/').pop()!.replace('.json', '') } }));
 }
+const files = import.meta.glob('/src/data/apercu/*.json', { eager: true }) as Record<string, { default: any }>;
 const g = files[`/src/data/apercu/${Astro.params.slug}.json`]!.default;
-const S = (n: number | undefined) => (n == null ? null : g.sources[n]);
-const sections = [
-  ['presentation', 'Présentation', '🧭'], ['checklist', 'Checklist avant départ', '✅'], ['saisons', 'Saisons', '🌤️'],
-  ['argent', 'Argent et connectivité', '💳'], ['transports', 'Se déplacer', '🚇'], ['hebergement', 'Où dormir', '🛏️'],
-  ['incontournables', 'Incontournables', '📍'], ['gastronomie', 'Gastronomie', '🍽️'], ['culture', 'Culture et savoir-vivre', '🤝'],
-  ['lois', 'Lois et interdits', '⚖️'], ['risques', 'Risques et alertes', '⚠️'], ['urgences', 'Urgences', '🆘'],
-  ['eco', 'Tourisme responsable', '🌱'], ['notes', 'Mes notes', '📝'], ['ressources', 'Ressources officielles', '🔗'],
-] as const;
-const ICON: Record<string, string> = { metro: '🚇', bus: '🚌', train: '🚆', taxi: '🚕', velo: '🚲', voiture: '🚗', bateau: '⛴️', pied: '🚶' };
-const sup = (n?: number) => (n == null ? '' : `<sup><a href="#src-${n}">[${n + 1}]</a></sup>`);
-const list = (items: { text: string; src?: number }[] = []) => items.map((i) => `<li>${esc(i.text)}${sup(i.src)}</li>`).join('');
-function esc(s: string) { return String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!); }
-const emergencyText = (g.emergency?.numbers ?? []).map((e: any) => `${e.label} : ${e.number}`).join(' · ');
+
+type Item = { src?: number | null };
+// Sous chaque bloc, les sources utilisées (comme « France Diplomatie… vérifié le… » dans le guide PDF).
+const srcs = (...groups: (Item[] | undefined)[]) => {
+  const ids = [...new Set(groups.flat().map((i) => i?.src).filter((n): n is number => n != null))];
+  return ids.map((n) => g.sources[n]).filter(Boolean);
+};
+const consulted = frDate([...g.sources].map((s: any) => s.consultedAt).sort().pop());
+const free = g.transport.find((t: any) => t.mode === 'Metromover');
+const logo64 = readFileSync('public/logo-buddfly.png').toString('base64');
+const wmTile = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="160"><g transform="rotate(-28 125 80)" opacity="0.09" font-family="Helvetica, Arial, sans-serif" fill="#0f6b32" stroke="#ffffff" stroke-width="1.2" paint-order="stroke"><image href="data:image/png;base64,${logo64}" xlink:href="data:image/png;base64,${logo64}" x="28" y="58" width="30" height="30"/><text x="66" y="82" font-size="21" font-weight="700">BUDD&amp;FLY</text><text x="66" y="99" font-size="10">buddandfly.com</text></g></svg>`;
+const wmStyle = `background-image:url("data:image/svg+xml;charset=utf-8,${encodeURIComponent(wmTile)}")`;
 ---
-<Base title={`Guide ${g.name} (aperçu)`} description={g.summary} noindex>
-  <header class="hero">
-    <div class="hero__inner wrap">
-      <a href="/destinations/etats-unis/" class="back">← Guides de voyage</a>
-      <div class="badges">
-        <span class="badge">Guide Budd&amp;Fly · aperçu du nouveau format</span>
-        <span class="badge">{g.country}{g.region ? ` · ${g.region}` : ''}</span>
-        <span class="badge">🕘 {g.timezone?.short ?? g.timezone?.iana}</span>
-        <span class="badge">💵 {g.currency?.name} ({g.currency?.code})</span>
-      </div>
-      <h1>{g.name}</h1>
-      <p class="lead">{g.summary}</p>
-      <div class="themes">{(g.themes ?? []).map((t: string) => <span class="theme">{t}</span>)}</div>
-      <button type="button" class="fav" data-fav={Astro.params.slug} aria-pressed="false">♡ Ajouter à mes favoris</button>
+<Base title={`Guide ${g.name} : préparer ton voyage`} description={g.summary} noindex bare>
+  <div class="toolbar">
+    <div class="toolbar__text">
+      <strong>Guide {g.name}</strong>
+      <span>Nouveau format en test · sources vérifiées le {consulted}</span>
     </div>
-  </header>
-
-  <div class="wrap layout">
-    <nav class="toc" aria-label="Sommaire">
-      <ol>{sections.map(([id, label, ic]) => <li><a href={`#${id}`}><span aria-hidden="true">{ic}</span>{label}</a></li>)}</ol>
-      {g.playlist?.url
-        ? <a class="btn btn--outline btn--block" href={g.playlist.url} target="_blank" rel="noopener noreferrer">🎧 Playlist {g.name} sur Spotify</a>
-        : <p class="muted small">🎧 Playlist Spotify : à choisir.</p>}
-    </nav>
-
-    <main class="mods">
-      <section id="presentation" class="mod">
-        <h2>🧭 Présentation</h2>
-        <dl class="facts">
-          {g.timezone?.fromParis && <div><dt>Décalage horaire</dt><dd set:html={esc(g.timezone.fromParis) + sup(g.timezone.src)} /></div>}
-          <div><dt>Langues</dt><dd>{g.languages?.text ?? g.languages}</dd></div>
-          <div><dt>Meilleure période</dt><dd set:html={esc(g.bestPeriod?.text) + sup(g.bestPeriod?.src)} /></div>
-          <div><dt>Visa</dt><dd>{g.visa ?? 'Pas de visa pour un séjour touristique de moins de 90 jours, mais une autorisation ESTA obligatoire.'}</dd></div>
-        </dl>
-        <h3>Les 3 sites phares</h3>
-        <ul class="cards3">{(g.highlights ?? []).map((h: any) => <li><strong>{h.name}</strong><span set:html={esc(h.note) + sup(h.src)} /></li>)}</ul>
-      </section>
-
-      <section id="checklist" class="mod">
-        <h2>✅ Checklist avant départ</h2>
-        <div class="cols2">
-          <div><h3>Documents</h3><ul class="checks" set:html={list(g.checklist?.documents)} /></div>
-          <div><h3>Santé et sécurité</h3><ul class="checks" set:html={list(g.checklist?.health)} /></div>
-        </div>
-      </section>
-
-      <section id="saisons" class="mod">
-        <h2>🌤️ Saisons</h2>
-        <div class="cols2">
-          <div class="pane pane--ok"><h3>Le bon moment</h3><ul set:html={list(g.seasons?.best)} /></div>
-          <div class="pane pane--warn"><h3>À éviter ou à prévoir</h3><ul set:html={list(g.seasons?.avoid)} /></div>
-        </div>
-      </section>
-
-      <section id="argent" class="mod">
-        <h2>💳 Argent et connectivité</h2>
-        <div class="cols2">
-          <div><h3>Payer</h3><ul set:html={list(g.money)} /></div>
-          <div><h3>Rester connecté</h3><ul set:html={list(g.connectivity)} /></div>
-        </div>
-      </section>
-
-      <section id="transports" class="mod">
-        <h2>🚇 Se déplacer</h2>
-        <ul class="rows">{(g.transport ?? []).map((t: any) => <li><span class="ic" aria-hidden="true">{ICON[t.icon] ?? '•'}</span><div><strong>{t.mode}</strong><p set:html={esc(t.text) + sup(t.src)} /></div></li>)}</ul>
-      </section>
-
-      <section id="hebergement" class="mod">
-        <h2>🛏️ Où dormir</h2>
-        <ul class="rows">{(g.stays ?? []).map((t: any) => <li><div><strong>{t.type}</strong><p set:html={esc(t.note) + sup(t.src)} /></div></li>)}</ul>
-      </section>
-
-      <section id="incontournables" class="mod">
-        <h2>📍 Incontournables</h2>
-        <ul class="grid">{(g.mustSee ?? []).map((h: any) => <li><strong>{h.name}</strong><span set:html={esc(h.note) + sup(h.src)} /></li>)}</ul>
-      </section>
-
-      <section id="gastronomie" class="mod">
-        <h2>🍽️ Gastronomie</h2>
-        <ul class="grid">{(g.food ?? []).map((h: any) => <li><strong>{h.name}</strong><span set:html={esc(h.note) + sup(h.src)} /></li>)}</ul>
-      </section>
-
-      <section id="culture" class="mod"><h2>🤝 Culture et savoir-vivre</h2><ul set:html={list(g.culture)} /></section>
-
-      <section id="lois" class="mod">
-        <h2>⚖️ Lois et interdits</h2>
-        <div class="pane pane--alert"><ul set:html={list(g.laws)} /></div>
-        <a class="btn btn--outline" href="https://www.diplomatie.gouv.fr/fr/information-par-pays/etats-unis/" target="_blank" rel="noopener noreferrer">Conseils aux voyageurs de France Diplomatie</a>
-      </section>
-
-      <section id="risques" class="mod">
-        <h2>⚠️ Risques et alertes</h2>
-        <div class="alerts">{(g.risks ?? []).map((r: any) => <div class="alert"><strong>{r.title}</strong><p set:html={esc(r.text) + sup(r.src)} /></div>)}</div>
-      </section>
-
-      <section id="urgences" class="mod">
-        <h2>🆘 Urgences</h2>
-        <ul class="rows">{(g.emergency?.numbers ?? []).map((e: any) => <li><span class="num">{e.number}</span><div><strong>{e.label}</strong></div></li>)}</ul>
-        <button type="button" class="btn btn--accent" data-copy={emergencyText}>Copier les numéros d'urgence</button>
-        <ul class="contacts">{(g.emergency?.contacts ?? []).map((c: any) => <li><strong>{c.label}</strong><span set:html={esc(c.detail) + sup(c.src)} /></li>)}</ul>
-      </section>
-
-      <section id="eco" class="mod"><h2>🌱 Tourisme responsable</h2><ul set:html={list(g.eco)} /></section>
-
-      <section id="notes" class="mod">
-        <h2>📝 Mes notes</h2>
-        <label class="sr" for="notes-area">Mes notes pour {g.name}</label>
-        <textarea id="notes-area" rows="5" placeholder="Adresses, idées, réservations…" data-notes={Astro.params.slug}></textarea>
-        <p class="muted small">Tes notes restent sur cet appareil, rien n'est envoyé.</p>
-      </section>
-
-      <section id="ressources" class="mod">
-        <h2>🔗 Ressources officielles</h2>
-        <div class="links">{(g.officialLinks ?? []).map((l: any) => <a class="btn btn--outline" href={l.url} target="_blank" rel="noopener noreferrer">{l.label}</a>)}</div>
-        <h3 class="srch">Sources</h3>
-        <ol class="sources">{(g.sources ?? []).map((s: any, i: number) => <li id={`src-${i}`}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a>, consulté le {s.consultedAt}</li>)}</ol>
-      </section>
-    </main>
+    <div class="toolbar__actions">
+      <a href="/destinations/etats-unis/" class="btn btn--outline">Guide États-Unis</a>
+      <button type="button" class="btn btn--accent" data-print>Enregistrer en PDF</button>
+    </div>
   </div>
-  <div class="toast" role="status" aria-live="polite" hidden></div>
+
+  <article class="doc">
+    <header class="top">
+      {g.hero && <img src={g.hero.src} alt={g.hero.alt} class="top__img" />}
+      <div class="top__shade"></div>
+      <div class="top__bar"><span class="brand"><img src="/logo-buddfly.png" alt="" width="26" height="26" />Budd&amp;Fly</span><span>Guide gratuit · {consulted}</span></div>
+      <div class="top__title">
+        <span class="top__kicker">{g.region} · {g.country}</span>
+        <h1>{g.name}</h1>
+        <p>Le guide pour préparer ton voyage</p>
+      </div>
+      {g.hero?.credit && <a class="top__credit" href={g.hero.credit.url} rel="noopener">Photo : {g.hero.credit.author}, {g.hero.credit.license}</a>}
+    </header>
+
+    <p class="lead">{g.summary}</p>
+
+    <dl class="facts">
+      {g.facts.map((f: any) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+    </dl>
+
+    <section class="block">
+      <h2>Quand partir à {g.name}</h2>
+      <div class="cols2">
+        <div class="box"><h3>La bonne saison</h3><ul>{g.seasons.best.map((s: any) => <li>{s.text}</li>)}</ul><Src list={srcs(g.seasons.best)} /></div>
+        <div class="box"><h3>À savoir avant de réserver</h3><ul>{g.seasons.avoid.map((s: any) => <li>{s.text}</li>)}</ul><Src list={srcs(g.seasons.avoid)} /></div>
+      </div>
+    </section>
+
+    <section class="block cols2">
+      <div class="box"><h3>Entrée et formalités</h3><ul>{g.checklist.documents.map((s: any) => <li>{s.text}</li>)}</ul><Src list={srcs(g.checklist.documents)} /></div>
+      <div class="box"><h3>Santé</h3><ul>{g.checklist.health.map((s: any) => <li>{s.text}</li>)}</ul><Src list={srcs(g.checklist.health)} /></div>
+    </section>
+
+    {free && <p class="tip"><strong>Le bon plan gratuit · le {free.mode}.</strong> {free.text}</p>}
+
+    <section class="block">
+      <h2>Les incontournables</h2>
+      <div class="places">
+        {g.mustSee.map((m: any, i: number) => (
+          <div class="place"><span class="place__n">{String(i + 1).padStart(2, '0')}</span><div><h3 class="place__name">{m.name}</h3><p>{m.note}</p></div></div>
+        ))}
+      </div>
+      <Src list={srcs(g.mustSee)} />
+    </section>
+
+    <section class="block">
+      <h2>Où dormir</h2>
+      <dl class="rows">{g.stays.map((s: any) => <div><dt>{s.type}</dt><dd>{s.note}</dd></div>)}</dl>
+      <Src list={srcs(g.stays)} />
+    </section>
+
+    <section class="block">
+      <h2>Se déplacer</h2>
+      <dl class="rows">{g.transport.map((t: any) => <div><dt>{t.mode}</dt><dd>{t.text}</dd></div>)}</dl>
+      <Src list={srcs(g.transport)} />
+    </section>
+
+    <section class="block">
+      <h2>À table</h2>
+      <dl class="rows">{g.food.map((f: any) => <div><dt>{f.name}</dt><dd>{f.note}</dd></div>)}</dl>
+      <Src list={srcs(g.food)} />
+    </section>
+
+    <section class="block cols2">
+      <div class="box"><h3>Argent et budget</h3><ul>{g.money.map((s: any) => <li>{s.text}</li>)}</ul><Src list={srcs(g.money)} /></div>
+      <div class="box"><h3>Téléphone et électricité</h3><ul>{g.connectivity.map((s: any) => <li>{s.text}</li>)}</ul><Src list={srcs(g.connectivity)} /></div>
+    </section>
+
+    <section class="block">
+      <h2>Sécurité et règles</h2>
+      <div class="cols2">
+        <div class="box box--warn"><h3>Risques à connaître</h3><ul>{g.risks.map((r: any) => <li><strong>{r.title} :</strong> {r.text}</li>)}</ul><Src list={srcs(g.risks)} /></div>
+        <div>
+          <div class="box"><h3>Lois et interdits</h3><ul>{g.laws.map((s: any) => <li>{s.text}</li>)}</ul><Src list={srcs(g.laws)} /></div>
+          <div class="box gap"><h3>Savoir-vivre</h3><ul>{g.culture.map((s: any) => <li>{s.text}</li>)}</ul><Src list={srcs(g.culture)} /></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block cols2">
+      <div class="box">
+        <h3>Urgences</h3>
+        <ul class="nums">{g.emergency.numbers.map((e: any) => <li><a href={`tel:${e.number.replace(/[^\d+]/g, '')}`}>{e.number}</a> {e.label}</li>)}</ul>
+        {g.emergency.contacts.map((c: any) => <p class="contact"><strong>{c.label}</strong><br />{c.detail}</p>)}
+        <Src list={srcs(g.emergency.numbers, g.emergency.contacts)} />
+      </div>
+      <div class="box"><h3>Voyager responsable</h3><ul>{g.eco.map((s: any) => <li>{s.text}</li>)}</ul><Src list={srcs(g.eco)} /></div>
+    </section>
+
+    <section class="block">
+      <h2>Liens officiels</h2>
+      <ul class="links">{g.officialLinks.map((l: any) => <li><a href={l.url} target="_blank" rel="noopener">{l.label}</a></li>)}</ul>
+    </section>
+
+    <section class="block sources">
+      <h3>Toutes les sources ({g.sources.length})</h3>
+      <ol>{g.sources.map((s: any) => <li><a href={s.url} target="_blank" rel="noopener">{s.label}</a> · consultée le {frDate(s.consultedAt)}</li>)}</ol>
+      <p class="legal">Informations vérifiées aux dates indiquées. Les conditions d'entrée et de sécurité peuvent changer : vérifie la page France Diplomatie avant de partir. Guide gratuit, ne peut être vendu. © Budd&amp;Fly · buddandfly.com</p>
+    </section>
+  </article>
+  <div class="wm" aria-hidden="true" style={wmStyle}></div>
 </Base>
 
 <script>
-  const toast = document.querySelector<HTMLElement>('.toast')!;
-  let t: number | undefined;
-  const say = (m: string) => { toast.textContent = m; toast.hidden = false; clearTimeout(t); t = window.setTimeout(() => (toast.hidden = true), 1800); };
-  document.querySelectorAll<HTMLAnchorElement>('.toc a[href^="#"]').forEach((a) => a.addEventListener('click', () => say(a.textContent?.trim() ?? '')));
-  const copy = document.querySelector<HTMLButtonElement>('[data-copy]');
-  copy?.addEventListener('click', async () => { try { await navigator.clipboard.writeText(copy.dataset.copy ?? ''); say('Numéros copiés'); } catch { say(copy.dataset.copy ?? ''); } });
-  const fav = document.querySelector<HTMLButtonElement>('[data-fav]')!;
-  const read = () => { try { return JSON.parse(localStorage.getItem('favorite-guides') ?? '[]') as string[]; } catch { return []; } };
-  const paint = () => { const on = read().includes(fav.dataset.fav!); fav.setAttribute('aria-pressed', String(on)); fav.textContent = on ? '♥ Dans mes favoris' : '♡ Ajouter à mes favoris'; };
-  fav.addEventListener('click', () => { const l = read(); const i = l.indexOf(fav.dataset.fav!); i < 0 ? l.push(fav.dataset.fav!) : l.splice(i, 1); try { localStorage.setItem('favorite-guides', JSON.stringify(l)); } catch {} paint(); say(i < 0 ? 'Ajouté aux favoris' : 'Retiré des favoris'); });
-  paint();
-  const notes = document.querySelector<HTMLTextAreaElement>('[data-notes]')!;
-  const key = `travel-notes-${notes.dataset.notes}`;
-  try { notes.value = localStorage.getItem(key) ?? ''; } catch {}
-  notes.addEventListener('input', () => { try { localStorage.setItem(key, notes.value); } catch {} });
+  document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
 </script>
 
 <style>
-  .hero { background: linear-gradient(135deg, #0a4a22, #0f6b32 55%, #4fcb5c); color: #fff; padding: 28px 0 40px; }
-  .back { color: #fff; font-weight: 600; text-decoration: none; font-size: 14px; }
-  .badges, .themes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-  .badge { background: rgba(255,255,255,.16); border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 600; }
-  .theme { border: 1px solid rgba(255,255,255,.6); border-radius: 999px; padding: 4px 12px; font-size: 13px; }
-  .hero h1 { font-size: clamp(48px, 8vw, 88px); margin-top: 14px; }
-  .lead { font-size: 19px; max-width: 62ch; margin-top: 8px; }
-  .fav { margin-top: 20px; background: #fff; color: #0f6b32; border: 0; border-radius: 12px; padding: 12px 18px; font: inherit; font-weight: 700; cursor: pointer; }
-  .layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 40px; padding-top: 32px; padding-bottom: 64px; }
-  .toc { position: sticky; top: 16px; align-self: start; display: flex; flex-direction: column; gap: 14px; }
-  .toc ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 2px; }
-  .toc a { display: flex; gap: 10px; padding: 7px 10px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: 15px; }
-  .toc a:hover { background: var(--sand); }
-  .mods { display: grid; gap: 22px; min-width: 0; }
-  .mod { border: 1px solid var(--line); border-radius: 20px; padding: 24px; scroll-margin-top: 16px; }
-  .mod h2 { font-size: 28px; margin-bottom: 14px; }
-  .mod h3 { font-family: var(--sans); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 14px 0 6px; }
-  .mod ul { padding-left: 1.1em; margin: 0; display: grid; gap: 6px; }
-  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 0; }
-  .facts dt { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
-  .facts dd { margin: 2px 0 0; font-weight: 600; }
-  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-  .cards3, .grid { list-style: none; padding: 0 !important; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px !important; }
-  .cards3 li, .grid li { background: var(--sand); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 4px; }
-  .grid a { color: var(--accent); text-decoration: none; }
-  .checks { list-style: none; padding: 0 !important; }
-  .checks li::before { content: '☐ '; color: var(--accent); font-weight: 700; }
-  .pane { border-radius: 12px; padding: 14px 16px; }
-  .pane h3 { margin-top: 0; }
-  .pane--ok { background: #eef4ee; }
-  .pane--warn, .pane--alert { background: #fdeedf; margin-bottom: 14px; }
-  .rows { list-style: none; padding: 0 !important; }
-  .rows li { display: flex; gap: 14px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--line); }
-  .rows p { margin: 2px 0 0; color: var(--ink-soft); }
-  .ic { font-size: 22px; }
-  .num { font-family: var(--serif); font-size: 28px; color: #b42318; min-width: 70px; }
-  .alerts { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
-  .alert { background: #fff6d6; border: 1px solid #f2d36b; border-radius: 12px; padding: 14px; }
-  .alert p { margin: 4px 0 0; }
-  .contacts { list-style: none; padding: 0 !important; margin-top: 14px !important; }
-  .contacts li { display: flex; flex-direction: column; }
-  textarea { width: 100%; border: 1px solid #b9b9b4; border-radius: 12px; padding: 12px; font: inherit; font-size: 16px; }
-  .links { display: flex; flex-wrap: wrap; gap: 10px; }
-  .sources { font-size: 13px; color: var(--muted); display: grid; gap: 4px; }
-  sup a { color: var(--accent); text-decoration: none; font-size: 11px; }
-  .small { font-size: 13px; }
-  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-  .toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--ink); color: #fff; padding: 10px 18px; border-radius: 999px; font-weight: 600; z-index: 100; }
-  @media (max-width: 860px) {
-    .layout { grid-template-columns: minmax(0, 1fr); }
-    .toc { position: static; }
-    .toc ol { grid-template-columns: 1fr 1fr; }
-    .cols2 { grid-template-columns: minmax(0, 1fr); }
-    .mod { padding: 18px; }
+  :global(body) { background: #eceae5; }
+  .toolbar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; padding: 12px max(16px, env(safe-area-inset-left, 0px)); background: #fff; border-bottom: 1px solid var(--line); font-size: 14px; }
+  .toolbar__text { display: flex; flex-direction: column; min-width: 0; }
+  .toolbar__text span { color: var(--muted); }
+  .toolbar__actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  .toolbar .btn { min-height: 42px; padding: 0 16px; }
+
+  .doc { width: 210mm; max-width: 100%; margin: 24px auto 64px; background: #fff; padding: 12mm 13mm; box-shadow: 0 6px 24px rgba(0,0,0,.08); font-size: 9.5pt; line-height: 1.45; color: var(--ink); }
+  .doc h2 { font-size: 16pt; margin: 0 0 8px; line-height: 1.15; }
+  .doc h3 { font-family: var(--sans); font-size: 7.5pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 4px; }
+  .doc ul { margin: 2px 0; padding-left: 1.05em; }
+  .doc li + li { margin-top: 3px; }
+  .block { margin-top: 7mm; }
+  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; align-items: start; }
+  .doc :global(.src) { font-size: 7pt; color: var(--muted); margin-top: 6px; }
+
+  .top { position: relative; height: 66mm; margin: -12mm -13mm 0; color: #fff; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; background: var(--night); }
+  .top__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .top__shade { position: absolute; inset: 0; background: linear-gradient(rgba(20,24,22,.35), rgba(20,24,22,.05) 45%, rgba(20,24,22,.72)); }
+  .top__bar { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 7mm 13mm 0; font-size: 7.5pt; letter-spacing: .14em; text-transform: uppercase; }
+  .brand { display: flex; align-items: center; gap: 7px; font-family: var(--serif); font-size: 13pt; letter-spacing: 0; text-transform: none; }
+  .brand img { border-radius: 7px; }
+  .top__title { position: relative; padding: 0 13mm 8mm; }
+  .top__kicker { font-size: 7.5pt; letter-spacing: .2em; text-transform: uppercase; }
+  .top__title h1 { font-size: 40pt; line-height: 1; margin: 2px 0 3px; }
+  .top__title p { font-family: var(--serif); font-style: italic; font-size: 12pt; }
+  .top__credit { position: absolute; right: 5mm; bottom: 2.5mm; font-size: 6pt; opacity: .85; color: #fff; text-decoration: none; }
+
+  .lead { font-family: var(--serif); font-size: 13pt; line-height: 1.4; margin-top: 6mm; }
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 5mm; margin: 5mm 0 0; }
+  .facts div { border-top: 1px solid var(--line); padding: 5px 0; }
+  .facts dt { font-size: 7pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .facts dd { margin: 0; font-weight: 600; }
+
+  .box { background: var(--sand); padding: 9px 11px; }
+  .box.gap { margin-top: 6mm; }
+  .box--warn { background: #fdf6e3; border-left: 3px solid #c99a16; }
+  .tip { margin-top: 6mm; padding: 8px 11px; border-left: 3px solid var(--accent); background: #f1f7f3; }
+
+  .places { display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; }
+  .place { display: grid; grid-template-columns: 9mm 1fr; gap: 2mm; border-top: 1px solid var(--line); padding: 3mm 0; }
+  .place__n { font-family: var(--serif); font-size: 14pt; color: var(--accent); line-height: 1.1; }
+  .doc .place__name { font-family: var(--serif); font-size: 12pt; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink); margin: 0 0 2px; }
+
+  .rows { margin: 0; }
+  .rows div { display: grid; grid-template-columns: 40mm 1fr; gap: 4mm; border-top: 1px solid var(--line); padding: 2.5mm 0; }
+  .rows dt { font-weight: 700; }
+  .rows dd { margin: 0; }
+
+  .nums { list-style: none; padding: 0 !important; }
+  .nums a { font-family: var(--serif); font-size: 13pt; color: var(--accent); text-decoration: none; margin-right: 6px; }
+  .contact { margin-top: 6px; }
+  .links { columns: 2; column-gap: 6mm; }
+  .links a { color: var(--accent); font-weight: 600; }
+  .sources ol { font-size: 7.5pt; color: var(--ink-soft); columns: 2; column-gap: 6mm; padding-left: 1.8em; margin: 0; }
+  .sources li { break-inside: avoid; }
+  .sources a { color: inherit; text-decoration: none; }
+  .legal { margin-top: 5mm; font-size: 6.5pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 3px; }
+
+  .wm { display: none; }
+  @page { size: A4; margin: 10mm 0 12mm; }
+  @page :first { margin-top: 0; }
+  @media print {
+    :global(body) { background: #fff; }
+    .toolbar { display: none; }
+    .doc { width: 210mm; margin: 0; box-shadow: none; padding: 0 13mm; }
+    .top { margin: 0 -13mm; }
+    .doc h2, .doc h3 { break-after: avoid; }
+    .box, .place, .rows div, .tip, .facts div, .sources li { break-inside: avoid; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .wm { display: block; position: fixed; inset: 0; z-index: 50; pointer-events: none; background-repeat: repeat; background-size: 250px 160px; }
+  }
+  @media screen and (max-width: 760px) {
+    .doc { margin: 0; padding: 16px; font-size: 16px; line-height: 1.55; box-shadow: none; }
+    .doc h2 { font-size: 24px; }
+    .doc h3 { font-size: 11px; }
+    .top { height: 240px; margin: -16px -16px 0; }
+    .top__bar { padding: 14px 16px 0; font-size: 10px; }
+    .top__title { padding: 0 16px 16px; }
+    .top__title h1 { font-size: 44px; }
+    .top__title p { font-size: 17px; }
+    .lead { font-size: 19px; margin-top: 18px; }
+    .block { margin-top: 32px; }
+    .cols2, .places { grid-template-columns: 1fr; gap: 16px; }
+    .box.gap { margin-top: 16px; }
+    .facts { grid-template-columns: 1fr 1fr; gap: 0 14px; }
+    .facts dt { font-size: 10px; }
+    .rows div { grid-template-columns: 1fr; gap: 2px; padding: 10px 0; }
+    .place { grid-template-columns: 36px 1fr; padding: 12px 0; }
+    .doc .place__name { font-size: 19px; }
+    .place__n { font-size: 20px; }
+    .links, .sources ol { columns: 1; }
+    .sources ol { font-size: 13px; }
+    .doc :global(.src), .legal { font-size: 12px; }
+    .toolbar { position: static; }
+    .toolbar .btn { flex: 1 1 auto; }
   }
 </style>

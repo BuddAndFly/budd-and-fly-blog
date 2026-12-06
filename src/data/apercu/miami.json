@@ -3,6 +3,15 @@
   "country": "États-Unis",
   "countryCode": "US",
   "region": "Floride",
+  "hero": {
+    "src": "/images/apercu/miami.jpg",
+    "alt": "Panorama de South Beach à Miami Beach",
+    "credit": {
+      "author": "Matt H. Wade",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:MiamiSouthBeachPanoramaEdit.jpg"
+    }
+  },
   "timezone": {
     "iana": "America/New_York",
     "short": "Paris −6 h",
@@ -21,6 +30,43 @@
     "Gastronomie"
   ],
   "summary": "Entre l'Atlantique et la baie de Biscayne, Miami aligne plages de sable blanc et façades Art déco à South Beach. Tu passes du café cubain de Little Havana aux fresques de Wynwood. À moins d'une heure, les Everglades et le parc national de Biscayne t'ouvrent marais, mangroves et récifs coralliens.",
+  "facts": [
+    {
+      "label": "Meilleure période",
+      "value": "Novembre à avril (saison sèche)",
+      "src": 37
+    },
+    {
+      "label": "Langues",
+      "value": "Anglais et espagnol",
+      "src": 37
+    },
+    {
+      "label": "Monnaie",
+      "value": "Dollar américain (USD)",
+      "src": null
+    },
+    {
+      "label": "Décalage",
+      "value": "−6 h avec Paris (−5 h quelques semaines par an)",
+      "src": 8
+    },
+    {
+      "label": "Taxe sur les achats",
+      "value": "7 % ajoutés au prix affiché",
+      "src": 19
+    },
+    {
+      "label": "Prises",
+      "value": "Types A et B, 120 V",
+      "src": 40
+    },
+    {
+      "label": "Urgences",
+      "value": "911",
+      "src": 4
+    }
+  ],
   "languages": {
     "text": "À la maison, 70 % des habitants de Miami parlent espagnol et 23 % anglais (chiffres 2015). C'est la deuxième ville des États-Unis à majorité hispanophone, après El Paso.",
     "src": 37
