@@ -9,9 +9,8 @@ import Share from '@/components/Share.astro';
 import GuideCard from '@/components/GuideCard.astro';
 import { buildProgram, stepsLine } from '@/lib/program';
 import { MONTHS, RATING_LABEL } from '@/data/site';
-import { getArticles, getDestinations, isDraft, profileLabel, frDate, missingChecks, type Destination } from '@/lib/content';
+import { getArticles, getDestinations, isDraft, frDate, missingChecks, type Destination } from '@/lib/content';
 import { SITE } from '@/data/site';
-import { PROFILES } from '@/data/visa';
 import { continentOf, CONTINENT_MIN } from '@/data/continents';
 
 export async function getStaticPaths() {
@@ -213,7 +212,7 @@ const essentials = [
               <span class="city__body">
                 <span class="city__name">{c.name}</span>
                 <span class="row__meta">{c.summary}</span>
-                <span class="city__meta"><span class="tag">{c.for.map(profileLabel).join(' · ')}</span><span class="row__meta">{c.nights}</span></span>
+                <span class="city__meta"><span class="row__meta">{c.nights}</span></span>
               </span>
             </a>
           ))}
@@ -246,7 +245,7 @@ const essentials = [
           <h2>Itinéraires</h2>
           {g.itineraries.map((it) => (
             <details class="itin" open={it.days === 10}>
-              <summary><span class="serif">{it.days} jours</span> · {it.title} <span class="tag">{it.for.map(profileLabel).join(' · ')}</span></summary>
+              <summary><span class="serif">{it.days} jours</span> · {it.title}</summary>
               <ol>{it.steps.map((s) => <li><span class="itin__days">{s.days}</span><strong>{s.place}</strong><span>{s.note}</span></li>)}</ol>
             </details>
           ))}
@@ -372,10 +371,6 @@ const essentials = [
         <label class="field">Mois de départ
           <select name="mois" data-next-month>{g.months.map((_, i) => <option value={i} selected={i === planMonth}>{['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'][i]}</option>)}</select>
         </label>
-        <label class="field">Ton style
-          <select name="profil"><option value="">Peu importe</option>{Object.entries(PROFILES).map(([id, p]) => <option value={id}>{p.name}</option>)}</select>
-        </label>
-        <a href="/profil-voyageur/" class="small-link">Je ne sais pas : faire le test du profil (3 min)</a>
         <button class="btn btn--outline btn--block" type="submit">Créer mon guide personnalisé</button>
       </form>
 

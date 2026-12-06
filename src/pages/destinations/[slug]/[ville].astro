@@ -2,7 +2,7 @@
 import { webpSet } from '@/lib/img';
 import Base from '@/layouts/Base.astro';
 import Credit from '@/components/Credit.astro';
-import { getArticles, getDestinations, isDraft, profileLabel, frDate, mentions, type Destination } from '@/lib/content';
+import { getArticles, getDestinations, isDraft, frDate, mentions, type Destination } from '@/lib/content';
 import { SITE } from '@/data/site';
 import Share from '@/components/Share.astro';
 
@@ -64,7 +64,6 @@ const jsonLd = [
 
   <div class="narrow body">
     <p class="lead">{c.summary}</p>
-    <p class="for"><span class="kicker">Idéal pour</span> {c.for.map(profileLabel).join(' · ')}</p>
 
     <section>
       <h2>À voir</h2>

@@ -5,7 +5,6 @@
  * Le même contenu est servi en JSON pour l'appli : /apercu/<slug>.json
  */
 import Base from '@/layouts/Base.astro';
-import { PROFILES } from '@/data/visa';
 
 const files = import.meta.glob('/src/data/apercu/*.json', { eager: true }) as Record<string, { default: any }>;
 export function getStaticPaths() {
@@ -19,7 +18,7 @@ const sections = [
   ['argent', 'Argent et connectivité', '💳'], ['transports', 'Se déplacer', '🚇'], ['hebergement', 'Où dormir', '🛏️'],
   ['incontournables', 'Incontournables', '📍'], ['gastronomie', 'Gastronomie', '🍽️'], ['culture', 'Culture et savoir-vivre', '🤝'],
   ['lois', 'Lois et interdits', '⚖️'], ['risques', 'Risques et alertes', '⚠️'], ['urgences', 'Urgences', '🆘'],
-  ['eco', 'Tourisme responsable', '🌱'], ['profils', 'Pour quel voyageur ?', '🧳'], ['notes', 'Mes notes', '📝'], ['ressources', 'Ressources officielles', '🔗'],
+  ['eco', 'Tourisme responsable', '🌱'], ['notes', 'Mes notes', '📝'], ['ressources', 'Ressources officielles', '🔗'],
 ] as const;
 const ICON: Record<string, string> = { metro: '🚇', bus: '🚌', train: '🚆', taxi: '🚕', velo: '🚲', voiture: '🚗', bateau: '⛴️', pied: '🚶' };
 const sup = (n?: number) => (n == null ? '' : `<sup><a href="#src-${n}">[${n + 1}]</a></sup>`);
@@ -130,11 +129,6 @@ const emergencyText = (g.emergency?.numbers ?? []).map((e: any) => `${e.label} :
       </section>
 
       <section id="eco" class="mod"><h2>🌱 Tourisme responsable</h2><ul set:html={list(g.eco)} /></section>
-
-      <section id="profils" class="mod">
-        <h2>🧳 Pour quel voyageur ?</h2>
-        <ul class="grid">{Object.entries(g.profiles ?? {}).map(([id, txt]) => <li><a href={`/profil-voyageur/${id}/`}><strong>{(PROFILES as any)[id]?.name ?? id}</strong></a><span>{txt as string}</span></li>)}</ul>
-      </section>
 
       <section id="notes" class="mod">
         <h2>📝 Mes notes</h2>

@@ -1,7 +1,7 @@
 ---
 /**
  * Guide A4 compact (1 à 4 pages), lisible aussi à l'écran sur téléphone.
- * Personnalisé dans le navigateur avec ?duree=10&mois=3&profil=souvenirs (aucune donnée envoyée).
+ * Personnalisé dans le navigateur avec ?duree=10&mois=3 (aucune donnée envoyée).
  * scripts/pdf.mjs en tire le PDF prêt à télécharger (/pdf/<pays>.pdf, 10 jours).
  * Non indexée : c'est la page guide qui doit apparaître dans Google.
  */
@@ -9,7 +9,7 @@ import QRCode from 'qrcode';
 import { readFileSync } from 'node:fs';
 import { smallSrc } from '@/lib/img';
 import Base from '@/layouts/Base.astro';
-import { getDestinations, profileLabel, frDate, type Destination } from '@/lib/content';
+import { getDestinations, frDate, type Destination } from '@/lib/content';
 import { MONTHS, RATING_LABEL, SITE } from '@/data/site';
 import { EARLY_ACCESS } from '@/data/early-access.mjs';
 
@@ -116,11 +116,11 @@ const progData = {
       <h2>Les étapes</h2>
       <div class="cities">
         {g.cities.map((c) => (
-          <div class="city" data-city-for={c.for.join(' ')}>
+          <div class="city">
             {c.photo && <img src={smallSrc(c.photo.src)} alt={c.photo.alt} />}
             <div>
-              <h3 class="city__name">{c.name} <span class="badge">Pour toi</span></h3>
-              <p class="muted">{c.nights} · {c.for.map(profileLabel).join(', ')}</p>
+              <h3 class="city__name">{c.name}</h3>
+              <p class="muted">{c.nights}</p>
               <p>{cut(c.summary, 170)}</p>
               <p><strong>À voir :</strong> {c.see.map((s) => s.name).join(' · ')}{c.hidden.length > 0 && <> · <em>moins connu : {c.hidden.slice(0, 2).map((s) => s.name).join(', ')}</em></>}</p>
               <p><strong>Dormir :</strong> {cut(c.sleep, 110)}</p>
@@ -173,8 +173,8 @@ const progData = {
         <ul class="boxes">{g.checklist.slice(0, 8).map((c) => <li>{c}</li>)}</ul>
       </div>
       <div class="qrs">
-        <div class="qr"><Fragment set:html={qrGuide} /><p><strong>Le guide en ligne</strong><br />Toujours à jour, avec les sources.</p></div>
-        <div class="qr"><Fragment set:html={qrApp} /><p><strong>Envie de partir à deux&nbsp;?</strong><br />Deviens testeur de l'appli Budd&amp;Fly.</p></div>
+        <div class="qr"><Fragment set:html={qrGuide} /><p><strong>Le guide en ligne</strong><br />Toujours à jour, avec les sources.</p><a class="qr__link" href={guideUrl}>{guideUrl.replace(/^https?:\/\//, '')}</a></div>
+        <div class="qr"><Fragment set:html={qrApp} /><p><strong>Envie de partir à deux&nbsp;?</strong><br />Deviens testeur de l'appli Budd&amp;Fly.</p><a class="qr__link" href={EARLY_ACCESS.url}>Répondre au questionnaire testeur</a></div>
         <p class="legal" data-guide-url={guideUrl}>Informations vérifiées aux dates indiquées ; les conditions d'entrée et de sécurité peuvent changer : vérifie la page France Diplomatie avant de partir. Guide gratuit, ne peut être vendu. © Budd&amp;Fly · buddandfly.com</p>
       </div>
     </section>
@@ -183,15 +183,13 @@ const progData = {
 </Base>
 
 <script>
-  import { PROFILES } from '@/data/visa';
   import { buildProgram, clampDays, stepsLine, type ProgData } from '@/lib/program';
   const MONTH_NAMES = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   const q = new URLSearchParams(location.search);
-  const profile = q.get('profil') ?? '';
+  const profile = '';
   const month = q.get('mois');
   const N = clampDays(q.get('duree'));
   const parts: string[] = [];
-  if (profile && profile in PROFILES) parts.push(`Pour un ${PROFILES[profile as keyof typeof PROFILES].name.toLowerCase()}`);
   parts.push(`${N} jours`);
   if (month !== null && MONTH_NAMES[Number(month)]) parts.push(`en ${MONTH_NAMES[Number(month)]}`);
   const line = document.querySelector('[data-for-line]');
@@ -202,11 +200,6 @@ const progData = {
     const note = document.querySelector('[data-month-note]');
     if (note && cell) note.textContent = ` · Ton mois : ${cell.getAttribute('title')}`;
   }
-  // Étapes qui correspondent au profil choisi.
-  document.querySelectorAll<HTMLElement>('[data-city-for]').forEach((el) => {
-    const f = (el.dataset.cityFor ?? '').split(' ');
-    el.classList.toggle('match', !!profile && (f.includes(profile) || f.includes('tous')));
-  });
   // Programme jour par jour pour la durée choisie (src/lib/program.ts).
   const data = JSON.parse(document.getElementById('prog-data')?.textContent ?? '{}') as ProgData;
   const prog = buildProgram(data, N, profile);
@@ -307,6 +300,7 @@ const progData = {
   .qrs { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; align-content: center; }
   .qr { display: flex; flex-direction: column; gap: 6px; align-items: center; text-align: center; font-size: 8pt; }
   .qr :global(svg) { width: 26mm; height: 26mm; }
+  .qr__link { color: var(--accent); font-weight: 600; text-decoration: underline; word-break: break-all; }
   .legal { grid-column: 1 / -1; font-size: 6.5pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 3px; }
 
   .wm { display: none; }
