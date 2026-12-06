@@ -7,6 +7,25 @@ import { createHash } from 'node:crypto';
 import { readFile, writeFile, readdir, mkdir, copyFile, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join, extname } from 'node:path';
+import { PDFDocument } from 'pdf-lib';
+
+// Marque Budd&Fly : pied de page sur chaque page (logo, propriété, adresse du guide, numéro de page) et métadonnées du fichier.
+// Le filigrane en diagonale est dessiné par la page imprimable elle-même (imprimer.astro).
+const LOGO = (await readFile('public/logo-buddfly.png')).toString('base64');
+const footer = (name, slug) => `<div style="width:100%;margin:0 13mm;padding-top:2mm;border-top:0.5px solid #e5e5e1;display:flex;align-items:center;gap:6px;font-family:Helvetica,Arial,sans-serif;font-size:7px;color:#62625d;-webkit-print-color-adjust:exact">
+  <img src="data:image/png;base64,${LOGO}" style="width:11px;height:11px">
+  <span style="flex:1"><b style="color:#0f6b32">Budd&amp;Fly</b> · Guide ${name} · propriété de BUDDANDFLY SAS · buddandfly.com/destinations/${slug}/ · guide gratuit, reproduction et revente interdites</span>
+  <span><span class="pageNumber"></span>/<span class="totalPages"></span></span></div>`;
+async function brand(pdf, name, slug) {
+  const doc = await PDFDocument.load(pdf);
+  doc.setTitle(`Guide de voyage ${name} · Budd&Fly`);
+  doc.setAuthor('Budd&Fly (BUDDANDFLY SAS)');
+  doc.setSubject(`Guide gratuit Budd&Fly. Propriété de BUDDANDFLY SAS. Original : https://buddandfly.com/destinations/${slug}/`);
+  doc.setKeywords(['Budd&Fly', 'buddandfly.com', name, 'guide de voyage', '© BUDDANDFLY SAS']);
+  doc.setCreator('Budd&Fly · buddandfly.com');
+  doc.setProducer('Budd&Fly · buddandfly.com');
+  return Buffer.from(await doc.save());
+}
 
 const DIST = 'dist';
 const CACHE = '.cache/pdf';
@@ -34,8 +53,9 @@ await mkdir(join(DIST, 'pdf'), { recursive: true });
 const slugs = (await readdir('src/content/destinations')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5))
   .filter((s) => existsSync(join(DIST, 'destinations', s, 'imprimer', 'index.html')));
 const limit = Number(process.env.PDF_LIMIT || 0);
+const only = process.env.PDF_ONLY?.split(','); // ex. PDF_ONLY=japon pour un essai
 const todo = [];
-for (const s of limit ? slugs.slice(0, limit) : slugs) {
+for (const s of (only ? slugs.filter((x) => only.includes(x)) : limit ? slugs.slice(0, limit) : slugs)) {
   const h = createHash('sha1').update(sharedHash).update(await readFile(`src/content/destinations/${s}.json`)).digest('hex');
   const cached = join(CACHE, `${s}.${h.slice(0, 12)}.pdf`);
   if (existsSync(cached)) await copyFile(cached, join(DIST, 'pdf', `${s}.pdf`));
@@ -51,7 +71,9 @@ if (todo.length) {
       const page = await ctx.newPage();
       try {
         await page.goto(`${base}/destinations/${job.s}/imprimer/?duree=10`, { waitUntil: 'networkidle', timeout: 60000 });
-        const pdf = await page.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true });
+        const name = JSON.parse(await readFile(`src/content/destinations/${job.s}.json`, 'utf8')).name;
+        const raw = await page.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true, headerTemplate: '<span></span>', footerTemplate: footer(name, job.s) });
+        const pdf = await brand(raw, name, job.s);
         const pages = (pdf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) ?? []).length;
         if (pages > 4) console.warn(`PDF ${job.s} : ${pages} pages (4 maximum attendu)`);
         await writeFile(job.cached, pdf);

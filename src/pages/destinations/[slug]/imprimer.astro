@@ -6,6 +6,7 @@
  * Non indexée : c'est la page guide qui doit apparaître dans Google.
  */
 import QRCode from 'qrcode';
+import { readFileSync } from 'node:fs';
 import { smallSrc } from '@/lib/img';
 import Base from '@/layouts/Base.astro';
 import { getDestinations, profileLabel, frDate, type Destination } from '@/lib/content';
@@ -23,6 +24,10 @@ const guideUrl = new URL(`/destinations/${d.id}/`, SITE.url).href;
 const qr = (u: string) => QRCode.toString(u, { type: 'svg', margin: 0, color: { dark: '#1e2421', light: '#ffffff' } });
 const [qrGuide, qrApp] = await Promise.all([qr(guideUrl), qr(EARLY_ACCESS.url)]);
 const updated = frDate(g.updatedAt);
+// Filigrane Budd&Fly imprimé sur chaque page (logo + nom, en diagonale, très léger), intégré au dessin de la page.
+const logo64 = readFileSync('public/logo-buddfly.png').toString('base64');
+const wmTile = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="160"><g transform="rotate(-28 125 80)" opacity="0.09" font-family="Helvetica, Arial, sans-serif" fill="#0f6b32" stroke="#ffffff" stroke-width="1.2" paint-order="stroke"><image href="data:image/png;base64,${logo64}" xlink:href="data:image/png;base64,${logo64}" x="28" y="58" width="30" height="30"/><text x="66" y="82" font-size="21" font-weight="700">BUDD&amp;FLY</text><text x="66" y="99" font-size="10">buddandfly.com</text></g></svg>`;
+const wmStyle = `background-image:url("data:image/svg+xml;charset=utf-8,${encodeURIComponent(wmTile)}")`;
 const chk = (s: string | null) => (s ? `vérifié le ${frDate(s)}` : 'à vérifier');
 const cut = (s: string, n: number) => (s.length > n ? s.slice(0, s.lastIndexOf(' ', n)) + '…' : s);
 const p = g.practical;
@@ -170,10 +175,11 @@ const progData = {
       <div class="qrs">
         <div class="qr"><Fragment set:html={qrGuide} /><p><strong>Le guide en ligne</strong><br />Toujours à jour, avec les sources.</p></div>
         <div class="qr"><Fragment set:html={qrApp} /><p><strong>Envie de partir à deux&nbsp;?</strong><br />Deviens testeur de l'appli Budd&amp;Fly.</p></div>
-        <p class="legal">Informations vérifiées aux dates indiquées ; les conditions d'entrée et de sécurité peuvent changer : vérifie la page France Diplomatie avant de partir. Guide gratuit, ne peut être vendu. © Budd&amp;Fly · buddandfly.com</p>
+        <p class="legal" data-guide-url={guideUrl}>Informations vérifiées aux dates indiquées ; les conditions d'entrée et de sécurité peuvent changer : vérifie la page France Diplomatie avant de partir. Guide gratuit, ne peut être vendu. © Budd&amp;Fly · buddandfly.com</p>
       </div>
     </section>
   </article>
+  <div class="wm" aria-hidden="true" style={wmStyle}></div>
 </Base>
 
 <script>
@@ -303,7 +309,8 @@ const progData = {
   .qr :global(svg) { width: 26mm; height: 26mm; }
   .legal { grid-column: 1 / -1; font-size: 6.5pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 3px; }
 
-  @page { size: A4; margin: 10mm 0 10mm; }
+  .wm { display: none; }
+  @page { size: A4; margin: 10mm 0 12mm; }
   @page :first { margin-top: 0; }
   @media print {
     :global(body) { background: #fff; }
@@ -313,6 +320,8 @@ const progData = {
     .doc h2, .doc h3 { break-after: avoid; }
     .box, .city, .progt tr, .budget, .phr, .qrs, .tip, .facts div, .months { break-inside: avoid; }
     * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    /* Répété par le navigateur sur chaque page imprimée (position fixe), au-dessus du contenu pour couvrir aussi les photos. */
+    .wm { display: block; position: fixed; inset: 0; z-index: 50; pointer-events: none; background-repeat: repeat; background-size: 250px 160px; }
   }
   @media screen and (max-width: 760px) {
     .doc { margin: 0; padding: 16px; font-size: 15px; line-height: 1.5; box-shadow: none; }
