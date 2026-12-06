@@ -5,7 +5,7 @@ description: "Trek, glaciers, volcans, plongée, surf : 15 destinations sportiv
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-03-20"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/voyage-sportif-aventure-extreme-hero.jpg"
@@ -96,4 +96,4 @@ Tu débutes ? Commence par Poon Hill, le glacier de Chalaadi, le Hooker Valley T
 
 En famille, la Norvège, le Costa Rica (tyrolienne, kayak) et l'Algarve proposent des activités encadrées et courtes, et notre guide Népal rappelle que la haute altitude peut être déconseillée aux jeunes enfants. Et si tu pars avec tes parents, ou que tu as passé l'âge de faire le malin, le même guide recommande vivement un avis médical spécialisé avant tout trek en altitude, quel que soit l'âge. Les randonnées à la journée, comme le Hooker Valley Track, Skaftafell ou le Preikestolen, permettent de doser l'effort.
 
-Il te manque un partenaire de cordée ou un binôme de plongée ? L'appli Budd&Fly, encore en test, permettra bientôt de publier ton projet et de trouver des voyageurs qui vont au même rythme que toi. Tu peux [t'inscrire comme testeur](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header). Et si tu te sens énergique ou explorateur libre dans l'âme, le [Visa voyageur](/profil-voyageur/) te le confirmera en quelques minutes. Pour la suite, lis notre [premier trek au Kirghizistan](/blog/kirghizistan-premier-trek-nomade/) et notre [Amérique du Sud en 3 mois](/blog/amerique-sud-3-mois-backpack/), fais un tour dans les guides [Asie](/guides-gratuits/asie/) et [Amérique du Sud](/guides-gratuits/amerique-du-sud/), ou regarde [où partir en octobre](/ou-partir/octobre/). La page [Préparer son voyage](/preparer/) récapitule l'assurance et les formalités. Bonnes courbatures !
+Il te manque un partenaire de cordée ou un binôme de plongée ? L'appli Budd&Fly, encore en test, permettra bientôt de publier ton projet et de trouver des voyageurs qui vont au même rythme que toi. Tu peux [t'inscrire comme testeur](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header). Et si tu te sens Expérimentateur Enthousiaste ou Aventurier Avant-Gardiste dans l'âme, le [test du profil voyageur](/profil-voyageur/) te le confirmera en trois minutes. Pour la suite, lis notre [premier trek au Kirghizistan](/blog/kirghizistan-premier-trek-nomade/) et notre [Amérique du Sud en 3 mois](/blog/amerique-sud-3-mois-backpack/), fais un tour dans les guides [Asie](/guides-gratuits/asie/) et [Amérique du Sud](/guides-gratuits/amerique-du-sud/), ou regarde [où partir en octobre](/ou-partir/octobre/). La page [Préparer son voyage](/preparer/) récapitule l'assurance et les formalités. Bonnes courbatures !

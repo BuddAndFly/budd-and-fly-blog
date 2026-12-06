@@ -5,7 +5,7 @@ description: "Ouzbékistan, Bhoutan, Mongolie, Kirghizistan, Oman, Namibie, Bén
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-03-25"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/7-destinations-improbables-hero.jpg"
@@ -87,7 +87,7 @@ Ces sept pays ont des règles très différentes, mais quelques habitudes commun
 
 ## Et toi, lequel te ressemble ?
 
-Soyons honnêtes, ces destinations ne sont pas faites pour tout le monde. Il faut aimer le confort simple et accepter les imprévus. Si tu te reconnais dans l'explorateur libre du [Visa voyageur](/profil-voyageur/), l'Asie centrale va te parler. Le stratège, lui, sera comme un poisson dans l'eau au Bhoutan, où tout est calé à l'avance, ou à Oman, très facile à préparer avec une voiture de location.
+Soyons honnêtes, ces destinations ne sont pas faites pour tout le monde. Il faut aimer le confort simple et accepter les imprévus. Si le [test du profil voyageur](/profil-voyageur/) fait de toi un Aventurier Avant-Gardiste ou un Expérimentateur Enthousiaste, l'Asie centrale va te parler. Le Créateur de Souvenirs, lui, sera comme un poisson dans l'eau au Bhoutan, où tout est organisé à l'avance, et le Tech-fluenceur du Voyage appréciera Oman, très facile à préparer avec une voiture de location.
 
 En famille, Oman et l'Ouzbékistan sont les plus simples, avec des trajets courts et de bonnes routes ou des trains. La Mongolie et la Namibie, c'est plutôt pour des enfants qui ne craignent pas les longues journées de route. Et si tu voyages avec tes parents, préfère les intersaisons (l'Ouzbékistan au printemps, Oman en hiver) et un chauffeur plutôt que la conduite sur piste.
 

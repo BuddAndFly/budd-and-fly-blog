@@ -5,7 +5,7 @@ description: "Ksamil, Himarë, Dhërmi, Butrint : la Riviera albanaise sans la f
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-01-22"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/albanie-riviera-secrete-hero.jpg"
@@ -80,7 +80,7 @@ Et puis il y a le ferry depuis Corfou, ma petite astuce pour le sud : selon notr
 
 ## À qui elle va bien, et comment prolonger
 
-En famille, choisis une base avec une plage accessible à pied et cale les sorties en dehors des heures les plus chaudes. Parle du vaccin contre la rage à ton médecin pour les enfants, comme le recommande la fiche santé, et apprends-leur à ne pas approcher les chiens errants. En solo, les bus et les auberges de la côte facilitent les rencontres, et notre article sur les [façons de se faire des amis en voyage](/blog/12-methodes-rencontres-voyageurs/) t'évitera les soirées en tête-à-tête avec ton téléphone. En couple ou entre amis, la voiture partagée prend tout son sens. Et si tu es plutôt du genre flâneur, la formule de sept jours avec deux bases seulement est faite pour toi.
+En famille, choisis une base avec une plage accessible à pied et cale les sorties en dehors des heures les plus chaudes. Parle du vaccin contre la rage à ton médecin pour les enfants, comme le recommande la fiche santé, et apprends-leur à ne pas approcher les chiens errants. En solo, les bus et les auberges de la côte facilitent les rencontres, et notre article sur les [façons de se faire des amis en voyage](/blog/12-methodes-rencontres-voyageurs/) t'évitera les soirées en tête-à-tête avec ton téléphone. En couple ou entre amis, la voiture partagée prend tout son sens. Et si tu es plutôt Créateur de Souvenirs, à savourer chaque instant sans courir, la formule de sept jours avec deux bases seulement est faite pour toi.
 
 Envie de sortir de la côte ? Le pont ottoman de Kadiut, près de Përmet, enjambe la rivière Lengarica juste à côté des sources chaudes de Benja, où l'on se baigne en plein air. C'est gratuit, peu connu, et franchement l'une des plus jolies excursions du sud. Au nord, les Alpes albanaises (Theth et Valbona) se rejoignent en minibus depuis Shkodër et par le ferry du lac de Komani, qui glisse dans un fjord de montagne. Pars avec des espèces : réseau et distributeurs ne sont pas toujours au rendez-vous là-haut. Tu peux aussi pousser chez les voisins, le [Monténégro](/destinations/montenegro/) et la [Macédoine du Nord](/destinations/macedoine-du-nord/), comme dans notre circuit [Balkans petit budget](/blog/europe-est-25-euros-jour/). Tous les pays de la région sont dans nos [guides gratuits Europe](/guides-gratuits/europe/).
 

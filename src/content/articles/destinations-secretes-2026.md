@@ -5,7 +5,7 @@ description: "Albanie, Arménie, Kirghizistan, Laos, Uruguay : 15 destinations e
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-02-10"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/destinations-secretes-2026-hero.jpg"
@@ -92,4 +92,4 @@ Relis aussi la fiche sécurité du guide juste avant le départ, pas trois mois 
 
 En famille, l'Uruguay, la Slovaquie et la Lettonie sont les plus simples. Pour un voyage senior, le Bhoutan organisé ou un séjour lent à Ohrid évitent les longues journées de route.
 
-Tu ne sais pas lequel choisir ? Fais le [test du Visa voyageur](/profil-voyageur/) pour savoir si tu es plutôt explorateur libre, énergique, flâneur ou stratège, puis promène-toi dans nos guides par continent, l'[Europe](/guides-gratuits/europe/) ou l'[Asie](/guides-gratuits/asie/) par exemple. Le plus dur, au fond, ce sera de n'en choisir qu'un.
+Tu ne sais pas lequel choisir ? Fais le [test du profil voyageur](/profil-voyageur/) pour savoir si tu es plutôt Aventurier Avant-Gardiste, Expérimentateur Enthousiaste, Créateur de Souvenirs ou Tech-fluenceur du Voyage, puis promène-toi dans nos guides par continent, l'[Europe](/guides-gratuits/europe/) ou l'[Asie](/guides-gratuits/asie/) par exemple. Le plus dur, au fond, ce sera de n'en choisir qu'un.

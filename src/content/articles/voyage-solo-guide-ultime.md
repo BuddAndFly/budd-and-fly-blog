@@ -5,7 +5,7 @@ description: "Destination, saison, budget, rencontres, sécurité et coups de bl
 category: "Voyager seul"
 status: "valide"
 publishedAt: "2026-03-10"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/voyage-solo-guide-ultime-hero.jpg"
@@ -93,4 +93,4 @@ Avant de partir, vérifie quand même l'essentiel :
 - une batterie externe et une carte SIM ou eSIM locale ;
 - tes premières nuits réservées, avec une arrivée prévue de jour.
 
-Notre page [Préparer son voyage](/preparer/) reprend chaque point en détail. Et si tu veux savoir quel voyageur tu es, et donc quelles destinations te ressemblent, le [test du Visa voyageur](/profil-voyageur/) prend deux minutes. La première fois fait un peu peur ; la deuxième, tu la prépareras déjà dans l'avion du retour.
+Notre page [Préparer son voyage](/preparer/) reprend chaque point en détail. Et si tu veux savoir quel voyageur tu es, et donc quelles destinations te ressemblent, le [test du profil voyageur](/profil-voyageur/) prend trois minutes. La première fois fait un peu peur ; la deuxième, tu la prépareras déjà dans l'avion du retour.

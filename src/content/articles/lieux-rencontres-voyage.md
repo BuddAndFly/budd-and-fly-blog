@@ -5,7 +5,7 @@ description: "Bangkok, Cusco, Uyuni, Karakol, Queenstown… 20 lieux où les ren
 category: "Voyager seul"
 status: "valide"
 publishedAt: "2026-03-12"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/lieux-rencontres-voyage-hero.jpg"
@@ -97,4 +97,4 @@ La plupart des rencontres en voyage se passent très bien. Je le dis parce que c
 4. En voyageuse solo, privilégie les dortoirs féminins et les activités de groupe encadrées. Fais confiance à ton instinct : quitter une situation gênante n'est jamais impoli.
 5. Garde ton indépendance financière. Chacun paie sa part, et personne ne garde le passeport d'un autre.
 
-L'appli Budd&Fly, encore en test, permettra bientôt de publier ton voyage avec tes dates et de voir qui sera sur place en même temps que toi. Tu peux [t'inscrire comme testeur](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header) dès maintenant. En attendant, découvre ton profil avec le [Visa voyageur](/profil-voyageur/) : l'énergique foncera vers les auberges animées, le flâneur vers des lieux comme Luang Prabang. Pour aller plus loin, il y a nos [12 méthodes pour rencontrer des voyageurs](/blog/12-methodes-rencontres-voyageurs/), notre [guide du voyage solo](/blog/voyage-solo-guide-ultime/), les guides [Asie](/guides-gratuits/asie/) et [Amérique du Sud](/guides-gratuits/amerique-du-sud/), et le calendrier [où partir en décembre](/ou-partir/decembre/). Le reste, c'est à toi de le provoquer : un « tu vas où après ? » suffit souvent.
+L'appli Budd&Fly, encore en test, permettra bientôt de publier ton voyage avec tes dates et de voir qui sera sur place en même temps que toi. Tu peux [t'inscrire comme testeur](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header) dès maintenant. En attendant, découvre ton profil avec le [test du profil voyageur](/profil-voyageur/) : l'Expérimentateur Enthousiaste foncera vers les auberges animées, le Créateur de Souvenirs vers des lieux comme Luang Prabang. Pour aller plus loin, il y a nos [12 méthodes pour rencontrer des voyageurs](/blog/12-methodes-rencontres-voyageurs/), notre [guide du voyage solo](/blog/voyage-solo-guide-ultime/), les guides [Asie](/guides-gratuits/asie/) et [Amérique du Sud](/guides-gratuits/amerique-du-sud/), et le calendrier [où partir en décembre](/ou-partir/decembre/). Le reste, c'est à toi de le provoquer : un « tu vas où après ? » suffit souvent.

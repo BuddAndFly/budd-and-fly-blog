@@ -5,7 +5,7 @@ description: "Retourner sur les lieux de son enfance, filer en train en Belgique
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-02-03"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/nostalgie-travel-retour-sources-hero.jpg"
@@ -66,8 +66,8 @@ Côté sécurité, les quatre pays sont en vigilance normale. Les pickpockets, e
 
 ## Pourquoi ces petits voyages restent si longtemps en tête
 
-Parce qu'il y a moins de logistique, il reste plus d'attention pour ce qui compte : les gens, les lieux, les conversations. Pas de décalage horaire, pas de journée perdue à récupérer, une empreinte carbone bien plus légère en train. Et puis cette envie de repartir souvent, plutôt que de tout miser sur un grand voyage par an qui porte toutes les attentes. Le profil « flâneur » de notre Visa voyageur résume bien cet esprit : trois villes bien vécues plutôt que huit survolées.
+Parce qu'il y a moins de logistique, il reste plus d'attention pour ce qui compte : les gens, les lieux, les conversations. Pas de décalage horaire, pas de journée perdue à récupérer, une empreinte carbone bien plus légère en train. Et puis cette envie de repartir souvent, plutôt que de tout miser sur un grand voyage par an qui porte toutes les attentes. Le Créateur de Souvenirs, l'un de nos quatre profils voyageurs, résume bien cet esprit : savourer chaque instant, et mesurer un voyage aux souvenirs qu'il laisse.
 
 Avec un parent âgé, choisis une seule base et des trajets courts. Une ville belge ou la capitale luxembourgeoise, où des ascenseurs publics relient les quartiers, seront bien plus reposantes qu'un circuit. En famille, le vélo aux Pays-Bas ou les rochers du Mullerthal font le bonheur des enfants. Et en solo, entre amis ou avec un compagnon de route rencontré récemment, ces escapades s'improvisent en un rien de temps.
 
-Pour d'autres idées, fais un tour dans nos [guides gratuits Europe](/guides-gratuits/europe/) ou dans notre sélection de l'[Europe secrète](/blog/europe-secrete-12-pepites/). Et si tu cherches quelqu'un qui voyage au même rythme que toi, découvre ton profil avec le [test du Visa voyageur](/profil-voyageur/) : notre appli, encore en test, permettra bientôt de trouver des compagnons de route compatibles, et tu peux t'inscrire comme testeur via [ce formulaire](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header). Le prochain train part peut-être dans une heure.
+Pour d'autres idées, fais un tour dans nos [guides gratuits Europe](/guides-gratuits/europe/) ou dans notre sélection de l'[Europe secrète](/blog/europe-secrete-12-pepites/). Et si tu cherches quelqu'un qui voyage au même rythme que toi, découvre ton profil avec le [test du profil voyageur](/profil-voyageur/) : notre appli, encore en test, permettra bientôt de trouver des compagnons de route compatibles, et tu peux t'inscrire comme testeur via [ce formulaire](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header). Le prochain train part peut-être dans une heure.

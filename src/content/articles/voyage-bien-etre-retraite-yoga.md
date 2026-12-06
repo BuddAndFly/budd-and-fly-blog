@@ -5,7 +5,7 @@ description: "Yoga à Bali, Kerala, onsen au Japon, sauna finlandais, bains de B
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-03-21"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/voyage-bien-etre-retraite-yoga-hero.jpg"
@@ -73,7 +73,7 @@ Au Maroc, enfin, de mars à mai et en octobre-novembre, le rituel du hammam se v
 
 ## Marcher lentement, au Portugal et au Costa Rica
 
-Le [Portugal](/destinations/portugal/) se savoure d'avril à juin et en septembre-octobre, et Madère est agréable toute l'année. L'île semble faite pour la marche lente : les levadas suivent les canaux d'irrigation à travers la forêt, et la randonnée du pic do Arieiro au pic Ruivo passe au-dessus des nuages. Pour te baigner ensuite, les piscines naturelles de Porto Moniz sont creusées dans la roche volcanique. Le temps change vite en montagne, alors vérifie l'état des sentiers sur le site officiel avant chaque sortie. Sur le continent, notre itinéraire de dix jours « villes et mer » (Porto, Lisbonne, l'Algarve) est pensé pour les flâneurs. Petit rappel : du 1er juin au 30 septembre, il est interdit d'allumer un feu dans les zones forestières.
+Le [Portugal](/destinations/portugal/) se savoure d'avril à juin et en septembre-octobre, et Madère est agréable toute l'année. L'île semble faite pour la marche lente : les levadas suivent les canaux d'irrigation à travers la forêt, et la randonnée du pic do Arieiro au pic Ruivo passe au-dessus des nuages. Pour te baigner ensuite, les piscines naturelles de Porto Moniz sont creusées dans la roche volcanique. Le temps change vite en montagne, alors vérifie l'état des sentiers sur le site officiel avant chaque sortie. Sur le continent, notre itinéraire de dix jours « villes et mer » (Porto, Lisbonne, l'Algarve) est pensé pour les Créateurs de Souvenirs. Petit rappel : du 1er juin au 30 septembre, il est interdit d'allumer un feu dans les zones forestières.
 
 Le [Costa Rica](/destinations/costa-rica/), de décembre à avril, joue une autre partition. La Fortuna et le volcan Arenal réunissent sources chaudes, cascades et ponts suspendus dans la canopée, tandis que Monteverde et Manuel Antonio invitent à ralentir. Le río Celeste, dans le parc du volcan Tenorio, vaut le détour pour son bleu irréel. Notre guide précise aussi que des sources chaudes publiques gratuites existent, mais que les bassins payants sont plus sûrs et mieux entretenus. Le pays est en vigilance renforcée, avec des vols fréquents sur les plages, dans les bus et dans les voitures de location, et les soins privés coûtent très cher : l'assurance est indispensable.
 
@@ -94,4 +94,4 @@ Et fuis, vraiment, les promesses de guérison et les cérémonies à base de sub
 
 Si tu pars seul, une retraite est aussi une manière toute simple de rencontrer du monde dans un cadre rassurant ; pour les voyageuses, notre [guide de sécurité pour femme seule](/blog/femme-solo-guide-securite/) complète ces conseils. Si tu es senior, privilégie les destinations sans long trajet intérieur et les hébergements où l'on reste plusieurs nuits.
 
-Et puis le bien-être n'exige pas toujours une retraite. Trois nuits minimum par étape, des journées sans programme, de la marche, des marchés et un bain chaud en fin de journée, c'est souvent tout ce qu'il faut. C'est la façon de voyager du profil flâneur ; pour savoir si c'est le tien, fais le [test du Visa voyageur](/profil-voyageur/). Pour choisir ton mois, jette un œil à [où partir en mars](/ou-partir/mars/) ou à nos guides [Asie](/guides-gratuits/asie/). Ensuite, il n'y a plus qu'à respirer.
+Et puis le bien-être n'exige pas toujours une retraite. Trois nuits minimum par étape, des journées sans programme, de la marche, des marchés et un bain chaud en fin de journée, c'est souvent tout ce qu'il faut. C'est la façon de voyager du Créateur de Souvenirs, zen et amateur de confort ; pour savoir si c'est ton profil, fais le [test du profil voyageur](/profil-voyageur/). Pour choisir ton mois, jette un œil à [où partir en mars](/ou-partir/mars/) ou à nos guides [Asie](/guides-gratuits/asie/). Ensuite, il n'y a plus qu'à respirer.

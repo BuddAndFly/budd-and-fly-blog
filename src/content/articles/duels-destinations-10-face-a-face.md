@@ -5,7 +5,7 @@ description: "Bali ou Thaïlande, Pérou ou Mexique, Kenya ou Tanzanie : dix due
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-03-20"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/duels-destinations-10-face-a-face-hero.jpg"
@@ -31,7 +31,7 @@ Mon ordre de bataille est toujours le même. D'abord la saison à tes dates, ens
 
 La première, c'est quand tu pars. C'est le critère le plus décisif, et le plus oublié. Chaque [guide destination](/destinations/) a une grille sur douze mois : si l'un des deux pays est en saison des pluies ou en pleine canicule à tes dates, le duel est plié.
 
-La deuxième, c'est quel voyageur tu es. Un flâneur sera plus heureux sur une seule île ou dans un pays compact ; un profil énergique ou explorateur libre appréciera un itinéraire qui bouge ; un stratège voudra une logistique simple. Si tu hésites sur ton propre cas (ça arrive), le [test Visa voyageur](/profil-voyageur/) t'aide à te situer.
+La deuxième, c'est quel voyageur tu es. Un Créateur de Souvenirs sera plus heureux sur une seule île ou dans un pays compact ; un Expérimentateur Enthousiaste ou un Aventurier Avant-Gardiste appréciera un itinéraire qui bouge ; un Tech-fluenceur du Voyage voudra une logistique facile à optimiser. Si tu hésites sur ton propre cas (ça arrive), le [test du profil voyageur](/profil-voyageur/) t'aide à te situer.
 
 La troisième, ce sont les papiers. Carte d'identité, passeport valable six mois, visa à l'arrivée, autorisation en ligne à demander avant l'embarquement : pour un départ de dernière minute ou un voyage en famille, la formalité peut suffire à faire pencher la balance.
 

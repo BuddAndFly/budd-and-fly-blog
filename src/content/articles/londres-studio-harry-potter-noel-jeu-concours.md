@@ -5,7 +5,7 @@ description: "Neige à Covent Garden, patinoires, Poudlard sous la neige : notre
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-12-02"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 featured: true
 hero:
@@ -80,7 +80,7 @@ Sur place, on paie en livres sterling, il y a une heure de moins qu'à Paris, et
 
 On a gardé le meilleur pour la fin. Pour Noël, Budd&Fly t'offre un séjour à Londres pour deux, d'une valeur de 1 000 € : l'aller-retour depuis la France métropolitaine, une nuit d'hôtel et deux billets pour le Warner Bros. Studio Tour London. Tu as jusqu'au 30 juin 2027 pour partir.
 
-Tu pars avec ton +1, ton meilleur ami ou ta sœur… ou avec quelqu'un qui voyage exactement comme toi. C'est un peu notre obsession chez Budd&Fly. Le [Visa voyageur](/profil-voyageur/) te dit en deux minutes quel genre de voyageur tu es, et notre appli, encore en test, permettra bientôt de trouver des compagnons de route compatibles. Les 100 premiers bêta-testeurs y auront accès en avant-première.
+Tu pars avec ton +1, ton meilleur ami ou ta sœur… ou avec quelqu'un qui voyage exactement comme toi. C'est un peu notre obsession chez Budd&Fly. Le [test du profil voyageur](/profil-voyageur/) te dit en trois minutes quel genre de voyageur tu es, et notre appli, encore en test, permettra bientôt de trouver des compagnons de route compatibles. Les 100 premiers bêta-testeurs y auront accès en avant-première.
 
 Pour tenter ta chance d'ici au 9 janvier 2027 :
 1. Abonne-toi à [@buddandfly sur Instagram](https://www.instagram.com/buddandfly/).

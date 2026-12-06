@@ -5,7 +5,7 @@ description: "Voyager en famille avec des enfants : les destinations faciles, le
 category: "Préparer"
 status: "valide"
 publishedAt: "2026-03-23"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/voyage-famille-enfants-guide-hero.jpg"
@@ -48,7 +48,7 @@ Et le Costa Rica, me diras-tu ? Volcans, forêts, animaux : sur le papier, c'est
 
 Quelques idées tirées de nos guides pour faire briller les yeux : en Algarve, Tavira et la lagune protégée de la ria Formosa, avec ses îles-plages ; en Croatie, les passerelles des lacs de Plitvice, dès l'ouverture car elles sont saturées dès 10 h en été (et la baignade y est interdite) ; en Laponie finlandaise, le village du Père Noël pile sur le cercle polaire et une sortie en traîneau, à réserver des mois à l'avance pour Noël ; à l'île Maurice, l'île aux Cerfs en bateau depuis Trou d'Eau Douce ; au Japon, les daims en liberté du parc de Nara, à 45 minutes d'Osaka.
 
-Pense aussi à la saison. En été, l'Espagne connaît de fortes chaleurs, et notre guide recommande d'y protéger particulièrement les enfants. Pour d'autres idées par mois, la carte [Où partir](/ou-partir/) et notre article [15 destinations pour une semaine](/blog/7-jours-15-destinations-parfaites/) t'aident à trancher. Et si tu ne sais pas si ta tribu est plutôt flâneuse ou énergique, le [Visa voyageur](/profil-voyageur/) te le dit en deux minutes.
+Pense aussi à la saison. En été, l'Espagne connaît de fortes chaleurs, et notre guide recommande d'y protéger particulièrement les enfants. Pour d'autres idées par mois, la carte [Où partir](/ou-partir/) et notre article [15 destinations pour une semaine](/blog/7-jours-15-destinations-parfaites/) t'aident à trancher. Et si tu ne sais pas si ta tribu est plutôt Créateur de Souvenirs ou Expérimentateur Enthousiaste, le [test du profil voyageur](/profil-voyageur/) te le dit en trois minutes.
 
 ## Les papiers des enfants, le point à ne pas rater
 
@@ -72,7 +72,7 @@ Les enfants sont aussi plus sensibles à la chaleur et au soleil : hydratation, 
 
 Le piège classique, c'est de garder le rythme d'un voyage d'adultes en ajoutant juste des sièges auto. Ça ne marche pas, et ce n'est la faute de personne.
 
-Ma règle préférée : une activité principale par jour. Une visite le matin, puis un temps libre l'après-midi, au parc, à la plage ou à la piscine. Souvent, c'est d'ailleurs ce moment-là que les enfants retiennent. Ensuite, des étapes de plusieurs nuits : chaque changement d'hébergement coûte une demi-journée et beaucoup d'énergie, alors deux ou trois bases sur une semaine, pas plus. Les itinéraires de nos guides marqués « tous » ou « flâneur » sont les plus adaptés aux familles.
+Ma règle préférée : une activité principale par jour. Une visite le matin, puis un temps libre l'après-midi, au parc, à la plage ou à la piscine. Souvent, c'est d'ailleurs ce moment-là que les enfants retiennent. Ensuite, des étapes de plusieurs nuits : chaque changement d'hébergement coûte une demi-journée et beaucoup d'énergie, alors deux ou trois bases sur une semaine, pas plus. Les itinéraires de nos guides marqués « tous » ou « Créateur de Souvenirs » sont les plus adaptés aux familles.
 
 Garde les trajets courts, ou cale-les aux heures de sieste. Au Portugal, Lisbonne et Porto se relient facilement ; aux Pays-Bas, le train relie tout en moins de deux heures. Et prévois de la marge pour l'imprévu, parce qu'il y en aura : un enfant malade, une sieste qui s'éternise… Une demi-journée libre tous les deux ou trois jours, ce n'est pas du luxe.
 

@@ -5,7 +5,7 @@ description: "Auberges, cours, excursions, bénévolat, premier pas : 12 façons
 category: "Voyager seul"
 status: "valide"
 publishedAt: "2026-03-05"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/12-methodes-rencontres-voyageurs-hero.jpg"
@@ -53,7 +53,7 @@ Rencontrer d'autres voyageurs, c'est facile : tout le monde est dans le même ba
 
 Le premier, c'est apprendre trois mots. « Bonjour », « merci », « c'est délicieux ». Même si la suite se passe en anglais ou avec les mains, l'accueil n'est plus le même. Nos guides destinations t'en proposent quelques-uns pour chaque pays.
 
-Le deuxième, et franchement le plus sous-estimé : rester plus longtemps. Trois nuits au lieu d'une, et tout change. Tu retournes dans le même café, le patron te reconnaît, tu recroises les voyageurs de la veille. C'est d'ailleurs comme ça que fonctionne le profil « flâneur » du Visa voyageur : moins d'étapes, plus de profondeur, donc plus de rencontres.
+Le deuxième, et franchement le plus sous-estimé : rester plus longtemps. Trois nuits au lieu d'une, et tout change. Tu retournes dans le même café, le patron te reconnaît, tu recroises les voyageurs de la veille. C'est d'ailleurs comme ça que voyage le Créateur de Souvenirs, l'un de nos quatre profils voyageurs : il savoure chaque instant, reste plus longtemps, et vit donc plus de moments partagés.
 
 Le troisième, c'est de te glisser dans un événement local. Fête de village, marché du dimanche, match de foot, festival : ce sont les moments où les habitants sont dehors, détendus, disponibles. À Hanoï, le week-end, les rues autour du lac Hoan Kiem sont fermées aux voitures et les familles, les musiciens et les jeux traditionnels prennent la chaussée. À Mexico, le dimanche matin, l'avenue Reforma s'ouvre aux vélos et aux piétons. Et en juin, Lisbonne fête la Saint-Antoine et Porto la Saint-Jean. Le calendrier mois par mois de chaque guide signale les grandes fêtes, et la page [Où partir ce mois-ci](/ou-partir/) t'aide à caler tes dates dessus.
 
@@ -71,7 +71,7 @@ Si tu es timide, mise sur ce qui fournit le sujet de conversation : un cours, du
 
 En couple, on a tendance à rester dans sa bulle. Les tables partagées, les cours et les événements locaux sont des formats ouverts où un duo s'intègre facilement. Le mieux ? Proposer vous-mêmes une activité à d'autres voyageurs plutôt que d'attendre. Et si le budget est serré, l'auberge, la visite au pourboire et le bénévolat permettent de rencontrer du monde sans dépenser plus. Fixe-toi simplement une limite avant les sorties en groupe, parce que les tournées s'enchaînent vite.
 
-Tu voyages seul et tu crains surtout l'isolement ? Notre article [homme solo : briser la solitude en voyage](/blog/homme-solo-briser-solitude/) a d'autres pistes, et le [guide du voyage en solo](/blog/voyage-solo-guide-ultime/) reprend toute la préparation. Et si ce que tu cherches, c'est quelqu'un pour partager une partie du trajet plutôt qu'une soirée, le [test du Visa voyageur](/profil-voyageur/) te dit lequel des quatre profils tu es (explorateur libre, énergique, flâneur ou stratège) et sur quoi tu dois être compatible avec un compagnon de route.
+Tu voyages seul et tu crains surtout l'isolement ? Notre article [homme solo : briser la solitude en voyage](/blog/homme-solo-briser-solitude/) a d'autres pistes, et le [guide du voyage en solo](/blog/voyage-solo-guide-ultime/) reprend toute la préparation. Et si ce que tu cherches, c'est quelqu'un pour partager une partie du trajet plutôt qu'une soirée, le [test du profil voyageur](/profil-voyageur/) te dit lequel des quatre profils tu es (Aventurier Avant-Gardiste, Expérimentateur Enthousiaste, Créateur de Souvenirs ou Tech-fluenceur du Voyage) et sur quoi tu dois être compatible avec un compagnon de route.
 
 ## Rencontrer, oui, mais les yeux ouverts
 

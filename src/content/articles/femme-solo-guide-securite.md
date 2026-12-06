@@ -5,7 +5,7 @@ description: "Voyage en solo quand on est une femme : les pays parfaits pour un 
 category: "Voyager seul"
 status: "valide"
 publishedAt: "2026-03-08"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/femme-solo-guide-securite-hero.jpg"
@@ -97,4 +97,4 @@ Avant de boucler ta valise, la petite check-list à cocher :
 - les numéros d'urgence du pays enregistrés ;
 - une copie des papiers accessible hors ligne.
 
-Et si tu ne sais pas encore où aller, le [test du Visa voyageur](/profil-voyageur/) t'aidera à trouver le pays qui te ressemble. Le plus dur, c'est de réserver le billet. Après, tu verras, on y prend vite goût.
+Et si tu ne sais pas encore où aller, le [test du profil voyageur](/profil-voyageur/) t'aidera à trouver le pays qui te ressemble. Le plus dur, c'est de réserver le billet. Après, tu verras, on y prend vite goût.

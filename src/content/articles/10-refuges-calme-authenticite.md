@@ -5,7 +5,7 @@ description: "Slovénie, Laos, Cap-Vert, Bhoutan, Uruguay… 10 destinations cal
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-02-22"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/10-refuges-calme-authenticite-hero.jpg"
@@ -79,7 +79,7 @@ Et enfin l'Uruguay, mon petit coup de cœur de la liste, à visiter de novembre 
 Tu peux choisir la destination la plus paisible du monde et la transformer en marathon. Le calme tient autant à ta façon de voyager qu'au lieu. Quelques habitudes changent vraiment tout :
 
 - Reste au moins trois nuits par étape : tu gagnes une journée entière sans valise ni trajet, celle où l'on flâne vraiment.
-- Choisis deux ou trois bases et rayonne autour, plutôt que de changer d'hôtel chaque soir (c'est la logique des itinéraires « flâneur » de nos guides).
+- Choisis deux ou trois bases et rayonne autour, plutôt que de changer d'hôtel chaque soir (c'est la logique des itinéraires « Créateur de Souvenirs » de nos guides).
 - Dors en maison d'hôtes ou chez l'habitant, pour les repas partagés et les conseils qu'aucun guide ne te donnera.
 - Visite les sites connus à l'ouverture : Bled, Luang Prabang ou le Nid du Tigre n'ont pas du tout la même atmosphère à 8 h et à 11 h.
 - Laisse des journées vides. Une après-midi de pluie ou un coup de fatigue ne fera alors rien dérailler.
@@ -88,4 +88,4 @@ Les pièges, eux, sont toujours un peu les mêmes. Partir en août en Europe et 
 
 Tu pars en famille ? La Slovénie, l'Estonie et l'île Maurice sont les plus simples : trajets courts, vigilance normale, soins de bonne qualité. Pour des parents ou grands-parents qui veulent du confort, je miserais sur les destinations avec voiture et chauffeur, comme le Sri Lanka ou le Bhoutan, ou sur une base fixe avec des excursions. Et en solo, les maisons d'hôtes de Géorgie et du Cap-Vert rendent les rencontres presque naturelles.
 
-Si tout ça te parle, il y a de bonnes chances que le [Visa voyageur](/profil-voyageur/) te classe parmi les flâneurs. Dans le même esprit, file lire notre [guide des Açores pour déconnecter](/blog/acores-deconnexion-nature/) et nos [pépites d'Europe](/blog/europe-secrete-12-pepites/), jette un œil aux [guides gratuits Asie](/guides-gratuits/asie/), et le moment venu, la page [préparer son voyage](/preparer/) t'attend. Le hamac au bord du Mékong, lui, ne bougera pas.
+Si tout ça te parle, il y a de bonnes chances que le [test du profil voyageur](/profil-voyageur/) fasse de toi un Créateur de Souvenirs. Dans le même esprit, file lire notre [guide des Açores pour déconnecter](/blog/acores-deconnexion-nature/) et nos [pépites d'Europe](/blog/europe-secrete-12-pepites/), jette un œil aux [guides gratuits Asie](/guides-gratuits/asie/), et le moment venu, la page [préparer son voyage](/preparer/) t'attend. Le hamac au bord du Mékong, lui, ne bougera pas.

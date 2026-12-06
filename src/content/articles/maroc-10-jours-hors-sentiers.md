@@ -5,7 +5,7 @@ description: "Maroc en 10 jours : Marrakech, l'Atlas, une nuit dans les dunes de
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-02-25"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/maroc-10-jours-hors-sentiers-hero.jpg"
@@ -62,7 +62,7 @@ Les trois derniers jours sont pour Fès. La médina de Fès el-Bali, la plus anc
 
 ## Sortir des sentiers battus
 
-Si tu es plutôt du genre explorateur libre, remplace Merzouga par l'erg Chigaga. Plus isolé, plus sauvage, il se rejoint en 4x4 depuis Mhamid. Le retour se fait alors plutôt vers Marrakech, et là encore, compte une longue journée de route.
+Si tu es plutôt Aventurier Avant-Gardiste, remplace Merzouga par l'erg Chigaga. Plus isolé, plus sauvage, il se rejoint en 4x4 depuis Mhamid. Le retour se fait alors plutôt vers Marrakech, et là encore, compte une longue journée de route.
 
 Tu voyages en plein été, ou tu as une âme de flâneur ? Essaouira peut remplacer le désert. Sa médina blanche et bleue, fortifiée au bord de l'Atlantique, reste fraîche grâce au vent quand Marrakech étouffe. Deux nuits suffisent pour les remparts de la Skala et leurs canons face à l'océan, le port de pêche, ses barques bleues et ses poissons grillés sur place. Avec le vent, la plage se prête plus au kitesurf et à la balade qu'à la baignade. Un peu plus au sud, Sidi Kaouki est un village de surfeurs, tout en calme. Des bus réguliers relient Marrakech à Essaouira en environ trois heures.
 

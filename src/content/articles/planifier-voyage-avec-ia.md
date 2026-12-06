@@ -5,7 +5,7 @@ description: "Préparer un voyage avec l'IA et les applis : ce qu'elles font bie
 category: "Préparer"
 status: "valide"
 publishedAt: "2026-03-14"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/planifier-voyage-avec-ia-hero.jpg"
@@ -32,13 +32,13 @@ La bonne méthode tient en une phrase : utilise-la comme une partenaire de réfl
 
 D'abord, l'inspiration. Un assistant d'IA est très fort pour proposer des pistes à partir de critères flous, du genre « dix jours en mai, nature et petit budget, au départ de Paris, sans trop de route ». Il élargit ton horizon et te sort des destinations que tu n'aurais pas regardées. Pour confirmer que la saison est bonne, croise ses idées avec notre page [Où partir](/ou-partir/), qui classe les destinations mois par mois d'après nos guides, par exemple [où partir en mai](/ou-partir/mai/).
 
-Ensuite, la structure. L'IA aide à découper un voyage en étapes, à trouver un ordre logique et à ajuster le rythme. Les demandes du type « allège cet itinéraire pour un rythme lent » ou « ajoute une journée de repos tous les trois jours » marchent très bien, surtout en famille ou avec un senior. Nos guides proposent d'ailleurs des itinéraires étiquetés par profil de voyageur (explorateur libre, énergique, flâneur, stratège) : c'est une excellente base à lui faire adapter.
+Ensuite, la structure. L'IA aide à découper un voyage en étapes, à trouver un ordre logique et à ajuster le rythme. Les demandes du type « allège cet itinéraire pour un rythme lent » ou « ajoute une journée de repos tous les trois jours » marchent très bien, surtout en famille ou avec un senior. Nos guides proposent d'ailleurs des itinéraires étiquetés par profil de voyageur (Aventurier Avant-Gardiste, Expérimentateur Enthousiaste, Créateur de Souvenirs, Tech-fluenceur du Voyage) : c'est une excellente base à lui faire adapter.
 
 Elle est aussi redoutable pour les listes. Bagages selon le climat, questions à poser à ton assurance, vocabulaire de base dans la langue locale, plats à goûter… Elle produit vite des brouillons utiles, que tu complètes ensuite avec la checklist du guide du pays.
 
 Et elle sait comparer et résumer. Tu hésites entre deux destinations ? Elle te sort les avantages de chacune selon tes critères. Tu as un pavé de conditions générales pour une location ? Elle en tire les points clés, comme l'annulation ou la caution. Garde quand même l'original sous les yeux, car un résumé peut zapper une clause importante.
 
-Un dernier usage, plus personnel : avant même de choisir où aller, ça aide de savoir comment tu aimes voyager. Rythme, budget, besoin d'imprévu ou de tout planifier. Le [Visa voyageur](/profil-voyageur/) te donne ton profil en quelques minutes et suggère des destinations qui te ressemblent.
+Un dernier usage, plus personnel : avant même de choisir où aller, ça aide de savoir comment tu aimes voyager. Rythme, budget, besoin d'imprévu ou de tout planifier. Le [test du profil voyageur](/profil-voyageur/) te donne ton profil en trois minutes et suggère des destinations qui te ressemblent.
 
 ## Là où elle se plante (et pourquoi c'est grave)
 

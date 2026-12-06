@@ -5,7 +5,7 @@ description: "Partir une semaine en Europe en dernière minute sans se ruiner : 
 category: "Petits budgets"
 status: "valide"
 publishedAt: "2026-02-13"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/last-minute-europe-650-euros-hero.jpg"
@@ -35,7 +35,7 @@ Je ferais les choses dans cet ordre, et l'ordre compte :
 1. Pars de ton aéroport, pas de ta destination. La recherche « partout » (ou « n'importe où ») d'un comparateur de vols te montre en quelques minutes les villes accessibles à bas prix depuis chez toi cette semaine-là. Note les trois moins chères, et jette un œil aux aéroports voisins : partir d'une autre ville, accessible en train, change parfois tout.
 2. Joue sur les jours. Un départ en milieu de semaine et un retour qui évite le dimanche soir élargissent presque toujours le choix. Si tu peux rester huit ou neuf jours au lieu de sept, teste les deux.
 3. Regarde l'hébergement avant de payer le vol. Un billet très bon marché vers une ville où tout est complet (festival, salon, match) ne fait pas un voyage économique. Vérifie les prix sur place pour tes dates, et l'emplacement : loger loin du centre oblige à payer les transports.
-4. Ne réserve que le vol et les deux premières nuits. Le reste se décide une fois sur place : tu prolonges là où tu te plais, tu repars plus tôt d'un endroit décevant. C'est le bon équilibre entre prix et liberté, celui qui plaît aux explorateurs libres comme aux flâneurs.
+4. Ne réserve que le vol et les deux premières nuits. Le reste se décide une fois sur place : tu prolonges là où tu te plais, tu repars plus tôt d'un endroit décevant. C'est le bon équilibre entre prix et liberté, celui qui plaît aux Aventuriers Avant-Gardistes comme aux Créateurs de Souvenirs.
 5. Vérifie tes papiers et la fiche France Diplomatie du pays avant de cliquer, pas devant le comptoir d'enregistrement. Les règles sur les cartes d'identité prolongées varient d'un pays à l'autre, on en reparle plus bas.
 
 Si chercher un vol te donne des sueurs froides, notre article sur les [astuces pour trouver des vols pas chers](/blog/15-astuces-vols-pas-chers/) passe en revue les comparateurs, les alertes de prix et tes droits en cas de retard.
@@ -46,14 +46,14 @@ Pour t'aider à trancher quand le comparateur te propose trois villes à la fois
 
 | Destination | Meilleure saison | Une semaine type (nos guides) | Papiers | Pour qui |
 |---|---|---|---|---|
-| [Portugal](/destinations/portugal/) | Avril à juin, septembre-octobre | Lisbonne, Sintra, Porto | Carte d'identité ou passeport | Tous, flâneur |
-| [Pologne](/destinations/pologne/) | Mai à septembre | Cracovie et Varsovie, ou Cracovie et Zakopane | Carte d'identité ou passeport (cartes de mineurs non prolongées) | Stratège, énergique |
-| [Hongrie](/destinations/hongrie/) | Avril à juin, septembre-octobre | Budapest et le lac Balaton | Carte d'identité ou passeport | Tous, flâneur |
-| [République tchèque](/destinations/republique-tcheque/) | Avril à octobre, et décembre | Prague et Kutná Hora (5 jours), plus Český Krumlov | Carte d'identité ou passeport | Tous, énergique |
-| [Roumanie](/destinations/roumanie/) | Mai à octobre | Bucarest, Brasov, Sighișoara, Sibiu | Passeport conseillé si ta carte est prolongée | Tous, stratège |
-| [Bulgarie](/destinations/bulgarie/) | Mai à octobre | Sofia, Plovdiv, Veliko Tarnovo | Carte d'identité ou passeport, jamais un document déclaré perdu | Tous, stratège |
-| [Albanie](/destinations/albanie/) | Mai-juin, septembre | Gjirokastër, Himarë et Ksamil (la côte) | Carte d'identité ou passeport valable 3 mois après le retour | Flâneur, énergique |
-| [Macédoine du Nord](/destinations/macedoine-du-nord/) | Mai à octobre | Skopje, Mavrovo, Ohrid (6 jours) | Passeport valable 6 mois, ou carte d'identité non périmée | Tous, flâneur |
+| [Portugal](/destinations/portugal/) | Avril à juin, septembre-octobre | Lisbonne, Sintra, Porto | Carte d'identité ou passeport | Tous, Créateur de Souvenirs |
+| [Pologne](/destinations/pologne/) | Mai à septembre | Cracovie et Varsovie, ou Cracovie et Zakopane | Carte d'identité ou passeport (cartes de mineurs non prolongées) | Tech-fluenceur, Expérimentateur |
+| [Hongrie](/destinations/hongrie/) | Avril à juin, septembre-octobre | Budapest et le lac Balaton | Carte d'identité ou passeport | Tous, Créateur de Souvenirs |
+| [République tchèque](/destinations/republique-tcheque/) | Avril à octobre, et décembre | Prague et Kutná Hora (5 jours), plus Český Krumlov | Carte d'identité ou passeport | Tous, Expérimentateur |
+| [Roumanie](/destinations/roumanie/) | Mai à octobre | Bucarest, Brasov, Sighișoara, Sibiu | Passeport conseillé si ta carte est prolongée | Tous, Tech-fluenceur |
+| [Bulgarie](/destinations/bulgarie/) | Mai à octobre | Sofia, Plovdiv, Veliko Tarnovo | Carte d'identité ou passeport, jamais un document déclaré perdu | Tous, Tech-fluenceur |
+| [Albanie](/destinations/albanie/) | Mai-juin, septembre | Gjirokastër, Himarë et Ksamil (la côte) | Carte d'identité ou passeport valable 3 mois après le retour | Créateur de Souvenirs, Expérimentateur |
+| [Macédoine du Nord](/destinations/macedoine-du-nord/) | Mai à octobre | Skopje, Mavrovo, Ohrid (6 jours) | Passeport valable 6 mois, ou carte d'identité non périmée | Tous, Créateur de Souvenirs |
 
 Si tu veux le choix le plus simple, c'est le Portugal : des vols en pagaille, le train Lisbonne–Porto en trois heures environ, et des bus longue distance souvent moins chers que le train selon notre guide. Budapest se découvre en quatre jours, avec des passes de transport de 24 ou 72 heures, et le Balaton pour finir la semaine au bord de l'eau. Pour les bains, glisse tongs et serviette dans ton sac : la location coûte cher sur place. Prague, elle, se vit beaucoup mieux en semaine qu'en week-end, crois-moi sur parole. La Transylvanie demande un peu de patience (les trains sont bon marché, mais lents), et la Bulgarie se parcourt surtout en bus, fréquents et pas chers. Quant à l'Albanie et à la Macédoine du Nord, elles se combinent à merveille : notre guide Macédoine du Nord propose un itinéraire de dix jours de Skopje à Ohrid, puis Berat et Tirana. Leur saison est courte, en revanche.
 
@@ -91,4 +91,4 @@ Ensuite, adapte-toi au pays. Au Portugal, le bus longue distance est souvent moi
 
 Deux mises en garde, maintenant. France Diplomatie signale des additions démesurées et des usages frauduleux de cartes bancaires dans certains bars de nuit à rabatteurs de Cracovie, Varsovie, Gdańsk et du centre de Budapest. Consulte les tarifs avant de commander et ne suis jamais les recommandations de bars que te glisse un chauffeur de taxi. À Prague, méfie-toi aussi des locations trop belles pour être vraies : notre guide conseille de ne rien payer en ligne sans contact direct avec une agence ou un propriétaire vérifié.
 
-Enfin, l'astuce la plus efficace : partager. À deux, une chambre double ou une voiture de location reviennent bien moins cher par personne. L'appli Budd&Fly, encore en test, permettra justement de trouver un compagnon de route de dernière minute ; tu peux [t'inscrire comme testeur](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header). Passe aussi par notre page [Préparer son voyage](/preparer/) pour l'assurance et la check-list, et si tu hésites entre deux villes, le [test du Visa voyageur](/profil-voyageur/) te dira laquelle te ressemble le plus. Il ne te reste plus qu'à ouvrir le comparateur et à te laisser surprendre.
+Enfin, l'astuce la plus efficace : partager. À deux, une chambre double ou une voiture de location reviennent bien moins cher par personne. L'appli Budd&Fly, encore en test, permettra justement de trouver un compagnon de route de dernière minute ; tu peux [t'inscrire comme testeur](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header). Passe aussi par notre page [Préparer son voyage](/preparer/) pour l'assurance et la check-list, et si tu hésites entre deux villes, le [test du profil voyageur](/profil-voyageur/) te dira laquelle te ressemble le plus. Il ne te reste plus qu'à ouvrir le comparateur et à te laisser surprendre.

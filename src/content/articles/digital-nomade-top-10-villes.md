@@ -5,7 +5,7 @@ description: "Lisbonne, Tbilissi, Chiang Mai, Medellín, Mindelo… 10 villes po
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-01-30"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/digital-nomade-top-10-villes-hero.jpg"
@@ -83,6 +83,6 @@ Ce n'est pas la partie la plus glamour, mais c'est celle qui t'évitera les vrai
 
 La connexion, ça se vérifie avant de signer pour un mois. Demande un test de débit à l'hôte, repère un coworking à distance de marche, et garde une eSIM de secours dans ta poche. Pense aussi au rythme : avec six ou sept heures d'avance en Asie, tes réunions de l'après-midi parisien tombent le soir. Mon conseil, c'est de commencer par deux semaines dans une ville avant de t'engager plus longtemps. Si ça ne colle pas, tu repars sans regret.
 
-Côté vie sociale, les coworkings et les auberges orientées nomades organisent des événements, et c'est souvent là que naissent les premières amitiés. L'appli Budd&Fly, encore en test, permettra bientôt de repérer d'autres voyageurs qui restent plusieurs semaines dans la même ville. Tu peux [t'inscrire comme testeur](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header) dès maintenant. Et si tu ne sais pas trop comment tu aimes voyager, le [Visa voyageur](/profil-voyageur/) te dira si tu es plutôt flâneur (une base, des semaines) ou explorateur libre.
+Côté vie sociale, les coworkings et les auberges orientées nomades organisent des événements, et c'est souvent là que naissent les premières amitiés. L'appli Budd&Fly, encore en test, permettra bientôt de repérer d'autres voyageurs qui restent plusieurs semaines dans la même ville. Tu peux [t'inscrire comme testeur](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header) dès maintenant. Et si tu ne sais pas trop comment tu aimes voyager, le [test du profil voyageur](/profil-voyageur/) te dira si tu es plutôt Tech-fluenceur du Voyage (connecté, souvent mobile pour le travail), Créateur de Souvenirs (une base, des semaines) ou Aventurier Avant-Gardiste.
 
 Pour la suite, nos guides [Europe](/guides-gratuits/europe/) et [Asie](/guides-gratuits/asie/) t'attendent, tout comme le calendrier [où partir en janvier](/ou-partir/janvier/), nos [lieux pour rencontrer d'autres voyageurs](/blog/lieux-rencontres-voyage/) et notre [guide du voyage solo](/blog/voyage-solo-guide-ultime/). La page [Préparer son voyage](/preparer/) récapitule les démarches. Il ne te reste plus qu'à choisir la vue de ton prochain bureau.

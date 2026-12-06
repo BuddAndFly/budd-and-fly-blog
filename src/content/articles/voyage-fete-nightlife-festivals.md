@@ -5,7 +5,7 @@ description: "Berlin, Budapest, Belgrade, Buenos Aires, Séoul : 10 villes où f
 category: "Idées de voyage"
 status: "valide"
 publishedAt: "2026-03-22"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-06"
 author: {"name": "Kelly", "role": "fondatrice de Budd&Fly"}
 hero:
   src: "/images/blog/voyage-fete-nightlife-festivals-hero.jpg"
@@ -83,4 +83,4 @@ La grande majorité des nuits se passent très bien. Mais quelques réflexes év
 - La loi locale sur l'alcool et les drogues, on la respecte, car les sanctions peuvent être extrêmement sévères selon les pays, notamment en Asie.
 - Le téléphone reste chargé, et ta position est partagée avec un ami.
 
-Tu voyages seul ? Lis aussi nos conseils pour [voyager seul quand on est un homme](/blog/homme-solo-briser-solitude/) ou notre [guide sécurité pour voyager seule](/blog/femme-solo-guide-securite/). Et si le [Visa voyageur](/profil-voyageur/) te classe parmi les énergiques (on parie que oui), sache que l'appli Budd&Fly, encore en test, permettra bientôt de trouver des compagnons de voyage qui partagent ton goût pour la fête : tu peux déjà [t'inscrire comme testeur](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header). Pour la suite, nos [guides gratuits Europe](/guides-gratuits/europe/) t'attendent. Le dancefloor aussi.
+Tu voyages seul ? Lis aussi nos conseils pour [voyager seul quand on est un homme](/blog/homme-solo-briser-solitude/) ou notre [guide sécurité pour voyager seule](/blog/femme-solo-guide-securite/). Et si le [test du profil voyageur](/profil-voyageur/) fait de toi un Expérimentateur Enthousiaste (on parie que oui), sache que l'appli Budd&Fly, encore en test, permettra bientôt de trouver des compagnons de voyage qui partagent ton goût pour la fête : tu peux déjà [t'inscrire comme testeur](https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9IqqvhO19gcMHBIATzoRyxUgaSLzg/viewform?usp=header). Pour la suite, nos [guides gratuits Europe](/guides-gratuits/europe/) t'attendent. Le dancefloor aussi.
