@@ -16,7 +16,7 @@ export const AXES = [
   { id: 'festif', name: 'Festif', left: 'Couche-tôt', right: 'Vie nocturne' },
 ] as const;
 
-export type AxisId = (typeof AXES)[number]['id'];
+type AxisId = (typeof AXES)[number]['id'];
 export type Scores = Partial<Record<AxisId, number>>;
 
 export const PROFILES = {
@@ -53,7 +53,7 @@ export const PROFILES = {
 export type ProfileId = keyof typeof PROFILES;
 
 export type Option = { label: string; hint: string; set: Scores; meta?: Record<string, string> };
-export type Question = { tag: string; title: string; options: Option[] };
+type Question = { tag: string; title: string; options: Option[] };
 
 const o = (label: string, set: Scores = {}, meta?: Record<string, string>): Option => ({ label, hint: '', set, meta });
 

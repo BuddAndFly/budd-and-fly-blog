@@ -33,7 +33,7 @@ const cut = (s: string, n: number) => (s.length > n ? s.slice(0, s.lastIndexOf('
 const p = g.practical;
 const emergency = p?.emergency.length ? p.emergency.slice(0, 4).map((e) => `${e.label} : ${e.number}`).join(' · ') : g.essentials.emergency;
 const progData = {
-  cities: g.cities.map((c) => ({ name: c.name, nights: c.nights, for: c.for, see: c.see.map((x) => x.name), hidden: c.hidden.map((x) => x.name) })),
+  cities: g.cities.map((c) => ({ name: c.name, nights: c.nights, see: c.see.map((x) => x.name), hidden: c.hidden.map((x) => x.name) })),
   itineraries: g.itineraries.map((it) => ({ days: it.days, places: it.steps.map((st) => st.place) })),
 };
 ---
@@ -186,14 +186,13 @@ const progData = {
   import { buildProgram, clampDays, stepsLine, type ProgData } from '@/lib/program';
   const MONTH_NAMES = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   const q = new URLSearchParams(location.search);
-  const profile = '';
   const month = q.get('mois');
   const N = clampDays(q.get('duree'));
   const parts: string[] = [];
   parts.push(`${N} jours`);
   if (month !== null && MONTH_NAMES[Number(month)]) parts.push(`en ${MONTH_NAMES[Number(month)]}`);
   const line = document.querySelector('[data-for-line]');
-  if (line && (profile || month !== null)) line.textContent = parts.join(' · ');
+  if (line && month !== null) line.textContent = parts.join(' · ');
   if (month !== null && MONTH_NAMES[Number(month)]) {
     const cell = document.querySelector(`[data-month="${Number(month)}"]`);
     cell?.classList.add('picked');
@@ -202,7 +201,7 @@ const progData = {
   }
   // Programme jour par jour pour la durée choisie (src/lib/program.ts).
   const data = JSON.parse(document.getElementById('prog-data')?.textContent ?? '{}') as ProgData;
-  const prog = buildProgram(data, N, profile);
+  const prog = buildProgram(data, N);
   if (prog) {
     const body = document.querySelector('[data-prog]');
     for (const r of prog.rows) {
@@ -284,8 +283,6 @@ const progData = {
   .city img { width: 36mm; height: 27mm; object-fit: cover; }
   .city:not(:has(img)) { grid-template-columns: 1fr; }
   .city__name { font-family: var(--serif) !important; font-size: 12pt !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--ink) !important; margin: 0 !important; }
-  .badge { display: none; font-family: var(--sans); font-size: 6.5pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: var(--accent); color: #fff; padding: 1px 5px; vertical-align: middle; }
-  .city.match .badge { display: inline-block; }
   .city__tip { font-style: italic; color: var(--ink-soft); }
 
   .budget { width: 100%; border-collapse: collapse; }

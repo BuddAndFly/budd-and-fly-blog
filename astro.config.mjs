@@ -14,6 +14,7 @@ for (const f of readdirSync('./src/content/destinations')) {
   lastmod.set(`/destinations/${slug}/`, d.updatedAt);
   for (const c of d.cities ?? []) if (c.index) indexedCities.add(`/destinations/${slug}/${c.slug}/`);
 }
+/** @param {string} path */
 const isCityPage = (path) => /^\/destinations\/[^/]+\/[^/]+\/$/.test(path) && !path.endsWith('/imprimer/');
 for (const f of readdirSync('./src/content/articles')) {
   const m = readFileSync(`./src/content/articles/${f}`, 'utf8').match(/^updatedAt: "?([0-9-]+)"?/m);
@@ -26,7 +27,8 @@ const APP_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSe5qx-D1X0tWbThLhI6g9I
 export default defineConfig({
   site: 'https://buddandfly.com',
   trailingSlash: 'always',
-  build: { format: 'directory' },
+  // Styles intégrés à chaque page : pas d'aller-retour bloquant avant le premier affichage (GitHub Pages ne garde les fichiers en cache que 10 minutes).
+  build: { format: 'directory', inlineStylesheets: 'always' },
   redirects: {
     // Une seule adresse de sortie : aujourd'hui l'inscription testeur, plus tard les stores.
     '/app': APP_URL,

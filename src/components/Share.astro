@@ -24,10 +24,10 @@ const links = [
     const btn = box.querySelector<HTMLButtonElement>('[data-copy]');
     if (!btn) continue;
     const { url = '', text = '' } = box.dataset;
-    if (navigator.share && matchMedia('(pointer: coarse)').matches) btn.textContent = 'Partager…';
+    if ('share' in navigator && matchMedia('(pointer: coarse)').matches) btn.textContent = 'Partager…';
     btn.addEventListener('click', async () => {
       try {
-        if (navigator.share && matchMedia('(pointer: coarse)').matches) { await navigator.share({ title: text, url }); return; }
+        if ('share' in navigator && matchMedia('(pointer: coarse)').matches) { await navigator.share({ title: text, url }); return; }
         await navigator.clipboard.writeText(url);
         btn.textContent = 'Lien copié ✓';
         setTimeout(() => (btn.textContent = 'Copier le lien'), 2000);

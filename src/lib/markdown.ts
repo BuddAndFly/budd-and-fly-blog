@@ -3,7 +3,7 @@
  * Même contenu que la page, sans mise en page, avec les sources et les dates de vérification.
  */
 import { SITE, MONTHS, RATING_LABEL } from '@/data/site';
-import { frDate, profileLabel, type Destination } from '@/lib/content';
+import { frDate, type Destination } from '@/lib/content';
 
 const chk = (s: string | null | undefined) => (s ? `vérifié le ${frDate(s)}` : 'à vérifier');
 
@@ -36,7 +36,7 @@ export function guideMarkdown(d: Destination): string {
 
   L.push('## Les étapes', '');
   for (const c of g.cities) {
-    L.push(`### ${c.name}`, '', `Durée conseillée : ${c.nights}. Idéal pour : ${c.for.map(profileLabel).join(', ')}. Page : ${url}${c.slug}/`, '', c.summary, '');
+    L.push(`### ${c.name}`, '', `Durée conseillée : ${c.nights}. Page : ${url}${c.slug}/`, '', c.summary, '');
     L.push('À voir :', ...c.see.map((s) => `- ${s.name} : ${s.note}`));
     if (c.hidden.length) L.push('', 'Moins connu :', ...c.hidden.map((s) => `- ${s.name} : ${s.note}`));
     L.push('', `Où dormir : ${c.sleep}`, `Où manger : ${c.eat}`, `Se déplacer : ${c.getAround}`);

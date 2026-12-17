@@ -5,7 +5,7 @@ import Base from '@/layouts/Base.astro';
 import GuideCard from '@/components/GuideCard.astro';
 import ContestBanner from '@/components/ContestBanner.astro';
 import { getDestinations, getArticles, frDate } from '@/lib/content';
-import { MONTHS, SITE, CATEGORIES } from '@/data/site';
+import { MONTHS, SITE } from '@/data/site';
 import { PROFILES } from '@/data/visa';
 
 const destinations = await getDestinations();
@@ -28,12 +28,9 @@ const tips = destinations
   .slice(0, 6)
   .map((x) => x.d);
 
-const catSlug = (name: string) => CATEGORIES.find((c) => c.name === name)?.slug ?? '';
-
 // Le WebSite (avec SearchAction) est déclaré une seule fois dans Base.astro.
-const jsonLd: object[] = [];
 ---
-<Base title="Guides de voyage gratuits en PDF et compagnons de voyage" description={SITE.description} jsonLd={jsonLd}>
+<Base title="Guides de voyage gratuits en PDF et compagnons de voyage" description={SITE.description}>
   <section class="hero home-hero">
     <picture><source type="image/webp" srcset={webpSet("/images/home/hero.jpg")} sizes="100vw" /><img src="/images/home/hero.jpg" alt="Bateaux rabelos face à la Ribeira, à Porto" width="1600" height="1067" fetchpriority="high" /></picture>
     <div class="hero__inner">
@@ -166,7 +163,7 @@ const jsonLd: object[] = [];
   <section class="hero app-band">
     <picture><source type="image/webp" srcset={webpSet("/images/home/app.jpg")} sizes="(max-width: 700px) 100vw, 600px" /><img src="/images/home/app.jpg" alt="Voyageur face à une mer de nuages au Vietnam" loading="lazy" width="1600" height="1067" /></picture>
     <div class="hero__inner">
-      <img src="/logo-buddfly.png" alt="" width="60" height="60" class="app-logo" />
+      <img src="/logo-buddfly-128.webp" alt="" width="60" height="60" class="app-logo" />
       <span class="kicker" style="color:#fff">L'application Budd&amp;Fly</span>
       <h2>Trouve avec qui partir</h2>
       <p>Bientôt, tu pourras publier ton voyage et voir qui part aux mêmes dates que toi, avec ta compatibilité. L'appli est en test : rejoins les premiers à l'essayer.</p>

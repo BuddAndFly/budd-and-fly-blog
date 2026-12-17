@@ -2,7 +2,7 @@
 // Objectif : ne perdre aucune page déjà indexée par Google.
 
 /** Les 61 guides pays de l'ancien site (même identifiant dans le nouveau). */
-export const LEGACY_COUNTRY_SLUGS = [
+const LEGACY_COUNTRY_SLUGS = [
   'france', 'italie', 'espagne', 'portugal', 'grece', 'croatie', 'islande', 'norvege',
   'royaume-uni', 'allemagne', 'pays-bas', 'irlande', 'suisse', 'autriche', 'republique-tcheque',
   'japon', 'thailande', 'vietnam', 'indonesie', 'inde', 'chine', 'coree-du-sud', 'singapour',

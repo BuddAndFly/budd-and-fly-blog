@@ -3,10 +3,10 @@
  * ordre de l'itinéraire type, visites). Fonctions pures : utilisées par la page guide
  * (planificateur) et par la version imprimable.
  */
-export type ProgCity = { name: string; nights: string; for: string[]; see: string[]; hidden: string[] };
+export type ProgCity = { name: string; nights: string; see: string[]; hidden: string[] };
 export type ProgData = { cities: ProgCity[]; itineraries: { days: number; places: string[] }[] };
-export type ProgRow = { day: number; place: string; text: string };
-export type Program = { days: number; steps: { name: string; nights: number; dayTrip: boolean }[]; rows: ProgRow[] };
+type ProgRow = { day: number; place: string; text: string };
+type Program = { days: number; steps: { name: string; nights: number; dayTrip: boolean }[]; rows: ProgRow[] };
 
 export const clampDays = (v: unknown, def = 10) => {
   const n = Math.round(Number(v));
@@ -16,7 +16,7 @@ export const clampDays = (v: unknown, def = 10) => {
 const norm = (x: string) => x.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
 /** « 2 à 3 nuits » -> {min:2,max:3} ; « Journée », « Demi-journée », « Excursion à la journée » -> visite à la journée. */
-export function nightsOf(t: string) {
+function nightsOf(t: string) {
   const n = (t.match(/\d+/g) ?? []).map(Number);
   if (!n.length) return { min: 0, max: 0, dayTrip: true };
   return { min: Math.max(1, n[0]!), max: Math.max(1, n[1] ?? n[0]!), dayTrip: false };
@@ -28,7 +28,7 @@ const keyOf = (name: string) => {
   return words.length ? words : [norm(name)];
 };
 
-export function buildProgram(data: ProgData, daysWanted: number, profile = ''): Program | null {
+export function buildProgram(data: ProgData, daysWanted: number): Program | null {
   if (!data?.cities?.length) return null;
   const N = clampDays(daysWanted);
   const nightsTotal = N - 1;
@@ -40,8 +40,7 @@ export function buildProgram(data: ProgData, daysWanted: number, profile = ''): 
     const i = ref.places.findIndex((p) => { const np = norm(p); return keys.some((k) => np.includes(k)); });
     return i < 0 ? 100 : i;
   };
-  const fits = (c: ProgCity) => !profile || c.for.includes(profile) || c.for.includes('tous');
-  const order = data.cities.map((c, i) => ({ c, i, r: rank(c) })).sort((a, b) => a.r - b.r || Number(fits(b.c)) - Number(fits(a.c)) || a.i - b.i);
+  const order = data.cities.map((c, i) => ({ c, i, r: rank(c) })).sort((a, b) => a.r - b.r || a.i - b.i);
 
   // Étapes retenues : on ajoute dans l'ordre tant que les nuits minimales tiennent.
   // Une visite « à la journée » prend un jour depuis l'étape précédente, sans nuit.

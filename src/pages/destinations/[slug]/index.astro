@@ -42,7 +42,7 @@ const neighbours = alpha.length > 1 ? [1, 2, 3, 4].map((k) => alpha[(at + k) % a
 const continentIn = continentOf(g.continent)?.in ?? `en ${g.continent}`;
 // Planificateur « période + durée » : données des étapes, programme par défaut calculé au build (visible sans JS).
 const progData = {
-  cities: g.cities.map((c) => ({ name: c.name, nights: c.nights, for: c.for, see: c.see.map((x) => x.name), hidden: c.hidden.map((x) => x.name) })),
+  cities: g.cities.map((c) => ({ name: c.name, nights: c.nights, see: c.see.map((x) => x.name), hidden: c.hidden.map((x) => x.name) })),
   itineraries: g.itineraries.map((it) => ({ days: it.days, places: it.steps.map((st) => st.place) })),
 };
 const planMonth = (new Date().getMonth() + 1) % 12;
@@ -188,7 +188,7 @@ const essentials = [
           <h3 class="planner__h" data-prog-title>Ton programme sur {defaultProg.days} jours</h3>
           <p class="muted small" data-prog-steps>{stepsLine(defaultProg)}</p>
           <div class="table-wrap">
-            <table class="progt"><tbody data-prog>{defaultProg.rows.map((r) => <tr><td class="pd">Jour {r.day}</td><td class="pp">{r.place}</td><td>{r.text}</td></tr>)}</tbody></table>
+            <table class="progt"><tbody data-prog>{defaultProg.rows.map((r) => <tr><th scope="row" class="pd">Jour {r.day}</th><td class="pp">{r.place}</td><td>{r.text}</td></tr>)}</tbody></table>
           </div>
           <a class="btn btn--accent" data-prog-pdf href={`/destinations/${d.id}/imprimer/?duree=${planDays}&mois=${planMonth}`}>Télécharger ce programme en PDF</a>
           <script type="application/json" id="plan-data" set:html={JSON.stringify({ prog: progData, months: g.months.map((m) => ({ rating: m.rating, note: m.note })), labels: RATING_LABEL }).replace(/</g, '\\u003c')} />
@@ -259,8 +259,8 @@ const essentials = [
           <table class="budget">
             <thead><tr><th>Par jour et par personne</th><th>Seul</th><th>À deux</th></tr></thead>
             <tbody>
-              {g.budget.rows.map((r) => <tr><td>{r.label}</td><td>{r.solo}</td><td>{r.duo}</td></tr>)}
-              <tr class="total"><td>Total</td><td>{g.budget.totalSolo}</td><td>{g.budget.totalDuo}</td></tr>
+              {g.budget.rows.map((r) => <tr><th scope="row">{r.label}</th><td>{r.solo}</td><td>{r.duo}</td></tr>)}
+              <tr class="total"><th scope="row">Total</th><td>{g.budget.totalSolo}</td><td>{g.budget.totalDuo}</td></tr>
             </tbody>
           </table>
         </div>
@@ -382,7 +382,7 @@ const essentials = [
       </nav>
 
       <div class="app">
-        <img src="/logo-buddfly.png" alt="" width="44" height="44" />
+        <img src="/logo-buddfly-128.webp" alt="" width="44" height="44" />
         <p class="serif app__title">Envie de partir {g.prep} à deux ?</p>
         <p>L'appli Budd&amp;Fly arrive : deviens testeur pour trouver des voyageurs qui partent aux mêmes dates et qui te ressemblent.</p>
         {APP.live && appGuideName(d.id, g.name)
@@ -426,7 +426,8 @@ const essentials = [
       for (const r of p.rows) {
         const tr = document.createElement('tr');
         for (const [cls, txt] of [['pd', `Jour ${r.day}`], ['pp', r.place], ['', r.text]]) {
-          const td = document.createElement('td');
+          const td = document.createElement(cls === 'pd' ? 'th' : 'td');
+          if (cls === 'pd') td.setAttribute('scope', 'row');
           if (cls) td.className = cls;
           td.textContent = txt!;
           tr.append(td);
@@ -488,8 +489,9 @@ const essentials = [
   .budget { width: 100%; min-width: 420px; border-collapse: collapse; font-size: 15px; }
   .budget th, .budget td { text-align: right; padding: 12px 0 12px 12px; border-bottom: 1px solid var(--line); }
   .budget th:first-child, .budget td:first-child { text-align: left; padding-left: 0; }
-  .budget th { border-bottom-color: var(--ink); font-weight: 600; }
-  .budget .total td { font-weight: 600; border-bottom: 0; }
+  .budget thead th { border-bottom-color: var(--ink); font-weight: 600; }
+  .budget tbody th { font-weight: 400; }
+  .budget .total td, .budget .total th { font-weight: 600; border-bottom: 0; }
   .budget .total td:last-child { color: var(--accent); }
   .src { font-size: 13px; color: var(--muted); margin-top: 10px; }
   .src a { color: var(--accent); }
@@ -529,7 +531,7 @@ const essentials = [
   .planner__h { font-family: var(--sans); font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin: 20px 0 8px; }
   .planner__must { padding-left: 1.1em; margin: 0; display: flex; flex-direction: column; gap: 6px; }
   .progt { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
-  .progt td { border-top: 1px solid var(--line); padding: 8px 10px 8px 0; vertical-align: top; }
+  .progt td, .progt th { text-align: left; border-top: 1px solid var(--line); padding: 8px 10px 8px 0; vertical-align: top; }
   .progt .pd { white-space: nowrap; font-weight: 700; color: var(--accent); }
   .progt .pp { font-weight: 600; min-width: 110px; }
   .small { font-size: 14px; }

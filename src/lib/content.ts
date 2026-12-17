@@ -1,6 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { SHOW_DRAFTS } from '@/data/site';
-import { PROFILES } from '@/data/visa';
 
 export type Destination = CollectionEntry<'destinations'>;
 export type Article = CollectionEntry<'articles'>;
@@ -22,9 +21,6 @@ export async function getArticles() {
 
 export const isDraft = (e: { data: { status: string } }) => e.data.status !== 'valide';
 
-export const profileLabel = (id: string) =>
-  id === 'tous' ? 'Tous les profils' : (PROFILES as Record<string, { name: string }>)[id]?.name ?? id;
-
 /** Une date ISO (2026-11-22) en français lisible. */
 export function frDate(iso: string | null | undefined) {
   if (!iso) return null;
@@ -44,7 +40,7 @@ export function missingChecks(d: Destination) {
 }
 
 /** Nom court d'une étape pour la repérer dans un texte : « Naples et la côte amalfitaine » -> « Naples », « Ubud (Bali) » -> « Ubud ». */
-export const cityKey = (name: string) => name.replace(/\s*\(.*?\)/g, '').split(/ et | – |, /)[0]!.trim();
+const cityKey = (name: string) => name.replace(/\s*\(.*?\)/g, '').split(/ et | – |, /)[0]!.trim();
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 /** Le texte cite-t-il cette étape (mot entier, sans tenir compte des accents) ? */
 export function mentions(text: string, cityName: string) {
