@@ -408,6 +408,192 @@
       "eat": "Le ramen tonkotsu et les yatai à Fukuoka. À Nagasaki, le champon (nouilles au porc, fruits de mer et légumes, cuites dans leur bouillon) et la castella, un gâteau moelleux hérité des Portugais.",
       "getAround": "Le shinkansen relie Osaka à Hakata (Fukuoka), puis file vers Kagoshima. Entre les villes, trains JR Kyushu et bus express. Une voiture aide pour le mont Aso.",
       "tip": "Le mont Aso est un volcan actif : respecte strictement les périmètres interdits autour du cratère. Et de mai à octobre, saison des typhons, surveille la météo."
+    },
+    {
+      "slug": "hiroshima-miyajima",
+      "name": "Hiroshima et Miyajima",
+      "nights": "2 nuits",
+      "for": [
+        "souvenirs",
+        "tous"
+      ],
+      "summary": "Une ville rebâtie autour de la mémoire, et une île sacrée où un grand portique rouge semble flotter sur la mer. Une étape forte, sur la ligne du shinkansen entre Osaka et Kyushu.",
+      "sleep": "À Hiroshima, près de la gare pour les trains ou autour du parc du Mémorial de la Paix. Ou une nuit sur Miyajima, pour profiter de l'île le soir.",
+      "see": [
+        {
+          "name": "Le parc du Mémorial de la Paix",
+          "note": "Le Dôme de Genbaku, ruine laissée en l'état et inscrite à l'UNESCO, le cénotaphe et le monument aux enfants, entouré de grues en papier. Prends le temps du musée."
+        },
+        {
+          "name": "Le sanctuaire d'Itsukushima",
+          "note": "Le célèbre portique « flottant » de Miyajima, inscrit à l'UNESCO. À marée haute, l'eau passe sous les passerelles du sanctuaire ; à marée basse, le fond se découvre au-delà du portique."
+        },
+        {
+          "name": "Le mont Misen",
+          "note": "Le sommet de l'île, avec un téléphérique qui te dépose à une demi-heure de marche du haut. En chemin, le temple Daishō-in, réputé pour ses érables en automne."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Le jardin Shukkei-en",
+          "note": "Un jardin japonais historique créé au XVIIe siècle, en plein Hiroshima, à côté du musée d'art de la préfecture."
+        },
+        {
+          "name": "Le pont Kintai, à Iwakuni",
+          "note": "Un pont de bois aux cinq arches sur la rivière Nishiki, au pied du château d'Iwakuni, dans la préfecture voisine de Yamaguchi. Superbe aux cerisiers et aux couleurs d'automne."
+        }
+      ],
+      "eat": "L'okonomiyaki façon Hiroshima, monté en couches et non mélangé : chou, pousses de soja, porc, nouilles et sauce, cuit sur une plaque devant toi. Sur Miyajima, les momiji manjū, petits gâteaux en forme de feuille d'érable.",
+      "getAround": "Le shinkansen Sanyo dessert Hiroshima. En ville, le tramway Hiroden va presque partout. Pour Miyajima, train jusqu'à Miyajimaguchi puis ferry d'une dizaine de minutes, dont celui de la JR.",
+      "tip": "Regarde les horaires des marées avant d'aller à Miyajima : à marée haute, le portique semble flotter, à marée basse, tu peux t'en approcher à pied."
+    },
+    {
+      "slug": "hokkaido",
+      "name": "Hokkaido (Sapporo, Otaru, Hakodate)",
+      "nights": "4 à 5 nuits",
+      "for": [
+        "avantgardiste",
+        "souvenirs"
+      ],
+      "summary": "L'île du nord, ses grands espaces, sa neige poudreuse en hiver et ses collines fleuries en été. Hokkaido échappe en général à la saison des pluies de juin et juillet : une bonne idée pour un voyage en début d'été.",
+      "sleep": "À Sapporo, autour de la gare ou du parc Odori. Puis une nuit à Hakodate, près de la gare et du marché du matin. Pour l'est sauvage, Shari abrite le centre d'accueil du parc de Shiretoko.",
+      "see": [
+        {
+          "name": "Sapporo et le parc Odori",
+          "note": "La capitale de l'île, bâtie en damier autour du parc Odori. En février, le festival de la neige y dresse des centaines de sculptures de neige et de glace."
+        },
+        {
+          "name": "Otaru et son canal",
+          "note": "Un ancien port près de Sapporo, avec son canal bordé de lampadaires, ses ateliers de verre et son musée des boîtes à musique. Le soir, des sushis bien frais."
+        },
+        {
+          "name": "Hakodate",
+          "note": "Monte au mont Hakodate en téléphérique pour la vue sur la ville, posée sur une langue de terre entre deux baies. Le matin, file au marché aux poissons près de la gare."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Biei et Furano",
+          "note": "Des collines agricoles en patchwork, des parcs fleuris comme Shikisai-no-oka avec sa lavande, et l'étang bleu de Shirogane, entouré de mélèzes."
+        },
+        {
+          "name": "Upopoy, à Shiraoi",
+          "note": "Le musée national aïnou et son parc, pour découvrir l'histoire et la culture du peuple autochtone de l'île."
+        }
+      ],
+      "eat": "Le ramen de Sapporo, le jingisukan, mouton grillé sur une plaque bombée avec des légumes, et les fruits de mer : crabe, oursin et calamar au marché de Hakodate, qui a aussi son ramen au sel.",
+      "getAround": "La plupart des voyageurs arrivent en avion à l'aéroport New Chitose, près de Sapporo. Le shinkansen relie Tokyo à Shin-Hakodate-Hokuto par le tunnel du Seikan. Une voiture aide beaucoup pour Biei, Furano et l'est.",
+      "tip": "Les attaques d'ours augmentent à Hokkaido : en rando, reste sur les sentiers et signale ton itinéraire. L'hiver, pas de hors-piste sans préparation, les accidents sont mortels chaque année."
+    },
+    {
+      "slug": "okinawa",
+      "name": "Okinawa et ses îles (Naha, Kerama, Ishigaki)",
+      "nights": "4 à 5 nuits",
+      "for": [
+        "souvenirs",
+        "tous"
+      ],
+      "summary": "Des îles subtropicales cernées de récifs coralliens, et l'héritage de l'ancien royaume de Ryukyu. L'escapade plage du Japon, à rejoindre en avion jusqu'à Naha.",
+      "sleep": "À Naha, près d'une station du monorail, pour une première base. Puis une ou deux nuits sur une île des Kerama, ou à Ishigaki pour rayonner dans les îles Yaeyama.",
+      "see": [
+        {
+          "name": "Le château de Shuri, à Naha",
+          "note": "L'ancienne résidence des rois de Ryukyu, inscrite à l'UNESCO avec d'autres gusuku, les forteresses de l'archipel. Son hall principal, détruit par un incendie en 2019, a été reconstruit."
+        },
+        {
+          "name": "L'aquarium Churaumi",
+          "note": "Dans le parc de l'Expo océanique, il recrée les fonds marins d'Okinawa. Tu y verras des requins-baleines et des raies manta."
+        },
+        {
+          "name": "Les îles Kerama",
+          "note": "Un petit archipel de récifs coralliens, classé parc national, à rejoindre en ferry depuis Naha. Plages, plongée et snorkeling."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Taketomi, dans les îles Yaeyama",
+          "note": "À dix minutes de bateau d'Ishigaki, un village aux toits de tuiles rouges, murets de pierre et rues de sable. On le parcourt à pied, à vélo ou en char à bœufs."
+        }
+      ],
+      "eat": "L'Okinawa soba, soupe de nouilles souvent garnie de travers de porc (soki), le rafute, poitrine de porc mijotée, et le goya, melon amer. Le taco rice rappelle la présence américaine. À boire : l'awamori, alcool distillé à base de riz.",
+      "getAround": "À Naha, le monorail Yui Rail relie l'aéroport au centre et à Shuri : c'est la seule ligne ferroviaire de la préfecture. Ailleurs, loue une voiture. Ferries vers les Kerama, avion vers Ishigaki.",
+      "tip": "La saison des typhons va de mai à octobre : suis les consignes des autorités locales. En été, des méduses venimeuses fréquentent les côtes, renseigne-toi avant de te baigner."
+    },
+    {
+      "slug": "nikko",
+      "name": "Nikko",
+      "nights": "1 à 2 nuits",
+      "for": [
+        "tous",
+        "souvenirs"
+      ],
+      "summary": "Des sanctuaires richement sculptés au cœur d'une forêt de cèdres, puis un lac et des cascades en montagne. Une sortie facile depuis Tokyo, en train direct depuis Asakusa.",
+      "sleep": "Près des gares de Nikko pour les sanctuaires, au bord du lac Chūzenji pour la montagne, ou à Kinugawa Onsen pour les bains chauds.",
+      "see": [
+        {
+          "name": "Nikkō Tōshō-gū",
+          "note": "Le mausolée du shogun Tokugawa Ieyasu, inscrit à l'UNESCO avec le Futarasan-jinja et le Rinnō-ji. Cherche les trois singes sculptés sur l'écurie sacrée, puis grimpe les marches dans les cèdres."
+        },
+        {
+          "name": "Le pont Shinkyō",
+          "note": "Un pont sacré laqué de vermillon au-dessus de la rivière Daiya, qui appartient au sanctuaire Futarasan. Il marque l'entrée de Nikko."
+        },
+        {
+          "name": "Le lac Chūzenji et les chutes de Kegon",
+          "note": "Un lac de montagne né d'une éruption du mont Nantai, et à côté, la grande cascade de Kegon. Superbe aux couleurs d'automne."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Les chutes de Ryūzu",
+          "note": "Une autre cascade réputée, en amont du lac Chūzenji, sur la route du plateau de Senjōgahara."
+        },
+        {
+          "name": "Kinugawa Onsen",
+          "note": "Une station thermale au bord de la rivière Kinu, desservie par la ligne Tōbu Kinugawa. Parfaite pour finir la journée dans un bain chaud."
+        }
+      ],
+      "eat": "Le yuba, la fine peau qui se forme sur le lait de soja chauffé, spécialité de Nikko depuis des siècles. Tu le retrouveras dans de nombreux plats.",
+      "getAround": "Train Tōbu direct depuis Asakusa, ou JR via Utsunomiya. Les bus Tōbu relient les gares aux sanctuaires, puis montent au lac Chūzenji et jusqu'à Yumoto Onsen.",
+      "tip": "Les bus Tōbu proposent des pass d'un ou deux jours vers le lac Chūzenji et Yumoto Onsen : pratique si tu enchaînes les arrêts."
+    },
+    {
+      "slug": "takayama-shirakawa-go",
+      "name": "Takayama et Shirakawa-go",
+      "nights": "2 nuits",
+      "for": [
+        "souvenirs",
+        "avantgardiste"
+      ],
+      "summary": "Les ruelles anciennes de Takayama, dans les montagnes de Hida, et les fermes au toit de chaume de Shirakawa-go, inscrites à l'UNESCO. Une belle étape entre Nagoya et Kanazawa.",
+      "sleep": "À Takayama, près de la gare ou du quartier ancien de Sanmachi. À Shirakawa-go, certaines fermes gasshō-zukuri accueillent des voyageurs pour la nuit : réserve tôt.",
+      "see": [
+        {
+          "name": "Le quartier de Sanmachi, à Takayama",
+          "note": "Le cœur ancien de la ville, avec ses tavernes et ses boutiques. Profites-en pour goûter le saké local."
+        },
+        {
+          "name": "Les marchés du matin et le Takayama Jin'ya",
+          "note": "Plusieurs marchés du matin s'installent au bord de la rivière, en centre-ville. Tout près, le Jin'ya, ancien siège du gouvernement de la province de Hida à l'époque d'Edo."
+        },
+        {
+          "name": "Ogimachi, à Shirakawa-go",
+          "note": "Le plus grand village de maisons gasshō-zukuri, aux toits de chaume raides comme des mains jointes, faits pour la neige. Ces fermes sont encore habitées."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Ainokura et Suganuma, à Gokayama",
+          "note": "Deux hameaux de fermes au toit de chaume, inscrits à l'UNESCO avec Shirakawa-go, côté préfecture de Toyama. Plus petits qu'Ogimachi."
+        },
+        {
+          "name": "Hida-Furukawa",
+          "note": "Une petite ville proche de Takayama, connue pour son saké et ses bougies japonaises traditionnelles."
+        }
+      ],
+      "eat": "Le bœuf de Hida, la marque de wagyu de la préfecture de Gifu, le ramen de Takayama, les soba et les légumes de montagne (sansai), avec un verre de saké local.",
+      "getAround": "Le train express Hida relie Nagoya à Takayama, et certains continuent vers Hida-Furukawa et Toyama. Des bus express relient Takayama, Shirakawa-go et Kanazawa.",
+      "tip": "Shirakawa-go est illuminé certains soirs de janvier et février : renseigne-toi et organise-toi tôt. Ces maisons sont habitées, respecte les propriétés privées."
     }
   ],
   "itineraries": [

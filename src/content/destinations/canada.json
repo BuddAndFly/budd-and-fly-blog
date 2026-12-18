@@ -338,6 +338,77 @@
       "eat": "Le sandwich au peameal bacon du St. Lawrence Market, les butter tarts, petites tartelettes ontariennes, et le vin de glace de la péninsule du Niagara.",
       "getAround": "À Toronto, métro, tramway et marche. Le train UP Express relie l'aéroport Pearson à Union Station, et les trains GO desservent Niagara Falls. Une voiture aide pour la Niagara Parkway.",
       "tip": "Le bateau au pied des chutes ne navigue qu'à la belle saison. À Toronto, garde un œil sur ton passeport et tes affaires, comme dans toute grande ville."
+    },
+    {
+      "slug": "maritimes",
+      "name": "Les Maritimes (Nouvelle-Écosse, Île-du-Prince-Édouard)",
+      "nights": "5 à 6 nuits",
+      "for": [
+        "souvenirs",
+        "avantgardiste"
+      ],
+      "summary": "Des phares sur le granit, des ports de pêche et des plages de sable rouge. Les Maritimes offrent un Canada côté mer, chaleureux et gourmand, à parcourir sans se presser.",
+      "sleep": "À Halifax et à Lunenburg, sur l'île du Cap-Breton du côté de Baddeck, Chéticamp ou Ingonish, puis à Cavendish ou Charlottetown sur l'Île-du-Prince-Édouard.",
+      "see": [
+        {
+          "name": "La piste Cabot",
+          "note": "Sur l'île du Cap-Breton, cette route panoramique longe la mer et traverse le parc national des Hautes-Terres-du-Cap-Breton. Arrête-toi à Chéticamp, village acadien."
+        },
+        {
+          "name": "Halifax et Peggys Cove",
+          "note": "À Halifax, flâne sur la promenade du port et monte à la citadelle. Puis file au village de pêcheurs de Peggys Cove, avec son phare et ses gros blocs de granit."
+        },
+        {
+          "name": "L'Île-du-Prince-Édouard",
+          "note": "Le parc national protège les plages et les dunes de la côte nord, autour de Cavendish. Tout près, la ferme de Green Gables a servi de décor aux romans de Lucy Maud Montgomery."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Lunenburg",
+          "note": "Sa vieille ville, inscrite à l'UNESCO, garde son architecture de bois. Le musée des Pêches de l'Atlantique y raconte la vie des marins."
+        }
+      ],
+      "eat": "Le homard, les huîtres de Malpèque, les pétoncles de Digby et le donair d'Halifax, avec sa sauce sucrée.",
+      "getAround": "Une voiture. Le pont de la Confédération relie l'Île-du-Prince-Édouard au Nouveau-Brunswick, et un ferry la relie à la Nouvelle-Écosse, entre Wood Islands et Caribou. Le péage du pont se paie en quittant l'île.",
+      "tip": "La façade atlantique, dont le Cap-Breton, peut être touchée par des queues d'ouragan : suis la météo. À Peggys Cove, préfère la plateforme aménagée aux rochers."
+    },
+    {
+      "slug": "yukon",
+      "name": "Le Yukon (Whitehorse, Dawson City, Kluane)",
+      "nights": "5 à 7 nuits",
+      "for": [
+        "avantgardiste"
+      ],
+      "summary": "Une ville de la ruée vers l'or restée dans son jus, des glaciers à perte de vue et des aurores boréales. Le Yukon est une terre de grands espaces, pour ceux qui aiment la route et la nature brute.",
+      "sleep": "À Whitehorse, la capitale, à Dawson City, et à Haines Junction, aux portes de Kluane.",
+      "see": [
+        {
+          "name": "Whitehorse",
+          "note": "La capitale du Yukon, au bord du fleuve Yukon. Monte à bord du SS Klondike, un ancien bateau à roue arrière, puis marche le long du canyon Miles."
+        },
+        {
+          "name": "Dawson City",
+          "note": "La ville de la ruée vers l'or du Klondike a gardé ses façades d'allure XIXe et compte plusieurs lieux historiques nationaux. En saison, une salle de jeu y propose des spectacles de vaudeville."
+        },
+        {
+          "name": "Le parc national Kluane",
+          "note": "Montagnes et glaciers couvrent l'essentiel du parc, qui abrite le mont Logan, point culminant du Canada. Près de Haines Junction, le lac Kathleen invite à pique-niquer."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Les aurores boréales",
+          "note": "La latitude du Yukon permet d'observer des aurores boréales. Éloigne-toi des lumières de la ville par une nuit dégagée."
+        },
+        {
+          "name": "Carcross et le train du White Pass",
+          "note": "En été, le train historique du White Pass & Yukon Route relie Carcross à Skagway, en Alaska."
+        }
+      ],
+      "eat": "Le gibier, comme l'orignal ou le caribou, et la bannique, un pain apprécié des Premières Nations.",
+      "getAround": "Vols vers Whitehorse depuis Vancouver, Calgary ou Edmonton, puis voiture sur la route de l'Alaska et la route du Klondike. À Dawson, un bac traverse le fleuve Yukon vers la Top of the World Highway.",
+      "tip": "Les stations-service peuvent être très éloignées : fais le plein dès que possible et vérifie la météo. En hiver, emporte de quoi te protéger du froid en cas de panne."
     }
   ],
   "itineraries": [

@@ -408,6 +408,226 @@
       "eat": "Le risotto alla milanese au safran, souvent servi avec l'osso buco, la cotoletta (escalope panée) et le panettone.",
       "getAround": "Trains depuis Milan vers Côme, vers Varenna par la ligne de Lecco, et vers Desenzano et Peschiera pour le lac de Garde. Sur les lacs, ferries et hydroglisseurs relient les villages.",
       "tip": "Pour voir La Cène de Léonard de Vinci, au couvent de Santa Maria delle Grazie, il faut réserver : fais-le bien avant le départ."
+    },
+    {
+      "slug": "sicile",
+      "name": "La Sicile (Palerme, Taormine, Agrigente)",
+      "nights": "5 à 7 nuits",
+      "for": [
+        "experimentateur",
+        "souvenirs"
+      ],
+      "summary": "Des mosaïques d'or arabo-normandes, des temples grecs face à la mer et l'Etna au-dessus de Taormine. Une île à part, à explorer en voiture sur une bonne semaine, en arrivant en avion à Palerme ou à Catane.",
+      "sleep": "À Palerme pour l'ouest, à Taormine ou Catane pour l'est, à Syracuse pour le sud-est. Agrigente se fait en étape entre les deux côtes.",
+      "see": [
+        {
+          "name": "Palerme et Monreale",
+          "note": "La chapelle Palatine, la cathédrale et les Quattro Canti à Palerme, puis les mosaïques à fond d'or de la cathédrale de Monreale. Un ensemble arabo-normand inscrit à l'Unesco."
+        },
+        {
+          "name": "Taormine",
+          "note": "Perchée sur la côte est, avec son théâtre gréco-romain, son Corso Umberto piéton et la vue sur la mer et l'Etna. Juste au sud, la réserve de l'Isola Bella."
+        },
+        {
+          "name": "La vallée des Temples d'Agrigente",
+          "note": "Des temples grecs doriques, dont le temple de la Concorde, l'un des mieux conservés du monde grec. Le site est inscrit à l'Unesco."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Syracuse et Ortygie",
+          "note": "La vieille ville tient sur l'île d'Ortygie, avec une cathédrale bâtie sur un ancien temple d'Athéna et la fontaine Aréthuse. Syracuse est inscrite à l'Unesco."
+        },
+        {
+          "name": "Noto et le Val di Noto",
+          "note": "Des villes reconstruites en style baroque après le séisme de 1693, comme Noto, Modica ou Raguse. Elles sont inscrites à l'Unesco."
+        }
+      ],
+      "eat": "Les arancini, les panelle, beignets de pois chiches, la pasta alla Norma, les sarde a beccafico, puis cannoli et cassata. À Messine, la granita se mange avec une brioche au petit déjeuner.",
+      "getAround": "Avion vers Palerme ou Catane. Ferries depuis Naples, Gênes ou Civitavecchia, ou par le détroit de Messine. Sur place, la voiture est le plus pratique, les trains relient les grandes villes.",
+      "tip": "L'Etna connaît des périodes d'activité intense : suis les consignes des autorités locales avant d'y monter. En voiture, ne laisse rien de visible."
+    },
+    {
+      "slug": "sardaigne",
+      "name": "La Sardaigne (Cagliari, Alghero, La Maddalena)",
+      "nights": "5 à 7 nuits",
+      "for": [
+        "avantgardiste",
+        "souvenirs"
+      ],
+      "summary": "Des criques au pied des falaises, un archipel protégé au nord et, dans l'intérieur, des tours de pierre de l'âge du bronze. Une île pour la mer, à rejoindre en ferry depuis la France ou l'Italie, ou en avion.",
+      "sleep": "À Cagliari pour le sud, à Alghero pour le nord-ouest, à Palau ou Santa Teresa Gallura pour l'archipel de La Maddalena, à Cala Gonone pour le golfe d'Orosei.",
+      "see": [
+        {
+          "name": "L'archipel de La Maddalena",
+          "note": "Un parc national d'îles et d'îlots au nord de la Sardaigne. On y va en ferry depuis Palau, et une digue relie La Maddalena à Caprera, dernière demeure de Garibaldi."
+        },
+        {
+          "name": "Cagliari",
+          "note": "La capitale, avec son quartier du Castello sur la colline et le bastion Saint-Remy, puis la plage du Poetto aux portes de la ville."
+        },
+        {
+          "name": "Su Nuraxi di Barumini",
+          "note": "Le site nuragique inscrit à l'Unesco : une tour centrale, quatre tours d'angle et un village de cabanes rondes, bâtis à l'âge du bronze."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Alghero et la grotte de Neptune",
+          "note": "Une ville fortifiée où l'on parle encore un dialecte catalan. Au cap Caccia, la grotte de Neptune se rejoint en bateau ou par un escalier de 654 marches."
+        },
+        {
+          "name": "Le golfe d'Orosei",
+          "note": "Depuis Cala Gonone, des bateaux longent la côte jusqu'à la grotte du Bue Marino et à la plage de Cala Luna."
+        }
+      ],
+      "eat": "Le porceddu, cochon de lait rôti, les culurgiones et les malloreddus, le pane carasau, le pecorino sardo, la fregola, la bottarga, et les seadas au miel pour finir.",
+      "getAround": "Ferries depuis Marseille, Toulon, Gênes, Livourne ou Civitavecchia, et avions vers Cagliari, Olbia et Alghero. Hors des villes, la voiture est presque indispensable.",
+      "tip": "Ne rapporte ni sable, ni galets, ni coquillages : c'est interdit et puni d'amende. Et ne laisse rien de visible dans ta voiture garée près des plages."
+    },
+    {
+      "slug": "cinque-terre",
+      "name": "Les Cinque Terre",
+      "nights": "2 nuits",
+      "for": [
+        "technofluenceur",
+        "souvenirs"
+      ],
+      "summary": "Cinq villages colorés accrochés à la côte ligure, reliés par un train et un sentier au-dessus de la mer. Une étape courte, sans voiture, à glisser entre Milan, Gênes et Florence.",
+      "sleep": "Dans l'un des villages si tu réserves tôt, sinon à La Spezia ou à Levanto, aux deux bouts de la ligne.",
+      "see": [
+        {
+          "name": "Les cinq villages en train",
+          "note": "Monterosso, Vernazza, Corniglia, Manarola et Riomaggiore ont chacun leur gare. Descends où tu veux, flâne, puis reprends le train suivant."
+        },
+        {
+          "name": "La Via dell'Amore",
+          "note": "Le sentier entre Riomaggiore et Manarola, au-dessus de la mer, a rouvert en 2025 après plusieurs années de fermeture."
+        },
+        {
+          "name": "Le Sentiero Azzurro",
+          "note": "Le sentier bleu relie les villages par la côte. Des éboulements ferment souvent certains tronçons et l'accès est payant : renseigne-toi auprès du parc avant de partir."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Corniglia",
+          "note": "Le seul des cinq villages qui ne touche pas la mer, perché sur un promontoire. On y monte par la Lardarina, un escalier de 383 marches, ou par la route."
+        },
+        {
+          "name": "Portovenere",
+          "note": "Au sud des Cinque Terre et inscrit avec elles à l'Unesco : l'église Saint-Pierre sur son promontoire, le château Doria et l'île de Palmaria en face. Des bateaux y vont."
+        }
+      ],
+      "eat": "Le pesto, les anchois de Monterosso, et un verre de sciacchetrà, le vin des Cinque Terre.",
+      "getAround": "Le train relie La Spezia et Levanto aux cinq villages, et des bateaux longent la côte. Oublie la voiture : on circule mal et on se gare très difficilement.",
+      "tip": "Les villages sont très fréquentés : dors sur place pour les voir tôt le matin et le soir, et évite l'été si tu peux."
+    },
+    {
+      "slug": "dolomites",
+      "name": "Les Dolomites",
+      "nights": "3 à 4 nuits",
+      "for": [
+        "avantgardiste",
+        "experimentateur"
+      ],
+      "summary": "Des parois de roche qui rougissent au coucher du soleil, de grands alpages et des lacs de montagne. Pour randonner l'été ou skier l'hiver, avec Bolzano en porte d'entrée par le train.",
+      "sleep": "Dans le Val Gardena, à Ortisei ou Selva, à Cortina d'Ampezzo, ou dans une vallée plus calme comme le Val di Funes.",
+      "see": [
+        {
+          "name": "Les Tre Cime di Lavaredo",
+          "note": "Trois sommets emblématiques. Une route à péage monte au refuge Auronzo, d'où un large sentier mène au refuge Locatelli, face à leur face nord."
+        },
+        {
+          "name": "L'Alpe di Siusi",
+          "note": "Le plus grand alpage d'altitude d'Europe, au-dessus du Val Gardena, face au Sassolungo et au Sciliar. Pour marcher au milieu des prairies, avec les sommets autour."
+        },
+        {
+          "name": "Le lac de Braies",
+          "note": "Au pied du Seekofel, dans le parc naturel de Fanes-Sennes-Braies, avec ses barques et un sentier qui en fait le tour. L'accès en voiture y a déjà été limité l'été."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Le Val di Funes",
+          "note": "Une vallée paisible où le hameau de Santa Maddalena se détache devant les pics des Odle. On y fête le speck chaque automne."
+        }
+      ],
+      "eat": "Les canederli, boulettes de pain souvent au speck, les schlutzkrapfen, le speck fumé du Haut-Adige, le schüttelbrot, pain de seigle croustillant, et les assiettes de charcuterie au goûter.",
+      "getAround": "Train jusqu'à Bolzano ou Bressanone, puis bus vers les vallées. Voiture pratique pour passer les cols et faire le tour de la Sella. Cortina se rejoint en bus depuis la gare de Calalzo.",
+      "tip": "La montagne reste dangereuse en toute saison : renseigne-toi sur la météo locale, signale ton itinéraire et respecte les consignes de sécurité."
+    },
+    {
+      "slug": "toscane",
+      "name": "La Toscane (Sienne, Val d'Orcia)",
+      "nights": "3 à 4 nuits",
+      "for": [
+        "souvenirs",
+        "technofluenceur"
+      ],
+      "summary": "Des collines plantées de cyprès, des villages perchés et Sienne autour de sa place en coquille. Le complément de Florence, en voiture pour aller de colline en colline.",
+      "sleep": "À Sienne pour les monuments, ou à Pienza, Montepulciano ou Montalcino pour le Val d'Orcia.",
+      "see": [
+        {
+          "name": "Sienne",
+          "note": "La Piazza del Campo en forme de coquille, le Palazzo Pubblico et sa Torre del Mangia, puis le Duomo rayé de marbre blanc et noir. Le Palio s'y court le 2 juillet et le 16 août."
+        },
+        {
+          "name": "Le Val d'Orcia",
+          "note": "Un paysage de collines et de cyprès inscrit à l'Unesco, entre Pienza, ville modèle de la Renaissance voulue par le pape Pie II, Montalcino et San Quirico d'Orcia."
+        },
+        {
+          "name": "San Gimignano",
+          "note": "Un bourg médiéval hérissé de tours, inscrit à l'Unesco, entre oliviers et vignes. Goûte sa vernaccia, premier vin DOCG d'Italie."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Bagno Vignoni",
+          "note": "Un hameau dont la place centrale est un bassin du XVIe siècle rempli d'eau thermale chaude et fumante. Les pèlerins s'y reposaient déjà au Moyen Âge."
+        },
+        {
+          "name": "Montepulciano",
+          "note": "Une ville Renaissance perchée sur sa crête, autour de la Piazza Grande, connue pour son Vino Nobile. L'église San Biagio se tient juste hors des murs."
+        }
+      ],
+      "eat": "Les pici, grosses pâtes roulées à la main, la ribollita, la pappa al pomodoro, le pecorino de Pienza, les ricciarelli et le panforte, avec un Brunello di Montalcino.",
+      "getAround": "Bus ou train depuis Florence jusqu'à Sienne, où des escalators montent de la gare à la vieille ville. Pour le Val d'Orcia, la voiture est le plus simple.",
+      "tip": "Les centres historiques sont souvent en zone à trafic limité (ZTL) : n'y entre pas en voiture de location, l'amende arrive parfois des mois plus tard."
+    },
+    {
+      "slug": "emilie-romagne",
+      "name": "Bologne et l'Émilie-Romagne (Modène, Parme, Ravenne)",
+      "nights": "3 nuits",
+      "for": [
+        "experimentateur",
+        "technofluenceur"
+      ],
+      "summary": "La patrie des tortellini, du parmesan et du jambon de Parme, avec les portiques de Bologne et les mosaïques de Ravenne. Pose-toi à Bologne, grand nœud ferroviaire, et rayonne en train.",
+      "sleep": "À Bologne, dans le centre historique ou près de la gare, pour rayonner facilement en train vers Modène, Parme, Ferrare et Ravenne.",
+      "see": [
+        {
+          "name": "Bologne",
+          "note": "La Piazza Maggiore, la basilique San Petronio et la fontaine de Neptune, puis les portiques inscrits à l'Unesco. Celui de San Luca mène de la porte Saragozza au sanctuaire de la Madonna di San Luca."
+        },
+        {
+          "name": "Ravenne",
+          "note": "Huit monuments paléochrétiens inscrits à l'Unesco, couverts de mosaïques, comme le mausolée de Galla Placidia ou Saint-Apollinaire-le-Neuf. Dante y repose."
+        },
+        {
+          "name": "Modène et Parme",
+          "note": "À Modène, la cathédrale romane, la tour Ghirlandina et la Piazza Grande, inscrites à l'Unesco. À Parme, la coupole peinte par le Corrège et le baptistère de marbre rose."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Ferrare",
+          "note": "La ville des Este, inscrite à l'Unesco, avec son château de brique entouré de douves et ses remparts de la Renaissance, qu'on parcourt à pied ou à vélo."
+        }
+      ],
+      "eat": "Les tagliatelle au ragù, les tortellini en bouillon, les lasagnes, la mortadelle, le parmigiano reggiano, le jambon de Parme, le vinaigre balsamique traditionnel de Modène et, en Romagne, la piadina.",
+      "getAround": "Le train suffit : Modène, Reggio d'Émilie et Parme sont sur la ligne Bologne-Milan, et des trains directs relient Bologne à Ferrare et Ravenne.",
+      "tip": "Les centres historiques sont en zone à trafic limité (ZTL) : laisse la voiture de côté, le train suffit pour tout voir."
     }
   ],
   "itineraries": [

@@ -414,6 +414,108 @@
       "eat": "Le poisson du port d'Agadir, grand port de pêche, et l'huile d'argan, produite dans les villages de la côte comme Taghazout.",
       "getAround": "Vol vers l'aéroport d'Agadir-Al Massira, puis taxis ou voiture pour longer la côte jusqu'à Taghazout.",
       "tip": "Pour le surf, la meilleure saison va de septembre à avril. Garde une matinée pour le souk El Had, le grand marché de la région."
+    },
+    {
+      "slug": "haut-atlas",
+      "name": "Le Haut Atlas (Imlil, Toubkal)",
+      "nights": "2 à 3 nuits",
+      "for": [
+        "avantgardiste",
+        "experimentateur"
+      ],
+      "summary": "Des villages berbères accrochés aux pentes, des sentiers muletiers et le Toubkal, point culminant de l'Afrique du Nord. Une échappée en montagne à une cinquantaine de kilomètres de Marrakech, pour une randonnée ou une vraie ascension.",
+      "sleep": "À Imlil ou dans un village voisin comme Aremd, dans un gîte de montagne. Pour l'ascension, une nuit en refuge sous le sommet.",
+      "see": [
+        {
+          "name": "Imlil et sa vallée",
+          "note": "Le village se trouve au bout de la route goudronnée, au pied du massif. C'est là qu'on trouve guides et mulets avant de partir sur les sentiers."
+        },
+        {
+          "name": "L'ascension du Toubkal",
+          "note": "Le toit de l'Afrique du Nord, au cœur du parc national qui porte son nom. On dort en refuge avant le sommet, avec guides et muletiers."
+        },
+        {
+          "name": "La vallée de l'Ourika",
+          "note": "Au sud-est de Marrakech, Setti Fatma marque la fin de la route goudronnée. De là, un sentier remonte le torrent jusqu'à une série de cascades."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Le souk d'Asni",
+          "note": "Le bourg le plus proche d'Imlil tient son marché le samedi. L'occasion de voir la vie des vallées."
+        }
+      ],
+      "eat": "Le tajine, héritage amazigh, mijoté lentement, et le thé à la menthe, servi partout.",
+      "getAround": "Route depuis Marrakech jusqu'à Asni puis Imlil, en voiture ou en taxi collectif. Ensuite à pied, avec des mulets pour porter les bagages.",
+      "tip": "Pour le Toubkal, France Diplomatie demande la plus extrême prudence : pars avec un guide diplômé de haute montagne, bien équipé, et vérifie la météo."
+    },
+    {
+      "slug": "ouarzazate-draa",
+      "name": "Ouarzazate et la vallée du Drâa",
+      "nights": "2 nuits",
+      "for": [
+        "experimentateur",
+        "souvenirs"
+      ],
+      "summary": "La porte du désert, ses kasbahs de terre et ses studios de cinéma, puis la longue palmeraie du Drâa jusqu'à Zagora. Une belle variante pour rejoindre le Sahara par le sud, en complément de la route de Merzouga.",
+      "sleep": "À Ouarzazate, puis à Agdz ou à Zagora, dans une kasbah ou une maison d'hôtes au bord de la palmeraie.",
+      "see": [
+        {
+          "name": "La kasbah de Taourirt",
+          "note": "Le monument phare de Ouarzazate, en pisé et en brique crue, agrandi par la famille du Glaoui. Une partie restaurée se visite, le reste est toujours habité."
+        },
+        {
+          "name": "Les studios de cinéma",
+          "note": "Aux portes de la ville, des studios ont accueilli Gladiator ou Game of Thrones. Des décors de tournage subsistent et se visitent avec un guide."
+        },
+        {
+          "name": "La vallée du Drâa",
+          "note": "Une suite d'oasis et de palmeraies, d'Agdz à Zagora, ponctuée de ksour en terre. À Agdz, le djebel Kissane évoque des verres à thé derrière une théière."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Tamegroute",
+          "note": "Près de Zagora, une zaouïa qui garde une bibliothèque de manuscrits anciens, et des ateliers de poterie à la glaçure verte, cuite au feu de palmes."
+        }
+      ],
+      "eat": "Les dattes et les grenades de la vallée du Drâa, et un tajine pour reprendre des forces après la route.",
+      "getAround": "Vols vers Ouarzazate, ou route depuis Marrakech par le col du Tizi n'Tichka. La route descend ensuite la vallée par Agdz jusqu'à Zagora. Voiture ou excursion organisée.",
+      "tip": "Les étés sont très chauds et les nuits d'hiver froides : vise plutôt le printemps ou l'automne. L'hiver, le col du Tizi n'Tichka peut être enneigé."
+    },
+    {
+      "slug": "tanger-nord",
+      "name": "Tanger et le nord (Tétouan, Asilah)",
+      "nights": "2 à 3 nuits",
+      "for": [
+        "experimentateur",
+        "souvenirs"
+      ],
+      "summary": "Une ville face à l'Espagne, au bord du détroit, qui a inspiré Paul Bowles et la Beat Generation. Autour, la médina andalouse de Tétouan et les remparts d'Asilah : une belle entrée en matière avant Chefchaouen.",
+      "sleep": "Dans la médina ou près de la kasbah de Tanger pour l'atmosphère, ou dans la ville nouvelle. Une nuit à Asilah pour le bord de mer.",
+      "see": [
+        {
+          "name": "La médina et la kasbah de Tanger",
+          "note": "La ville est née sur la colline de la kasbah, qui abrite aujourd'hui un musée. Plus bas, le Grand Socco et l'ancienne légation américaine."
+        },
+        {
+          "name": "Le cap Spartel et les grottes d'Hercule",
+          "note": "À l'ouest de la ville, un phare veille sur l'entrée du détroit de Gibraltar. Tout près, les grottes d'Hercule s'ouvrent sur l'Atlantique et ses vagues."
+        },
+        {
+          "name": "La médina de Tétouan",
+          "note": "Classée à l'Unesco, petite mais très complète, rebâtie par des réfugiés andalous. Maisons blanches, patios et artisans au travail."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Asilah",
+          "note": "À une quarantaine de kilomètres de Tanger, une vieille ville aux maisons blanches enserrée dans des remparts portugais. L'été, un festival culturel l'anime."
+        }
+      ],
+      "eat": "La bissara, soupe de fèves séchées des mois froids, les sardines, et la pastilla, héritée de l'influence andalouse.",
+      "getAround": "Ferries depuis Algésiras ou Tarifa, ou TGV Al Boraq depuis Casablanca. Puis route vers Asilah et Tétouan, en voiture ou en car.",
+      "tip": "Dans le Rif, ne t'engage pas sur les routes secondaires la nuit et ne t'y arrête pas. L'axe Tétouan-Chefchaouen pose moins de problèmes."
     }
   ],
   "itineraries": [

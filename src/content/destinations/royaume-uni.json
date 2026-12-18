@@ -431,6 +431,74 @@
       "eat": "L'Ulster fry, le petit-déjeuner local, avec son pain de pomme de terre et ses soda farls.",
       "getAround": "Train Enterprise depuis Dublin, ou avion. Voiture pour la côte d'Antrim : on roule à gauche.",
       "tip": "Tu changes de monnaie en arrivant de Dublin : en Irlande du Nord, on paie en livres sterling."
+    },
+    {
+      "slug": "cornouailles",
+      "name": "Les Cornouailles (St Ives, St Michael's Mount)",
+      "nights": "3 nuits",
+      "for": [
+        "souvenirs",
+        "avantgardiste"
+      ],
+      "summary": "Des criques de sable, un château sur une île que la marée relie à la côte et une ville d'artistes au bord de l'Atlantique. La pointe sud-ouest de l'Angleterre invite à ralentir.",
+      "sleep": "À St Ives pour la mer et les galeries, ou à Penzance, terminus du train, près de St Michael's Mount et du théâtre Minack.",
+      "see": [
+        {
+          "name": "St Ives",
+          "note": "Un ancien port de pêche devenu ville d'artistes, avec la Tate St Ives et le musée Barbara Hepworth. Porthmeor est la plage des surfeurs."
+        },
+        {
+          "name": "St Michael's Mount",
+          "note": "Une île de Mount's Bay couronnée d'un château, reliée à Marazion par une chaussée praticable entre la mi-marée et la marée basse."
+        },
+        {
+          "name": "L'Eden Project",
+          "note": "Près de St Austell, des dômes géants installés dans une ancienne carrière de kaolin. L'un abrite une forêt tropicale, l'autre un climat méditerranéen."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Le théâtre Minack",
+          "note": "Un théâtre en plein air taillé dans la falaise de Porthcurno, face à la mer. Les spectacles ont lieu de Pâques à fin octobre et il se visite toute l'année."
+        }
+      ],
+      "eat": "Le Cornish pasty, un chausson en forme de D garni de bœuf, de pomme de terre, de rutabaga et d'oignon, et le cream tea à la mode de Cornouailles : la confiture d'abord, la crème ensuite.",
+      "getAround": "Le train relie Londres Paddington à Penzance, de jour ou de nuit avec le Night Riviera. Une petite ligne côtière mène de St Erth à St Ives. Voiture pour les criques.",
+      "tip": "Regarde l'horaire des marées avant d'aller à St Michael's Mount : la chaussée n'est praticable qu'autour de la marée basse."
+    },
+    {
+      "slug": "pays-de-galles",
+      "name": "Le pays de Galles (Snowdonia, Conwy)",
+      "nights": "2 à 3 nuits",
+      "for": [
+        "avantgardiste",
+        "souvenirs"
+      ],
+      "summary": "Des montagnes dans la brume, des lacs glaciaires et des châteaux médiévaux au bord de la mer. Le nord du pays de Galles, où l'on parle encore gallois, se rejoint en train depuis Londres.",
+      "sleep": "À Llanberis ou à Betws-y-Coed, aux portes du parc national d'Eryri, ou à Conwy, dans la ville fortifiée.",
+      "see": [
+        {
+          "name": "Le Snowdon (Yr Wyddfa)",
+          "note": "Le plus haut sommet du pays de Galles. Monte à pied, le Llanberis Path étant le sentier le plus facile, ou par le train à crémaillère depuis Llanberis."
+        },
+        {
+          "name": "Le château et les remparts de Conwy",
+          "note": "Une des forteresses d'Édouard Ier classées par l'UNESCO. Fais le tour de la ville par le chemin de ronde de ses remparts, presque intacts."
+        },
+        {
+          "name": "Le château de Caernarfon",
+          "note": "Une autre forteresse d'Édouard Ier, classée avec celles de Conwy, Harlech et Beaumaris. Ici aussi, des remparts entourent la ville."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Portmeirion",
+          "note": "Un village à l'italienne imaginé par l'architecte Clough Williams-Ellis sur l'estuaire de la Dwyryd. Décor de la série Le Prisonnier, il se visite avec un billet d'entrée."
+        }
+      ],
+      "eat": "Le cawl, une soupe de viande et de légumes vue comme le plat national, le Welsh rarebit, du fromage fondu sur du pain grillé, et le bara brith, un pain aux fruits pour l'heure du thé.",
+      "getAround": "Des trains directs relient Londres Euston à Bangor par la ligne de la côte nord, qui dessert aussi Conwy. Pour le parc d'Eryri, la voiture reste le plus simple.",
+      "tip": "Le Snowdon est très fréquenté et ses pentes sont parmi les plus arrosées de Grande-Bretagne : pars tôt, avec un vêtement de pluie."
     }
   ],
   "itineraries": [

@@ -367,6 +367,256 @@
       "eat": "La socca, galette de pois chiche dégustée brûlante, la pissaladière aux oignons confits, le pan bagnat, les petits farcis et la vraie salade niçoise, sans vinaigrette.",
       "getAround": "Le TER longe la côte et relie Cannes, Antibes, Nice, Villefranche-sur-Mer, Èze-sur-Mer et Monaco, tout proche, jusqu'à Menton. À Nice, le tram relie l'aéroport au port. Voiture utile pour l'arrière-pays.",
       "tip": "En juillet et août, la côte est très fréquentée : vise le printemps ou septembre, et monte dans les villages perchés tôt le matin."
+    },
+    {
+      "slug": "normandie",
+      "name": "La Normandie et le Mont-Saint-Michel",
+      "nights": "3 à 4 nuits",
+      "for": [
+        "souvenirs",
+        "tous"
+      ],
+      "summary": "Le Mont-Saint-Michel posé dans sa baie, les falaises blanches d'Étretat et les plages du Débarquement. Une région chargée d'histoire, reliée à Paris par le train, qui se combine bien avec la Bretagne voisine.",
+      "sleep": "À Bayeux pour les plages du Débarquement, à Honfleur ou Étretat pour la côte, et près du Mont pour le voir tôt le matin ou le soir, sans la foule.",
+      "see": [
+        {
+          "name": "Le Mont-Saint-Michel",
+          "note": "L'abbaye sur son rocher, au milieu d'une baie aux marées parmi les plus fortes d'Europe, inscrite à l'Unesco. On laisse la voiture sur le continent et on finit à pied ou en navette par le pont."
+        },
+        {
+          "name": "Les plages du Débarquement",
+          "note": "Utah, Omaha, Gold, Juno et Sword, où les Alliés ont débarqué le 6 juin 1944. Ne manque pas la pointe du Hoc ni le cimetière américain de Colleville-sur-Mer, face à Omaha Beach."
+        },
+        {
+          "name": "Étretat et ses falaises",
+          "note": "Des falaises de craie blanche, la porte d'Aval, son arche et son Aiguille, la Manneporte un peu plus loin. Monet, Courbet et Boudin les ont peintes."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Honfleur",
+          "note": "Un petit port aux hautes maisons couvertes d'ardoises autour du Vieux Bassin, berceau de peintres comme Eugène Boudin, en face du Havre par le pont de Normandie."
+        }
+      ],
+      "eat": "Le camembert, le livarot, le pont-l'évêque et le neufchâtel, les moules à la crème, les tripes à la mode de Caen, la teurgoule au riz et à la cannelle, avec du cidre, du pommeau ou un calvados.",
+      "getAround": "Trains depuis Paris-Saint-Lazare vers Caen et Bayeux. Pour longer la côte et rejoindre les villages, la voiture reste le plus simple. Pour le Mont, la gare la plus proche est Pontorson.",
+      "tip": "Au Mont, la foule culmine en milieu de journée : viens tôt ou en soirée. Ne traverse jamais la baie à pied sans guide, les marées y sont dangereuses."
+    },
+    {
+      "slug": "chateaux-de-la-loire",
+      "name": "Les châteaux de la Loire (Chambord, Chenonceau, Amboise)",
+      "nights": "2 à 3 nuits",
+      "for": [
+        "souvenirs",
+        "tous"
+      ],
+      "summary": "Des châteaux de la Renaissance au bord de l'eau, des jardins taillés au cordeau et la Loire qui file entre les vignes. Pose-toi à Tours ou Amboise, en TGV depuis Paris, et rayonne à vélo ou en voiture.",
+      "sleep": "À Tours, bien reliée en train, ou à Amboise et Blois, au pied de leurs châteaux. Ou dans un village du val, au milieu des vignes.",
+      "see": [
+        {
+          "name": "Chambord",
+          "note": "Le château de François Ier, avec son escalier à double révolution sans doute inspiré par Léonard de Vinci, au cœur d'un immense parc clos de murs."
+        },
+        {
+          "name": "Chenonceau",
+          "note": "Le « château des Dames » enjambe le Cher sur une galerie voulue par Catherine de Médicis. Diane de Poitiers et Catherine y ont chacune leur jardin."
+        },
+        {
+          "name": "Amboise et le Clos Lucé",
+          "note": "Le château royal surplombe la Loire, et sa chapelle Saint-Hubert garde les restes présumés de Léonard de Vinci. Le Clos Lucé, où François Ier l'avait invité, est tout près."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Les jardins de Villandry",
+          "note": "Près de Tours, des jardins Renaissance reconstitués : un potager décoratif aux légumes de toutes les couleurs, des salons de buis sur le thème de l'amour et un labyrinthe."
+        }
+      ],
+      "eat": "Les rillettes de Tours et les rillons, le sainte-maure-de-touraine, fromage de chèvre à la paille de seigle, la tarte Tatin, née en Sologne, et un verre de vouvray.",
+      "getAround": "TGV de Paris-Montparnasse à Saint-Pierre-des-Corps, à côté de Tours, puis trains régionaux vers Amboise et Blois. La Loire à Vélo suit le fleuve. Voiture pratique pour enchaîner les châteaux.",
+      "tip": "Deux châteaux par jour suffisent pour en profiter. En été, commence par le plus connu dès l'ouverture."
+    },
+    {
+      "slug": "corse",
+      "name": "La Corse (Bonifacio, Calvi, golfe de Porto)",
+      "nights": "5 à 7 nuits",
+      "for": [
+        "avantgardiste",
+        "souvenirs"
+      ],
+      "summary": "Une montagne dans la mer : falaises blanches à Bonifacio, roches rouges au-dessus du golfe de Porto, villages perchés et maquis. Prends le ferry depuis Nice, Toulon ou Marseille et garde-lui au moins une semaine.",
+      "sleep": "À Bonifacio ou Porto-Vecchio pour le sud, à Porto ou Piana pour le golfe, à Calvi pour la Balagne. Change de base une ou deux fois, les trajets sont longs.",
+      "see": [
+        {
+          "name": "Bonifacio",
+          "note": "Une vieille ville perchée sur des falaises de calcaire, face à la Sardaigne, de l'autre côté des bouches de Bonifacio. Les îles Lavezzi sont toutes proches."
+        },
+        {
+          "name": "Le golfe de Porto",
+          "note": "Les calanques de Piana en granit rouge, Girolata et la réserve de Scandola, qui se découvre seulement par la mer, en bateau depuis Porto. Le tout est inscrit à l'Unesco."
+        },
+        {
+          "name": "La Balagne",
+          "note": "Calvi et sa citadelle, L'Île-Rousse et des villages bâtis en corniche sur les collines du nord-ouest. Un petit train relie Calvi et L'Île-Rousse toute l'année."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Le cap Corse",
+          "note": "Au nord de Bastia, une route fait le tour de la péninsule, entre tours génoises, villages perchés comme Nonza au-dessus de sa plage de galets et ports de pêche comme Centuri."
+        },
+        {
+          "name": "Les aiguilles de Bavella",
+          "note": "Des aiguilles de granite au-dessus du col de Bavella, près de Zonza, dans le sud de l'île. Le GR20 passe à leur pied."
+        }
+      ],
+      "eat": "Le brocciu, la charcuterie (figatellu, lonzu, coppa, prisuttu), le civet de sanglier, le fiadone et les canistrelli, la farine de châtaigne, et le muscat du cap Corse.",
+      "getAround": "Ferry depuis Marseille, Toulon ou Nice, avion vers Ajaccio, Bastia, Calvi ou Figari. Sur place, la voiture est presque indispensable. Le petit train relie Bastia, Corte, Ajaccio et Calvi.",
+      "tip": "Compte large pour tes trajets : les routes sont sinueuses et lentes. En été, réserve tôt ferry et voiture."
+    },
+    {
+      "slug": "bordeaux",
+      "name": "Bordeaux et ses vignobles (Saint-Émilion, Médoc)",
+      "nights": "3 nuits",
+      "for": [
+        "experimentateur",
+        "souvenirs"
+      ],
+      "summary": "Des quais du XVIIIe siècle le long de la Garonne, un miroir d'eau où se reflète la ville et des vignes tout autour. Bordeaux se rejoint en TGV depuis Paris et se prolonge vers Saint-Émilion, le Médoc ou Arcachon.",
+      "sleep": "Dans le centre historique de Bordeaux, près du tram, ou à Saint-Émilion pour dormir au milieu des vignes.",
+      "see": [
+        {
+          "name": "La place de la Bourse et le miroir d'eau",
+          "note": "Une place royale du XVIIIe siècle ouverte sur la Garonne, et en face le miroir d'eau, entre reflets et brume. Le centre, dit Port de la Lune, est inscrit à l'Unesco."
+        },
+        {
+          "name": "Saint-Émilion",
+          "note": "Un bourg médiéval au cœur d'un paysage viticole inscrit à l'Unesco, avec son église monolithe creusée dans la roche. Goûte aussi ses macarons."
+        },
+        {
+          "name": "La Cité du vin",
+          "note": "Au bord de la Garonne, dans le quartier de Bacalan, un lieu entièrement consacré au vin, avec un belvédère sur la ville et le fleuve. Le tram B s'arrête devant."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "La dune du Pilat et le bassin d'Arcachon",
+          "note": "À l'entrée du bassin, la plus haute dune d'Europe domine l'océan et la forêt. Ensuite, goûte les huîtres dans un port ostréicole comme Gujan-Mestras."
+        },
+        {
+          "name": "La route des Châteaux du Médoc",
+          "note": "La D2 file au nord-ouest de Bordeaux, sur la rive gauche de la Gironde, à travers Margaux, Saint-Julien, Pauillac et Saint-Estèphe."
+        }
+      ],
+      "eat": "Le canelé au rhum et à la vanille, les huîtres du bassin d'Arcachon, la lamproie à la bordelaise et la sauce bordelaise, au vin rouge et aux échalotes.",
+      "getAround": "TGV depuis Paris jusqu'à Bordeaux-Saint-Jean. En ville, tout se fait à pied ou en tram. TER vers Saint-Émilion et Arcachon. Voiture utile pour le Médoc.",
+      "tip": "Pour visiter un château viticole, réserve à l'avance. Et si tu dégustes, laisse le volant à quelqu'un d'autre."
+    },
+    {
+      "slug": "alsace",
+      "name": "L'Alsace (Strasbourg, Colmar, la route des vins)",
+      "nights": "3 nuits",
+      "for": [
+        "souvenirs",
+        "tous"
+      ],
+      "summary": "Des vieilles maisons au bord de l'eau, une cathédrale de grès rose et des villages viticoles au pied des Vosges. Pose-toi à Strasbourg ou Colmar et suis la route des vins, en voiture ou à vélo.",
+      "sleep": "À Strasbourg, sur la Grande Île ou près de la gare, à Colmar pour la route des vins, ou dans un village du vignoble comme Riquewihr ou Eguisheim.",
+      "see": [
+        {
+          "name": "Strasbourg",
+          "note": "La cathédrale de grès rose et son horloge astronomique, le quartier de la Petite France, la Grande Île et la Neustadt, inscrites à l'Unesco. Le Parlement européen y siège."
+        },
+        {
+          "name": "Colmar",
+          "note": "Les canaux de la Petite Venise, la maison des Têtes et le musée Unterlinden, qui abrite le retable d'Issenheim. C'est aussi la ville natale de Bartholdi."
+        },
+        {
+          "name": "La route des vins d'Alsace",
+          "note": "De village en village, entre vignes et grands crus. Riquewihr et sa tour du Dolder, Eguisheim bâti autour de son château : deux des Plus Beaux Villages de France."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Le château du Haut-Kœnigsbourg",
+          "note": "Un château fort perché dans les Vosges près de Sélestat, restauré au début du XXe siècle, avec la plaine d'Alsace à ses pieds."
+        }
+      ],
+      "eat": "La choucroute, la tarte flambée, le baeckeoffe, le kougelhopf, les bretzels, le munster et, à Noël, les bredele, avec un vin blanc d'Alsace.",
+      "getAround": "TGV depuis Paris jusqu'à Strasbourg et Colmar, et TER entre les deux. La voiture ou le vélo pour les villages : la véloroute du vignoble suit la route des vins.",
+      "tip": "En décembre, les marchés de Noël attirent des foules : réserve ton logement très tôt, ou viens en semaine."
+    },
+    {
+      "slug": "lyon",
+      "name": "Lyon",
+      "nights": "2 nuits",
+      "for": [
+        "experimentateur",
+        "technofluenceur"
+      ],
+      "summary": "Deux collines, deux fleuves, des ruelles Renaissance et des bouchons où l'on mange sans chichis. Lyon se rejoint en TGV depuis Paris et fait une belle étape sur la route de la Provence ou des Alpes.",
+      "sleep": "Dans le Vieux Lyon pour le charme, sur la Presqu'île pour tout faire à pied, ou sur les pentes de la Croix-Rousse.",
+      "see": [
+        {
+          "name": "Le Vieux Lyon",
+          "note": "Un quartier médiéval et Renaissance, avec la cathédrale Saint-Jean et ses traboules, ces passages couverts entre les immeubles. Le site historique de Lyon est inscrit à l'Unesco."
+        },
+        {
+          "name": "La colline de Fourvière",
+          "note": "Monte en funiculaire jusqu'à la basilique, qui domine la ville, puis descends vers le théâtre antique, où se tiennent l'été les Nuits de Fourvière."
+        },
+        {
+          "name": "La Presqu'île",
+          "note": "Entre Rhône et Saône, de la place Bellecour à la place des Terreaux, avec l'hôtel de ville et le musée des Beaux-Arts. Tout au bout, le musée des Confluences."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "La Croix-Rousse",
+          "note": "La « colline qui travaille », celle des canuts, les tisseurs de soie. Ses pentes sont faites d'escaliers et de traboules, loin de la foule du Vieux Lyon."
+        }
+      ],
+      "eat": "Dans un bouchon : quenelle de brochet sauce Nantua, saucisson brioché, tablier de sapeur, salade lyonnaise, cervelle de canut, et une tarte aux pralines roses pour finir.",
+      "getAround": "TGV depuis Paris jusqu'à Part-Dieu. Métro, tram et funiculaire pour monter à Fourvière. Le centre se visite très bien à pied.",
+      "tip": "Le 8 décembre, la Fête des Lumières illumine la ville et attire la foule : réserve ton logement très tôt."
+    },
+    {
+      "slug": "languedoc",
+      "name": "Le Languedoc (Carcassonne, Montpellier)",
+      "nights": "3 à 4 nuits",
+      "for": [
+        "souvenirs",
+        "experimentateur"
+      ],
+      "summary": "Une cité médiévale ceinte de remparts, le canal du Midi qui file vers la mer et des villages au bord de l'étang de Thau. Entre Carcassonne et Montpellier, le train fait tout le trajet : une belle suite après la Provence.",
+      "sleep": "À Carcassonne, près de la Cité, et à Montpellier, dans l'Écusson. Sète est une jolie base au bord de l'eau.",
+      "see": [
+        {
+          "name": "La Cité de Carcassonne",
+          "note": "Une double enceinte et ses tours, le château comtal et la basilique Saint-Nazaire, restaurés au XIXe siècle sous la direction de Viollet-le-Duc. Inscrite à l'Unesco."
+        },
+        {
+          "name": "Montpellier",
+          "note": "La place de la Comédie, les ruelles médiévales de l'Écusson, en grande partie piétonnes, puis la promenade du Peyrou. La mer n'est qu'à une dizaine de kilomètres."
+        },
+        {
+          "name": "Le canal du Midi",
+          "note": "L'ouvrage de Pierre-Paul Riquet, inscrit à l'Unesco, relie Toulouse à l'étang de Thau par Carcassonne et Béziers. À Béziers, l'écluse de Fonseranes aligne huit sas."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Saint-Guilhem-le-Désert",
+          "note": "Un des Plus Beaux Villages de France, blotti autour de l'abbaye de Gellone, dans les gorges de l'Hérault. Le pont du Diable est tout proche."
+        },
+        {
+          "name": "Sète",
+          "note": "Un port de pêche quadrillé de canaux, agrippé au mont Saint-Clair entre la mer et l'étang de Thau. C'est la ville natale de Brassens et de Paul Valéry."
+        }
+      ],
+      "eat": "Le cassoulet de Castelnaudary ou de Carcassonne, la tielle sétoise, tourte au poulpe, les huîtres et les moules de Bouzigues, et un rouge des Corbières ou du Minervois.",
+      "getAround": "TGV depuis Paris jusqu'à Montpellier. Le train relie Montpellier, Sète, Béziers, Narbonne et Carcassonne. Voiture utile pour l'arrière-pays et les villages.",
+      "tip": "Pour profiter de la Cité au calme, viens tôt le matin ou en fin de journée."
     }
   ],
   "itineraries": [

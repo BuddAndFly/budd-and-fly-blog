@@ -365,6 +365,120 @@
       "eat": "Les Moreton Bay bugs, des crustacés qui doivent leur nom à la baie de Brisbane.",
       "getAround": "Le train relie Brisbane, son aéroport et la Gold Coast, avec une correspondance vers le tramway G:link à Helensvale. À Brisbane, les ferries CityCat glissent sur le fleuve.",
       "tip": "Pour une vue sur toute la ville, monte au belvédère du mont Coot-tha, de préférence en fin de journée."
+    },
+    {
+      "slug": "perth-australie-occidentale",
+      "name": "Perth et l'Australie-Occidentale",
+      "nights": "3 à 4 nuits",
+      "for": [
+        "souvenirs",
+        "tous"
+      ],
+      "summary": "Une ville lumineuse au bord de la rivière Swan, des quokkas sur une île sans voitures et le vieux port de Fremantle. Une escale tournée vers l'océan Indien, loin des grandes villes de l'Est.",
+      "sleep": "Dans le centre de Perth, près des transports, ou à Fremantle pour l'ambiance du port. Une nuit à Margaret River si tu pousses vers le sud.",
+      "see": [
+        {
+          "name": "Kings Park",
+          "note": "Un immense parc perché au-dessus de la ville, avec vue sur la rivière Swan et les tours du centre. Son jardin botanique rassemble la flore de l'Australie-Occidentale."
+        },
+        {
+          "name": "Rottnest Island",
+          "note": "Une île interdite aux voitures privées, à rejoindre en ferry depuis Perth ou Fremantle puis à parcourir à vélo. C'est l'un des rares endroits où vivent les quokkas."
+        },
+        {
+          "name": "Fremantle",
+          "note": "Le port de Perth, à l'embouchure de la Swan, avec ses rues victoriennes, ses vieux marchés et sa prison bâtie par des forçats, classée à l'Unesco."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Les Pinnacles",
+          "note": "Dans le parc national de Nambung, au nord-ouest de Perth, des milliers de colonnes de calcaire dressées dans le sable jaune. Un décor étrange."
+        },
+        {
+          "name": "Margaret River",
+          "note": "Au sud de Perth, une grande région viticole, des spots de surf réputés et des grottes ouvertes au public."
+        }
+      ],
+      "eat": "Les vins de Margaret River et la langouste de l'Ouest, pêchée le long des côtes de l'Australie-Occidentale.",
+      "getAround": "Trains, bus et ferries Transperth, avec des bus CAT gratuits dans le centre. Le train file jusqu'à Fremantle. Pour les Pinnacles et Margaret River, voiture de location.",
+      "tip": "Hors des villes, les distances sont longues et les stations-service rares : fais le plein souvent et évite de rouler la nuit."
+    },
+    {
+      "slug": "adelaide-kangaroo-island",
+      "name": "Adélaïde et Kangaroo Island",
+      "nights": "3 à 4 nuits",
+      "for": [
+        "souvenirs",
+        "experimentateur"
+      ],
+      "summary": "Une ville gourmande, des vignobles tout proches, puis une grande île sauvage peuplée de kangourous et de lions de mer. Une belle étape en Australie-Méridionale, reliée au Centre rouge par le train Ghan.",
+      "sleep": "Dans le centre d'Adélaïde, près du marché, puis une ou deux nuits sur Kangaroo Island, par exemple à Kingscote.",
+      "see": [
+        {
+          "name": "Le marché central d'Adélaïde",
+          "note": "L'un des plus anciens marchés d'Australie, en plein centre. Fruits, fromages, poissons, pains : c'est là que bat le cœur gourmand de la ville."
+        },
+        {
+          "name": "Seal Bay",
+          "note": "Sur Kangaroo Island, des balades guidées par des rangers au milieu des lions de mer australiens, la grande fierté de l'île."
+        },
+        {
+          "name": "Le parc national de Flinders Chase",
+          "note": "À l'extrémité ouest de l'île, le parc le plus connu, avec les Remarkable Rocks et l'arche de l'Admiral's Arch, face à la mer."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "La vallée de la Barossa",
+          "note": "Au nord-est d'Adélaïde, des vignes de shiraz parmi les plus anciennes du monde, et un héritage allemand encore vivant chez les boulangers et les bouchers."
+        },
+        {
+          "name": "Hahndorf",
+          "note": "Dans les Adelaide Hills, le plus ancien village allemand encore debout en Australie, fondé par des luthériens venus de Prusse."
+        }
+      ],
+      "eat": "Les vins de la Barossa, shiraz en tête, les pains et charcuteries de tradition allemande, et le miel de Kangaroo Island, produit par des abeilles de Ligurie.",
+      "getAround": "Ferry depuis Cape Jervis ou vol jusqu'à Kingscote pour Kangaroo Island, une île vaste où la voiture est utile. À Adélaïde, un tramway mène à la plage de Glenelg.",
+      "tip": "En été, renseigne-toi sur le risque de feux de brousse avant de partir : les incendies de 2019-2020 ont brûlé une grande partie de Kangaroo Island."
+    },
+    {
+      "slug": "darwin-kakadu",
+      "name": "Darwin et Kakadu",
+      "nights": "3 à 4 nuits",
+      "for": [
+        "avantgardiste",
+        "experimentateur"
+      ],
+      "summary": "Des peintures rupestres aborigènes, des billabongs peuplés de crocodiles et des cascades qui tombent des falaises. Le nord tropical de l'Australie, à visiter en saison sèche depuis Darwin.",
+      "sleep": "À Darwin, près du centre, puis à Jabiru ou près de Cooinda, dans le parc de Kakadu.",
+      "see": [
+        {
+          "name": "L'art rupestre d'Ubirr et de Burrunguy",
+          "note": "Ces sites de Kakadu, classé à l'Unesco, sont reconnus pour leurs peintures aborigènes, dont certaines pourraient remonter à vingt mille ans."
+        },
+        {
+          "name": "Le billabong de Yellow Water",
+          "note": "Près de Cooinda, une croisière au fil de l'eau pour observer les oiseaux et les crocodiles marins."
+        },
+        {
+          "name": "Le parc national de Litchfield",
+          "note": "Plus près de Darwin, des cascades comme Florence Falls et Wangi Falls, des bassins de baignade quand l'eau le permet et de curieuses termitières alignées nord-sud."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Le marché de Mindil Beach",
+          "note": "En saison sèche, les jeudis et dimanches soir, des stands de cuisine et d'artisanat s'installent au bord de la plage."
+        },
+        {
+          "name": "Jim Jim Falls et Twin Falls",
+          "note": "Les grandes chutes de Kakadu, au bout de pistes réservées aux 4x4."
+        }
+      ],
+      "eat": "Le laksa, une soupe de nouilles d'Asie du Sud-Est devenue le plat chéri de Darwin, reflet d'une ville très métissée.",
+      "getAround": "Vol jusqu'à Darwin, ou le train Ghan depuis Adélaïde via Alice Springs. Puis voiture par l'Arnhem Highway jusqu'à Kakadu, et un 4x4 pour Jim Jim et Twin Falls.",
+      "tip": "Ne te baigne que là où c'est autorisé : crocodiles marins dans les rivières, méduses en mer d'octobre à mai. Vise la saison sèche."
     }
   ],
   "itineraries": [

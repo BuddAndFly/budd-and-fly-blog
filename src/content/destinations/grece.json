@@ -388,6 +388,146 @@
       "eat": "Le meze et le poisson grillé des tavernes, les spécialités de l'île comme les pitaroudia, et un verre de souma, l'alcool local.",
       "getAround": "Bus RODA en ville, KTEL vers les villages de la côte est, et bateaux depuis Mandraki vers Symi et Lindos. Voiture pour explorer la côte ouest.",
       "tip": "Monte à l'acropole de Lindos tôt le matin : c'est l'un des coins les plus chauds de Grèce, et l'été la montée en plein soleil est rude."
+    },
+    {
+      "slug": "mykonos-paros",
+      "name": "Mykonos, Délos et Paros",
+      "nights": "3 à 4 nuits",
+      "for": [
+        "technofluenceur",
+        "souvenirs"
+      ],
+      "summary": "Des moulins alignés face à la mer, une île sacrée couverte de ruines et des ports blancs où l'on traîne le soir. Avec Naxos et Santorin, elles dessinent un beau tour des Cyclades en ferry.",
+      "sleep": "À Mykonos, dans la Chora ou tout près. À Paros, à Parikia, le port des ferries, ou à Naoussa, au nord de l'île.",
+      "see": [
+        {
+          "name": "La Chora de Mykonos",
+          "note": "Les moulins vénitiens alignés sur la colline, l'église Paraportiani et la Petite Venise, ses maisons de pêcheurs au-dessus de l'eau, où l'on se retrouve au coucher du soleil."
+        },
+        {
+          "name": "Délos",
+          "note": "Tout près de Mykonos, l'île où seraient nés Apollon et Artémis, classée par l'UNESCO. Suis la Voie sacrée jusqu'à la terrasse des Lions. Les bateaux partent de Mykonos."
+        },
+        {
+          "name": "Parikia",
+          "note": "La capitale de Paros, bâtie sur le site de l'ancienne cité. Entre dans l'église de la Panagia Ekatontapiliani, dont le nom évoque « cent portes »."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Lefkes",
+          "note": "Un village de montagne au cœur de Paros, loin des ports. Une pause tranquille au milieu des collines de l'île."
+        }
+      ],
+      "eat": "À Mykonos, le kopanisti, un fromage local, et la louza, une viande de porc séchée. Sur le port, poisson et mezze face à la mer.",
+      "getAround": "Ferries et bateaux rapides depuis Athènes et entre les îles : le port de Parikia est un grand carrefour de l'Égée. Mykonos a aussi un aéroport relié à Athènes.",
+      "tip": "L'été, le meltemi souffle fort sur l'Égée et peut bloquer les ferries : garde une marge avant ton vol retour."
+    },
+    {
+      "slug": "corfou",
+      "name": "Corfou et Paxos (îles Ioniennes)",
+      "nights": "3 nuits",
+      "for": [
+        "souvenirs",
+        "tous"
+      ],
+      "summary": "Une vieille ville vénitienne serrée entre deux forteresses, des baies turquoise et des collines d'oliviers. Corfou ouvre la Grèce par l'ouest, entre culture et baignade.",
+      "sleep": "Dans la vieille ville de Corfou ou tout près, puis sur la côte nord-ouest, autour de Paleokastritsa, pour la mer.",
+      "see": [
+        {
+          "name": "La vieille ville de Corfou",
+          "note": "Classée par l'UNESCO, elle garde l'empreinte de Venise et deux forteresses l'encadrent. Fais une pause sous les arcades du Liston, bordées de cafés."
+        },
+        {
+          "name": "L'Achilleion",
+          "note": "Le palais d'été que l'impératrice Élisabeth d'Autriche, Sissi, fit bâtir à Gastouri, au sud de la ville. Statues et peintures y célèbrent le héros Achille."
+        },
+        {
+          "name": "Paleokastritsa",
+          "note": "Une baie de la côte nord-ouest, avec tout près les ruines du château d'Angelokastro, perché au-dessus de la mer."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Paxos",
+          "note": "Une petite île au sud de Corfou, couverte d'oliviers, avec le port de Gaios et des falaises percées de grottes bleues. Antipaxos est juste à côté."
+        }
+      ],
+      "eat": "La pastitsada, héritée de Venise, et le sofrito, l'un des plats les plus populaires de l'île.",
+      "getAround": "L'aéroport de Corfou, tout près de la ville, reçoit des vols d'Europe surtout d'avril à octobre. Ferries depuis Igoumenitsa et vers Paxos. Voiture pour sillonner l'île.",
+      "tip": "Loue une voiture pour quelques jours : les baies, les villages et l'Achilleion sont dispersés sur toute l'île."
+    },
+    {
+      "slug": "peloponnese",
+      "name": "Le Péloponnèse (Nauplie, Mycènes, Olympie)",
+      "nights": "3 à 4 nuits",
+      "for": [
+        "experimentateur",
+        "souvenirs"
+      ],
+      "summary": "La porte des Lionnes de Mycènes, le théâtre d'Épidaure et le stade d'Olympie : la Grèce antique à chaque étape. Une boucle en voiture depuis Athènes, avec Nauplie comme port d'attache.",
+      "sleep": "À Nauplie, dans la vieille ville, pour rayonner vers Mycènes et Épidaure. Puis à Olympie ou à Monemvasia selon ta route.",
+      "see": [
+        {
+          "name": "Nauplie",
+          "note": "La première capitale de la Grèce moderne, aux maisons colorées. La forteresse vénitienne de Palamède la domine et le fort Bourtzi occupe le milieu du port."
+        },
+        {
+          "name": "Mycènes et Épidaure",
+          "note": "À Mycènes, la porte des Lionnes et le trésor d'Atrée, classés par l'UNESCO. À Épidaure, un théâtre antique réputé pour son acoustique, où l'on joue encore l'été."
+        },
+        {
+          "name": "Olympie",
+          "note": "Le sanctuaire de Zeus, berceau des Jeux antiques, classé par l'UNESCO. C'est ici, devant le temple d'Héra, qu'on allume la flamme olympique."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Monemvasia",
+          "note": "Une ville fortifiée sur un rocher, reliée à la côte par une étroite langue de sable. Ses ruelles ne laissent passer que les piétons et les ânes."
+        }
+      ],
+      "eat": "Le vin rouge de Némée, issu du cépage agiorgitiko, et les olives de Kalamata, au sud-ouest de la péninsule.",
+      "getAround": "La voiture est indispensable sur les routes de montagne du Péloponnèse. Des bus KTEL relient Athènes à Nauplie.",
+      "tip": "Le printemps est idéal : les sites antiques se visitent au frais, avant la grande chaleur de l'été."
+    },
+    {
+      "slug": "thessalonique",
+      "name": "Thessalonique",
+      "nights": "2 nuits",
+      "for": [
+        "experimentateur",
+        "technofluenceur"
+      ],
+      "summary": "Une promenade au bord de l'eau, une tour blanche et des églises byzantines classées. La grande ville du nord se goûte autant qu'elle se visite, et se relie en train aux Météores.",
+      "sleep": "Dans le centre, entre la place Aristote et le front de mer, ou dans la ville haute, Ano Poli, plus calme.",
+      "see": [
+        {
+          "name": "La Tour blanche et le front de mer",
+          "note": "Le symbole de la ville abrite un musée sur son histoire. À ses pieds commencent les jardins de la Nea Paralia, le long du golfe Thermaïque."
+        },
+        {
+          "name": "La Rotonde et l'arc de Galère",
+          "note": "Deux monuments romains voulus par l'empereur Galère. La Rotonde fait partie des monuments paléochrétiens et byzantins de la ville classés par l'UNESCO."
+        },
+        {
+          "name": "Ano Poli",
+          "note": "La ville haute, épargnée par le grand incendie du début du XXe siècle. Le quartier le plus traditionnel de la ville, avec ses ruelles en pente."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Vergina (Aigai)",
+          "note": "L'ancienne Aigai, première capitale de la Macédoine, classée par l'UNESCO. Un musée a été construit sur les tombes royales, laissées en place sous le tumulus."
+        },
+        {
+          "name": "Le marché Modiano",
+          "note": "Le marché central, dans le quartier de Kapani. Un bon endroit pour sentir le pouls de la ville."
+        }
+      ],
+      "eat": "La bougatsa au petit-déjeuner, feuilletée et garnie de crème, de fromage ou de viande, le koulouri à grignoter en marchant et, au dessert, les trigona Panoramatos.",
+      "getAround": "Aéroport Makedonia et trains depuis Athènes. En ville, la marche, le bus et le métro, ouvert récemment.",
+      "tip": "Prends le temps de manger : restée ottomane plus longtemps que le sud, la ville a une cuisine plus épicée que le reste de la Grèce."
     }
   ],
   "itineraries": [
