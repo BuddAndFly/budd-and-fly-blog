@@ -236,6 +236,40 @@
       "eat": "Le café Blue Mountain, savouré à la source.",
       "getAround": "Chauffeur depuis Kingston (route étroite).",
       "tip": "Le musée Bob Marley à Kingston, c'est de jour, en taxi, et on ne marche pas le soir."
+    },
+    {
+      "slug": "cote-nord",
+      "name": "La côte nord (Montego Bay, Ocho Rios)",
+      "nights": "3 nuits",
+      "for": [
+        "souvenirs",
+        "tous"
+      ],
+      "summary": "Des plages, des resorts et des cascades qui dévalent jusqu'à la mer : c'est sur cette côte que bat le cœur du tourisme jamaïcain. Montego Bay est souvent ta porte d'entrée, Ocho Rios ta pause cascades.",
+      "sleep": "À Montego Bay, dans les quartiers du front de mer, à Ocho Rios ou dans les resorts de la côte entre les deux.",
+      "see": [
+        {
+          "name": "Les Dunn's River Falls",
+          "note": "Près d'Ocho Rios, une cascade en terrasses, comme un escalier géant, qui se jette dans la mer des Caraïbes. On la remonte en chaîne humaine, derrière un guide."
+        },
+        {
+          "name": "Doctor's Cave Beach",
+          "note": "La plage de Montego Bay, qui fait partie du parc marin protégé de la baie. Pour une baignade sans quitter la ville."
+        },
+        {
+          "name": "Rose Hall",
+          "note": "Une maison de plantation géorgienne devenue musée, avec vue sur la côte de Montego Bay. Elle rappelle le passé sucrier de la région."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Fern Gully",
+          "note": "Au sud d'Ocho Rios, une route qui suit un ancien lit de rivière au fond d'une gorge, entre des centaines de variétés de fougères."
+        }
+      ],
+      "eat": "Le jerk, poulet ou porc mariné aux épices et grillé, et l'ackee and saltfish, le plat national.",
+      "getAround": "Vol vers l'aéroport Sangster de Montego Bay, puis la route côtière jusqu'à Ocho Rios. Taxis officiels réservés par l'hôtel, ou VTC.",
+      "tip": "À Montego Bay, reste dans les quartiers du front de mer : ceux du haut de la ville sont déconseillés. Ne marche pas de nuit et évite de conduire après la tombée du jour."
     }
   ],
   "itineraries": [
