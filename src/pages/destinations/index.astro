@@ -45,7 +45,7 @@ const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCa
       <span class="free-badge">100 % gratuit · sans inscription</span>
       <h1>Guides de voyage gratuits</h1>
       <p class="muted">{destinations.length} destinations, chacune avec son guide PDF gratuit : formalités vérifiées, meilleure saison, villes et itinéraires. Pas de compte, pas d'e-mail, pas de paywall.</p>
-      <form class="filter" role="search" data-filter>
+      <form class="filter" role="search" data-filter autocomplete="off">
         <label class="field field--line">Pays ou ville
           <input type="search" name="q" placeholder="Japon, Kyoto, Maroc…" autocomplete="off" />
         </label>
@@ -97,18 +97,36 @@ const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCa
     const apply = () => {
       const q = norm((form.elements.namedItem('q') as HTMLInputElement).value);
       const m = months.indexOf((form.elements.namedItem('mois') as HTMLSelectElement).value);
+      const ok = (el: HTMLElement, withMonth: boolean) =>
+        (!q || (el.dataset.search ?? '').includes(q)) && (!withMonth || m < 0 || (el.dataset.months ?? '')[m] === '2');
+      // Si le nom cherché existe mais n'est pas en pleine saison ce mois-là, on montre quand même le guide.
+      const strict = items.filter((el) => ok(el, true)).length;
+      const relaxed = strict === 0 && q !== '' && m >= 0;
       let n = 0;
       for (const el of items) {
-        const okQ = !q || (el.dataset.search ?? '').includes(q);
-        const okM = m < 0 || (el.dataset.months ?? '')[m] === '2';
-        el.hidden = !(okQ && okM);
+        el.hidden = !ok(el, !relaxed);
         if (!el.hidden) n++;
       }
       groups.forEach((g) => (g.hidden = !g.querySelector('[data-item]:not([hidden])')));
-      if (count) count.textContent = q || m >= 0 ? (n ? `${n} destination${n > 1 ? 's' : ''}` : 'Aucune destination ne correspond. Essaie un autre mois ou un autre nom.') : '';
+      if (!count) return;
+      const plural = (k: number) => `${k} destination${k > 1 ? 's' : ''}`;
+      const monthName = (form.elements.namedItem('mois') as HTMLSelectElement).selectedOptions[0]?.textContent?.toLowerCase() ?? '';
+      const raw = (form.elements.namedItem('q') as HTMLInputElement).value.trim();
+      const search = `<a href="/recherche/?q=${encodeURIComponent(raw)}">Chercher « ${raw.replace(/[&<>"]/g, '')} » dans tout le site</a>`;
+      if (!q && m < 0) { count.textContent = ''; return; }
+      const see = ` <button type="button" class="see" data-see>Voir ${n > 1 ? 'les guides' : 'le guide'} ↓</button>`;
+      if (relaxed && n) count.innerHTML = `${plural(n)}, mais pas en pleine saison en ${monthName}.${see}`;
+      else if (n) count.innerHTML = plural(n) + see;
+      else count.innerHTML = q ? `Pas encore de guide pour « ${raw.replace(/[&<>"]/g, '')} ». ${search}` : 'Aucune destination ne correspond. Essaie un autre mois.';
     };
     form.addEventListener('input', apply);
-    form.addEventListener('submit', (e) => e.preventDefault());
+    // Sur téléphone, les résultats sont sous le formulaire : « Entrée » ou le bouton y emmène.
+    const showResults = () => {
+      (document.activeElement as HTMLElement | null)?.blur();
+      groups.find((g) => !g.hidden)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    form.addEventListener('submit', (e) => { e.preventDefault(); apply(); showResults(); });
+    count?.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('[data-see]')) showResults(); });
     apply();
   }
 </script>
@@ -122,6 +140,7 @@ const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCa
   .filter { display: flex; flex-wrap: wrap; gap: 16px; width: 100%; max-width: 640px; margin-top: 8px; text-align: left; }
   .filter .field { flex: 1 1 220px; }
   .filter input, .filter select { background: transparent; }
+  .see { border: 0; background: none; padding: 0; font: inherit; color: var(--accent); font-weight: 700; text-decoration: underline; cursor: pointer; }
   .count { font-size: 14px; color: var(--muted); min-height: 1.5em; }
   .group { scroll-margin-top: 80px; }
 </style>
