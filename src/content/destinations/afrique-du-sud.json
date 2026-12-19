@@ -178,32 +178,46 @@
     },
     {
       "slug": "winelands",
+      "index": true,
       "name": "Les Winelands",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Des vignes au pied des montagnes et des maisons de style hollandais du Cap posées au milieu des domaines. On vient pour le vin, on reste pour le paysage.",
-      "sleep": "À Franschhoek ou à Stellenbosch, au cœur des vignes.",
+      "summary": "Des vignes au pied des montagnes et des maisons de style hollandais du Cap posées au milieu des domaines. À moins d'une heure du Cap, Stellenbosch, Franschhoek et Paarl forment la grande région viticole du pays.",
+      "sleep": "À Stellenbosch ou à Franschhoek, au cœur des vignes. Si tu dors dans un domaine viticole, renseigne-toi avant sur sa sécurité, comme le conseille France Diplomatie.",
       "see": [
         {
-          "name": "Franschhoek",
-          "note": "Le « coin des Français », hérité des huguenots, niché au milieu des vignes."
-        },
-        {
           "name": "Stellenbosch",
-          "note": "Une ville universitaire pleine de vie, à l'ombre de chênes centenaires."
+          "note": "Surnommée la « ville des chênes », c'est l'une des plus anciennes villes du pays : maisons de style hollandais du Cap, église Moederkerk et grande université en plein centre."
         },
         {
-          "name": "Le Wine Tram",
-          "note": "Un tram qui te balade de dégustation en dégustation à travers les vignes de Franschhoek. Toi, tu n'as qu'à profiter."
+          "name": "Franschhoek",
+          "note": "Le « coin des Français », où des huguenots chassés de France se sont installés à la fin du XVIIe siècle. Au bout du village, le monument huguenot et son musée racontent leur histoire."
+        },
+        {
+          "name": "Paarl",
+          "note": "La plus grande ville des Winelands, au pied de son rocher de granite. C'est de la prison Victor Verster, à Paarl, que Nelson Mandela est sorti libre en 1990 : une statue de bronze l'y rappelle."
+        },
+        {
+          "name": "Le tram des vignes de Franschhoek",
+          "note": "Des tramways à impériale roulent sur l'ancienne voie ferrée de Franschhoek et te déposent de domaine en domaine. Toi, tu n'as qu'à profiter."
         }
       ],
-      "hidden": [],
-      "eat": "Les accords mets-vins des domaines, à savourer face aux vignes.",
-      "getAround": "Voiture (sans alcool au volant), tram ou chauffeur.",
-      "tip": "Tu enchaînes plusieurs dégustations ? Réserve un chauffeur : tout le monde profite, et tout le monde rentre serein.",
+      "hidden": [
+        {
+          "name": "Le monument de la langue afrikaans",
+          "note": "Sur les pentes du mont Paarl, un monument aux formes effilées qui célèbre l'afrikaans et les langues et cultures, d'Europe et d'Afrique, qui l'ont façonné."
+        },
+        {
+          "name": "La réserve de Jonkershoek",
+          "note": "Des montagnes et de vieux chênes à une dizaine de kilomètres de Stellenbosch, où vivent babouins et, plus discrets, léopards et caracals. Randonne à plusieurs, comme le recommande France Diplomatie."
+        }
+      ],
+      "eat": "Le pinotage, cépage rouge emblématique du pays, né à l'université de Stellenbosch, et les accords mets-vins des domaines, à savourer face aux vignes.",
+      "getAround": "En voiture depuis Le Cap, par les grands axes. Pour les dégustations, le tram des vignes de Franschhoek ou un chauffeur : pas d'alcool au volant.",
+      "tip": "Dans les vignobles, France Diplomatie conseille de ne pas sortir après la tombée de la nuit. Tu enchaînes les dégustations ? Réserve un chauffeur, tout le monde rentre serein.",
       "photo": {
         "src": "/images/destinations/afrique-du-sud/winelands.jpg",
         "alt": "Des maisons du Cap de style hollandais au domaine viticole de La Motte, dans les Winelands",
@@ -216,6 +230,7 @@
     },
     {
       "slug": "route-des-jardins",
+      "index": true,
       "name": "La Route des jardins",
       "nights": "4 nuits",
       "for": [
@@ -223,30 +238,38 @@
         "tous"
       ],
       "summary": "Entre Mossel Bay et le parc de Tsitsikamma, la route déroule lagunes, forêts et plages, l'océan toujours en toile de fond. Le genre de trajet où tu t'arrêtes tous les dix kilomètres.",
-      "sleep": "À Knysna ou à Plettenberg Bay, entre lagune et plages.",
+      "sleep": "À Knysna, au bord de sa lagune, ou à Plettenberg Bay, près de la réserve de Robberg. Dans le parc de Tsitsikamma, l'hébergement principal est à l'embouchure de la Storms River.",
       "see": [
         {
           "name": "Le parc de Tsitsikamma",
-          "note": "Son pont suspendu se balance au-dessus de l'embouchure, entre forêt et océan."
+          "note": "Des forêts indigènes et une côte sauvage, dans le parc national de la Route des jardins. À l'embouchure de la Storms River, un sentier mène au pont suspendu qui l'enjambe."
         },
         {
           "name": "La lagune de Knysna",
-          "note": "Une lagune paisible, gardée par ses falaises, les Heads."
+          "note": "Une grande lagune d'eau chaude, gardée par deux falaises de quartzite, les Heads, entre lesquelles elle s'ouvre sur l'océan."
+        },
+        {
+          "name": "Mossel Bay",
+          "note": "C'est ici que Bartolomeu Dias a débarqué en 1488. Le musée qui porte son nom protège le « Post Office Tree », l'arbre où les navigateurs portugais laissaient leurs messages."
         },
         {
           "name": "Hermanus",
-          "note": "Ici, les baleines se laissent observer depuis la côte, de juillet à novembre. Un spectacle inoubliable."
+          "note": "Sur la route depuis Le Cap, avant la Route des jardins. Les baleines franches australes s'y observent depuis les falaises, de juin à début décembre."
         }
       ],
       "hidden": [
         {
           "name": "Robberg",
-          "note": "Une péninsule près de Plettenberg Bay, à parcourir au rythme des otaries qui y vivent."
+          "note": "Une péninsule protégée près de Plettenberg Bay, qui abrite une grande colonie d'otaries à fourrure du Cap. On les voit souvent dans les vagues, au large de la plage."
+        },
+        {
+          "name": "Nature's Valley",
+          "note": "Un petit village entre la lagune de la Groot River, l'océan et les contreforts des Tsitsikamma, à l'extrémité ouest du parc."
         }
       ],
-      "eat": "Les huîtres de Knysna, fraîches et iodées.",
-      "getAround": "En voiture depuis Le Cap.",
-      "tip": "La route est superbe, alors profite-en de jour : pas de conduite de nuit.",
+      "eat": "Les huîtres de Knysna, que la ville fête chaque année, fin juin ou début juillet, lors de son festival de l'huître.",
+      "getAround": "En voiture depuis Le Cap, par la N2 qui traverse la région. George, la plus grande ville de la Route des jardins, a son aéroport.",
+      "tip": "France Diplomatie le rappelle : sur toute la côte, courants changeants et requins rendent la baignade risquée. Et ne roule pas de nuit hors des villes.",
       "photo": {
         "src": "/images/destinations/afrique-du-sud/route-des-jardins.jpg",
         "alt": "L'embouchure de la Storms River, dans le parc de Tsitsikamma",
@@ -259,32 +282,46 @@
     },
     {
       "slug": "kruger",
+      "index": true,
       "name": "Le parc Kruger",
       "nights": "3 à 4 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "L'un des plus grands parcs d'Afrique, des pistes de sable rouge où tu pars toi-même à la recherche des « Big Five ». Au volant de ta voiture, oui : l'aventure à l'état pur.",
-      "sleep": "Dans les camps du parc (Skukuza, Satara, Lower Sabie) ou dans une réserve privée.",
+      "summary": "Le premier parc national d'Afrique du Sud, où vivent les « Big Five », et que tu peux sillonner toi-même au volant. À l'ouest, la route panoramique et le canyon de la Blyde complètent le voyage.",
+      "sleep": "Dans les camps du parc : Skukuza, le plus grand, Satara ou Lower Sabie, au bord de la Sabie. Ou dans une réserve privée du Grand Kruger.",
       "see": [
         {
           "name": "Le safari en voiture",
-          "note": "À ton rythme, sur les pistes du parc, l'œil aux aguets."
+          "note": "À ton rythme, sur les routes du parc, l'œil aux aguets : les « Big Five » y sont tous présents. La route entre Skukuza et Lower Sabie est l'une des plus fréquentées."
         },
         {
-          "name": "Le safari à l'aube avec un ranger",
-          "note": "Au départ des camps, avec un ranger, à l'heure où le parc se réveille. Ouvre grand les yeux."
+          "name": "Le safari guidé avec un ranger",
+          "note": "Les grands camps proposent des sorties guidées au lever du soleil, au coucher du soleil ou de nuit. Ouvre grand les yeux."
+        },
+        {
+          "name": "La marche guidée dans le bush",
+          "note": "Au départ des camps, des guides formés emmènent de petits groupes à pied dans la brousse, sur la piste des grands animaux."
         },
         {
           "name": "Le canyon de la Blyde River",
-          "note": "Sur la route panoramique à l'ouest du parc, un canyon où le regard plonge."
+          "note": "Sur la route panoramique, à l'ouest du parc, un canyon couvert de végétation, face aux Three Rondavels, trois sommets ronds comme des huttes traditionnelles."
         }
       ],
-      "hidden": [],
-      "eat": "Le braai (barbecue), autour du feu, dans les camps.",
-      "getAround": "Vol vers Skukuza ou Nelspruit, puis voiture.",
-      "tip": "Les portes des camps ferment à heure fixe : garde un œil sur ta montre pour ne pas te laisser surprendre par la nuit.",
+      "hidden": [
+        {
+          "name": "Bourke's Luck Potholes",
+          "note": "Au début du canyon de la Blyde, la rivière Treur a creusé dans la roche de grandes marmites cylindriques, à observer depuis des passerelles."
+        },
+        {
+          "name": "God's Window",
+          "note": "Un belvédère au bord de l'escarpement, où les falaises plongent vers le lowveld. Par temps clair, le regard porte au-delà du parc Kruger."
+        }
+      ],
+      "eat": "Le braai, le barbecue sud-africain. Certains camps proposent un bush braai : une sortie en fin de journée, puis des grillades en pleine brousse, sous la protection des rangers.",
+      "getAround": "Vol vers l'aéroport de Skukuza, relié au Cap et à Johannesburg, ou vers celui de Kruger Mpumalanga, près de Mbombela (Nelspruit), puis voiture. Ne t'arrête jamais sur le bas-côté.",
+      "tip": "Près des portes Phabeni et Numbi, côté Hazyview, ne roule pas après la tombée de la nuit : France Diplomatie y signale de fausses voitures de police.",
       "photo": {
         "src": "/images/destinations/afrique-du-sud/kruger.jpg",
         "alt": "Un éléphant sur une piste de sable rouge dans le parc Kruger",
@@ -297,6 +334,7 @@
     },
     {
       "slug": "kwazulu-natal",
+      "index": true,
       "name": "Le KwaZulu-Natal (Durban, le Drakensberg)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -317,12 +355,20 @@
         {
           "name": "Le front de mer de Durban",
           "note": "Le Golden Mile longe les plages de la ville, protégées au large par des filets anti-requins. Pour marcher au soleil, face à l'océan."
+        },
+        {
+          "name": "Le parc Hluhluwe-iMfolozi",
+          "note": "Des collines du Zoulouland où vivent les « Big Five ». C'est ici que le rhinocéros blanc, qu'on croyait éteint à la fin du XIXe siècle, a été protégé."
         }
       ],
       "hidden": [
         {
           "name": "L'Amphithéâtre du Royal Natal",
           "note": "Un mur de falaises dans le parc du Royal Natal, au nord du Drakensberg, d'où tombent les chutes de la Tugela."
+        },
+        {
+          "name": "Le jardin botanique de Durban",
+          "note": "Créé en 1849, c'est la plus ancienne institution publique de la ville. Flâne dans ses allées jusqu'à la serre aux orchidées."
         }
       ],
       "eat": "Le bunny chow, né à Durban dans la communauté indienne : un pain de mie évidé et garni de curry, qu'on mange avec les doigts.",

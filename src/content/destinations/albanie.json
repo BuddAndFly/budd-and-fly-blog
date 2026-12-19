@@ -128,37 +128,46 @@
   "cities": [
     {
       "slug": "tirana",
+      "index": true,
       "name": "Tirana",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "avantgardiste"
       ],
-      "summary": "Une capitale colorée qui déborde d'énergie, où l'héritage communiste côtoie cafés branchés et marchés animés. Prends le temps de t'y poser avant de filer vers le reste du pays.",
-      "sleep": "Dans le quartier de Blloku pour les cafés et les sorties, ou près de la place Skanderbeg, au cœur de la ville.",
+      "summary": "Une capitale pleine d'énergie, au pied du mont Dajti, où l'héritage communiste côtoie les cafés du Blloku. Prends le temps de t'y poser avant de filer vers le reste du pays.",
+      "sleep": "Dans le Blloku, ancien quartier réservé aux dirigeants communistes devenu le coin des cafés et des sorties, ou près de la place Skanderbeg, au cœur de la ville.",
       "see": [
         {
           "name": "La place Skanderbeg",
-          "note": "Le cœur battant de la ville, avec la mosquée Et'hem Bey et le musée national à deux pas."
+          "note": "La grande place du centre, dominée par la statue du héros national. Autour : la mosquée Et'hem Bey, la tour de l'Horloge et le Musée national d'histoire, avec sa grande mosaïque en façade."
         },
         {
           "name": "Bunk'Art",
-          "note": "Un ancien bunker antiatomique devenu musée de l'histoire communiste. On en ressort un peu sonné, et c'est bien le but."
+          "note": "Deux bunkers souterrains construits sous Enver Hoxha, devenus musée d'histoire et galerie d'art, avec des expositions sur la Seconde Guerre mondiale et la guerre froide."
         },
         {
           "name": "Le téléphérique du mont Dajti",
-          "note": "Prends de la hauteur et regarde la ville et la plaine à tes pieds."
+          "note": "Il part de l'est de la ville et monte jusqu'au plateau de Llarka, dans le parc national du mont Dajti. Tirana et sa plaine s'étendent à tes pieds."
+        },
+        {
+          "name": "La Maison des feuilles",
+          "note": "Le musée de la Surveillance secrète, ouvert en 2017 dans une demeure proche du boulevard des Martyrs-de-la-Nation. Il rend hommage aux victimes de la répression communiste."
         }
       ],
       "hidden": [
         {
           "name": "Le Nouveau Bazar (Pazari i Ri)",
-          "note": "Flâne dans le marché, puis attable-toi dans l'un des petits restaurants autour."
+          "note": "Un quartier de la vieille ville né autour de son marché, avec la mosquée Kokonozi. Flâne entre les étals."
+        },
+        {
+          "name": "Le Grand Parc du lac artificiel",
+          "note": "Le grand espace vert de Tirana, très fréquenté par les habitants, avec son jardin botanique et l'église Saint-Procope."
         }
       ],
-      "eat": "Le tavë kosi (agneau au yaourt) et le byrek, un feuilleté salé tout chaud.",
-      "getAround": "À pied et en taxi. Bus et furgons (minibus) vers les autres villes.",
-      "tip": "Les furgons partent quand ils sont pleins, pas avant. Demande à ton hébergement une idée des horaires : ça t'évitera de poireauter.",
+      "eat": "Le fërgesë, plat emblématique de Tirana à base de poivrons, de tomates et de gjizë (ricotta albanaise), le tavë kosi, agneau et riz sous une sauce au yaourt, et le byrek, un feuilleté salé.",
+      "getAround": "À pied dans le centre, en taxi ailleurs. L'aéroport international Mère-Teresa est la grande porte d'entrée du pays.",
+      "tip": "En ville, les voitures laissent rarement la priorité aux piétons, prévient France Diplomatie : traverse avec prudence, et préfère la route de jour pour la suite du voyage.",
       "photo": {
         "src": "/images/destinations/albanie/tirana.jpg",
         "alt": "La place Skanderbeg, à Tirana",
@@ -171,36 +180,45 @@
     },
     {
       "slug": "berat",
+      "index": true,
       "name": "Berat",
       "nights": "1 à 2 nuits",
       "for": [
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "On l'appelle la « ville aux mille fenêtres » : ses maisons ottomanes blanches s'étagent sur la colline et semblent te regarder. Une ville classée à l'Unesco, à savourer lentement jusqu'au soir.",
-      "sleep": "Dans le quartier de Mangalem, ou dans la citadelle, toujours habitée.",
+      "summary": "On l'appelle la « ville aux mille fenêtres » : ses maisons ottomanes blanches s'étagent sur la colline, au-dessus de l'Osum. Une ville classée à l'Unesco, à savourer lentement jusqu'au soir.",
+      "sleep": "Dans le quartier de Mangalem, au pied du château, ou dans la citadelle, toujours habitée.",
       "see": [
         {
           "name": "La citadelle (Kalaja)",
-          "note": "Des églises byzantines et des ruelles encore habitées, où la vie suit son cours entre les vieilles pierres."
+          "note": "Perchée sur un piton rocheux au-dessus de l'Osum, elle abrite des églises byzantines ornées par Onufri et d'autres peintres d'icônes, et des ruelles encore habitées."
         },
         {
           "name": "Le musée Onufri",
-          "note": "Des icônes du XVIe siècle à admirer au cœur de l'église de la Dormition."
+          "note": "Dans l'église de la Dormition, au cœur de la citadelle, des icônes de grands peintres albanais, dont Onufri, maître du XVIe siècle."
         },
         {
           "name": "Mangalem et Gorica",
-          "note": "Deux quartiers qui se font face, chacun sur sa rive, comme deux reflets de la ville."
+          "note": "Mangalem au pied du château, Gorica sur l'autre rive : deux quartiers qui se font face, reliés par le pont de Gorica et ses sept arches de pierre."
+        },
+        {
+          "name": "La mosquée des Célibataires",
+          "note": "Bâtie en 1827 près de la rue qui descend du château, elle a un portique et des décors extérieurs peints de fleurs, de plantes et de maisons."
         }
       ],
       "hidden": [
         {
           "name": "Le canyon d'Osum",
-          "note": "À descendre en rafting au printemps, pour une dose d'aventure."
+          "note": "Près de Çorovodë, la rivière qui traverse Berat a creusé un long canyon. Au printemps, les hautes eaux permettent de le descendre en bateau, sous les cascades."
+        },
+        {
+          "name": "Le musée ethnographique national",
+          "note": "Des objets de la vie quotidienne de Berat au fil de son histoire : meubles, coffres en bois, un puits, un pressoir à olives et un pressoir à laine."
         }
       ],
-      "eat": "Les restaurants familiaux de la vieille ville, avec un verre de vin local.",
-      "getAround": "À pied. Bus depuis Tirana en 2 à 3 h.",
+      "eat": "Le tavë kosi, plat national d'agneau et de riz sous une sauce au yaourt, avec un verre de vin ou de raki, l'eau-de-vie nationale, de raisin ou de prune.",
+      "getAround": "À pied, sur les pavés. Perchée sur sa colline, la citadelle n'est accessible que par le sud.",
       "tip": "Monte à la citadelle en fin de journée et regarde la ville s'allumer en contrebas. Un vrai moment de grâce.",
       "photo": {
         "src": "/images/destinations/albanie/berat.jpg",
@@ -214,36 +232,45 @@
     },
     {
       "slug": "gjirokaster",
+      "index": true,
       "name": "Gjirokastër",
       "nights": "1 à 2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une ville de pierre grise coiffée d'ardoise, veillée par un immense château. Et bonus pratique : elle est pile sur la route de la riviera.",
-      "sleep": "Dans le vieux bazar, au cœur d'une maison traditionnelle restaurée.",
+      "summary": "Une ville de pierre aux toits couverts de dalles, veillée par une immense forteresse : la ville natale d'Ismail Kadare. Classée à l'Unesco, elle est pile sur la route de la riviera.",
+      "sleep": "Dans la vieille ville, autour du bazar, pour tout faire à pied entre les maisons de pierre.",
       "see": [
         {
           "name": "Le château",
-          "note": "Son musée des armes, et surtout une vue qui embrasse toute la vallée."
+          "note": "Il domine la ville et la vallée du Drino. À l'intérieur, un musée militaire avec canons et un avion de l'US Air Force, et la scène du festival national de folklore."
         },
         {
-          "name": "La maison Skenduli",
-          "note": "Une maison-tour ottomane dont les propriétaires t'ouvrent eux-mêmes les portes."
+          "name": "La maison Zekate",
+          "note": "Une grande maison-tour ottomane bâtie en 1811 et 1812, avec ses deux tours et sa double arche. Du haut, la vue embrasse toute la ville."
         },
         {
           "name": "Le vieux bazar",
-          "note": "Des rues pavées et des boutiques d'artisans, parfaites pour flâner sans but."
+          "note": "Un bazar ottoman du XVIIe siècle, rebâti au XIXe après un incendie, dominé par la mosquée de 1757. Des rues pavées parfaites pour flâner."
+        },
+        {
+          "name": "La maison natale d'Enver Hoxha",
+          "note": "Le dictateur est né ici en 1908, et sa maison a été transformée en musée. Un pan d'histoire qui explique pourquoi la vieille ville a été préservée."
         }
       ],
       "hidden": [
         {
           "name": "L'œil bleu (Syri i Kaltër)",
-          "note": "Une source d'un bleu presque irréel, entre Gjirokastër et Saranda. Tu auras du mal à en détacher les yeux."
+          "note": "Une source d'un bleu presque irréel, près du village de Muzinë, entre Gjirokastër et Saranda. Son fond reste inconnu, même des plongeurs."
+        },
+        {
+          "name": "Le site antique d'Antigonée",
+          "note": "Une cité grecque du IIIe siècle avant J.-C., perchée sur une colline au-dessus de la vallée du Drino, devenue parc archéologique national."
         }
       ],
-      "eat": "Les qifqi, petites boulettes de riz aux herbes, la spécialité locale.",
-      "getAround": "À pied, avec de bonnes chaussures : les pavés sont glissants.",
+      "eat": "Les qifqi, boulettes de riz aux œufs et à la menthe séchée, frites dans une poêle à alvéoles : la spécialité de la ville, souvent servies avec du fromage blanc ou du yaourt.",
+      "getAround": "À pied, avec de bonnes chaussures : la vieille ville grimpe sur les pentes de la citadelle. La route SH4 rejoint Tepelenë au nord et la frontière grecque au sud.",
       "tip": "Fais un arrêt à l'œil bleu sur la route de Saranda et Ksamil : les deux s'enchaînent très bien.",
       "photo": {
         "src": "/images/destinations/albanie/gjirokaster.jpg",
@@ -257,37 +284,46 @@
     },
     {
       "slug": "riviera",
+      "index": true,
       "name": "La riviera albanaise",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "experimentateur"
       ],
-      "summary": "De Himarë à Ksamil, une côte de criques turquoise et de villages posés au pied des montagnes. Prévois du temps pour nager, lézarder et ne rien faire du tout.",
+      "summary": "De Dhërmi à Ksamil, une côte de criques turquoise et de villages posés au pied des monts Cérauniens. Prévois du temps pour nager, lézarder et ne rien faire du tout.",
       "sleep": "Himarë ou Dhërmi pour l'équilibre, Ksamil pour les îlots, Saranda pour les services.",
       "see": [
         {
-          "name": "Les plages de Gjipe et Dhërmi",
-          "note": "Gjipe se mérite : on y arrive à pied, par un canyon, et la plage n'en est que plus belle."
+          "name": "Le canyon de Gjipe et Dhërmi",
+          "note": "Entre Dhërmi et Vuno, une baie au débouché d'un étroit canyon de calcaire. Plus au nord, Dhërmi s'accroche à la montagne, au-dessus de ses plages."
         },
         {
           "name": "Le site antique de Butrint",
-          "note": "Des ruines grecques, romaines et vénitiennes au milieu d'une réserve naturelle. Une balade à travers les siècles."
+          "note": "Des ruines grecques, romaines, byzantines et vénitiennes au cœur d'un parc national, classé à l'Unesco. Une balade à travers les siècles."
         },
         {
           "name": "Les îlots de Ksamil",
-          "note": "À rejoindre en kayak, ou à la nage pour les plus motivés, dans une eau turquoise."
+          "note": "Quatre îlots rocheux dans le parc national de Butrint, juste en face du village de Ksamil, qu'on rejoint en bateau."
+        },
+        {
+          "name": "Le col de Llogara",
+          "note": "Un col des monts Cérauniens, au cœur d'un parc national, qui relie la vallée de Dukat, côté Orikum, à Dhërmi et Himarë, côté riviera."
         }
       ],
       "hidden": [
         {
-          "name": "Porto Palermo",
-          "note": "Un petit château sur une presqu'île, et une crique tranquille où savourer le calme."
+          "name": "Le château de Porto Palermo",
+          "note": "Une forteresse bâtie au début du XIXe siècle pour Ali Pacha, au sud de Himarë, sur un ancien îlot relié depuis à la côte."
+        },
+        {
+          "name": "Le château de Lëkurësi",
+          "note": "Une forteresse ottomane du XVIe siècle sur une colline au-dessus de Saranda, avec vue sur la baie, les îlots de Ksamil et Corfou."
         }
       ],
-      "eat": "Poissons grillés et fruits de mer face à la mer, bon marché dès que tu t'éloignes de Ksamil.",
-      "getAround": "Bus le long de la côte, voiture pour les criques. La route de Llogara est spectaculaire.",
-      "tip": "En août, Ksamil est prise d'assaut. Replie-toi sur Himarë ou, mieux, viens en juin ou en septembre.",
+      "eat": "Les poissons et fruits de mer, spécialités des villes de la côte comme Saranda et Vlorë : calamars, poulpe, seiche, rouget, loup ou dorade, grillés et arrosés de citron.",
+      "getAround": "En voiture, par la route côtière SH8, refaite en 2009, qui serpente entre les villages de la riviera. Prends ton temps dans les virages.",
+      "tip": "La route est sinueuse et la conduite parfois imprudente, selon France Diplomatie : roule de jour, et loue ta voiture auprès d'une agence professionnelle, avec une bonne assurance.",
       "photo": {
         "src": "/images/destinations/albanie/riviera.jpg",
         "alt": "Les eaux turquoise de Ksamil, sur la riviera albanaise",
@@ -300,31 +336,45 @@
     },
     {
       "slug": "theth-valbona",
+      "index": true,
       "name": "Les Alpes albanaises (Theth et Valbona)",
       "nights": "3 nuits",
       "for": [
         "avantgardiste"
       ],
-      "summary": "Des vallées de montagne isolées, reliées par l'une des plus belles randonnées des Balkans. Si tu aimes marcher, ce sera sans doute le moment fort de ton voyage.",
-      "sleep": "Dans les guesthouses familiales de Theth et Valbona, souvent en demi-pension, comme à la maison.",
+      "summary": "Des vallées de montagne isolées au cœur du parc national des Alpes albanaises, reliées par un sentier à travers les sommets. Si tu aimes marcher, ce sera sans doute le moment fort de ton voyage.",
+      "sleep": "Chez les familles de Theth et de la vallée de Valbona, qui louent des chambres et partagent leur cuisine maison.",
       "see": [
         {
           "name": "La randonnée Theth-Valbona",
-          "note": "Une journée de marche d'une vallée à l'autre, par un col à 1 800 m. Faisable de juin à septembre."
+          "note": "D'une vallée à l'autre par le col de Valbona, à près de 1 800 m d'altitude. Fais-toi accompagner par un guide local, comme le recommande France Diplomatie."
         },
         {
           "name": "Le lac de Komani",
-          "note": "Le ferry glisse entre les montagnes, comme dans un fjord, jusqu'à Valbona. Le trajet à lui seul vaut le voyage."
+          "note": "Un lac de barrage entre des gorges aux parois verticales, comme un fjord. Un ferry le parcourt chaque jour de Koman à Fierza, porte de la vallée de Valbona."
         },
         {
-          "name": "La cascade de Grunas et l'œil bleu de Theth",
-          "note": "Deux jolies balades au départ du village de Theth, au fil de l'eau."
+          "name": "La cascade de Grunas",
+          "note": "Une balade au départ du village de Theth, par un pont sur la rivière, jusqu'aux chutes et au canyon de Grunas."
+        },
+        {
+          "name": "La vallée de Valbona",
+          "note": "Une vallée en U, encadrée de sommets comme la Jezercë, avec ses villages de Rragam, Valbona et Dragobi le long de la rivière."
         }
       ],
-      "hidden": [],
-      "eat": "Les plats de montagne servis par les familles : fromage, viande et légumes du jardin.",
-      "getAround": "Minibus depuis Shkodër, ferry sur le lac de Komani.",
-      "tip": "Réseau et distributeurs ne sont pas toujours là : pars avec des espèces en poche.",
+      "hidden": [
+        {
+          "name": "La tour d'enfermement de Theth",
+          "note": "L'une des très rares tours encore debout où se réfugiaient les familles prises dans une vendetta, la gjakmarrja."
+        },
+        {
+          "name": "Le moulin de Theth",
+          "note": "Un moulin à eau qui moud toujours le maïs des habitants, à voir avec le petit musée ethnographique du village."
+        }
+      ],
+      "eat": "La cuisine maison des familles qui t'hébergent, avec la viande, les haricots et les pommes de terre des montagnes du nord.",
+      "getAround": "Theth se rejoint par la route de Boga, goudronnée mais souvent impraticable en hiver, jusqu'en avril. Côté Valbona, ferry sur le lac de Komani, de Koman à Fierza.",
+      "tip": "Avant de randonner, laisse ton itinéraire à ton hébergement et vérifie la météo, qui change vite en montagne. Pense à un tire-tique : la maladie de Lyme est présente.",
       "photo": {
         "src": "/images/destinations/albanie/theth-valbona.jpg",
         "alt": "La vallée de Theth, dans les Alpes albanaises",
@@ -337,6 +387,7 @@
     },
     {
       "slug": "shkoder",
+      "index": true,
       "name": "Shkodër et son lac",
       "nights": "1 à 2 nuits",
       "for": [
@@ -344,11 +395,11 @@
         "experimentateur"
       ],
       "summary": "Une citadelle perchée entre deux rivières, un grand lac à l'horizon et les montagnes juste derrière : Shkodër est la capitale culturelle du nord. Une étape idéale entre Tirana et les Alpes albanaises.",
-      "sleep": "Dans le centre-ville, près de la rue Kolë Idromeno, où se trouve le musée Marubi. Tout se fait à pied.",
+      "sleep": "Dans le centre-ville, au pied du château de Rozafa, près du musée Marubi et de la cathédrale Saint-Étienne.",
       "see": [
         {
           "name": "Le château de Rozafa",
-          "note": "Il domine la ville du haut de sa colline rocheuse, entre la Buna et le Drin. Ses murs sont liés à une légende, celle d'une jeune femme emmurée pour que la forteresse tienne debout."
+          "note": "Il domine la ville du haut de sa colline rocheuse, entre la Buna et le Drin. Ses premiers remparts sont illyriens, mais les murs visibles aujourd'hui sont surtout vénitiens."
         },
         {
           "name": "Le musée national de la photographie Marubi",
@@ -356,7 +407,11 @@
         },
         {
           "name": "Le lac de Shkodër",
-          "note": "Partagé avec le Monténégro, il accueille des centaines d'espèces d'oiseaux, parmi lesquelles des pélicans. Côté albanais, c'est une réserve naturelle."
+          "note": "Partagé avec le Monténégro, il accueille des centaines d'espèces d'oiseaux, dont des pélicans. Côté albanais, c'est une réserve naturelle."
+        },
+        {
+          "name": "La cathédrale Saint-Étienne",
+          "note": "La grande église catholique de la ville, endommagée pendant le siège de 1912-1913, fermée sous le régime communiste en 1967 puis rouverte en 1990."
         }
       ],
       "hidden": [
@@ -366,12 +421,12 @@
         },
         {
           "name": "La mosquée de Plomb",
-          "note": "Bâtie au XVIIIe siècle par le pacha Mehmed Bushati, elle doit son nom au plomb qui recouvrait autrefois ses coupoles."
+          "note": "Bâtie en 1773 par le pacha Mehmed Bushati, elle doit son nom au plomb qui couvrait ses coupoles."
         }
       ],
       "eat": "Le poisson du lac de Shkodër, riche en carpes et en anguilles.",
       "getAround": "En voiture ou en bus par la route SH1, qui relie Tirana au Monténégro. Le centre se visite à pied.",
-      "tip": "C'est la grande ville du nord, au pied des Alpes albanaises : un bon camp de base avant de partir vers Theth ou le lac de Komani."
+      "tip": "Prudence sur la route depuis Tirana : France Diplomatie juge l'axe Fushë-Krujë-Shkodër le plus accidentogène du pays. Roule de jour."
     }
   ],
   "itineraries": [

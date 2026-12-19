@@ -117,6 +117,7 @@
   "cities": [
     {
       "slug": "alger",
+      "index": true,
       "name": "Alger et Tipaza",
       "nights": "3 nuits",
       "for": [
@@ -124,30 +125,38 @@
         "technofluenceur"
       ],
       "summary": "Alger, la « ville blanche », sa Casbah classée à l'Unesco et sa baie grande ouverte, avec tout près les ruines romaines de Tipaza. Un premier contact qui en dit long sur le pays.",
-      "sleep": "Dans le centre d'Alger, pour tout avoir à portée.",
+      "sleep": "Dans le centre d'Alger, autour de la Grande Poste et de la rue Didouche-Mourad, pour tout avoir à portée de métro et de tramway.",
       "see": [
         {
           "name": "La Casbah",
-          "note": "La vieille ville classée, un dédale de ruelles à découvrir avec un guide."
+          "note": "La vieille ville classée, bâtie sur une colline qui descend vers la mer : palais, mosquées, mausolées et maisons à patio, dans un dédale de ruelles à découvrir avec un guide."
         },
         {
           "name": "La basilique Notre-Dame d'Afrique",
-          "note": "Pour sa vue grandiose sur la baie, tout simplement."
+          "note": "Une basilique de style romano-byzantin perchée sur un promontoire au-dessus de la mer. Un téléphérique y monte depuis Bologhine."
         },
         {
           "name": "Le jardin d'Essai du Hamma",
-          "note": "Un grand jardin botanique où l'on respire au calme, parfait pour souffler."
+          "note": "Un grand jardin botanique de plantes exotiques, dans le quartier de Belouizdad. Un téléphérique le relie au Mémorial du martyr."
+        },
+        {
+          "name": "Le Maqam Echahid",
+          "note": "Le Mémorial du martyr, trois palmes stylisées qui surplombent la ville, en hommage aux morts de la guerre d'indépendance. Sous l'esplanade, une crypte et un musée."
         }
       ],
       "hidden": [
         {
           "name": "Les ruines romaines de Tipaza",
-          "note": "Des ruines romaines au bord de la mer, à l'ouest d'Alger. Les vieilles pierres, l'horizon bleu : le combo est imbattable."
+          "note": "Des vestiges puniques, romains et chrétiens au bord de la mer, à une soixantaine de kilomètres à l'ouest d'Alger, classés à l'Unesco."
+        },
+        {
+          "name": "Le mausolée royal de Maurétanie",
+          "note": "Un immense tombeau circulaire de pierre ceint de colonnes, sur une crête près de Tipaza, au-dessus de la plaine de la Mitidja. Il fait partie du site Unesco de Tipasa."
         }
       ],
-      "eat": "Le couscous, la chorba bien chaude et les pâtisseries.",
-      "getAround": "Métro, tramway et taxi.",
-      "tip": "Pour la Casbah, prends un guide local : tu en verras bien plus qu'en errant seule dans les ruelles.",
+      "eat": "Le couscous, la chorba au frik (blé concassé), servie chaque soir pendant le ramadan, et les pâtisseries.",
+      "getAround": "Métro entre la place des Martyrs et El Harrach, tramway à l'est, et téléphériques entre les quartiers bas et les hauteurs, dont ceux de Notre-Dame d'Afrique et du Mémorial. Et le taxi.",
+      "tip": "Pas de drone, pas de photo de bâtiments officiels, et demande avant de photographier quelqu'un : France Diplomatie le rappelle. Pour la Casbah, prends un guide local.",
       "photo": {
         "src": "/images/destinations/algerie/alger.jpg",
         "alt": "La baie d'Alger vue depuis la basilique Notre-Dame d'Afrique",
@@ -160,37 +169,46 @@
     },
     {
       "slug": "constantine",
+      "index": true,
       "name": "Constantine",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "souvenirs"
       ],
-      "summary": "La ville des ponts, perchée au-dessus des gorges du Rhumel. Il faut avoir le cœur bien accroché, mais la vue en vaut la peine.",
-      "sleep": "Dans le centre.",
+      "summary": "La ville des ponts suspendus, perchée sur son rocher au-dessus des gorges du Rhummel. L'ancienne Cirta, capitale de la Numidie, se découvre d'un pont à l'autre, la tête dans le vide.",
+      "sleep": "Dans le centre-ville, près du Rocher et des ponts, pour tout faire à pied ou en tramway.",
       "see": [
         {
-          "name": "Les ponts suspendus",
-          "note": "Suspendus au-dessus des gorges, ils donnent le vertige. Regarde en bas, si tu oses."
+          "name": "Les ponts du Rhummel",
+          "note": "El-Kantara, d'origine romaine, les ponts suspendus de Sidi M'Cid et de Sidi Rached, le viaduc Salah-Bey : ils enjambent les gorges et relient les deux parties de la ville. Regarde en bas, si tu oses."
         },
         {
           "name": "Le palais d'Ahmed Bey",
-          "note": "Un palais ottoman élégant, à ne surtout pas rater."
+          "note": "Bâti pour le dernier bey de Constantine dans les années 1820-1830 : trois jardins, des galeries, et des céramiques peintes qui montrent des villes et des batailles."
+        },
+        {
+          "name": "La médina du Rocher",
+          "note": "La vieille ville, bâtie sur un bloc de calcaire et bordée par le canyon : toits de tuiles rouges, vieilles mosquées et demeures à patio des XVIe et XVIIe siècles."
         },
         {
           "name": "Le monument aux morts",
-          "note": "Monte-y pour la vue sur toute la ville."
+          "note": "Sur une falaise face au Rocher, au-dessus du pont de Sidi M'Cid. Sa terrasse, au bord du vide, offre une vue panoramique sur la vallée du Rhummel, avec une table d'orientation."
         }
       ],
       "hidden": [
         {
-          "name": "Le sentier des gorges",
-          "note": "Un sentier au cœur des gorges, à prendre avec prudence."
+          "name": "Le site antique de Tiddis",
+          "note": "Une cité numide puis romaine, perchée sur un relief rocheux au-dessus des gorges du Rhummel, à une trentaine de kilomètres au nord-ouest de la ville."
+        },
+        {
+          "name": "Le musée national Cirta",
+          "note": "En plein centre-ville, trois ailes consacrées à l'archéologie, à l'ethnographie et aux beaux-arts. On y garde la statue antique de la Victoire de Constantine."
         }
       ],
-      "eat": "La chakhchoukha et les gâteaux traditionnels, à savourer sans modération.",
-      "getAround": "Taxi et tramway.",
-      "tip": "Avant de quitter la ville, jette un œil à la carte de France Diplomatie : deux minutes qui évitent les mauvaises surprises.",
+      "eat": "La chakhchoukha, plat de fête de galettes de semoule émiettées dans une sauce tomate à la viande et aux pois chiches, et, pendant le ramadan, le tadjine el ain aux pruneaux et aux amandes.",
+      "getAround": "Tramway vers le sud-est et la ville nouvelle d'Ali Mendjeli, télécabine au-dessus des gorges du Rhummel, bus et taxi.",
+      "tip": "Reste sur les grands axes, comme le conseille France Diplomatie. Les wilayas voisines de Batna et de Sétif sont déconseillées sauf raison impérative.",
       "photo": {
         "src": "/images/destinations/algerie/constantine.jpg",
         "alt": "Les gorges du Rhummel et la ville perchée de Constantine",
@@ -203,37 +221,46 @@
     },
     {
       "slug": "oran",
+      "index": true,
       "name": "Oran",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "tous"
       ],
-      "summary": "La grande ville de l'ouest, entre front de mer animé et fort espagnol qui domine la baie. C'est aussi le berceau du raï, rien que ça.",
-      "sleep": "Dans le centre.",
+      "summary": "La grande ville de l'ouest, entre front de mer et fort espagnol qui domine la baie. C'est aussi le berceau du raï, inscrit au patrimoine immatériel de l'Unesco.",
+      "sleep": "Dans le centre-ville, autour de la place du 1er-Novembre, desservie par le tramway.",
       "see": [
         {
           "name": "Le fort de Santa Cruz",
-          "note": "Monte-y pour la vue sur la baie et le port."
+          "note": "Bâti par les Espagnols à la fin du XVIe siècle sur la crête du Murdjajo, il domine la ville et la mer. Juste en dessous, la chapelle de Santa Cruz et son belvédère."
         },
         {
           "name": "Le front de mer",
-          "note": "Une promenade animée, où l'on flâne face à la mer au rythme de la ville."
+          "note": "Sur le plateau de Karguentah, une promenade en surplomb de la mer, inspirée de celle de Nice et bordée d'immeubles de style haussmannien."
         },
         {
           "name": "La cathédrale du Sacré-Cœur",
-          "note": "Une cathédrale devenue bibliothèque : on adore l'idée."
+          "note": "Une cathédrale romano-byzantine du début du XXe siècle, devenue bibliothèque. On adore l'idée."
+        },
+        {
+          "name": "Le quartier de Sidi El Houari",
+          "note": "Le vieil Oran, sur les flancs du Murdjajo : la mosquée du Pacha, de la fin du XVIIIe siècle, le mausolée du saint patron de la ville et des traces espagnoles, ottomanes et françaises."
         }
       ],
       "hidden": [
         {
-          "name": "Les plages de la corniche",
-          "note": "Les plages à l'ouest de la ville, pour une pause baignade."
+          "name": "Le musée national Zabana",
+          "note": "Des collections qui vont de la préhistoire aux arts visuels contemporains, dans un grand bâtiment des années 1930."
+        },
+        {
+          "name": "La place du 1er-Novembre",
+          "note": "L'ancienne place d'Armes : l'hôtel de ville et ses deux lions de bronze, le théâtre et sa façade à colonnade, et le monument à l'émir Abdelkader."
         }
       ],
-      "eat": "La karantika, un flan de pois chiches tout simple et réconfortant.",
-      "getAround": "Tramway et taxi.",
-      "tip": "Oran est le berceau du raï : mets-toi dans l'ambiance avant même d'arriver, la musique dans les oreilles.",
+      "eat": "La karantika, un flan de pois chiches vendu chaud par les marchands ambulants, la mouna, autre spécialité née à Oran, et le créponné, un sorbet au citron inventé ici.",
+      "getAround": "Tramway entre Es-Sénia et Sidi Maarouf, via le centre. Le fort de Santa Cruz se rejoint par la route, à pied ou en téléphérique. Et le taxi.",
+      "tip": "Oran est en vigilance normale pour France Diplomatie. Garde les réflexes de base, et ne photographie ni bâtiments officiels ni passants sans leur accord.",
       "photo": {
         "src": "/images/destinations/algerie/oran.jpg",
         "alt": "La chapelle de Santa Cruz dominant le port d'Oran",
@@ -246,6 +273,7 @@
     },
     {
       "slug": "mzab",
+      "index": true,
       "name": "Ghardaïa et la vallée du M'zab",
       "nights": "2 nuits",
       "for": [
@@ -253,11 +281,11 @@
         "avantgardiste"
       ],
       "summary": "Cinq cités fortifiées posées sur des collines, leurs maisons serrées autour d'une mosquée, au milieu du désert. Classée à l'Unesco, la vallée du M'zab te fait passer d'Alger au Sahara.",
-      "sleep": "À Ghardaïa, la ville principale de la vallée. Les étrangers n'ont pas le droit de passer la nuit dans l'enceinte de Beni Isguen.",
+      "sleep": "À Ghardaïa, la ville principale de la vallée, qui concentre les hôtels.",
       "see": [
         {
           "name": "Le ksar de Ghardaïa",
-          "note": "La plus grande des cinq cités, avec sa place du marché entourée d'arcades. Au printemps, la ville fête le tapis, tissé en laine et en poil de chèvre."
+          "note": "La plus grande des cinq cités, en pyramide autour de sa grande mosquée, avec sa place du marché entourée d'arcades. Au printemps, la ville fête le tapis, tissé en laine et en poil de chèvre."
         },
         {
           "name": "Beni Isguen",
@@ -266,12 +294,20 @@
         {
           "name": "El Atteuf et la mosquée Sidi Brahim",
           "note": "La doyenne des cités du M'zab. Les arcades irrégulières de sa mosquée-mausolée ont inspiré Le Corbusier pour la chapelle de Ronchamp."
+        },
+        {
+          "name": "Bounoura",
+          "note": "« La lumineuse », sur une butte au bord de l'oued : un premier ksar en ruine sur les hauteurs, dont la mosquée et les fortifications ont été restaurées, et un second toujours habité."
         }
       ],
       "hidden": [
         {
           "name": "Melika",
-          "note": "Ancienne ville sainte du M'zab, avec ses vastes cimetières et sa mosquée historique au cœur du ksar."
+          "note": "Ancienne ville sainte du M'zab, avant que Beni Isguen ne prenne ce rôle. Son ksar abrite le mausolée du cheikh Sidi Aïssa et de sa famille."
+        },
+        {
+          "name": "Le musée folklorique du Mzab",
+          "note": "Dans les remparts extérieurs de la ville basse de Ghardaïa, une maison traditionnelle reconstituée pour comprendre la vie mozabite."
         }
       ],
       "eat": "Les dattes des palmeraies, le couscous et la chorba.",
