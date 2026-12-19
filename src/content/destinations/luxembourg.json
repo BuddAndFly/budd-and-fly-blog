@@ -22,6 +22,31 @@
     }
   },
   "summary": "Le Luxembourg se visite d'avril à octobre. Une carte d'identité suffit, et cerise sur le gâteau, les transports publics sont gratuits dans tout le pays. La capitale perchée sur ses falaises, les châteaux des Ardennes et les rochers du Mullerthal tiennent dans un long week-end. Petit pays, grosse surprise.",
+  "intro": [
+    "Petit pays, grosse surprise. Le Luxembourg, c'est une capitale perchée sur ses falaises, avec ses fortifications, ses casemates et les maisons du Grund blotties au bord de l'Alzette. C'est aussi un château de conte de fées qui domine Vianden, au cœur des forêts des Ardennes. Et dans le Mullerthal, rochers de grès, gorges étroites et forêts couvertes de mousse t'attendent pour randonner.",
+    "La bonne période va d'avril à octobre. Pays de l'Union européenne oblige, une carte d'identité ou un passeport en cours de validité suffit pour un séjour de moins de 3 mois. Tout le pays est en vigilance normale et la criminalité est faible : les précautions d'usage contre les vols à la tire suffisent. Au volant, prudence aux heures de pointe, les autoroutes sont très chargées.",
+    "Trois jours suffisent pour la capitale et un château, cinq pour ajouter la randonnée dans le Mullerthal. Cerise sur le gâteau, les trains en 2e classe, les trams et les bus sont gratuits dans tout le pays. Ce guide te donne, étape par étape, les lieux à voir, les coins moins connus et les infos pratiques pour en profiter."
+  ],
+  "whenIntro": "Le Luxembourg se savoure d'avril à octobre, entre forêts au printemps, terrasses l'été et vendanges à l'automne. L'hiver est froid et gris, sauf pour les marchés de Noël.",
+  "seasons": [
+    {
+      "title": "Le printemps, de mars à juin",
+      "text": "Mars marque la fin de l'hiver. En avril, le printemps revient, et avec lui les randonnées en forêt. En mai, tout est vert : c'est le moment idéal pour le Mullerthal. Juin reste une belle période, avec la fête nationale le 23 juin."
+    },
+    {
+      "title": "L'été, en juillet et août",
+      "text": "L'été est doux en juillet, la saison des terrasses du Grund, dans la capitale. Août ressemble à juillet. Une période agréable pour combiner la ville, les châteaux et les randonnées, d'autant que les transports publics sont gratuits."
+    },
+    {
+      "title": "L'automne, de septembre à novembre",
+      "text": "Septembre est le mois des vendanges sur la Moselle. En octobre, les Ardennes se parent de couleurs d'automne, et c'est encore la bonne période pour partir. Novembre, lui, devient gris et pluvieux."
+    },
+    {
+      "title": "L'hiver, de décembre à février",
+      "text": "Décembre a son atout : les marchés de Noël de la capitale. Janvier et février, eux, sont froids et gris, la période la moins favorable pour voyager. Garde plutôt ton escapade pour le printemps."
+    }
+  ],
+  "stepsIntro": "Trois étapes, de la capitale aux rochers du Mullerthal en passant par les châteaux des Ardennes : de quoi remplir un long week-end, ou cinq jours sans courir.",
   "essentials": {
     "bestPeriod": "Avril à octobre",
     "languages": "Luxembourgeois, français et allemand",
@@ -131,6 +156,11 @@
         "technofluenceur"
       ],
       "summary": "Une capitale perchée sur des falaises, avec ses fortifications, ses casemates et les maisons du Grund blotties au bord de l'Alzette. On passe son temps à monter et descendre, et on adore ça.",
+      "story": [
+        "Perchée sur des falaises, avec ses fortifications et ses casemates, la capitale se vit en montant et en descendant sans cesse, et on adore ça. Commence par le chemin de la Corniche, qu'on appelle « le plus beau balcon d'Europe ». Rien que ça, et la vue lui donne raison.",
+        "Les casemates du Bock déroulent ensuite leurs galeries creusées dans la roche, à explorer comme un labyrinthe. Prends l'ascenseur pour rejoindre le Grund, le quartier blotti au bord de l'Alzette. Charmant à souhait.",
+        "Pour changer d'époque sans quitter les fortifications, file au Kirchberg : le Mudam, le musée d'art contemporain, s'est installé dans un fort. L'art d'aujourd'hui entre de vieux murs, un mariage audacieux."
+      ],
       "sleep": "Dans la vieille ville ou au Grund.",
       "see": [
         {
@@ -174,6 +204,11 @@
         "avantgardiste"
       ],
       "summary": "Un château de conte de fées qui domine son village et sa rivière, au cœur des forêts des Ardennes luxembourgeoises. Une étape verte, à savourer sans te presser.",
+      "story": [
+        "Au cœur des forêts des Ardennes luxembourgeoises, voici une étape verte, à savourer sans te presser. Le château de Vianden, tout droit sorti d'un conte de fées, domine son village et sa rivière. L'un des plus beaux d'Europe, et franchement, on comprend dès le premier regard.",
+        "Pour le contempler autrement, monte dans le télésiège de Vianden : la vue sur le château et la vallée se découvre tout en douceur. À Clervaux, The Family of Man, une exposition photo classée à l'Unesco, se révèle profondément humaine.",
+        "Pour souffler, rejoins Esch-sur-Sûre : un village lové dans un méandre de rivière, comme hors du monde, à garder pour une halte tranquille entre deux châteaux."
+      ],
       "sleep": "À Vianden ou à Clervaux.",
       "see": [
         {
@@ -217,6 +252,11 @@
         "experimentateur"
       ],
       "summary": "La « Petite Suisse luxembourgeoise » : rochers de grès, gorges étroites, cascades et forêts couvertes de mousse. Un paradis pour la randonnée, à un trajet de bus de la capitale.",
+      "story": [
+        "On l'appelle la « Petite Suisse luxembourgeoise » : rochers de grès, gorges étroites, cascades et forêts couvertes de mousse, à un trajet de bus de la capitale. Le Mullerthal Trail fait 112 km au total, à parcourir en partie, entre rochers et mousses.",
+        "Dans la gorge du Loup, un passage étroit se faufile entre deux parois. Frissons garantis. Pour une pause plus culturelle, Echternach, la plus ancienne ville du pays, te montre son abbaye, pleine de charme.",
+        "Pour souffler, cherche la cascade du Schiessentümpel : un petit pont de pierre au-dessus des chutes, entre rochers moussus. Très mignon, et une jolie halte à glisser dans ta randonnée."
+      ],
       "sleep": "À Echternach.",
       "see": [
         {
