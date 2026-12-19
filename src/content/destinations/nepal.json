@@ -23,7 +23,7 @@
   },
   "summary": "Le Népal, c'est d'octobre à novembre et de mars à avril qu'on y va : les meilleures saisons pour le trek. Le visa est obligatoire et se prend à l'arrivée, alors prévois des espèces. Tout le pays est en vigilance renforcée, et une assurance qui couvre les recherches et l'évacuation en montagne est vivement recommandée. Le cœur du voyage : Katmandou, Pokhara et les Annapurnas.",
   "intro": [
-    "Le Népal, c'est une vallée de temples et de stupas où flottent les drapeaux de prières, puis des sommets enneigés qui se reflètent à l'aube dans le lac de Pokhara. C'est de là que partent les treks des Annapurnas. Plus loin, la jungle du Teraï et ses rhinocéros unicornes t'attendent à Chitwan. Et pour le trek d'une vie, l'Everest est au bout du chemin, entre villages sherpas et monastères.",
+    "Le Népal, c'est une vallée de temples et de stupas où flottent les drapeaux de prières, puis des sommets enneigés qui se reflètent dans le lac de Pokhara. C'est de là que partent les treks des Annapurnas. Plus loin, la jungle du Teraï et ses rhinocéros unicornes t'attendent à Chitwan. Et pour le trek d'une vie, l'Everest est au bout du chemin, entre villages sherpas et monastères.",
     "Les meilleures saisons pour le trek vont d'octobre à novembre et de mars à avril. Le visa est obligatoire : il s'obtient à l'ambassade à Paris, à l'arrivée à l'aéroport de Katmandou ou aux frontières terrestres, sur un passeport valable au moins 6 mois. Prévois des espèces et deux photos d'identité. Tout le pays est en vigilance renforcée, et en montagne, tu es responsable de ta propre sécurité : une assurance qui couvre les recherches et l'évacuation est vivement recommandée.",
     "Pour un premier voyage, compte deux semaines : la vallée de Katmandou, Pokhara par Bandipur, le trek de Poon Hill dans les Annapurnas, puis le safari à Chitwan. Avec dix-huit jours, tu peux viser le camp de base de l'Everest, en gardant de la marge pour les vols. Ce guide te donne pour chaque étape les lieux à voir, les coins plus discrets et les infos pratiques."
   ],
@@ -149,6 +149,7 @@
   "cities": [
     {
       "slug": "katmandou",
+      "index": true,
       "name": "Katmandou et sa vallée",
       "nights": "3 nuits",
       "for": [
@@ -157,33 +158,42 @@
       ],
       "summary": "Une vallée de temples, de stupas et de places royales classée à l'Unesco, où flottent les drapeaux de prières. Tu vas en prendre plein les yeux dès les premiers jours.",
       "story": [
-        "Temples, stupas et places royales classés à l'Unesco, drapeaux de prières au vent : tu vas en prendre plein les yeux dès les premiers jours. Le stupa de Boudhanath, l'un des plus grands du monde, se découvre au coucher du soleil, quand les drapeaux de prières s'animent. Perché au-dessus de la ville, Swayambhunath, le « temple des singes », t'offre Katmandou à ses pieds.",
-        "Les places Durbar de Patan et de Bhaktapur alignent palais et temples newars : un festival de détails sculptés. Au bord de la Bagmati, Pashupatinath, le grand temple hindou, est un lieu chargé d'émotion. Des crémations s'y déroulent, alors fais preuve de discrétion."
+        "Temples, stupas et places royales classés à l'Unesco : tu vas en prendre plein les yeux dès les premiers jours. Le stupa de Boudhanath, l'un des plus grands stupas sphériques du monde, se dresse sur l'ancienne route commerciale du Tibet à l'Inde, entouré de drapeaux de prières et des nombreux monastères bâtis par les réfugiés tibétains. Sur sa colline à l'ouest de la ville, Swayambhunath, le « temple des singes », pose sur la vallée les yeux du Bouddha, tournés vers les quatre directions.",
+        "Dans la vieille ville, la place Durbar de Katmandou s'entoure de palais des rois Malla et Shah, et c'est là, au Kumari Bahal, que vit la Kumari, une fillette vénérée comme une déesse vivante. Les places Durbar de Patan et de Bhaktapur, anciens palais royaux, sont des chefs-d'œuvre d'architecture newar : à Patan, le Krishna Mandir raconte sur ses frises le Mahabharata et le Ramayana.",
+        "Au bord de la Bagmati sacrée, Pashupatinath, le grand temple hindou dédié à Shiva, accueille des crémations sur ses rives : fais preuve de discrétion. Pour une échappée plus calme, monte à Changu Narayan, sur sa colline au nord de Bhaktapur. Ce temple dédié à Vishnu, l'un des plus anciens du pays, garde l'une des plus vieilles inscriptions sur pilier du Népal."
       ],
-      "sleep": "À Thamel pour l'animation, ou à Patan, plus calme.",
+      "sleep": "À Thamel, le quartier touristique de Katmandou, pour l'animation, ou à Patan, au cœur de Lalitpur, plus calme.",
       "see": [
         {
           "name": "Le stupa de Boudhanath",
-          "note": "L'un des plus grands du monde, à voir au coucher du soleil, quand les drapeaux de prières s'animent."
+          "note": "L'un des plus grands stupas sphériques du monde, classé à l'Unesco, sur l'ancienne route commerciale du Tibet à l'Inde. Drapeaux de prières, et tout autour, de nombreux monastères bâtis par les réfugiés tibétains."
         },
         {
           "name": "Swayambhunath",
-          "note": "Le « temple des singes », perché au-dessus de la ville, avec Katmandou à ses pieds."
+          "note": "Le « temple des singes », perché sur une colline à l'ouest de la ville et classé à l'Unesco. Les yeux du Bouddha, peints sur le stupa, regardent dans les quatre directions."
         },
         {
           "name": "Les places Durbar de Patan et Bhaktapur",
-          "note": "Des palais et des temples newars, un festival de détails sculptés."
+          "note": "Deux anciens palais royaux classés à l'Unesco, chefs-d'œuvre d'architecture newar. À Patan, le Krishna Mandir montre sur ses frises des scènes du Mahabharata et du Ramayana."
+        },
+        {
+          "name": "La place Durbar de Katmandou",
+          "note": "L'une des trois places royales de la vallée classées à l'Unesco, entourée de palais des rois Malla et Shah. Au Kumari Bahal vit la Kumari, une fillette vénérée comme une déesse vivante."
         }
       ],
       "hidden": [
         {
           "name": "Pashupatinath",
-          "note": "Le grand temple hindou au bord de la Bagmati, un lieu chargé d'émotion. Il y a des crémations, alors reste discret."
+          "note": "Le grand temple hindou dédié à Shiva, au bord de la Bagmati sacrée, classé à l'Unesco. Des crémations ont lieu sur les rives, alors fais preuve de discrétion."
+        },
+        {
+          "name": "Changu Narayan",
+          "note": "Sur une colline au nord de Bhaktapur, l'un des plus anciens temples hindous du Népal, dédié à Vishnu et classé à l'Unesco. Il garde l'une des plus vieilles inscriptions sur pilier du pays."
         }
       ],
-      "eat": "Le dal bhat (riz, lentilles, légumes) et les momos, de petits raviolis.",
-      "getAround": "À pied et en taxi (négocie le prix avant).",
-      "tip": "Garde une nuit pour Bhaktapur : le soir, la ville est magique.",
+      "eat": "Le dal bhat (riz et lentilles), les momos, raviolis cuits à la vapeur, et la cuisine newar, riche en préparations fermentées, avec la yomari, une douceur à la farine de riz.",
+      "getAround": "À pied dans les vieux centres, et en taxi pour relier Katmandou, Patan (Lalitpur), Bhaktapur et les sites de la vallée.",
+      "tip": "Thamel est le lieu de fréquentes arnaques : refuse toute offre d'exporter bijoux ou or contre commission, c'est illégal et tu t'exposerais à du chantage.",
       "photo": {
         "src": "/images/destinations/nepal/katmandou.jpg",
         "alt": "Le stupa de Boudhanath et ses drapeaux de prières, à Katmandou",
@@ -196,41 +206,51 @@
     },
     {
       "slug": "pokhara",
+      "index": true,
       "name": "Pokhara et les Annapurnas",
       "nights": "3 nuits + trek",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Une ville au bord d'un lac où se reflètent les sommets enneigés à l'aube. C'est d'ici que partent les treks des Annapurnas : l'aventure en grand commence ici.",
+      "summary": "Une ville au bord du lac Phewa, où se reflètent le Machapuchare et les sommets des Annapurnas. C'est d'ici que partent les treks des Annapurnas : l'aventure en grand commence ici.",
       "story": [
-        "L'aventure en grand commence ici, dans une ville au bord d'un lac où se reflètent les sommets enneigés à l'aube. Monte à Sarangkot au lever du soleil : les Annapurnas et le Machapuchare s'embrasent un à un aux premières lueurs. Inoubliable.",
-        "C'est d'ici que partent les treks des Annapurnas. Le trek de Poon Hill, de 4 à 5 jours de marche, reste accessible même si tu débutes. Pour aller plus loin, le camp de base des Annapurnas demande 7 à 10 jours de trek, au pied des géants. Et entre Katmandou et Pokhara, fais halte à Bandipur, un village newar préservé où le temps semble suspendu."
+        "L'aventure en grand commence ici, au bord du lac Phewa, le plus visité du Népal, où se reflètent le Machapuchare et les sommets des Annapurnas. Sur une petite île, le temple de Tal Barahi, dédié à la déesse Barahi, ne se rejoint qu'en bateau. Le matin, monte à Sarangkot, la colline à l'ouest de la ville, pour voir le lever du soleil depuis la tour panoramique : Dhaulagiri, Annapurna, Manaslu, et le lac à tes pieds. C'est aussi un haut lieu du parapente.",
+        "C'est d'ici que partent les treks des Annapurnas. Le trek de Poon Hill mène à un belvédère face aux massifs des Annapurnas et du Dhaulagiri, avec un permis de l'aire de conservation à prendre à Katmandou ou à Pokhara. Plus haut, le camp de base des Annapurnas se trouve au cœur du sanctuaire, un bassin glaciaire cerné de sommets, sacré pour les Gurung, où l'on entre par une étroite vallée entre le Hiunchuli et le Machapuchare.",
+        "Pour changer d'air, file au lac Begnas, au sud-est de la vallée, deuxième plus grand des sept lacs de Pokhara, avec une vue bien dégagée sur les Annapurnas et le Manaslu. Et entre Katmandou et Pokhara, fais halte à Bandipur, village perché sur un col, fondé par des marchands newars de Bhaktapur, dont l'architecture newar est restée préservée."
       ],
-      "sleep": "Au bord du lac Phewa.",
+      "sleep": "Au bord du lac Phewa, dans le quartier de Lakeside, où s'alignent hôtels, lodges et restaurants.",
       "see": [
         {
           "name": "Sarangkot au lever du soleil",
-          "note": "Les Annapurnas et le Machapuchare s'embrasent un à un aux premières lueurs. Inoubliable."
+          "note": "Une colline à l'ouest de Pokhara où l'on monte voir le lever du soleil depuis la tour panoramique : Dhaulagiri, Annapurna, Manaslu et le lac Phewa. Un haut lieu du parapente."
+        },
+        {
+          "name": "Le lac Phewa et le temple de Tal Barahi",
+          "note": "Le lac le plus visité du Népal, où se reflète le Machapuchare. Sur une petite île, le temple de Tal Barahi, dédié à la déesse Barahi, ne se rejoint qu'en bateau."
         },
         {
           "name": "Le trek de Poon Hill",
-          "note": "4 à 5 jours de marche, accessibles même si tu débutes."
+          "note": "Il mène à un belvédère face aux massifs des Annapurnas et du Dhaulagiri. Il faut un permis de l'aire de conservation des Annapurnas, délivré à Katmandou ou à Pokhara."
         },
         {
           "name": "Le camp de base des Annapurnas",
-          "note": "Compte 7 à 10 jours de trek, au pied des géants."
+          "note": "Au cœur du sanctuaire des Annapurnas, un bassin glaciaire cerné de sommets et sacré pour les Gurung. On y entre par une étroite vallée entre le Hiunchuli et le Machapuchare."
         }
       ],
       "hidden": [
         {
           "name": "Bandipur",
-          "note": "Un village newar préservé, entre Katmandou et Pokhara, où le temps semble suspendu."
+          "note": "Un village perché sur un col, entre Katmandou et Pokhara, fondé par des marchands newars de Bhaktapur. Son architecture newar est restée préservée. On y monte depuis Dumre."
+        },
+        {
+          "name": "Le lac Begnas",
+          "note": "Au sud-est de la vallée, le deuxième plus grand des sept lacs de Pokhara, avec une vue bien dégagée sur les Annapurnas et le Manaslu."
         }
       ],
-      "eat": "Les cafés au bord du lac et le dal bhat des lodges, après l'effort.",
-      "getAround": "Bus touristique ou vol depuis Katmandou.",
-      "tip": "Renseigne-toi sur les permis de trek et les règles sur le guide : elles ont été renforcées ces dernières années.",
+      "eat": "Le dal bhat, le plat de tous les jours, et les momos, raviolis cuits à la vapeur, dans les restaurants de Lakeside ou les lodges après l'effort.",
+      "getAround": "Vol depuis Katmandou vers l'aéroport de Pokhara, ou bus par la route Prithvi. Sur place, bus locaux et taxis à compteur.",
+      "tip": "Depuis 2023, un guide agréé et une carte TIMS sont obligatoires pour randonner. Sur la route, prudence : les accidents de bus sont fréquents.",
       "photo": {
         "src": "/images/destinations/nepal/pokhara.jpg",
         "alt": "Les sommets enneigés des Annapurnas se reflétant dans le lac à l'aube, à Pokhara",
@@ -243,6 +263,7 @@
     },
     {
       "slug": "chitwan",
+      "index": true,
       "name": "Le parc national de Chitwan",
       "nights": "2 nuits",
       "for": [
@@ -251,28 +272,42 @@
       ],
       "summary": "La jungle du Teraï, ses rhinocéros unicornes, ses crocodiles et, si la chance est de ton côté, des tigres. Changement de décor complet : la vie sauvage après les montagnes.",
       "story": [
-        "Changement de décor complet : après les montagnes, la jungle du Teraï, ses rhinocéros unicornes, ses crocodiles et, si la chance est de ton côté, des tigres. Le safari en jeep met au programme rhinocéros, cerfs et oiseaux, au détour des pistes.",
-        "En pirogue sur la rivière Rapti, tu glisses sur l'eau pendant que les crocodiles se prélassent sur la rive. Et lors de la marche en jungle, uniquement avec un guide agréé, tu avances à pied, tous les sens en éveil."
+        "Changement de décor complet : après les montagnes, la jungle du Teraï, ses rhinocéros unicornes, ses crocodiles et, si la chance est de ton côté, des tigres. Le parc abrite la plus grande population de rhinocéros unicornes du Népal, sauvée du braconnage depuis sa création. Au nord et à l'ouest, les rivières Rapti et Narayani le bordent, avec leurs bras morts où vivent crocodiles des marais et gavials.",
+        "Les gavials ont d'ailleurs leur centre d'élevage : leurs œufs, ramassés le long des rivières, y éclosent avant que les jeunes soient relâchés. Garde aussi les jumelles à portée de main, car les oiseaux de Chitwan se comptent en centaines d'espèces, bien plus que dans toute autre aire protégée du Népal, et les migrateurs du nord arrivent en automne pour passer l'hiver.",
+        "Plus à l'écart, Bishazari Tal est un réseau de bras morts dans la zone tampon du parc, classé Ramsar, où paons, vautours, crocodiles des marais, rhinocéros et tigres trouvent refuge. Le parc abrite aussi le centre d'élevage d'éléphants de Khorsor, consacré à l'éléphant d'Asie."
       ],
-      "sleep": "À Sauraha, en lodge.",
+      "sleep": "À Sauraha, l'une des portes du parc, en lodge.",
       "see": [
         {
-          "name": "Le safari en jeep",
-          "note": "Rhinocéros, cerfs et oiseaux au programme, au détour des pistes."
+          "name": "Les rhinocéros unicornes",
+          "note": "Le parc abrite la plus grande population de rhinocéros unicornes du Népal, revenue de loin grâce à sa protection contre le braconnage."
         },
         {
-          "name": "La pirogue sur la rivière Rapti",
-          "note": "Tu glisses sur l'eau pendant que les crocodiles se prélassent sur la rive."
+          "name": "Les rivières Rapti et Narayani",
+          "note": "Elles bordent le parc au nord et à l'ouest. Crocodiles des marais et gavials vivent dans leurs eaux, entre bras morts et petits affluents."
         },
         {
-          "name": "La marche en jungle avec guide",
-          "note": "À pied dans la jungle, tous les sens en éveil, uniquement avec un guide agréé."
+          "name": "Les oiseaux de Chitwan",
+          "note": "Des centaines d'espèces recensées, bien plus que dans toute autre aire protégée du Népal. En automne, les migrateurs du nord arrivent pour passer l'hiver."
+        },
+        {
+          "name": "Le centre d'élevage des gavials",
+          "note": "Les œufs de gavials sont ramassés le long des rivières pour éclore au centre du projet de conservation, puis les jeunes sont relâchés dans les rivières Narayani et Rapti."
         }
       ],
-      "hidden": [],
-      "eat": "La cuisine tharu, celle du peuple du Teraï.",
+      "hidden": [
+        {
+          "name": "Bishazari Tal",
+          "note": "Un réseau de bras morts dans la zone tampon du parc, classé Ramsar. Paons, vautours, crocodiles des marais, rhinocéros et tigres y trouvent refuge."
+        },
+        {
+          "name": "Le centre d'élevage d'éléphants de Khorsor",
+          "note": "Un centre d'élevage et de dressage consacré à l'éléphant d'Asie, installé dans le parc."
+        }
+      ],
+      "eat": "La cuisine tharu, celle d'un peuple qui vit depuis des siècles dans les forêts de Chitwan, entre riz, lentilles et poissons des rivières.",
       "getAround": "Bus touristique depuis Katmandou ou Pokhara.",
-      "tip": "Fais l'impasse sur les promenades à dos d'éléphant.",
+      "tip": "Tigres et rhinocéros vivent ici en liberté, et des attaques mortelles de tigres ont eu lieu dans le parc : ne pars jamais à pied dans la jungle sans guide.",
       "photo": {
         "src": "/images/destinations/nepal/chitwan.jpg",
         "alt": "Une femelle rhinocéros unicorne et son petit, dans le parc national de Chitwan",
@@ -285,6 +320,7 @@
     },
     {
       "slug": "everest",
+      "index": true,
       "name": "La région de l'Everest (Khumbu, Namche Bazar)",
       "nights": "Plus d'une semaine de trek",
       "for": [
@@ -293,37 +329,46 @@
       ],
       "summary": "Des villages sherpas accrochés aux pentes, des monastères au milieu des sommets et l'Everest au bout du chemin. Le trek d'une vie, qui se prépare et se savoure lentement, au rythme de l'altitude.",
       "story": [
-        "Le trek d'une vie, qui se prépare et se savoure lentement, au rythme de l'altitude : des villages sherpas accrochés aux pentes, des monastères au milieu des sommets et l'Everest au bout du chemin. À Namche Bazar, la « capitale des Sherpas », on fait une journée de pause pour s'acclimater. Le samedi matin, un marché anime le centre.",
-        "Le monastère de Tengboche, monastère bouddhiste sherpa, fait face à l'Everest, à l'Ama Dablam et au Lhotse. En automne, il accueille le festival Mani Rimdu et ses danses masquées. Le but du trek, c'est le camp de base, sur le glacier du Khumbu. Juste au-dessus de Gorak Shep, le Kala Patthar offre un point de vue sur le parc de Sagarmatha.",
-        "Pour un trek plus calme, une vallée voisine mène aux lacs de Gokyo : des lacs glaciaires au pied des sommets, dans le parc de Sagarmatha classé par l'UNESCO."
+        "Le trek d'une vie, qui se prépare et se savoure lentement, au rythme de l'altitude : des villages sherpas accrochés aux pentes, des monastères au milieu des sommets et l'Everest au bout du chemin. On remonte la vallée de la Dudh Kosi jusqu'à Namche Bazar, la « capitale des Sherpas », où l'on s'arrête une journée pour s'acclimater. Le samedi matin, un marché anime le centre.",
+        "Plus haut, le monastère de Tengboche, le plus grand du Khumbu, fait face à l'Everest, au Nuptse, au Lhotse et à l'Ama Dablam. En octobre et novembre, il accueille Mani Rimdu, la grande fête sherpa, qui se termine par des danses masquées. Le but du trek, c'est le camp de base, au pied de l'Everest. Juste au-dessus de Gorak Shep, l'ancien camp de base, le Kala Patthar offre la vue rapprochée la plus accessible sur l'Everest.",
+        "Pour sortir de l'axe principal, une vallée voisine mène aux lacs de Gokyo, des lacs glaciaires du parc de Sagarmatha classés Ramsar. Ou fais un crochet par Khumjung, village sherpa du parc, avec son école fondée par l'association d'Edmund Hillary et son monastère qui garde un prétendu scalp de yéti."
       ],
       "sleep": "Dans les lodges de thé qui jalonnent le sentier : à Namche Bazar, Tengboche, Dingboche puis Gorak Shep.",
       "see": [
         {
           "name": "Namche Bazar",
-          "note": "La « capitale des Sherpas », où l'on fait une journée de pause pour s'acclimater. Le samedi matin, un marché anime le centre."
+          "note": "La « capitale des Sherpas », où l'on fait une journée de pause pour s'acclimater. Le samedi matin, un marché hebdomadaire anime le centre."
         },
         {
           "name": "Le monastère de Tengboche",
-          "note": "Un monastère bouddhiste sherpa face à l'Everest, à l'Ama Dablam et au Lhotse. En automne, il accueille le festival Mani Rimdu et ses danses masquées."
+          "note": "Le plus grand monastère du Khumbu, face à l'Everest, au Nuptse, au Lhotse et à l'Ama Dablam. En octobre et novembre, il accueille Mani Rimdu, la grande fête sherpa, et ses danses masquées."
         },
         {
-          "name": "Le camp de base et le Kala Patthar",
-          "note": "Le but du trek, sur le glacier du Khumbu. Juste au-dessus de Gorak Shep, le Kala Patthar offre un point de vue sur le parc de Sagarmatha."
+          "name": "Le camp de base de l'Everest",
+          "note": "Le but du trek, au pied de l'Everest, sur le versant népalais. Les alpinistes y passent plusieurs jours pour s'acclimater avant l'ascension."
+        },
+        {
+          "name": "Le Kala Patthar",
+          "note": "Juste au-dessus de Gorak Shep, l'ancien camp de base, ce belvédère offre la vue rapprochée la plus accessible sur l'Everest, le Nuptse et le Changtse."
         }
       ],
       "hidden": [
         {
           "name": "Les lacs de Gokyo",
-          "note": "Une vallée voisine, dans le parc de Sagarmatha classé par l'UNESCO : des lacs glaciaires au pied des sommets, pour un trek plus calme."
+          "note": "Une vallée voisine, dans le parc de Sagarmatha classé par l'UNESCO : des lacs glaciaires alimentés par le glacier de Ngozumpa, classés Ramsar."
+        },
+        {
+          "name": "Khumjung",
+          "note": "Un village sherpa du parc de Sagarmatha, avec son école fondée par l'association d'Edmund Hillary et son monastère qui garde un prétendu scalp de yéti."
         }
       ],
       "eat": "Le dal bhat des lodges, qui recharge pour la journée de marche, et le steak de yak, populaire à Namche Bazar.",
-      "getAround": "Vol de Katmandou ou de Ramechhap vers Lukla, puis tout à pied : aucune route ne monte jusqu'au camp de base.",
+      "getAround": "Vol de Katmandou ou de Ramechhap vers Lukla, puis tout à pied : aucune route ne relie Katmandou à Lukla.",
       "tip": "Un guide agréé est obligatoire pour randonner. Les vols vers Lukla sont souvent retardés par la météo : garde de la marge avant ton vol retour."
     },
     {
       "slug": "lumbini",
+      "index": true,
       "name": "Lumbini",
       "nights": "1 à 2 nuits",
       "for": [
@@ -332,14 +377,15 @@
       ],
       "summary": "C'est ici, dans la plaine du Teraï, que la tradition fait naître le Bouddha. Un lieu de pèlerinage paisible et classé par l'UNESCO, qui se combine bien avec le parc de Chitwan.",
       "story": [
-        "Dans la plaine du Teraï, c'est ici que la tradition fait naître le Bouddha. Un lieu de pèlerinage paisible, classé par l'UNESCO, qui se combine bien avec Chitwan. Le temple de Maya Devi marque ce lieu de naissance selon la tradition, avec une pierre commémorative à l'intérieur.",
-        "Une inscription sur le pilier d'Ashoka rappelle la visite de l'empereur. À côté, le bassin sacré est celui où, selon la tradition, la reine Maya se serait baignée. Dans la zone monastique, de nombreux pays ont bâti des monastères de part et d'autre d'un canal : à l'est le bouddhisme theravada, à l'ouest le mahayana et le vajrayana. Pour finir la visite, la pagode de la Paix mondiale a été élevée par un ordre bouddhiste japonais, Nipponzan Myohoji, pour la paix dans le monde."
+        "Dans la plaine du Teraï, c'est ici que la tradition fait naître le Bouddha. Un lieu de pèlerinage paisible, classé par l'UNESCO, qui se combine bien avec Chitwan. Le temple de Maya Devi marque ce lieu de naissance, avec une pierre commémorative à l'intérieur, et son accès est très encadré pour protéger les vestiges.",
+        "Une inscription sur le pilier d'Ashoka rappelle la visite de l'empereur. À côté, le bassin sacré est celui où, selon la tradition, la reine Maya se serait baignée. Dans la zone monastique, de nombreux pays ont bâti des monastères de part et d'autre d'un canal : à l'est le bouddhisme theravada, à l'ouest le mahayana et le vajrayana. La pagode de la Paix mondiale, elle, a été élevée par un ordre bouddhiste japonais, Nipponzan Myohoji.",
+        "Pour aller plus loin, Tilaurakot, à l'ouest de Lumbini, conserve au bord de la Banaganga les vestiges d'une cité fortifiée, peut-être l'ancienne Kapilavastu où le Bouddha aurait passé sa jeunesse. Plus loin, dans le district de Parasi, le stupa de Ramagrama abrite, selon les recherches népalaises, des reliques du Bouddha."
       ],
-      "sleep": "À Lumbini, près du jardin sacré et de la zone monastique, ou à Bhairahawa, la ville voisine.",
+      "sleep": "À Lumbini, où de nombreux hôtels ont été construits autour du site (jamais dans la zone monastique), ou à Bhairahawa, la ville voisine.",
       "see": [
         {
           "name": "Le temple de Maya Devi",
-          "note": "Il marque le lieu de naissance du Bouddha selon la tradition, avec une pierre commémorative à l'intérieur."
+          "note": "Il marque le lieu de naissance du Bouddha selon la tradition, avec une pierre commémorative à l'intérieur. L'accès des visiteurs y est très encadré pour protéger les vestiges."
         },
         {
           "name": "Le pilier d'Ashoka et le bassin sacré",
@@ -348,17 +394,25 @@
         {
           "name": "La zone monastique",
           "note": "Des monastères bâtis par de nombreux pays, de part et d'autre d'un canal : à l'est le bouddhisme theravada, à l'ouest le mahayana et le vajrayana."
+        },
+        {
+          "name": "La pagode de la Paix mondiale",
+          "note": "Une pagode élevée par un ordre bouddhiste japonais, Nipponzan Myohoji, pour la paix dans le monde, et visitée chaque jour par des fidèles de toutes cultures."
         }
       ],
       "hidden": [
         {
-          "name": "La pagode de la Paix mondiale",
-          "note": "Une pagode élevée par un ordre bouddhiste japonais, Nipponzan Myohoji, pour la paix dans le monde."
+          "name": "Tilaurakot",
+          "note": "À l'ouest de Lumbini, au bord de la Banaganga, les vestiges d'une cité fortifiée, peut-être l'ancienne Kapilavastu où le Bouddha aurait passé sa jeunesse. Inscrite sur la liste indicative de l'UNESCO."
+        },
+        {
+          "name": "Le stupa de Ramagrama",
+          "note": "Un stupa du district de Parasi qui abrite des reliques du Bouddha, selon le département d'archéologie du Népal. Un lieu de pèlerinage."
         }
       ],
       "eat": "Le dal bhat (riz, lentilles, légumes) et les momos, partout au Népal.",
       "getAround": "Vol de Katmandou vers l'aéroport Gautam Buddha de Bhairahawa, à une demi-heure de route de Lumbini.",
-      "tip": "C'est un lieu de pèlerinage : tenue couvrante et discrétion. Évite la mousson, de juin à octobre, quand les pluies coupent parfois les routes."
+      "tip": "C'est un lieu de pèlerinage : discrétion de mise. Évite la mousson, de juin à octobre, quand inondations et glissements de terrain coupent parfois les routes."
     }
   ],
   "itineraries": [

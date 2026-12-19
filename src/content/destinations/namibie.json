@@ -23,7 +23,7 @@
   },
   "summary": "La Namibie, c'est de mai à octobre, en saison sèche, le moment parfait pour Etosha. Depuis le 1er avril 2025, les Français ont besoin d'un visa, à obtenir en ligne ou à l'arrivée. Ici, on avale de longues pistes en 4x4, des dunes rouges de Sossusvlei à la côte des Squelettes en passant par les animaux d'Etosha. Seul bémol : l'ambassade a des capacités d'aide limitées, alors ne pars pas sans une bonne assurance.",
   "intro": [
-    "La Namibie, ce sont de longues pistes avalées en 4x4, d'un décor à l'autre. Les dunes rouges de Sossusvlei flambent au lever du soleil au-dessus des acacias morts de Deadvlei, puis Swakopmund te pose là où le désert plonge dans l'Atlantique. Ensuite, le Damaraland déroule granit et gravures rupestres, Etosha rassemble éléphants, lions et rhinocéros autour de ses points d'eau, et le Sud cache un canyon immense et une ville fantôme ensablée.",
+    "La Namibie, ce sont de longues pistes avalées en 4x4, d'un décor à l'autre. Les dunes orange de Sossusvlei dominent les acacias morts de Deadvlei, puis Swakopmund te pose là où le désert plonge dans l'Atlantique. Ensuite, le Damaraland déroule granit et gravures rupestres, Etosha rassemble éléphants, lions et rhinocéros autour de ses points d'eau, et le Sud cache un canyon immense et une ville fantôme ensablée.",
     "Pars de mai à octobre, en saison sèche, le moment parfait pour Etosha. Depuis le 1er avril 2025, les Français ont besoin d'un visa, à obtenir en ligne avec l'option « visa on arrival » ou à l'arrivée aux aéroports de Windhoek et Walvis Bay. Aucune zone n'est déconseillée, mais l'ambassade a des capacités d'aide limitées. Les principaux risques sont routiers et liés à l'isolement, alors ne pars pas sans une bonne assurance.",
     "La grande boucle prend quatorze jours, de Windhoek à Sossusvlei, Swakopmund, le Damaraland puis Etosha. Avec huit jours, la version désert et océan se concentre sur Sossusvlei et Swakopmund. Ce guide te donne, pour chaque étape, les lieux à voir, où dormir et les coins hors des sentiers battus."
   ],
@@ -140,41 +140,51 @@
   "cities": [
     {
       "slug": "sossusvlei",
+      "index": true,
       "name": "Sossusvlei",
       "nights": "2 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Des dunes parmi les plus hautes du monde qui flambent au lever du soleil, et les acacias morts de Deadvlei figés sur l'argile blanche. Le décor qui fait rêver tout le monde, à vivre dès l'aube.",
+      "summary": "Des dunes orange parmi les plus hautes du monde, et les acacias morts de Deadvlei figés sur l'argile blanche. Le décor qui fait rêver tout le monde, au cœur du parc Namib-Naukluft.",
       "story": [
-        "Ici, tout se joue dès l'aube. Les dunes, parmi les plus hautes du monde, flambent au lever du soleil, et la dune 45 est à grimper à ce moment-là, quand le sable passe à l'orange vif. Deadvlei aligne ensuite ses acacias morts sur un sol d'argile blanche, devant les dunes rouges : irréel.",
-        "Le canyon de Sesriem change d'échelle : une gorge étroite, à parcourir à pied entre ses parois. Et si tes jambes en redemandent, attaque Big Daddy, l'une des plus hautes dunes, une ascension qui se mérite, pas après pas."
+        "Au cœur du parc Namib-Naukluft, des dunes orange parmi les plus hautes du monde encerclent des cuvettes d'argile blanche. La dune 45 doit son nom à sa place, au kilomètre 45 de la route qui part de Sesriem, et son orange vient, comme partout ici, du fer oxydé dans le sable. Au bout de la route, le vlei de Sossusvlei est une cuvette d'argile salée où la rivière Tsauchab finit sa course, inondée seulement de loin en loin.",
+        "Tout près, Deadvlei est une ancienne oasis que la rivière a abandonnée. Ses acacias morts et noircis se dressent sur l'argile blanche et salée, devant les dunes : un décor irréel, vu dans d'innombrables photos et films. Changement d'échelle au canyon de Sesriem, creusé par la même Tsauchab : deux mètres de large par endroits, et une partie toujours en eau où les animaux viennent boire.",
+        "Si tes jambes en redemandent, attaque Big Daddy, la plus haute dune du secteur, près de Deadvlei, face à sa voisine surnommée Big Mama. Une ascension qui se mérite. Et pour t'éloigner des foules, vise Hiddenvlei, un autre vlei accessible depuis le parking 2x4 : c'est le moins visité de tous."
       ],
-      "sleep": "Dans le parc (Sesriem), pour franchir les portes avant le lever du soleil.",
+      "sleep": "À Sesriem, la porte d'entrée vers Sossusvlei, entre lodges et campings, ou dans le parc même, où des hébergements ont été construits.",
       "see": [
         {
           "name": "La dune 45",
-          "note": "À grimper au lever du soleil, quand le sable passe à l'orange vif."
+          "note": "Elle doit son nom à sa place, au kilomètre 45 de la route qui mène de Sesriem à Sossusvlei. Comme toutes les dunes du secteur, son orange vient du fer oxydé dans le sable."
         },
         {
           "name": "Deadvlei",
-          "note": "Des acacias morts sur un sol blanc, devant les dunes rouges : irréel."
+          "note": "Une ancienne oasis abandonnée par la rivière : ses acacias morts et noircis se dressent sur l'argile blanche et salée, devant les dunes orange. Un décor irréel, vu dans d'innombrables photos et films."
+        },
+        {
+          "name": "Le vlei de Sossusvlei",
+          "note": "Une cuvette d'argile salée entourée de hautes dunes, où la rivière Tsauchab finit sa course. Elle n'est inondée que rarement, parfois à plusieurs années d'intervalle."
         },
         {
           "name": "Le canyon de Sesriem",
-          "note": "Une gorge étroite, à parcourir à pied entre ses parois."
+          "note": "Creusé par la Tsauchab près de Sesriem, il ne fait que deux mètres de large par endroits. Une partie garde toujours de l'eau, où les animaux viennent boire."
         }
       ],
       "hidden": [
         {
           "name": "Big Daddy",
-          "note": "L'une des plus hautes dunes, et une ascension qui se mérite, pas après pas."
+          "note": "La plus haute dune du secteur, juste après Sossusvlei, près de Deadvlei. Elle fait face à une autre géante, surnommée Big Mama. Une ascension qui se mérite."
+        },
+        {
+          "name": "Hiddenvlei",
+          "note": "Un autre vlei du secteur, accessible à pied depuis le parking 2x4 : c'est le moins visité de tous."
         }
       ],
-      "eat": "Le gibier grillé (oryx, koudou), servi au lodge.",
-      "getAround": "4x4 ; navette pour les derniers kilomètres de sable.",
-      "tip": "Dors à l'intérieur du parc : tu profiteras de l'ouverture anticipée des portes, et ça change tout.",
+      "eat": "Le gibier, très présent dans la cuisine namibienne, et le vetkoek, un pain frit traditionnel.",
+      "getAround": "En voiture depuis Sesriem, par une route goudronnée qui s'arrête au parking 2x4 : pour les derniers kilomètres de sable jusqu'au vlei, seuls les 4x4 passent. Des montgolfières partent aussi de Sesriem le matin pour survoler les dunes.",
+      "tip": "Ne roule pas de nuit : France Diplomatie le déconseille fortement, à cause des animaux sur la route. Sur les pistes, ne dépasse pas 80 km/h.",
       "photo": {
         "src": "/images/destinations/namibie/sossusvlei.jpg",
         "alt": "Un acacia mort sur l'argile blanche de Deadvlei, devant les dunes rouges, près de Sossusvlei",
@@ -187,41 +197,51 @@
     },
     {
       "slug": "swakopmund",
+      "index": true,
       "name": "Swakopmund et la côte",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "Une ville coloniale allemande coincée entre désert et océan, là où les dunes plongent dans l'Atlantique. Le camp de base idéal pour toutes les aventures de la côte.",
+      "summary": "Une ville à l'architecture coloniale allemande, posée entre le désert du Namib et l'Atlantique. Le camp de base idéal pour explorer la côte, de Sandwich Harbour au cap Cross.",
       "story": [
-        "Une ville coloniale allemande coincée entre désert et océan, là où les dunes plongent dans l'Atlantique : le camp de base idéal pour les aventures de la côte. À Sandwich Harbour, justement, les dunes tombent droit dans l'océan. On les découvre en 4x4 avec un guide. Spectaculaire.",
-        "Les otaries de Cape Cross forment une colonie immense, bruyante et vivante. Dans la lagune de Walvis Bay, les flamants mettent une touche de rose dans le paysage. Et plus au nord, la côte des Squelettes fait surgir ses épaves de la brume. Ambiance garantie."
+        "Entre le désert du Namib et l'Atlantique, la ville a gardé son architecture coloniale allemande. Dans le centre de Swakopmund, la Woermannhaus et sa tour abritent aujourd'hui une bibliothèque publique, et l'ancienne jetée est devenue une promenade à pied. C'est le camp de base idéal pour explorer la côte, d'un bout à l'autre.",
+        "Au sud, Sandwich Harbour réunit une baie et une lagune bordées de sable, dans le parc Namib-Naukluft, connues pour leurs oiseaux : pense au permis, délivré à Swakopmund. À Walvis Bay, la lagune classée Ramsar et les salines attirent flamants roses et pélicans. Côté nord, les otaries de Cape Cross forment l'une des plus grandes colonies d'otaries à fourrure du Cap au monde, près des répliques de la croix de pierre dressée par Diogo Cão.",
+        "Plus au nord encore, la côte des Squelettes se perd souvent dans le brouillard, et des centaines d'épaves la jalonnent. Son nom vient des os de baleines et de phoques qui jonchaient autrefois ses plages. De retour en ville, prends le temps du musée du génocide, en périphérie : fondé par un artiste militant, il raconte le génocide des Herero et des Nama par les colons allemands."
       ],
-      "sleep": "En ville.",
+      "sleep": "À Swakopmund, station balnéaire au bâti colonial allemand, ou à Walvis Bay, près de la lagune.",
       "see": [
         {
           "name": "Sandwich Harbour",
-          "note": "Des dunes qui plongent droit dans l'océan, à découvrir en 4x4 avec un guide. Spectaculaire."
+          "note": "Une baie et une lagune bordées de sable, dans le parc Namib-Naukluft, connues pour leurs oiseaux. L'entrée demande un permis, délivré au bureau du ministère de l'Environnement à Swakopmund."
         },
         {
           "name": "Les otaries de Cape Cross",
-          "note": "Une colonie immense, bruyante et vivante, ne dis pas qu'on ne t'avait rien dit."
+          "note": "L'une des plus grandes colonies d'otaries à fourrure du Cap au monde, dans une réserve protégée. Sur le cap, deux répliques de la croix de pierre dressée par le navigateur portugais Diogo Cão."
         },
         {
           "name": "Les flamants de Walvis Bay",
-          "note": "Dans la lagune, une touche de rose dans le paysage."
+          "note": "La lagune, zone humide classée Ramsar, et les salines attirent une foule d'oiseaux : flamants roses, pélicans. Une touche de rose dans le paysage."
+        },
+        {
+          "name": "Le centre de Swakopmund",
+          "note": "La ville garde son architecture coloniale allemande, comme la Woermannhaus et sa tour, devenue bibliothèque publique. L'ancienne jetée sert aujourd'hui de promenade à pied."
         }
       ],
       "hidden": [
         {
           "name": "La côte des Squelettes",
-          "note": "Des épaves qui surgissent de la brume, plus au nord. Ambiance garantie."
+          "note": "Plus au nord, une côte souvent noyée dans le brouillard, où gisent des centaines d'épaves. Son nom vient des os de baleines et de phoques qui jonchaient autrefois ses plages."
+        },
+        {
+          "name": "Le musée du génocide de Swakopmund",
+          "note": "En périphérie de la ville, ce musée fondé par un artiste militant raconte le génocide des Herero et des Nama par les colons allemands. Un lieu de mémoire."
         }
       ],
-      "eat": "Les huîtres de Walvis Bay et les pâtisseries allemandes.",
-      "getAround": "4x4 ; excursions guidées pour les dunes côtières.",
-      "tip": "Le brouillard côtier rafraîchit les matinées, même en été : garde un pull sous la main.",
+      "eat": "Les huîtres, cultivées à Walvis Bay, et la cuisine d'influence allemande, comme l'escalope viennoise.",
+      "getAround": "En voiture, idéalement un 4x4 dès qu'on quitte le goudron. En ville, déplace-toi plutôt en voiture de location ou en taxi recommandé par des professionnels du tourisme.",
+      "tip": "Le brouillard côtier est fréquent et l'été reste frais : garde un pull. En ville, les vols sont assez courants : ne laisse rien de visible dans la voiture.",
       "photo": {
         "src": "/images/destinations/namibie/swakopmund.jpg",
         "alt": "Une crête de dune plongeant dans l'Atlantique à Sandwich Harbour, près de Swakopmund",
@@ -234,36 +254,51 @@
     },
     {
       "slug": "damaraland",
+      "index": true,
       "name": "Le Damaraland",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Des paysages minéraux de granit et de roche, des gravures rupestres et des éléphants qui ont appris à vivre dans le désert. Une nature brute et sauvage, à parcourir en 4x4.",
+      "summary": "Granit, grès et roches érodées, des gravures rupestres classées à l'Unesco et des éléphants adaptés au désert. Une nature brute, à parcourir en 4x4 de Twyfelfontein au Brandberg.",
       "story": [
-        "Granit, roche et paysages minéraux : une nature brute et sauvage, à parcourir en 4x4. À Twyfelfontein, des gravures rupestres classées à l'Unesco racontent un monde ancien. Le Spitzkoppe, lui, dresse ses inselbergs de granit qui surgissent du paysage.",
-        "Et puis il y a les éléphants du désert, qui ont appris à vivre au milieu de ces paysages de granit et de roche. Ils s'observent avec un guide local, et c'est un moment rare."
+        "Granit, grès et roches érodées : ici, la nature est brute, et le 4x4 devient ton meilleur allié. À Twyfelfontein, premier site de Namibie classé à l'Unesco, des milliers de gravures rupestres montrent rhinocéros, girafes, empreintes, et l'étonnant homme-lion. La visite se fait accompagnée, la marche libre n'étant plus permise.",
+        "Le Brandberg, plus haut sommet du pays, est un lieu sacré pour les San. À son pied, dans le ravin de Tsisab, une marche sur terrain accidenté mène à la peinture de la Dame blanche. Le Spitzkoppe, surnommé le Cervin de la Namibie, dresse ses inselbergs de granit au-dessus des plaines, avec des peintures rupestres san sur les rochers alentour. Et puis il y a les éléphants du désert, qu'on ne trouve qu'en Namibie, le long des rivières asséchées comme la Hoanib, la Huab ou l'Ugab.",
+        "Hors des circuits les plus courus, le Vingerklip pointe son aiguille de roche au-dessus de la vallée de l'Ugab, entre Outjo et Khorixas, au milieu de montagnes tabulaires. À l'ouest de Khorixas, sur la route C39, la forêt pétrifiée aligne de grands troncs changés en pierre, entourés de welwitschias."
       ],
-      "sleep": "En lodge ou en camping aménagé.",
+      "sleep": "En lodge ou en camping aménagé, près de Twyfelfontein ou au pied du Spitzkoppe. Le camping sauvage est interdit en Namibie.",
       "see": [
         {
           "name": "Twyfelfontein",
-          "note": "Des gravures rupestres classées à l'Unesco, qui racontent un monde ancien."
+          "note": "Des milliers de gravures rupestres, premier site de Namibie classé à l'Unesco : rhinocéros, girafes, empreintes et l'étonnant homme-lion. La visite se fait accompagnée, la marche libre n'est plus permise."
         },
         {
           "name": "Le Spitzkoppe",
-          "note": "Des inselbergs de granit qui surgissent du paysage."
+          "note": "Un groupe d'inselbergs de granit qui surgit des plaines, surnommé le « Cervin de la Namibie ». Des peintures rupestres san ornent les rochers alentour."
+        },
+        {
+          "name": "Le Brandberg et la Dame blanche",
+          "note": "Le plus haut sommet de Namibie, lieu sacré pour les San. À son pied, dans le ravin de Tsisab, une marche sur terrain accidenté mène à la peinture rupestre de la Dame blanche."
         },
         {
           "name": "Les éléphants du désert",
-          "note": "À observer avec un guide local, un moment rare."
+          "note": "Ils ne vivent qu'en Namibie, dans la région du Kunene, et suivent les lits de rivières asséchées comme la Hoanib, la Huab ou l'Ugab."
         }
       ],
-      "hidden": [],
-      "eat": "Les braais (barbecues) au camping, sous le ciel.",
-      "getAround": "4x4 sur pistes.",
-      "tip": "Fais le plein dès que tu peux : les stations sont rares.",
+      "hidden": [
+        {
+          "name": "Le Vingerklip",
+          "note": "Une aiguille de roche sédimentaire dressée au-dessus de la vallée de l'Ugab, entre Outjo et Khorixas, au milieu de montagnes tabulaires."
+        },
+        {
+          "name": "La forêt pétrifiée",
+          "note": "À l'ouest de Khorixas, sur la route C39, de grands troncs d'arbres changés en pierre, entourés de welwitschias. Le site est un monument national."
+        }
+      ],
+      "eat": "Les braais (barbecues) au camping, et le gibier, très présent dans la cuisine namibienne.",
+      "getAround": "4x4 sur pistes, feux de croisement allumés hors goudron. Twyfelfontein se rejoint par la route C39, entre Sesfontein et Khorixas, puis la D3214.",
+      "tip": "Hors des grands axes, France Diplomatie conseille de partir avec réserves d'eau et de carburant, une seconde roue de secours, et de laisser ton itinéraire à un proche.",
       "photo": {
         "src": "/images/destinations/namibie/damaraland.jpg",
         "alt": "Blocs de granit et dôme rocheux du Spitzkoppe, dans le Damaraland",
@@ -276,36 +311,51 @@
     },
     {
       "slug": "etosha",
+      "index": true,
       "name": "Le parc d'Etosha",
       "nights": "3 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Un immense pan de sel blanc et des points d'eau où défilent éléphants, lions et rhinocéros dans la poussière. Tu n'as plus qu'à t'installer et attendre que le spectacle commence.",
+      "summary": "Un immense pan de sel blanc et des points d'eau où se croisent éléphants, lions et rhinocéros noirs. Tu n'as plus qu'à t'installer et attendre que le spectacle commence.",
       "story": [
-        "Un immense pan de sel blanc, des points d'eau, et la poussière que soulèvent éléphants, lions et rhinocéros. Le pan d'Etosha s'étend comme un désert de sel blanc à perte de vue. Tu n'as plus qu'à t'installer et attendre que le spectacle commence.",
-        "Le safari en voiture se fait à ton rythme, d'un point d'eau à l'autre, les yeux grands ouverts. Et le soir, au point d'eau éclairé d'Okaukuejo, guette les rhinocéros qui s'approchent à la nuit tombée, en silence."
+        "Un immense pan de sel blanc et des points d'eau : installe-toi, et attends que le spectacle commence. Le pan d'Etosha, le « grand lieu blanc » qui a donné son nom au parc, reste le plus souvent sec. Quand il se remplit brièvement en été, pélicans et flamants accourent.",
+        "À Okaukuejo, le point d'eau permanent, éclairé la nuit, attire éléphants, lions et rhinocéros noirs, surtout en saison sèche, près de la tour ronde, vestige d'un fort allemand. À l'est, le fort de Namutoni, ancien poste de police allemand détruit puis reconstruit, est aujourd'hui monument national, et le camp voisin a son point d'eau, celui du roi Nehale. Halali, lui, s'est installé au milieu des mopanes, avec une colline de dolomite dans le camp même et les Twee Koppies juste à côté.",
+        "Pour changer de décor, file vers l'ouest d'Etosha, dominé par les collines de dolomite : c'est le seul secteur du parc où vit le zèbre de montagne. Au sud, près de la porte Andersson, les collines du Léopard doivent leur nom aux prédateurs qui fréquenteraient ces reliefs."
       ],
-      "sleep": "Dans les camps du parc (Okaukuejo, Halali, Namutoni).",
+      "sleep": "Dans les camps du parc : Okaukuejo, le plus ancien et le plus vaste, Halali, au milieu des mopanes, ou Namutoni, à l'est.",
       "see": [
         {
           "name": "Le point d'eau éclairé d'Okaukuejo",
-          "note": "Pour voir les rhinocéros s'approcher à la nuit tombée, en silence."
+          "note": "Un point d'eau permanent, éclairé la nuit, où viennent éléphants, lions et rhinocéros noirs, surtout en saison sèche. Juste à côté, la tour ronde est un vestige d'un fort allemand."
         },
         {
           "name": "Le pan d'Etosha",
-          "note": "Un désert de sel blanc à perte de vue."
+          "note": "Le « grand lieu blanc » qui donne son nom au parc : une cuvette de sel le plus souvent sèche. Quand elle se remplit brièvement en été, pélicans et flamants accourent."
         },
         {
-          "name": "Le safari en voiture",
-          "note": "À ton rythme, d'un point d'eau à l'autre, les yeux grands ouverts."
+          "name": "Le fort de Namutoni",
+          "note": "Un ancien poste de police allemand, détruit lors de la bataille de Namutoni puis reconstruit, aujourd'hui monument national. Le camp voisin a son point d'eau, celui du roi Nehale."
+        },
+        {
+          "name": "Halali et ses collines de dolomite",
+          "note": "Un camp installé au milieu des mopanes, avec une colline de dolomite à l'intérieur même du camp, et les Twee Koppies juste à côté."
         }
       ],
-      "hidden": [],
-      "eat": "Les repas des camps.",
-      "getAround": "Voiture (routes de gravier dans le parc).",
-      "tip": "Les portes du parc ferment au coucher du soleil : surveille l'heure.",
+      "hidden": [
+        {
+          "name": "L'ouest d'Etosha",
+          "note": "Un paysage dominé par les collines de dolomite, et le seul secteur du parc où vit le zèbre de montagne."
+        },
+        {
+          "name": "Les collines du Léopard",
+          "note": "Des collines de dolomite au sud du parc, près de la porte Andersson. Leur nom renvoie aux prédateurs, comme les léopards, qui fréquenteraient ces reliefs."
+        }
+      ],
+      "eat": "Le restaurant des camps, ou un braai : à Okaukuejo, des emplacements sont équipés pour les grillades.",
+      "getAround": "En voiture, par l'une des portes du parc, comme la porte Andersson au sud ou la porte Von Lindequist à l'est, près de Namutoni.",
+      "tip": "On circule dans le parc entre le lever et le coucher du soleil, et les horaires changent chaque semaine : surveille l'heure.",
       "photo": {
         "src": "/images/destinations/namibie/etosha.jpg",
         "alt": "Zèbres, autruches et antilopes dans un nuage de poussière, au parc national d'Etosha",
@@ -318,6 +368,7 @@
     },
     {
       "slug": "sud-namibien",
+      "index": true,
       "name": "Le Sud namibien (Fish River Canyon, Lüderitz)",
       "nights": "3 nuits",
       "for": [
@@ -326,9 +377,9 @@
       ],
       "summary": "Un canyon immense creusé dans la roche, des chevaux sauvages au milieu du désert et une ville fantôme envahie par le sable. Le Sud prolonge naturellement un voyage commencé à Sossusvlei.",
       "story": [
-        "Le Sud prolonge naturellement un voyage commencé à Sossusvlei. Le Fish River Canyon, considéré comme le plus grand canyon d'Afrique, se contemple depuis les belvédères proches du camp de Hobas, avec les sources chaudes d'Ai-Ais à son extrémité.",
-        "Cap ensuite sur l'Atlantique et Lüderitz, petite ville portuaire aux bâtiments de l'époque coloniale allemande, dont la Felsenkirche, l'église sur le rocher, et la maison Goerke. À une dizaine de kilomètres, Kolmanskop, ancienne ville de chercheurs de diamants, a été abandonnée et envahie par le sable : on marche dans des maisons ensablées jusqu'aux genoux.",
-        "Pour une pause hors des foules, rejoins les environs d'Aus : des chevaux retournés à l'état sauvage y vivent dans le désert. Ce sont les chevaux sauvages de Garub, et un abri pour les visiteurs fait face à leur point d'eau."
+        "Le Sud prolonge naturellement un voyage commencé à Sossusvlei. Le Fish River Canyon, considéré comme le plus grand canyon d'Afrique, se contemple depuis les belvédères proches du camp de Hobas, avec les sources chaudes d'Ai-Ais à son extrémité. Près de Keetmanshoop, la forêt de kokerbooms rassemble ces aloès arborescents dont les San tiraient leurs carquois, entre des rochers où vivent des damans.",
+        "Cap ensuite sur l'Atlantique et Lüderitz, petite ville portuaire aux bâtiments de l'époque coloniale allemande, dont la Felsenkirche, l'église sur le rocher, et la maison Goerke. Otaries, manchots et flamants font aussi partie du décor. À une dizaine de kilomètres, Kolmanskop, ancienne ville de chercheurs de diamants abandonnée et envahie par le sable, se parcourt dans des maisons ensablées jusqu'aux genoux.",
+        "Pour une pause hors des foules, rejoins les environs d'Aus : dans les plaines de Garub, des chevaux redevenus sauvages se rassemblent autour d'un point d'eau aménagé, face à un abri pour les visiteurs. Et au sud de la baie de Lüderitz, une presqu'île garde le souvenir du navigateur portugais Bartolomeu Dias, qui y dressa une croix de pierre à la fin du XVe siècle."
       ],
       "sleep": "Près de Hobas ou à Ai-Ais pour le canyon, puis à Lüderitz, au bord de l'Atlantique.",
       "see": [
@@ -342,16 +393,24 @@
         },
         {
           "name": "Lüderitz",
-          "note": "Une petite ville portuaire aux bâtiments de l'époque coloniale allemande, dont la Felsenkirche, l'église sur le rocher, et la maison Goerke."
+          "note": "Une petite ville portuaire aux bâtiments de l'époque coloniale allemande, dont la Felsenkirche, l'église sur le rocher, et la maison Goerke. Otaries, manchots et flamants font partie du décor."
+        },
+        {
+          "name": "La forêt de kokerbooms",
+          "note": "Près de Keetmanshoop, une forêt de kokerbooms, ces aloès arborescents dont les San faisaient des carquois. Classée monument national, elle abrite des damans entre ses rochers."
         }
       ],
       "hidden": [
         {
           "name": "Les chevaux sauvages de Garub",
-          "note": "Près d'Aus, des chevaux retournés à l'état sauvage vivent dans le désert. Un abri pour les visiteurs fait face à leur point d'eau."
+          "note": "Près d'Aus, dans les plaines de Garub, des chevaux redevenus sauvages se rassemblent autour d'un point d'eau aménagé. Un abri pour les visiteurs fait face à l'abreuvoir."
+        },
+        {
+          "name": "La presqu'île de Lüderitz",
+          "note": "Au sud de la baie, la presqu'île où le navigateur portugais Bartolomeu Dias a dressé une croix de pierre, à la fin du XVe siècle."
         }
       ],
-      "eat": "Le gibier grillé, koudou ou oryx, et les braais, ces barbecues à partager au lodge ou au camping.",
+      "eat": "Le gibier, très présent dans la cuisine namibienne, et les braais, ces barbecues à partager au lodge ou au camping.",
       "getAround": "Voiture, idéalement un 4x4 : la route B4 relie Keetmanshoop à Lüderitz, et des pistes mènent au canyon.",
       "tip": "Kolmanskop se visite avec un permis, en zone diamantifère. Le trek du canyon n'est ouvert que de mai à mi-septembre. Et ne roule jamais de nuit."
     }
