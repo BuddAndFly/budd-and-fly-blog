@@ -125,37 +125,46 @@
   "cities": [
     {
       "slug": "santiago-valparaiso",
+      "index": true,
       "name": "Santiago et Valparaíso",
       "nights": "4 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Une capitale au pied des Andes, puis un port bohème aux maisons colorées, accrochées à des collines couvertes de fresques. Le duo parfait pour commencer.",
-      "sleep": "À Lastarria ou Providencia ; dans le Cerro Alegre à Valparaíso.",
+      "summary": "Une capitale au pied des Andes, puis un port aux maisons colorées, accrochées à des collines où grimpent de vieux funiculaires. Le duo parfait pour commencer ton voyage au Chili.",
+      "sleep": "À Santiago, dans le centre, du côté de Lastarria. À Valparaíso, sur les cerros historiques, près des ascensores.",
       "see": [
         {
           "name": "Le cerro San Cristóbal",
-          "note": "Grimpe-y pour embrasser Santiago et les Andes d'un seul coup d'œil."
+          "note": "La colline du parc métropolitain de Santiago, coiffée d'une grande statue de la Vierge. Monte par le funiculaire, qui part du quartier de Bellavista, ou par le téléphérique."
         },
         {
-          "name": "Les cerros de Valparaíso",
-          "note": "Du street art à chaque coin de rue et des funiculaires pour grimper : on adore."
+          "name": "Les cerros Alegre et Concepción, à Valparaíso",
+          "note": "Les plus anciennes collines du quartier historique classé à l'UNESCO, avec leur architecture anglaise et leurs placettes. Partout en ville, des fresques couvrent ruelles et escaliers. L'ascensor Concepción y grimpe depuis 1883."
         },
         {
           "name": "La Chascona",
-          "note": "La maison de Pablo Neruda à Santiago, pleine de caractère et de poésie."
+          "note": "La maison de Pablo Neruda à Bellavista, bâtie pour Matilde Urrutia, dont la chevelure rousse lui a donné son nom. Elle est devenue un musée."
+        },
+        {
+          "name": "Le musée chilien d'art précolombien",
+          "note": "À une rue de la Plaza de Armas, dans l'ancien palais de la Douane royale, des milliers d'objets façonnés par les peuples des Amériques avant l'arrivée des Européens."
         }
       ],
       "hidden": [
         {
           "name": "La vallée de Casablanca",
-          "note": "Une pause vins blancs, au milieu des vignes, sur la route entre Santiago et Valparaíso."
+          "note": "Un vignoble sur la route 68, à mi-chemin entre Santiago et Valparaíso. La fraîcheur du Pacifique y donne surtout des vins blancs, sauvignon blanc et chardonnay, et du pinot noir."
+        },
+        {
+          "name": "La Sebastiana",
+          "note": "Une autre maison de Pablo Neruda, sur les collines de Valparaíso, transformée en musée, avec la ville et la baie à ses pieds."
         }
       ],
-      "eat": "Des empanadas de pino, un pastel de choclo et un pisco sour pour trinquer.",
-      "getAround": "Métro à Santiago, bus vers Valparaíso (1 h 30).",
-      "tip": "À Valparaíso, reste dans les quartiers touristiques des cerros Alegre et Concepción.",
+      "eat": "Des empanadas de pino, farcies au bœuf et aux oignons, un pastel de choclo, tourte de maïs gratinée sur un lit de viande hachée, et un pisco sour pour trinquer.",
+      "getAround": "Le métro à Santiago. Valparaíso est à environ 80 minutes de route, par l'autoroute. Sur place, les ascensores montent aux cerros.",
+      "tip": "Vols fréquents, parfois violents, à Valparaíso (port, ville basse, cerros Alegre et Concepción) et dans certains quartiers de Santiago : garde tes affaires sur toi, ne résiste pas.",
       "photo": {
         "src": "/images/destinations/chili/santiago-valparaiso.jpg",
         "alt": "Des maisons aux façades colorées dans une rue en pente de Valparaíso",
@@ -168,37 +177,46 @@
     },
     {
       "slug": "atacama",
+      "index": true,
       "name": "San Pedro de Atacama",
       "nights": "4 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Le désert le plus aride du monde, et pourtant il déborde de merveilles : vallée de la Lune, geysers, lagunes d'altitude et ciels étoilés. Chaque sortie offre un nouveau choc de paysages.",
-      "sleep": "À San Pedro.",
+      "summary": "Un désert d'altitude où se succèdent vallée de la Lune, geysers fumants et lagunes peuplées de flamants roses. Le village de San Pedro sert de camp de base pour toutes les sorties.",
+      "sleep": "À San Pedro de Atacama, dans le village ou à ses abords.",
       "see": [
         {
           "name": "La vallée de la Lune",
-          "note": "À voir au coucher du soleil, quand les roches changent de couleur. Sans discuter."
+          "note": "À une dizaine de kilomètres de San Pedro, dans la réserve Los Flamencos : des roches sculptées par le vent, des dunes et des croûtes de sel. Au coucher du soleil, le ciel passe du rose au violet."
         },
         {
           "name": "Les geysers d'El Tatio",
-          "note": "Sois là à l'aube, à plus de 4 000 m, au milieu des panaches de vapeur. Le réveil pique, mais ça vaut le coup."
+          "note": "Un champ de geysers à plus de 4 000 m d'altitude, au nord de San Pedro. C'est le matin, dans le froid, que les colonnes de vapeur se voient le mieux."
         },
         {
-          "name": "Les lagunes altiplaniques",
-          "note": "Des flamants roses sur fond de volcans. Un tableau irréel."
+          "name": "Les lagunes Miscanti et Miñiques",
+          "note": "Deux lagunes de l'altiplano, au pied du cerro Miscanti et du volcan Miñiques, à plus de 4 000 m. Un paysage de volcans et d'eau bleue."
+        },
+        {
+          "name": "La lagune Chaxa, au salar d'Atacama",
+          "note": "Dans l'immense désert de sel, une lagune de la réserve Los Flamencos où vivent les flamants. Le salar est un site de nidification important pour le flamant des Andes."
         }
       ],
       "hidden": [
         {
-          "name": "Une observation astronomique",
-          "note": "Sous l'un des meilleurs ciels du monde, des étoiles à perte de vue. Impossible de faire l'impasse."
+          "name": "Le pukará de Quitor",
+          "note": "Une forteresse en pierre bâtie par le peuple atacameño au XIIe siècle, juste à côté de San Pedro."
+        },
+        {
+          "name": "Une soirée sous les étoiles",
+          "note": "L'astronomie amateur fait partie des activités du coin. Non loin, le plateau de Chajnantor accueille ALMA, un grand réseau de radiotélescopes."
         }
       ],
-      "eat": "Des plats andins au quinoa et à la viande de lama.",
-      "getAround": "Vol vers Calama, puis navette ; excursions en agence.",
-      "tip": "Commence par les sorties de basse altitude, le temps que ton corps s'acclimate.",
+      "eat": "La cuisine du nord du Chili cuisine la viande de lama et d'alpaga. Goûte le chairo, un ragoût de lama de l'altiplano.",
+      "getAround": "Vol jusqu'à Calama, à une centaine de kilomètres, puis la route jusqu'à San Pedro. Les sites alentour se rejoignent en excursion organisée ou en voiture.",
+      "tip": "Acclimate-toi à l'altitude par paliers avant les sorties en hauteur. À San Pedro, reste discret et vigilant, de jour comme de nuit, et ne laisse rien de valeur en vue.",
       "photo": {
         "src": "/images/destinations/chili/atacama.jpg",
         "alt": "Les formations rocheuses des Trois Maries dans la vallée de la Lune, près de San Pedro de Atacama",
@@ -211,32 +229,46 @@
     },
     {
       "slug": "torres-del-paine",
+      "index": true,
       "name": "Torres del Paine",
       "nights": "4 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des tours de granit enneigées, des glaciers et des lacs turquoise. L'un des plus beaux parcs du monde, et on comprend vite pourquoi.",
-      "sleep": "En refuge ou camping dans le parc, à réserver longtemps à l'avance ; ou à Puerto Natales.",
+      "summary": "Des tours de granit, des glaciers et des lacs aux couleurs vives, avec des guanacos le long des pistes. Un grand parc de randonnée, au bout de la Patagonie chilienne.",
+      "sleep": "En refuge ou en camping dans le parc, à réserver avant d'entrer. Ou à Puerto Natales, la ville-étape vers le parc.",
       "see": [
         {
-          "name": "Le mirador Base Las Torres",
-          "note": "Une randonnée exigeante d'une journée, mais quelle arrivée, face aux tours."
+          "name": "Les tours del Paine",
+          "note": "Trois aiguilles de granit qui donnent son nom au parc. Elles sont, avec la vallée du Français et le glacier Grey, l'un des buts de randonnée à la journée."
         },
         {
           "name": "Le trek du W",
-          "note": "Compte 4 à 5 jours de marche au cœur des paysages du parc."
+          "note": "Le trek le plus fréquenté du parc, à faire en trois à cinq jours. Pour le grand tour, le circuit O demande plutôt sept à neuf jours."
         },
         {
           "name": "Le glacier Grey",
-          "note": "À approcher en bateau ou à pied, pour le voir de tout près."
+          "note": "Le glacier à l'extrémité sud du champ de glace de Patagonie, qui se jette dans le lac Grey. Des icebergs détachés de son front flottent sur l'eau."
+        },
+        {
+          "name": "Les Cuernos del Paine",
+          "note": "Les « cornes » du Paine, reconnaissables à leurs couleurs : une base et un sommet sombres, une partie centrale en granite clair."
         }
       ],
-      "hidden": [],
-      "eat": "L'agneau patagon, parfait après une journée de marche.",
-      "getAround": "Vol vers Punta Arenas ou Puerto Natales, puis bus.",
-      "tip": "Réserve refuges et campings plusieurs mois à l'avance : c'est obligatoire, et les places partent.",
+      "hidden": [
+        {
+          "name": "Le Salto Grande",
+          "note": "Une grande chute d'eau par laquelle le lac Nordenskjöld se déverse dans le lac Pehoé."
+        },
+        {
+          "name": "La grotte du Milodón",
+          "note": "À une vingtaine de kilomètres de Puerto Natales, la grotte où l'on a trouvé en 1895 un morceau de peau de mylodon, un paresseux géant disparu."
+        }
+      ],
+      "eat": "L'agneau, très apprécié en Patagonie, souvent cuit al palo, à la broche au-dessus d'un feu de bois.",
+      "getAround": "Vol vers Punta Arenas ou vers l'aérodrome de Puerto Natales, puis la route jusqu'au parc. Le ferry depuis Puerto Montt fait aussi escale à Puerto Natales.",
+      "tip": "Réserve camping ou refuge avant d'entrer : c'est obligatoire. Les feux de bois sont interdits. Signale-toi à l'entrée et suis l'itinéraire prévu.",
       "photo": {
         "src": "/images/destinations/chili/torres-del-paine.jpg",
         "alt": "Les tours et les cornes du Paine enneigées au-dessus de la Laguna Azul, à Torres del Paine",
@@ -249,37 +281,46 @@
     },
     {
       "slug": "ile-de-paques",
+      "index": true,
       "name": "L'île de Pâques (Rapa Nui)",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Une île perdue au milieu du Pacifique, où des statues de pierre géantes, les moaï, semblent veiller sur tout. Un voyage dans le voyage, qui se mérite.",
-      "sleep": "À Hanga Roa.",
+      "summary": "Une île perdue au milieu du Pacifique, où les moaï, statues de pierre géantes, se dressent sur leurs autels. Un voyage dans le voyage, inscrit à l'UNESCO, qui se mérite.",
+      "sleep": "À Hanga Roa, le bourg principal, où se trouve l'aéroport.",
       "see": [
         {
           "name": "Ahu Tongariki",
-          "note": "Quinze moaï alignés au lever du soleil, face au ciel qui s'embrase. Inoubliable."
+          "note": "Quinze moaï dressés sur un même autel de la côte sud, restaurés dans les années 1990 après avoir été emportés par un tsunami en 1960."
         },
         {
           "name": "La carrière de Rano Raraku",
-          "note": "C'est ici qu'étaient sculptés les moaï. Un lieu chargé de mystère."
+          "note": "Le cratère d'où sortaient presque tous les moaï. Des centaines de statues y restent, dont beaucoup inachevées, et un lac bordé de roseaux dort au fond."
         },
         {
           "name": "La plage d'Anakena",
-          "note": "Du sable blanc et des moaï : une plage comme on en voit peu."
+          "note": "Une plage de sable corallien blanc, avec une palmeraie et les sept moaï de l'ahu Nao-Nao. Selon la tradition, Hotu Matu'a y aurait débarqué."
+        },
+        {
+          "name": "Ahu Akivi",
+          "note": "Sept moaï identiques, à l'intérieur des terres. Fait rare, ils regardent vers la mer, et font face au coucher du soleil à l'équinoxe de printemps."
         }
       ],
       "hidden": [
         {
           "name": "Le volcan Rano Kau et Orongo",
-          "note": "Un lac au fond d'un cratère et un village cérémoniel. Un site saisissant."
+          "note": "Un lac au fond du cratère et, sur le rebord face à l'océan, les ruines d'Orongo, village cérémoniel du culte de l'homme-oiseau."
+        },
+        {
+          "name": "Puna Pau",
+          "note": "Un petit cratère aux portes de Hanga Roa, d'où l'on tirait la scorie rouge des pukao, les coiffes posées sur certains moaï."
         }
       ],
-      "eat": "Du thon frais et le curanto, cuit sous terre.",
-      "getAround": "Vol depuis Santiago (5 h 30), puis voiture ou vélo. Le billet du parc national est obligatoire.",
-      "tip": "Certains sites ne se visitent qu'avec un guide local : organise-toi en conséquence.",
+      "eat": "Du poisson, bien plus varié que sur le continent, comme le thon dans le ceviche, et l'umu, la version pascuane du curanto, cuit sous terre.",
+      "getAround": "Vols depuis Santiago jusqu'à l'aéroport de Mataveri, à Hanga Roa. Sur l'île, voiture ou vélo.",
+      "tip": "Séjour limité à 30 jours, billet retour et hébergement contrôlés à l'arrivée. Un mouvement local contrôle parfois l'accès aux sites : renseigne-toi et suis les consignes.",
       "photo": {
         "src": "/images/destinations/chili/ile-de-paques.jpg",
         "alt": "Les moaïs alignés de l'Ahu Tongariki sous le ciel bleu, sur l'île de Pâques",
@@ -292,6 +333,7 @@
     },
     {
       "slug": "region-des-lacs",
+      "index": true,
       "name": "La région des Lacs et Chiloé (Puerto Varas, Castro)",
       "nights": "4 nuits",
       "for": [
@@ -307,26 +349,30 @@
         },
         {
           "name": "Les chutes de Petrohué",
-          "note": "Dans le parc Vicente Pérez Rosales, la rivière Petrohué bouillonne sur une ancienne coulée de lave, au pied de l'Osorno, près du lac Todos los Santos."
+          "note": "Dans le parc Vicente Pérez Rosales, la rivière Petrohué bouillonne juste après sa sortie du lac Todos los Santos, non loin de l'Osorno."
         },
         {
           "name": "Les églises de Chiloé",
-          "note": "Des églises en bois bâties dans le style traditionnel de l'archipel, éparpillées d'île en île. Une partie d'entre elles est classée au patrimoine mondial de l'UNESCO."
+          "note": "Des églises tout en bois du pays, couvertes de bardeaux, bâties aux XVIIIe et XIXe siècles. Seize d'entre elles sont inscrites au patrimoine mondial de l'UNESCO."
+        },
+        {
+          "name": "Frutillar",
+          "note": "Une petite ville fondée par des colons allemands au bord du lac Llanquihue, face à l'Osorno. Le Teatro del Lago y accueille des concerts toute l'année, et un musée raconte la colonisation allemande."
         }
       ],
       "hidden": [
         {
           "name": "Les palafitos de Castro",
-          "note": "Les maisons de bois sur pilotis, autrefois courantes à Chiloé. Il en reste dans le quartier de Gamboa, à Castro."
+          "note": "Des maisons de bois sur pilotis, bâties en nombre à la fin du XIXe siècle et typiques de Chiloé. Il en reste à Gamboa, à l'ouest de Castro."
         },
         {
           "name": "Les manchots de Puñihuil",
-          "note": "Des îlots au large de Chiloé où nichent à la fois des manchots de Humboldt et des manchots de Magellan."
+          "note": "Trois îlots au large de Chiloé, au sud-ouest d'Ancud, où nichent à la fois des manchots de Humboldt et des manchots de Magellan."
         }
       ],
       "eat": "Le curanto, plat phare de Chiloé, cuit dans un trou creusé dans la terre, sur des pierres brûlantes. Et à Puerto Varas, les kuchen hérités des colons allemands.",
-      "getAround": "Vol vers Puerto Montt, puis voiture : Puerto Varas est tout proche, et un ferry traverse le canal de Chacao vers Chiloé.",
-      "tip": "Avant de grimper sur un volcan, renseigne-toi sur son activité et pars avec un guide professionnel : la météo change vite en montagne."
+      "getAround": "Vol vers Puerto Montt, puis voiture : Puerto Varas est à une vingtaine de kilomètres. Pour Chiloé, il faut traverser le canal de Chacao.",
+      "tip": "Pour un volcan, pars avec un guide professionnel et signale-toi à l'entrée du parc. Dans la région, évite les manifestations : des tensions existent avec les communautés indigènes."
     }
   ],
   "itineraries": [

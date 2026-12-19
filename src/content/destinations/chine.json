@@ -182,37 +182,46 @@
     },
     {
       "slug": "xian",
+      "index": true,
       "name": "Xi'an",
       "nights": "2 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Des milliers de guerriers de terre cuite alignés en rangs serrés : c'est pour eux qu'on vient, et ils impressionnent. L'ancienne capitale, point de départ de la Route de la soie, a bien d'autres trésors.",
+      "summary": "Des milliers de guerriers de terre cuite alignés en rangs serrés : c'est pour eux qu'on vient, et ils impressionnent. L'ancienne capitale des Han et des Tang a bien d'autres trésors.",
       "sleep": "À l'intérieur des remparts, au cœur de la vieille ville.",
       "see": [
         {
           "name": "L'armée de terre cuite",
-          "note": "Des milliers de guerriers alignés en rangs, à 1 h du centre. Face à eux, on reste bouche bée."
+          "note": "Plus de huit mille soldats enterrés avec Qin Shi Huang, le premier empereur, découverts en 1974 par des paysans qui creusaient un puits. Un musée couvre aujourd'hui les fosses."
         },
         {
           "name": "Les remparts",
-          "note": "Tu en fais le tour à vélo, sur 14 km, en surplombant la ville."
+          "note": "Une enceinte Ming de près de 14 km, entourée de douves. Un chemin de ronde court tout le long du sommet, et en faire le tour à pied prend environ quatre heures."
         },
         {
-          "name": "Le quartier musulman",
-          "note": "Des ruelles de street-food qui fument et grésillent, et la grande mosquée. Viens le ventre vide."
+          "name": "La grande mosquée et le quartier musulman",
+          "note": "Une mosquée de style sino-islamique, au toit turquoise, avec des calligraphies chinoises et arabes. Elle est au cœur du quartier hui, la communauté musulmane de Xi'an."
+        },
+        {
+          "name": "La grande pagode de l'Oie sauvage",
+          "note": "Une pagode bouddhiste élevée en 652 pour les textes rapportés d'Inde par le moine Xuanzang, classée à l'UNESCO avec les Routes de la soie. Le musée d'Histoire du Shaanxi est tout près."
         }
       ],
       "hidden": [
         {
           "name": "Le mont Huashan",
-          "note": "Une montagne sacrée aux sentiers vertigineux. Pas pour les cœurs fragiles."
+          "note": "L'une des cinq grandes montagnes de Chine, à environ 120 km à l'est. Un téléphérique monte au pic Nord, et garde-corps et marches ont rendu plus sûre l'ascension, réputée vertigineuse."
+        },
+        {
+          "name": "La forêt de stèles",
+          "note": "Un musée installé dans l'ancien temple de Confucius, qui réunit près de trois mille stèles gravées, dont la stèle nestorienne de 781."
         }
       ],
-      "eat": "Les nouilles biang biang et le roujiamo, le « hamburger » chinois.",
-      "getAround": "Métro et bus ; train rapide depuis Pékin (environ 4 h 30).",
-      "tip": "Chez les guerriers de terre cuite, arrive pile à l'ouverture, avant la foule.",
+      "eat": "Les nouilles biang biang, larges et tirées à la main, le roujiamo, le « hamburger » chinois, au bœuf et au cumin dans le quartier musulman, et le yangrou paomo, pain trempé dans un bouillon d'agneau.",
+      "getAround": "Le métro dessert plusieurs grands sites. Des trains à grande vitesse relient Pékin à la gare de Xi'an Nord.",
+      "tip": "Garde l'original de ton passeport sur toi, il est exigé lors des contrôles, et une copie en lieu sûr.",
       "photo": {
         "src": "/images/destinations/chine/xian.jpg",
         "alt": "Les rangées de guerriers de l'armée de terre cuite, à Xi'an",
@@ -277,37 +286,46 @@
     },
     {
       "slug": "guilin-yangshuo",
+      "index": true,
       "name": "Guilin et Yangshuo",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Des pains de sucre karstiques couverts de verdure le long de la rivière Li, et les rizières en terrasses de Longji. Les paysages que tu as déjà vus en peinture, en vrai.",
-      "sleep": "À Yangshuo, au calme dans la campagne.",
+      "summary": "Des pitons karstiques couverts de verdure le long de la rivière Li, et les rizières en terrasses de Longji. Une étape de pure nature dans le Guangxi, à rejoindre en train rapide jusqu'à Guilin.",
+      "sleep": "À Yangshuo, en ville ou dans un village au bord de la Yulong, où certaines maisons font chambres d'hôtes. Ou à Guilin, plus près des rizières de Longji.",
       "see": [
         {
           "name": "La croisière sur la rivière Li",
-          "note": "De Guilin à Yangshuo, au fil de l'eau, entre les pitons couverts de végétation."
+          "note": "Au fil de l'eau, entre les pitons calcaires couverts de végétation, jusqu'à Yangshuo, desservi par bateau depuis Guilin."
         },
         {
           "name": "La vallée de la rivière Yulong",
-          "note": "En radeau de bambou ou à vélo, à toi de choisir ton rythme au milieu des pitons."
+          "note": "Pas de bateau à moteur ici : on la descend en radeau de bambou, depuis le vieux pont de pierre de Yulong. Ses routes de campagne se font aussi à vélo."
         },
         {
           "name": "Les rizières de Longji",
-          "note": "Des terrasses vertigineuses, sculptées dans la montagne. Un travail de patience à couper le souffle."
+          "note": "À une centaine de kilomètres de Guilin, des terrasses en écailles de dragon. En eau au printemps, vertes l'été, dorées en automne."
+        },
+        {
+          "name": "La colline de la Trompe d'éléphant",
+          "note": "Le symbole de Guilin, au confluent de la Li et de la Taohua. Sous sa « trompe », l'arche de la grotte de la Lune-sur-l'eau se reflète dans la rivière."
         }
       ],
       "hidden": [
         {
           "name": "Xingping",
-          "note": "Le paysage du billet de 20 yuans. Sors-en un et compare."
+          "note": "C'est près de ce bourg, sur la Li, qu'a été pris le paysage du billet de 20 yuans. Sors-en un et compare."
+        },
+        {
+          "name": "La colline de la Lune",
+          "note": "Une colline percée d'une large arche, à quelques kilomètres de Yangshuo. Un sentier en escalier monte jusqu'à l'arche, et des grimpeurs s'attaquent à ses voies."
         }
       ],
-      "eat": "Le poisson à la bière de Yangshuo.",
-      "getAround": "Train rapide jusqu'à Guilin ou Yangshuo, puis vélo ou scooter électrique.",
-      "tip": "Monte au belvédère de Xianggong au lever du soleil. Oui, il faut se lever tôt, et non, tu ne le regretteras pas.",
+      "eat": "Les nouilles de riz de Guilin, que l'on mange au petit-déjeuner.",
+      "getAround": "Train rapide jusqu'à Guilin, ou avion jusqu'à l'aéroport de Liangjiang. Bus ou bateau vers Yangshuo, puis vélo dans la campagne.",
+      "tip": "Garde l'original de ton passeport sur toi : il est exigé lors des contrôles. Sur la Yulong, prévois la descente en radeau, il n'y a pas de bateau à moteur.",
       "photo": {
         "src": "/images/destinations/chine/guilin-yangshuo.jpg",
         "alt": "Pitons karstiques couverts de végétation au bord de la rivière, à Yangshuo",
@@ -320,6 +338,7 @@
     },
     {
       "slug": "hangzhou-et-suzhou",
+      "index": true,
       "name": "Hangzhou et Suzhou",
       "nights": "2 à 3 nuits",
       "for": [
@@ -331,33 +350,38 @@
       "see": [
         {
           "name": "Le lac de l'Ouest, à Hangzhou",
-          "note": "Il se parcourt à pied ou à vélo par ses digues, entre îles, pagodes et collines. Un paysage classé à l'Unesco qui inspire poètes et peintres depuis des siècles."
+          "note": "Il se parcourt à pied par ses digues, entre îles, pagodes et collines. Un paysage classé à l'UNESCO qui inspire poètes et peintres depuis des siècles."
         },
         {
           "name": "Le temple Lingyin",
-          "note": "Un temple bouddhiste niché dans les collines à l'ouest du lac. Juste à côté, les grottes du Feilai Feng abritent des sculptures bouddhiques taillées dans la roche."
+          "note": "Un temple bouddhiste niché dans les collines à l'ouest du lac. Juste devant, le Feilai Feng abrite des centaines de sculptures bouddhiques taillées dans la roche."
         },
         {
           "name": "Les jardins classiques de Suzhou",
-          "note": "Rochers, pavillons et bassins composent des paysages en miniature, classés à l'Unesco. Commence par le jardin de l'Humble Administrateur et le jardin Liuyuan."
+          "note": "Rochers, pavillons et bassins composent des paysages de lettrés, classés à l'UNESCO. Commence par le jardin de l'Humble Administrateur et le jardin Liuyuan."
+        },
+        {
+          "name": "La colline du Tigre, à Suzhou",
+          "note": "Un site historique coiffé de la pagode Yunyan, bâtie en 961, qui penche doucement avec le temps."
         }
       ],
       "hidden": [
         {
           "name": "Les collines de thé de Longjing",
-          "note": "Autour du village de Longjing, près du lac, pousse le thé vert du même nom, le « puits du dragon ». Une jolie balade loin de la foule du lac."
+          "note": "Autour du village de Longjing, dans les collines à l'ouest du lac, pousse le thé vert du même nom, le « puits du dragon »."
         },
         {
           "name": "La rue Pingjiang, à Suzhou",
-          "note": "Une rue historique qui longe un canal dans la vieille ville, jusqu'au jardin de l'Humble Administrateur. À parcourir à pied, sans te presser."
+          "note": "Une rue historique qui longe un canal dans la vieille ville, près du jardin de l'Humble Administrateur et du musée de Suzhou, signé I. M. Pei. À parcourir à pied, sans te presser."
         }
       ],
-      "eat": "À Hangzhou, le porc Dongpo mijoté, le poisson du lac de l'Ouest au vinaigre et les crevettes sautées au thé Longjing. À Suzhou, le poisson « écureuil » et le crabe du lac Yangcheng.",
-      "getAround": "Train rapide depuis Shanghai pour les deux villes. Sur place, métro et marche. À Hangzhou, les vélos en libre-service sont pratiques pour faire le tour du lac.",
+      "eat": "À Hangzhou, le porc Dongpo mijoté, le poisson du lac de l'Ouest au vinaigre, les crevettes au thé Longjing et le poulet du mendiant. À Suzhou, en automne, le crabe chevelu du lac Yangcheng.",
+      "getAround": "Trains rapides depuis Shanghai : les plus rapides rejoignent Suzhou en moins d'une demi-heure. Sur place, métro et marche.",
       "tip": "Réserve tes trains rapides depuis Shanghai à l'avance, surtout le week-end et pendant les jours fériés chinois. Et garde ton passeport sur toi : il peut t'être demandé."
     },
     {
       "slug": "chengdu",
+      "index": true,
       "name": "Chengdu et le Sichuan",
       "nights": "3 à 4 nuits",
       "for": [
@@ -369,33 +393,38 @@
       "see": [
         {
           "name": "La base de recherche des pandas géants",
-          "note": "Un centre d'élevage et de recherche dédié aux pandas géants et aux pandas roux, aux portes du centre-ville. La visite phare de Chengdu."
+          "note": "Un centre d'élevage et de recherche fondé en 1987 avec six pandas sauvés de la nature. On y voit des pandas géants et des pandas roux."
         },
         {
           "name": "Le Bouddha géant de Leshan",
-          "note": "Une statue colossale taillée dans une falaise de grès rouge, au confluent de trois rivières. Admire-la depuis les sentiers de la falaise ou en bateau."
+          "note": "Une statue colossale de l'époque Tang taillée dans une falaise de grès rouge, au confluent de trois rivières. Admire-la depuis les sentiers de la falaise ou en bateau."
         },
         {
           "name": "Le mont Emei",
-          "note": "L'une des quatre montagnes sacrées du bouddhisme chinois, classée à l'Unesco avec le Bouddha de Leshan. Des téléphériques facilitent la montée vers les temples de Jinding."
+          "note": "L'une des quatre montagnes sacrées du bouddhisme chinois, classée à l'UNESCO avec le Bouddha de Leshan. Un téléphérique monte vers les temples du Sommet d'or, Jinding."
+        },
+        {
+          "name": "Les ruelles Kuanzhai",
+          "note": "Trois ruelles d'époque Qing, bâties pour des soldats mandchous, aujourd'hui pleines de restaurants, de maisons de thé et de bars."
         }
       ],
       "hidden": [
         {
           "name": "Dujiangyan",
-          "note": "Un système d'irrigation antique toujours en service, classé à l'Unesco avec le mont Qingcheng. Un train rapide y mène depuis Chengdu."
+          "note": "Un système d'irrigation antique toujours en service, classé à l'UNESCO avec le mont Qingcheng. Un train rapide y mène depuis Chengdu."
         },
         {
           "name": "Le temple Wuhou",
-          "note": "Un sanctuaire dédié à Zhuge Liang et à l'empereur Liu Bei, héros de l'époque des Trois Royaumes, en pleine ville."
+          "note": "Un sanctuaire dédié à Zhuge Liang, stratège du royaume de Shu, avec une salle pour l'empereur Liu Bei. Juste à côté, la rue Jinli."
         }
       ],
       "eat": "Le tofu mapo, la fondue sichuanaise (hot pot) au bouillon épicé, les nouilles dan dan et le poulet kung pao. Le poivre du Sichuan donne cette sensation qui engourdit la bouche.",
-      "getAround": "Le métro dans Chengdu, et des trains rapides vers Dujiangyan, Xi'an ou Chongqing. Leshan et le mont Emei se visitent en excursion depuis Chengdu, en transport public ou avec chauffeur.",
+      "getAround": "Le métro dans Chengdu, et des trains rapides vers Dujiangyan, Xi'an ou Chongqing. Leshan et le mont Emei se visitent en excursion depuis Chengdu.",
       "tip": "Les autorités du Sichuan peuvent restreindre un temps l'accès à certains districts de l'ouest et du nord (Ganzi, Aba), surtout au Nouvel An tibétain. Renseigne-toi avant de t'y aventurer."
     },
     {
       "slug": "zhangjiajie",
+      "index": true,
       "name": "Zhangjiajie et Wulingyuan",
       "nights": "2 à 3 nuits",
       "for": [
@@ -407,29 +436,38 @@
       "see": [
         {
           "name": "Le parc forestier national de Zhangjiajie",
-          "note": "Le premier parc forestier national de Chine, au cœur de Wulingyuan. Ses piliers de grès ont inspiré les montagnes flottantes du film Avatar."
+          "note": "Le premier parc forestier national de Chine, au cœur de Wulingyuan. Ses piliers de grès ont en partie inspiré les montagnes flottantes du film Avatar."
         },
         {
           "name": "L'ascenseur Bailong",
-          "note": "Trois ascenseurs vitrés accrochés à la falaise te hissent au sommet en moins de deux minutes. Plusieurs téléphériques desservent aussi le site, dont celui du mont Tianzi."
+          "note": "Un ascenseur vitré accroché à la falaise te hisse au sommet en moins de deux minutes. Des téléphériques desservent aussi le parc, dont celui du mont Tianzi."
         },
         {
           "name": "La montagne Tianmen",
-          "note": "Un long téléphérique part de la ville jusqu'au sommet, où des passerelles longent la falaise, certaines vitrées. Plus bas, l'arche naturelle de la « porte du Ciel »."
+          "note": "Un long téléphérique part de la gare de Zhangjiajie jusqu'au sommet, où des passerelles longent la falaise, certaines vitrées. Plus bas, l'arche naturelle de la « porte du Ciel »."
+        },
+        {
+          "name": "Le pont de verre",
+          "note": "Une passerelle au plancher de verre, ouverte en 2016, tendue au-dessus d'un canyon de la zone de Wulingyuan."
         }
       ],
       "hidden": [
         {
           "name": "Fenghuang",
           "note": "Une vieille ville très bien conservée au bord de la rivière Tuo, dans l'ouest du Hunan, aux maisons des époques Ming et Qing. Beaucoup de ses habitants sont miao ou tujia."
+        },
+        {
+          "name": "La grotte du Dragon jaune",
+          "note": "Une grotte karstique de Wulingyuan, avec cascades et lac souterrains. La visite comprend une descente en bateau sur une rivière souterraine."
         }
       ],
-      "eat": "La cuisine du Hunan, sèche et pimentée : poulet sauté aux piments, porc fumé aux haricots séchés, tofu puant. La viande fumée et salée y est partout.",
-      "getAround": "Aéroport de Zhangjiajie Hehua et deux gares, dont Zhangjiajie Ouest pour la grande vitesse. Wulingyuan est à environ 30 km de l'aéroport, par la route. Dans le site : ascenseur, téléphériques, monorail et beaucoup de marches.",
+      "eat": "La cuisine du Hunan, sèche et pimentée : poulet sauté aux piments, porc fumé aux haricots séchés, tête de poisson vapeur au piment, tofu puant. On y fume et sale la viande plus qu'au Sichuan.",
+      "getAround": "Aéroport de Zhangjiajie Hehua et deux gares, dont Zhangjiajie Ouest, ouverte en 2019. Wulingyuan est à environ 30 km de l'aéroport, par la route. Dans le site : ascenseur, téléphériques, monorail et beaucoup de marches.",
       "tip": "Le site est immense : prévois deux jours et de bonnes chaussures. Garde ton passeport sur toi, l'original est exigé lors des contrôles."
     },
     {
       "slug": "yunnan",
+      "index": true,
       "name": "Le Yunnan (Dali, Lijiang)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -450,6 +488,10 @@
         {
           "name": "La vieille ville de Dali et les Trois Pagodes",
           "note": "L'ancienne capitale du royaume de Nanzhao, aux maisons bai, entre les monts Cang et le lac Erhai. Juste au nord, les Trois Pagodes du temple Chongsheng."
+        },
+        {
+          "name": "Le mont du Dragon de Jade",
+          "note": "Le massif enneigé au-dessus de Lijiang. Un téléphérique monte à une plateforme à plus de 4 500 m, et en contrebas s'étend la prairie des Épicéas."
         }
       ],
       "hidden": [
@@ -459,41 +501,50 @@
         },
         {
           "name": "Shangri-La (Zhongdian)",
-          "note": "Plus au nord, la capitale de la préfecture autonome tibétaine de Dêqên, aux portes du Sichuan."
+          "note": "Plus au nord, la capitale de la préfecture tibétaine de Dêqên, avec le monastère de Songzanlin et la vieille ville de Dukezong. Le train y va depuis Lijiang."
         }
       ],
-      "eat": "Les nouilles de riz « qui traversent le pont », servies avec un grand bol de bouillon brûlant et les ingrédients à part. Beaucoup de champignons sauvages, et le rubing, fromage frais de chèvre des Bai.",
+      "eat": "Les nouilles de riz « qui traversent le pont » : tu ajoutes toi-même viande, nouilles et légumes dans un bol de bouillon brûlant. Beaucoup de champignons sauvages, et le rubing, fromage de chèvre des Bai.",
       "getAround": "Vols vers Kunming, Dali et Lijiang. Le train relie Kunming à Dali puis Lijiang. La gorge du Saut du Tigre se rejoint par la route depuis Lijiang.",
       "tip": "Lijiang est en altitude : vas-y doucement le premier jour. Les pluies tombent surtout de juin à septembre ; l'hiver est sec et ensoleillé, mais les nuits sont fraîches."
     },
     {
       "slug": "huangshan",
+      "index": true,
       "name": "Les Montagnes jaunes (Huangshan)",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Des pics de granit, des pins qui sortent du rocher et une mer de nuages vue d'en haut. Le Huangshan, inscrit à l'UNESCO, inspire la peinture chinoise depuis des siècles : dors au sommet pour le lever du soleil.",
+      "summary": "Des pics de granit, des pins qui sortent du rocher et une mer de nuages vue d'en haut. Le Huangshan, inscrit à l'UNESCO, a donné son nom à une école de peinture : dors au sommet pour le lever du soleil.",
       "sleep": "Une nuit dans un hôtel au sommet pour le lever du soleil. L'autre à Tunxi, le centre de Huangshan ville, ou dans un village ancien comme Hongcun.",
       "see": [
         {
           "name": "Les sommets du Huangshan",
-          "note": "Le pic du Lotus, le pic Lumineux et le pic Céleste, reliés par des escaliers taillés dans la roche. Le lever du soleil au-dessus de la mer de nuages fait partie du voyage."
+          "note": "Le pic du Lotus, le pic Lumineux et le pic Céleste, reliés par des sentiers et des escaliers de pierre. Des hôtels permettent de dormir là-haut."
         },
         {
           "name": "Les pins du Huangshan",
           "note": "Ils poussent tout droit sortis du rocher, et beaucoup ont reçu un nom, comme le pin qui accueille les visiteurs."
         },
         {
+          "name": "La mer de nuages",
+          "note": "Voir les nuages et le lever du soleil d'en haut fait partie du voyage. Quelques fois par mois, la lumière de Bouddha s'y ajoute."
+        },
+        {
           "name": "Hongcun",
-          "note": "Un village de l'ancienne région de Huizhou inscrit à l'UNESCO, avec ses demeures de marchands Ming et Qing et un réseau d'eau qui dessert chaque maison."
+          "note": "Un village de l'ancienne région de Huizhou inscrit à l'UNESCO, avec ses demeures Ming et Qing et un réseau d'eau qui dessert les maisons. Des scènes de Tigre et Dragon y ont été tournées."
         }
       ],
       "hidden": [
         {
           "name": "Xidi",
-          "note": "L'autre village ancien inscrit à l'UNESCO avec Hongcun, berceau de la famille Hu, riches marchands de la région."
+          "note": "L'autre village ancien inscrit à l'UNESCO avec Hongcun, dont l'essor doit tout à la famille Hu, riches marchands de la région."
+        },
+        {
+          "name": "Les sources chaudes",
+          "note": "Le Huangshan compte plusieurs sources chaudes, la plupart au pied du pic des Nuages pourpres."
         }
       ],
       "eat": "La cuisine de l'Anhui, mijotée, aux herbes sauvages et au tofu, dont le tofu poilu, né dans la province. Et le thé vert Huangshan Maofeng, cultivé dans la région.",
