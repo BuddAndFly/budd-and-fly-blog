@@ -123,41 +123,46 @@
   "cities": [
     {
       "slug": "sarajevo",
+      "index": true,
       "name": "Sarajevo",
       "nights": "3 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "On la surnomme la « Jérusalem de l'Europe » : mosquées, églises et synagogue s'y côtoient autour du vieux bazar. La ville porte aussi la mémoire du siège des années 1990.",
-      "sleep": "Dans Baščaršija, le vieux bazar, ou juste à côté.",
+      "summary": "On la surnomme parfois la « Jérusalem de l'Europe » : mosquée, église catholique et synagogue s'y côtoient autour du vieux bazar ottoman. La ville porte aussi la mémoire du siège des années 1990.",
+      "sleep": "Dans Baščaršija, le vieux bazar, ou juste à côté : tu fais le centre à pied, et le tram, dont c'est le terminus, file vers l'ouest de la ville.",
       "see": [
         {
           "name": "Baščaršija",
-          "note": "Le bazar ottoman et sa fontaine Sebilj, où flâner entre les échoppes."
+          "note": "Le vieux quartier turc, né au XVe siècle, cœur commerçant de la ville. Flâne entre les échoppes jusqu'au Sebilj, la fontaine en bois au milieu de la place."
         },
         {
           "name": "Le tunnel de l'espoir",
-          "note": "Le tunnel creusé pendant le siège, près de l'aéroport. Un lieu qui marque."
+          "note": "Creusé pendant le siège sous la piste de l'aéroport, il reliait la ville encerclée au reste du pays. Le musée, dans la maison qui cachait l'entrée à Butmir, en laisse parcourir un court tronçon."
         },
         {
           "name": "La galerie 11/07/95",
-          "note": "Un mémorial poignant consacré à Srebrenica."
+          "note": "Une galerie-mémorial consacrée au génocide de Srebrenica, dans un bâtiment austro-hongrois face à la cathédrale du Sacré-Cœur. Un lieu poignant."
+        },
+        {
+          "name": "La Vijećnica",
+          "note": "L'ancien hôtel de ville de style néo-mauresque, devenu bibliothèque nationale, a brûlé sous les obus en 1992. Restauré, il a rouvert au public en 2014."
         }
       ],
       "hidden": [
         {
           "name": "La piste de bobsleigh olympique",
-          "note": "Couverte de graffitis, sur le mont Trebević. On y monte en téléphérique."
+          "note": "La piste des Jeux d'hiver de 1984, sur le mont Trebević, endommagée pendant le siège. Le téléphérique, reconstruit en 2018, monte de Bistrik vers la même montagne."
         },
         {
           "name": "Le pont Latin",
-          "note": "C'est ici que l'archiduc François-Ferdinand a été assassiné, en 1914."
+          "note": "C'est ici que l'archiduc François-Ferdinand a été assassiné, en 1914. Le tram s'arrête juste à côté."
         }
       ],
-      "eat": "Les ćevapi de Baščaršija, la burek et un café bosnien servi en džezva.",
-      "getAround": "À pied et en tram.",
-      "tip": "Sur le Trebević, ne sors pas des chemins balisés : il reste des zones minées dans les collines.",
+      "eat": "Des ćevapi, pur bœuf à Sarajevo, glissés dans un pain somun avec des oignons, un burek, la pâte feuilletée roulée en spirale et farcie de viande, puis un café bosnien préparé dans une džezva.",
+      "getAround": "À pied dans le centre. Le tram relie Baščaršija à l'ouest de la ville en longeant la Miljacka, et le téléphérique part de Bistrik pour le mont Trebević.",
+      "tip": "Gare aux pickpockets dans le tram et la vieille ville, et prudence sur les anciennes pistes de bobsleigh du Trebević (France Diplomatie). Hors des villes, reste sur les chemins fréquentés.",
       "photo": {
         "src": "/images/destinations/bosnie-herzegovine/sarajevo.jpg",
         "alt": "Le quartier de Baščaršija et Sarajevo vus du mont Trebević",
@@ -170,37 +175,46 @@
     },
     {
       "slug": "mostar",
+      "index": true,
       "name": "Mostar",
       "nights": "2 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Le vieux pont ottoman enjambe la Neretva turquoise, reconstruit après la guerre et classé à l'Unesco. Franchement, il coupe le souffle.",
-      "sleep": "Dans la vieille ville, près du pont.",
+      "summary": "Le vieux pont ottoman enjambe la Neretva, détruit en 1993 puis reconstruit, et le quartier qui l'entoure est classé à l'Unesco. Franchement, il coupe le souffle.",
+      "sleep": "Dans la vieille ville, autour du vieux pont : tout se fait à pied, du bazar aux mosquées.",
       "see": [
         {
           "name": "Le vieux pont (Stari Most)",
-          "note": "L'été, regarde les plongeurs s'élancer dans la rivière turquoise."
+          "note": "Rouvert en 2004 après sa reconstruction. Les jeunes de la ville ont pour tradition de sauter du pont dans la Neretva, et un concours de plongeon s'y tient chaque été."
         },
         {
           "name": "La mosquée Koski Mehmed Pacha",
-          "note": "Grimpe dans son minaret : c'est de là que tu as la plus belle vue sur le pont."
+          "note": "Construite au début du XVIIe siècle sur la rive est de la Neretva. Elle se visite, et tu peux monter dans son minaret pour voir la rivière et le vieux pont d'en haut."
         },
         {
           "name": "Le bazar de Kujundžiluk",
-          "note": "La rue des artisans, à parcourir sans te presser, de boutique en boutique."
+          "note": "La rue du vieux bazar doit son nom aux orfèvres qui y travaillaient et y vendaient leurs pièces. À parcourir sans te presser, de boutique en boutique."
+        },
+        {
+          "name": "Le pont courbé (Kriva Ćuprija)",
+          "note": "Un petit pont de pierre à une arche, construit en 1558 sur la Radobolja, à deux pas du vieux pont. On dirait sa version miniature."
         }
       ],
       "hidden": [
         {
-          "name": "Blagaj",
-          "note": "Un monastère derviche posé au pied d'une falaise, à la source de la Buna."
+          "name": "Le cimetière des Partisans",
+          "note": "Un mémorial des années 1960 signé Bogdan Bogdanović, sur les pentes du mont Hum, qui mêle pierre, eau et verdure. Classé monument national, il a souffert de nombreux actes de vandalisme."
+        },
+        {
+          "name": "La mosquée Karađoz-bey",
+          "note": "Achevée au XVIe siècle, peut-être sur des plans de Sinan, l'architecte des sultans. Détruite pendant la guerre, elle a rouvert au public en 2004."
         }
       ],
-      "eat": "Les poissons de rivière et un verre de vin d'Herzégovine.",
-      "getAround": "À pied. Bus ou train depuis Sarajevo (le train est très panoramique).",
-      "tip": "Reste le soir : quand les excursions repartent, la vieille ville retrouve son calme et sa douceur.",
+      "eat": "Une tufahija, pomme pochée farcie aux noix, des sogan-dolma, oignons farcis de viande hachée et d'herbes, et un verre de vin d'Herzégovine.",
+      "getAround": "À pied dans la vieille ville. Le train depuis Sarajevo suit la vallée de la Neretva, un trajet réputé pour ses paysages. Mostar a aussi un aéroport international.",
+      "tip": "Pendant les plongeons du vieux pont, garde ton portefeuille à l'œil : France Diplomatie signale des vols fréquents parmi les spectateurs. Et évite les berges de la Neretva.",
       "photo": {
         "src": "/images/destinations/bosnie-herzegovine/mostar.jpg",
         "alt": "Le vieux pont (Stari Most) de Mostar au-dessus de la Neretva",
@@ -213,32 +227,46 @@
     },
     {
       "slug": "kravica-pocitelj",
+      "index": true,
       "name": "Kravica, Počitelj et l'Herzégovine",
       "nights": "1 nuit",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Des cascades en amphithéâtre sur un bassin vert émeraude, un village fortifié ottoman et des paysages de rivières. L'Herzégovine dans ce qu'elle a de plus doux.",
-      "sleep": "À Mostar, ou dans une guesthouse près de Kravica.",
+      "summary": "Une cascade de tuf qui se jette dans un bassin, un bourg fortifié au-dessus de la Neretva et une rivière qui sort d'une falaise : l'Herzégovine dans ce qu'elle a de plus doux. Une belle boucle autour de Mostar.",
+      "sleep": "À Mostar, d'où tu rayonnes vers chaque site, ou à Blagaj, au plus près de la source de la Buna.",
       "see": [
         {
           "name": "Les cascades de Kravica",
-          "note": "L'été, on peut s'y baigner dans l'eau émeraude."
+          "note": "Une cascade de tuf d'environ 25 mètres sur la Trebižat, au sud de Ljubuški, qui forme un bassin à ses pieds. L'été, on vient s'y baigner et pique-niquer."
         },
         {
           "name": "Počitelj",
-          "note": "Un village fortifié accroché à flanc de colline, à grimper pas à pas."
+          "note": "Un bourg fortifié sur la rive gauche de la Neretva, ottoman de 1471 à 1878. Son cœur entouré de remparts, protégé comme monument national, se parcourt comme un musée à ciel ouvert."
         },
         {
-          "name": "La source de la Buna à Blagaj",
-          "note": "Une rivière qui jaillit tout droit d'une grotte. Fascinant."
+          "name": "La source de la Buna et la tekke de Blagaj",
+          "note": "La Buna jaillit d'une grande cavité au pied d'une falaise, et une tekke de derviches est posée tout contre. C'est à Blagaj, au sud-est de Mostar."
+        },
+        {
+          "name": "La nécropole de Radimlja",
+          "note": "Des stèles funéraires médiévales sculptées, les stećci, alignées à l'ouest de Stolac. Le site est inscrit au patrimoine mondial de l'Unesco."
         }
       ],
-      "hidden": [],
-      "eat": "La truite, dans les restaurants au bord de la Buna.",
-      "getAround": "Voiture ou excursion depuis Mostar.",
-      "tip": "Tout ça se fait en une journée depuis Mostar, ou en chemin vers Dubrovnik.",
+      "hidden": [
+        {
+          "name": "Le parc naturel de Hutovo Blato",
+          "note": "Des marais protégés près de la frontière croate, classés zone humide Ramsar. Des dizaines de milliers d'oiseaux migrateurs s'y arrêtent pendant les migrations."
+        },
+        {
+          "name": "Stolac et les remparts de Daorson",
+          "note": "La vieille ville de Stolac est protégée comme monument national. Tout près, à Ošanići, les murs cyclopéens de Daorson rappellent l'ancienne capitale illyrienne des Daorses."
+        }
+      ],
+      "eat": "Les vins d'Herzégovine, produits au sud de Mostar, autour de Čitluk, Ljubuški et Čapljina : la žilavka en blanc, la blatina en rouge.",
+      "getAround": "En voiture depuis Mostar, le plus simple pour relier les sites : Blagaj est au sud-est de la ville, Počitelj sur la Neretva vers Čapljina, Kravica à une quarantaine de kilomètres au sud.",
+      "tip": "Baigne-toi seulement sur les sites aménagés : France Diplomatie déconseille les activités nautiques sauvages, et les berges de la Neretva peuvent encore être minées.",
       "photo": {
         "src": "/images/destinations/bosnie-herzegovine/kravica-pocitelj.jpg",
         "alt": "Les cascades de Kravica et leur bassin vert émeraude",
@@ -251,6 +279,7 @@
     },
     {
       "slug": "jajce-travnik",
+      "index": true,
       "name": "Jajce, Travnik et la Bosnie centrale",
       "nights": "2 nuits",
       "for": [
@@ -266,25 +295,29 @@
         },
         {
           "name": "La forteresse et les catacombes de Jajce",
-          "note": "Une forteresse médiévale qui domine la ville, et le tombeau souterrain qu'un seigneur bosnien du Moyen Âge s'est fait creuser."
+          "note": "Une forteresse médiévale qui domine la ville, et un tombeau souterrain attribué à Hrvoje Vukčić Hrvatinić, le seigneur bosnien qui a fortifié Jajce."
+        },
+        {
+          "name": "Le musée de l'AVNOJ",
+          "note": "À Jajce, le bâtiment où les partisans de Tito ont tenu en novembre 1943 la deuxième session de l'AVNOJ, qui a posé les bases de la Yougoslavie fédérale. Il abrite aujourd'hui un musée."
         },
         {
           "name": "Travnik, la ville des vizirs",
-          "note": "L'ancienne capitale de la Bosnie ottomane, avec sa forteresse et ses mosquées. C'est aussi la ville natale de l'écrivain Ivo Andrić."
+          "note": "De 1699 à 1850, les gouverneurs ottomans de Bosnie siégeaient ici. Forteresse, mosquées, deux tours de l'horloge, et la maison natale de l'écrivain Ivo Andrić."
         }
       ],
       "hidden": [
         {
           "name": "Les lacs de la Pliva et leurs moulins",
-          "note": "En amont de Jajce, la Pliva forme des lacs, et une grappe de petits moulins à eau en bois est posée sur la rivière."
+          "note": "En amont de Jajce, la Pliva forme des lacs, et une grappe de petits moulins à eau en bois est posée entre le grand et le petit lac. Ils sont classés monument national."
         },
         {
           "name": "La source de Plava Voda",
-          "note": "Une source d'eau claire qui jaillit sous le mont Vlašić, juste en contrebas du château de Travnik."
+          "note": "Une source karstique qui jaillit sous le mont Vlašić, juste en contrebas du château de Travnik."
         }
       ],
-      "eat": "Le fromage de Travnik, un fromage blanc en saumure au lait de brebis, venu des alpages du mont Vlašić.",
-      "getAround": "En voiture ou en bus, par les routes qui relient Sarajevo, Travnik, Jajce et Banja Luka.",
+      "eat": "Le fromage de Travnik, ou de Vlašić, un fromage blanc et salé affiné en saumure, traditionnellement au lait de brebis, venu des alpages du mont Vlašić.",
+      "getAround": "En voiture, par les routes qui relient Sarajevo, Travnik, Jajce et Banja Luka. Sur place, les vieilles villes se visitent à pied.",
       "tip": "En dehors des villes, reste sur les routes goudronnées et les chemins fréquentés : certaines zones restent minées, selon France Diplomatie."
     }
   ],

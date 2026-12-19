@@ -121,32 +121,46 @@
   "cities": [
     {
       "slug": "okavango",
+      "index": true,
       "name": "Le delta de l'Okavango",
       "nights": "3 à 4 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Un delta intérieur classé à l'Unesco, fait de chenaux et d'îles, où le soleil se couche sur les mares aux hippopotames. Une faune exceptionnelle, et des souvenirs qui restent longtemps.",
-      "sleep": "En camp dans le delta, ou à Maun pour les excursions.",
+      "summary": "Un delta intérieur qui ne rejoint jamais la mer, fait de chenaux et d'îles, où le soleil se couche sur les mares aux hippopotames. Classé à l'Unesco, il offre une faune exceptionnelle et des souvenirs qui restent longtemps.",
+      "sleep": "Dans un camp du delta, dans l'une des zones de camping de Moremi (Third Bridge, Xakanaxa, Khwai), ou à Maun, au bord de la rivière Thamalakane.",
       "see": [
         {
           "name": "Une sortie en mokoro",
-          "note": "Glisse dans les chenaux en pirogue traditionnelle, tout en douceur et en silence."
+          "note": "Glisse dans les chenaux en pirogue traditionnelle, poussée à la perche par un guide, tout en douceur et en silence."
         },
         {
           "name": "Le survol du delta",
-          "note": "En petit avion ou en hélicoptère depuis Maun, pour voir le delta se dessiner sous tes yeux."
+          "note": "Un vol panoramique pour voir le delta se dessiner sous tes yeux. Pendant la crue de l'hiver austral, il gonfle jusqu'à trois fois sa taille habituelle."
         },
         {
           "name": "La réserve de Moremi",
-          "note": "Lions, lycaons et léopards au programme. Ouvre l'œil."
+          "note": "Sur la rive est du delta, en 4x4, à pied ou en mokoro. Lions, léopards, guépards, lycaons et éléphants au programme : ouvre l'œil."
+        },
+        {
+          "name": "Chief's Island",
+          "note": "La plus grande île du delta, née le long d'une faille, au cœur de la réserve de Moremi."
         }
       ],
-      "hidden": [],
-      "eat": "Les repas du camp, sous les étoiles.",
-      "getAround": "Petits avions depuis Maun vers les camps, ou 4x4 pour Moremi.",
-      "tip": "Si tu survoles le delta, fais-le en début de matinée : c'est là que la lumière est la plus belle.",
+      "hidden": [
+        {
+          "name": "La rivière Khwai",
+          "note": "Elle trace la limite nord de la réserve de Moremi. Le village de Khwai se trouve près de la porte nord, et un petit aérodrome dessert le secteur."
+        },
+        {
+          "name": "Les collines de Tsodilo",
+          "note": "Dans le nord-ouest du pays, plus de 4 500 peintures rupestres selon l'Unesco, sur des collines sacrées pour les San du Kalahari. Inscrites au patrimoine mondial."
+        }
+      ],
+      "eat": "Du bœuf, la viande la plus consommée du pays, et le madila, un lait fermenté aigre qu'on mange seul ou dans la bouillie.",
+      "getAround": "Avion jusqu'à l'aéroport international de Maun, puis souvent un vol vers les camps du delta. 4x4 pour Moremi, mokoro dans les chenaux.",
+      "tip": "À Maun, reste vigilant, des vols à l'arraché sont signalés. Dans les parcs, ne descends pas de ton véhicule sans autorisation et ne te baigne pas dans les rivières.",
       "photo": {
         "src": "/images/destinations/botswana/okavango.jpg",
         "alt": "Coucher de soleil sur une mare aux hippopotames vu depuis un mokoro, dans le delta de l'Okavango",
@@ -159,37 +173,46 @@
     },
     {
       "slug": "chobe",
+      "index": true,
       "name": "Le parc national de Chobe",
       "nights": "3 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Le long de la rivière Chobe vit la plus grande concentration d'éléphants d'Afrique, qu'on observe sur les berges. Rien que ça.",
-      "sleep": "À Kasane.",
+      "summary": "Le long de la rivière Chobe, les éléphants viennent boire par troupeaux entiers, surtout en saison sèche. Un parc immense, de la rive animée aux marais sauvages de Savuti et de Linyanti.",
+      "sleep": "À Kasane, l'entrée nord du parc, sur la rive sud de la Chobe : camps et lodges y organisent les sorties dans le parc.",
       "see": [
         {
-          "name": "La croisière sur la rivière Chobe",
-          "note": "Éléphants, hippopotames et crocodiles défilent au coucher du soleil."
+          "name": "La rivière Chobe en bateau",
+          "note": "Des quais de Kasane partent les safaris sur la rivière. De mai à octobre, c'est le grand point d'eau du parc : éléphants, buffles et girafes viennent y boire."
         },
         {
-          "name": "Le safari en 4x4 sur les berges",
-          "note": "Tôt le matin, l'œil aux aguets."
+          "name": "Les berges de Serondela en 4x4",
+          "note": "Le secteur le plus visité du parc, entre plaines inondables et forêts. C'est le seul endroit du Botswana où voir le puku, une antilope."
         },
         {
-          "name": "Les chutes Victoria",
-          "note": "À environ 1 h 30, côté Zimbabwe ou Zambie : prévois passeport et visa."
+          "name": "Le marais de Savuti",
+          "note": "Le reste d'un ancien grand lac, alimenté par un chenal capricieux. Lions et hyènes y chassent, et zèbres et prédateurs y migrent chaque année."
+        },
+        {
+          "name": "Le marais de Linyanti",
+          "note": "Au nord-ouest du parc, des lagunes au bord de la Linyanti. Lions, léopards, lycaons, hippopotames et crocodiles du Nil s'y partagent les berges."
         }
       ],
       "hidden": [
         {
-          "name": "Savuti",
-          "note": "Une zone sauvage réputée pour ses lions, loin de tout."
+          "name": "L'arrière-pays de Nogatsaa",
+          "note": "Une zone sèche et méconnue entre Linyanti et Savuti, où l'on roule de mare en mare. Un bon coin pour l'éland."
+        },
+        {
+          "name": "Les « quatre coins » de l'Afrique",
+          "note": "Près de Kasane, le Botswana, la Namibie, la Zambie et le Zimbabwe se touchent presque. Un bac traverse la Chobe vers la Namibie, et un pont rejoint la Zambie à Kazungula."
         }
       ],
-      "eat": "Le seswaa (bœuf pilé) et le pap (bouillie de maïs).",
-      "getAround": "Vol vers Kasane ou route depuis les chutes Victoria.",
-      "tip": "Les chutes Victoria se combinent facilement avec Chobe : ce serait dommage de t'en priver.",
+      "eat": "Le seswaa, viande salée et pilée des grandes occasions, avec du bogobe, une bouillie de sorgho, de maïs ou de mil.",
+      "getAround": "Vol vers l'aéroport de Kasane, ou route goudronnée depuis Francistown. Dans le parc, 4x4 obligatoire. Les chutes Victoria, au Zimbabwe, sont à environ 70 km par la route.",
+      "tip": "Ne descends pas de ton véhicule dans le parc sans autorisation et ne te baigne pas dans la rivière : France Diplomatie le déconseille, les accidents avec les animaux sont fréquents.",
       "photo": {
         "src": "/images/destinations/botswana/chobe.jpg",
         "alt": "Des éléphants sur les berges de la rivière, dans le parc national de Chobe",
@@ -202,32 +225,46 @@
     },
     {
       "slug": "makgadikgadi",
+      "index": true,
       "name": "Les pans de Makgadikgadi",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "D'immenses déserts de sel, des baobabs géants et des suricates habitués à l'homme. Un décor complètement à part, presque irréel.",
-      "sleep": "En camp, près de Gweta ou de Nata.",
+      "summary": "D'immenses déserts de sel, des baobabs et des suricates aux aguets. Un décor complètement à part, qui s'anime à la saison des pluies, quand zèbres, gnous et flamants arrivent.",
+      "sleep": "En camp, près de Gweta, considérée comme la porte d'entrée des pans, ou de Nata.",
       "see": [
         {
           "name": "Les suricates",
-          "note": "Des guides les suivent au quotidien : tu les observes de tout près, aux aguets."
+          "note": "Ce petit carnivore vit aux abords des pans de Makgadikgadi. Renseigne-toi auprès de ton camp pour aller l'observer."
         },
         {
-          "name": "Les baobabs de Chapman et de Baines",
-          "note": "Des arbres millénaires, d'une majesté impressionnante."
+          "name": "Les baobabs de Baines",
+          "note": "Un bouquet de baobabs dans le parc de Nxai Pan, qui porte le nom de l'explorateur et peintre Thomas Baines. Ceux qu'il a peints sont toujours debout."
         },
         {
           "name": "La migration des zèbres",
-          "note": "De novembre à avril, dans le parc de Nxai Pan."
+          "note": "Après les pluies, zèbres et gnous passent de la rivière Boteti au pan de Ntwetwe, suivis de leurs prédateurs. À Nxai Pan, la faune abonde de décembre à avril."
+        },
+        {
+          "name": "Kubu Island",
+          "note": "Un îlot rocheux planté de baobabs au milieu du pan de Sua, protégé comme monument national."
         }
       ],
-      "hidden": [],
-      "eat": "Les repas du camp.",
-      "getAround": "4x4 ou excursions depuis les camps.",
-      "tip": "Les pans se traversent seulement avec un guide, et en saison sèche. Pas d'impro ici.",
+      "hidden": [
+        {
+          "name": "Le sanctuaire de Nata",
+          "note": "Dans le pan de Sua, un lieu pour observer oiseaux et antilopes. À la saison des pluies, le pan accueille l'une des deux colonies de grands flamants qui nichent en Afrique australe."
+        },
+        {
+          "name": "La crête de Gidikwe",
+          "note": "Juste à l'ouest de la rivière Boteti, c'est là que se lisent le mieux les anciennes rives du lac qui couvrait autrefois la région."
+        }
+      ],
+      "eat": "Des magwinya, beignets de pâte à pain frits, et pour les curieux des chenilles mopane, grillées dans la cendre ou séchées puis frites.",
+      "getAround": "En 4x4, depuis la route goudronnée entre Nata et Maun. À la saison des pluies, les pistes de Nxai Pan peuvent devenir difficiles.",
+      "tip": "Pars avec un guide expérimenté, comme le conseille France Diplomatie, et prévois eau, carburant et téléphone satellite : les secours peuvent mettre du temps à arriver.",
       "photo": {
         "src": "/images/destinations/botswana/makgadikgadi.jpg",
         "alt": "Une famille de suricates aux aguets dans le parc des pans de Makgadikgadi",
