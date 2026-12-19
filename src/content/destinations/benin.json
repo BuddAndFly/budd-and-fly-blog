@@ -122,37 +122,46 @@
   "cities": [
     {
       "slug": "ouidah",
+      "index": true,
       "name": "Ouidah",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "La capitale spirituelle du vaudou et un lieu de mémoire de la traite négrière, jusqu'à la porte du Non-Retour face à la mer. Une étape forte, qui ne laisse pas indifférent.",
-      "sleep": "À Ouidah, près de la plage.",
+      "summary": "La capitale spirituelle du vaudou et un lieu de mémoire de la traite négrière, jusqu'à la porte du Non-Retour face à l'océan. Une étape forte, qui ne laisse pas indifférent.",
+      "sleep": "À Ouidah même, ou à Cotonou, à une quarantaine de kilomètres à l'est, en faisant l'aller-retour de jour.",
       "see": [
         {
           "name": "La route des Esclaves",
-          "note": "Un chemin de mémoire, bouleversant, qui mène jusqu'à la porte du Non-Retour, sur la plage."
+          "note": "L'ancien chemin des captifs jusqu'à la plage, jalonné de sculptures. Il mène à la porte du Non-Retour, monument à la mémoire de la traite inauguré en 1995 à l'initiative de l'Unesco."
         },
         {
           "name": "Le temple des Pythons",
-          "note": "Juste en face de la basilique : un face-à-face étonnant, à découvrir avec curiosité."
+          "note": "Un sanctuaire vaudou où vivent des pythons sacrés, juste en face de la basilique de l'Immaculée-Conception."
         },
         {
           "name": "La forêt sacrée de Kpassè",
-          "note": "Sculptures et divinités vaudou au milieu des arbres, dans une atmosphère mystérieuse."
+          "note": "Elle porte le nom du roi Kpassè, fondateur de la ville. Des statues de bronze se dressent entre les arbres."
+        },
+        {
+          "name": "Le musée d'histoire de Ouidah",
+          "note": "Il occupe l'ancien fort portugais, bâti en 1721 et très bien conservé. En ville, on voit encore les emplacements des forts français et danois."
         }
       ],
       "hidden": [
         {
           "name": "La fête du Vaudou",
-          "note": "Le 10 janvier, tout le pays célèbre le vaudou : une fête nationale à vivre au moins une fois."
+          "note": "Longtemps fixée au 10 janvier, elle a lieu depuis 2025 le deuxième vendredi de janvier. Rebaptisée Vodun Days, elle s'étend désormais jusqu'au littoral."
+        },
+        {
+          "name": "La place Chacha",
+          "note": "Aussi appelée place des enchères : c'est là que les captifs étaient vendus. Tout près vit la communauté agouda, issue notamment d'anciens esclaves revenus du Brésil."
         }
       ],
-      "eat": "Le poisson braisé, et la pâte de maïs avec sa sauce gombo.",
-      "getAround": "Zémidjan (moto-taxi) ou taxi depuis Cotonou (1 h).",
-      "tip": "Avant de photographier une cérémonie ou un lieu sacré, demande toujours la permission.",
+      "eat": "Dans le Sud, la pâte de maïs est reine : goûte-la avec le févi, une sauce gluante au gombo. Le poisson se mange grillé, frit ou en sauce.",
+      "getAround": "En taxi ou en voiture avec chauffeur depuis Cotonou. France Diplomatie déconseille les taxis-motos, car les accidents sont fréquents, et la route de nuit.",
+      "tip": "Ne te baigne pas : sur tout le littoral, la barre et les courants sont violents toute l'année. Avant de photographier une cérémonie ou un lieu sacré, demande la permission.",
       "photo": {
         "src": "/images/destinations/benin/ouidah.jpg",
         "alt": "La porte du Non-Retour sur la route des Esclaves, à Ouidah",
@@ -165,37 +174,46 @@
     },
     {
       "slug": "ganvie-porto-novo",
+      "index": true,
       "name": "Ganvié et Porto-Novo",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Ganvié, la « Venise de l'Afrique », est un village lacustre où les pirogues glissent entre les maisons sur pilotis. Porto-Novo, la capitale, te surprendra avec ses architectures afro-brésiliennes.",
-      "sleep": "À Cotonou ou à Porto-Novo.",
+      "summary": "Ganvié, la « Venise de l'Afrique », est un village lacustre où l'on circule en pirogue. Porto-Novo, la capitale, te surprendra avec sa grande mosquée de style afro-brésilien.",
+      "sleep": "À Cotonou, d'où l'on rejoint l'embarcadère de Calavi pour Ganvié, ou à Porto-Novo, à une trentaine de kilomètres de Cotonou.",
       "see": [
         {
           "name": "Ganvié",
-          "note": "On le découvre en pirogue, en glissant sur le lac Nokoué."
+          "note": "Sur le lac Nokoué, au nord de Cotonou, les Tofinu vivent de la pêche. Tu y vas en pirogue ou en bateau à moteur, en longeant les acadjas, des enclos de branchages où l'on élève le poisson."
         },
         {
           "name": "Le musée Honmè à Porto-Novo",
-          "note": "L'ancien palais royal, au cœur de Porto-Novo."
+          "note": "Installé dans le palais des anciens rois de Hogbonou, il conserve objets cultuels, instruments de musique et un buste du roi Toffa. Une partie du site reste un lieu sacré."
         },
         {
           "name": "La grande mosquée de Porto-Novo",
-          "note": "Un style afro-brésilien éclatant de couleurs, à ne surtout pas rater."
+          "note": "Un grand édifice de style afro-brésilien sur deux niveaux, construit entre 1925 et 1935."
+        },
+        {
+          "name": "Le marché de Ouando",
+          "note": "L'un des grands marchés du pays et de l'Afrique de l'Ouest, pour plonger dans la vie de la capitale."
         }
       ],
       "hidden": [
         {
           "name": "Le jardin des Plantes et de la Nature",
-          "note": "Une forêt sacrée en plein cœur de Porto-Novo, une bulle de verdure et de calme."
+          "note": "À l'origine une forêt sacrée du royaume de Porto-Novo, devenue jardin d'essai à l'époque coloniale. De grands colatiers et un vieil iroko y poussent encore."
+        },
+        {
+          "name": "Les temples d'Avessan et du Zangbeto",
+          "note": "Deux édifices vaudou construits en 2007 à Porto-Novo : l'un a la forme d'une termitière, l'autre celle d'un grand cône de raphia."
         }
       ],
-      "eat": "L'amiwo (pâte de maïs rouge) et l'akassa.",
-      "getAround": "Pirogue pour Ganvié, taxi pour Porto-Novo.",
-      "tip": "Pour la pirogue, passe par l'embarcadère officiel d'Abomey-Calavi.",
+      "eat": "L'amiwo, une pâte de farine de maïs cuite dans une sauce tomate ou à l'huile rouge, et l'akassa, une pâte d'amidon de maïs fermenté.",
+      "getAround": "Pirogue ou bateau à moteur depuis l'embarcadère de Calavi pour Ganvié, taxi ou voiture avec chauffeur pour Porto-Novo. Évite les taxis-motos.",
+      "tip": "À Cotonou, évite la nuit les quartiers du port et ceux qui longent les voies ferrées, et surveille tes affaires au marché Dantokpa, où les vols sont fréquents.",
       "photo": {
         "src": "/images/destinations/benin/ganvie-porto-novo.jpg",
         "alt": "Un piroguier entre les maisons sur pilotis de Ganvié",
@@ -208,37 +226,46 @@
     },
     {
       "slug": "abomey",
+      "index": true,
       "name": "Abomey",
       "nights": "1 à 2 nuits",
       "for": [
         "technofluenceur",
         "souvenirs"
       ],
-      "summary": "L'ancienne capitale du royaume du Dahomey, ses palais royaux de terre rouge classés à l'Unesco. Ici, chaque mur raconte une histoire.",
-      "sleep": "À Abomey ou à Bohicon.",
+      "summary": "L'ancienne capitale du royaume du Dahomey et ses palais royaux, inscrits au patrimoine mondial de l'Unesco. Ici, les bas-reliefs racontent l'histoire des rois.",
+      "sleep": "À Abomey, ou à Bohicon, sa voisine toute proche, principal centre commercial du Zou et carrefour de transport de la région.",
       "see": [
         {
           "name": "Les palais royaux d'Abomey",
-          "note": "Des bas-reliefs qui racontent, mur après mur, l'histoire des rois."
+          "note": "Dix palais sur un vaste site inscrit à l'Unesco en 1985. Rites et cérémonies royales s'y déroulent encore aujourd'hui."
         },
         {
-          "name": "Les artisans tisseurs d'appliqués",
-          "note": "Leurs tentures colorées racontent l'histoire royale, point par point."
+          "name": "Le musée historique d'Abomey",
+          "note": "Dans les palais des rois Ghézo et Glèlè : sièges royaux, bas-reliefs, statuettes et objets cultuels vaudous."
+        },
+        {
+          "name": "Le département Béhanzin du musée",
+          "note": "Ouvert en 2004 au sud, près du marché historique Houndjro. Plutôt qu'un musée classique, un centre d'interprétation sur la vie et l'œuvre du roi Béhanzin."
         },
         {
           "name": "Le marché de Bohicon",
-          "note": "Un grand marché régional, plein de vie, à arpenter sans te presser."
+          "note": "Il se tient tous les cinq jours : produits agricoles, lio, une pâte à base de maïs, et afitin, un condiment de graines de néré."
         }
       ],
       "hidden": [
         {
           "name": "Dassa-Zoumé",
-          "note": "La ville aux 41 collines, qui est aussi un lieu de pèlerinage."
+          "note": "Une ville de collines granitiques, plus au nord. À la mi-août, la grotte Notre-Dame d'Arigbo y attire des dizaines de milliers de pèlerins."
+        },
+        {
+          "name": "Le village souterrain d'Agongointo-Zoungoudo",
+          "note": "À Bohicon, un village souterrain, vestige de l'histoire royale d'Abomey."
         }
       ],
-      "eat": "Le fromage peulh grillé (wagasi).",
-      "getAround": "Route depuis Cotonou (environ 2 h 30).",
-      "tip": "Avant de remonter plus au nord, vérifie la carte de France Diplomatie. Toujours.",
+      "eat": "La pâte de maïs, base des repas du Sud, avec une sauce gluante au gombo (le févi) ou aux feuilles vertes.",
+      "getAround": "Par la route depuis Cotonou, environ 145 km, et de jour : France Diplomatie déconseille de rouler la nuit. Bohicon, toute proche, est le carrefour de transport de la région.",
+      "tip": "Plus au nord, plusieurs zones sont déconseillées, voire formellement déconseillées, dont Natitingou et les parcs de la Pendjari et du W. Vérifie la carte de France Diplomatie.",
       "photo": {
         "src": "/images/destinations/benin/abomey.jpg",
         "alt": "Les bâtiments de terre rouge des palais royaux d'Abomey",

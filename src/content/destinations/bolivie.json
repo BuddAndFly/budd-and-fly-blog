@@ -129,37 +129,46 @@
   "cities": [
     {
       "slug": "la-paz",
+      "index": true,
       "name": "La Paz",
       "nights": "3 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "La capitale la plus haute du monde, posée dans une cuvette au pied de sommets enneigés, où l'on se déplace en téléphérique. Rien que ça, ça donne le ton.",
-      "sleep": "Près de la place San Francisco, ou à Sopocachi.",
+      "summary": "Le siège du gouvernement bolivien, posé dans une cuvette au pied de l'Illimani enneigé, où l'on se déplace en téléphérique. Commence par elle pour t'habituer doucement à l'altitude.",
+      "sleep": "Dans le centre historique, près de la basilique San Francisco, ou à Sopocachi, l'un des plus anciens quartiers résidentiels de la ville.",
       "see": [
         {
           "name": "Le réseau de téléphériques Mi Teleférico",
-          "note": "La meilleure vue sur la ville, et un trajet que tu n'oublieras pas."
+          "note": "Ses lignes de couleur relient La Paz et El Alto au-dessus des pentes, bien plus vite que le bus. Depuis la ligne bleue, l'Illimani se découpe à l'horizon."
         },
         {
           "name": "Le marché des sorcières",
-          "note": "Remèdes et offrandes traditionnels, un univers étrange à découvrir les yeux grands ouverts."
+          "note": "Rue Linares, près de la basilique San Francisco, les yatiris, guérisseurs traditionnels, vendent plantes médicinales, potions et offrandes à la Pachamama."
         },
         {
           "name": "La vallée de la Lune",
-          "note": "Des formations d'argile au relief lunaire, à 30 minutes de la ville."
+          "note": "Au sud du centre, l'érosion a sculpté l'argile et le grès en aiguilles, en cratères et en cheminées blanches. Un décor lunaire aux portes de la ville."
+        },
+        {
+          "name": "Tiwanaku",
+          "note": "Près du lac Titicaca, à environ 70 km de La Paz, le grand site de la culture Tiwanaku, inscrit à l'Unesco. Ne rate pas la porte du Soleil, dans la cour de Kalasasaya."
         }
       ],
       "hidden": [
         {
           "name": "Les cholitas catchers",
-          "note": "Un spectacle de lutte populaire, le dimanche à El Alto. Ambiance garantie."
+          "note": "Le dimanche, au centre multifonctionnel d'El Alto, des lutteuses en pollera et chapeau melon montent sur le ring, devant des centaines de spectateurs."
+        },
+        {
+          "name": "La calle Jaén",
+          "note": "Une rue du centre historique aux maisons coloniales bien conservées, qui abrite une dizaine de musées."
         }
       ],
-      "eat": "Les salteñas, des chaussons juteux, à croquer le matin.",
-      "getAround": "Téléphériques et taxis officiels (radio-taxis).",
-      "tip": "L'altitude ne pardonne pas : arrive par étapes depuis le Pérou, ou accorde-toi deux jours de repos en arrivant.",
+      "eat": "Les salteñas, chaussons cuits au four garnis d'un ragoût juteux. Au petit déjeuner, goûte l'api, une boisson sucrée au maïs et à la cannelle, servie avec des buñuelos.",
+      "getAround": "Téléphériques et radio-taxis : ne monte jamais dans un taxi arrêté en pleine rue, recommande France Diplomatie.",
+      "tip": "L'altitude se fait sentir : prends tes premiers jours en douceur. Au terminal de bus, surveille tes bagages, les vols de touristes y sont fréquents.",
       "photo": {
         "src": "/images/destinations/bolivie/la-paz.jpg",
         "alt": "Vue sur les immeubles de La Paz et l'Illimani enneigé",
@@ -172,32 +181,46 @@
     },
     {
       "slug": "uyuni",
+      "index": true,
       "name": "Le salar d'Uyuni et le Sud Lípez",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Le plus grand désert de sel du monde, où le ciel se reflète à l'infini, puis des lagunes colorées, des geysers et des volcans. L'étape dont tout le monde parle en rentrant.",
-      "sleep": "En refuge, pendant l'excursion en 4x4.",
+      "summary": "Un immense désert de sel qui devient miroir à la saison des pluies, puis les lagunes colorées et les geysers du Sud Lípez. Un circuit de plusieurs jours en 4x4, au départ d'Uyuni.",
+      "sleep": "À Uyuni avant le départ, puis aux étapes prévues par l'agence pendant le circuit. Près du salar, certains hôtels sont bâtis en blocs de sel.",
       "see": [
         {
           "name": "Le salar d'Uyuni",
-          "note": "Avec l'île d'Incahuasi, couverte de cactus, au milieu d'un blanc infini."
+          "note": "Un blanc infini, ponctué d'îles comme Incahuasi, couverte de cactus géants. À la saison des pluies, une fine pellicule d'eau le transforme en miroir."
         },
         {
           "name": "La laguna Colorada",
-          "note": "Une lagune rouge, avec des flamants roses en prime. Irréel."
+          "note": "Une lagune peu profonde, teintée par des micro-organismes sous l'effet du vent et du soleil. Les flamants de James viennent s'y nourrir d'algues."
         },
         {
           "name": "Les geysers Sol de Mañana",
-          "note": "À près de 5 000 m d'altitude, rien que ça."
+          "note": "Une zone géothermique en pleine activité, avec geysers, fumerolles et sources chaudes, en haute altitude dans la réserve Eduardo Avaroa."
+        },
+        {
+          "name": "La laguna Verde",
+          "note": "Une autre lagune de la réserve Eduardo Avaroa, au pied du volcan Licancabur, avec sa couleur bien à elle."
         }
       ],
-      "hidden": [],
-      "eat": "Les repas des refuges, simples et réconfortants.",
-      "getAround": "Excursion de 3 jours en 4x4 avec agence et chauffeur.",
-      "tip": "Choisis une agence sérieuse et vérifie l'état des véhicules. Et prévois chaud : les nuits sont glaciales.",
+      "hidden": [
+        {
+          "name": "Le cimetière de trains",
+          "note": "À la sortie d'Uyuni, le long des anciennes voies, des trains abandonnés après l'effondrement de l'industrie minière dans les années 1940."
+        },
+        {
+          "name": "L'Árbol de Piedra",
+          "note": "Un rocher sculpté par le vent en forme d'arbre, dressé dans les dunes de Siloli, au nord de la laguna Colorada."
+        }
+      ],
+      "eat": "Le quinoa : la variété real pousse entre les salars d'Uyuni et de Coipasa. Autour d'Uyuni, on élève aussi lamas et moutons.",
+      "getAround": "Circuit de plusieurs jours en 4x4 avec une agence et son chauffeur, au départ d'Uyuni, ville reliée par avion à La Paz et Sucre, et par le train.",
+      "tip": "Choisis une agence sérieuse et refuse tout 4x4 sans ceintures pour chacun. Protège-toi de la réverbération le jour et du froid la nuit, et préviens tes proches.",
       "photo": {
         "src": "/images/destinations/bolivie/uyuni.jpg",
         "alt": "Le ciel se reflétant dans le salar d'Uyuni inondé",
@@ -210,32 +233,46 @@
     },
     {
       "slug": "titicaca",
+      "index": true,
       "name": "Le lac Titicaca (Copacabana)",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Le lac navigable le plus haut du monde, avec l'île du Soleil, berceau mythique des Incas, ses ruines et ses sentiers. On y vient pour souffler un peu.",
-      "sleep": "À Copacabana ou sur l'île du Soleil.",
+      "summary": "Un lac immense sur l'Altiplano, avec l'île du Soleil, où les Incas situaient la naissance du dieu Soleil, ses ruines et ses sentiers. Copacabana, sur la rive, est le point de départ des bateaux.",
+      "sleep": "À Copacabana, au bord du lac, d'où partent les bateaux pour l'île du Soleil.",
       "see": [
         {
           "name": "L'île du Soleil",
-          "note": "Des ruines incas et des sentiers à parcourir, le lac tout autour."
+          "note": "Sans voitures ni routes goudronnées, elle compte des dizaines de ruines, surtout incas, comme Pillkukayna et Chinkana. Pour les Incas, le dieu Soleil y est né."
         },
         {
           "name": "Le cerro Calvario",
-          "note": "Monte-y pour le coucher du soleil sur le lac."
+          "note": "Une colline au nord-ouest de Copacabana, bordée des stations du chemin de croix. En haut, la vue embrasse le lac et la ville."
         },
         {
           "name": "La basilique de Copacabana",
-          "note": "Et sa bénédiction des voitures, à voir au moins une fois."
+          "note": "Elle abrite la Vierge de Copacabana, sculptée vers 1576 par l'artiste autochtone Francisco Tito Yupanqui.."
+        },
+        {
+          "name": "L'île de la Lune",
+          "note": "À l'est de l'île du Soleil, elle garde les ruines d'un couvent inca et d'un temple plus ancien, bâti par la culture Tiwanaku."
         }
       ],
-      "hidden": [],
-      "eat": "La truite du lac.",
-      "getAround": "Bus depuis La Paz (environ 4 h), bateau vers l'île.",
-      "tip": "Avant de partir, renseigne-toi sur l'accès au nord de l'île du Soleil : il est parfois fermé aux visiteurs.",
+      "hidden": [
+        {
+          "name": "L'île Suriqui",
+          "note": "Ses artisans perpétuent la construction de bateaux en roseau. Ils ont aidé Thor Heyerdahl à bâtir le Ra II et le Tigris."
+        },
+        {
+          "name": "La fête de la Vierge de Copacabana",
+          "note": "Le 6 août, jour de sa fête, la basilique attire les pèlerins. Copacabana est aussi connue pour ses fêtes religieuses et ses danses autochtones."
+        }
+      ],
+      "eat": "La truite, dont Copacabana s'est fait une spécialité.",
+      "getAround": "Bus depuis La Paz, puis bateau depuis le port de Copacabana pour les îles. Les bateliers attendent souvent que le bateau soit plein : garde de la marge.",
+      "tip": "Vérifie l'état du bateau avant d'embarquer. Certaines parties de l'île du Soleil sont parfois fermées aux visiteurs : renseigne-toi sur place avant de marcher sans guide.",
       "photo": {
         "src": "/images/destinations/bolivie/titicaca.jpg",
         "alt": "Ruines incas et sentier sur l'île du Soleil, au bord du lac Titicaca",
@@ -248,32 +285,46 @@
     },
     {
       "slug": "sucre-potosi",
+      "index": true,
       "name": "Sucre et Potosí",
       "nights": "3 nuits",
       "for": [
         "technofluenceur",
         "souvenirs"
       ],
-      "summary": "D'un côté Sucre, la ville blanche coloniale aux clochers et aux toits de tuiles, de l'autre Potosí, la cité minière la plus haute du monde. Deux ambiances, un même voyage.",
-      "sleep": "Dans le centre de Sucre.",
+      "summary": "D'un côté Sucre, la ville blanche aux maisons coloniales, capitale constitutionnelle du pays, de l'autre Potosí, la ville de l'argent au pied du Cerro Rico. Deux villes classées à l'Unesco, un même voyage.",
+      "sleep": "Dans le centre historique de Sucre, au climat doux toute l'année, et dans le centre de Potosí si tu y passes la nuit.",
       "see": [
         {
           "name": "Le centre historique de Sucre",
-          "note": "Un centre classé à l'Unesco, tout de blanc vêtu."
+          "note": "Inscrit à l'Unesco en 1991. Ses maisons coloniales peintes en blanc lui valent son surnom de Ciudad Blanca, et la cathédrale abrite un musée religieux."
+        },
+        {
+          "name": "La Casa de la Libertad à Sucre",
+          "note": "C'est ici qu'a été fondée la république. Le salon de l'Indépendance conserve la déclaration d'indépendance de la Bolivie."
         },
         {
           "name": "La Casa de la Moneda à Potosí",
-          "note": "L'ancien hôtel des monnaies, chargé d'histoire."
+          "note": "L'ancien hôtel des monnaies colonial de Potosí, où l'on frappait les fameuses pièces de huit."
         },
         {
-          "name": "Les empreintes de dinosaures",
-          "note": "Au parc Cretácico de Sucre. Oui, de vraies empreintes."
+          "name": "Les empreintes de dinosaures de Cal Orck'o",
+          "note": "Dans une carrière au nord-ouest de Sucre, une paroi presque verticale porte des milliers d'empreintes. Oui, de vraies empreintes de dinosaures."
         }
       ],
-      "hidden": [],
-      "eat": "Le chocolat de Sucre, pour les gourmands.",
-      "getAround": "Bus ou vol.",
-      "tip": "Les visites des mines de Potosí sont éprouvantes et risquées. Prends le temps d'y réfléchir avant de te lancer.",
+      "hidden": [
+        {
+          "name": "La Recoleta",
+          "note": "Un monastère fondé par les franciscains en 1601, à ajouter à ta balade dans la ville blanche."
+        },
+        {
+          "name": "Le Cerro Rico",
+          "note": "La montagne d'argent qui a fait la fortune de Potosí, exploitée depuis le XVIe siècle. Des mineurs regroupés en coopératives y travaillent encore."
+        }
+      ],
+      "eat": "Le chocolat, dont Sucre s'est fait une spécialité, et la salteña, ce chausson juteux dont la version bolivienne est souvent rattachée à Potosí.",
+      "getAround": "Vol entre La Paz et Sucre, puis bus vers Potosí. Choisis une compagnie réputée et voyage de jour, comme le conseille France Diplomatie.",
+      "tip": "Les mines du Cerro Rico sont encore exploitées dans des conditions rudes, et la poussière y cause la silicose : réfléchis bien avant de t'y aventurer.",
       "photo": {
         "src": "/images/destinations/bolivie/sucre-potosi.jpg",
         "alt": "Toits de tuiles et clochers blancs dans le centre historique de Sucre",
@@ -286,6 +337,7 @@
     },
     {
       "slug": "rurrenabaque-madidi",
+      "index": true,
       "name": "L'Amazonie bolivienne (Rurrenabaque, Madidi)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -305,18 +357,26 @@
         },
         {
           "name": "Les pampas",
-          "note": "L'autre grande excursion au départ de Rurrenabaque, avec la jungle : les pampas, à découvrir avec une agence de la ville."
+          "note": "Les plaines amazoniennes du Beni, le long de la rivière Yacuma : l'autre grande excursion au départ de Rurrenabaque, avec une agence de la ville."
+        },
+        {
+          "name": "Les écolodges communautaires",
+          "note": "Plusieurs écolodges des environs sont tenus par des communautés autochtones, comme celle de San José de Uchupiamonas, au bord du Tuichi. Les bénéfices financent santé et éducation."
         }
       ],
       "hidden": [
         {
           "name": "San Buenaventura",
-          "note": "Juste en face de Rurrenabaque, de l'autre côté du río Beni, qu'on traverse en bateau. C'est par là qu'on entre dans le parc Madidi."
+          "note": "Juste en face de Rurrenabaque, sur l'autre rive du río Beni. C'est par là qu'on entre dans le parc Madidi."
+        },
+        {
+          "name": "La lagune Rogagua",
+          "note": "Une grande lagune des pampas, près de Santa Rosa de Yacuma, au nord-est de Rurrenabaque. Avec les pampas du Yacuma, c'est une sortie appréciée dans la région."
         }
       ],
       "eat": "Le poisson de rivière, la yuca et les fruits de la forêt : en Amazonie bolivienne, on cuisine ce que la région donne.",
-      "getAround": "Vol depuis La Paz vers Rurrenabaque, bien plus rapide que la longue route en bus. Sur place, les excursions se font en bateau avec une agence.",
-      "tip": "Des violences sexuelles ont été signalées dans la région : passe par une agence sérieuse. Les pluies sont fortes de novembre à février."
+      "getAround": "Vol depuis La Paz vers Rurrenabaque, bien plus rapide que la longue route en bus. Les nuages bas bloquent parfois l'atterrissage. Sur place, les excursions se font en bateau avec une agence.",
+      "tip": "Des violences sexuelles ont été signalées dans la région : passe par une agence sérieuse. Pluies et inondations sont fréquentes de décembre à avril."
     }
   ],
   "itineraries": [

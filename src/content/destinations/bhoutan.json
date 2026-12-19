@@ -125,37 +125,46 @@
   "cities": [
     {
       "slug": "paro",
+      "index": true,
       "name": "Paro",
       "nights": "3 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Une vallée de rizières, un dzong et, accroché à la falaise tout là-haut, le célèbre monastère du Nid du Tigre. Difficile de rêver plus beau décor.",
-      "sleep": "Dans la vallée de Paro.",
+      "summary": "Une vallée gardée par un dzong-forteresse et, accroché à la falaise tout là-haut, le monastère de Taktsang, le célèbre Nid du Tigre. C'est souvent là que commence le voyage, par l'aéroport international de Paro.",
+      "sleep": "Dans la vallée de Paro, autour de la ville, à deux pas de l'aéroport.",
       "see": [
         {
           "name": "Le monastère de Taktsang (Nid du Tigre)",
-          "note": "Accroché à 900 m au-dessus de la vallée. Compte 5 à 6 h de marche aller-retour, et chaque pas en vaut la peine."
+          "note": "Accroché à la falaise, environ 900 m au-dessus de la vallée. Le sentier grimpe dans une forêt de pins ornée de drapeaux de prière, jusqu'à un belvédère face au monastère."
         },
         {
           "name": "Le Rinpung Dzong",
-          "note": "Une forteresse-monastère, dont la cour s'anime pour le festival."
+          "note": "Un monastère-forteresse, siège de l'administration du district. Au tshechu de printemps, danses masquées, et à l'aube du dernier jour, un immense thongdrel est dévoilé."
         },
         {
           "name": "Le temple de Kyichu Lhakhang",
-          "note": "L'un des plus anciens temples du pays, empreint de sérénité."
+          "note": "Fondé au VIIe siècle par l'empereur tibétain Songtsen Gampo, à quelques minutes de route au nord de Paro. Il abrite des peintures murales."
+        },
+        {
+          "name": "Le Musée national (Ta Dzong)",
+          "note": "Installé depuis 1968 dans l'ancienne tour de guet qui domine le Rinpung Dzong, il présente l'art et le patrimoine du Bhoutan."
         }
       ],
       "hidden": [
         {
           "name": "Le col de Chele La",
-          "note": "Le plus haut col routier du pays, avec l'Himalaya en face. De quoi en perdre le souffle."
+          "note": "Un col routier entre les vallées de Paro et de Haa, couvert de drapeaux de prière. On y aperçoit le Jomolhari."
+        },
+        {
+          "name": "Le Drukgyel Dzong",
+          "note": "En haut de la vallée, ce dzong bâti en 1649 célébrait une victoire sur une invasion tibétaine. Presque détruit par un incendie au début des années 1950, il est en cours de restauration depuis 2016."
         }
       ],
-      "eat": "L'ema datshi, des piments au fromage : c'est le plat national.",
-      "getAround": "Avec guide et chauffeur (obligatoires).",
-      "tip": "Garde la rando du Nid du Tigre pour la fin du séjour, une fois bien acclimaté. Tes poumons te remercieront.",
+      "eat": "L'ema datshi, un ragoût de piments et de fromage : c'est le plat national. Avec, du riz rouge, qui pousse en altitude.",
+      "getAround": "En voiture avec guide et chauffeur, organisés par ton tour-opérateur agréé. Le Nid du Tigre, lui, se rejoint à pied.",
+      "tip": "Prends ton temps sur le sentier du Nid du Tigre : France Diplomatie rappelle que l'altitude peut avoir de sérieux effets sur l'organisme.",
       "photo": {
         "src": "/images/destinations/bhoutan/paro.jpg",
         "alt": "Le monastère de Taktsang, le Nid du Tigre, accroché à la falaise au-dessus de la vallée de Paro",
@@ -168,37 +177,46 @@
     },
     {
       "slug": "thimphou",
+      "index": true,
       "name": "Thimphou",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "tous"
       ],
-      "summary": "La seule capitale au monde sans feux de circulation, veillée par un Bouddha géant sur ses hauteurs. Elle avance un pied dans la tradition, l'autre dans la modernité.",
-      "sleep": "Dans le centre.",
+      "summary": "Une capitale sans feux de circulation, où la police règle le trafic, veillée par un grand Bouddha de bronze sur ses hauteurs. Le cœur politique et religieux du royaume.",
+      "sleep": "Dans le centre, autour de Norzin Lam, la rue principale, bordée de boutiques, de petits hôtels et de restaurants.",
       "see": [
         {
           "name": "Le Bouddha Dordenma",
-          "note": "Une statue géante qui veille, sereine, sur toute la vallée."
+          "note": "Un Bouddha de bronze doré qui domine l'entrée sud de la vallée, sur les ruines du palais de Kuensel Phodrang. Achevé en 2015, il abrite une foule de petits Bouddhas."
         },
         {
           "name": "Le Tashichho Dzong",
-          "note": "Le siège du gouvernement et du clergé, rien que ça."
+          "note": "Au nord de la ville, au bord du Wang Chu : salle du trône, bureaux du roi et du gouvernement, et résidence d'été du Je Khenpo et du corps monastique central."
         },
         {
           "name": "Le Memorial Chorten",
-          "note": "Les habitants viennent y tourner les moulins à prières. Prends le temps de les regarder faire."
+          "note": "Érigé en 1974 en mémoire du troisième roi. Chaque jour, des habitants âgés en font le tour dans le sens des aiguilles d'une montre et font tourner ses grands moulins à prières."
+        },
+        {
+          "name": "Le Simtokha Dzong",
+          "note": "Bâti au XVIIe siècle par Zhabdrung Ngawang Namgyal sur une crête au sud de Thimphou. Il abrite aujourd'hui un institut d'apprentissage du dzongkha."
         }
       ],
       "hidden": [
         {
-          "name": "Le marché du week-end",
-          "note": "Produits locaux et artisanat, pour goûter au quotidien des habitants."
+          "name": "La réserve de takins de Motithang",
+          "note": "Un ancien mini-zoo devenu réserve, pour voir le takin, l'animal national du Bhoutan."
+        },
+        {
+          "name": "Le temple de Changangkha",
+          "note": "Un temple ancien de la vallée de Thimphou, qui abrite une statue d'Avalokiteshvara aux mille bras."
         }
       ],
-      "eat": "Des momos et un thé au beurre (suja).",
-      "getAround": "Avec guide et chauffeur.",
-      "tip": "Dans les dzongs, tenue couvrante : manches longues et pas de chapeau.",
+      "eat": "Des momos, raviolis cuits à la vapeur, et la suja, le thé au beurre et au sel. Pour les produits frais, le Centenary Farmers Market, sous Chubachu, ouvre toute la semaine.",
+      "getAround": "Avec guide et chauffeur. En ville, il y a aussi des taxis et des bus urbains.",
+      "tip": "Méfie-toi des chiens errants, qui peuvent être agressifs le soir ou le matin s'ils sont en meute. En cas de morsure, file à l'hôpital le plus proche.",
       "photo": {
         "src": "/images/destinations/bhoutan/thimphou.jpg",
         "alt": "La statue géante du Bouddha Dordenma, sur les hauteurs de Thimphou",
@@ -211,37 +229,46 @@
     },
     {
       "slug": "punakha",
+      "index": true,
       "name": "Punakha",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une vallée chaude au confluent de deux rivières, avec le plus beau dzong du pays, murs blancs et balcons de bois sculpté. On a un faible pour elle.",
-      "sleep": "Dans la vallée.",
+      "summary": "Une vallée chaude au confluent de deux rivières, gardée par un dzong majestueux bâti au XVIIe siècle. Plus basse que Thimphou, elle reste douce en hiver.",
+      "sleep": "Dans la vallée de Punakha, autour de la ville ou près du dzong.",
       "see": [
         {
           "name": "Le Punakha Dzong",
-          "note": "Posé au confluent du Pho Chhu et du Mo Chhu. Le plus beau du pays, et on comprend pourquoi."
+          "note": "Posé entre la Pho Chhu et la Mo Chhu, c'est le deuxième plus ancien dzong du pays. On y entre par un pont de bois couvert, et le roi s'y est marié en 2011."
         },
         {
           "name": "Le col de Dochu La",
-          "note": "Sur la route : 108 chortens et l'Himalaya en toile de fond. Un arrêt magique."
+          "note": "Sur la route de Thimphou, un col semé de chortens commémoratifs, les Druk Wangyal Chortens. Au nord-est, les sommets enneigés de l'Himalaya."
         },
         {
           "name": "Le pont suspendu de Punakha",
-          "note": "L'un des plus longs du pays, à traverser sans te presser, au-dessus de la rivière."
+          "note": "Orné de drapeaux de prière, il enjambe la Pho Chhu entre le dzong et la ville. Les lamas l'empruntaient autrefois pour rejoindre le dzong sans se mouiller."
+        },
+        {
+          "name": "Le Chimi Lhakhang",
+          "note": "Le temple lié à Drukpa Kunley, le « fou divin ». Les couples qui espèrent un enfant viennent y chercher une bénédiction. On le rejoint à pied par les champs depuis Sopsokha."
         }
       ],
       "hidden": [
         {
-          "name": "Le Chimi Lhakhang",
-          "note": "Le temple du « fou divin », réputé pour la fertilité. Une adresse qui fait sourire."
+          "name": "Le Khamsum Yulley Namgyal Chorten",
+          "note": "Un chorten aux allures de pagode, bâti en 2004 à l'initiative de la reine mère pour la paix dans le monde. On y monte à pied depuis le pont de Yepaisa."
+        },
+        {
+          "name": "Le Punakha Dromche",
+          "note": "Ce festival annuel du dzong, vers février ou mars, rejoue une victoire sur les Tibétains. Le Je Khenpo y lance des oranges dans la Mo Chhu en offrande."
         }
       ],
-      "eat": "Le riz rouge du Bhoutan.",
-      "getAround": "Avec guide et chauffeur.",
-      "tip": "Punakha est plus bas et plus doux : c'est la bonne étape si tu viens en hiver.",
+      "eat": "Le riz, cultivé dans les vallées : le village de Ritsha est surnommé le « bol de riz » du Bhoutan. Goûte aussi le phaksha paa, du porc séché cuit aux piments.",
+      "getAround": "Avec guide et chauffeur, par la route de Thimphou, qui franchit le col de Dochu La.",
+      "tip": "Punakha est plus bas et plus doux : c'est la bonne étape si tu viens en hiver, quand le Je Khenpo et ses moines s'installent au dzong.",
       "photo": {
         "src": "/images/destinations/bhoutan/punakha.jpg",
         "alt": "Les murs blancs et les balcons de bois sculpté du Punakha Dzong",
@@ -254,6 +281,7 @@
     },
     {
       "slug": "centre-bumthang",
+      "index": true,
       "name": "Le centre (Phobjikha, Trongsa, Bumthang)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -273,7 +301,11 @@
         },
         {
           "name": "Les temples du Bumthang",
-          "note": "Jakar Dzong, Kurjey Lhakhang, Jambay Lhakhang et le monastère de Tamzhing : la région regorge de temples et de lieux sacrés."
+          "note": "Kurjey Lhakhang, où reposent les trois premiers rois, Jambay Lhakhang, l'un des deux plus anciens temples du pays, et le monastère de Tamzhing, grand centre nyingma."
+        },
+        {
+          "name": "Le Jakar Dzong",
+          "note": "Bâti en 1667, il veille sur Jakar, chef-lieu du Bumthang, ville réputée dans tout le pays pour ses lainages tissés aux couleurs vives, les yathra."
         }
       ],
       "hidden": [
@@ -286,7 +318,7 @@
           "note": "L'ancienne tour de guet qui veille sur le dzong a été transformée en musée."
         }
       ],
-      "eat": "Les puta, nouilles de sarrasin, et les khuli, galettes de sarrasin : deux spécialités du Bumthang, terre de sarrasin et de blé.",
+      "eat": "Les puta, des nouilles de sarrasin : le Bumthang est une terre de blé et de sarrasin, qui produit aussi du miel et des produits laitiers.",
       "getAround": "Toujours avec guide et chauffeur. On rejoint la région depuis Punakha par la route latérale, le grand axe routier du pays.",
       "tip": "Pour voir les grues à Phobjikha, viens entre fin octobre et mi-février. Pour le tshechu de Jakar, le festival religieux, vise la mi-octobre."
     }
