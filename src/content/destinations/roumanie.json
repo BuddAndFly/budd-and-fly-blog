@@ -148,45 +148,51 @@
   "cities": [
     {
       "slug": "brasov",
+      "index": true,
       "name": "Brasov et le château de Bran",
       "nights": "3 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Une ville saxonne au pied des Carpates, dont la place du Conseil s'étire sous le mont Tâmpa boisé. Le meilleur point de départ pour les châteaux et les citadelles de Transylvanie.",
+      "summary": "Une ville saxonne au pied des Carpates, dont la place du Conseil s'étire sous le mont Tâmpa boisé. Une bonne base pour rayonner vers les châteaux et les églises fortifiées des environs.",
       "story": [
-        "Au pied des Carpates, cette ville saxonne étire sa place du Conseil sous le mont Tâmpa boisé. Au cœur de la vieille ville, l'Église noire impose sa silhouette : c'est la plus grande église gothique de la région. Pour la vue sur les toits, grimpe au mont Tâmpa, en téléphérique ou à pied.",
-        "Brasov est le meilleur point de départ pour les châteaux et les citadelles de Transylvanie. À 30 minutes, le château de Bran est celui de la légende de Dracula : frissons de rigueur. À Sinaia, le château de Peleș, château royal à la déco foisonnante, laisse bouche bée. Et la citadelle paysanne de Prejmer, église fortifiée classée à l'Unesco, est souvent bien plus calme que Bran."
+        "Au pied des Carpates, la ville saxonne étire sa place du Conseil sous le mont Tâmpa boisé. Autour de l'ancienne maison du Conseil, qui abrite aujourd'hui le musée d'histoire du comté, s'alignent des maisons des XVIIIe et XIXe siècles. Tout près se dresse l'Église noire, principal monument gothique de Roumanie, achevée en 1477 : c'est la fumée du grand incendie de 1689 qui a noirci ses murs et lui a donné son nom.",
+        "Pour embrasser la vieille ville d'un regard, grimpe au mont Tâmpa en téléphérique ou par le sentier en lacets. La montagne est en grande partie une réserve naturelle, où vivent aussi des ours. File ensuite à 25 km au sud-ouest, au château de Bran. On le présente comme celui de Dracula, même si son lien avec Vlad l'Empaleur reste ténu. À l'intérieur, place au mobilier et aux œuvres réunis par la reine Marie.",
+        "Dans les environs, l'église fortifiée de Prejmer, fondée par les chevaliers Teutoniques et classée à l'Unesco, se parcourt de salle en salle le long de son enceinte, jusqu'aux remparts. Et à Sinaia, le château de Peleș, palais néo-Renaissance construit pour le roi Carol Ier, aligne des salles richement meublées aux styles florentin, turc, mauresque ou français."
       ],
-      "sleep": "Dans le centre historique, autour de la place du Conseil.",
+      "sleep": "Dans le centre historique, autour de la place du Conseil, pour tout faire à pied. Ou à Poiana Brașov, la station de montagne de la ville, surtout en hiver pour le ski.",
       "see": [
         {
+          "name": "La place du Conseil",
+          "note": "Le cœur de la vieille ville, bordé de maisons des XVIIIe et XIXe siècles. Au centre, l'ancienne maison du Conseil abrite le musée d'histoire du comté de Brașov."
+        },
+        {
           "name": "L'Église noire",
-          "note": "La plus grande église gothique de la région, imposante au cœur de la vieille ville."
+          "note": "Le principal monument gothique de Roumanie, achevé en 1477. Elle doit son nom à la fumée du grand incendie de 1689, qui a noirci ses murs."
         },
         {
           "name": "Le mont Tâmpa",
-          "note": "En téléphérique ou à pied, pour la vue sur les toits de la ville."
+          "note": "En téléphérique ou par le sentier en lacets, pour la vue sur la vieille ville. La montagne est en grande partie une réserve naturelle, où vivent aussi des ours."
         },
         {
           "name": "Le château de Bran",
-          "note": "Celui de la légende de Dracula, à 30 minutes. Frissons de rigueur."
+          "note": "À 25 km au sud-ouest, présenté comme le château de Dracula, même si son lien avec Vlad l'Empaleur reste ténu. On y voit le mobilier et les œuvres réunis par la reine Marie."
         }
       ],
       "hidden": [
         {
           "name": "La citadelle paysanne de Prejmer",
-          "note": "Une église fortifiée classée à l'Unesco, souvent bien plus calme que Bran."
+          "note": "Une église fortifiée fondée par les chevaliers Teutoniques, classée à l'Unesco. On parcourt les salles et les couloirs de son enceinte jusqu'aux remparts."
         },
         {
           "name": "Le château de Peleș",
-          "note": "À Sinaia, un château royal à la déco foisonnante, qui laisse bouche bée."
+          "note": "À Sinaia, le palais néo-Renaissance construit pour le roi Carol Ier. Ses salles richement meublées déclinent les styles florentin, turc, mauresque ou français."
         }
       ],
-      "eat": "Les sarmale (chou farci) et les papanași, des beignets à la crème et à la confiture.",
-      "getAround": "À pied, puis en bus ou en voiture pour Bran et Sinaia.",
-      "tip": "Les ours vivent dans les Carpates et s'approchent parfois des villes. Ne les nourris jamais et suis les consignes locales.",
+      "eat": "Les sarmale, feuilles de chou farcies, et les papanași, beignets au fromage frais nappés de crème et de confiture.",
+      "getAround": "À pied dans le centre, bus urbains jusqu'à Poiana Brașov. Train pour Sinaia, voiture pour Bran et Prejmer. La gare de Brașov est reliée à la plupart des villes du pays.",
+      "tip": "France Diplomatie le rappelle : les ours sont nombreux, jusque dans des lieux très fréquentés comme Sinaia. Ne t'en approche pas, ne les nourris jamais et laisse-leur de l'espace.",
       "photo": {
         "src": "/images/destinations/roumanie/brasov.jpg",
         "alt": "La place du Conseil de Brașov au pied du mont Tâmpa boisé",
@@ -199,41 +205,51 @@
     },
     {
       "slug": "sibiu",
+      "index": true,
       "name": "Sibiu et Sighișoara",
       "nights": "2 à 3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Deux bijoux saxons : Sibiu et ses toits rouges qui ont des « yeux », Sighișoara et sa citadelle médiévale encore habitée. Comme une plongée dans un livre de contes.",
+      "summary": "Deux bijoux saxons : Sibiu et ses toits qui ont des « yeux », Sighișoara et sa citadelle médiévale encore habitée. Comme une plongée dans un livre de contes.",
       "story": [
-        "Deux bijoux saxons, comme une plongée dans un livre de contes. À Sibiu, la Grande Place est bordée de toits rouges qui ont des « yeux », et le pont des Menteurs se trouve juste à côté. Près de la ville, le musée en plein air ASTRA disperse des maisons traditionnelles dans une forêt, pour une jolie balade.",
-        "Sur la route entre les deux villes, les églises fortifiées saxonnes de Biertan et Viscri se découvrent au fil des villages. À Sighișoara, la citadelle médiévale, classée à l'Unesco, est encore habitée, avec sa tour de l'Horloge. Un vrai voyage dans le temps."
+        "Deux bijoux saxons, comme une plongée dans un livre de contes. Sur la Grande Place de Sibiu, lève la tête : les lucarnes des toits, les fameux « yeux de Sibiu », servaient à aérer les greniers. La tour du Conseil mène à la Petite Place, où le pont des Menteurs, en fonte, date de 1859. Pour la peinture européenne du XVe au XVIIIe siècle et les livres anciens, pousse la porte du musée Brukenthal, ouvert au public en 1817 dans le palais du baron.",
+        "Sighișoara garde une citadelle médiévale encore habitée, classée à l'Unesco, où est né Vlad III l'Empaleur. Sa tour de l'Horloge abrite aujourd'hui un musée d'histoire. Dans la campagne alentour, les églises fortifiées saxonnes classées à l'Unesco t'attendent : Biertan, à l'est de Mediaș, avec ses trois enceintes reliées par des tours, et Viscri, au nord-ouest de Rupea.",
+        "Pour une pause au vert, le musée en plein air ASTRA disperse dans la forêt de Dumbrava, au sud de Sibiu, des maisons, des ateliers et des moulins de la Roumanie d'avant l'industrie. À Sighișoara, grimpe l'escalier couvert des Écoliers, bâti en 1642, jusqu'à l'église de la Colline : ses fresques des XIVe au XVIe siècles ont été dégagées en 1934."
       ],
       "sleep": "Dans la vieille ville de Sibiu, ou au cœur de la citadelle de Sighișoara.",
       "see": [
         {
           "name": "La Grande Place de Sibiu",
-          "note": "Bordée de toits rouges et, juste à côté, le pont des Menteurs."
+          "note": "Lève la tête : les lucarnes des toits, les « yeux de Sibiu », servaient à aérer les greniers. La tour du Conseil mène à la Petite Place et à son pont des Menteurs, en fonte, daté de 1859."
+        },
+        {
+          "name": "Le musée Brukenthal",
+          "note": "Ouvert au public en 1817 dans le palais du baron Samuel von Brukenthal : peinture européenne du XVe au XVIIIe siècle et bibliothèque de livres anciens."
         },
         {
           "name": "La citadelle de Sighișoara",
-          "note": "Classée à l'Unesco, avec sa tour de l'Horloge. Un vrai voyage dans le temps."
+          "note": "Une citadelle médiévale encore habitée, classée à l'Unesco, où est né Vlad III l'Empaleur. Sa tour de l'Horloge abrite un musée d'histoire."
         },
         {
           "name": "Les églises fortifiées saxonnes",
-          "note": "Biertan et Viscri, sur la route entre les deux villes, à découvrir au fil des villages."
+          "note": "Biertan, à l'est de Mediaș, et Viscri, au nord-ouest de Rupea, classées à l'Unesco. À Biertan, trois enceintes reliées par des tours entourent l'église."
         }
       ],
       "hidden": [
         {
           "name": "Le musée en plein air ASTRA",
-          "note": "Des maisons traditionnelles dispersées dans une forêt, près de Sibiu. Une jolie balade."
+          "note": "Dans la forêt de Dumbrava, au sud de Sibiu, des maisons, ateliers et moulins de la Roumanie d'avant l'industrie. On y va en voiture, en bus ou en tram."
+        },
+        {
+          "name": "L'escalier des Écoliers et l'église de la Colline",
+          "note": "À Sighișoara, un escalier couvert bâti en 1642 monte à l'église de la Colline. À l'intérieur, des fresques des XIVe au XVIe siècles, dégagées en 1934."
         }
       ],
-      "eat": "La ciorbă, une soupe aigre, et le fromage de montagne.",
-      "getAround": "Train ou bus entre les villes, voiture pour les villages saxons.",
-      "tip": "Passe une nuit à Viscri ou à Biertan pour profiter des villages saxons au calme, une fois les visiteurs repartis.",
+      "eat": "La ciorbă, soupe aigre aux nombreuses variantes : de burtă (aux tripes), de perișoare (aux boulettes) ou aux haricots et à la viande fumée.",
+      "getAround": "Train ou bus entre les villes. Voiture pour Biertan et Viscri : on rejoint Viscri par une route non goudronnée. À Sibiu, bus ou tram pour le musée ASTRA.",
+      "tip": "À Viscri, des maisons saxonnes du XVIIIe siècle ont été restaurées et transformées en maisons d'hôtes : de quoi passer une nuit au village.",
       "photo": {
         "src": "/images/destinations/roumanie/sibiu.jpg",
         "alt": "Les toits rouges et la tour du Conseil autour de la Grande Place de Sibiu",
@@ -246,6 +262,7 @@
     },
     {
       "slug": "bucarest",
+      "index": true,
       "name": "Bucarest",
       "nights": "2 nuits",
       "for": [
@@ -254,33 +271,42 @@
       ],
       "summary": "Une capitale de contrastes, entre églises orthodoxes, architecture Belle Époque et démesure de l'ère Ceaușescu. Une étape courte, mais pleine de surprises.",
       "story": [
-        "Églises orthodoxes, architecture Belle Époque et démesure de l'ère Ceaușescu : la capitale est une étape courte, mais pleine de surprises. Le palais du Parlement, l'un des plus grands bâtiments du monde, se visite en visite guidée sur réservation, avec ta pièce d'identité. Une démesure à voir.",
-        "Change d'échelle à la librairie Cărturești Carusel, lumineuse, dans un bâtiment restauré tout de blanc : on y entre pour un livre, on y reste une heure. Le musée du Village réunit en un seul lieu des maisons traditionnelles venues de tout le pays. Et pour une parenthèse au charme d'un autre temps, glisse-toi dans le passage Macca-Vilacrosse, galerie couverte Belle Époque."
+        "Églises orthodoxes, architecture Belle Époque et démesure de l'ère Ceaușescu : la capitale est une étape courte, mais pleine de surprises. Commence par le palais du Parlement, voulu par Ceaușescu et bâti de 1984 à 1997. Il abrite le Parlement et un musée d'art contemporain, et des visites guidées y sont proposées en plusieurs langues.",
+        "Changement de décor à l'Athénée roumain, salle de concert ronde à coupole inaugurée en 1888 : une fresque court sur son mur circulaire et déroule l'histoire du pays, de la conquête de la Dacie à 1918. Le musée du Village, dans le parc du Roi-Michel-Ier, rassemble en plein air des maisons paysannes du XVIIe au XXe siècle, venues de tout le pays. Puis flâne dans la vieille ville, autour de Lipscani, ancien quartier marchand en partie piéton, près des ruines de la Vieille Cour princière : ses rues portent encore des noms de métiers.",
+        "Dans ce même quartier, deux haltes plus discrètes. Le passage Macca-Vilacrosse, achevé en 1891 et couvert de verre jaunâtre, relie l'avenue de la Victoire à la rue Lipscani. Le monastère Stavropoleos, petite église de 1724 en style brâncovenesc, fait entendre la musique byzantine de son chœur et garde des icônes et des fresques sauvées d'églises démolies."
       ],
       "sleep": "Dans la vieille ville (Lipscani) ou près de la place de la Révolution.",
       "see": [
         {
           "name": "Le palais du Parlement",
-          "note": "L'un des plus grands bâtiments du monde, une démesure à voir. Visite guidée sur réservation, avec ta pièce d'identité."
+          "note": "Voulu par Ceaușescu et bâti de 1984 à 1997, il abrite le Parlement et un musée d'art contemporain. Des visites guidées sont proposées en plusieurs langues."
         },
         {
-          "name": "La librairie Cărturești Carusel",
-          "note": "Une librairie lumineuse, dans un bâtiment restauré tout de blanc. On y entre pour un livre, on y reste une heure."
+          "name": "L'Athénée roumain",
+          "note": "Une salle de concert ronde à coupole, inaugurée en 1888. Une fresque court sur son mur circulaire et raconte l'histoire du pays, de la conquête de la Dacie à 1918."
         },
         {
           "name": "Le musée du Village",
-          "note": "Des maisons traditionnelles venues de tout le pays, réunies en un seul lieu."
+          "note": "Dans le parc du Roi-Michel-Ier, un musée en plein air de maisons paysannes du XVIIe au XXe siècle, venues de Transylvanie, du Maramureș, de Moldavie ou de Dobroudja."
+        },
+        {
+          "name": "La vieille ville (Lipscani)",
+          "note": "L'ancien quartier marchand, en partie piéton, près des ruines de la Vieille Cour princière. Les rues portent encore des noms de métiers, comme Blănari, la rue des fourreurs."
         }
       ],
       "hidden": [
         {
           "name": "Le passage Macca-Vilacrosse",
-          "note": "Une galerie couverte Belle Époque, au charme d'un autre temps."
+          "note": "Un passage couvert de verre jaunâtre, achevé en 1891, entre l'avenue de la Victoire et la rue Lipscani. Il est classé monument historique."
+        },
+        {
+          "name": "Le monastère Stavropoleos",
+          "note": "Une petite église de 1724 en style brâncovenesc, près de Lipscani. Son chœur chante la musique byzantine, et l'on y garde icônes et fresques sauvées d'églises démolies."
         }
       ],
-      "eat": "Les mici, de petites saucisses grillées, avec une bière locale.",
-      "getAround": "Métro et VTC par application.",
-      "tip": "Un ou deux jours suffisent : le cœur du voyage, c'est la Transylvanie.",
+      "eat": "Les mici, petites saucisses grillées de bœuf, d'agneau et de porc, servies avec de la moutarde.",
+      "getAround": "Le métro pour traverser la ville, à pied dans la vieille ville. Pour un taxi, préfère un VTC par application : France Diplomatie déconseille les taxis jaunes, aux compteurs parfois trafiqués.",
+      "tip": "France Diplomatie conseille d'éviter le quartier de Ferentari et signale les pickpockets : garde ton sac devant toi, dans les transports comme dans les églises.",
       "photo": {
         "src": "/images/destinations/roumanie/bucarest.jpg",
         "alt": "Le palais du Parlement sous un ciel bleu, à Bucarest",
@@ -293,41 +319,51 @@
     },
     {
       "slug": "maramures-bucovine",
+      "index": true,
       "name": "Maramureș et Bucovine",
       "nights": "3 à 4 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Le nord rural, ses églises en bois au clocher effilé, ses monastères aux fresques extérieures et des traditions toujours vivantes. Un voyage dans le temps, coup de cœur assuré.",
+      "summary": "Le nord rural, ses églises en bois au clocher effilé, ses monastères aux fresques extérieures et des traditions toujours vivantes. Un voyage dans le temps, du Maramureș à la Bucovine.",
       "story": [
-        "Le nord rural est un voyage dans le temps, entre églises en bois, monastères aux fresques extérieures et traditions toujours vivantes. Dans le Maramureș, les églises en bois classées à l'Unesco, comme Bârsana ou Surdești, pointent leurs clochers effilés vers le ciel. À Săpânța, le cimetière joyeux aligne des croix peintes de couleurs vives, avec des épitaphes pleines d'humour : émouvant et drôle à la fois.",
-        "Côté Bucovine, les monastères peints couvrent des murs entiers de fresques : Voroneț et son bleu, Sucevița, Moldovița. Et à Vișeu de Sus, monte à bord du train à vapeur de la Vaser, sur une ligne forestière, au rythme lent de la vapeur."
+        "Le nord rural est un voyage dans le temps, entre églises en bois, monastères aux fresques extérieures et traditions toujours vivantes. Dans le Maramureș, huit églises en bois sont classées à l'Unesco, comme Bârsana ou Șurdești : bâties en épais rondins du XVIIe au XIXe siècle, elles dressent de hauts clochers effilés. À Săpânța, le cimetière joyeux aligne des croix de chêne peintes de couleurs vives, qui racontent souvent avec humour la vie des défunts. La première épitaphe y a été sculptée en 1935 par Stan Ioan Pătraș.",
+        "Côté Bucovine, huit églises sont classées à l'Unesco pour leurs fresques extérieures. Parmi les monastères peints, Voroneț est célèbre pour son bleu intense, le « bleu de Voroneț », et Sucevița et Moldovița ne sont pas en reste. Le monastère de Putna, consacré en 1470, a été fondé par Étienne le Grand, qui y repose. C'est aussi le point de départ de la Via Transilvanica, un sentier de grande randonnée.",
+        "Pour prendre le temps, monte à Vișeu de Sus dans le train à vapeur de la Vaser : ce chemin de fer forestier remonte la vallée, ses locomotives brûlent les chutes de bois, et des trains de voyageurs vont jusqu'à Paltin au printemps et en été. Autre halte, l'église d'Arbore, bâtie en 1502 par Luca Arbore, fait elle aussi partie des églises de Moldavie classées à l'Unesco."
       ],
-      "sleep": "Dans une pension familiale de village, pour partager le quotidien.",
+      "sleep": "Dans les pensions des villages du Maramureș, puis à Gura Humorului ou à Suceava pour les monastères de Bucovine.",
       "see": [
         {
           "name": "Les églises en bois du Maramureș",
-          "note": "Classées à l'Unesco, comme Bârsana ou Surdești, avec leurs clochers effilés pointés vers le ciel."
+          "note": "Huit sont classées à l'Unesco, comme Bârsana ou Șurdești. Bâties en épais rondins du XVIIe au XIXe siècle, elles dressent de hauts clochers effilés."
         },
         {
           "name": "Le cimetière joyeux de Săpânța",
-          "note": "Des croix peintes de couleurs vives, avec des épitaphes pleines d'humour. Émouvant et drôle à la fois."
+          "note": "Des croix de chêne peintes de couleurs vives racontent, souvent avec humour, la vie des défunts. La première épitaphe a été sculptée en 1935 par Stan Ioan Pătraș."
         },
         {
           "name": "Les monastères peints de Bucovine",
-          "note": "Voroneț et son bleu, Sucevița, Moldovița : des murs entiers couverts de fresques."
+          "note": "Huit églises de Bucovine sont classées à l'Unesco pour leurs fresques extérieures. Voroneț est célèbre pour son bleu intense ; Sucevița et Moldovița complètent le trio."
+        },
+        {
+          "name": "Le monastère de Putna",
+          "note": "Fondé par Étienne le Grand, qui y repose, et consacré en 1470. C'est aussi le point de départ de la Via Transilvanica, un sentier de grande randonnée."
         }
       ],
       "hidden": [
         {
           "name": "Le train à vapeur de la Vaser",
-          "note": "Une ligne forestière, à Vișeu de Sus, au rythme lent de la vapeur."
+          "note": "À Vișeu de Sus, un chemin de fer forestier remonte la vallée de la Vaser. Ses locomotives brûlent les chutes de bois ; des trains de voyageurs vont jusqu'à Paltin au printemps et en été."
+        },
+        {
+          "name": "L'église d'Arbore",
+          "note": "Bâtie en 1502 par Luca Arbore, cette église fait partie des huit églises de Moldavie classées à l'Unesco pour leurs fresques."
         }
       ],
-      "eat": "La cuisine des pensions : soupes, mămăligă (polenta) et țuică (eau-de-vie de prune).",
-      "getAround": "Voiture indispensable.",
-      "tip": "Dans les monastères, couvre tes épaules et tes jambes. Souvent, des jupes sont prêtées à l'entrée.",
+      "eat": "Les soupes aigres (ciorbă), la mămăligă, polenta de maïs, et la țuică, eau-de-vie de prune considérée comme la boisson nationale.",
+      "getAround": "La voiture, le plus libre pour relier villages et monastères. En train, la ligne de Sighetu Marmației dessert Vișeu de Jos, à 4 km de Vișeu de Sus.",
+      "tip": "Săpânța est à moins d'un kilomètre de l'Ukraine : France Diplomatie conseille d'éviter les abords de cette frontière, ou d'y redoubler de vigilance.",
       "photo": {
         "src": "/images/destinations/roumanie/maramures-bucovine.jpg",
         "alt": "Les fresques extérieures du monastère de Voroneț, en Bucovine",
@@ -340,86 +376,98 @@
     },
     {
       "slug": "delta-du-danube",
+      "index": true,
       "name": "Le delta du Danube (Tulcea, Sulina)",
       "nights": "2 à 3 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Un labyrinthe de canaux, de roseaux et de lacs où les pélicans se comptent par colonies : le delta du Danube est un autre monde. Classé à l'Unesco, il se découvre lentement, au rythme du bateau.",
+      "summary": "Un labyrinthe de canaux, de roseaux et de lacs où vivent le pélican blanc et le pélican frisé : le delta du Danube est un autre monde. Classé à l'Unesco, il se découvre lentement, au rythme du bateau.",
       "story": [
-        "Canaux, roseaux et lacs dessinent un labyrinthe classé à l'Unesco : un autre monde, qui se découvre lentement. Le meilleur moyen de l'explorer, ce sont les canaux en bateau, à glisser entre roseaux et lacs, à l'affût des oiseaux. Plus de trois cents espèces y vivent ou y passent, dont le pélican blanc et le pélican frisé. Voir les pélicans décoller en groupe au-dessus des roseaux, c'est un moment rare.",
-        "Au point le plus à l'est du pays, Sulina, petite ville portuaire à l'embouchure du bras de Sulina, garde son phare et son cimetière, qui rappellent la Commission européenne du Danube. Plus ancienne réserve naturelle de Roumanie, la forêt de Letea mêle chênes couverts de lianes, dunes et chevaux à demi sauvages. Enfin, les Lipovènes, descendants de vieux-croyants russes venus au XVIIIe siècle, gardent leurs traditions dans leurs villages lipovènes de pêcheurs."
+        "Canaux, roseaux et lacs dessinent un labyrinthe classé à l'Unesco : un autre monde, qui se découvre lentement. Les excursions sur les canaux en bateau partent de Tulcea : tu glisses entre roseaux et lacs, à l'affût des oiseaux : plus de trois cents espèces y passent l'été. Parmi elles, les pélicans, le blanc et le frisé ; ce dernier arrive en général en mars et repart fin août.",
+        "Au point le plus à l'est du pays, la petite ville portuaire de Sulina, à l'embouchure du bras du même nom, garde son phare et son cimetière, souvenirs de la Commission européenne du Danube. Au bout du bras sud, près de la mer Noire, Sfântu Gheorghe est un ancien village de pêcheurs : ses habitants pêchent et guident les visiteurs dans les canaux, et un festival de cinéma indépendant s'y tient.",
+        "Pour t'éloigner encore, la forêt de Letea, plus ancienne réserve naturelle de Roumanie, créée en 1938 entre les bras de Sulina et de Chilia, mêle arbres couverts de lianes, dunes de sable et chevaux à demi sauvages. Dans les villages lipovènes vivent les descendants de vieux-croyants russes arrivés au XVIIIe siècle, qui ont gardé de fortes traditions religieuses."
       ],
       "sleep": "À Tulcea, la porte du delta, puis dans une pension d'un village du delta ou à Sulina, au bout du fleuve.",
       "see": [
         {
           "name": "Les canaux en bateau",
-          "note": "Le meilleur moyen de découvrir le delta : glisser entre roseaux et lacs, à l'affût des oiseaux. Plus de trois cents espèces y vivent ou y passent."
+          "note": "Tulcea est le point de départ des excursions. Tu glisses entre roseaux et lacs, à l'affût des oiseaux : plus de trois cents espèces y passent l'été."
         },
         {
           "name": "Les pélicans",
-          "note": "Le pélican blanc et le pélican frisé vivent dans le delta. Les voir décoller en groupe au-dessus des roseaux, c'est un moment rare."
+          "note": "Le pélican blanc et le pélican frisé font partie des oiseaux du delta. Le pélican frisé y arrive en général en mars et repart fin août."
         },
         {
           "name": "Sulina",
           "note": "La petite ville portuaire à l'embouchure du bras de Sulina, au point le plus à l'est du pays. Son phare et son cimetière rappellent la Commission européenne du Danube."
+        },
+        {
+          "name": "Sfântu Gheorghe",
+          "note": "Un ancien village de pêcheurs au bout du bras sud du Danube, près de la mer Noire. On y pêche, on y guide les visiteurs dans les canaux, et un festival de cinéma indépendant s'y tient."
         }
       ],
       "hidden": [
         {
           "name": "La forêt de Letea",
-          "note": "La plus ancienne réserve naturelle de Roumanie : des chênes couverts de lianes, des dunes et des chevaux à demi sauvages."
+          "note": "La plus ancienne réserve naturelle de Roumanie, créée en 1938 entre les bras de Sulina et de Chilia : des arbres couverts de lianes, des dunes et des chevaux à demi sauvages."
         },
         {
           "name": "Les villages lipovènes",
-          "note": "Les Lipovènes descendent de vieux-croyants russes venus au XVIIIe siècle. Leurs villages de pêcheurs gardent leurs traditions."
+          "note": "Les Lipovènes, vieux-croyants russes, ont quitté la Russie au XVIIIe siècle pour s'installer notamment dans le delta. Ils ont gardé de fortes traditions religieuses."
         }
       ],
       "eat": "La ciorbă de pește « comme dans le delta », une soupe de poisson préparée à l'eau du Danube, et la saramură, la carpe en saumure.",
-      "getAround": "Jusqu'à Tulcea en bus ou en voiture. Ensuite, tout se fait en bateau : vers Sulina et les villages, puis en barque dans les petits canaux.",
-      "tip": "Emporte un bon répulsif : dans les marais, les moustiques ne te lâcheront pas en été."
+      "getAround": "Train, bus ou voiture jusqu'à Tulcea, où s'arrêtent le rail et les routes goudronnées. Ensuite, tout se fait en bateau, vers Sulina, Sfântu Gheorghe et les villages.",
+      "tip": "Le bras de Chilia marque la frontière ukrainienne : France Diplomatie conseille d'en éviter les abords. En été, prends un répulsif, la fièvre du Nil occidental circule."
     },
     {
       "slug": "cluj-napoca",
+      "index": true,
       "name": "Cluj-Napoca et Turda",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "experimentateur"
       ],
-      "summary": "Une ville étudiante pleine de vie, des églises gothiques et une mine de sel spectaculaire à deux pas : Cluj est la capitale officieuse de la Transylvanie. Un bon point de départ ou d'arrivée pour un road trip transylvain.",
+      "summary": "Une ville étudiante pleine de vie, une grande église gothique et une mine de sel spectaculaire tout près : Cluj est la capitale officieuse de la Transylvanie. Un bon point de départ ou d'arrivée pour un road trip transylvain.",
       "story": [
-        "Ville étudiante pleine de vie, capitale officieuse de la Transylvanie, Cluj est un bon point de départ ou d'arrivée pour un road trip transylvain. Son cœur bat place Unirii, autour de l'église Saint-Michel, gothique, du XIVe siècle, et de la statue du roi Matthias Corvin, né à Cluj. Pour souffler entre deux visites, le jardin botanique et le parc central forment deux bulles de verdure en ville.",
-        "À deux pas, la mine de sel de Turda, la Salina Turda, a été aménagée pour la visite, avec un lac souterrain et un ascenseur panoramique : un décor qu'on n'imagine pas. À quelques kilomètres de Turda, les gorges de Turda forment un canyon taillé dans le calcaire, aux parois très hautes, une réserve naturelle à explorer à pied. Autre visite, le parc ethnographique Romulus Vuia, musée en plein air installé dans la forêt de Hoia, garde des pièces dont certaines remontent au XVIIe siècle."
+        "Ville étudiante pleine de vie, capitale officieuse de la Transylvanie, Cluj est un bon point de départ ou d'arrivée pour un road trip transylvain. Tout commence place Unirii : l'autel de l'église Saint-Michel, gothique, a été inauguré en 1390, et la statue équestre du roi Matthias Corvin, né à Cluj, s'y dresse depuis 1902. Sur la même place, le palais Bánffy, baroque, abrite le musée national d'art, avec des peintres roumains comme Nicolae Grigorescu ou Ștefan Luchian.",
+        "Pour souffler, le jardin botanique, fondé en 1872, cache un jardin japonais et un jardin romain, et le parc central, au bord du Someșul Mic, entoure un lac avec une île. Puis cap sur Turda : ouverte au public en 1992, la mine de sel de Turda, la Salina Turda, se descend en ascenseur. En bas t'attendent une grande roue et un lac souterrain, où l'on peut louer des barques.",
+        "À 6 km à l'ouest de Turda, les gorges de Turda forment une réserve naturelle : un canyon taillé dans le calcaire, aux parois hautes jusqu'à 300 m, à explorer à pied. De retour à Cluj, le parc ethnographique Romulus Vuia, musée en plein air ouvert en 1929 dans la forêt de Hoia, garde des pièces dont les plus anciennes datent de 1678."
       ],
       "sleep": "Dans le centre historique, autour de la place Unirii, pour tout faire à pied.",
       "see": [
         {
           "name": "La place Unirii et l'église Saint-Michel",
-          "note": "Le cœur de la ville, avec son église gothique du XIVe siècle et la statue du roi Matthias Corvin, né à Cluj."
+          "note": "Le cœur de la ville. L'autel de l'église gothique a été inauguré en 1390, et la statue équestre du roi Matthias Corvin, né à Cluj, s'y dresse depuis 1902."
+        },
+        {
+          "name": "Le palais Bánffy",
+          "note": "Sur la place Unirii, un palais baroque bâti en 1774 et 1775. Il abrite le musée national d'art, avec des peintres roumains comme Nicolae Grigorescu ou Ștefan Luchian."
         },
         {
           "name": "La mine de sel de Turda (Salina Turda)",
-          "note": "Une ancienne mine de sel aménagée pour la visite, avec un lac souterrain et un ascenseur panoramique. Un décor qu'on n'imagine pas."
+          "note": "Ouverte au public en 1992, cette ancienne mine de sel se descend en ascenseur. En bas, une grande roue et un lac souterrain où l'on peut louer des barques."
         },
         {
           "name": "Le jardin botanique et le parc central",
-          "note": "Deux bulles de verdure en ville, parfaites pour souffler entre deux visites."
+          "note": "Le jardin botanique, fondé en 1872, cache un jardin japonais et un jardin romain. Le parc central, au bord du Someșul Mic, entoure un lac avec une île."
         }
       ],
       "hidden": [
         {
           "name": "Les gorges de Turda",
-          "note": "À quelques kilomètres de Turda, un canyon taillé dans le calcaire, avec des parois très hautes. Une réserve naturelle à explorer à pied."
+          "note": "À 6 km à l'ouest de Turda, un canyon taillé dans le calcaire, aux parois hautes jusqu'à 300 m. Une réserve naturelle à explorer à pied."
         },
         {
           "name": "Le parc ethnographique Romulus Vuia",
-          "note": "Un musée ethnographique en plein air, dans la forêt de Hoia, dont certaines pièces remontent au XVIIe siècle."
+          "note": "Un musée ethnographique en plein air, ouvert en 1929 dans la forêt de Hoia. Ses plus anciennes pièces datent de 1678."
         }
       ],
-      "eat": "Les sarmale à la transylvaine, cuits avec de la viande fumée, et en dessert les papanași, beignets au fromage frais nappés de confiture et de crème.",
-      "getAround": "À pied dans le centre. Aéroport, trains et bus vers le reste du pays. Voiture ou bus pour Turda.",
+      "eat": "Les sarmale à la transylvaine, avec du porc fumé glissé entre les choux farcis, et en dessert les papanași, beignets au fromage frais nappés de crème et de confiture.",
+      "getAround": "À pied dans le centre. L'aéroport est à 9 km à l'est, et trains et bus relient le reste du pays. Voiture pour Turda et ses gorges.",
       "tip": "Garde une journée pour Turda : la mine de sel et les gorges, à quelques kilomètres l'une de l'autre, se combinent très bien."
     }
   ],
