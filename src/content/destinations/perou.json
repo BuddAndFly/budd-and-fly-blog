@@ -153,41 +153,51 @@
   "cities": [
     {
       "slug": "lima",
+      "index": true,
       "name": "Lima",
       "nights": "1 à 2 nuits",
       "for": [
         "experimentateur",
         "technofluenceur"
       ],
-      "summary": "Une capitale posée sur ses falaises au bord du Pacifique, réputée pour être l'une des meilleures tables du continent. Autant dire qu'on y vient aussi pour manger.",
+      "summary": "Une capitale posée sur les falaises de la Costa Verde, au bord du Pacifique, reconnue comme la capitale gastronomique des Amériques. Autant dire qu'on y vient aussi pour manger.",
       "story": [
-        "Une capitale posée sur ses falaises au bord du Pacifique, réputée pour être l'une des meilleures tables du continent : autant dire qu'on y vient aussi pour manger. En journée, parcours le centre historique, entre la place d'Armes, la cathédrale et le couvent San Francisco avec ses catacombes.",
-        "Avant de partir sur les traces des civilisations précolombiennes, le musée Larco en offre la meilleure introduction. Puis flâne jusqu'au soir à Barranco, le quartier bohème, ses maisons colorées et son pont des Soupirs. Et en plein Miraflores, surprise : la Huaca Pucllana, une pyramide en adobe, surgit au milieu de la ville."
+        "Ici, on vient aussi pour manger : Lima est reconnue comme la capitale gastronomique des Amériques, posée sur les falaises de la Costa Verde, au bord du Pacifique. Commence de jour par le centre historique, classé à l'Unesco : la place d'Armes, la cathédrale, les balcons de bois, puis le couvent San Francisco, dont les catacombes furent le cimetière de l'époque coloniale.",
+        "Le musée Larco, musée privé d'art précolombien installé dans une demeure du XVIIIe siècle à Pueblo Libre, prépare bien la suite du voyage avec sa galerie de l'or et de l'argent et ses réserves ouvertes au public. Ensuite, file vers la mer. À Miraflores, le parc de l'Amour regarde la côte depuis la promenade : la sculpture El Beso de Víctor Delfín, et des murets en mosaïque inspirés du parc Güell, couverts de poèmes d'amour en espagnol et en quechua. Un peu plus loin, Barranco, le quartier bohème des artistes, aligne ses demeures coloniales et républicaines autour du pont des Soupirs, et la Bajada de los Baños descend jusqu'à la plage.",
+        "Surprise en pleine ville : à Miraflores, la Huaca Pucllana, grande pyramide d'adobe et d'argile de la culture Lima, se dresse entre les immeubles, avec son musée de site. Et si tu as une demi-journée de plus, pousse à une quarantaine de kilomètres au sud-est, dans la vallée du Lurín : Pachacamac, ancien centre de pèlerinage précolombien repris par les Incas, garde son temple du Soleil."
       ],
-      "sleep": "À Miraflores ou à Barranco, sur les falaises : plus sûrs et plus agréables.",
+      "sleep": "À Miraflores ou à Barranco, au bord du Pacifique. Même là, France Diplomatie signale des vols : la nuit, évite de marcher en solo hors des rues fréquentées.",
       "see": [
         {
           "name": "Le centre historique",
-          "note": "Place d'Armes, cathédrale, couvent San Francisco et ses catacombes. À parcourir en journée."
+          "note": "Classé à l'Unesco : la place d'Armes, la cathédrale, les balcons de bois et le couvent San Francisco, dont les catacombes furent le cimetière de l'époque coloniale. À parcourir de jour."
         },
         {
           "name": "Barranco",
-          "note": "Le quartier bohème, ses maisons colorées et le pont des Soupirs, où flâner jusqu'au soir."
+          "note": "Le quartier bohème des artistes, ses demeures coloniales et républicaines, le pont des Soupirs et la Bajada de los Baños, une promenade qui descend vers la plage."
         },
         {
           "name": "Le musée Larco",
-          "note": "La meilleure introduction aux civilisations précolombiennes, avant de partir sur leurs traces."
+          "note": "Un musée privé d'art précolombien, dans une demeure du XVIIIe siècle à Pueblo Libre. Sa galerie de l'or et de l'argent et ses réserves ouvertes au public préparent bien la suite du voyage."
+        },
+        {
+          "name": "Le parc de l'Amour, à Miraflores",
+          "note": "Sur la promenade du bord de mer, face à la côte : la sculpture El Beso de Víctor Delfín et des murets en mosaïque inspirés du parc Güell, couverts de poèmes d'amour en espagnol et en quechua."
         }
       ],
       "hidden": [
         {
           "name": "La Huaca Pucllana",
-          "note": "Une pyramide en adobe qui surgit en plein Miraflores. Surprenant."
+          "note": "Une grande pyramide d'adobe et d'argile de la culture Lima, qui surgit en plein Miraflores. Un musée de site l'accompagne. Surprenant."
+        },
+        {
+          "name": "Pachacamac",
+          "note": "À une quarantaine de kilomètres au sud-est de Lima, dans la vallée du Lurín, un ancien centre de pèlerinage précolombien, repris par les Incas, avec son temple du Soleil."
         }
       ],
-      "eat": "Un ceviche bien frais le midi, et la cuisine nikkei, ce mélange péruvien et japonais.",
-      "getAround": "Utilise les VTC par application et ne hèle pas de taxi dans la rue.",
-      "tip": "Lima est grise et brumeuse une bonne partie de l'année : ne juge surtout pas le pays à sa météo.",
+      "eat": "Un ceviche, plat phare de la cuisine de la côte, des anticuchos, brochettes de cœur de bœuf, et la cuisine nikkei, cette fusion péruvienne et japonaise née de l'immigration.",
+      "getAround": "VTC par application ou taxis officiels, jamais de taxi hélé dans la rue. Le Metropolitano, un réseau de bus rapides, traverse la ville du nord au sud.",
+      "tip": "De juin à septembre, une bruine matinale, la garúa, couvre souvent Lima d'un ciel gris : ne juge surtout pas le pays à sa météo.",
       "photo": {
         "src": "/images/destinations/perou/lima.jpg",
         "alt": "La cathédrale de Lima sur la Plaza Mayor",
@@ -200,6 +210,7 @@
     },
     {
       "slug": "cusco",
+      "index": true,
       "name": "Cusco et la Vallée sacrée",
       "nights": "4 nuits",
       "for": [
@@ -207,39 +218,43 @@
         "technofluenceur",
         "avantgardiste"
       ],
-      "summary": "Des rues pavées posées sur des murs incas, une fontaine sur la place d'Armes et, plus bas, la douceur de la vallée sacrée de l'Urubamba. L'ancienne capitale inca, à savourer en prenant le temps.",
+      "summary": "Une ville coloniale bâtie sur des murs incas encore visibles et, plus bas, la douceur de la vallée sacrée de l'Urubamba. L'ancienne capitale inca, classée à l'Unesco, à savourer en prenant le temps.",
       "story": [
-        "L'ancienne capitale inca se savoure en prenant le temps, avec ses rues pavées posées sur des murs incas et sa fontaine sur la place d'Armes. Le Qorikancha montre deux mondes empilés : le temple du Soleil inca, coiffé d'un couvent espagnol bâti par-dessus. Depuis les hauteurs, la forteresse de Sacsayhuamán et ses blocs de pierre géants veillent sur la ville.",
-        "Plus bas, la Vallée sacrée de l'Urubamba offre sa douceur. À Pisac et Ollantaytambo, des terrasses agricoles épousent la montagne, au pied d'une forteresse. Aux salines de Maras et à Moray, des milliers de bassins de sel et des terrasses circulaires dessinent le paysage. Hypnotique.",
-        "Pour les randonneurs, la montagne aux sept couleurs, le Vinicunca, se gagne par une randonnée à plus de 5 000 m. À tenter seulement après une bonne acclimatation."
+        "Les Espagnols ont bâti leur ville sur les murs incas, toujours visibles : l'ancienne capitale inca, classée à l'Unesco, se savoure en prenant le temps. Sur la place d'Armes, la cathédrale donne le ton. Au Qorikancha, les murs incas du temple du Soleil, autrefois couverts d'or, portent l'église et le couvent de Santo Domingo : deux mondes empilés. Au nord, sur sa colline, la citadelle de Sacsayhuamán aligne ses pierres énormes, et chaque 24 juin, la fête d'Inti Raymi se tient à ses abords.",
+        "Plus bas, la vallée sacrée de l'Urubamba offre sa douceur. À Pisac, les ruines incas suivent une crête au-dessus du village et du marché, le plus animé le dimanche. Ollantaytambo garde ses terrasses agricoles, sa colline sacrée et des maisons parmi les plus anciennes encore habitées. Aux salines de Maras, des milliers de bassins de sel en gradins, nourris par une source salée, sont exploités par des familles, et tout près, Moray creuse ses cuvettes de terrasses circulaires. Hypnotique.",
+        "Hors des foules, Tipón, à une vingtaine de kilomètres au sud-est de Cusco, montre la maîtrise de l'eau des Incas : des terrasses irriguées par des canaux et une fontaine nourrie par une source. Pour les randonneurs, la montagne aux sept couleurs, le Vinicunca, à plus de 5 000 m, se gagne après deux heures de route puis à pied, ses rayures venues de ses minéraux. À tenter seulement après une bonne acclimatation."
       ],
       "sleep": "À Cusco, autour de la place d'Armes ou à San Blas ; dans la Vallée sacrée (Urubamba, Ollantaytambo) pour t'acclimater plus bas en altitude.",
       "see": [
         {
           "name": "La place d'Armes et le Qorikancha",
-          "note": "Le temple du Soleil inca, coiffé d'un couvent espagnol bâti par-dessus : deux mondes empilés."
+          "note": "La cathédrale domine la place. Au Qorikancha, les murs incas du temple du Soleil, autrefois couverts d'or, portent l'église et le couvent de Santo Domingo : deux mondes empilés."
         },
         {
           "name": "Sacsayhuamán",
-          "note": "Une forteresse aux blocs de pierre géants, qui veille sur la ville depuis les hauteurs."
+          "note": "Une citadelle aux murs de pierres énormes, sur une colline qui domine la ville au nord. Chaque 24 juin, la fête d'Inti Raymi se tient à ses abords."
         },
         {
           "name": "Pisac et Ollantaytambo",
-          "note": "Des terrasses agricoles qui épousent la montagne et une forteresse, au cœur de la Vallée sacrée."
+          "note": "À Pisac, des ruines incas sur une crête et un marché, le plus animé le dimanche. Ollantaytambo garde ses terrasses agricoles, sa colline sacrée et des maisons parmi les plus anciennes encore habitées."
         },
         {
           "name": "Les salines de Maras et Moray",
-          "note": "Des milliers de bassins de sel et des terrasses circulaires dessinées dans le paysage. Hypnotique."
+          "note": "Des milliers de bassins de sel en gradins, nourris par une source salée et exploités par des familles. Tout près, à Moray, des cuvettes de terrasses circulaires. Hypnotique."
         }
       ],
       "hidden": [
         {
           "name": "La montagne aux sept couleurs (Vinicunca)",
-          "note": "Une randonnée à plus de 5 000 m, à tenter seulement après une bonne acclimatation."
+          "note": "À plus de 5 000 m, à deux heures de route de Cusco puis à pied. Ses rayures viennent de ses minéraux. À tenter seulement après une bonne acclimatation."
+        },
+        {
+          "name": "Tipón",
+          "note": "À une vingtaine de kilomètres au sud-est de Cusco, un domaine inca de terrasses irriguées par des canaux, avec une fontaine nourrie par une source. Les Incas y montrent leur maîtrise de l'eau."
         }
       ],
-      "eat": "La soupe de quinoa, le cochon d'Inde rôti (cuy) pour les curieux, et un maté de coca bien chaud.",
-      "getAround": "À pied dans Cusco (ça grimpe), puis colectivos et taxis vers la vallée.",
+      "eat": "Le cuy, le cochon d'Inde servi grillé ou entier, pour les curieux, et un maté de coca, l'infusion de feuilles de coca qu'on offre aux voyageurs à Cusco.",
+      "getAround": "À pied dans Cusco (ça grimpe). Vers la vallée, bus et taxis officiels ou VTC : France Diplomatie déconseille les taxis collectifs et les minibus informels.",
       "tip": "Commence par la Vallée sacrée, plus basse, puis monte à Cusco : tu t'acclimateras bien plus facilement.",
       "photo": {
         "src": "/images/destinations/perou/cusco.jpg",
@@ -253,40 +268,50 @@
     },
     {
       "slug": "machu-picchu",
+      "index": true,
       "name": "Le Machu Picchu",
       "nights": "1 nuit à Aguas Calientes",
       "for": [
         "tous"
       ],
-      "summary": "La cité inca perchée entre les montagnes, dominée par le Huayna Picchu, l'un des sites les plus spectaculaires au monde. Celui pour lequel tu as fait le voyage.",
+      "summary": "La cité inca perchée entre deux montagnes, au-dessus d'une boucle de l'Urubamba et dominée par le Huayna Picchu. Classée à l'Unesco, c'est le site pour lequel tu as fait le voyage.",
       "story": [
-        "La cité inca perchée entre les montagnes, dominée par le Huayna Picchu : celle pour laquelle tu as fait le voyage. Pour la citadelle, les billets sont vendus par circuit et par horaire, en nombre limité. En haute saison, réserve des mois à l'avance pour ne pas passer à côté.",
-        "Le Huayna Picchu, la montagne qui se dresse derrière la citadelle, demande un billet à part et une montée raide, mais quelle vue sur les ruines. Les plus motivés arrivent par le chemin de l'Inca : 4 jours de marche jusqu'à la porte du Soleil, avec une agence agréée et un permis à réserver très tôt. L'arrivée se mérite. Autre option, le trek du Salkantay est une belle alternative au chemin de l'Inca, sans permis limité."
+        "Entre deux montagnes, au-dessus d'une boucle de l'Urubamba, la cité inca se dévoile, dominée par le Huayna Picchu. Classée à l'Unesco, c'est le site pour lequel tu as fait le voyage. Pour la citadelle, le nombre de visiteurs par jour est plafonné et la visite suit des parcours définis : en haute saison, réserve des mois à l'avance pour ne pas passer à côté.",
+        "Dans la ville haute, le temple du Soleil, aussi appelé Torreón, voisine avec le temple des Trois Fenêtres et l'Intihuatana, une pierre rituelle des Incas. Derrière, le Huayna Picchu se mérite : accès limité chaque jour, montée raide, parfois glissante, avec des câbles pour t'aider, mais quelle vue sur la citadelle. Si tu as du souffle, arrive par le chemin de l'Inca : quatre ou cinq jours de marche jusqu'à la porte du Soleil, l'Inti Punku, avec un guide obligatoire et un permis vendu par une agence agréée. Le chemin ferme chaque février.",
+        "Autre façon de marcher, la randonnée autour du Salkantay, sommet de plus de 6 000 m voisin du site, offre une alternative au chemin de l'Inca, très demandé. Et pour souffler, Aguas Calientes doit son nom à ses bains chauds naturels : de quoi détendre les jambes la veille ou au retour de la visite."
       ],
       "sleep": "À Aguas Calientes, au pied du site, pour monter dès l'ouverture.",
       "see": [
         {
           "name": "La citadelle",
-          "note": "Les billets sont vendus par circuit et par horaire, en nombre limité. En haute saison, réserve des mois à l'avance pour ne pas passer à côté."
+          "note": "Le nombre de visiteurs par jour est plafonné et la visite suit des parcours définis. En haute saison, réserve des mois à l'avance pour ne pas passer à côté."
+        },
+        {
+          "name": "Le temple du Soleil et l'Intihuatana",
+          "note": "Dans la ville haute, le temple du Soleil, ou Torreón, voisine avec le temple des Trois Fenêtres et l'Intihuatana, une pierre rituelle des Incas."
         },
         {
           "name": "Le Huayna Picchu",
-          "note": "La montagne qui se dresse derrière la citadelle. Billet à part et montée raide, mais quelle vue sur les ruines."
+          "note": "La montagne qui domine les ruines. L'accès est limité chaque jour, et la montée est raide, parfois glissante, avec des câbles pour t'aider. Mais quelle vue sur la citadelle."
         },
         {
           "name": "Le chemin de l'Inca",
-          "note": "4 jours de marche jusqu'à la porte du Soleil, avec une agence agréée et un permis à réserver très tôt. L'arrivée se mérite."
+          "note": "Quatre ou cinq jours de marche jusqu'à la porte du Soleil, l'Inti Punku. Guide obligatoire, permis limités vendus par des agences agréées, et fermeture chaque février."
         }
       ],
       "hidden": [
         {
           "name": "Le trek du Salkantay",
-          "note": "Une belle alternative au chemin de l'Inca, sans permis limité."
+          "note": "La randonnée autour du Salkantay, sommet de plus de 6 000 m voisin du Machu Picchu, est une alternative au chemin de l'Inca, très demandé."
+        },
+        {
+          "name": "Les sources chaudes d'Aguas Calientes",
+          "note": "Le village doit son nom à ses bains chauds naturels. De quoi détendre les jambes la veille ou au retour de la visite."
         }
       ],
-      "eat": "Les restaurants d'Aguas Calientes : simples, et chers.",
-      "getAround": "Train depuis Ollantaytambo ou Cusco jusqu'à Aguas Calientes, puis bus jusqu'au site.",
-      "tip": "Vérifie que le nom sur ton billet correspond exactement à celui de ton passeport : il est contrôlé à l'entrée.",
+      "eat": "Les restaurants d'Aguas Calientes, le village le plus proche du site, qu'aucune route ne dessert : on y arrive en train ou à pied.",
+      "getAround": "Train depuis Cusco ou Ollantaytambo jusqu'à Aguas Calientes, puis bus par la route Hiram Bingham, ou à pied, jusqu'à l'entrée du site.",
+      "tip": "Les permis du chemin de l'Inca sont liés à ton passeport et ne se transfèrent pas. En haute saison, ils partent vite : réserve dès l'ouverture des ventes.",
       "photo": {
         "src": "/images/destinations/perou/machu-picchu.jpg",
         "alt": "La citadelle du Machu Picchu et le Huayna Picchu",
@@ -299,41 +324,51 @@
     },
     {
       "slug": "arequipa",
+      "index": true,
       "name": "Arequipa et le canyon de Colca",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "La ville blanche au pied des volcans, puis l'un des canyons les plus profonds du monde, où les condors planent au-dessus du vide. Une étape grandiose, entre pierre volcanique et grands espaces.",
+      "summary": "La ville blanche au pied des volcans, puis l'un des canyons les plus profonds du monde, où l'on guette les condors. Une étape grandiose, entre pierre volcanique et grands espaces.",
       "story": [
-        "La ville blanche s'étend au pied des volcans. Sa place d'Armes est entourée d'arcades en pierre volcanique blanche, qui donnent tout son éclat à la ville. Le monastère de Santa Catalina forme une ville dans la ville, où l'on se perd entre des murs colorés.",
-        "Puis cap sur le canyon de Colca, l'un des plus profonds du monde. À la Cruz del Cóndor, les condors s'envolent le matin, ailes déployées au-dessus du vide. Un moment fou. Et si tu as deux jours devant toi, descends au fond du canyon et remonte le lendemain, après une nuit dans une oasis."
+        "Au pied des volcans, Arequipa brille de sa pierre volcanique blanche ou rose, qui lui vaut son surnom de Ciudad Blanca. Son centre historique, classé à l'Unesco, et sa place d'Armes se découvrent avec le Misti, le Chachani et le Pichu Pichu en toile de fond. Le monastère de Santa Catalina forme une vraie petite ville du XVIe siècle, ses ruelles tortueuses et ses murs peints : des religieuses vivent encore dans sa partie nord, le reste se visite.",
+        "Au musée Santuarios Andinos, tu rencontres Juanita, une jeune fille sacrifiée par les Incas lors d'un rituel capacocha, retrouvée gelée et intacte sur le volcan Ampato. Puis cap sur le canyon de Colca, l'un des plus profonds du monde. À la Cruz del Cóndor, on s'arrête pour observer les condors au-dessus du vide. Un moment fou.",
+        "Pour aller plus loin, descends dans le canyon : près de Cabanaconde, une oasis au fond accueille les randonneurs pour la nuit, avant la remontée. Et à Chivay, la plus grande ville du canyon, les sources chaudes de La Calera font du bien, au milieu des terrasses préincas que les habitants cultivent encore."
       ],
       "sleep": "Dans le centre historique d'Arequipa ; à Chivay ou à Cabanaconde pour le canyon.",
       "see": [
         {
           "name": "Le monastère de Santa Catalina",
-          "note": "Une ville dans la ville, où l'on se perd entre des murs colorés."
+          "note": "Une vraie petite ville du XVIe siècle, avec ses ruelles tortueuses et ses murs peints. Des religieuses vivent encore dans sa partie nord, le reste se visite."
         },
         {
-          "name": "La place d'Armes",
-          "note": "Entourée d'arcades en pierre volcanique blanche, qui donnent tout son éclat à la ville."
+          "name": "Le centre historique et la place d'Armes",
+          "note": "Classé à l'Unesco, bâti dans une pierre volcanique blanche ou rose qui vaut à Arequipa son surnom de Ciudad Blanca. En toile de fond, le Misti, le Chachani et le Pichu Pichu."
+        },
+        {
+          "name": "Le musée Santuarios Andinos",
+          "note": "Il présente Juanita, une jeune fille sacrifiée par les Incas lors d'un rituel capacocha, retrouvée gelée et intacte sur le volcan Ampato."
         },
         {
           "name": "La Cruz del Cóndor",
-          "note": "Le point de vue où les condors s'envolent le matin, ailes déployées au-dessus du canyon. Un moment fou."
+          "note": "Le point de vue du canyon de Colca où l'on s'arrête pour observer les condors au-dessus du vide. Un moment fou."
         }
       ],
       "hidden": [
         {
           "name": "Le trek au fond du canyon",
-          "note": "Deux jours de descente et de remontée, avec une nuit dans une oasis au fond du canyon."
+          "note": "Près de Cabanaconde, une oasis au fond du canyon accueille les randonneurs pour la nuit, avant la remontée."
+        },
+        {
+          "name": "Les sources chaudes de La Calera",
+          "note": "À Chivay, la plus grande ville du canyon, des sources chaudes naturelles. Autour, les habitants cultivent encore les terrasses préincas."
         }
       ],
-      "eat": "Le rocoto relleno, un piment farci, et le chupe de camarones, une soupe de crevettes.",
-      "getAround": "Bus touristiques ou excursions organisées pour rejoindre Colca.",
-      "tip": "Sur la route de Colca, le col dépasse 4 800 m : garde l'excursion pour après quelques jours en altitude.",
+      "eat": "Le rocoto relleno, un piment farci, plat le plus populaire d'Arequipa, et le chupe de camarones, une soupe épaisse aux crevettes d'eau douce.",
+      "getAround": "Aéroport à Arequipa. Pour Colca, à environ 160 km, bus de compagnies officielles ou excursions organisées.",
+      "tip": "Arequipa est à environ 2 300 m, plus bas que Cusco ou Puno : une bonne étape pour t'habituer à l'altitude avant de monter plus haut.",
       "photo": {
         "src": "/images/destinations/perou/arequipa.jpg",
         "alt": "Un condor des Andes en vol au-dessus du canyon de Colca",
@@ -346,41 +381,51 @@
     },
     {
       "slug": "titicaca",
+      "index": true,
       "name": "Le lac Titicaca (Puno)",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Le lac navigable le plus haut du monde, ses îles flottantes, ses bateaux de roseau et ses communautés aymaras et quechuas. Une parenthèse au rythme de l'eau, à rejoindre depuis Cusco ou Arequipa.",
+      "summary": "Souvent présenté comme le lac navigable le plus haut du monde, avec ses îles de roseaux et ses communautés quechuas et aymaras. Une parenthèse au rythme de l'eau, à rejoindre depuis Cusco ou Arequipa.",
       "story": [
-        "Le lac navigable le plus haut du monde vit au rythme de l'eau, entre bateaux de roseau et communautés aymaras et quechuas. Les îles flottantes des Uros, construites en roseaux, sont très touristiques, oui, mais uniques. L'île de Taquile, elle, est réputée pour ses textiles, classés à l'Unesco.",
-        "Le temps fort, c'est une nuit à Amantaní, chez l'habitant, sans électricité ou presque, sous un ciel constellé d'étoiles. Hors des foules, va voir Sillustani et ses tours funéraires préincas, dressées au bord d'un lac."
+        "Souvent présenté comme le lac navigable le plus haut du monde, le Titicaca vit au rythme de l'eau et de ses communautés quechuas et aymaras. Près de Puno, les îles flottantes des Uros sont des îlots construits par ce peuple avec des couches de totora, un roseau qui flotte. Plus au large, l'île quechua de Taquile est connue pour son art textile, reconnu par l'Unesco : ici, ce sont les hommes qui tricotent, dès l'enfance.",
+        "Le temps fort, c'est une nuit à Amantaní. Pas d'hôtel sur l'île : des familles quechuas accueillent les voyageurs et leur cuisinent les repas, sous deux sommets qui portent chacun un temple. Et si tu passes dans la première quinzaine de février, Puno danse pour la fête de la Candelaria, avec plus de deux cents danses liées aux cultures quechua et aymara.",
+        "Hors des foules, va voir Sillustani, cimetière préinca au bord du lac Umayo, où se dressent les chullpas, ces tours funéraires laissées par le peuple qulla. Puis longe le lac jusqu'à Chucuito, village ancien à une vingtaine de kilomètres de Puno, que les Incas tenaient encore pour un lieu sacré."
       ],
       "sleep": "À Puno, ou chez l'habitant sur l'île d'Amantaní ou de Taquile.",
       "see": [
         {
           "name": "Les îles flottantes des Uros",
-          "note": "Des îles construites en roseaux. Très touristiques, oui, mais uniques."
+          "note": "Des îlots construits par le peuple uro avec des couches de totora, un roseau qui flotte, près de Puno."
         },
         {
           "name": "L'île de Taquile",
-          "note": "Une île réputée pour ses textiles, classés à l'Unesco."
+          "note": "Une île quechua au large de Puno, dont l'art textile est reconnu par l'Unesco. Ici, ce sont les hommes qui tricotent, dès l'enfance."
         },
         {
           "name": "Une nuit à Amantaní",
-          "note": "Une nuit chez l'habitant, sans électricité ou presque, sous un ciel constellé d'étoiles."
+          "note": "Pas d'hôtel sur l'île : des familles quechuas accueillent les voyageurs pour la nuit et leur cuisinent les repas. Deux sommets portent chacun un temple."
+        },
+        {
+          "name": "La fête de la Candelaria, à Puno",
+          "note": "Chaque année, pendant la première quinzaine de février, Puno danse : plus de deux cents danses, liées aux cultures quechua et aymara."
         }
       ],
       "hidden": [
         {
           "name": "Sillustani",
-          "note": "Des tours funéraires préincas dressées au bord d'un lac."
+          "note": "Un cimetière préinca au bord du lac Umayo, près de Puno, avec ses chullpas, des tours funéraires laissées par le peuple qulla."
+        },
+        {
+          "name": "Chucuito",
+          "note": "Un village ancien face au lac, à une vingtaine de kilomètres de Puno, que les Incas tenaient encore pour un lieu sacré."
         }
       ],
-      "eat": "La truite du lac, toute fraîche.",
-      "getAround": "Bus depuis Cusco ou Arequipa, puis bateau vers les îles.",
-      "tip": "Puno est à plus de 3 800 m et les nuits y sont glaciales : emporte des vêtements chauds.",
+      "eat": "La truite, le grand poisson d'eau douce de la cuisine andine.",
+      "getAround": "Bus de compagnies officielles ou train depuis Cusco ou Arequipa, aéroport à Juliaca, puis bateau vers les îles.",
+      "tip": "Puno est à plus de 3 800 m et, l'hiver, les nuits y passent sous zéro : emporte des vêtements chauds.",
       "photo": {
         "src": "/images/destinations/perou/titicaca.jpg",
         "alt": "Les bateaux en roseau totora des îles Uros, sur le lac Titicaca",
@@ -393,6 +438,7 @@
     },
     {
       "slug": "paracas-nazca",
+      "index": true,
       "name": "La côte sud (Paracas, Huacachina, Nazca)",
       "nights": "3 nuits",
       "for": [
@@ -401,9 +447,9 @@
       ],
       "summary": "Des lions de mer au large d'un désert, une oasis cernée de dunes géantes et des dessins tracés dans le sable il y a des siècles : la côte sud surprend à chaque étape. Une belle boucle au sud de Lima, avant de monter vers Arequipa.",
       "story": [
-        "Au sud de Lima, la côte surprend à chaque étape. Depuis Paracas, un bateau rejoint les îles Ballestas, sanctuaire de lions de mer, de manchots de Humboldt et d'oiseaux marins. En chemin, tu longes le Candélabre, un immense géoglyphe dessiné sur la péninsule.",
-        "Tout près d'Ica, l'oasis de Huacachina pose un petit lac au milieu des dunes : on y vient pour le sandboard et les balades en buggy, les areneros. Enfin, les lignes de Nazca, inscrites à l'Unesco, dessinent un colibri, un singe, un condor, à admirer depuis un petit avion ou depuis les collines voisines.",
-        "Hors des foules, la réserve nationale de Paracas est un bout de désert qui plonge dans le Pacifique, où l'on croise lions de mer, flamants du Chili et manchots de Humboldt. Près de Nazca, les aqueducs de Cantalloc, des canaux souterrains anciens appelés puquios, alimentent encore la région en eau."
+        "Au sud de Lima, la côte surprend à chaque étape. Depuis Paracas, un bateau rejoint les îles Ballestas, sanctuaire de lions de mer, de manchots de Humboldt et d'oiseaux marins. En chemin, tu longes le Candélabre, un immense géoglyphe dessiné sur la péninsule. Tout près d'Ica, l'oasis de Huacachina pose un petit lac au milieu des dunes : on y vient pour le sandboard et les balades en buggy, les areneros.",
+        "Plus au sud, les lignes de Nazca, classées à l'Unesco, dessinent un colibri, un singe, un condor, une araignée. Tu les survoles en petit avion, ou tu les regardes depuis la tour d'observation de la Panaméricaine et les collines voisines. À une trentaine de kilomètres de là, le cimetière de Chauchilla, longtemps pillé, garde des momies de la culture Nazca dans leurs tombes en briques crues.",
+        "Hors des foules, la réserve nationale de Paracas est un bout de désert qui plonge dans le Pacifique, où l'on croise lions de mer, flamants du Chili et manchots de Humboldt. Près de Nazca, les aqueducs de Cantalloc, ces puquios souterrains anciens, laissent voir leurs puits en spirale, les « ojos », qui descendent jusqu'au tunnel. Certains servent encore."
       ],
       "sleep": "À Paracas pour les îles Ballestas, à Huacachina ou à Ica pour les dunes, puis à Nazca pour les lignes.",
       "see": [
@@ -417,7 +463,11 @@
         },
         {
           "name": "Les lignes de Nazca",
-          "note": "Des géoglyphes inscrits à l'Unesco : un colibri, un singe, un condor, à admirer depuis un petit avion ou depuis les collines voisines."
+          "note": "Des géoglyphes classés à l'Unesco : un colibri, un singe, un condor, une araignée. Survol en petit avion, ou vue depuis la tour d'observation de la Panaméricaine et les collines."
+        },
+        {
+          "name": "Le cimetière de Chauchilla",
+          "note": "À une trentaine de kilomètres au sud de Nazca, un cimetière de la culture Nazca, longtemps pillé, où des momies reposent dans leurs tombes en briques crues."
         }
       ],
       "hidden": [
@@ -427,12 +477,12 @@
         },
         {
           "name": "Les aqueducs de Cantalloc",
-          "note": "Près de Nazca, des canaux souterrains anciens, les puquios, qui alimentent encore la région en eau."
+          "note": "Près de Nazca, les puquios, des aqueducs souterrains anciens dont les puits en spirale, les « ojos », descendent jusqu'au tunnel. Certains servent encore."
         }
       ],
-      "eat": "Le pisco, l'eau-de-vie de raisin dont Ica est un berceau historique, à goûter en pisco sour.",
-      "getAround": "En bus ou en voiture par la route panaméricaine depuis Lima. Petit aéroport à Nazca pour les survols des lignes.",
-      "tip": "Les survols de Nazca se réservent sur place auprès des agences. Si tu préfères garder les pieds sur terre, certaines figures se voient depuis les hauteurs alentour."
+      "eat": "Le pisco, l'eau-de-vie de raisin, à goûter en pisco sour : Ica fait partie de ses régions d'appellation, et son nom vient du port voisin de Pisco.",
+      "getAround": "En bus de compagnies officielles ou en voiture par la Panaméricaine depuis Lima. Les survols des lignes partent du petit aéroport de Nazca.",
+      "tip": "Les accidents de la route sont fréquents au Pérou : roule de jour, comme le conseille France Diplomatie, et choisis une compagnie de bus officielle."
     },
     {
       "slug": "amazonie-tambopata",
@@ -442,25 +492,25 @@
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des aras multicolores sur des falaises d'argile, des loutres géantes dans un lac noyé de forêt : Tambopata, c'est l'Amazonie à portée de main. Un contraste total avec les Andes, à ajouter avant ou après Cusco.",
+      "summary": "Des aras sur des berges d'argile, des loutres géantes dans un lac en pleine forêt : Tambopata, c'est l'Amazonie à portée de main. Un contraste total avec les Andes, à ajouter avant ou après Cusco.",
       "story": [
-        "Un contraste total avec les Andes : des aras multicolores sur des falaises d'argile, des loutres géantes dans un lac noyé de forêt. La réserve nationale de Tambopata est une forêt d'une richesse folle, où vivent jaguars, loutres géantes et aigles harpies, et où les guides t'apprennent à lire la jungle.",
-        "À une demi-heure de Puerto Maldonado, le lac Sandoval est le lieu le plus visité de la réserve : on y glisse en barque à la recherche des loutres géantes. Avec ton guide, guette aussi les collpas, ces berges d'argile où aras et perroquets viennent se poser, dans un spectacle de couleurs et de cris.",
+        "Un contraste total avec les Andes : des aras sur des berges d'argile, des loutres géantes dans un lac en pleine forêt. On rejoint en bateau, depuis Puerto Maldonado, la réserve nationale de Tambopata, ses collines, ses marais et ses rivières, où vivent jaguars, loutres géantes, aigles harpies et aras.",
+        "À une demi-heure de la ville, le lac Sandoval, en forme de croissant, est un ancien bras de rivière et le lieu le plus visité de la réserve : loutres géantes et caïmans noirs y vivent. Avec ton guide, guette aussi les collpas, ces berges d'argile où aras et perroquets viennent se poser, dans un grand spectacle de couleurs.",
         "Avant de t'enfoncer dans la forêt, prends le temps de regarder Puerto Maldonado, qui s'étire au confluent des rivières Tambopata et Madre de Dios. Ici, on vit aussi de la récolte des noix du Brésil."
       ],
       "sleep": "Dans l'un des écolodges installés autour de Puerto Maldonado, au plus près de la forêt.",
       "see": [
         {
           "name": "Le lac Sandoval",
-          "note": "À une demi-heure de Puerto Maldonado, c'est le lieu le plus visité de la réserve. On y glisse en barque à la recherche des loutres géantes."
+          "note": "Un lac en croissant, ancien bras de rivière, à une demi-heure de Puerto Maldonado. C'est le lieu le plus visité de la réserve, où vivent loutres géantes et caïmans noirs."
         },
         {
           "name": "Les collpas des aras",
-          "note": "Des berges d'argile où aras et perroquets viennent se poser. Un spectacle de couleurs et de cris, à guetter avec ton guide."
+          "note": "Dans la réserve, des berges d'argile où aras et perroquets viennent se poser. Un spectacle de couleurs, à guetter avec ton guide."
         },
         {
           "name": "La réserve nationale de Tambopata",
-          "note": "Une forêt d'une richesse folle, où vivent jaguars, loutres géantes et aigles harpies. Les guides t'apprennent à lire la jungle."
+          "note": "Collines, marais et rivières où vivent jaguars, loutres géantes, aigles harpies et aras. On y accède en bateau depuis Puerto Maldonado."
         }
       ],
       "hidden": [
@@ -469,29 +519,34 @@
           "note": "La ville s'étire au confluent des rivières Tambopata et Madre de Dios. Ici, on vit aussi de la récolte des noix du Brésil."
         }
       ],
-      "eat": "La cuisine du lodge, et les noix du Brésil, récoltées dans la région.",
+      "eat": "Le juane, du riz épicé et du poulet enveloppés dans des feuilles, plat de la cuisine amazonienne, et les noix du Brésil, récoltées dans la région.",
       "getAround": "En avion jusqu'à Puerto Maldonado, ou par la route interocéanique. Puis en bateau sur la rivière pour rejoindre la réserve et les lodges.",
       "tip": "Le vaccin contre la fièvre jaune est vivement recommandé pour l'Amazonie : fais-le dans un centre agréé avant de partir."
     },
     {
       "slug": "huaraz-cordillere-blanche",
+      "index": true,
       "name": "Huaraz et la Cordillère Blanche",
       "nights": "3 à 4 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des sommets enneigés, des glaciers tropicaux et des lagunes glaciaires au-dessus de Huaraz. La terre promise des randonneurs au Pérou, à rejoindre par la route depuis Lima.",
+      "summary": "Des sommets enneigés, des glaciers tropicaux et des lagunes glaciaires au-dessus de Huaraz, base des expéditions dans la Cordillère Blanche. Une étape pour randonneurs, à rejoindre par la route depuis Lima.",
       "story": [
-        "Au-dessus de Huaraz, la Cordillère Blanche aligne sommets enneigés, glaciers tropicaux et lagunes glaciaires : la terre promise des randonneurs au Pérou. Le parc national Huascarán, classé à l'Unesco, en protège l'essentiel, avec le Huascarán, point culminant du pays, et les lagunes de Llanganuco, Chinancocha et Orconcocha.",
-        "La lagune 69 est une randonnée très courue en haute altitude : elle part du campement de Cebolla Pampa et longe le torrent et ses cascades jusqu'au lac. Changement d'époque à Chavín de Huántar, centre religieux de la culture Chavín, bien antérieure aux Incas et classée à l'Unesco. Dans ses galeries se cache le Lanzón, une sculpture mi-homme mi-félin.",
-        "Au sud de la cordillère, le glacier Pastoruri est très visité, et il recule rapidement. Le voir aujourd'hui, c'est aussi mesurer la fonte des glaciers andins."
+        "Au-dessus de Huaraz, base des expéditions, la Cordillère Blanche aligne sommets enneigés, glaciers tropicaux et lagunes glaciaires. Le parc national Huascarán, classé à l'Unesco, en protège l'essentiel, avec le Huascarán, point culminant du Pérou, et des condors, des vigognes et des ours à lunettes. Au nord-est de Yungay, les lagunes de Llanganuco, Chinancocha et Orconcocha, font partie du parc.",
+        "La lagune 69 est une randonnée très courue en haute altitude : elle part du campement de Cebolla Pampa et longe le torrent et ses cascades jusqu'au lac. Changement d'époque à Chavín de Huántar, à l'est de la cordillère, centre religieux de la culture Chavín, bien antérieure aux Incas et classé à l'Unesco. Au cœur du vieux temple, une galerie abrite le Lanzón, une figure à tête de félin et corps humain.",
+        "Au sud de la cordillère, le glacier Pastoruri est très visité, et il recule rapidement : le voir aujourd'hui, c'est aussi mesurer la fonte des glaciers andins. Plus près de la ville, à 6 km au nord-est, Wilcahuaín garde l'un des grands sites de la culture Wari, accessible en transport local, même si la fin de la route est très mauvaise."
       ],
       "sleep": "À Huaraz, la base de toutes les sorties. En trek, on dort ensuite sous la tente, en montagne.",
       "see": [
         {
           "name": "Le parc national Huascarán",
-          "note": "Classé à l'Unesco, il protège l'essentiel de la Cordillère Blanche et le Huascarán, point culminant du Pérou. Les lagunes de Llanganuco, Chinancocha et Orconcocha, en font partie."
+          "note": "Classé à l'Unesco, il protège l'essentiel de la Cordillère Blanche, ses glaciers tropicaux et le Huascarán, point culminant du Pérou. Condors, vigognes et ours à lunettes y vivent."
+        },
+        {
+          "name": "Les lagunes de Llanganuco",
+          "note": "Chinancocha et Orconcocha, deux lacs glaciaires du parc, à environ 25 km au nord-est de Yungay."
         },
         {
           "name": "La lagune 69",
@@ -499,13 +554,17 @@
         },
         {
           "name": "Chavín de Huántar",
-          "note": "Le centre religieux de la culture Chavín, bien antérieure aux Incas, classé à l'Unesco. Dans ses galeries se cache le Lanzón, une sculpture mi-homme mi-félin."
+          "note": "Le centre religieux de la culture Chavín, bien antérieure aux Incas, classé à l'Unesco. Au cœur du vieux temple, une galerie abrite le Lanzón, une figure à tête de félin et corps humain."
         }
       ],
       "hidden": [
         {
           "name": "Le glacier Pastoruri",
           "note": "Un glacier du sud de la cordillère, très visité, qui recule rapidement. Le voir aujourd'hui, c'est aussi mesurer la fonte des glaciers andins."
+        },
+        {
+          "name": "Wilcahuaín",
+          "note": "À 6 km au nord-est de Huaraz, l'un des grands sites de la culture Wari. On y monte en transport local depuis la ville, la fin de la route est très mauvaise."
         }
       ],
       "eat": "La pachamanca, viandes et pommes de terre cuites sous des pierres chaudes dans un four de terre, le picante de cuy et le charqui, une viande séchée.",
@@ -675,7 +734,7 @@
     },
     {
       "q": "Comment réserver le Machu Picchu ?",
-      "a": "Les billets sont vendus par circuit et par horaire, en nombre limité, sur le site officiel. En haute saison, réserve plusieurs mois à l'avance, ainsi que le train jusqu'à Aguas Calientes."
+      "a": "Les billets sont en nombre limité chaque jour, pour un parcours défini, sur le site officiel. En haute saison, réserve plusieurs mois à l'avance, ainsi que le train jusqu'à Aguas Calientes."
     },
     {
       "q": "Comment éviter le mal des montagnes ?",
