@@ -153,42 +153,51 @@
   "cities": [
     {
       "slug": "oslo",
+      "index": true,
       "name": "Oslo",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "tous"
       ],
-      "summary": "Une capitale moderne au fond d'un fjord, où l'opéra de marbre blanc glisse vers l'eau, avec des musées de premier plan et une architecture audacieuse. On adore son côté décontracté.",
+      "summary": "Une capitale moderne au fond du fjord, où l'opéra de marbre et de granit blanc glisse vers l'eau, avec de grands musées et une architecture audacieuse. On adore son côté décontracté.",
       "story": [
-        "Une capitale moderne au fond d'un fjord, avec des musées de premier plan, une architecture audacieuse et un côté décontracté qu'on adore. Commence par l'opéra : grimpe sur son toit en marbre blanc, qui descend en pente jusqu'au fjord, et profite de la vue sur le port et la ville. Oui, c'est permis, et c'est gratuit.",
-        "Au musée Munch, il y a Le Cri, bien sûr, mais surtout toute l'œuvre d'Edvard Munch, intense et bouleversante. Garde ensuite du temps pour le parc Vigeland et ses plus de 200 sculptures en plein air, à découvrir au fil de la balade, gratuitement.",
-        "Pour une expérience bien norvégienne, essaie les saunas flottants : la chaleur du sauna, puis le plongeon dans le fjord, toute l'année. Frissons garantis."
+        "Une capitale moderne au fond du fjord, avec de grands musées, une architecture audacieuse et un côté décontracté qu'on adore. Commence par l'opéra, dans le quartier de Bjørvika : son toit en pente, couvert de marbre de Carrare et de granit blanc, descend jusqu'au sol, et l'on grimpe dessus pour la vue sur la ville et le fjord. Juste à côté, sur le front de mer, le musée Munch conserve l'œuvre d'Edvard Munch, dont plusieurs versions du Cri.",
+        "Garde ensuite du temps pour le parc Vigeland, au cœur du parc Frogner : 212 sculptures de bronze et de granit, ouvertes au public à toute heure, autour du Monolithe taillé dans un seul bloc. Puis prends le ferry d'Aker Brygge, d'avril à octobre, vers la presqu'île de Bygdøy : le navire Fram d'Amundsen, les expéditions de Thor Heyerdahl au musée Kon-Tiki et un musée du folklore en plein air t'y attendent.",
+        "Pour souffler, file entre l'opéra et le quai de Sørenga : les saunas flottants de Sukkerbiten offrent la chaleur, puis le plongeon dans le fjord, toute l'année. Frissons garantis. Ou promène-toi dans la forteresse d'Akershus, château médiéval au bord du port, où se visite le musée de la Résistance norvégienne."
       ],
       "sleep": "Dans le centre, près d'Aker Brygge ou de Grünerløkka.",
       "see": [
         {
           "name": "L'opéra",
-          "note": "Grimpe sur son toit en pente, au-dessus du fjord, et profite de la vue. Oui, c'est permis."
+          "note": "Dans le quartier de Bjørvika, son toit en pente, couvert de marbre de Carrare et de granit blanc, descend jusqu'au sol. Grimpe dessus pour la vue sur la ville et le fjord. Oui, c'est permis."
         },
         {
           "name": "Le musée Munch",
-          "note": "Le Cri, bien sûr, et toute l'œuvre d'Edvard Munch, intense et bouleversante."
+          "note": "Sur le front de mer, juste à côté de l'opéra. Le Cri, en plusieurs versions, et toute l'œuvre d'Edvard Munch, intense et bouleversante."
         },
         {
           "name": "Le parc Vigeland",
-          "note": "Plus de 200 sculptures en plein air, à découvrir au fil de la balade, et c'est gratuit."
+          "note": "Au cœur du parc Frogner, 212 sculptures de bronze et de granit signées Gustav Vigeland, ouvertes au public à toute heure. Le Monolithe, taillé dans un seul bloc, domine le point le plus haut."
+        },
+        {
+          "name": "La presqu'île de Bygdøy",
+          "note": "Le musée du Fram, le navire d'Amundsen, le musée Kon-Tiki de Thor Heyerdahl et un musée du folklore en plein air. Ferry depuis Aker Brygge d'avril à octobre, ou bus 30."
         }
       ],
       "hidden": [
         {
           "name": "Les saunas flottants",
-          "note": "La chaleur du sauna, puis le plongeon dans le fjord, toute l'année. Frissons garantis."
+          "note": "Entre l'opéra et le quai de Sørenga, les radeaux-saunas de Sukkerbiten : la chaleur, puis le plongeon dans le fjord, toute l'année. Frissons garantis."
+        },
+        {
+          "name": "La forteresse d'Akershus",
+          "note": "Un château médiéval au bord du port, toujours terrain militaire mais ouvert au public chaque jour. On y visite le musée de la Résistance norvégienne."
         }
       ],
-      "eat": "Les sandwiches ouverts au saumon et les cafés de Grünerløkka.",
-      "getAround": "Métro, tram et ferries vers les îles du fjord.",
-      "tip": "Prends le train Oslo-Bergen : il traverse le haut plateau, et c'est l'un des plus beaux trajets d'Europe.",
+      "eat": "Les smørbrød, tartines ouvertes aux garnitures multiples, et le saumon fumé, la spécialité norvégienne connue dans le monde entier.",
+      "getAround": "Métro, tram et ferries, dont celui de Bygdøy, qui part d'Aker Brygge d'avril à octobre.",
+      "tip": "Prends le train Oslo-Bergen : la ligne traverse le haut plateau de la Hardangervidda et dessert Myrdal, point de départ du train de Flåm.",
       "photo": {
         "src": "/images/destinations/norvege/oslo.jpg",
         "alt": "L'opéra d'Oslo et son toit de marbre blanc descendant vers le fjord",
@@ -201,42 +210,51 @@
     },
     {
       "slug": "bergen",
+      "index": true,
       "name": "Bergen",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "La porte des fjords, avec ses maisons de bois colorées alignées sur le port hanséatique. Elle a un charme fou, même sous la pluie, et c'est le point de départ rêvé vers les fjords.",
+      "summary": "Les entrepôts de bois de Bryggen alignés sur le port hanséatique, et sept montagnes tout autour. Elle a un charme fou, même sous la pluie, et c'est le terminus du train venu d'Oslo.",
       "story": [
-        "La porte des fjords a un charme fou, même sous la pluie. Ses maisons de bois colorées s'alignent sur le port hanséatique, à Bryggen : les entrepôts en bois classés à l'Unesco, ceux des cartes postales, s'arpentent ruelle après ruelle.",
-        "Monte ensuite en funiculaire au mont Fløyen, pour voir la ville et les fjords s'étaler sous tes yeux. De retour en bas, le marché aux poissons sert crabe royal et saumon directement sur le port, dans l'animation des étals.",
-        "Par beau temps, prolonge la balade sur les hauteurs avec la rando qui relie Fløyen au mont Ulriken. Bergen est aussi le point de départ rêvé vers les fjords."
+        "Sept montagnes encadrent la ville, et la pluie y tombe souvent, mais le charme opère quand même. Commence par Bryggen, les quais hanséatiques classés à l'Unesco, ceux des cartes postales : le musée hanséatique, sur place, raconte l'histoire des marchands venus d'Allemagne du Nord. Juste à côté, sur le port de Torget, le marché aux poissons aligne ses étals de produits de la mer de mai à octobre, et sa halle couverte sert la soupe de poisson de Bergen toute l'année.",
+        "Monte ensuite en funiculaire au mont Fløyen, pour voir la ville s'étaler sous tes yeux. Les amateurs de musique filent à Troldhaugen, la maison d'Edvard Grieg, né à Bergen, devenue musée.",
+        "Par beau temps, prends le téléphérique jusqu'au sommet d'Ulriken, la plus haute des sept montagnes, puis traverse le plateau de Vidden jusqu'à Fløyen : environ cinq heures de marche, à réserver à l'été. Et dans le quartier de Fana, l'église en bois debout de Fantoft, bâtie vers 1150 à Fortun puis transportée ici en 1883, a été reconstruite après l'incendie de 1992."
       ],
-      "sleep": "Près du port de Bryggen.",
+      "sleep": "Près du port, autour de Bryggen et du marché aux poissons.",
       "see": [
         {
           "name": "Bryggen",
-          "note": "Les entrepôts en bois classés à l'Unesco, ceux des cartes postales, à arpenter ruelle après ruelle."
+          "note": "Les quais hanséatiques classés à l'Unesco, ceux des cartes postales. Sur place, le musée hanséatique raconte l'histoire des marchands venus d'Allemagne du Nord."
         },
         {
           "name": "Le mont Fløyen",
-          "note": "On monte en funiculaire, et la ville et les fjords s'étalent sous tes yeux."
+          "note": "Le funiculaire Fløibanen grimpe du centre-ville au mont Fløyen, l'une des sept montagnes de Bergen. La ville s'étale sous tes yeux."
         },
         {
           "name": "Le marché aux poissons",
-          "note": "Crabe royal et saumon, directement sur le port, dans l'animation des étals."
+          "note": "Sur le port de Torget, à côté de Bryggen, les étals de produits de la mer sont dehors de mai à octobre. La halle couverte, ouverte toute l'année, sert la soupe de poisson de Bergen."
+        },
+        {
+          "name": "Troldhaugen",
+          "note": "La maison du compositeur Edvard Grieg, né à Bergen, transformée en musée."
         }
       ],
       "hidden": [
         {
           "name": "Le mont Ulriken",
-          "note": "La rando entre Fløyen et Ulriken, sur les hauteurs, à faire par beau temps."
+          "note": "La plus haute des sept montagnes. Monte en téléphérique, puis traverse le plateau de Vidden jusqu'à Fløyen : environ cinq heures de marche, plutôt en été."
+        },
+        {
+          "name": "L'église en bois debout de Fantoft",
+          "note": "Bâtie vers 1150 à Fortun, transportée à Bergen en 1883, elle a été détruite par un incendie en 1992, puis reconstruite."
         }
       ],
-      "eat": "Les fruits de mer et le fiskesuppe, une soupe de poisson réconfortante.",
-      "getAround": "À pied ; bateaux vers les fjords.",
-      "tip": "Il pleut très souvent à Bergen. Prévois un vrai imperméable, pas un poncho de dépannage.",
+      "eat": "Les fruits de mer et le fiskesuppe, une soupe de poisson au lait, avec carottes, oignons et pommes de terre.",
+      "getAround": "À pied dans le centre. Le tramway Bybanen relie le centre à Nesttun, et Bergen est le terminus de la ligne de train venue d'Oslo.",
+      "tip": "Bergen passe pour la ville la plus pluvieuse d'Europe. Prévois un vrai imperméable, pas un poncho de dépannage.",
       "photo": {
         "src": "/images/destinations/norvege/bergen.jpg",
         "alt": "Les maisons de bois colorées du quai de Bryggen, à Bergen",
@@ -249,6 +267,7 @@
     },
     {
       "slug": "fjords",
+      "index": true,
       "name": "Les fjords (Geiranger, Nærøyfjord)",
       "nights": "3 nuits",
       "for": [
@@ -258,38 +277,42 @@
       ],
       "summary": "Des falaises vertigineuses qui plongent dans l'eau, des cascades et des villages accrochés aux rives. C'est la Norvège dont tu rêves, à savourer au rythme des ferries.",
       "story": [
-        "C'est la Norvège dont tu rêves, à savourer au rythme des ferries : des falaises qui plongent dans l'eau, des cascades et des villages accrochés aux rives. Le train de Flåm ouvre le bal par une descente spectaculaire entre montagnes et cascades : colle-toi à la fenêtre.",
-        "Depuis Flåm, un bateau t'emmène sur le Nærøyfjord, l'un des fjords les plus étroits du monde, entre des parois qui se resserrent. Sur le Geirangerfjord, ce sont les cascades des Sept Sœurs que tu admires depuis le pont du ferry, le vent dans les cheveux.",
-        "Hors du circuit classique, la route des Trolls enchaîne onze lacets et n'ouvre qu'en été : le genre de route qu'on n'oublie pas. Près de Stavanger, le Preikestolen, la « chaire du prêcheur », est une falaise suspendue au-dessus du Lysefjord. Vertige garanti."
+        "Des falaises vertigineuses qui plongent dans l'eau, des cascades, des villages accrochés aux rives : c'est la Norvège dont tu rêves, à savourer au rythme des ferries. Le voyage commence souvent par le train de Flåm, qui descend de Myrdal entre montagnes et cascades, sur la voie normale la plus raide d'Europe, avec un arrêt devant la chute de Kjosfossen. Ensuite, glisse sur le Nærøyfjord, bras étroit du Sognefjord, large de 500 m seulement par endroits.",
+        "Autre fjord classé à l'Unesco, le Geirangerfjord se parcourt en ferry entre Geiranger et Hellesylt : les cascades des Sept Sœurs y font face à celle du Prétendant, qui leur ferait la cour. Sur la rive est du Lustrafjord, face à Solvorn, l'église en bois debout d'Urnes, du XIIe siècle, a donné son nom au style de ses sculptures d'animaux entrelacés.",
+        "Pour le grand frisson, deux détours. Près de Stavanger, le Preikestolen, la « chaire du prêcheur », dresse son sommet presque plat à 604 m au-dessus du Lysefjord, au bout de trois à quatre heures de marche aller-retour. Et entre Åndalsnes et Valldal, la route des Trolls enchaîne ses onze lacets, ouverts en général de mi-mai à octobre, au-dessus de la cascade de Stigfossen."
       ],
-      "sleep": "Dans les villages de Flåm, Geiranger ou Balestrand, dans des cabanes ou de petits hôtels.",
+      "sleep": "Dans les villages de Flåm, Geiranger ou Balestrand.",
       "see": [
         {
           "name": "Le Nærøyfjord",
-          "note": "En bateau depuis Flåm, dans l'un des fjords les plus étroits du monde, entre des parois qui se resserrent."
+          "note": "Un bras étroit du Sognefjord, large de 500 m seulement par endroits, entre des parois qui se resserrent. Classé à l'Unesco avec le Geirangerfjord."
         },
         {
           "name": "Le train de Flåm",
-          "note": "Une descente spectaculaire entre montagnes et cascades. Colle-toi à la fenêtre."
+          "note": "De Myrdal à Flåm, la voie normale la plus raide d'Europe descend entre montagnes et cascades, avec un arrêt devant la chute de Kjosfossen. Colle-toi à la fenêtre."
         },
         {
           "name": "Le Geirangerfjord",
-          "note": "Les cascades des Sept Sœurs, à admirer depuis le pont du ferry, le vent dans les cheveux."
+          "note": "Le ferry entre Geiranger et Hellesylt longe tout le fjord. Depuis le pont, les cascades des Sept Sœurs font face à celle du Prétendant."
+        },
+        {
+          "name": "L'église en bois debout d'Urnes",
+          "note": "Bâtie au XIIe siècle sur la rive est du Lustrafjord, face à Solvorn, et classée à l'Unesco. Ses sculptures d'animaux entrelacés ont donné leur nom au style d'Urnes."
         }
       ],
       "hidden": [
         {
           "name": "Le Preikestolen",
-          "note": "La « chaire du prêcheur », une falaise suspendue au-dessus du Lysefjord, près de Stavanger. Vertige garanti."
+          "note": "La « chaire du prêcheur », une falaise au sommet presque plat, à 604 m au-dessus du Lysefjord, près de Stavanger. Compte trois à quatre heures de marche aller-retour."
         },
         {
           "name": "La route des Trolls",
-          "note": "Onze lacets, ouverte seulement en été. Le genre de route qu'on n'oublie pas."
+          "note": "Onze lacets entre Åndalsnes et Valldal, fermés de la fin de l'automne au printemps. Des balcons surplombent les virages et la cascade de Stigfossen."
         }
       ],
-      "eat": "Le saumon, la viande de renne et le brunost (fromage brun).",
-      "getAround": "Voiture et ferries, ou formule « Norway in a Nutshell » en train et bateau.",
-      "tip": "Les routes de montagne ouvrent tard, fin mai ou en juin. Vérifie avant de bâtir ton itinéraire.",
+      "eat": "Le saumon, la viande de renne et le brunost, ce « fromage brun » qui est en fait du lactose de lait de chèvre caramélisé.",
+      "getAround": "En voiture et en ferry, ou en train : la ligne Oslo-Bergen dessert Myrdal, d'où part le train de Flåm.",
+      "tip": "La route des Trolls et d'autres routes de montagne ferment de la fin de l'automne au printemps. Vérifie avant de bâtir ton itinéraire.",
       "photo": {
         "src": "/images/destinations/norvege/fjords.jpg",
         "alt": "Le Geirangerfjord serpentant entre les montagnes verdoyantes",
@@ -302,41 +325,51 @@
     },
     {
       "slug": "lofoten",
+      "index": true,
       "name": "Les îles Lofoten",
       "nights": "3 à 4 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Des montagnes abruptes au-dessus de l'océan, des cabanes de pêcheurs rouges et des plages blanches, au-delà du cercle polaire. On a un faible pour elles, et tu vas comprendre pourquoi.",
+      "summary": "Des montagnes abruptes au-dessus de l'océan, des villages de pêcheurs et des plages de sable blanc, au-delà du cercle polaire. On a un faible pour elles, et tu vas comprendre pourquoi.",
       "story": [
-        "Au-delà du cercle polaire, des montagnes abruptes surgissent au-dessus de l'océan, entre cabanes de pêcheurs rouges et plages blanches. On a un faible pour ces îles. Reine, le village le plus photographié de l'archipel, voit ses sommets se refléter dans l'eau, et on comprend pourquoi.",
-        "Le sommet du Reinebringen, lui, se gagne par un escalier sherpa, jusqu'à une vue exceptionnelle : tes cuisses s'en souviendront. Pour récupérer, file à la plage d'Haukland, sable blanc et eau turquoise sous le soleil de minuit. On se croirait ailleurs. Et pour voir les Lofoten d'autrefois, va à Nusfjord, un ancien village de pêcheurs resté dans son jus, comme figé dans le temps."
+        "Au-delà du cercle polaire, des montagnes abruptes surgissent au-dessus de l'océan, entre villages de pêcheurs et plages de sable blanc. On a un faible pour ces îles. Reine, port de pêche au pied de falaises abruptes, compte parmi les lieux les plus connus de l'archipel, avec sa petite église de bois blanc. Au-dessus, le Reinebringen se gagne par un escalier achevé en 2019 : la vue sur Reine, depuis le sommet, fait la couverture des brochures.",
+        "Sur Vestvågøya, la plage d'Haukland étale son sable blanc sur la côte ouest, à côté de celle d'Uttakleiv, et un quotidien norvégien l'a sacrée meilleure plage du pays. Non loin, à Borg, le musée viking Lofotr a reconstruit une maison longue de chef de 83 m, avec une forge, des répliques de bateaux et des scènes de la vie viking.",
+        "Pour souffler, Nusfjord, village de pêcheurs de la côte sud de Flakstadøya, regarde le Vestfjord. Et Henningsvær s'éparpille sur plusieurs petites îles reliées par des ponts : on y vient grimper, et son terrain de foot occupe un îlot rocheux."
       ],
-      "sleep": "Dans une rorbu, une cabane de pêcheur sur pilotis.",
+      "sleep": "Dans une rorbu, maison de pêcheur traditionnelle posée en partie sur pilotis dans l'eau, aujourd'hui souvent louée aux visiteurs.",
       "see": [
         {
           "name": "Reine",
-          "note": "Le village le plus photographié de l'archipel, ses sommets se reflétant dans l'eau. On comprend pourquoi."
+          "note": "Un port de pêche au pied de falaises abruptes, parmi les lieux les plus connus de l'archipel. Son église de bois peinte en blanc date de 1890."
         },
         {
           "name": "Le sommet du Reinebringen",
-          "note": "Un escalier sherpa jusqu'à une vue exceptionnelle. Tes cuisses s'en souviendront."
+          "note": "Un escalier, construit entre 2016 et 2019, grimpe jusqu'au sommet. La vue sur Reine, depuis là-haut, fait la couverture des brochures. Tes cuisses s'en souviendront."
         },
         {
           "name": "La plage d'Haukland",
-          "note": "Sable blanc et eau turquoise, sous le soleil de minuit. On se croirait ailleurs."
+          "note": "Une plage de sable blanc sur la côte ouest de Vestvågøya, voisine de celle d'Uttakleiv. Un quotidien norvégien l'a classée meilleure plage du pays."
+        },
+        {
+          "name": "Le musée viking Lofotr",
+          "note": "À Borg, sur Vestvågøya, une maison longue de chef viking de 83 m reconstruite, une forge, des répliques de bateaux et des reconstitutions de la vie de l'époque."
         }
       ],
       "hidden": [
         {
           "name": "Nusfjord",
-          "note": "Un ancien village de pêcheurs, resté dans son jus, comme figé dans le temps."
+          "note": "Un village de pêcheurs sur la côte sud de l'île de Flakstadøya, face au Vestfjord."
+        },
+        {
+          "name": "Henningsvær",
+          "note": "Un village de pêcheurs posé sur plusieurs petites îles, relié par des ponts. Son terrain de foot occupe un îlot rocheux, et c'est le grand centre d'escalade de l'archipel."
         }
       ],
-      "eat": "Le stockfish (morue séchée), et la morue fraîche en hiver.",
-      "getAround": "Voiture indispensable ; vol ou ferry depuis Bodø.",
-      "tip": "En été, réserve ta rorbu très tôt : il n'y en a pas pour tout le monde.",
+      "eat": "Le stockfish, morue séchée au vent sur des claies de bois de février à mai, et la morue fraîche en hiver, quand elle vient frayer aux Lofoten.",
+      "getAround": "Ferry de Bodø vers Moskenes, vedette vers Svolvær, ou vol vers les petits aéroports de Leknes et Svolvær. La route E10 relie les grandes îles par des ponts et des tunnels sous-marins.",
+      "tip": "À Svolvær, le soleil ne se couche pas de fin mai à mi-juillet. En hiver, place à la nuit polaire et aux aurores boréales.",
       "photo": {
         "src": "/images/destinations/norvege/lofoten.jpg",
         "alt": "Le village de Reine et ses sommets escarpés se reflétant dans l'eau, aux Lofoten",
@@ -349,41 +382,51 @@
     },
     {
       "slug": "tromso",
+      "index": true,
       "name": "Tromsø",
       "nights": "3 nuits",
       "for": [
         "experimentateur",
         "avantgardiste"
       ],
-      "summary": "La capitale de l'Arctique norvégien, baignée d'une lumière rasante. La base parfaite pour chasser les aurores boréales en hiver, loin des lumières de la ville.",
+      "summary": "Le « Paris du Nord », comme on la surnommait au XIXe siècle, au-delà du cercle polaire. La base parfaite pour chasser les aurores boréales en hiver, loin des lumières de la ville.",
       "story": [
-        "La capitale de l'Arctique norvégien baigne dans une lumière rasante. C'est la base parfaite pour chasser les aurores boréales : de septembre à mars, pars en excursion loin des lumières de la ville et regarde le ciel onduler au-dessus de toi.",
-        "En journée, la cathédrale arctique, église triangulaire et symbole de la ville, éclate sous le soleil rasant. Le téléphérique de Fjellheisen te hisse tout là-haut, pour la vue sur la ville et les montagnes. Pour le dépaysement total, offre-toi une sortie en chien de traîneau : un attelage dans la neige, au rythme des chiens."
+        "On la surnommait le « Paris du Nord » au XIXe siècle. Aujourd'hui, c'est la base parfaite pour chasser les aurores boréales : de septembre à mars, pars en excursion loin des lumières de la ville et regarde le ciel onduler. Entre fin avril et mi-août, en revanche, le soleil de minuit les rend invisibles.",
+        "En journée, traverse le pont vers Tromsdalen : la cathédrale arctique, l'« église de l'océan Arctique », fait face au centre, avec sa silhouette qui évoque l'île voisine de Håja et sa grande mosaïque de verre. Le téléphérique de Fjellheisen te hisse ensuite au mont Storsteinen, à 420 m, pour la vue sur la ville. Retour sur l'île pour le musée polaire, installé dans un entrepôt de quai de 1837, qui raconte la chasse arctique et les grandes expéditions.",
+        "Pour changer de rythme, une sortie en traîneau à chiens t'emmène à Kvaløya, Breivikeidet ou dans la vallée de Skibotn, parfois le soir, avec l'espoir des aurores. Et à quelques minutes à pied au sud du centre, Polaria, aquarium et centre de découverte, te plonge dans la vie de l'Arctique."
       ],
-      "sleep": "Dans le centre, pour partir facilement en excursion.",
+      "sleep": "Dans le centre, sur l'île de Tromsøya, pour partir facilement en excursion.",
       "see": [
         {
           "name": "Les aurores boréales",
-          "note": "De septembre à mars, en excursion loin des lumières de la ville, le ciel qui ondule au-dessus de toi."
+          "note": "De septembre à mars, en excursion loin des lumières de la ville. Entre fin avril et mi-août, le soleil de minuit les rend invisibles."
         },
         {
           "name": "La cathédrale arctique",
-          "note": "Une église triangulaire, le symbole de la ville, éclatante sous le soleil rasant."
+          "note": "Dans la vallée de Tromsdalen, face au détroit et au centre-ville, l'« église de l'océan Arctique » évoque l'île voisine de Håja. Une grande mosaïque de verre orne sa façade est."
         },
         {
           "name": "Le téléphérique de Fjellheisen",
-          "note": "Pour la vue sur la ville et les montagnes, tout là-haut."
+          "note": "Il grimpe au mont Storsteinen, à 420 m d'altitude, pour une vue panoramique sur la ville."
+        },
+        {
+          "name": "Le musée polaire",
+          "note": "Dans un entrepôt de quai de 1837, il raconte le passé de Tromsø, centre de la chasse arctique et point de départ d'expéditions polaires."
         }
       ],
       "hidden": [
         {
           "name": "Le chien de traîneau",
-          "note": "Une sortie en attelage dans la neige, au rythme des chiens. Dépaysement total."
+          "note": "Les sorties en attelage partent autour de Tromsø, à Kvaløya, Breivikeidet ou dans la vallée de Skibotn. Certaines se font le soir, pour tenter les aurores."
+        },
+        {
+          "name": "Polaria",
+          "note": "Un aquarium et centre de découverte de l'Arctique, à quelques minutes à pied au sud du centre."
         }
       ],
       "eat": "Le renne et le poisson arctique.",
-      "getAround": "Bus en ville, excursions organisées pour les aurores.",
-      "tip": "Pour les aurores, choisis un guide qui suit la météo et se déplace vers les zones dégagées. C'est ce qui fait toute la différence.",
+      "getAround": "Le centre est sur l'île de Tromsøya, reliée à Tromsdalen par le pont de Tromsø et à Kvaløya par le pont de Sandnessund. Excursions organisées pour les aurores.",
+      "tip": "Les nuages cachent souvent les aurores, et rien n'est garanti : garde plusieurs soirées de marge pour multiplier tes chances.",
       "photo": {
         "src": "/images/destinations/norvege/tromso.jpg",
         "alt": "La cathédrale arctique de Tromsø éclairée par le soleil rasant",
@@ -396,6 +439,7 @@
     },
     {
       "slug": "cap-nord",
+      "index": true,
       "name": "Le cap Nord et le Finnmark (Alta)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -404,9 +448,9 @@
       ],
       "summary": "Une haute falaise face à l'océan Arctique, le soleil de minuit en été et des gravures préhistoriques à Alta. Le bout de la route en Europe, à prolonger après Tromsø.",
       "story": [
-        "Le bout de la route en Europe, à prolonger après Tromsø : une haute falaise face à l'océan Arctique et le soleil de minuit en été. Au bout de la route E69, le plateau du cap Nord surplombe la mer de plus de trois cents mètres. Le centre d'accueil abrite un petit musée et une salle de projection.",
-        "Un tunnel sous la mer relie l'île de Magerøya au continent. Sur sa côte sud-est, Honningsvåg est une petite ville portuaire, escale des navires de l'Hurtigruten. Côté Finnmark, à Alta, des milliers de gravures rupestres classées à l'Unesco montrent rennes, ours et scènes de chasse et de pêche, gravées sur plusieurs millénaires. Le musée d'Alta en fait visiter un site.",
-        "Pour les amateurs de précision, il reste Knivskjellodden, le cap voisin, qui avance un peu plus au nord que le cap Nord lui-même. Le vrai bout de l'île."
+        "Au bout de la route E69, une falaise de plus de trois cents mètres plonge dans l'océan Arctique : bienvenue au cap Nord, à prolonger après Tromsø. Sur le plateau, le centre d'accueil abrite un petit musée et une salle de projection. Pour y arriver, on passe par Honningsvåg, petite ville portuaire de la côte sud-est de l'île de Magerøya, escale de l'Hurtigruten, reliée au continent par un tunnel sous la mer.",
+        "Côté Finnmark, à Alta, des milliers de gravures rupestres classées à l'Unesco racontent plusieurs millénaires de vie : rennes, ours, scènes de chasse et de pêche. Le musée d'Alta en fait visiter un site. En ville, la cathédrale des aurores boréales, gainée de titane, s'enroule en spirale jusqu'à son clocher.",
+        "Pour les amateurs de précision, Knivskjellodden, le cap voisin, avance un peu plus au nord que le cap Nord lui-même : le vrai bout de l'île. Et dans la commune d'Alta, le canyon de Sautso, creusé par la rivière Altaelva, s'étire sur une douzaine de kilomètres, entre des parois de 300 à 420 m."
       ],
       "sleep": "À Honningsvåg, sur l'île de Magerøya, d'où partent les bus pour le cap. À Alta pour les gravures et les aurores boréales.",
       "see": [
@@ -421,12 +465,20 @@
         {
           "name": "Les gravures rupestres d'Alta",
           "note": "Des milliers de gravures classées à l'Unesco : rennes, ours, scènes de chasse et de pêche, gravées sur plusieurs millénaires. Le musée d'Alta en fait visiter un site."
+        },
+        {
+          "name": "La cathédrale des aurores boréales",
+          "note": "Au centre d'Alta, une église de béton et de bois achevée en 2013, gainée de titane, qui s'enroule en spirale jusqu'à son clocher."
         }
       ],
       "hidden": [
         {
           "name": "Knivskjellodden",
           "note": "Le cap voisin, qui avance un peu plus au nord que le cap Nord lui-même. Le vrai bout de l'île, pour les amateurs de précision."
+        },
+        {
+          "name": "Le canyon de Sautso",
+          "note": "Creusé par la rivière Altaelva, qui descend du plateau du Finnmarksvidda, il s'étire sur une douzaine de kilomètres, entre des parois de 300 à 420 m."
         }
       ],
       "eat": "Le crabe royal, arrivé par la mer de Barents jusqu'au cap Nord, la viande de renne et les plaquebières à la crème, un dessert de fête.",

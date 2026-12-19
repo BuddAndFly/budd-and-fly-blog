@@ -23,7 +23,7 @@
   },
   "summary": "La Nouvelle-Calédonie se visite de septembre à décembre et d'avril à juin, entre la saison fraîche et la saison chaude et cyclonique. Une pièce d'identité en cours de validité suffit, mais attention : le vol fait escale dans un pays étranger, et le passeport devient alors obligatoire. Au bout du voyage, le plus grand lagon du monde, l'île des Pins et la culture kanak.",
   "intro": [
-    "La Nouvelle-Calédonie, c'est d'abord le plus grand lagon du monde, classé à l'Unesco, avec Nouméa lovée dans ses baies comme porte d'entrée. Au large, l'île des Pins dresse ses pins colonnaires au-dessus d'un sable blanc d'une grande finesse. Plus loin, les îles Loyauté alignent falaises, grottes et lagon turquoise, et c'est là, en tribu, que tu touches au cœur de la culture kanak.",
+    "La Nouvelle-Calédonie, c'est d'abord le plus grand lagon du monde, classé à l'Unesco, avec Nouméa lovée dans ses baies comme porte d'entrée. Au large, l'île des Pins dresse ses pins colonnaires au-dessus d'un sable blanc. Plus loin, les îles Loyauté alignent falaises, grottes et lagon turquoise, et c'est là, en tribu, que tu touches au cœur de la culture kanak.",
     "Vise septembre à décembre ou avril à juin : de janvier à mars, c'est la saison cyclonique. Côté papiers, une carte d'identité en cours de validité suffit pour l'outre-mer, mais le vol depuis la métropole fait escale dans un pays étranger. Le passeport devient alors obligatoire, avec les formalités du pays de transit : vérifie l'itinéraire de ton vol avant de partir. Bonne nouvelle côté santé, il n'y a pas de paludisme.",
     "Pour un premier voyage, compte douze jours : Nouméa et ses îlots, l'île des Pins, puis Lifou et Ouvéa avant de revenir à Nouméa. Si tu préfères la route, dix jours permettent un road trip sur la Grande Terre jusqu'aux roches de Hienghène, sur la côte est, avant de finir à l'île des Pins. Ce guide te donne, île par île, les lieux à voir et les infos pratiques pour dormir, manger et circuler."
   ],
@@ -133,6 +133,7 @@
   "cities": [
     {
       "slug": "noumea",
+      "index": true,
       "name": "Nouméa et le lagon sud",
       "nights": "3 nuits",
       "for": [
@@ -141,33 +142,42 @@
       ],
       "summary": "Une capitale lovée dans ses baies, porte d'entrée du plus grand lagon du monde, classé à l'Unesco, avec le phare de l'îlot Amédée à l'horizon. On commence fort.",
       "story": [
-        "Une capitale lovée dans ses baies, porte d'entrée du plus grand lagon du monde, classé à l'Unesco, avec le phare de l'îlot Amédée à l'horizon : on commence fort. À terre, le centre culturel Tjibaou met l'architecture de Renzo Piano au service de la culture kanak, une rencontre saisissante. Puis cap en bateau sur l'îlot Amédée et son phare : masque et tuba, et te voilà à nager au milieu des tortues.",
-        "Au sud de la Grande Terre, le parc de la Rivière bleue offre une nature préservée. Et si tu as envie de vent, l'îlot Maître, à quelques minutes seulement de la ville, réunit une plage et des spots de kitesurf."
+        "Lovée dans ses baies, la capitale est la porte d'entrée du plus grand lagon du monde, classé à l'Unesco. On commence fort, avec le centre culturel Tjibaou, sur une presqu'île entre les baies de Tina et de Magenta : Renzo Piano y a dessiné de hautes structures qui rappellent les cases kanak, au service de la culture kanak. Puis cap en bateau sur l'îlot Amédée, zone naturelle protégée, dont le grand phare de fer peint en blanc, en service depuis 1865, se visite.",
+        "De retour en ville, l'aquarium des lagons, entre l'anse Vata et la baie des Citrons, dévoile ses coraux fluorescents et son bassin de nautiles. Pour une journée nature, file au sud de la Grande Terre, au parc de la Rivière bleue, à Yaté : c'est l'un des derniers endroits où voir le cagou dans son milieu, entre kaori géant et forêt noyée, à pied, en VTT ou en kayak.",
+        "Pour souffler, un taxi-boat t'emmène depuis la plage de l'anse Vata jusqu'à l'îlot Canard. Les amateurs de glisse préfèrent l'îlot Maître, au cœur d'une réserve marine, où le lagon exposé aux alizés fait le bonheur des kitesurfeurs."
       ],
       "sleep": "À l'anse Vata ou à la baie des Citrons.",
       "see": [
         {
           "name": "Le centre culturel Tjibaou",
-          "note": "L'architecture de Renzo Piano au service de la culture kanak, une rencontre saisissante."
+          "note": "Sur une presqu'île entre les baies de Tina et de Magenta, Renzo Piano a dessiné de hautes structures qui rappellent les cases kanak. Le centre est dédié à la culture kanak."
         },
         {
           "name": "L'îlot Amédée et son phare",
-          "note": "Cap en bateau sur l'îlot, puis masque et tuba pour nager au milieu des tortues."
+          "note": "Le phare, grande tour de fer peinte en blanc mise en service en 1865, se visite. On rejoint l'îlot, zone naturelle protégée, en bateau depuis Nouméa."
         },
         {
           "name": "Le parc de la Rivière bleue",
-          "note": "Une nature unique et préservée, au sud de la Grande Terre."
+          "note": "Au sud de la Grande Terre, à Yaté, l'un des derniers endroits pour voir le cagou dans son milieu. Kaori géant, forêt noyée, sentiers à faire à pied, en VTT ou en kayak."
+        },
+        {
+          "name": "L'aquarium des lagons",
+          "note": "Entre l'anse Vata et la baie des Citrons, il est réputé pour ses coraux fluorescents et son bassin de nautiles, et fait traverser les milieux aquatiques de l'archipel."
         }
       ],
       "hidden": [
         {
           "name": "L'îlot Maître",
-          "note": "Du kitesurf et une plage, à quelques minutes seulement de la ville."
+          "note": "À environ 5 km de la presqu'île de Nouville, au cœur d'une réserve marine. Son lagon exposé aux alizés fait le bonheur des kitesurfeurs."
+        },
+        {
+          "name": "L'îlot Canard",
+          "note": "On l'atteint en taxi-boat, une petite navette maritime qui part de la plage de l'anse Vata."
         }
       ],
-      "eat": "Le bougna (plat kanak cuit à l'étouffée) et les fruits de mer.",
-      "getAround": "Bus, taxis et bateaux-taxis vers les îlots.",
-      "tip": "De juillet à septembre, le lagon sud est le meilleur endroit pour voir les baleines.",
+      "eat": "Le bougna, plat kanak : viande ou poisson, igname, taro et patate douce arrosés de lait de coco, cuits à l'étouffée dans des feuilles de bananier.",
+      "getAround": "Taxis-boats vers l'îlot Canard, bateau vers l'îlot Amédée. L'aéroport international est à La Tontouta, et les vols vers les îles Loyauté partent de Magenta.",
+      "tip": "De mi-juillet à mi-septembre, les baleines à bosse viennent se reproduire dans le lagon sud : c'est la saison des sorties d'observation.",
       "photo": {
         "src": "/images/destinations/nouvelle-caledonie/noumea.jpg",
         "alt": "Le phare de l'îlot Amédée, au large de Nouméa",
@@ -180,41 +190,51 @@
     },
     {
       "slug": "ile-des-pins",
+      "index": true,
       "name": "L'île des Pins",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Des pins colonnaires dressés vers le ciel, un sable blanc d'une grande finesse et la piscine naturelle d'Oro. Franchement, difficile de repartir, alors offre-toi le temps d'y rester.",
+      "summary": "Des pins colonnaires dressés vers le ciel, des plages de sable blanc et la piscine naturelle d'Oro. Franchement, difficile de repartir, alors offre-toi le temps d'y rester.",
       "story": [
-        "Des pins colonnaires dressés vers le ciel, un sable blanc d'une grande finesse : franchement, difficile de repartir, alors offre-toi le temps d'y rester. À marée basse, glisse-toi dans la piscine naturelle d'Oro pour flotter dans une eau limpide, comme dans un bassin. Dans la baie d'Upi, embarque en pirogue et glisse entre les rochers champignons, au fil de l'eau.",
-        "Dans la baie de Kanumera, le snorkeling se fait directement depuis la plage, dans une eau turquoise. Pour prendre de la hauteur, grimpe sur le pic N'Ga, le point culminant de l'île, avec tout le lagon à tes pieds."
+        "Des pins colonnaires dressés vers le ciel, du sable blanc : franchement, difficile de repartir, alors offre-toi le temps d'y rester. Le grand moment, c'est la baie d'Upi, parsemée de rochers coralliens, que l'on traverse en pirogue traditionnelle depuis Vao ou la baie Saint-Joseph. Une marche en forêt mène ensuite à la piscine naturelle d'Oro, bassin d'eau de mer calme et translucide, séparé de la baie par une barrière de corail.",
+        "Les jours suivants, profite des baies jumelles de Kuto et de Kanuméra, de part et d'autre d'un rocher sacré. Puis enfonce-toi dans la grotte d'Oumagne, dite grotte de la Reine Hortense, du nom d'une reine qui n'a pourtant jamais régné.",
+        "Pour prendre de la hauteur, grimpe sur le pic N'Ga, point culminant de l'île à 262 m, avec le lagon à tes pieds. Et pour l'histoire, les ruines du bagne d'Ouro, où furent déportés des communards, disparaissent sous la végétation tropicale. Le cimetière des déportés y garde 230 tombes anonymes."
       ],
-      "sleep": "En gîte ou à l'hôtel, près de la baie de Kanumera.",
+      "sleep": "En gîte, en chambre d'hôtes, au camping ou à l'hôtel, près des baies de Kuto et de Kanuméra.",
       "see": [
         {
           "name": "La piscine naturelle d'Oro",
-          "note": "À marée basse, pour flotter dans une eau limpide comme dans un bassin."
+          "note": "Un bassin d'eau de mer calme et translucide, séparé de la baie par une barrière de corail, entre pins colonnaires et sable blanc."
         },
         {
           "name": "La baie d'Upi en pirogue",
-          "note": "Tu glisses en pirogue entre les rochers champignons, au fil de l'eau."
+          "note": "Une baie parsemée de rochers coralliens, à traverser en pirogue traditionnelle depuis Vao ou la baie Saint-Joseph. Une marche en forêt mène ensuite à la piscine d'Oro."
         },
         {
-          "name": "La baie de Kanumera",
-          "note": "Du snorkeling directement depuis la plage, dans une eau turquoise."
+          "name": "Les baies de Kuto et de Kanuméra",
+          "note": "Les deux baies jumelles de l'île, de part et d'autre d'un rocher sacré."
+        },
+        {
+          "name": "La grotte de la Reine Hortense",
+          "note": "La grotte d'Oumagne, l'une des deux grottes célèbres de l'île, porte le nom d'une reine qui n'a pourtant jamais régné."
         }
       ],
       "hidden": [
         {
           "name": "Le pic N'Ga",
-          "note": "Le point culminant de l'île, avec tout le lagon à tes pieds."
+          "note": "Le point culminant de l'île, à 262 m, avec un point de vue sur le lagon à tes pieds."
+        },
+        {
+          "name": "Les ruines du bagne",
+          "note": "À Ouro, les vestiges de la colonie pénitentiaire où furent déportés des communards, envahis par la végétation, et le cimetière des déportés aux 230 tombes anonymes."
         }
       ],
-      "eat": "Les escargots de l'île des Pins.",
-      "getAround": "Vol ou ferry depuis Nouméa, puis vélo ou voiture.",
-      "tip": "Les places sont limitées : réserve tôt le ferry et l'hébergement.",
+      "eat": "Les escargots de l'île des Pins, des bulimes, mets prisé et élevé sur place, servis au beurre aillé.",
+      "getAround": "Bateau ou avion depuis Nouméa. Sur place, pirogues traditionnelles sur la baie d'Upi.",
+      "tip": "C'est l'un des lieux les plus touristiques de l'archipel : réserve ton transport et ton logement à l'avance.",
       "photo": {
         "src": "/images/destinations/nouvelle-caledonie/ile-des-pins.jpg",
         "alt": "Les cocotiers et l'eau turquoise de la baie de Kuto, sur l'île des Pins",
@@ -227,6 +247,7 @@
     },
     {
       "slug": "iles-loyaute",
+      "index": true,
       "name": "Les îles Loyauté (Lifou, Maré, Ouvéa)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -235,33 +256,42 @@
       ],
       "summary": "Des îles coralliennes, des falaises au-dessus d'un lagon turquoise, des grottes et l'accueil en tribu. C'est là que tu touches au cœur de la culture kanak.",
       "story": [
-        "Des îles coralliennes, des falaises au-dessus d'un lagon turquoise, des grottes et l'accueil en tribu : c'est ici que tu touches au cœur de la culture kanak. À Lifou, les falaises de Jokin dominent une eau d'un turquoise éclatant. À Ouvéa, la plage de Mouli compte parmi les plus belles du Pacifique, rien que ça.",
-        "À Maré, le trou de Bone est un bassin naturel creusé dans la roche, comme une piscine secrète. Et de retour à Lifou, pousse la porte de la vanilleraie pour découvrir la culture de la vanille, et ses parfums."
+        "Des îles coralliennes, des falaises au-dessus d'un lagon turquoise, des grottes et l'accueil en tribu : c'est ici que tu touches au cœur de la culture kanak. À la pointe nord de Lifou, les falaises de Jokin dominent une eau limpide, et un escalier taillé dans la roche descend jusqu'au lagon. De juillet à septembre, guette les baleines à bosse depuis le sommet. Sur la même île, la chapelle Notre-Dame-de-Lourdes, inaugurée en 1898, veille près de la mission d'Easo.",
+        "Cap ensuite sur Ouvéa, atoll bordé d'un grand lagon classé à l'Unesco. Au sud, la plage de Mouli s'étire au bord de l'eau, et depuis le pont de Mouli on voit passer raies, tortues et poissons colorés. Côté baie de Lékiny, réserve coutumière, la baignade est interdite. À Maré, le trou de Bone, gouffre au bord de la route de Roh, se découvre derrière sa balustrade.",
+        "Hors des sentiers battus, Lifou cultive la vanille, introduite vers 1860 sans doute par le pasteur McFarlane, notamment à Mucaweng. Et à Maré, la grotte de Péthoen et ses stalactites se visitent de préférence avec un guide."
       ],
       "sleep": "En accueil en tribu ou en gîte.",
       "see": [
         {
           "name": "Les falaises de Jokin à Lifou",
-          "note": "Des falaises qui dominent une eau d'un turquoise éclatant."
+          "note": "À la pointe nord de Lifou, des falaises au-dessus d'une eau limpide. Un escalier taillé dans la roche descend jusqu'au lagon, et de juillet à septembre on y guette les baleines à bosse."
         },
         {
           "name": "La plage de Mouli à Ouvéa",
-          "note": "Parmi les plus belles du Pacifique, rien que ça."
+          "note": "Au sud d'Ouvéa, au bord du lagon classé à l'Unesco. Du pont de Mouli, on voit raies et tortues, mais la baignade est interdite côté baie de Lékiny, réserve coutumière."
         },
         {
           "name": "Le trou de Bone à Maré",
-          "note": "Un bassin naturel creusé dans la roche, comme une piscine secrète."
+          "note": "À Boné, sur la route de Roh, un gouffre au bord de la route, protégé par une balustrade. On l'appelle aussi trou du Lion."
+        },
+        {
+          "name": "La chapelle Notre-Dame-de-Lourdes à Lifou",
+          "note": "Inaugurée en 1898, près de la mission d'Easo."
         }
       ],
       "hidden": [
         {
-          "name": "La vanilleraie de Lifou",
-          "note": "Pour découvrir la culture de la vanille, et ses parfums."
+          "name": "La vanille de Lifou",
+          "note": "Introduite sur l'île vers 1860, sans doute par le pasteur McFarlane, la vanille y est cultivée, notamment à Mucaweng."
+        },
+        {
+          "name": "La grotte de Péthoen à Maré",
+          "note": "Une grotte à stalactites, où la visite avec un guide est conseillée."
         }
       ],
-      "eat": "Le bougna, préparé en tribu.",
-      "getAround": "Vols intérieurs et ferry, puis voiture.",
-      "tip": "Respecte la coutume : c'est ton hébergeur qui te présente au chef de tribu.",
+      "eat": "Le bougna, préparé en tribu, souvent l'occasion de réunir la famille et les amis.",
+      "getAround": "Vols intérieurs depuis l'aéroport de Magenta, à Nouméa, vers Lifou, Maré et Ouvéa. À Ouvéa, le pont de Mouli relie le sud et le nord de l'île.",
+      "tip": "En entrant dans une tribu, on fait la coutume : petits présents et quelques mots au chef. Inutile si ton accueil en tribu est réservé à l'avance. Demande avant toute photo.",
       "photo": {
         "src": "/images/destinations/nouvelle-caledonie/iles-loyaute.jpg",
         "alt": "Les falaises de Lekiny au-dessus du lagon turquoise, à Ouvéa",
@@ -381,7 +411,7 @@
     },
     {
       "q": "Peut-on visiter les tribus ?",
-      "a": "Oui, en accueil en tribu, en respectant la coutume : on se présente par l'intermédiaire de l'hébergeur."
+      "a": "Oui, en respectant la coutume : en entrant dans une tribu, on offre de petits présents et quelques mots au chef. Ce geste n'est pas nécessaire dans le cadre d'un accueil en tribu réservé à l'avance."
     }
   ],
   "practical": {
