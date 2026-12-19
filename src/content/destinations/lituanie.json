@@ -150,6 +150,7 @@
   "cities": [
     {
       "slug": "vilnius",
+      "index": true,
       "name": "Vilnius",
       "nights": "3 nuits",
       "for": [
@@ -158,38 +159,42 @@
       ],
       "summary": "L'une des plus grandes vieilles villes baroques d'Europe, un océan de toits rouges et de clochers. Et juste à côté, la « république » bohème d'Užupis, pleine d'humour.",
       "story": [
-        "Un océan de toits rouges et de clochers, et juste à côté un quartier bohème plein d'humour. La vieille ville de Vilnius, classée à l'Unesco, se parcourt d'église baroque en cour cachée, et on aime s'y perdre. Pour en saisir l'ampleur, monte à la tour de Gediminas : tout le panorama de toits et de clochers s'étale devant toi.",
-        "Change ensuite d'ambiance à Užupis, un quartier d'artistes qui s'est proclamé « république », avec sa constitution affichée sur un mur. Savoureux, et bien dans l'esprit bohème et plein d'humour du lieu.",
-        "À l'écart de l'agitation, la porte de l'Aurore abrite une chapelle et une icône vénérée, dans une atmosphère de ferveur. Et pour comprendre l'histoire récente du pays, le musée des Victimes du génocide, installé dans l'ancien siège du KGB, offre une visite poignante."
+        "Un océan de toits rouges et de clochers, et juste à côté, un quartier bohème plein d'humour. La vieille ville, classée à l'Unesco, est la plus grande vieille ville baroque d'Europe centrale et orientale : perds-toi dans ses cours, à commencer par celles de l'université. Puis grimpe, à pied ou en funiculaire, jusqu'à la tour de Gediminas, dernier vestige du château haut. De sa plateforme, la vieille ville s'étale sous tes yeux, et un petit musée expose les fouilles de la colline.",
+        "Sur la place de la Cathédrale, le clocher se dresse à l'écart de la façade. À l'intérieur, la chapelle baroque Saint-Casimir abrite le sarcophage du saint, et derrière l'édifice, le palais des grands-ducs a été reconstruit. Change ensuite d'ambiance à Užupis, quartier d'artistes qui s'est proclamé « république » : sa constitution s'affiche sur un mur de la rue Paupio, et un ange souffle dans sa trompette sur la place principale.",
+        "Hors de l'agitation, la porte de l'Aurore est la seule porte conservée de l'ancienne enceinte. Dans sa chapelle, une icône de la Vierge, entourée d'ex-voto, attire des pèlerins des pays voisins. Pour comprendre l'histoire récente, le musée des Occupations et des Luttes pour la liberté, ancien musée des Victimes du génocide, occupe l'ancien siège du KGB : cellules, documents sur les déportations et la résistance, une visite poignante."
       ],
-      "sleep": "Dans la vieille ville, pour tout faire à pied.",
+      "sleep": "Dans la vieille ville, classée à l'Unesco, pour tout faire à pied, ou à Užupis, le quartier d'artistes juste à côté.",
       "see": [
         {
           "name": "La vieille ville",
-          "note": "Classée à l'Unesco, avec ses églises baroques et ses cours cachées où l'on aime se perdre."
+          "note": "Classée à l'Unesco, c'est la plus grande vieille ville baroque d'Europe centrale et orientale. Perds-toi dans ses cours, à commencer par celles de l'université de Vilnius."
         },
         {
           "name": "La tour de Gediminas",
-          "note": "Pour la vue sur l'océan de toits rouges et de clochers."
+          "note": "Dernier vestige du château haut, au sommet de la colline de Gediminas, qu'on gravit à pied ou en funiculaire. Sa plateforme offre la vue sur la vieille ville, et un petit musée expose les fouilles."
         },
         {
           "name": "Užupis",
-          "note": "Un quartier d'artistes qui s'est proclamé « république », avec sa constitution affichée sur un mur. Savoureux."
+          "note": "Un quartier d'artistes qui s'est proclamé « république ». Sa constitution est affichée sur un mur de la rue Paupio, et un ange qui souffle dans une trompette veille sur la place principale."
+        },
+        {
+          "name": "La cathédrale de Vilnius",
+          "note": "Sur la place de la Cathédrale, avec son clocher isolé devant la façade. À l'intérieur, la chapelle baroque Saint-Casimir abrite le sarcophage du saint. Juste derrière, le palais des grands-ducs a été reconstruit."
         }
       ],
       "hidden": [
         {
           "name": "La porte de l'Aurore",
-          "note": "Une chapelle qui abrite une icône vénérée, dans une atmosphère de ferveur."
+          "note": "La seule porte conservée de l'ancienne enceinte. Sa chapelle abrite une icône de la Vierge vénérée, entourée d'ex-voto, devant laquelle viennent prier des pèlerins des pays voisins."
         },
         {
-          "name": "Le musée des Victimes du génocide",
-          "note": "Installé dans l'ancien siège du KGB. Une visite poignante."
+          "name": "Le musée des Occupations et des Luttes pour la liberté",
+          "note": "L'ancien musée des Victimes du génocide, dans l'ancien siège du KGB. Cellules de la prison, documents sur les déportations et la résistance : une visite poignante."
         }
       ],
-      "eat": "Les cepelinai (grosses quenelles de pomme de terre farcies) et la soupe froide de betterave, d'un rose éclatant (šaltibarščiai).",
-      "getAround": "À pied ; bus et trolleybus.",
-      "tip": "Grimpe à la colline des Trois-Croix au coucher du soleil, quand la ville se pare de lumière.",
+      "eat": "Les cepelinai (grosses quenelles de pomme de terre farcies de viande, de champignons ou de fromage), le kugelis (pudding de pomme de terre râpée) et la šaltibarščiai, soupe froide de betterave au kéfir, d'un rose éclatant.",
+      "getAround": "À pied dans la vieille ville ; bus et trolleybus pour le reste. La gare dessert Kaunas et Klaipėda.",
+      "tip": "Monte à la colline des Trois-Croix, dans le parc de Kalnai : du petit belvédère au pied des croix, tout le panorama de la vieille ville s'offre à toi.",
       "photo": {
         "src": "/images/destinations/lituanie/vilnius.jpg",
         "alt": "Les toits rouges de la vieille ville de Vilnius et une église orthodoxe",
@@ -202,6 +207,7 @@
     },
     {
       "slug": "trakai-kaunas",
+      "index": true,
       "name": "Trakai et Kaunas",
       "nights": "1 à 2 nuits",
       "for": [
@@ -210,33 +216,42 @@
       ],
       "summary": "Un château de briques posé sur son île au milieu d'un lac, puis Kaunas, la capitale de l'entre-deux-guerres, et son architecture moderniste. Deux escapades faciles depuis Vilnius.",
       "story": [
-        "Deux escapades faciles depuis Vilnius. La première mène au château de Trakai, sur son île, qu'on rejoint par une passerelle au-dessus de l'eau : un décor de conte. La seconde te conduit à Kaunas, capitale de l'entre-deux-guerres, dont l'architecture moderniste, classée à l'Unesco en 2023, se découvre le nez en l'air.",
-        "Près de Šiauliai, la colline des Croix rassemble des dizaines de milliers de croix serrées. Impressionnant. Et à Kaunas, pour une halte insolite à souhait, le musée du Diable expose une collection étonnante de diables."
+        "Deux escapades faciles depuis Vilnius. La première mène au château de Trakai, posé sur son île du lac Galvė et relié à la rive par un pont : un décor de conte. Reconstruit dans le style du XVe siècle, il abrite un musée d'histoire, avec maquettes et objets de fouilles. La seconde te conduit à Kaunas, capitale provisoire de 1920 à 1939, dont l'architecture moderniste, inscrite à l'Unesco en 2023, se découvre le nez en l'air.",
+        "La vieille ville de Kaunas s'étend au confluent du Niémen et de la Neris. Suis la rue pavée Vilniaus jusqu'à l'hôtel de ville, passe devant la maison de Perkūnas et les restes du château, puis file sur l'avenue Laisvės, piétonne. Plus au nord, au-dessus de Šiauliai, la colline des Croix rassemble des milliers de croix serrées, grand lieu de pèlerinage catholique où Jean-Paul II est venu en 1993. Impressionnant.",
+        "À Kaunas, le musée du Diable aligne des milliers de diables venus du monde entier, en bois, en céramique ou en pierre, une collection lancée par le peintre Antanas Žmuidzinavičius. Insolite à souhait. Pour finir au calme, le monastère de Pažaislis occupe une presqu'île du réservoir de Kaunas : un ensemble baroque d'inspiration italienne, église hexagonale et fresques, où un festival de musique se tient l'été."
       ],
-      "sleep": "À Kaunas, ou en excursion à la journée depuis Vilnius.",
+      "sleep": "À Kaunas, pour profiter de sa vieille ville le soir, ou à Vilnius en faisant Trakai à la journée : la ville est toute proche de la capitale.",
       "see": [
         {
           "name": "Le château de Trakai",
-          "note": "Sur son île, qu'on rejoint par une passerelle au-dessus de l'eau. Un décor de conte."
+          "note": "Sur son île du lac Galvė, qu'un pont relie à la rive. Reconstruit dans le style du XVe siècle, il abrite un musée d'histoire, avec ses maquettes et ses objets de fouilles."
         },
         {
           "name": "L'architecture moderniste de Kaunas",
-          "note": "Classée à l'Unesco en 2023, à découvrir le nez en l'air."
+          "note": "Capitale provisoire de 1920 à 1939, Kaunas s'est couverte d'édifices modernistes, inscrits à l'Unesco en 2023. À découvrir le nez en l'air."
+        },
+        {
+          "name": "La vieille ville de Kaunas",
+          "note": "Au confluent du Niémen et de la Neris : la rue pavée Vilniaus, l'hôtel de ville, la maison de Perkūnas et les restes du château. L'avenue Laisvės, piétonne, prolonge la balade."
         },
         {
           "name": "La colline des Croix",
-          "note": "Des dizaines de milliers de croix serrées, près de Šiauliai. Impressionnant."
+          "note": "Au nord de Šiauliai, des milliers de croix serrées sur une butte, grand lieu de pèlerinage catholique. Le pape Jean-Paul II y est venu en 1993. Impressionnant."
         }
       ],
       "hidden": [
         {
           "name": "Le musée du Diable",
-          "note": "Une collection étonnante de diables, à Kaunas. Insolite à souhait."
+          "note": "À Kaunas, des milliers de diables du monde entier, en bois, en céramique ou en pierre. Tout est parti de la collection du peintre Antanas Žmuidzinavičius. Insolite à souhait."
+        },
+        {
+          "name": "Le monastère de Pažaislis",
+          "note": "Sur une presqu'île du réservoir de Kaunas, un ensemble baroque d'inspiration italienne, avec son église hexagonale et ses fresques. Un festival de musique s'y tient l'été."
         }
       ],
-      "eat": "Les kibinai, chaussons de la minorité karaïme de Trakai.",
-      "getAround": "Train ou bus depuis Vilnius (30 minutes pour Trakai, 1 h pour Kaunas).",
-      "tip": "Loue un pédalo ou un kayak sur le lac de Trakai pour voir le château depuis l'eau.",
+      "eat": "Les kibinai, chaussons au mouton et aux oignons de la minorité karaïme, installée à Trakai depuis la fin du XIVe siècle et devenus la spécialité locale.",
+      "getAround": "Train ou bus depuis Vilnius pour Trakai et pour Kaunas. La colline des Croix, plus au nord près de Šiauliai, se glisse sur la route de la Baltique.",
+      "tip": "À Trakai, va voir la kenesa karaïme, un rare lieu de prière en bois avec une coupole intérieure.",
       "photo": {
         "src": "/images/destinations/lituanie/trakai-kaunas.jpg",
         "alt": "Le château de Trakai sur son île, au bord du lac",
@@ -249,6 +264,7 @@
     },
     {
       "slug": "nida",
+      "index": true,
       "name": "Nida et l'isthme de Courlande",
       "nights": "2 nuits",
       "for": [
@@ -257,34 +273,42 @@
       ],
       "summary": "Une étroite bande de sable entre lagune et Baltique, avec les plus hautes dunes mobiles d'Europe qui plongent vers l'eau. Un final tout en lumière et en grands espaces.",
       "story": [
-        "Une étroite bande de sable entre lagune et Baltique, avec les plus hautes dunes mobiles d'Europe qui plongent vers l'eau : un final tout en lumière et en grands espaces. Grimpe sur la dune de Parnidis, son cadran solaire géant et sa vue sur les dunes à perte de vue.",
-        "Dans la forêt de Juodkrantė, la Colline des sorcières cache des sculptures en bois, entre féerie et frisson. Puis file vers les plages de la Baltique, leur sable blanc et leurs pinèdes, pour une baignade parfumée.",
-        "Pour une pause plus littéraire, la maison d'été de Thomas Mann est perchée au-dessus de la lagune, avec une vue à inspirer n'importe qui. Garde en tête que le sud de l'isthme est russe : sur le chemin de randonnée, fais demi-tour avant la frontière."
+        "Une étroite bande de sable entre lagune et Baltique, avec les plus hautes dunes mobiles d'Europe qui plongent vers l'eau : un final tout en lumière et en grands espaces. Près de Nida, grimpe sur la dune de Parnidis, couronnée d'un grand cadran solaire en granit, pour la vue sur les dunes à perte de vue.",
+        "Près de Juodkrantė, la Colline des sorcières cache dans la forêt des dizaines de sculptures en bois tirées des légendes lituaniennes, reliées par des sentiers, entre féerie et frisson. Côté mer, les plages de la Baltique sont bordées par la forêt de pins de l'isthme, et celle de Nida porte le Pavillon bleu. Le village de Nida, ancienne colonie de peintres, garde la maison ethnographique d'un pêcheur, une église luthérienne et un cimetière aux krikštai, stèles funéraires en bois.",
+        "Pour une pause littéraire, la maison d'été de Thomas Mann domine la lagune du haut de sa colline : l'écrivain y a passé trois étés, et elle se visite aujourd'hui comme centre culturel. Les amateurs d'oiseaux iront à l'ouest de Juodkrantė, où de grandes colonies de cormorans et de hérons cendrés, protégés en Lituanie, nichent dans la forêt."
       ],
-      "sleep": "À Nida ou à Juodkrantė.",
+      "sleep": "À Nida, la principale localité de l'isthme, ou à Juodkrantė. Klaipėda, de l'autre côté du ferry, peut aussi servir de base.",
       "see": [
         {
           "name": "La dune de Parnidis",
-          "note": "Un cadran solaire géant, et la vue sur les dunes à perte de vue."
+          "note": "Près de Nida, une dune couronnée d'un grand cadran solaire en granit, et la vue sur les dunes à perte de vue."
         },
         {
           "name": "La Colline des sorcières",
-          "note": "Des sculptures en bois cachées dans la forêt de Juodkrantė, entre féerie et frisson."
+          "note": "Près de Juodkrantė, des dizaines de sculptures en bois tirées des légendes lituaniennes, cachées dans la forêt d'une dune. Des sentiers serpentent entre elles, entre féerie et frisson."
         },
         {
           "name": "Les plages de la Baltique",
-          "note": "Du sable blanc et des pinèdes, pour une baignade parfumée."
+          "note": "Côté mer, des plages bordées par la forêt de pins qui couvre l'isthme. Celle de Nida porte le Pavillon bleu."
+        },
+        {
+          "name": "Le village de Nida",
+          "note": "Une ancienne colonie de peintres, avec la maison ethnographique d'un pêcheur, une église luthérienne et son cimetière aux krikštai, des stèles funéraires en bois."
         }
       ],
       "hidden": [
         {
           "name": "La maison de Thomas Mann",
-          "note": "Sa maison d'été, perchée au-dessus de la lagune. Une vue à inspirer n'importe qui."
+          "note": "Sa maison d'été, sur une colline au-dessus de la lagune, où l'écrivain a passé trois étés. Elle est devenue un centre culturel qui se visite."
+        },
+        {
+          "name": "La colonie de cormorans et de hérons de Juodkrantė",
+          "note": "À l'ouest du village, de grandes colonies de grands cormorans et de hérons cendrés nichent dans la forêt. Deux espèces protégées en Lituanie."
         }
       ],
-      "eat": "Le poisson fumé de la lagune.",
-      "getAround": "Ferry depuis Klaipėda, puis vélo sur la piste qui longe l'isthme.",
-      "tip": "Reste bien au nord de la frontière russe : la piste cyclable y mène tout droit.",
+      "eat": "Le poisson fumé, anguille ou brème, servi en entrée au bord de la Baltique, en particulier à Neringa, la commune de l'isthme.",
+      "getAround": "Ferry de Klaipėda à Smiltynė, puis bus jusqu'à Nida, ou vélo sur la piste cyclable du littoral qui longe l'isthme.",
+      "tip": "Le sud de l'isthme est russe, en zone formellement déconseillée : à vélo comme à pied, fais demi-tour avant la frontière.",
       "photo": {
         "src": "/images/destinations/lituanie/nida.jpg",
         "alt": "La dune de Parnidis plongeant vers la lagune de Courlande",

@@ -145,6 +145,7 @@
   "cities": [
     {
       "slug": "ohrid",
+      "index": true,
       "name": "Ohrid",
       "nights": "3 nuits",
       "for": [
@@ -153,38 +154,42 @@
       ],
       "summary": "Une ville d'églises byzantines au bord de l'un des plus anciens lacs du monde, classée à l'Unesco. Le genre d'endroit où l'on prévoit deux jours et où l'on en reste cinq.",
       "story": [
-        "Une ville d'églises byzantines, classée à l'Unesco, au bord de l'un des plus anciens lacs du monde. Le genre d'endroit où l'on prévoit deux jours et où l'on en reste cinq. L'église Saint-Jean de Kaneo se perche sur une falaise au-dessus du lac, face à l'eau : la vue qu'on garde en tête longtemps.",
-        "À Plaošnik, le monastère de Saint-Clément dévoile ses mosaïques, à admirer de près. Puis monte à la forteresse de Samuel pour la vue : la ville et le lac s'étendent à tes pieds.",
-        "Pour une journée plus paisible, file tout au sud du lac jusqu'au monastère de Saint-Naum, près des sources du Drim noir. Autre curiosité, la baie des Os surprend avec sa reconstitution de village sur pilotis, assez étonnante, au ras de l'eau."
+        "Une ville d'églises byzantines, classée à l'Unesco, au bord de l'un des plus anciens lacs du monde. Le genre d'endroit où l'on prévoit deux jours et où l'on en reste cinq. L'église Saint-Jean de Kaneo se perche sur une falaise au-dessus de la plage de Kaneo, face à l'eau : la vue qu'on garde en tête longtemps.",
+        "À Plaošnik, l'église Saints-Clément-et-Panteleimon s'élève sur les fondations d'une basilique paléochrétienne, et les mosaïques de sol du site s'admirent de près. L'église Sainte-Sophie, ancienne cathédrale, garde des fresques des XIe au XIIIe siècle, parmi les grandes réussites de la peinture byzantine. Puis monte à la forteresse de Samuel et à ses remparts restaurés : la ville et le lac s'étendent à tes pieds.",
+        "Pour une journée plus paisible, file au sud jusqu'au monastère de Saint-Naum, au bord du lac, à quelques mètres de la frontière albanaise : le saint y repose, et des paons s'y promènent. Sur la presqu'île de Gradište, la baie des Os surprend avec sa reconstitution d'un village préhistorique sur pilotis, au-dessus de l'eau, et son petit musée."
       ],
-      "sleep": "Dans la vieille ville, sur les pentes qui dominent le lac.",
+      "sleep": "Dans la vieille ville, sur les pentes qui dominent le lac, pour tout faire à pied.",
       "see": [
         {
           "name": "L'église Saint-Jean de Kaneo",
-          "note": "Perchée sur une falaise au-dessus du lac, face à l'eau. La vue qu'on garde en tête longtemps."
+          "note": "Perchée sur une falaise au-dessus de la plage de Kaneo, face au lac. La vue qu'on garde en tête longtemps."
         },
         {
           "name": "Plaošnik",
-          "note": "Le monastère de Saint-Clément et ses mosaïques, à admirer de près."
+          "note": "L'église Saints-Clément-et-Panteleimon, bâtie par saint Clément sur les fondations d'une basilique paléochrétienne, et les mosaïques de sol du site, à admirer de près."
         },
         {
           "name": "La forteresse de Samuel",
-          "note": "Pour la vue sur la ville et le lac, qui s'étendent à tes pieds."
+          "note": "Elle domine la vieille ville avec ses remparts restaurés. Pour la vue sur la ville et le lac, qui s'étendent à tes pieds."
+        },
+        {
+          "name": "L'église Sainte-Sophie",
+          "note": "L'ancienne cathédrale, dont l'intérieur garde des fresques des XIe, XIIe et XIIIe siècles, parmi les grandes réussites de la peinture byzantine."
         }
       ],
       "hidden": [
         {
           "name": "Le monastère de Saint-Naum",
-          "note": "Tout au sud du lac, près des sources du Drim noir. Un coin paisible."
+          "note": "Au bord du lac, au sud d'Ohrid, à quelques mètres de la frontière albanaise. Le saint y repose, et le monastère est connu pour ses paons."
         },
         {
           "name": "La baie des Os",
-          "note": "Une reconstitution de village sur pilotis, assez étonnante, au ras de l'eau."
+          "note": "Sur la presqu'île de Gradište, une reconstitution d'une partie d'un village préhistorique sur pilotis, au-dessus de l'eau, avec un petit musée. Assez étonnant."
         }
       ],
-      "eat": "La truite d'Ohrid et le tavče gravče (haricots au four).",
-      "getAround": "À pied ; bateaux vers Saint-Naum.",
-      "tip": "Va à Saint-Jean de Kaneo au coucher du soleil. Tu nous remercieras.",
+      "eat": "Le tavče gravče, haricots cuits au four, considéré comme le plat national, et la mastika, l'eau-de-vie anisée qui fait figure de boisson nationale.",
+      "getAround": "À pied dans la vieille ville. Des bateaux partent du port d'Ohrid vers Saint-Naum ; la baie des Os se rejoint par la route du lac.",
+      "tip": "La truite d'Ohrid, espèce endémique du lac, est classée en danger d'extinction : préfère un autre plat.",
       "photo": {
         "src": "/images/destinations/macedoine-du-nord/ohrid.jpg",
         "alt": "L'église Saint-Jean de Kaneo perchée au-dessus du lac d'Ohrid",
@@ -197,40 +202,50 @@
     },
     {
       "slug": "skopje",
+      "index": true,
       "name": "Skopje et le canyon de Matka",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "technofluenceur"
       ],
-      "summary": "Une capitale étonnante, entre vieux bazar ottoman et statues monumentales. Et un canyon aux parois boisées à 30 minutes, rien que ça.",
+      "summary": "Une capitale étonnante, entre vieux bazar ottoman et statues monumentales. Et à l'ouest de la ville, un canyon aux parois boisées, rien que ça.",
       "story": [
-        "Une capitale étonnante, entre vieux bazar ottoman et statues monumentales. Le vieux bazar est l'un des plus grands des Balkans : prévois du temps pour te perdre dans ses ruelles. Mère Teresa est née à Skopje, et la maison commémorative qui lui est consacrée lui rend un bel hommage.",
-        "À 30 minutes de là, changement total de décor : le canyon de Matka se parcourt en kayak ou en bateau, entre les parois boisées, jusqu'à la grotte de Vrelo. Et pour voir la ville d'en haut, monte en téléphérique sur le mont Vodno, jusqu'à la croix du Millénaire : la ville se dévoile."
+        "Une capitale étonnante, entre vieux bazar ottoman et statues monumentales. Le vieux bazar compte parmi les plus anciens et les plus grands marchés des Balkans : la mosquée Mustafa-Pacha, les caravansérails, le hammam de Daout-Pacha devenu galerie d'art. Prévois du temps pour t'y perdre. Le pont de Pierre, bâti à l'époque ottomane sur des fondations romaines, enjambe le Vardar jusqu'à la place de Macédoine : c'est le symbole de la ville.",
+        "Rue de Macédoine, la maison commémorative de Mère Teresa, née à Skopje, s'élève sur le site de l'église où elle a été baptisée. À l'ouest de la ville, changement total de décor : dans le canyon de Matka, la Treska se prête au kayak, les sentiers à la randonnée, la grotte de Vrelo s'ouvre sur la rive droite et le monastère Saint-André veille sur la gorge.",
+        "Pour voir la ville d'en haut, monte en téléphérique sur le mont Vodno jusqu'à la croix du Millénaire, l'un des meilleurs points de vue sur la capitale, avec un ascenseur dans la croix. Plus près du bazar, la forteresse Kale occupe le point le plus haut de la ville, au-dessus du Vardar, et elle est ouverte au public."
       ],
-      "sleep": "Près de la place de Macédoine ou du vieux bazar.",
+      "sleep": "Près de la place de Macédoine ou du vieux bazar, que relie le pont de Pierre.",
       "see": [
         {
           "name": "Le vieux bazar",
-          "note": "L'un des plus grands des Balkans. Prévois du temps pour te perdre dans ses ruelles."
+          "note": "L'un des plus anciens et des plus grands marchés des Balkans, ottoman avant tout : mosquée Mustafa-Pacha, caravansérails, hammam de Daout-Pacha devenu galerie d'art. Prévois du temps pour t'y perdre."
         },
         {
           "name": "La maison commémorative de Mère Teresa",
-          "note": "Mère Teresa est née à Skopje, et cette maison lui rend un bel hommage."
+          "note": "Rue de Macédoine, sur le site de l'église où elle a été baptisée. Mère Teresa est née à Skopje, et cette maison lui rend hommage."
         },
         {
           "name": "Le canyon de Matka",
-          "note": "En kayak ou en bateau, entre les parois boisées, jusqu'à la grotte de Vrelo."
+          "note": "À l'ouest de la ville, la Treska s'y fraie un chemin. Kayak sur la rivière, randonnée, grotte de Vrelo sur la rive droite et monastère Saint-André dans la gorge."
+        },
+        {
+          "name": "Le pont de Pierre",
+          "note": "Bâti à l'époque ottomane sur des fondations romaines, il enjambe le Vardar entre la place de Macédoine et le vieux bazar. Le symbole de la ville."
         }
       ],
       "hidden": [
         {
           "name": "Le mont Vodno",
-          "note": "On y monte en téléphérique jusqu'à la croix du Millénaire, et la ville se dévoile."
+          "note": "On y monte en téléphérique jusqu'à la croix du Millénaire, l'un des meilleurs points de vue sur la capitale. Un ascenseur grimpe même dans la croix."
+        },
+        {
+          "name": "La forteresse Kale",
+          "note": "Sur le point le plus haut de la ville, juste au-dessus du vieux bazar et du Vardar. Elle est ouverte au public."
         }
       ],
-      "eat": "La burek et l'ajvar (purée de poivrons rouges).",
-      "getAround": "À pied ; bus ou taxi pour Matka.",
+      "eat": "Le burek et l'ajvar, purée de poivrons rouges grillés, douce ou piquante.",
+      "getAround": "À pied du vieux bazar à la place de Macédoine, par le pont de Pierre. Taxi pour Matka et pour le départ du téléphérique du Vodno.",
       "tip": "Les taxis sont bon marché, mais vérifie que le compteur tourne.",
       "photo": {
         "src": "/images/destinations/macedoine-du-nord/skopje.jpg",
@@ -244,6 +259,7 @@
     },
     {
       "slug": "mavrovo",
+      "index": true,
       "name": "Mavrovo et l'ouest",
       "nights": "1 à 2 nuits",
       "for": [
@@ -251,10 +267,11 @@
       ],
       "summary": "Le plus grand parc national du pays, avec son église engloutie et le monastère de Saint-Jean-Bigorski. Une étape nature qui surprend, pile sur la route d'Ohrid.",
       "story": [
-        "Le plus grand parc national du pays offre une étape nature qui surprend, pile sur la route d'Ohrid. Son image la plus forte, c'est l'église engloutie de Saint-Nicolas, à moitié dans le lac selon le niveau de l'eau. Un tableau un peu irréel, presque poétique.",
-        "Le monastère de Saint-Jean-Bigorski mérite l'arrêt pour son iconostase en bois sculpté, d'une finesse remarquable. Et le village de Galičnik, un village de montagne, est célèbre pour ses mariages traditionnels en juillet."
+        "Le plus grand parc national du pays offre une étape nature qui surprend, pile sur la route d'Ohrid. Son image la plus forte, c'est l'église engloutie de Saint-Nicolas, à moitié dans le lac selon le niveau de l'eau : un tableau un peu irréel, presque poétique. Le lac de Mavrovo lui-même, grand lac artificiel au cœur du parc, invite l'été à la baignade, au bateau et à la pêche à la truite.",
+        "Près de la route de Debar à Gostivar, le monastère de Saint-Jean-Bigorski mérite l'arrêt pour son iconostase en noyer, sculptée par les artisans mijaks, qui raconte l'Ancien et le Nouveau Testament. Galičnik, village de montagne aux maisons traditionnelles bien conservées, célèbre chaque année en juillet son mariage traditionnel.",
+        "Hors des sentiers battus, la cascade de Duf se cache près du village de Rostuše, non loin du monastère. Et la Radika a creusé une longue gorge profonde entre le Korab et la Bistra : c'est sa vallée que suit la grande route vers Ohrid."
       ],
-      "sleep": "Au bord du lac de Mavrovo.",
+      "sleep": "Au bord du lac de Mavrovo, au cœur du parc national.",
       "see": [
         {
           "name": "L'église engloutie de Saint-Nicolas",
@@ -262,16 +279,29 @@
         },
         {
           "name": "Le monastère de Saint-Jean-Bigorski",
-          "note": "Pour son iconostase en bois sculpté, d'une finesse remarquable."
+          "note": "Près de la route de Debar à Gostivar. Son iconostase en noyer, sculptée par les artisans mijaks, raconte l'Ancien et le Nouveau Testament."
         },
         {
           "name": "Le village de Galičnik",
-          "note": "Un village de montagne, célèbre pour ses mariages traditionnels en juillet."
+          "note": "Un village de montagne aux maisons traditionnelles bien conservées, célèbre pour son mariage traditionnel, célébré chaque année en juillet."
+        },
+        {
+          "name": "Le lac de Mavrovo",
+          "note": "Un grand lac artificiel au cœur du parc. L'été, on s'y baigne, on y fait du bateau et on y pêche la truite."
         }
       ],
-      "hidden": [],
-      "eat": "Le fromage de brebis des alpages.",
-      "getAround": "Voiture recommandée.",
+      "hidden": [
+        {
+          "name": "La cascade de Duf",
+          "note": "Une cascade du parc national, près du village de Rostuše et non loin du monastère de Saint-Jean-Bigorski."
+        },
+        {
+          "name": "Les gorges de la Radika",
+          "note": "La rivière a creusé une longue gorge profonde entre le Korab et la Bistra. La grande route qui relie la région de Polog à Ohrid suit sa vallée."
+        }
+      ],
+      "eat": "Le kachkaval de Galičnik, un fromage de brebis fabriqué l'été dans les alpages de la montagne Bistra.",
+      "getAround": "Voiture recommandée : la route de la vallée de la Radika relie le parc et Saint-Jean-Bigorski à la région d'Ohrid.",
       "tip": "Glisse Mavrovo sur la route entre Skopje et Ohrid : c'est pile sur le chemin.",
       "photo": {
         "src": "/images/destinations/macedoine-du-nord/mavrovo.jpg",

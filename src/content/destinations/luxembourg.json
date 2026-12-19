@@ -149,6 +149,7 @@
   "cities": [
     {
       "slug": "luxembourg-ville",
+      "index": true,
       "name": "Luxembourg-ville",
       "nights": "2 nuits",
       "for": [
@@ -157,34 +158,42 @@
       ],
       "summary": "Une capitale perchée sur des falaises, avec ses fortifications, ses casemates et les maisons du Grund blotties au bord de l'Alzette. On passe son temps à monter et descendre, et on adore ça.",
       "story": [
-        "Perchée sur des falaises, avec ses fortifications et ses casemates, la capitale se vit en montant et en descendant sans cesse, et on adore ça. Commence par le chemin de la Corniche, qu'on appelle « le plus beau balcon d'Europe ». Rien que ça, et la vue lui donne raison.",
-        "Les casemates du Bock déroulent ensuite leurs galeries creusées dans la roche, à explorer comme un labyrinthe. Prends l'ascenseur pour rejoindre le Grund, le quartier blotti au bord de l'Alzette. Charmant à souhait.",
-        "Pour changer d'époque sans quitter les fortifications, file au Kirchberg : le Mudam, le musée d'art contemporain, s'est installé dans un fort. L'art d'aujourd'hui entre de vieux murs, un mariage audacieux."
+        "Perchée sur des falaises, avec ses fortifications et ses casemates, la capitale se vit en montant et en descendant sans cesse, et on adore ça. Commence par le chemin de la Corniche, que l'écrivain Batty Weber a surnommé « le plus beau balcon d'Europe » : il suit les anciens remparts, du Bock au plateau du Saint-Esprit, face à la vallée de l'Alzette.",
+        "Sous le promontoire du Bock, là où est née la ville, les casemates déroulent leurs galeries creusées dans la roche, avec leurs anciens postes de canons, à explorer comme un labyrinthe. Descends ensuite au Grund, à pied ou par l'ascenseur qui traverse la falaise : le quartier s'étire au bord de l'Alzette et s'anime le soir. De retour dans la Ville-Haute, le palais grand-ducal, gardé par des soldats, ouvre ses portes l'été pour des visites guidées.",
+        "Pour changer d'époque, file au bord du plateau du Kirchberg : le Mudam, musée d'art contemporain dessiné par I. M. Pei, s'élève sur le site de l'ancien fort Thüngen. Un mariage audacieux. Et au Grund, l'abbaye de Neumünster, longtemps prison d'État, vit aujourd'hui en centre culturel, avec ses expositions et, l'été, des concerts en plein air dans sa cour."
       ],
-      "sleep": "Dans la vieille ville ou au Grund.",
+      "sleep": "Dans la Ville-Haute, la vieille ville, ou au Grund en contrebas, pour tout faire à pied. Le Kirchberg, desservi par le tram, est une autre option.",
       "see": [
         {
           "name": "Le chemin de la Corniche",
-          "note": "On l'appelle « le plus beau balcon d'Europe ». Rien que ça, et la vue lui donne raison."
+          "note": "L'écrivain Batty Weber l'a surnommé « le plus beau balcon d'Europe ». Il suit les anciens remparts, du Bock au plateau du Saint-Esprit, face à la vallée de l'Alzette et au Grund."
         },
         {
           "name": "Les casemates du Bock",
-          "note": "Des galeries creusées dans la roche, à explorer comme un labyrinthe."
+          "note": "Sous le promontoire où est née la ville, des galeries creusées dans la roche et agrandies au XVIIIe siècle, avec leurs anciens postes de canons. À explorer comme un labyrinthe."
         },
         {
           "name": "Le Grund",
-          "note": "Le quartier au bord de l'Alzette, qu'on rejoint en ascenseur. Charmant à souhait."
+          "note": "Le quartier de la vallée, au bord de l'Alzette, qu'on rejoint à pied ou par un ascenseur qui traverse la falaise. Charmant à souhait, et animé le soir."
+        },
+        {
+          "name": "Le palais grand-ducal",
+          "note": "Dans la Ville-Haute, le palais du grand-duc, gardé par des soldats de l'armée luxembourgeoise. Il s'ouvre l'été pour des visites guidées."
         }
       ],
       "hidden": [
         {
           "name": "Le Mudam",
-          "note": "Le musée d'art contemporain installé dans un fort, au Kirchberg. Un mariage audacieux."
+          "note": "Le musée d'art contemporain dessiné par I. M. Pei, sur le site de l'ancien fort Thüngen, au bord du plateau du Kirchberg. Un mariage audacieux."
+        },
+        {
+          "name": "L'abbaye de Neumünster",
+          "note": "Au Grund, l'ancienne abbaye, longtemps prison d'État, est devenue un centre culturel : expositions, concerts et, l'été, concerts en plein air dans la cour."
         }
       ],
-      "eat": "La judd mat gaardebounen (collier de porc fumé aux fèves) et un crémant de Moselle.",
-      "getAround": "À pied, tram et bus gratuits ; ascenseurs publics entre les quartiers.",
-      "tip": "Prends l'ascenseur panoramique du Pfaffenthal : la vue est spectaculaire, et c'est gratuit.",
+      "eat": "La judd mat gaardebounen (collier de porc fumé aux fèves), la bouneschlupp (soupe de haricots verts), les gromperekichelcher (galettes de pomme de terre) et un crémant de Luxembourg.",
+      "getAround": "À pied dans la Ville-Haute. Tram et bus gratuits ; des ascenseurs publics descendent au Grund et au Pfaffenthal, d'où un funiculaire monte au Kirchberg.",
+      "tip": "Prends l'ascenseur panoramique du Pfaffenthal : la vue plonge sur la vallée de l'Alzette, et c'est gratuit.",
       "photo": {
         "src": "/images/destinations/luxembourg/luxembourg-ville.jpg",
         "alt": "Les maisons du Grund au bord de l'Alzette, à Luxembourg",
@@ -197,6 +206,7 @@
     },
     {
       "slug": "vianden-ardennes",
+      "index": true,
       "name": "Vianden et les Ardennes",
       "nights": "1 nuit",
       "for": [
@@ -205,34 +215,42 @@
       ],
       "summary": "Un château de conte de fées qui domine son village et sa rivière, au cœur des forêts des Ardennes luxembourgeoises. Une étape verte, à savourer sans te presser.",
       "story": [
-        "Au cœur des forêts des Ardennes luxembourgeoises, voici une étape verte, à savourer sans te presser. Le château de Vianden, tout droit sorti d'un conte de fées, domine son village et sa rivière. L'un des plus beaux d'Europe, et franchement, on comprend dès le premier regard.",
-        "Pour le contempler autrement, monte dans le télésiège de Vianden : la vue sur le château et la vallée se découvre tout en douceur. À Clervaux, The Family of Man, une exposition photo classée à l'Unesco, se révèle profondément humaine.",
-        "Pour souffler, rejoins Esch-sur-Sûre : un village lové dans un méandre de rivière, comme hors du monde, à garder pour une halte tranquille entre deux châteaux."
+        "Au cœur des forêts des Ardennes luxembourgeoises, voici une étape verte, à savourer sans te presser. Le château de Vianden, l'un des plus grands châteaux fortifiés à l'ouest du Rhin, domine la ville et l'Our. Restauré, il se visite comme un musée, et on comprend tout dès le premier regard.",
+        "L'été, le télésiège de Vianden monte de la rive de l'Our jusqu'au-dessus du château, pour une vue tout en douceur sur la forteresse et la vallée. En bas, près du pont, la maison où logeait Victor Hugo est devenue un musée de ses dessins et de ses lettres. À Clervaux, le château abrite The Family of Man, l'exposition photo d'Edward Steichen inscrite au registre Mémoire du monde de l'Unesco, profondément humaine.",
+        "Pour souffler, rejoins Esch-sur-Sûre, un village lové dans un méandre serré de la rivière, sous son château, avec un grand lac de barrage juste en amont. Autre halte, le château de Bourscheid dresse au-dessus de la Sûre une grande ruine dans son enceinte à tours de guet, restaurée par l'État et ouverte toute l'année."
       ],
-      "sleep": "À Vianden ou à Clervaux.",
+      "sleep": "À Vianden, au pied du château, ou à Clervaux. Esch-sur-Sûre, dans son méandre, est une autre base au calme.",
       "see": [
         {
           "name": "Le château de Vianden",
-          "note": "L'un des plus beaux d'Europe, et franchement, on comprend dès le premier regard."
+          "note": "L'un des plus grands châteaux fortifiés à l'ouest du Rhin, perché au-dessus de la ville et de l'Our. Restauré, il se visite comme un musée, et on comprend dès le premier regard."
         },
         {
           "name": "Le télésiège de Vianden",
-          "note": "Pour la vue sur le château et la vallée, tout en douceur."
+          "note": "L'été, il monte de la rive de l'Our jusqu'au-dessus du château. Pour la vue sur la forteresse et la vallée, tout en douceur."
         },
         {
           "name": "The Family of Man à Clervaux",
-          "note": "Une exposition photo classée à l'Unesco, profondément humaine."
+          "note": "Au château de Clervaux, l'exposition photo conçue par Edward Steichen, inscrite au registre Mémoire du monde de l'Unesco. Profondément humaine."
+        },
+        {
+          "name": "La maison de Victor Hugo",
+          "note": "À Vianden, près du pont sur l'Our, la maison où l'écrivain a logé lors de ses séjours. Un musée y présente ses dessins et ses lettres."
         }
       ],
       "hidden": [
         {
           "name": "Esch-sur-Sûre",
-          "note": "Un village lové dans un méandre de rivière, comme hors du monde."
+          "note": "Un village lové dans un méandre serré de la Sûre, sous son château. Juste en amont, un barrage retient la rivière en un grand lac."
+        },
+        {
+          "name": "Le château de Bourscheid",
+          "note": "Une grande ruine perchée au-dessus de la Sûre, dans son enceinte ponctuée de tours de guet. Restaurée par l'État, elle se visite toute l'année."
         }
       ],
-      "eat": "Le jambon d'Ardennes.",
-      "getAround": "Train et bus gratuits ; la voiture reste plus pratique.",
-      "tip": "Vianden et Clervaux se combinent très bien dans la même journée.",
+      "eat": "Le jambon d'Ardennes. Et en octobre, le marché aux noix de Vianden propose gâteaux, douceurs, liqueurs et eaux-de-vie à la noix.",
+      "getAround": "Train et bus gratuits ; la voiture reste plus pratique pour enchaîner Vianden, Clervaux et les châteaux de la Sûre.",
+      "tip": "Le télésiège de Vianden ne tourne que l'été. Vianden et Clervaux se combinent très bien dans la même journée.",
       "photo": {
         "src": "/images/destinations/luxembourg/vianden-ardennes.jpg",
         "alt": "Le château de Vianden dominant la ville et la rivière Our",
@@ -245,6 +263,7 @@
     },
     {
       "slug": "mullerthal",
+      "index": true,
       "name": "Le Mullerthal",
       "nights": "1 nuit",
       "for": [
@@ -253,34 +272,42 @@
       ],
       "summary": "La « Petite Suisse luxembourgeoise » : rochers de grès, gorges étroites, cascades et forêts couvertes de mousse. Un terrain idéal pour la randonnée, à un trajet de bus de la capitale.",
       "story": [
-        "On l'appelle la « Petite Suisse luxembourgeoise » : rochers de grès, gorges étroites, cascades et forêts couvertes de mousse, à un trajet de bus de la capitale. Le Mullerthal Trail fait 112 km au total, à parcourir en partie, entre rochers et mousses.",
-        "Dans la gorge du Loup, un passage étroit se faufile entre deux parois. Frissons garantis. Pour une pause plus culturelle, Echternach, la plus ancienne ville du pays, te montre son abbaye, pleine de charme.",
-        "Pour souffler, cherche la cascade du Schiessentümpel : un petit pont de pierre au-dessus des chutes, entre rochers moussus. Très mignon, et une jolie halte à glisser dans ta randonnée."
+        "On l'appelle la « Petite Suisse luxembourgeoise » : rochers de grès, gorges étroites, cascades et forêts couvertes de mousse, à un trajet de bus de la capitale. Le Mullerthal Trail y déroule 112 km en trois boucles : choisis une boucle ou une portion à ta mesure, entre rochers, gorges et forêts.",
+        "Juste au-dessus d'Echternach, la gorge du Loup se faufile entre de hautes parois de grès. Frissons garantis. En bas, Echternach, la plus ancienne ville du pays, garde l'abbaye fondée par saint Willibrord, dont la basilique abrite le tombeau. À Beaufort, tu trouveras deux châteaux côte à côte : les ruines d'une forteresse médiévale et une demeure du XVIIe siècle.",
+        "Pour souffler, cherche la cascade du Schiessentümpel, enjambée par un petit pont de pierre entre rochers moussus, sur le sentier. Très mignon. Et à Echternach, les vestiges d'une vaste villa romaine, réputée l'une des plus grandes au nord des Alpes, offrent une halte loin des rochers."
       ],
-      "sleep": "À Echternach.",
+      "sleep": "À Echternach, la seule petite ville de la région, ou dans les villages de Berdorf et de Beaufort.",
       "see": [
         {
           "name": "Le Mullerthal Trail",
-          "note": "112 km au total, à parcourir en partie, entre rochers et mousses."
+          "note": "112 km au total, en trois boucles, entre rochers de grès, gorges et forêts. Choisis une boucle ou une portion à ta mesure."
         },
         {
           "name": "La gorge du Loup",
-          "note": "Un passage étroit qui se faufile entre deux parois. Frissons garantis."
+          "note": "Juste au-dessus d'Echternach, un passage étroit qui se faufile entre de hautes parois de grès, sur le Mullerthal Trail. Frissons garantis."
         },
         {
           "name": "Echternach",
-          "note": "La plus ancienne ville du pays, et son abbaye, pleine de charme."
+          "note": "La plus ancienne ville du pays, et son abbaye fondée par saint Willibrord. La basilique abrite le tombeau du saint."
+        },
+        {
+          "name": "Les châteaux de Beaufort",
+          "note": "Les ruines d'une forteresse médiévale et, juste à côté, un château résidentiel du XVIIe siècle."
         }
       ],
       "hidden": [
         {
           "name": "La cascade du Schiessentümpel",
-          "note": "Un petit pont de pierre au-dessus des chutes, entre rochers moussus. Très mignon."
+          "note": "Une petite cascade enjambée par un pont de pierre, entre rochers moussus, sur le Mullerthal Trail. Très mignon."
+        },
+        {
+          "name": "La villa romaine d'Echternach",
+          "note": "Les vestiges d'une vaste villa romaine, réputée l'une des plus grandes au nord des Alpes."
         }
       ],
-      "eat": "Les tartes aux fruits des pâtisseries d'Echternach.",
-      "getAround": "Bus gratuit depuis la capitale.",
-      "tip": "Prends de bonnes chaussures, c'est indispensable : après la pluie, les sentiers glissent.",
+      "eat": "La quetschentaart (tarte aux quetsches), la kéistaart (gâteau au fromage frais) et les kniddelen (quenelles au lard, sauce blanche), classiques du terroir luxembourgeois.",
+      "getAround": "Bus gratuits depuis la capitale jusqu'à Echternach, puis à pied sur les boucles du Mullerthal Trail.",
+      "tip": "Prends de bonnes chaussures : après la pluie, les sentiers glissent. Le mardi de Pentecôte, Echternach accueille sa procession dansante, inscrite à l'Unesco.",
       "photo": {
         "src": "/images/destinations/luxembourg/mullerthal.jpg",
         "alt": "Une cascade entre les rochers moussus sur le Mullerthal Trail",
