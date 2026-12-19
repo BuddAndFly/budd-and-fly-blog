@@ -201,6 +201,7 @@
     },
     {
       "slug": "vinales",
+      "index": true,
       "name": "Viñales",
       "nights": "2 nuits",
       "for": [
@@ -209,8 +210,9 @@
       ],
       "summary": "Une vallée classée à l'UNESCO, où des mogotes, pitons calcaires, surgissent comme des îles au-dessus des champs de tabac. Le Cuba version campagne, à parcourir à pied.",
       "story": [
-        "Une vallée classée à l'UNESCO, où les mogotes, ces pitons calcaires, surgissent comme des îles au-dessus des champs de tabac. C'est le Cuba de la campagne, et il se parcourt à pied. Randonnée ou escalade, tu avances au milieu des mogotes, entre petites fermes et bohíos, les séchoirs à tabac au toit de chaume. Dans une plantation de tabac, tu vois qu'on cultive encore à l'ancienne, parfois avec des bœufs pour labourer : des méthodes lentes, réputées donner un tabac de qualité.",
-        "On entre dans la grotte de l'Indien par le flanc d'un mogote, et elle garde des peintures rupestres précolombiennes. Plus loin, sur le mogote de Pita, le mural de la Préhistoire, fresque géante, raconte l'évolution de la vie dans la Sierra de los Órganos. Surprenant. Pour aller plus loin sous terre, la Gran Caverna de Santo Tomás compte parmi les plus grands réseaux de grottes des Caraïbes. Comme d'autres grottes de la vallée, elle a servi de refuge aux esclaves en fuite."
+        "Ici, Cuba se découvre version campagne, et à pied. Dans cette vallée classée à l'UNESCO, les mogotes, ces pitons calcaires, surgissent comme des îles au-dessus des champs de tabac. Randonnée ou escalade, tu avances au milieu d'eux, entre petites fermes et bohíos, les séchoirs à tabac au toit de chaume.",
+        "Pousse la porte d'une plantation : le tabac s'y cultive encore à l'ancienne, parfois avec des bœufs pour labourer, des méthodes lentes réputées donner un tabac de qualité. On entre dans la grotte de l'Indien par le flanc d'un mogote, et elle garde des peintures rupestres précolombiennes. À 4 km du village, le mural de la Préhistoire, fresque géante peinte sur un mogote, raconte l'évolution de la vie dans la Sierra de los Órganos. Surprenant.",
+        "Sous terre, l'histoire prend un autre ton. La Gran Caverna de Santo Tomás, l'un des plus grands réseaux de grottes des Caraïbes, déroule 46 km de galeries sur sept niveaux, creusées par des rivières souterraines, qui ont servi de refuge aux esclaves en fuite. Leur mémoire vit aussi dans la grotte de San Miguel, où un petit musée raconte les cimarrones venus s'y cacher."
       ],
       "sleep": "Dans une casa particular agréée du village, fait de maisons en bois à un étage, avec leur porche.",
       "see": [
@@ -228,17 +230,21 @@
         },
         {
           "name": "Le mural de la Préhistoire",
-          "note": "Une fresque géante peinte sur le mogote de Pita, qui raconte l'évolution de la vie dans la Sierra de los Órganos. Surprenant."
+          "note": "Une fresque géante peinte sur un mogote, à 4 km de Viñales, qui raconte l'évolution de la vie dans la Sierra de los Órganos. Surprenant."
         }
       ],
       "hidden": [
         {
           "name": "La Gran Caverna de Santo Tomás",
-          "note": "L'un des plus grands réseaux de grottes des Caraïbes. Comme d'autres grottes de la vallée, elle a servi de refuge aux esclaves en fuite."
+          "note": "L'un des plus grands réseaux de grottes des Caraïbes : 46 km de galeries sur sept niveaux, creusées par des rivières souterraines. Elles ont servi de refuge aux esclaves en fuite."
+        },
+        {
+          "name": "La grotte de San Miguel",
+          "note": "Elle abrite un petit musée consacré aux esclaves en fuite, les cimarrones, qui venaient s'y réfugier."
         }
       ],
       "eat": "Le dîner à la casa, souvent proposé en plus du petit-déjeuner, avec les classiques cubains : congrí, tostones ou yuca con mojo.",
-      "getAround": "Par la route depuis La Havane, en bus longue distance Víazul ou en taxi. Ne roule pas de nuit hors des villes : animaux, piétons et véhicules sans éclairage.",
+      "getAround": "Par la route depuis La Havane, en bus longue distance ou en taxi. Ne roule pas de nuit hors des villes : animaux, piétons, cyclistes et véhicules sans éclairage.",
       "tip": "Avec la crise énergétique, les transports peuvent être perturbés : garde toujours de la marge dans ton planning.",
       "photo": {
         "src": "/images/destinations/cuba/vinales.jpg",

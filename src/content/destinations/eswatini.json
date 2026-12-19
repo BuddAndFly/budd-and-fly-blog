@@ -195,6 +195,7 @@
     },
     {
       "slug": "hlane-mkhaya",
+      "index": true,
       "name": "Hlane et Mkhaya",
       "nights": "2 nuits",
       "for": [
@@ -203,15 +204,15 @@
       ],
       "summary": "Les réserves de l'est, dans les plaines du bushveld : lions, éléphants, girafes et rhinocéros noirs et blancs. Le grand moment safari du voyage.",
       "story": [
-        "Place au grand moment safari du voyage, dans les plaines du bushveld. Le parc royal de Hlane, ancien territoire de chasse royal, est la plus grande aire protégée du pays. Lions, éléphants, girafes et rhinocéros blancs s'y observent sur un réseau de pistes en terrain plat.",
-        "Dans les basses terres du sud-est, la réserve de Mkhaya réunit rhinocéros noirs et blancs, buffles, éléphants, hippopotames et antilopes rouannes. Tous les déplacements y sont guidés, sur réservation. Au nord-est, la réserve de Mlawula déroule sa savane au pied des monts Lubombo, avec gnous bleus et impalas, et plus de 350 espèces d'oiseaux observées. Juste à côté, la réserve privée de Mbuluzi abrite girafes, zèbres, koudous et nyalas, avec un camping au-dessus des rapides de la Mbuluzi.",
-        "Un dernier conseil à Hlane : entre deux observations au ras des pistes, lève les yeux. Le parc abrite la plus forte densité de vautours africains nicheurs d'Afrique."
+        "Cap à l'est pour le grand moment safari du voyage, dans les plaines du bushveld. Ancien territoire de chasse royal dont le nom signifie « nature sauvage », le parc royal de Hlane est la plus grande aire protégée du pays. Lions, éléphants, girafes et rhinocéros blancs s'y observent depuis un réseau de pistes en terrain plat.",
+        "Dans les basses terres du sud-est, la réserve de Mkhaya réunit rhinocéros noirs et blancs, buffles, éléphants, hippopotames et antilopes rouannes. Tous les déplacements y sont guidés, sur réservation. Au nord-est, la réserve de Mlawula s'étend entre savane d'acacias et monts Lubombo, avec gnous bleus et impalas, et plus de 350 espèces d'oiseaux observées. Sa voisine, la réserve privée de Mbuluzi, abrite girafes, zèbres, koudous et nyalas, avec un camping au-dessus des rapides de la Mbuluzi.",
+        "Entre deux observations au ras des pistes de Hlane, lève les yeux : le parc abrite la plus forte densité de vautours africains nicheurs d'Afrique. À Mkhaya, l'histoire commence avec les vaches nguni : la réserve a été créée en 1979 pour sauver cette race alors proche de l'extinction. Son nom vient d'un acacia, appelé mkhaya en siSwati."
       ],
-      "sleep": "Dans les camps de Hlane, Ndlovu près de l'entrée ou Bhubesi au nord, ou à Mlawula, au pied des monts Lubombo.",
+      "sleep": "Dans les camps de Hlane, Ndlovu près de l'entrée ou Bhubesi au nord, ou à Mlawula, au camp de Magadzevane, sur les monts Lubombo.",
       "see": [
         {
           "name": "Le parc royal de Hlane",
-          "note": "La plus grande aire protégée du pays, ancien territoire de chasse royal. Lions, éléphants, girafes et rhinocéros blancs, sur un réseau de pistes en terrain plat."
+          "note": "La plus grande aire protégée du pays, ancien territoire de chasse royal dont le nom signifie « nature sauvage ». Lions, éléphants, girafes et rhinocéros blancs, sur un réseau de pistes en terrain plat."
         },
         {
           "name": "La réserve de Mkhaya",
@@ -219,7 +220,7 @@
         },
         {
           "name": "La réserve de Mlawula",
-          "note": "Au nord-est, une savane au pied des monts Lubombo, avec gnous bleus et impalas. Plus de 350 espèces d'oiseaux y ont été observées."
+          "note": "Au nord-est, entre savane d'acacias et monts Lubombo, avec gnous bleus et impalas. Plus de 350 espèces d'oiseaux y ont été observées."
         },
         {
           "name": "La réserve de Mbuluzi",
@@ -230,6 +231,10 @@
         {
           "name": "Les vautours de Hlane",
           "note": "Lève les yeux : le parc abrite la plus forte densité de vautours africains nicheurs d'Afrique."
+        },
+        {
+          "name": "Les vaches nguni de Mkhaya",
+          "note": "La réserve a été créée en 1979 pour sauver les vaches nguni, une race alors proche de l'extinction. Son nom vient d'un acacia, appelé mkhaya en siSwati."
         }
       ],
       "eat": "Goûte l'incwancwa, une bouillie aigre de maïs fermenté, ou le sitfubi, du lait frais cuit avec de la farine de maïs.",
