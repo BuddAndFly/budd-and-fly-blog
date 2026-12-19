@@ -23,7 +23,7 @@
   },
   "summary": "Le Vietnam a trois climats : le nord est agréable d'octobre à avril, le centre de février à août, le sud de décembre à avril. Si tu veux traverser tout le pays, mars et avril sont les meilleurs compromis. Bonne nouvelle, les Français peuvent y rester 45 jours sans visa, avec un passeport valide 6 mois.",
   "intro": [
-    "Le Vietnam se traverse du nord au sud, et chaque région a son caractère. Hanoï mêle lacs paisibles, vieux quartier grouillant et cuisine de rue. Dans la baie d'Ha Long, près de 2 000 pitons calcaires surgissent d'une mer d'émeraude. Au centre, Hué garde sa cité impériale et Hoi An s'illumine de lanternes à la nuit tombée. Au sud, l'ancienne Saïgon déborde d'énergie avant les canaux du delta du Mékong. Et dans le grand nord, Sapa déroule ses rizières en terrasses et Ha Giang ses routes en lacets.",
+    "Le Vietnam se traverse du nord au sud, et chaque région a son caractère. Hanoï mêle lacs paisibles, vieux quartier grouillant et cuisine de rue. Dans la baie d'Ha Long, près de 2 000 îlots, calcaires pour la plupart, surgissent de la mer. Au centre, Hué garde sa cité impériale et Hoi An s'illumine de lanternes à la nuit tombée. Au sud, l'ancienne Saïgon déborde d'énergie avant les canaux du delta du Mékong. Et dans le grand nord, Sapa déroule ses rizières en terrasses et Ha Giang ses routes en lacets.",
     "Le pays a trois climats : le nord est agréable d'octobre à avril, le centre de février à août, le sud de décembre à avril. Pour tout traverser, mars et avril sont les meilleurs compromis. Les Français y restent 45 jours sans visa, avec un passeport valide au moins 6 mois, mais ni cette exemption ni le visa électronique ne se prolongent sur place. Tout le pays est en vigilance renforcée, sans région déconseillée : le principal danger est la circulation. Et la loi est très sévère sur la drogue, alors ne porte jamais un bagage pour un tiers.",
     "Pour un premier voyage, compte deux semaines du nord au sud : Hanoï et une journée à Ninh Binh, une nuit à bord dans la baie d'Ha Long, Hué, Hoi An par le col des Nuages, puis Hô Chi Minh-Ville et le Mékong. Avec dix jours, concentre-toi sur le nord et le centre, et avec une semaine, sur le nord seul. Ce guide te donne, étape par étape, les lieux phares, les coins hors des foules et les infos pratiques pour dormir, manger et te déplacer."
   ],
@@ -216,41 +216,51 @@
     },
     {
       "slug": "ha-long",
+      "index": true,
       "name": "La baie d'Ha Long",
       "nights": "1 à 2 nuits sur un bateau",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Près de 2 000 pitons calcaires qui surgissent d'une mer d'émeraude, entre lesquels glissent les jonques. Passe une nuit à bord pour la voir s'éveiller au lever du jour.",
+      "summary": "Près de 2 000 îlots, calcaires pour la plupart, qui surgissent de la mer, et des grottes cachées dans leurs flancs. Une baie classée à l'UNESCO, à vivre depuis le pont d'un bateau, avec une nuit à bord.",
       "story": [
-        "Près de 2 000 pitons calcaires surgissent d'une mer d'émeraude, et les jonques glissent entre eux. Le mieux est de passer une nuit à bord pour voir la baie s'éveiller au lever du jour. La croisière enchaîne kayak entre les rochers, grottes à explorer et coucher de soleil depuis le pont. Parmi les grottes, Sung Sot, la grotte des Surprises, est la plus spectaculaire.",
-        "Juste à côté, la baie de Lan Ha est moins fréquentée et tout aussi belle, le calme en plus. Et si tu as du temps, l'île de Cat Ba réunit un parc national, de la randonnée et des plages : de quoi y rester plusieurs jours."
+        "Ici, la mer est semée de près de 2 000 îlots, calcaires pour la plupart, et plusieurs de ces rochers sont creux. Le mieux pour les approcher reste la croisière avec une nuit à bord : kayak entre les rochers, arrêts dans les grottes, et la baie classée à l'UNESCO qui défile depuis le pont. Choisis bien ta compagnie, car la prudence reste de mise avec les offres à prix cassés.",
+        "Sous terre, la baie cache d'anciennes cavités. Sur l'île de Bồ Hòn, Sửng Sốt, la grotte des Surprises, s'ouvre haut sur la falaise, puis un large passage plonge vers le sud. Sur l'île de Đầu Gỗ, la grotte du même nom, que des Français baptisèrent grotte des Merveilles, aligne trois grandes salles de stalactites, avec des graffitis du XIXe siècle. Thiên Cung, sa voisine, garde une grande salle presque coupée par un mur de concrétions. Au fil de l'eau, cherche aussi les îlots baptisés d'après leur silhouette : Voi, l'éléphant, ou Gà Chọi, le coq de combat.",
+        "Plus au sud, la baie de Lan Ha prolonge le même paysage de pitons calcaires le long de l'archipel de Cat Ba : on s'y faufile en kayak, et des grimpeurs escaladent ses rochers au-dessus de l'eau. L'île de Cat Ba, la plus grande de l'archipel, est une alternative de plus en plus prisée à la ville d'Ha Long. Son parc national abrite le langur de Cat Ba, un primate en danger critique, et la grotte-hôpital, hôpital secret à l'épreuve des bombes pendant la guerre."
       ],
-      "sleep": "Sur un bateau de croisière, ou à Cat Ba pour une version plus indépendante.",
+      "sleep": "Sur un bateau de croisière pour la nuit dans la baie, ou à Cat Ba, la ville de l'île, pour une version plus indépendante, avec Lan Ha et le parc national à portée.",
       "see": [
         {
           "name": "La croisière avec nuit à bord",
-          "note": "Kayak entre les rochers, grottes à explorer et coucher de soleil sur la baie depuis le pont."
+          "note": "Kayak entre les rochers, arrêts dans les grottes, et la baie classée à l'UNESCO qui défile depuis le pont. Le meilleur moyen de prendre le temps de la baie."
         },
         {
-          "name": "La baie de Lan Ha",
-          "note": "Juste à côté, moins fréquentée et tout aussi belle. Le calme en plus."
+          "name": "La grotte de Sửng Sốt",
+          "note": "La grotte des Surprises, sur l'île de Bồ Hòn. Son entrée s'ouvre haut sur la falaise, puis un large passage descend vers le sud à travers ses salles."
         },
         {
-          "name": "Les grottes",
-          "note": "Sung Sot, la grotte des Surprises, est la plus spectaculaire."
+          "name": "Les grottes de Đầu Gỗ et de Thiên Cung",
+          "note": "Deux restes d'un même ancien réseau, sur l'île de Đầu Gỗ. Đầu Gỗ, baptisée grotte des Merveilles par des Français, compte trois grandes salles de stalactites, avec des graffitis du XIXe siècle."
+        },
+        {
+          "name": "Les îlots aux mille formes",
+          "note": "Beaucoup d'îlots doivent leur nom à leur silhouette : Voi, l'éléphant, Gà Chọi, le coq de combat, ou Khỉ, le singe. Ouvre l'œil depuis le pont."
         }
       ],
       "hidden": [
         {
+          "name": "La baie de Lan Ha",
+          "note": "Au sud de la baie d'Ha Long, elle borde l'archipel de Cat Ba avec les mêmes pitons calcaires. On s'y faufile en kayak, et des grimpeurs y escaladent les rochers au-dessus de l'eau."
+        },
+        {
           "name": "L'île de Cat Ba",
-          "note": "Un parc national, de la randonnée et des plages : de quoi y rester plusieurs jours."
+          "note": "La plus grande île de son archipel. Son parc national abrite le langur de Cat Ba, en danger critique, et la grotte-hôpital, hôpital secret à l'épreuve des bombes pendant la guerre."
         }
       ],
-      "eat": "Fruits de mer servis à bord, face aux pitons.",
-      "getAround": "Navette depuis Hanoï (environ 2 h 30 par autoroute), souvent incluse dans la croisière.",
-      "tip": "Les offres très bon marché cachent souvent des bateaux vétustes. Lis les avis récents avant de réserver.",
+      "eat": "Les fruits de mer, pêchés et élevés dans les eaux de la baie, riches de centaines d'espèces de poissons et de mollusques.",
+      "getAround": "Navette par la route depuis Hanoï jusqu'au port, souvent incluse dans la croisière. Pour Cat Ba, des ferries réguliers relient l'île au continent, côté Haiphong.",
+      "tip": "Les contrôles se sont renforcés dans la baie, mais reste prudent : réserve ta croisière auprès d'une compagnie sérieuse et méfie-toi des offres à prix très réduits.",
       "photo": {
         "src": "/images/destinations/vietnam/ha-long.jpg",
         "alt": "Jonques entre les pitons calcaires de la baie d'Ha Long",
@@ -263,41 +273,51 @@
     },
     {
       "slug": "hoi-an",
+      "index": true,
       "name": "Hoi An",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Un ancien port marchand aux maisons jaunes, qui s'illumine de lanternes colorées à la nuit tombée, entre rizières et plage. Le coup de cœur de beaucoup de voyageurs, et on comprend pourquoi.",
+      "summary": "Un ancien port marchand de la rivière Thu Bồn, aux maisons anciennes classées à l'UNESCO, qui s'illumine de lanternes à chaque pleine lune. Le coup de cœur de beaucoup de voyageurs, entre rizières, villages d'artisans et plage.",
       "story": [
-        "Un ancien port marchand aux maisons jaunes, entre rizières et plage : c'est le coup de cœur de beaucoup de voyageurs, et on comprend pourquoi. La vieille ville, classée à l'Unesco, devient magique le soir, quand les lanternes colorées s'allument. Son symbole, le pont japonais, date du XVIIe siècle.",
-        "Le lendemain, enfourche un vélo et pédale à travers les rizières jusqu'au village de Tra Que, ou jusqu'à la plage. Puis lève-toi tôt pour le sanctuaire de My Son : les ruines des temples cham, perdues dans la jungle, se visitent mieux dans la fraîcheur du matin."
+        "Faifo, comme l'appelaient les marchands d'autrefois, fut un port prospère des routes maritimes, avant que l'ensablement de la rivière ne déplace le commerce vers Da Nang. La vieille ville, classée à l'UNESCO en 1999, a gardé son mélange de styles chinois, japonais et français, ses maisons anciennes et les salles d'assemblée bâties par les marchands chinois. À chaque pleine lune, la fête des lanternes l'illumine.",
+        "Son symbole, le pont japonais, a été bâti par des marchands japonais à la fin du XVIe siècle pour franchir un canal. Un petit temple est posé à son extrémité nord, gardé par les statues d'un singe et d'un chien. Lève-toi ensuite tôt pour le sanctuaire de My Son, au sud : des temples hindous cham dédiés à Shiva, dans une vallée cernée de montagnes, en grande partie détruits par les bombardements pendant la guerre.",
+        "Hors de la vieille ville, rejoins Trà Quế, sur un îlot entre la rivière Cổ Cò et la lagune : on y cultive basilic, coriandre et menthe avec des algues comme engrais, et tu peux mettre les mains dans la terre avec les maraîchers. Le village de poterie de Thanh Hà a fourni les briques et les tuiles des maisons de la vieille ville ; il propose des ateliers de poterie et un parc de sculptures en terre cuite. Et au large, les îles Cham forment une réserve de biosphère de l'UNESCO, entre plages, collines boisées et plongée."
       ],
-      "sleep": "Près de la vieille ville, ou entre les rizières et la plage d'An Bang pour le calme.",
+      "sleep": "Près de la vieille ville pour tout faire à pied, ou côté mer, près des plages d'An Bang et de Cửa Đại, pour être au bord de l'eau.",
       "see": [
         {
           "name": "La vieille ville",
-          "note": "Classée à l'Unesco, et magique le soir quand les lanternes s'allument."
+          "note": "Classée à l'UNESCO, avec ses maisons anciennes et les salles d'assemblée des marchands chinois. Elle s'illumine à chaque pleine lune pour la fête des lanternes."
         },
         {
           "name": "Le pont japonais",
-          "note": "Le symbole de la ville, qui date du XVIIe siècle."
+          "note": "Le symbole de la ville, bâti par des marchands japonais à la fin du XVIe siècle. Un petit temple est posé à son extrémité nord, gardé par les statues d'un singe et d'un chien."
         },
         {
-          "name": "Les rizières à vélo",
-          "note": "Pédale à travers les rizières jusqu'au village de Tra Que ou jusqu'à la plage."
+          "name": "Le village de Trà Quế",
+          "note": "Sur un îlot entre la rivière Cổ Cò et la lagune, on y cultive basilic, coriandre et menthe vietnamienne avec des algues comme engrais. Tu peux jardiner avec les maraîchers ou suivre un cours de cuisine."
+        },
+        {
+          "name": "Le sanctuaire de My Son",
+          "note": "Des temples hindous cham dédiés à Shiva, dans une vallée cernée de montagnes. Classé à l'UNESCO, il a été en grande partie détruit par les bombardements américains pendant la guerre."
         }
       ],
       "hidden": [
         {
-          "name": "Le sanctuaire de My Son",
-          "note": "Les ruines des temples cham perdues dans la jungle, à voir tôt le matin, dans la fraîcheur."
+          "name": "Le village de poterie de Thanh Hà",
+          "note": "Ses potiers ont fourni les briques et les tuiles des maisons de la vieille ville. Ateliers de poterie et parc de sculptures en terre cuite."
+        },
+        {
+          "name": "Les îles Cham",
+          "note": "Au large de Hoi An, un parc marin reconnu réserve de biosphère par l'UNESCO, entre plages de sable, collines boisées et plongée. On s'y rend en bateau depuis la plage de Cửa Đại."
         }
       ],
-      "eat": "Le cao lầu, nouilles locales, et le bánh mì, sandwich vietnamien.",
-      "getAround": "À pied et à vélo. Aéroport à Da Nang, à 45 minutes.",
-      "tip": "Les tailleurs te font des vêtements sur mesure en 24 à 48 h. Prévois au moins deux essayages.",
+      "eat": "Le cao lầu, nouilles de riz trempé dans une eau alcaline, servies avec du porc, des herbes et un fond de bouillon, la « rose blanche », raviolis de farine de riz, le cơm gà, riz au poulet, et le bánh mì, dont la ville se dit la capitale.",
+      "getAround": "À pied dans la vieille ville, à vélo vers les villages et la plage. L'aéroport international de Da Nang, le plus proche, est à une quarantaine de minutes de route au nord.",
+      "tip": "De septembre à janvier, la saison des pluies peut faire déborder la rivière : une partie de la vieille ville est alors inondée. Surveille la météo avant de réserver.",
       "photo": {
         "src": "/images/destinations/vietnam/hoi-an.jpg",
         "alt": "Les lanternes colorées de Hoi An",
@@ -310,41 +330,51 @@
     },
     {
       "slug": "hue",
+      "index": true,
       "name": "Hué",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "souvenirs"
       ],
-      "summary": "L'ancienne cité impériale des Nguyen, ses portes monumentales et ses tombeaux royaux semés le long de la rivière des Parfums. Une étape pleine d'élégance au centre du pays.",
+      "summary": "L'ancienne capitale des empereurs Nguyễn, avec sa citadelle sur la rivière des Parfums et ses tombeaux royaux classés à l'UNESCO. Une étape pleine d'histoire au centre du pays, entre Hanoï et Hoi An.",
       "story": [
-        "Au centre du pays, l'ancienne cité impériale des Nguyen est une étape pleine d'élégance, avec ses portes monumentales et ses tombeaux royaux semés le long de la rivière des Parfums. La Cité impériale est un vaste ensemble de palais et de jardins, en partie restauré, où l'on flâne de cour en cour.",
-        "Les tombeaux impériaux de Tu Duc, Minh Mang et Khai Dinh se rejoignent à vélo ou en bateau, au fil de la rivière. Garde le coucher du soleil pour la pagode de Thien Mu, au bord de l'eau dorée. Pour rejoindre Hoi An, prends le col des Nuages, une route en lacets avec la mer qui scintille en contrebas."
+        "Capitale des empereurs Nguyễn, la ville a été le premier site du pays inscrit à l'UNESCO. Sur la rive nord de la rivière des Parfums, la Cité impériale fut bâtie à partir de 1804 sous Gia Long, sur le modèle de la Cité interdite de Pékin. On y entre par la porte Ngọ Môn, puis on passe de cour en cour. Durement touchée pendant la bataille de Huế en 1968, elle est en cours de restauration. Non loin, le palais Long An abrite le musée des antiquités royales, consacré aux objets de la cour.",
+        "Hors des murs, les tombeaux impériaux se dispersent dans la campagne. Celui de Tự Đức, avec son lac et ses pavillons, servit de résidence à l'empereur, qui y composait des poèmes ; il fut pourtant enterré dans un lieu resté secret. Celui de Khải Định, achevé en 1931 sur le mont Châu Chữ, mêle architecture vietnamienne et styles européens. Au bord de l'eau, la pagode de Thiên Mụ, fondée en 1601, dresse sa tour à sept étages, symbole officieux de la ville.",
+        "Pour le quotidien, file au marché Đông Ba, au bord de la rivière près de la citadelle : produits frais, poisson, vêtements, artisanat, et plus d'animation tôt le matin. Puis prends la route vers le sud par le col des Nuages, qui franchit un éperon de la cordillère Annamitique entre Huế et Da Nang. Ses brumes montent de la mer, et il marqua jadis la frontière entre le Champa et le Đại Việt."
       ],
-      "sleep": "Sur la rive sud, près du centre et des restaurants.",
+      "sleep": "Sur la rive sud de la rivière des Parfums, face à la citadelle, ou sur la rive nord, près de la Cité impériale et du marché Đông Ba.",
       "see": [
         {
           "name": "La Cité impériale",
-          "note": "Un vaste ensemble de palais et de jardins, en partie restauré, où l'on flâne de cour en cour."
+          "note": "Bâtie à partir de 1804 sur le modèle de la Cité interdite de Pékin, face à la rivière des Parfums. On entre par la porte Ngọ Môn. Très abîmée en 1968, elle est en cours de restauration."
         },
         {
-          "name": "Les tombeaux impériaux",
-          "note": "Ceux de Tu Duc, Minh Mang et Khai Dinh, à rejoindre à vélo ou en bateau, au fil de la rivière."
+          "name": "Les tombeaux de Tự Đức, Minh Mạng et Khải Định",
+          "note": "Celui de Tự Đức, avec son lac et ses pavillons, servit aussi de résidence à l'empereur, qui y composait des poèmes. Celui de Khải Định, sur le mont Châu Chữ, mêle styles vietnamien et européens."
         },
         {
-          "name": "La pagode de Thien Mu",
-          "note": "Au bord de la rivière, quand le coucher du soleil dore l'eau."
+          "name": "La pagode de Thiên Mụ",
+          "note": "Fondée en 1601 sur une colline de la rive nord, au bord de la rivière des Parfums. Sa tour de sept étages, Phước Duyên, est le symbole officieux de la ville."
+        },
+        {
+          "name": "Le marché Đông Ba",
+          "note": "Le grand marché traditionnel de la ville, sur la rive nord près de la citadelle : produits frais, poisson, vêtements et artisanat. Il est plus animé tôt le matin."
         }
       ],
       "hidden": [
         {
+          "name": "Le musée des antiquités royales",
+          "note": "Installé dans le palais Long An, transformé en musée par un décret de 1923 sous Khải Định, il expose les objets de la cour impériale de Huế."
+        },
+        {
           "name": "Le col des Nuages",
-          "note": "Une route en lacets entre Hué et Hoi An, avec la mer qui scintille en contrebas."
+          "note": "Le col Hải Vân, entre Huế et Da Nang, franchit un éperon de la cordillère Annamitique. Ses brumes montent de la mer, et il fut la frontière entre le Champa et le Đại Việt."
         }
       ],
-      "eat": "Le bún bò Huế, soupe épicée, et la cuisine impériale en petites bouchées.",
-      "getAround": "Vélo, taxi et bateau sur la rivière.",
-      "tip": "Prends le train entre Hué et Da Nang : il longe la côte, et c'est l'un des plus beaux trajets du pays.",
+      "eat": "Le bún bò Huế, soupe de nouilles de riz épaisses au bœuf, parfumée à la citronnelle et à la pâte de crevettes, servie surtout le matin. La ville reste attachée à la cuisine de l'ancienne cour royale.",
+      "getAround": "Gare sur la grande ligne nord-sud. En ville, à pied ou à vélo dans la citadelle, et taxi ou VTC pour rejoindre les tombeaux et la pagode.",
+      "tip": "Entre Huế et Da Nang, le train longe la côte au col des Nuages, à travers une série de tunnels, pendant que la route passe sous la montagne.",
       "photo": {
         "src": "/images/destinations/vietnam/hue.jpg",
         "alt": "Une porte de la Cité impériale, à Hué",
@@ -414,6 +444,7 @@
     },
     {
       "slug": "da-nang",
+      "index": true,
       "name": "Da Nang",
       "nights": "1 à 2 nuits",
       "for": [
@@ -422,23 +453,27 @@
       ],
       "summary": "Une grande ville côtière entre mer et montagnes, avec ses ponts sur la rivière Han et sa longue plage de My Khe. La voisine de Hoi An, où l'on atterrit souvent : elle mérite qu'on s'y arrête.",
       "story": [
-        "Entre mer et montagnes, cette grande ville côtière déroule ses ponts sur la rivière Han et sa longue plage de My Khe. On y atterrit souvent pour Hoi An, mais elle mérite qu'on s'y arrête. Les montagnes de Marbre, cinq collines nommées d'après les cinq éléments, sont truffées de grottes et de sanctuaires bouddhistes, et un escalier grimpe au sommet du mont Thủy.",
-        "Au-dessus de la baie, la péninsule de Son Tra est une montagne boisée avec la pagode Linh Ung et sa grande statue de Quan Am. C'est aussi le refuge des doucs à pattes rouges. Le samedi et le dimanche soir, rejoins le pont du Dragon sur la rivière Han : il crache du feu et de l'eau.",
-        "Avant ou après My Son, le musée de la Sculpture cham est le complément idéal : sa collection est classée par site de découverte. Et au bord de la rivière, le marché Hàn aligne soie, café, thé et fruits secs, tandis que le marché Cồn, tout proche, est réputé pour ses stands de cuisine."
+        "Entre mer et montagnes, cette grande ville côtière déroule ses ponts sur la rivière Han et la longue plage de My Khe. On y atterrit souvent pour Hoi An, et pourtant elle mérite qu'on s'y arrête. Commence au sud de la ville par les montagnes de Marbre, cinq collines nommées d'après les cinq éléments, truffées de grottes et de sanctuaires bouddhistes, avec un escalier qui grimpe au sommet du mont Thủy.",
+        "Au-dessus de la baie, la péninsule de Son Tra est une montagne boisée, réserve naturelle et refuge des doucs à pattes rouges. La pagode Linh Ung y veille avec sa grande statue de Quan Am. Dans les montagnes de Hòa Vang, Bà Nà Hills se rejoint par un long téléphérique, et le pont d'Or, passerelle portée par deux mains géantes, relie la gare du téléphérique aux jardins. Le samedi et le dimanche soir, reviens au bord de la rivière Han : le pont du Dragon y crache du feu et de l'eau.",
+        "Avant ou après My Son, le musée de la Sculpture cham fait un complément idéal : sa collection est classée par site de découverte, dont My Son. Et au bord de la rivière, le marché Hàn aligne soie, café, thé et fruits secs, tandis que le marché Cồn, tout proche, est réputé pour ses stands de cuisine."
       ],
       "sleep": "Près de la plage de My Khe pour la mer, ou en centre-ville au bord de la rivière Han pour les marchés et les ponts.",
       "see": [
         {
           "name": "Les montagnes de Marbre",
-          "note": "Cinq collines nommées d'après les cinq éléments, truffées de grottes et de sanctuaires bouddhistes. Un escalier grimpe au sommet du mont Thủy."
+          "note": "Cinq collines au sud de la ville, nommées d'après les cinq éléments, truffées de grottes et de sanctuaires bouddhistes. Un escalier grimpe au sommet du mont Thủy."
         },
         {
           "name": "La péninsule de Son Tra",
-          "note": "Une montagne boisée au-dessus de la baie, avec la pagode Linh Ung et sa grande statue de Quan Am. C'est aussi le refuge des doucs à pattes rouges."
+          "note": "Une montagne boisée au-dessus de la baie, classée réserve naturelle, avec la pagode Linh Ung et sa grande statue de Quan Am. C'est aussi le refuge des doucs à pattes rouges."
         },
         {
           "name": "Le pont du Dragon",
           "note": "Un pont en forme de dragon sur la rivière Han, qui crache du feu et de l'eau le samedi et le dimanche soir."
+        },
+        {
+          "name": "Bà Nà Hills et le pont d'Or",
+          "note": "Une station de montagne du district de Hòa Vang, desservie par un long téléphérique. Le pont d'Or, passerelle portée par deux mains géantes, relie la gare du téléphérique aux jardins."
         }
       ],
       "hidden": [
@@ -452,174 +487,200 @@
         }
       ],
       "eat": "Le mì Quảng, nouilles de riz aux crevettes, au porc et aux cacahuètes, et le bánh tráng cuốn thịt heo, porc et légumes roulés dans une galette de riz.",
-      "getAround": "Aéroport international tout près du centre et gare sur la grande ligne nord-sud. VTC par application ou taxi pour la péninsule, les montagnes de Marbre et Hoi An.",
+      "getAround": "Aéroport international au cœur de la ville et gare sur la grande ligne nord-sud. VTC par application ou taxi pour la péninsule, les montagnes de Marbre, Bà Nà Hills et Hoi An.",
       "tip": "De septembre à décembre, c'est la saison des pluies et des typhons sur la côte centrale : surveille la météo avant de partir."
     },
     {
       "slug": "sapa",
+      "index": true,
       "name": "Sapa et la vallée de Muong Hoa",
       "nights": "2 à 3 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des rizières en terrasses qui dévalent vers la vallée, des villages h'mông et dao accrochés aux pentes, et le Fansipan qui domine tout. Une parenthèse fraîche et montagnarde après Hanoï, idéale pour randonner.",
+      "summary": "Des rizières en terrasses qui dévalent vers la vallée, des villages h'mông et dao accrochés aux pentes, et le Fansipan qui domine tout. Une ancienne station d'altitude au climat frais, idéale pour randonner après Hanoï.",
       "story": [
-        "Après Hanoï, voici une parenthèse fraîche et montagnarde, idéale pour randonner. Les rizières en terrasses de la vallée de Muong Hoa dévalent les pentes et se découvrent à pied, au fil des sentiers qui relient les villages de montagne. Au-dessus de tout, le Fansipan, toit de la péninsule indochinoise, s'atteint en téléphérique depuis Sapa, ou à pied avec un guide pour les bons marcheurs.",
-        "Les villages de Cát Cát et Tả Van sont ouverts au tourisme communautaire : l'occasion d'approcher de plus près la vie des familles de la montagne. Pour un beau trajet, emprunte le col d'Ô Quy Hồ, la route de montagne qui grimpe au-dessus de Sapa, avec la cascade d'Argent en chemin. Et le dimanche matin, rejoins le marché de Bắc Hà, où les habitants des environs convergent par milliers. Un vrai marché de montagne."
+        "Station d'altitude fondée à l'époque coloniale pour fuir la chaleur, Sapa offre une parenthèse fraîche et montagnarde après Hanoï. Entre la ville et le Fansipan, la vallée de Muong Hoa est connue pour ses rizières en terrasses, qui se découvrent à pied au fil des sentiers reliant les villages. Sur ses versants, cherche les roches gravées de pétroglyphes, un site inscrit sur la liste indicative du patrimoine mondial depuis 1997.",
+        "Au-dessus de tout, le Fansipan, toit de la péninsule indochinoise, s'atteint en téléphérique depuis la station voisine du funiculaire de Muong Hoa, ou à pied, avec un guide, au prix d'une montée raide. Il fait partie du parc national de Hoàng Liên. Plus près de la ville, les villages de Cát Cát, avec sa cascade, et de Tả Van sont ouverts au tourisme communautaire, pour approcher la vie des familles de la montagne.",
+        "Pour un beau trajet, prends la route qui franchit le col d'Ô Quy Hồ, l'un des itinéraires classiques autour de Sapa, et pousse jusqu'à la cascade d'Argent. Et le dimanche matin, file au marché de Bắc Hà, capitale des H'mông fleuris : des milliers d'habitants des environs y convergent, les femmes dans des costumes brodés à la main."
       ],
-      "sleep": "À Sapa même, pour les restaurants et le départ des randonnées, ou chez l'habitant dans un village de la vallée pour le calme.",
+      "sleep": "À Sapa même, pour les restaurants et le départ des randonnées, ou dans un village de la vallée, comme Tả Van, ouvert au tourisme communautaire.",
       "see": [
         {
           "name": "La vallée de Muong Hoa",
-          "note": "Ses rizières en terrasses se découvrent à pied, au fil des sentiers qui relient les villages de montagne."
+          "note": "Entre Sapa et le Fansipan, elle est connue pour ses rizières en terrasses, à découvrir à pied au fil des sentiers qui relient les villages."
         },
         {
           "name": "Le Fansipan",
-          "note": "Le toit de la péninsule indochinoise, à atteindre en téléphérique depuis Sapa, ou à pied, avec un guide, pour les bons marcheurs."
+          "note": "Le toit de la péninsule indochinoise, dans le parc national de Hoàng Liên. Téléphérique depuis la station voisine du funiculaire de Muong Hoa, ou montée raide à pied, avec un guide."
         },
         {
           "name": "Les villages de Cát Cát et Tả Van",
-          "note": "Deux villages ouverts au tourisme communautaire, pour approcher de plus près la vie des familles de la montagne."
+          "note": "Deux villages ouverts au tourisme communautaire, pour approcher la vie des familles de la montagne. Cát Cát a sa cascade."
+        },
+        {
+          "name": "Les roches gravées de la vallée",
+          "note": "Dans la vallée de Muong Hoa, des roches couvertes de pétroglyphes, inscrites sur la liste indicative du patrimoine mondial de l'UNESCO depuis 1997."
         }
       ],
       "hidden": [
         {
           "name": "Le col d'Ô Quy Hồ",
-          "note": "La route de montagne qui grimpe au-dessus de Sapa, l'un des beaux itinéraires des environs, avec la cascade d'Argent en chemin."
+          "note": "La route de montagne du col, l'un des itinéraires classiques autour de Sapa, à combiner avec la cascade d'Argent."
         },
         {
           "name": "Le marché de Bắc Hà",
-          "note": "Le dimanche matin, les habitants des environs y convergent par milliers. Un vrai marché de montagne."
+          "note": "Le dimanche matin, dans la capitale des H'mông fleuris, des milliers d'habitants des environs y convergent, les femmes en costumes brodés à la main."
         }
       ],
-      "eat": "La cuisine des hautes terres : le thắng cố, ragoût de cheval des H'mông, et le cơm lam, riz gluant cuit dans un tube de bambou.",
-      "getAround": "Le train relie Hanoï à Lào Cai, ville voisine, puis la route monte jusqu'à Sapa. Sur place, à pied pour les villages et en téléphérique pour le Fansipan.",
-      "tip": "L'hiver, il peut geler, et la saison des pluies, d'avril à septembre, rend les sentiers glissants : prévois des couches chaudes et de bonnes chaussures."
+      "eat": "La cuisine des hautes terres : le thắng cố, ragoût de cheval des H'mông, le cơm lam, riz gluant cuit dans un tronçon de bambou, et les viandes séchées.",
+      "getAround": "Le train relie Hanoï à la gare de Lào Cai, puis environ une heure de route monte jusqu'à Sapa. Sur place, à pied pour les villages et en téléphérique pour le Fansipan.",
+      "tip": "Il peut geler et même neiger l'hiver, et la saison des pluies, d'avril à septembre, rend les sentiers glissants. Garde un œil sur tes affaires : la petite délinquance progresse à Sapa."
     },
     {
       "slug": "ha-giang",
+      "index": true,
       "name": "Ha Giang et le plateau de Dong Van",
       "nights": "3 à 4 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des routes en lacets au-dessus de canyons vertigineux, un plateau calcaire classé géoparc par l'UNESCO et des marchés où se croisent H'mông, Tày et Dao. La boucle de Ha Giang, c'est l'aventure du grand nord vietnamien.",
+      "summary": "Des routes en lacets au-dessus de canyons vertigineux, un plateau calcaire classé géoparc par l'UNESCO et des dizaines de peuples aux traditions vivantes. La boucle de Ha Giang, c'est l'aventure du grand nord vietnamien.",
       "story": [
-        "La boucle de Ha Giang, c'est l'aventure du grand nord vietnamien : des routes en lacets au-dessus de canyons vertigineux, un plateau calcaire classé géoparc par l'UNESCO et des marchés où se croisent H'mông, Tày et Dao. Dès le début de la boucle, la porte du Ciel de Quản Bạ offre la vue sur la vallée et ses deux monts jumeaux.",
-        "Entre Đồng Văn et Mèo Vạc, le col de Mã Pí Lèng surplombe le canyon de Tú Sản, creusé par la rivière Nho Quế, et des balades en bateau descendent au fond des gorges. À Đồng Văn, le vieux quartier aligne des maisons anciennes en briques de terre et toits de tuiles, et le marché hebdomadaire réunit Tày et H'mông. Plus au nord, la tour du drapeau de Lũng Cú, plantée au sommet d'un pic, marque symboliquement l'extrême nord du pays, son grand drapeau rouge face aux montagnes.",
-        "Fais aussi un détour par Sà Phìn pour la demeure de la famille Vương, l'ancienne résidence des seigneurs h'mông, bâtie au tout début du XXe siècle et classée monument."
+        "La boucle de Ha Giang, c'est l'aventure du grand nord vietnamien : un circuit qui part de la ville de Hà Giang et y revient, à travers Quản Bạ, Yên Minh, Đồng Văn et Mèo Vạc, sur un plateau calcaire classé géoparc par l'UNESCO. Dès le début, à Quản Bạ, la porte du Ciel ouvre la vue sur une vallée de collines aux formes régulières.",
+        "Entre Đồng Văn et Mèo Vạc, le col de Mã Pí Lèng longe des pentes raides au-dessus du canyon de Tú Sản, creusé par la rivière Nho Quế, et des balades en bateau partent sur la rivière au pied des falaises. Ce tronçon de la route du Bonheur fut taillé à la main dans la roche. À Đồng Văn, le vieux quartier aligne ses maisons à étages en briques de terre et toits de tuiles, à côté du marché de la ville. Tout au nord, à Lũng Cú, la tour du drapeau marque la frontière avec la Chine, dans une commune qui garde beaucoup de traditions h'mông.",
+        "Fais aussi un détour par Sà Phìn pour la demeure de la famille Vương, l'ancien palais des seigneurs h'mông bâti au début du XXe siècle, dans le style des palais royaux d'Asie du Nord-Est et entouré de douves. Et si ton voyage tombe au bon moment, le marché de l'amour de Khâu Vai, une fois par an, réunit des jeunes de plusieurs peuples venus chercher l'âme sœur."
       ],
       "sleep": "À Hà Giang pour le départ, puis à Đồng Văn ou Mèo Vạc, au cœur du plateau, pour couper la boucle en étapes.",
       "see": [
         {
           "name": "Le col de Mã Pí Lèng",
-          "note": "Entre Đồng Văn et Mèo Vạc, il surplombe le canyon de Tú Sản, creusé par la rivière Nho Quế. Des balades en bateau descendent au fond des gorges."
+          "note": "Entre Đồng Văn et Mèo Vạc, il surplombe le canyon de Tú Sản, creusé par la rivière Nho Quế. La route fut taillée à la main dans la falaise, et des bateaux partent sur la rivière."
         },
         {
           "name": "Le vieux quartier et le marché de Đồng Văn",
-          "note": "Des maisons anciennes en briques de terre et toits de tuiles, et un marché hebdomadaire où viennent commercer Tày et H'mông."
+          "note": "Des maisons à étages en briques de terre et toits de tuiles, au cœur de la ville, et le marché de Đồng Văn, l'un des sites phares du district."
         },
         {
           "name": "La tour du drapeau de Lũng Cú",
-          "note": "Plantée au sommet d'un pic, elle marque symboliquement l'extrême nord du pays, avec son grand drapeau rouge face aux montagnes."
+          "note": "Dans la commune tout au bout du nord du pays, elle marque la frontière avec la Chine. Le village garde beaucoup de traditions h'mông."
+        },
+        {
+          "name": "La porte du Ciel de Quản Bạ",
+          "note": "Un col au début de la boucle, avec la vue sur une vallée de collines aux formes régulières."
         }
       ],
       "hidden": [
         {
           "name": "La demeure de la famille Vương",
-          "note": "À Sà Phìn, l'ancienne résidence des seigneurs h'mông, bâtie au tout début du XXe siècle et classée monument."
+          "note": "À Sà Phìn, l'ancien palais des seigneurs h'mông, bâti au début du XXe siècle dans le style des palais royaux d'Asie du Nord-Est et entouré de douves."
         },
         {
-          "name": "La porte du Ciel de Quản Bạ",
-          "note": "Un col au début de la boucle, avec la vue sur la vallée et ses deux monts jumeaux."
+          "name": "Le marché de l'amour de Khâu Vai",
+          "note": "Près de Mèo Vạc, un marché qui n'a lieu qu'une fois par an : des jeunes de plusieurs peuples y viennent chercher l'âme sœur. Vérifie la date avant de partir."
         }
       ],
       "eat": "Le thắng cố, ragoût de cheval des H'mông, le cơm lam, riz gluant cuit dans le bambou, et les viandes séchées des hautes terres.",
-      "getAround": "Par la route depuis Hanoï jusqu'à Hà Giang. La boucle se fait à moto, idéalement en passager d'un chauffeur local, ou en voiture avec chauffeur.",
-      "tip": "Zone frontalière sensible, parfois soumise à autorisation : renseigne-toi sur place. Routes étroites et raides : casque aux normes, jamais de nuit ni sous fortes pluies."
+      "getAround": "Par la route depuis Hanoï jusqu'à Hà Giang. La boucle se fait à moto, idéalement en passager d'un chauffeur local, ou en voiture avec chauffeur. Pour conduire, il faut un permis adapté à la cylindrée.",
+      "tip": "Zone frontalière sensible, sous surveillance des autorités. Routes étroites et raides : casque aux normes européennes, pas de conduite de nuit, et prudence sous la pluie."
     },
     {
       "slug": "dalat",
+      "index": true,
       "name": "Dalat",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une ville perchée sur le plateau du Langbiang, entre forêts de pins, lacs et villas de l'époque coloniale, où l'air reste frais toute l'année. Une pause douce dans un voyage au sud, loin de la chaleur de la côte.",
+      "summary": "Une ville perchée sur le plateau du Langbiang, entre forêts de pins, lacs et villas de l'époque coloniale, où la brume couvre les vallons presque toute l'année. Une pause fraîche dans un voyage au sud, loin de la chaleur de la côte.",
       "story": [
-        "Perchée sur le plateau du Langbiang, entre forêts de pins, lacs et villas de l'époque coloniale, Dalat garde un air frais toute l'année. C'est la pause douce d'un voyage au sud, loin de la chaleur de la côte. Fais le tour du lac Xuân Hương, au cœur de la ville, tôt le matin, quand la brume flotte encore sur les vallons.",
-        "La Crazy House, maison d'hôtes aux formes organiques inspirée de Gaudí, se visite comme un décor de conte. Pour plonger dans le Dalat d'autrefois, pousse la porte du palais d'été de Bảo Đại, ancienne résidence d'été du dernier empereur du Vietnam.",
-        "Même sans prendre le train, va voir la gare de Dalat, bel édifice Art déco de la fin des années trente. Et pour la vue sur la ville et ses vallons, marche sur le mont Langbiang, le sommet qui a donné son nom au plateau."
+        "Sur le plateau du Langbiang, la « ville de l'éternel printemps » doit son surnom à la brume qui couvre ses vallons presque toute l'année. Forêts de pins, lacs et villas de l'époque coloniale en font la pause fraîche d'un voyage au sud. Commence par un tour à pied du lac Xuân Hương, en ville, quand la brume flotte encore.",
+        "La Crazy House, maison d'hôtes de l'architecte Đặng Việt Nga, se visite comme un décor de conte : façade en forme de grand banian, couloirs en grottes, et l'influence revendiquée de Gaudí. Pour plonger dans le Dalat d'autrefois, pousse la porte du palais d'été de Bảo Đại, ancienne résidence du dernier empereur devenue musée. Puis file au lac Tuyền Lâm, un lac de barrage entouré de montagnes, d'où un téléphérique rejoint le monastère de Trúc Lâm.",
+        "Même sans prendre le train, va voir la gare de Dalat, bel édifice Art déco de 1938. Et pour respirer, marche vers le pic Langbiang, qui porte le nom du plateau : avec la vallée de l'Amour, c'est l'un des grands repères naturels des environs."
       ],
       "sleep": "Près du lac Xuân Hương et du marché central, pour tout faire à pied, ou dans une villa plus au calme sur les collines.",
       "see": [
         {
           "name": "Le lac Xuân Hương",
-          "note": "Le lac au cœur de la ville, à contourner à pied tôt le matin, quand la brume flotte encore sur les vallons."
+          "note": "Le lac de la ville, à contourner à pied, de préférence tôt le matin, quand la brume flotte encore sur les vallons."
         },
         {
           "name": "La Crazy House",
-          "note": "Une maison d'hôtes aux formes organiques, inspirée de Gaudí, qui se visite comme un décor de conte."
+          "note": "La maison d'hôtes de l'architecte Đặng Việt Nga, inspirée de Gaudí : façade en forme de banian géant, escaliers et couloirs en grottes. Elle se visite."
         },
         {
           "name": "Le palais d'été de Bảo Đại",
-          "note": "L'ancienne résidence d'été du dernier empereur du Vietnam, pour plonger dans le Dalat d'autrefois."
+          "note": "L'ancienne résidence du dernier empereur du Vietnam, devenue musée, pour plonger dans le Dalat d'autrefois."
+        },
+        {
+          "name": "Le lac Tuyền Lâm et le monastère Trúc Lâm",
+          "note": "Un lac de barrage entouré de montagnes, classé zone touristique nationale. Un téléphérique rejoint le monastère bouddhiste de Trúc Lâm, avec la vue sur le lac."
         }
       ],
       "hidden": [
         {
           "name": "La gare de Dalat",
-          "note": "Un bel édifice Art déco de la fin des années trente, à voir même sans prendre le train."
+          "note": "Un bel édifice Art déco de 1938, à voir même sans prendre le train."
         },
         {
-          "name": "Le mont Langbiang",
-          "note": "Le sommet qui a donné son nom au plateau, pour une marche avec la vue sur la ville et ses vallons."
+          "name": "Le pic Langbiang",
+          "note": "Le sommet qui porte le nom du plateau. Avec la vallée de l'Amour, l'un des grands repères naturels des environs de Dalat."
         }
       ],
-      "eat": "Le bánh tráng nướng, galette de riz grillée garnie, la glace à l'avocat, les fruits confits de fraise ou de mûre, et un thé d'artichaut ou un café local.",
-      "getAround": "En avion jusqu'à l'aéroport de Liên Khương, au sud de la ville, ou par la route depuis Hô Chi Minh-Ville. Sur place, à pied et en VTC.",
-      "tip": "Il fait frais toute l'année et on dit que Dalat connaît les quatre saisons en une journée : glisse une veste et un vêtement de pluie dans ton sac."
+      "eat": "Le bánh tráng nướng, galette de riz grillée garnie, la glace à l'avocat, les mứt, fruits confits, et un thé d'artichaut, un café ou un vin de la région.",
+      "getAround": "En avion jusqu'à l'aéroport international de Liên Khương, à une trentaine de kilomètres au sud, ou par la route depuis Hô Chi Minh-Ville. Sur place, à pied et en VTC.",
+      "tip": "On dit que Dalat connaît les quatre saisons en une journée : glisse une veste et un vêtement de pluie dans ton sac."
     },
     {
       "slug": "phu-quoc",
+      "index": true,
       "name": "Phu Quoc",
       "nights": "3 à 4 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "La grande île du sud, avec ses plages de sable blanc, sa forêt protégée et ses îlots semés dans le golfe de Thaïlande. Le bon final balnéaire d'un voyage au Vietnam, facile à rejoindre en avion.",
+      "summary": "La plus grande île du Vietnam, dans le golfe de Thaïlande, avec ses plages, son parc national et ses îlots du sud. Le bon final balnéaire d'un voyage au Vietnam, facile à rejoindre en avion.",
       "story": [
-        "La grande île du sud, facile à rejoindre en avion, fait le bon final balnéaire d'un voyage au Vietnam. Côté plages, choisis Bãi Sao et son sable blanc, ou la côte ouest autour de Dương Đông, la principale ville, pour voir le soleil se coucher sur le golfe de Thaïlande. Au nord, le parc national de Phú Quốc protège les collines boisées de l'île, au cœur d'une réserve de biosphère de l'UNESCO.",
-        "Au départ d'An Thới, au sud, le téléphérique de Hòn Thơm file au-dessus de la mer jusqu'à l'île du même nom. Et pour une visite grave et nécessaire, rends-toi à la prison de Phú Quốc : construite par les Français pour détenir des combattants viet minh, elle devint ensuite le grand camp de prisonniers du Sud-Vietnam."
+        "La plus grande île du pays, dans le golfe de Thaïlande, fait le bon final balnéaire d'un voyage au Vietnam, et l'avion y mène facilement. Ses plages sont sa première attraction : Bãi Trường et la côte ouest autour de Dương Đông, la principale ville, tournées vers le soleil couchant. Au nord, le parc national protège une grande partie de l'île, reconnue réserve de biosphère par l'UNESCO en 2006.",
+        "Au sud, autour d'An Thới, le téléphérique de Hòn Thơm, l'un des plus longs du monde, survole la mer et plusieurs îlots. Ces îles d'An Thới, comme Hòn Đồi Mồi, attirent de plus en plus de plongeurs.",
+        "Pour une visite grave et nécessaire, rends-toi à la prison de Phú Quốc, aujourd'hui musée : bâtie par les Français pour enfermer des opposants politiques, elle devint pendant la guerre un camp de prisonniers du Sud-Vietnam. Puis passe par les plantations de poivre de l'île, l'autre fierté locale avec son nước mắm, une sauce de poisson protégée par une appellation d'origine européenne depuis 2013."
       ],
-      "sleep": "À Dương Đông et sur la côte ouest pour les couchers de soleil et les restaurants, ou près des plages du sud de l'île.",
+      "sleep": "À Dương Đông et sur la côte ouest pour les couchers de soleil et les restaurants, ou au sud, du côté d'An Thới, pour les îles et le téléphérique.",
       "see": [
         {
           "name": "Les plages",
-          "note": "Bãi Sao et son sable blanc, ou la côte ouest autour de Dương Đông, la principale ville, pour voir le soleil se coucher sur le golfe."
+          "note": "La première attraction de l'île : Bãi Trường et la côte ouest autour de Dương Đông, la principale ville, pour voir le soleil se coucher sur le golfe."
         },
         {
           "name": "Le parc national de Phú Quốc",
-          "note": "Il protège les collines boisées du nord de l'île, au cœur d'une réserve de biosphère de l'UNESCO."
+          "note": "Au nord, il protège une grande partie de l'île, reconnue réserve de biosphère par l'UNESCO."
         },
         {
           "name": "Le téléphérique de Hòn Thơm",
-          "note": "Au départ d'An Thới, au sud, il file au-dessus de la mer jusqu'à l'île de Hòn Thơm."
+          "note": "Au sud de l'île, l'un des plus longs téléphériques du monde : il survole la mer et plusieurs îlots jusqu'à l'île de Hòn Thơm."
+        },
+        {
+          "name": "Les îles d'An Thới",
+          "note": "Le petit archipel de la pointe sud, où la plongée se développe, notamment autour de Hòn Đồi Mồi."
         }
       ],
       "hidden": [
         {
           "name": "La prison de Phú Quốc",
-          "note": "Construite par les Français pour détenir des combattants viet minh, elle devint ensuite le grand camp de prisonniers du Sud-Vietnam. Une visite grave et nécessaire."
+          "note": "Bâtie par les Français pour enfermer des opposants politiques, elle devint un camp de prisonniers du Sud-Vietnam pendant la guerre. Aujourd'hui musée : une visite grave et nécessaire."
+        },
+        {
+          "name": "Les plantations de poivre",
+          "note": "L'île est réputée pour ses poivrières, l'autre fierté locale avec son nước mắm, protégé par une appellation d'origine européenne depuis 2013."
         }
       ],
-      "eat": "Les fruits de mer, le poivre noir de l'île et son nước mắm, une sauce de poisson protégée par une appellation d'origine en Europe.",
+      "eat": "Les fruits de mer, le poivre de l'île et son nước mắm, une sauce de poisson protégée par une appellation d'origine en Europe.",
       "getAround": "En avion jusqu'à l'aéroport international, ou en ferry depuis Rạch Giá et Hà Tiên. Sur l'île, taxi ou VTC, et casque obligatoire à scooter.",
-      "tip": "Vise la saison sèche, de décembre à mars. Avril et mai sont les mois les plus chauds, puis les pluies reviennent jusqu'en novembre."
+      "tip": "Vise la saison sèche, de décembre à mars : les pluies vont d'avril à novembre. Et la navigation de plaisance au large est déconseillée dans le golfe de Thaïlande."
     }
   ],
   "itineraries": [

@@ -23,7 +23,7 @@
   },
   "summary": "Wallis-et-Futuna, collectivité française du Pacifique, se visite de mai à octobre, en saison sèche. Une carte d'identité suffit pour un Français, mais il te faut un passeport si ton trajet transite par un pays étranger. Peu touristique, l'archipel se découvre entre lagon, lacs de cratère et traditions coutumières très présentes. Le bout du monde, version française.",
   "intro": [
-    "Wallis-et-Futuna, c'est le bout du monde, version française : une collectivité du Pacifique peu touristique, entre lagon, lacs de cratère et traditions coutumières très présentes. À Wallis, l'île principale, le lagon et ses îlots se teintent d'or au coucher du soleil. Futuna et Alofi, deux îles montagneuses encore plus isolées, invitent à prendre vraiment le temps.",
+    "Wallis-et-Futuna, c'est le bout du monde, version française : une collectivité du Pacifique peu touristique, entre lagon, lacs de cratère et traditions coutumières très présentes. À Wallis, l'île principale, un lagon semé d'une quinzaine d'îlots entoure une terre de lacs de cratère. Futuna et Alofi, deux îles montagneuses encore plus isolées, invitent à prendre vraiment le temps.",
     "Pars de mai à octobre, en saison sèche. Côté papiers, une carte d'identité en cours de validité suffit pour un Français. Mais si ton vol transite par un pays étranger, un passeport en cours de validité est obligatoire, avec les formalités du pays de transit : vérifie bien ton itinéraire avant de partir.",
     "Une semaine permet de découvrir l'archipel : quatre jours à Wallis, entre lagon et lac Lalolalo, puis trois jours à Futuna, entre villages et Alofi. Dans ce guide, tu trouveras pour chaque île les lieux à voir, un coin à part et les infos pratiques."
   ],
@@ -125,41 +125,51 @@
   "cities": [
     {
       "slug": "wallis",
+      "index": true,
       "name": "Wallis (Uvea)",
       "nights": "4 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "L'île principale, entourée d'un lagon et de ses îlots, qui se teinte d'or au coucher du soleil. Le point de départ pour découvrir ce bout du monde.",
+      "summary": "Une île volcanique cernée d'un récif et d'un lagon semé d'une quinzaine d'îlots, avec ses lacs de cratère et ses vestiges tongiens. Le cœur du royaume coutumier d'Uvea, et le point de départ pour découvrir ce bout du monde.",
       "story": [
-        "L'île principale est entourée d'un lagon et de ses îlots, qui se teintent d'or au coucher du soleil : c'est le point de départ pour découvrir ce bout du monde. À Mata-Utu, la cathédrale est un bel édifice bâti en pierre volcanique. Les îlots du lagon se rejoignent en bateau, à travers les eaux du lagon.",
-        "Le lac Lalolalo, un lac de cratère aux parois abruptes, est assez saisissant. Et pour remonter le fil de l'histoire de l'île, pars à la découverte des sites archéologiques tongiens, comme le fort de Talietumu."
+        "Uvea, comme l'appellent ses habitants, est le cœur d'un royaume coutumier dirigé par un roi, le Lavelua. À Mata-Utu, sur la côte est, la cathédrale Notre-Dame-de-l'Assomption est bâtie en pierres taillées, dont une partie a été extraite des falaises du lac Lalolalo. Elle abrite la sépulture des rois coutumiers, et le palais royal se dresse tout près.",
+        "Le lac Lalolalo lui-même, au sud-ouest, occupe un cratère presque parfaitement circulaire, cerné de falaises abruptes : c'est la réserve d'eau douce de l'île, et la forêt qui l'entourait fut longtemps une zone sacrée sous l'autorité du roi. Autour de l'île, une quinzaine d'îlots, les motu, ponctuent le lagon, qui ne s'ouvre aux navires que par la passe Honikulu. Dans le district de Mu'a, le fort de Talietumu, bâti vers 1450 pendant l'expansion tongienne, garde son mur de basalte et sa grande plate-forme sacrée restaurée.",
+        "Pour prolonger la balade, cherche les autres lacs de cratère, Lano et Lanutavake, nés comme Lalolalo d'éruptions volcaniques récentes et précieuses réserves d'eau douce. Puis grimpe au mont Lulu Fakahega, point culminant de l'île, peu élevé, sur cette terre formée par une vingtaine de volcans."
       ],
-      "sleep": "À Mata-Utu ou en pension.",
+      "sleep": "À Mata-Utu, le chef-lieu, sur la côte est, près de la cathédrale, du palais royal et du port principal de l'île.",
       "see": [
         {
           "name": "La cathédrale de Mata-Utu",
-          "note": "Un bel édifice bâti en pierre volcanique."
+          "note": "Bâtie en pierres taillées, en partie extraites des falaises du lac Lalolalo, elle abrite la sépulture des rois coutumiers. Le palais royal d'Uvea se dresse tout près."
         },
         {
           "name": "Le lac Lalolalo",
-          "note": "Un lac de cratère aux parois abruptes, assez saisissant."
+          "note": "Un lac de cratère presque parfaitement circulaire, cerné de falaises abruptes. C'est la réserve d'eau douce de l'île, et sa forêt fut longtemps une zone sacrée sous l'autorité du roi."
         },
         {
           "name": "Les îlots du lagon",
-          "note": "À rejoindre en bateau, à travers les eaux du lagon."
+          "note": "Une quinzaine de motu ponctuent le lagon, à rejoindre en bateau. Une seule passe, Honikulu, au sud, est assez large pour laisser entrer les navires."
+        },
+        {
+          "name": "Le fort de Talietumu",
+          "note": "Dans le district de Mu'a, une place forte tongienne bâtie vers 1450, entourée d'un mur de basalte. Sa grande plate-forme sacrée a été restaurée par des archéologues."
         }
       ],
       "hidden": [
         {
-          "name": "Les sites archéologiques tongiens",
-          "note": "Comme le fort de Talietumu, pour remonter le fil de l'histoire de l'île."
+          "name": "Les lacs Lano et Lanutavake",
+          "note": "Deux autres lacs de cratère, nés comme Lalolalo d'éruptions volcaniques récentes. Ces lacs sont les précieuses réserves d'eau douce d'une île sans ruisseaux."
+        },
+        {
+          "name": "Le mont Lulu Fakahega",
+          "note": "Le point culminant de l'île, peu élevé, sur une terre formée par une vingtaine de volcans."
         }
       ],
-      "eat": "Le poisson cru au lait de coco et le cochon cuit au four traditionnel.",
-      "getAround": "Location de voiture.",
-      "tip": "Avant d'entrer sur un terrain coutumier, demande toujours l'autorisation.",
+      "eat": "Les plats cuits dans le 'umu, le four polynésien traditionnel en terre. Le cochon tient une grande place lors des cérémonies coutumières, où l'on sert aussi le kava.",
+      "getAround": "En voiture, sur des routes en grande partie tracées par les Américains pendant la guerre. L'aéroport de Hihifo est au nord de Mata-Utu, et les îlots se rejoignent en bateau.",
+      "tip": "La coutume et le roi coutumier, le Lavelua, tiennent une grande place : adopte une tenue couvrante dans les villages et le dimanche.",
       "photo": {
         "src": "/images/destinations/wallis-et-futuna/wallis.jpg",
         "alt": "Coucher de soleil sur le lagon de Wallis, avec l'îlot aux Oiseaux et Nukuloa",
@@ -172,41 +182,51 @@
     },
     {
       "slug": "futuna",
+      "index": true,
       "name": "Futuna et Alofi",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Deux îles montagneuses, encore plus isolées, loin de tout. Ici, on prend vraiment le temps.",
+      "summary": "Deux îles montagneuses, encore plus isolées, loin de tout : Futuna et ses deux royaumes coutumiers, et Alofi, presque inhabitée. Ici, on prend vraiment le temps.",
       "story": [
-        "Encore plus isolées, loin de tout, ces deux îles montagneuses sont faites pour prendre vraiment le temps. Dans les villages de Futuna, églises et maisons traditionnelles t'offrent une immersion dans la vie de l'île. Depuis Futuna, un bateau te mène aux plages de l'île d'Alofi.",
-        "Sur les montagnes de l'île, les points de vue te laissent embrasser le paysage du regard. Et selon le calendrier local, peut-être tomberas-tu sur l'une des fêtes coutumières : si c'est le cas, quelle chance."
+        "Encore plus isolées, sans lagon, ces deux îles montagneuses sont faites pour prendre vraiment le temps. Futuna est partagée entre deux royaumes coutumiers, Alo à l'est et Sigave à l'ouest, et ses villages s'égrènent au bord de la mer, de Leava, le chef-lieu, à Ono, le plus peuplé. Partout, les églises rappellent la place de la religion. Sur la côte nord, à Poi, la basilique Saint-Pierre-Chanel abrite les reliques de Pierre Chanel, missionnaire tué sur l'île en 1841 et premier martyr de l'Océanie.",
+        "Au-dessus des villages se dresse le mont Puke, point culminant de cette île volcanique : jusqu'au XVIIIe siècle, les habitants vivaient dans les montagnes, retranchés dans des forts, avant de descendre vers la côte. Juste en face, de l'autre côté d'un étroit chenal, Alofi est presque inhabitée et couverte en majorité de forêt primaire : les familles de Futuna y possèdent et y cultivent leurs terres.",
+        "Si ton séjour tombe bien, assiste à un katoaga : ces fêtes coutumières, avec leurs concours de danses, rythment encore la vie de l'île. Et sur Alofi, pousse jusqu'à la grotte de Loka, à l'extrémité ouest, lieu de pèlerinage et source d'eau douce."
       ],
-      "sleep": "En pension, pour vivre au rythme de l'île.",
+      "sleep": "Sur Futuna même, Alofi étant presque inhabitée. Leava, le chef-lieu, dans le royaume de Sigave, regroupe l'essentiel des services de l'île.",
       "see": [
         {
           "name": "Les villages de Futuna",
-          "note": "Des églises et des maisons traditionnelles, pour une immersion dans la vie de l'île."
+          "note": "Ils s'égrènent au bord de la mer, de Leava, le chef-lieu, à Ono, le plus peuplé, entre les royaumes d'Alo et de Sigave. Partout, des églises rappellent la place de la religion."
+        },
+        {
+          "name": "La basilique Saint-Pierre-Chanel de Poi",
+          "note": "Sur la côte nord, elle abrite les reliques de Pierre Chanel, missionnaire tué sur l'île en 1841, canonisé et déclaré premier martyr de l'Océanie."
         },
         {
           "name": "L'île d'Alofi",
-          "note": "Des plages, à rejoindre en bateau depuis Futuna."
+          "note": "Juste en face de Futuna, presque inhabitée et couverte en majorité de forêt primaire. Les familles de Futuna y possèdent et y cultivent leurs terres."
         },
         {
-          "name": "Les points de vue",
-          "note": "Sur les montagnes de l'île, pour embrasser le paysage du regard."
+          "name": "Le mont Puke",
+          "note": "Le point culminant de Futuna, île volcanique. Jusqu'au XVIIIe siècle, les habitants vivaient dans ces montagnes, retranchés dans des forts."
         }
       ],
       "hidden": [
         {
           "name": "Les fêtes coutumières",
-          "note": "Selon le calendrier local. Si tu tombes dessus, quelle chance !"
+          "note": "Le katoaga et ses concours de danses rythment encore la vie de l'île, au même titre que les fêtes religieuses. Si tu tombes dessus, quelle chance."
+        },
+        {
+          "name": "La grotte de Loka",
+          "note": "À l'extrémité ouest d'Alofi, un lieu de pèlerinage qui est aussi une source d'eau douce."
         }
       ],
-      "eat": "Les plats coutumiers.",
-      "getAround": "Petit avion depuis Wallis ; bateau pour Alofi.",
-      "tip": "Les vols sont rares, alors réserve tôt."
+      "eat": "Les produits de l'île : le taro, cultivé surtout à Sigave et servi lors des événements coutumiers ou religieux, l'igname d'Alo et le cochon.",
+      "getAround": "Petit avion depuis l'aéroport de Wallis-Hihifo jusqu'à l'aérodrome de la pointe de Vele, à l'est de Futuna. Bateau pour Alofi.",
+      "tip": "La météo peut empêcher le petit avion d'atterrir ou de décoller : garde une marge dans ton programme, surtout avant un vol retour."
     }
   ],
   "itineraries": [
