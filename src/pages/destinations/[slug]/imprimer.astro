@@ -1,6 +1,8 @@
 ---
 /**
- * Guide A4 compact (1 à 4 pages), lisible aussi à l'écran sur téléphone.
+ * Livret A5 du guide : chaque page est composée comme une page de livret (couverture, l'essentiel,
+ * avant de partir, programme, une page par étape, sur place, 4e de couverture).
+ * Le texte de chaque page est ajusté pour la remplir sans déborder (script en bas de page).
  * Personnalisé dans le navigateur avec ?duree=10&mois=3 (aucune donnée envoyée).
  * scripts/pdf.mjs en tire le PDF prêt à télécharger (/pdf/<pays>.pdf, 10 jours).
  * Non indexée : c'est la page guide qui doit apparaître dans Google.
@@ -21,26 +23,28 @@ export async function getStaticPaths() {
 const { d } = Astro.props as { d: Destination };
 const g = d.data;
 const guideUrl = new URL(`/destinations/${d.id}/`, SITE.url).href;
-const qr = (u: string) => QRCode.toString(u, { type: 'svg', margin: 0, color: { dark: '#1e2421', light: '#ffffff' } });
+const qr = (u: string, dark = '#1e2421') => QRCode.toString(u, { type: 'svg', margin: 0, color: { dark, light: '#ffffff' } });
 const [qrGuide, qrApp] = await Promise.all([qr(guideUrl), qr(EARLY_ACCESS.url)]);
 const updated = frDate(g.updatedAt);
-// Filigrane Budd&Fly imprimé sur chaque page (logo + nom, en diagonale, très léger), intégré au dessin de la page.
+// Filigrane Budd&Fly imprimé sur chaque page (logo + nom, en diagonale, très léger).
 const logo64 = readFileSync('public/logo-buddfly.png').toString('base64');
-const wmTile = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="160"><g transform="rotate(-28 125 80)" opacity="0.09" font-family="Helvetica, Arial, sans-serif" fill="#0f6b32" stroke="#ffffff" stroke-width="1.2" paint-order="stroke"><image href="data:image/png;base64,${logo64}" xlink:href="data:image/png;base64,${logo64}" x="28" y="58" width="30" height="30"/><text x="66" y="82" font-size="21" font-weight="700">BUDD&amp;FLY</text><text x="66" y="99" font-size="10">buddandfly.com</text></g></svg>`;
+const wmTile = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="160"><g transform="rotate(-28 125 80)" opacity="0.07" font-family="Helvetica, Arial, sans-serif" fill="#0f6b32" stroke="#ffffff" stroke-width="1.2" paint-order="stroke"><image href="data:image/png;base64,${logo64}" xlink:href="data:image/png;base64,${logo64}" x="28" y="58" width="30" height="30"/><text x="66" y="82" font-size="21" font-weight="700">BUDD&amp;FLY</text><text x="66" y="99" font-size="10">buddandfly.com</text></g></svg>`;
 const wmStyle = `background-image:url("data:image/svg+xml;charset=utf-8,${encodeURIComponent(wmTile)}")`;
 const chk = (s: string | null) => (s ? `vérifié le ${frDate(s)}` : 'à vérifier');
-const cut = (s: string, n: number) => (s.length > n ? s.slice(0, s.lastIndexOf(' ', n)) + '…' : s);
 const p = g.practical;
 const emergency = p?.emergency.length ? p.emergency.slice(0, 4).map((e) => `${e.label} : ${e.number}`).join(' · ') : g.essentials.emergency;
 const progData = {
   cities: g.cities.map((c) => ({ name: c.name, nights: c.nights, see: c.see.map((x) => x.name), hidden: c.hidden.map((x) => x.name) })),
   itineraries: g.itineraries.map((it) => ({ days: it.days, places: it.steps.map((st) => st.place) })),
 };
+const customs = [...g.culture, ...(p?.customs ?? [])].slice(0, 5);
+const credits = [g.hero, ...g.cities.map((c) => c.photo)].filter((x) => x?.credit).map((x) => x!.credit!);
+const two = (n: number) => String(n).padStart(2, '0');
 ---
 <Base title={`Guide de voyage ${g.name} gratuit (PDF)`} description={g.seo.description} noindex bare>
   <div class="toolbar">
     <div class="toolbar__text">
-      <strong>Ton guide {g.name} est prêt.</strong>
+      <strong>Ton livret {g.name} est prêt.</strong>
       <span data-howto>« Enregistrer en PDF », puis choisis « Enregistrer au format PDF » comme imprimante.</span>
     </div>
     <div class="toolbar__actions">
@@ -50,136 +54,168 @@ const progData = {
     </div>
   </div>
 
-  <article class="doc" data-guide>
-    <!-- 1. En-tête et l'essentiel -->
-    <header class="top">
-      {g.hero && <img src={smallSrc(g.hero.src)} alt={g.hero.alt} class="top__img" />}
-      <div class="top__shade"></div>
-      <div class="top__bar"><span class="brand"><img src="/logo-buddfly.png" alt="" width="26" height="26" />Budd&amp;Fly</span><span>Guide gratuit · {updated}</span></div>
-      <div class="top__title">
-        <span class="top__kicker">{g.continent}</span>
+  <div class="book" data-guide>
+    <!-- Couverture -->
+    <section class="page cover">
+      {g.hero && <img src={smallSrc(g.hero.src)} alt={g.hero.alt} class="bleed" />}
+      <div class="cover__shade"></div>
+      <div class="cover__bar"><span class="brand"><img src="/logo-buddfly.png" alt="" width="22" height="22" />Budd&amp;Fly</span><span>Guide gratuit</span></div>
+      <div class="cover__title">
+        <span class="kicker">{g.continent}</span>
         <h1>{g.name}</h1>
-        <p data-for-line>Le guide pour préparer ton voyage</p>
+        <p class="cover__line" data-for-line>Le guide pour préparer ton voyage</p>
+        <p class="cover__meta">{g.cities.length} étapes · programme jour par jour · mis à jour le {updated}</p>
       </div>
-      {g.hero?.credit && <span class="top__credit">Photo : {g.hero.credit.author}, {g.hero.credit.license}</span>}
-    </header>
-
-    <p class="lead">{g.summary}</p>
-    {g.advisory && <p class="alert"><strong>France Diplomatie :</strong> {g.advisory.text}</p>}
-
-    <dl class="facts">
-      <div><dt>Meilleure période</dt><dd>{g.essentials.bestPeriod}</dd></div>
-      {g.budget && <div><dt>Budget / jour</dt><dd>{g.budget.totalSolo} seul · {g.budget.totalDuo} à deux</dd></div>}
-      <div><dt>Langue</dt><dd>{g.essentials.languages}</dd></div>
-      <div><dt>Monnaie</dt><dd>{g.essentials.currency}</dd></div>
-      {g.essentials.timeDiff && <div><dt>Décalage</dt><dd>{g.essentials.timeDiff}</dd></div>}
-      {g.essentials.plugs && <div><dt>Prises</dt><dd>{g.essentials.plugs}</dd></div>}
-      {emergency && <div><dt>Urgences</dt><dd>{emergency}</dd></div>}
-    </dl>
-
-    <section class="block">
-      <h2>Quand partir {g.prep}</h2>
-      <ol class="months">
-        {g.months.map((m, i) => (
-          <li class={`r${m.rating}`} data-month={i} title={`${MONTHS[i]!.name} : ${RATING_LABEL[m.rating]}`}><span>{MONTHS[i]!.name.slice(0, 3)}</span></li>
-        ))}
-      </ol>
-      <p class="legend"><i class="r2"></i>Période idéale <i class="r1"></i>Bonne période <i class="r0"></i>À éviter si possible<span data-month-note></span></p>
+      {g.hero?.credit && <span class="credit">Photo : {g.hero.credit.author}, {g.hero.credit.license}</span>}
     </section>
 
-    <section class="cols2 block">
-      {[['Entrée et formalités', g.entry], ['Santé', g.health]].map(([t, b]) => {
-        const block = b as typeof g.entry;
-        return (
-          <div class="box">
-            <h3>{t as string}</h3>
-            <p>{cut(block.text, 260)}</p>
-            <ul>{block.points.slice(0, 3).map((x) => <li>{cut(x, 140)}</li>)}</ul>
-            <p class="src">{block.source.label} · {chk(block.checkedAt)}</p>
-          </div>
-        );
-      })}
+    <!-- L'essentiel -->
+    <section class="page" data-title="L'essentiel">
+      <header class="ph"><span class="ph__n">01</span><h2>L'essentiel</h2></header>
+      <div class="body fit">
+        <p class="lead">{g.summary}</p>
+        {g.advisory && <p class="alert"><strong>France Diplomatie :</strong> {g.advisory.text}</p>}
+        <dl class="facts">
+          <div><dt>Meilleure période</dt><dd>{g.essentials.bestPeriod}</dd></div>
+          {g.budget && <div><dt>Budget par jour</dt><dd>{g.budget.totalSolo} seul · {g.budget.totalDuo} à deux</dd></div>}
+          <div><dt>Langue</dt><dd>{g.essentials.languages}</dd></div>
+          <div><dt>Monnaie</dt><dd>{g.essentials.currency}</dd></div>
+          {g.essentials.timeDiff && <div><dt>Décalage</dt><dd>{g.essentials.timeDiff}</dd></div>}
+          {g.essentials.plugs && <div><dt>Prises</dt><dd>{g.essentials.plugs}</dd></div>}
+          {emergency && <div class="wide"><dt>Urgences</dt><dd>{emergency}</dd></div>}
+        </dl>
+        <h3>Quand partir {g.prep}</h3>
+        <ol class="months">
+          {g.months.map((m, i) => (
+            <li class={`r${m.rating}`} data-month={i} title={`${MONTHS[i]!.name} : ${RATING_LABEL[m.rating]}`}><span>{MONTHS[i]!.name.slice(0, 3)}</span></li>
+          ))}
+        </ol>
+        <p class="legend"><i class="r2"></i>Idéal <i class="r1"></i>Bien <i class="r0"></i>À éviter<span data-month-note></span></p>
+        {g.freeTip && <p class="tip"><strong>Le bon plan gratuit · {g.freeTip.title}.</strong> {g.freeTip.text}</p>}
+        <div class="toc">
+          <h3>Au sommaire</h3>
+          <ol data-toc></ol>
+        </div>
+      </div>
     </section>
 
-    {g.freeTip && <p class="tip"><strong>Le bon plan gratuit · {g.freeTip.title}.</strong> {g.freeTip.text}</p>}
+    <!-- Avant de partir -->
+    <section class="page" data-title="Avant de partir">
+      <header class="ph"><span class="ph__n">02</span><h2>Avant de partir</h2></header>
+      <div class="body fit">
+        {[['Entrée et formalités', g.entry], ['Santé', g.health], ...(g.safety ? [['Sécurité', g.safety]] : [])].map(([t, b]) => {
+          const block = b as typeof g.entry;
+          return (
+            <div class="sect">
+              <h3>{t as string}</h3>
+              <p>{block.text}</p>
+              <ul>{block.points.slice(0, 4).map((x) => <li>{x}</li>)}</ul>
+              <p class="src">{block.source.label} · {chk(block.checkedAt)}</p>
+            </div>
+          );
+        })}
+        {p && p.money.length > 0 && <div class="sect"><h3>Argent</h3><ul>{p.money.slice(0, 4).map((x) => <li>{x}</li>)}</ul></div>}
+      </div>
+    </section>
 
-    <!-- 2. Programme -->
-    <section class="block prog" data-prog-block>
-      <h2 data-prog-title>Ton programme jour par jour</h2>
-      <p class="muted" data-prog-intro></p>
-      <table class="progt"><tbody data-prog></tbody></table>
+    <!-- Programme (découpé en plusieurs pages par le script si la durée choisie est longue) -->
+    <section class="page" data-title="Ton programme" data-prog-page>
+      <header class="ph"><span class="ph__n">03</span><h2 data-prog-title>Ton programme jour par jour</h2></header>
+      <div class="body fit">
+        <p class="intro" data-prog-intro></p>
+        <table class="progt"><tbody data-prog></tbody></table>
+        {g.itineraries.length > 0 && <div class="itins" data-itins>
+          <h3>Autres itinéraires types</h3>
+          {g.itineraries.map((it) => <p><strong>{it.days} jours.</strong> {it.steps.map((st) => `${st.place} (${st.days})`).join(' → ')}</p>)}
+        </div>}
+      </div>
     </section>
     <script type="application/json" id="prog-data" set:html={JSON.stringify(progData).replace(/</g, '\\u003c')} />
 
-    <!-- 3. Étapes -->
-    <section class="block">
-      <h2>Les étapes</h2>
-      <div class="cities">
-        {g.cities.map((c) => (
-          <div class="city">
-            {c.photo && <img src={smallSrc(c.photo.src)} alt={c.photo.alt} />}
+    <!-- Une page par étape -->
+    {g.cities.map((c, i) => (
+      <section class="page city" data-title={c.name} data-sub="Étape">
+        <div class={`city__head${c.photo ? '' : ' city__head--plain'}`}>
+          {c.photo && <img src={smallSrc(c.photo.src)} alt={c.photo.alt} class="bleed" />}
+          <div class="city__shade"></div>
+          <div class="city__title">
+            <span class="kicker">Étape {two(i + 1)} · {c.nights}</span>
+            <h2>{c.name}</h2>
+          </div>
+          {c.photo?.credit && <span class="credit">Photo : {c.photo.credit.author}, {c.photo.credit.license}</span>}
+        </div>
+        <div class="body fit">
+          <p class="lead">{c.summary}</p>
+          <div class="two">
             <div>
-              <h3 class="city__name">{c.name}</h3>
-              <p class="muted">{c.nights}</p>
-              <p>{cut(c.summary, 170)}</p>
-              <p><strong>À voir :</strong> {c.see.map((s) => s.name).join(' · ')}{c.hidden.length > 0 && <> · <em>moins connu : {c.hidden.slice(0, 2).map((s) => s.name).join(', ')}</em></>}</p>
-              <p><strong>Dormir :</strong> {cut(c.sleep, 110)}</p>
-              {c.tip && <p class="city__tip">{cut(c.tip, 160)}</p>}
+              <h3>À voir</h3>
+              <ul class="items">{c.see.map((s) => <li><strong>{s.name}.</strong> {s.note}</li>)}</ul>
+            </div>
+            <div>
+              {c.hidden.length > 0 && <>
+                <h3>Moins connu</h3>
+                <ul class="items">{c.hidden.map((s) => <li><strong>{s.name}.</strong> {s.note}</li>)}</ul>
+              </>}
+              <dl class="prat">
+                <div><dt>Dormir</dt><dd>{c.sleep}</dd></div>
+                <div><dt>Manger</dt><dd>{c.eat}</dd></div>
+                <div><dt>Se déplacer</dt><dd>{c.getAround}</dd></div>
+              </dl>
             </div>
           </div>
-        ))}
+          {c.tip && <p class="tip"><strong>Bon à savoir.</strong> {c.tip}</p>}
+        </div>
+      </section>
+    ))}
+
+    <!-- Sur place -->
+    <section class="page" data-title="Sur place">
+      <header class="ph"><span class="ph__n">04</span><h2>Sur place</h2></header>
+      <div class="body fit">
+        <h3>Se déplacer</h3>
+        <ul class="items">{g.transport.slice(0, 5).map((t) => <li><strong>{t.title}.</strong> {t.text}</li>)}</ul>
+        <div class="two">
+          <div>
+            {g.budget && <>
+              <h3>Budget par jour et par personne</h3>
+              <table class="budget">
+                <thead><tr><th></th><th>Seul</th><th>À deux</th></tr></thead>
+                <tbody>
+                  {g.budget.rows.map((r) => <tr><td>{r.label}</td><td>{r.solo}</td><td>{r.duo}</td></tr>)}
+                  <tr class="total"><td>Total</td><td>{g.budget.totalSolo}</td><td>{g.budget.totalDuo}</td></tr>
+                </tbody>
+              </table>
+              <p class="src">{g.budget.checkedAt ? `Prix relevés le ${frDate(g.budget.checkedAt)}` : 'Estimation à vérifier'}</p>
+            </>}
+            {g.phrases.length > 0 && <>
+              <h3>Mots utiles</h3>
+              <table class="phr"><tbody>{g.phrases.slice(0, 8).map((ph) => <tr><td>{ph.fr}</td><td>{ph.local}{ph.say && <em> ({ph.say})</em>}</td></tr>)}</tbody></table>
+            </>}
+          </div>
+          <div>
+            {customs.length > 0 && <><h3>Savoir-vivre</h3><ul>{customs.map((x) => <li>{x}</li>)}</ul></>}
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- 4. Pratique -->
-    <section class="block">
-      <h2>Sur place</h2>
-      <div class="cols2">
-        <div>
-          <h3>Se déplacer</h3>
-          <ul>{g.transport.slice(0, 4).map((t) => <li><strong>{t.title} :</strong> {cut(t.text, 150)}</li>)}</ul>
-          {g.budget && <>
-            <h3>Budget par jour et par personne</h3>
-            <table class="budget">
-              <thead><tr><th></th><th>Seul</th><th>À deux</th></tr></thead>
-              <tbody>
-                {g.budget.rows.map((r) => <tr><td>{r.label}</td><td>{r.solo}</td><td>{r.duo}</td></tr>)}
-                <tr class="total"><td>Total</td><td>{g.budget.totalSolo}</td><td>{g.budget.totalDuo}</td></tr>
-              </tbody>
-            </table>
-            <p class="src">{g.budget.checkedAt ? `Prix relevés le ${frDate(g.budget.checkedAt)}` : 'Estimation à vérifier'}</p>
-          </>}
+    <!-- 4e de couverture -->
+    <section class="page back" data-title="Check-list et liens">
+      <div class="body fit">
+        <h3>Check-list avant le départ</h3>
+        <ul class="boxes">{g.checklist.slice(0, 12).map((c) => <li>{c}</li>)}</ul>
+        <div class="qrs">
+          <div class="qr"><Fragment set:html={qrGuide} /><p><strong>Le guide en ligne</strong><br />Toujours à jour, avec les sources.</p><a class="qr__link" href={guideUrl}>{guideUrl.replace(/^https?:\/\//, '')}</a></div>
+          <div class="qr"><Fragment set:html={qrApp} /><p><strong>Envie de partir à deux&nbsp;?</strong><br />Deviens testeur de l'appli Budd&amp;Fly.</p><a class="qr__link" href={EARLY_ACCESS.url}>Répondre au questionnaire testeur</a></div>
         </div>
-        <div>
-          {g.safety && <>
-            <h3>Sécurité</h3>
-            <p>{cut(g.safety.text, 220)}</p>
-            <ul>{g.safety.points.slice(0, 3).map((x) => <li>{cut(x, 130)}</li>)}</ul>
-            <p class="src">{g.safety.source.label} · {chk(g.safety.checkedAt)}</p>
-          </>}
-          {p && p.money.length > 0 && <><h3>Argent</h3><ul>{p.money.slice(0, 3).map((x) => <li>{cut(x, 130)}</li>)}</ul></>}
-          {(g.culture.length > 0 || (p?.customs.length ?? 0) > 0) && <><h3>Savoir-vivre</h3><ul>{[...g.culture, ...(p?.customs ?? [])].slice(0, 4).map((x) => <li>{cut(x, 130)}</li>)}</ul></>}
-        </div>
+        <p class="legal">Informations vérifiées aux dates indiquées ; les conditions d'entrée et de sécurité peuvent changer : vérifie la page France Diplomatie avant de partir. Guide gratuit, ne peut être vendu. © BUDDANDFLY SAS · buddandfly.com</p>
+        {credits.length > 0 && <p class="credits"><strong>Photos :</strong> {credits.map((c) => `${c.author} (${c.license})`).join(' · ')}</p>}
       </div>
+      <div class="back__band"><span class="brand"><img src="/logo-buddfly.png" alt="" width="22" height="22" />Budd&amp;Fly</span><span>Voyage à deux, voyage mieux.</span></div>
     </section>
-
-    <section class="block cols2 last">
-      <div>
-        {g.phrases.length > 0 && <>
-          <h3>Mots utiles</h3>
-          <table class="phr"><tbody>{g.phrases.slice(0, 6).map((ph) => <tr><td>{ph.fr}</td><td>{ph.local}{ph.say && <em> ({ph.say})</em>}</td></tr>)}</tbody></table>
-        </>}
-        <h3>Check-list</h3>
-        <ul class="boxes">{g.checklist.slice(0, 8).map((c) => <li>{c}</li>)}</ul>
-      </div>
-      <div class="qrs">
-        <div class="qr"><Fragment set:html={qrGuide} /><p><strong>Le guide en ligne</strong><br />Toujours à jour, avec les sources.</p><a class="qr__link" href={guideUrl}>{guideUrl.replace(/^https?:\/\//, '')}</a></div>
-        <div class="qr"><Fragment set:html={qrApp} /><p><strong>Envie de partir à deux&nbsp;?</strong><br />Deviens testeur de l'appli Budd&amp;Fly.</p><a class="qr__link" href={EARLY_ACCESS.url}>Répondre au questionnaire testeur</a></div>
-        <p class="legal" data-guide-url={guideUrl}>Informations vérifiées aux dates indiquées ; les conditions d'entrée et de sécurité peuvent changer : vérifie la page France Diplomatie avant de partir. Guide gratuit, ne peut être vendu. © Budd&amp;Fly · buddandfly.com</p>
-      </div>
-    </section>
-  </article>
+  </div>
   <div class="wm" aria-hidden="true" style={wmStyle}></div>
+  <template id="foot"><footer class="pf"><span><b>Budd&amp;Fly</b> · Guide {g.name} · buddandfly.com</span><span class="pf__n"></span></footer></template>
 </Base>
 
 <script>
@@ -188,33 +224,100 @@ const progData = {
   const q = new URLSearchParams(location.search);
   const month = q.get('mois');
   const N = clampDays(q.get('duree'));
-  const parts: string[] = [];
-  parts.push(`${N} jours`);
-  if (month !== null && MONTH_NAMES[Number(month)]) parts.push(`en ${MONTH_NAMES[Number(month)]}`);
   const line = document.querySelector('[data-for-line]');
-  if (line && month !== null) line.textContent = parts.join(' · ');
+  if (line && month !== null && MONTH_NAMES[Number(month)]) line.textContent = `${N} jours en ${MONTH_NAMES[Number(month)]}`;
   if (month !== null && MONTH_NAMES[Number(month)]) {
     const cell = document.querySelector(`[data-month="${Number(month)}"]`);
     cell?.classList.add('picked');
     const note = document.querySelector('[data-month-note]');
     if (note && cell) note.textContent = ` · Ton mois : ${cell.getAttribute('title')}`;
   }
-  // Programme jour par jour pour la durée choisie (src/lib/program.ts).
+
+  // Programme jour par jour pour la durée choisie (src/lib/program.ts), 12 jours par page au plus.
   const data = JSON.parse(document.getElementById('prog-data')?.textContent ?? '{}') as ProgData;
   const prog = buildProgram(data, N);
-  if (prog) {
-    const body = document.querySelector('[data-prog]');
-    for (const r of prog.rows) {
+  const progPage = document.querySelector<HTMLElement>('[data-prog-page]');
+  if (prog && progPage) {
+    progPage.querySelector('[data-prog-title]')!.textContent = `Ton programme sur ${prog.days} jours`;
+    progPage.querySelector('[data-prog-intro]')!.textContent = stepsLine(prog);
+    const PER = 12;
+    let page = progPage;
+    prog.rows.forEach((r, i) => {
+      if (i > 0 && i % PER === 0) {
+        const next = progPage.cloneNode(true) as HTMLElement;
+        next.querySelector('[data-prog]')!.replaceChildren();
+        next.querySelector('[data-prog-intro]')?.remove();
+        next.querySelector('[data-itins]')?.remove();
+        next.querySelector('[data-prog-title]')!.textContent = `Ton programme (suite)`;
+        next.removeAttribute('data-title');
+        page.after(next);
+        page = next;
+      }
       const tr = document.createElement('tr');
       for (const [cls, txt] of [['pd', `J${r.day}`], ['pp', r.place], ['pa', r.text]]) { const td = document.createElement('td'); td.className = cls!; td.textContent = txt!; tr.append(td); }
-      body?.append(tr);
+      page.querySelector('[data-prog]')!.append(tr);
+    });
+  } else progPage?.remove();
+
+  // Pied de page, numéros de page et sommaire.
+  const pages = [...document.querySelectorAll<HTMLElement>('.page')];
+  const tpl = document.getElementById('foot') as HTMLTemplateElement;
+  pages.forEach((pg, i) => {
+    if (i === 0) return;
+    const f = tpl.content.firstElementChild!.cloneNode(true) as HTMLElement;
+    f.querySelector('.pf__n')!.textContent = String(i + 1);
+    pg.append(f);
+  });
+  const toc = document.querySelector('[data-toc]');
+  let shownCities = false;
+  pages.forEach((pg, i) => {
+    const t = pg.dataset.title;
+    if (!t || !toc) return;
+    if (pg.dataset.sub === 'Étape') {
+      if (shownCities) return;
+      shownCities = true;
+      const li = document.createElement('li');
+      li.innerHTML = `<span></span><b></b>`;
+      li.querySelector('span')!.textContent = `Les ${document.querySelectorAll('.city').length} étapes`;
+      li.querySelector('b')!.textContent = String(i + 1);
+      toc.append(li);
+      return;
     }
-    document.querySelector('[data-prog-title]')!.textContent = `Ton programme sur ${prog.days} jours`;
-    document.querySelector('[data-prog-intro]')!.textContent = stepsLine(prog);
-  } else {
-    document.querySelector('[data-prog-block]')?.remove();
-  }
-  // Mode d'emploi selon l'appareil : sur téléphone, l'impression passe par le menu Partager / Imprimer.
+    const li = document.createElement('li');
+    li.innerHTML = `<span></span><b></b>`;
+    li.querySelector('span')!.textContent = t;
+    li.querySelector('b')!.textContent = String(i + 1);
+    toc.append(li);
+  });
+
+  // Ajuste la taille du texte de chaque page pour qu'il la remplisse sans déborder.
+  const fit = () => {
+    for (const body of document.querySelectorAll<HTMLElement>('.fit')) {
+      let size = 10.4;
+      body.style.fontSize = `${size}pt`;
+      while (body.scrollHeight > body.clientHeight + 1 && size > 6.6) {
+        size -= 0.2;
+        body.style.fontSize = `${size}pt`;
+      }
+      if (body.scrollHeight > body.clientHeight + 1) {
+        body.closest('.page')?.setAttribute('data-overflow', '');
+        console.warn(`Page trop pleine : ${body.closest('.page')?.getAttribute('data-title') ?? '?'}`);
+      }
+    }
+    document.documentElement.dataset.fitted = '1';
+  };
+  const ready = Promise.all([document.fonts?.ready, ...[...document.images].map((im) => im.complete ? null : new Promise((r) => { im.onload = im.onerror = r; }))]);
+  ready.then(fit);
+
+  // Sur téléphone, les pages A5 sont réduites à la largeur de l'écran.
+  const scale = () => {
+    const w = document.querySelector<HTMLElement>('.page')?.offsetWidth ?? 0;
+    const avail = document.documentElement.clientWidth - 16;
+    document.querySelector<HTMLElement>('.book')!.style.zoom = w && avail < w ? String(avail / w) : '';
+  };
+  scale();
+  addEventListener('resize', scale);
+
   const howto = document.querySelector('[data-howto]');
   if (howto && /iPhone|iPad|iPod/.test(navigator.userAgent)) howto.textContent = '« Enregistrer en PDF » ouvre l\'impression : touche Partager puis « Enregistrer dans Fichiers ».';
   else if (howto && /Android/.test(navigator.userAgent)) howto.textContent = '« Enregistrer en PDF » ouvre l\'impression : choisis « Enregistrer au format PDF » comme imprimante.';
@@ -222,127 +325,130 @@ const progData = {
 </script>
 
 <style>
-  :global(body) { background: #eceae5; }
-  .toolbar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; padding: 12px max(16px, env(safe-area-inset-left, 0px)); background: #fff; border-bottom: 1px solid var(--line); font-size: 14px; }
+  :global(body) { background: #e7e5df; }
+  .toolbar { position: sticky; top: 0; z-index: 60; display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; padding: 12px max(16px, env(safe-area-inset-left, 0px)); background: #fff; border-bottom: 1px solid var(--line); font-size: 14px; }
   .toolbar__text { display: flex; flex-direction: column; min-width: 0; }
   .toolbar__text span { color: var(--muted); }
   .toolbar__actions { display: flex; gap: 8px; flex-wrap: wrap; }
   .toolbar .btn { min-height: 42px; padding: 0 16px; }
 
-  /* Le document : une feuille A4 à l'écran (pleine largeur sur téléphone), un flux continu à l'impression. */
-  .doc { width: 210mm; max-width: 100%; margin: 24px auto 64px; background: #fff; padding: 12mm 13mm; box-shadow: 0 6px 24px rgba(0,0,0,.08); font-size: 9pt; line-height: 1.42; color: var(--ink); }
-  .doc h2 { font-size: 15pt; margin: 0 0 6px; line-height: 1.15; }
-  .doc h3 { font-family: var(--sans); font-size: 7.5pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 8px 0 3px; }
-  .doc ul { margin: 2px 0; padding-left: 1.05em; }
-  .doc li + li { margin-top: 1px; }
-  .doc p + p { margin-top: 3px; }
-  .block { margin-top: 5mm; }
-  .muted { color: var(--muted); }
-  .src { font-size: 7pt; color: var(--muted); margin-top: 3px; }
-  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  /* Le livret : des pages A5 fixes, posées les unes sous les autres à l'écran. */
+  .book { display: flex; flex-direction: column; align-items: center; gap: 8mm; padding: 8mm 0 16mm; }
+  .page { position: relative; width: 148mm; height: 210mm; overflow: hidden; background: #fff; color: var(--ink); box-shadow: 0 4px 18px rgba(0,0,0,.10); display: flex; flex-direction: column; line-height: 1.4; }
+  .page[data-overflow] { outline: 3px solid #c33; }
+  .body { flex: 1; min-height: 0; overflow: hidden; padding: 0 11mm 12mm; display: flex; flex-direction: column; }
+  .body > * + * { margin-top: .75em; }
+  .body h3 { font-family: var(--sans); font-size: .78em; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 1.1em 0 .35em; }
+  .body h3:first-child, .two h3:first-child { margin-top: 0; }
+  .body ul { margin: 0; padding-left: 1.1em; }
+  .body li + li { margin-top: .25em; }
+  .src { font-size: .78em; color: var(--muted); margin-top: .3em !important; }
+  .kicker { font-size: 7pt; letter-spacing: .2em; text-transform: uppercase; font-weight: 700; }
+  .bleed { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .credit { position: absolute; right: 3mm; bottom: 2mm; font-size: 5.5pt; color: #fff; opacity: .85; text-shadow: 0 0 3px rgba(0,0,0,.6); z-index: 2; }
+  .brand { display: inline-flex; align-items: center; gap: 6px; font-family: var(--serif); font-size: 12pt; font-weight: 600; letter-spacing: 0; text-transform: none; }
+  .brand img { border-radius: 6px; }
+  .pf { position: absolute; left: 11mm; right: 11mm; bottom: 5mm; display: flex; justify-content: space-between; gap: 8px; padding-top: 1.6mm; border-top: .5px solid var(--line); font-size: 6pt; color: var(--muted); z-index: 3; }
+  .pf b { color: var(--accent); }
+  .pf__n { font-weight: 700; color: var(--ink); }
 
-  .top { position: relative; height: 62mm; margin: -12mm -13mm 0; color: #fff; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; background: var(--night); }
-  .top__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .top__shade { position: absolute; inset: 0; background: linear-gradient(rgba(20,24,22,.35), rgba(20,24,22,.1) 45%, rgba(20,24,22,.72)); }
-  .top__bar { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 7mm 13mm 0; font-size: 7.5pt; letter-spacing: .14em; text-transform: uppercase; }
-  .brand { display: flex; align-items: center; gap: 7px; font-family: var(--serif); font-size: 13pt; letter-spacing: 0; text-transform: none; }
-  .brand img { border-radius: 7px; }
-  .top__title { position: relative; padding: 0 13mm 8mm; }
-  .top__kicker { font-size: 7.5pt; letter-spacing: .2em; text-transform: uppercase; }
-  .top__title h1 { font-size: 38pt; line-height: 1; margin: 2px 0 3px; }
-  .top__title p { font-family: var(--serif); font-style: italic; font-size: 12pt; }
-  .top__credit { position: absolute; right: 5mm; bottom: 2.5mm; font-size: 6pt; opacity: .85; }
+  /* En-tête de chapitre */
+  .ph { display: flex; align-items: baseline; gap: 3mm; padding: 11mm 11mm 4mm; margin-bottom: 4mm; border-bottom: 2px solid var(--accent); margin-left: 11mm; margin-right: 11mm; padding-left: 0; padding-right: 0; }
+  .ph__n { font-family: var(--serif); font-size: 22pt; color: var(--accent); line-height: 1; }
+  .ph h2 { font-size: 19pt; line-height: 1.05; margin: 0; }
 
-  .lead { font-family: var(--serif); font-size: 12pt; line-height: 1.38; margin-top: 5mm; }
-  .alert { margin-top: 3mm; padding: 6px 9px; background: #fbeaea; border-left: 3px solid #a33; }
-  .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(42mm, 1fr)); gap: 0 5mm; margin: 4mm 0 0; }
-  .facts div { border-top: 1px solid var(--line); padding: 4px 0; }
-  .facts dt { font-size: 7pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  /* Couverture */
+  .cover { color: #fff; background: var(--night); justify-content: space-between; }
+  .cover__shade { position: absolute; inset: 0; background: linear-gradient(rgba(15,20,18,.45), rgba(15,20,18,.05) 35%, rgba(15,20,18,.1) 55%, rgba(15,20,18,.82)); }
+  .cover__bar { position: relative; display: flex; justify-content: space-between; align-items: center; padding: 9mm 10mm 0; font-size: 7pt; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; }
+  .cover__title { position: relative; padding: 0 10mm 13mm; }
+  .cover h1 { font-size: 50pt; line-height: .95; margin: 2mm 0 3mm; color: #fff; }
+  .cover__line { font-family: var(--serif); font-style: italic; font-size: 14pt; line-height: 1.25; }
+  .cover__meta { margin-top: 4mm; padding-top: 3mm; border-top: 1px solid rgba(255,255,255,.5); font-size: 7.5pt; letter-spacing: .06em; }
+
+  .lead { font-family: var(--serif); font-size: 1.18em; line-height: 1.35; }
+  .alert { padding: .5em .8em; background: #fbeaea; border-left: 3px solid #a33; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 5mm; margin: 0; }
+  .facts div { border-top: 1px solid var(--line); padding: .35em 0; }
+  .facts .wide { grid-column: 1 / -1; }
+  .facts dt { font-size: .74em; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
   .facts dd { margin: 0; font-weight: 600; }
-
-  .months { list-style: none; padding: 0 !important; margin: 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: 2px; }
-  .months li { margin: 0 !important; text-align: center; padding: 5px 0; font-size: 7.5pt; font-weight: 700; text-transform: capitalize; }
+  .months { list-style: none; padding: 0 !important; margin: 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: 1.5px; }
+  .months li { margin: 0 !important; text-align: center; padding: .45em 0; font-size: .74em; font-weight: 700; text-transform: capitalize; }
   .r2 { background: var(--accent); color: #fff; }
   .r1 { background: #cfe3d6; color: var(--ink); }
   .r0 { background: #ecebe7; color: var(--muted); }
   .months li.picked { outline: 2px solid var(--ink); outline-offset: 1px; }
-  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 10px; font-size: 7.5pt; color: var(--muted); margin-top: 4px; }
-  .legend i { display: inline-block; width: 9px; height: 9px; margin-right: -6px; }
+  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: .78em; color: var(--muted); margin-top: .35em !important; }
+  .legend i { display: inline-block; width: 8px; height: 8px; margin-right: -6px; }
+  .tip { padding: .55em .8em; border-left: 3px solid var(--accent); background: #f1f7f3; }
+  .toc { margin-top: auto !important; padding: .7em .9em; background: var(--sand); }
+  .toc ol { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 6mm; }
+  .toc :global(li) { display: flex; justify-content: space-between; gap: 6px; border-bottom: 1px dotted var(--line-strong); padding: .15em 0; break-inside: avoid; margin: 0 !important; }
+  .toc :global(b) { color: var(--accent); }
 
-  .box { background: var(--sand); padding: 7px 9px; }
-  .box h3 { margin-top: 0; }
-  .tip { margin-top: 4mm; padding: 6px 9px; border-left: 3px solid var(--accent); background: #f1f7f3; }
+  .sect + .sect { border-top: 1px solid var(--line); padding-top: .7em; }
 
-  .progt { width: 100%; border-collapse: collapse; margin-top: 3px; }
-  .progt td { border-top: 1px solid var(--line); padding: 3px 6px 3px 0; vertical-align: top; }
+  .intro { color: var(--muted); }
+  .itins { margin-top: auto !important; padding: .7em .9em; background: var(--sand); }
+  .itins p + p { margin-top: .35em; }
+  .progt { width: 100%; border-collapse: collapse; }
+  .progt :global(td) { border-top: 1px solid var(--line); padding: .4em .5em .4em 0; vertical-align: top; }
   .progt :global(.pd) { width: 9mm; font-weight: 700; color: var(--accent); white-space: nowrap; }
-  .progt :global(.pp) { width: 34mm; font-weight: 600; }
+  .progt :global(.pp) { width: 28mm; font-weight: 600; }
 
-  .cities { display: grid; gap: 3mm; }
-  .city { display: grid; grid-template-columns: 36mm 1fr; gap: 4mm; align-items: start; border-top: 1px solid var(--line); padding-top: 3mm; }
-  .city img { width: 36mm; height: 27mm; object-fit: cover; }
-  .city:not(:has(img)) { grid-template-columns: 1fr; }
-  .city__name { font-family: var(--serif) !important; font-size: 12pt !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--ink) !important; margin: 0 !important; }
-  .city__tip { font-style: italic; color: var(--ink-soft); }
+  /* Pages étape */
+  .city__head { position: relative; height: 78mm; flex: none; color: #fff; background: var(--accent); display: flex; align-items: flex-end; margin-bottom: 4.5mm; }
+  .city__head--plain { height: 42mm; }
+  .city__shade { position: absolute; inset: 0; background: linear-gradient(rgba(15,20,18,0) 45%, rgba(15,20,18,.72)); }
+  .city__head--plain .city__shade { display: none; }
+  .city__title { position: relative; padding: 0 11mm 5mm; }
+  .city__title .kicker { display: inline-block; color: #fff; background: var(--accent); padding: 1mm 2mm; }
+  .city__head--plain .city__title .kicker { background: rgba(255,255,255,.18); }
+  .city__title h2 { color: #fff; font-size: 24pt; line-height: 1; margin: 1.5mm 0 0; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .items li { list-style: none; margin-left: -1.1em; }
+  .items strong { color: var(--ink); }
+  .prat { margin: .9em 0 0; }
+  .prat div { border-top: 1px solid var(--line); padding: .35em 0; }
+  .prat dt { font-size: .74em; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+  .prat dd { margin: 0; }
+  .city .tip { margin-top: auto !important; }
 
-  .budget { width: 100%; border-collapse: collapse; }
-  .budget th, .budget td { text-align: right; padding: 2px 0 2px 6px; border-bottom: 1px solid var(--line); }
+  .budget, .phr { width: 100%; border-collapse: collapse; }
+  .budget th, .budget td { text-align: right; padding: .2em 0 .2em .5em; border-bottom: 1px solid var(--line); }
   .budget th:first-child, .budget td:first-child { text-align: left; padding-left: 0; }
   .budget .total td { font-weight: 700; border-bottom: 0; }
-  .phr { width: 100%; border-collapse: collapse; }
-  .phr td { border-top: 1px solid var(--line); padding: 2px 6px 2px 0; vertical-align: top; }
+  .phr td { border-top: 1px solid var(--line); padding: .2em .5em .2em 0; vertical-align: top; }
+
+  /* 4e de couverture */
+  .back .body { padding-top: 11mm; }
   .boxes { list-style: none; padding: 0 !important; columns: 2; column-gap: 5mm; }
-  .boxes li { padding-left: 14px; position: relative; break-inside: avoid; }
-  .boxes li::before { content: ''; position: absolute; left: 0; top: 3px; width: 8px; height: 8px; border: 1px solid var(--ink); }
-  .qrs { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; align-content: center; }
-  .qr { display: flex; flex-direction: column; gap: 6px; align-items: center; text-align: center; font-size: 8pt; }
-  .qr :global(svg) { width: 26mm; height: 26mm; }
-  .qr__link { color: var(--accent); font-weight: 600; text-decoration: underline; word-break: break-all; }
-  .legal { grid-column: 1 / -1; font-size: 6.5pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 3px; }
+  .boxes li { padding-left: 1.4em; position: relative; break-inside: avoid; }
+  .boxes li::before { content: ''; position: absolute; left: 0; top: .3em; width: .8em; height: .8em; border: 1px solid var(--ink); }
+  .qrs { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin-top: auto !important; padding-top: 1em; }
+  .qr { display: flex; flex-direction: column; gap: .5em; align-items: center; text-align: center; font-size: .9em; }
+  .qr :global(svg) { width: 24mm; height: 24mm; }
+  .qr__link { color: var(--accent); font-weight: 600; text-decoration: underline; word-break: break-all; font-size: .85em; }
+  .legal, .credits { font-size: .72em; color: var(--muted); }
+  .legal { border-top: 1px solid var(--line); padding-top: .4em; }
+  .back__band { flex: none; display: flex; justify-content: space-between; align-items: center; padding: 6mm 11mm 12mm; background: var(--accent); color: #fff; font-family: var(--serif); font-style: italic; font-size: 10pt; }
+  .back .pf { display: none; }
 
   .wm { display: none; }
-  @page { size: A4; margin: 10mm 0 12mm; }
-  @page :first { margin-top: 0; }
+  @page { size: 148mm 210mm; margin: 0; }
   @media print {
     :global(body) { background: #fff; }
     .toolbar { display: none; }
-    .doc { width: 210mm; margin: 0; box-shadow: none; padding: 0 13mm; }
-    .top { margin: 0 -13mm; }
-    .doc h2, .doc h3 { break-after: avoid; }
-    .box, .city, .progt tr, .budget, .phr, .qrs, .tip, .facts div, .months { break-inside: avoid; }
+    .book { display: block; padding: 0; zoom: 1 !important; }
+    .page { box-shadow: none; break-after: page; }
+    .page[data-overflow] { outline: 0; }
     * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    /* Répété par le navigateur sur chaque page imprimée (position fixe), au-dessus du contenu pour couvrir aussi les photos. */
     .wm { display: block; position: fixed; inset: 0; z-index: 50; pointer-events: none; background-repeat: repeat; background-size: 250px 160px; }
   }
   @media screen and (max-width: 760px) {
-    .doc { margin: 0; padding: 16px; font-size: 15px; line-height: 1.5; box-shadow: none; }
-    .doc h2 { font-size: 22px; }
-    .doc h3 { font-size: 11px; }
-    .top { height: 220px; margin: -16px -16px 0; }
-    .top__bar { padding: 14px 16px 0; font-size: 10px; }
-    .top__title { padding: 0 16px 16px; }
-    .top__title h1 { font-size: 40px; }
-    .top__title p { font-size: 17px; }
-    .lead { font-size: 18px; margin-top: 18px; }
-    .block { margin-top: 26px; }
-    .cols2, .cities, .qrs { grid-template-columns: 1fr; gap: 16px; }
-    .city { grid-template-columns: 96px 1fr; gap: 12px; padding-top: 12px; }
-    .city img { width: 96px; height: 80px; }
-    .city__name { font-size: 19px !important; }
-    .facts { grid-template-columns: 1fr 1fr; gap: 0 14px; }
-    .facts dt { font-size: 10px; }
-    .months { grid-template-columns: repeat(6, 1fr); }
-    .months li { font-size: 12px; padding: 7px 0; }
-    .legend, .src, .legal { font-size: 11px; }
-    .progt :global(.pd) { width: 34px; }
-    .progt :global(.pp) { width: auto; }
-    .progt :global(tr) { display: grid; grid-template-columns: 34px 1fr; padding: 6px 0; border-top: 1px solid var(--line); }
-    .progt td { border: 0; padding: 0 6px 0 0; }
-    .progt :global(.pa) { grid-column: 2; color: var(--ink-soft); }
-    .boxes { columns: 1; }
-    .qr :global(svg) { width: 110px; height: 110px; }
-    .qr { font-size: 13px; }
     .toolbar { position: static; }
     .toolbar .btn { flex: 1 1 auto; }
+    .book { gap: 12px; padding: 8px 0 24px; }
   }
 </style>

@@ -34,7 +34,7 @@ const faq = [
   ...(bestMonths.length
     ? [{ q: `Quand partir ${c.in} ?`, a: bestMonths.map((x) => `${x.m.name[0]!.toUpperCase() + x.m.name.slice(1)} : ${list(x.ideal.slice(0, 6).map((g) => g.name))}${x.ideal.length > 6 ? '…' : ''}`).join('. ') + '.' }]
     : []),
-  { q: 'Les guides sont-ils vraiment gratuits ?', a: "Oui : lecture en ligne et PDF A4 gratuits, sans compte ni adresse e-mail. Les formalités sont résumées à partir de sources officielles et datées." },
+  { q: 'Les guides sont-ils vraiment gratuits ?', a: "Oui : lecture en ligne et livret PDF gratuits, sans compte ni adresse e-mail. Les formalités sont résumées à partir de sources officielles et datées." },
 ];
 
 const jsonLd = [

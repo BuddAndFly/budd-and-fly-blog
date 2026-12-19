@@ -11,7 +11,7 @@ export const GET: APIRoute = async () => {
     '',
     `> ${SITE.description}`,
     '',
-    `Budd&Fly publie ${dests.length} guides de voyage gratuits en français, téléchargeables en PDF A4. Ils sont 100 % gratuits : pas de compte, pas d'adresse e-mail, pas de paywall. Les formalités d'entrée, la santé et la sécurité sont résumées à partir de sources officielles (France Diplomatie, Institut Pasteur, Service-Public) et datées ; aucune information n'est inventée : quand une donnée n'est pas confirmée par une source, elle est omise. Chaque guide donne la meilleure période mois par mois, les villes et étapes, des itinéraires de 2 à 21 jours, un programme jour par jour et une FAQ.`,
+    `Budd&Fly publie ${dests.length} guides de voyage gratuits en français, téléchargeables en livret PDF illustré (format A5). Ils sont 100 % gratuits : pas de compte, pas d'adresse e-mail, pas de paywall. Les formalités d'entrée, la santé et la sécurité sont résumées à partir de sources officielles (France Diplomatie, Institut Pasteur, Service-Public) et datées ; aucune information n'est inventée : quand une donnée n'est pas confirmée par une source, elle est omise. Chaque guide donne la meilleure période mois par mois, les villes et étapes, des itinéraires de 2 à 21 jours, un programme jour par jour et une FAQ.`,
     `Le site est édité par BUDDANDFLY (Nice, France), qui développe aussi l'application Budd&Fly pour trouver des compagnons de voyage compatibles.`,
     '',
     '## Pages principales',

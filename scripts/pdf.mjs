@@ -1,4 +1,4 @@
-// Génère un vrai fichier PDF par guide (2 à 4 pages A4, programme de 10 jours) dans dist/pdf/<pays>.pdf,
+// Génère un vrai fichier PDF par guide (livret A5, programme de 10 jours) dans dist/pdf/<pays>.pdf,
 // à partir de la page imprimable. Lancé après `astro build`.
 // Cache : .cache/pdf/ (un PDF n'est régénéré que si le guide ou le gabarit a changé).
 import { chromium } from 'playwright-core';
@@ -9,13 +9,7 @@ import { existsSync } from 'node:fs';
 import { join, extname } from 'node:path';
 import { PDFDocument } from 'pdf-lib';
 
-// Marque Budd&Fly : pied de page sur chaque page (logo, propriété, adresse du guide, numéro de page) et métadonnées du fichier.
-// Le filigrane en diagonale est dessiné par la page imprimable elle-même (imprimer.astro).
-const LOGO = (await readFile('public/logo-buddfly.png')).toString('base64');
-const footer = (name, slug) => `<div style="width:100%;margin:0 13mm;padding-top:2mm;border-top:0.5px solid #e5e5e1;display:flex;align-items:center;gap:6px;font-family:Helvetica,Arial,sans-serif;font-size:7px;color:#62625d;-webkit-print-color-adjust:exact">
-  <img src="data:image/png;base64,${LOGO}" style="width:11px;height:11px">
-  <span style="flex:1"><b style="color:#0f6b32">Budd&amp;Fly</b> · Guide ${name} · propriété de BUDDANDFLY SAS · buddandfly.com/destinations/${slug}/ · guide gratuit, reproduction et revente interdites</span>
-  <span><span class="pageNumber"></span>/<span class="totalPages"></span></span></div>`;
+// Marque Budd&Fly : métadonnées du fichier. Pied de page, numéros et filigrane sont dessinés par la page elle-même (imprimer.astro).
 async function brand(pdf, name, slug) {
   const doc = await PDFDocument.load(pdf);
   doc.setTitle(`Guide de voyage ${name} · Budd&Fly`);
@@ -71,11 +65,14 @@ if (todo.length) {
       const page = await ctx.newPage();
       try {
         await page.goto(`${base}/destinations/${job.s}/imprimer/?duree=10`, { waitUntil: 'networkidle', timeout: 60000 });
+        await page.waitForSelector('html[data-fitted]', { timeout: 30000 });
+        const full = await page.$$eval('.page[data-overflow]', (els) => els.map((e) => e.getAttribute('data-title') ?? '?'));
+        if (full.length) console.warn(`PDF ${job.s} : texte coupé (${full.join(', ')})`);
         const name = JSON.parse(await readFile(`src/content/destinations/${job.s}.json`, 'utf8')).name;
-        const raw = await page.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true, headerTemplate: '<span></span>', footerTemplate: footer(name, job.s) });
+        const raw = await page.pdf({ printBackground: true, preferCSSPageSize: true });
         const pdf = await brand(raw, name, job.s);
         const pages = (pdf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) ?? []).length;
-        if (pages > 4) console.warn(`PDF ${job.s} : ${pages} pages (4 maximum attendu)`);
+        if (pages > 24) console.warn(`PDF ${job.s} : ${pages} pages`);
         await writeFile(job.cached, pdf);
         await copyFile(job.cached, join(DIST, 'pdf', `${job.s}.pdf`));
         made++;
