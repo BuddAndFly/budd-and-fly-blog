@@ -23,7 +23,7 @@
   },
   "summary": "La Slovénie, c'est de mai à septembre qu'elle est à son meilleur : lacs alpins, rivières émeraude et une capitale à taille humaine. Une carte d'identité suffit, mais attention, voyager avec un document périmé ou sans papiers est lourdement sanctionné. En une semaine, tu enchaînes Ljubljana, Bled et Bohinj, la vallée de la Soča et un bout de côte à Piran.",
   "intro": [
-    "La Slovénie, ce sont des lacs alpins, des rivières émeraude et une capitale à taille humaine. Ljubljana, verte et piétonne, se savoure le long de sa rivière bordée de terrasses. Bled offre la carte postale du pays avec son île et son château, Bohinj un lac plus grand et plus sauvage au pied du Triglav. Plus loin, la Soča file entre les montagnes, le Karst cache des grottes immenses, et Piran garde l'allure d'une petite ville vénitienne sur la côte.",
+    "La Slovénie, ce sont des lacs alpins, des rivières émeraude et une capitale à taille humaine. Ljubljana, verte et piétonne, se savoure le long de sa rivière, la Ljubljanica. Bled offre la carte postale du pays avec son île et son château, Bohinj un lac plus grand et plus sauvage au pied du Triglav. Plus loin, la Soča file entre les montagnes, le Karst cache des grottes immenses, et Piran garde l'allure d'une petite ville vénitienne sur la côte.",
     "Le pays est à son meilleur de mai à septembre, et mai, juin et septembre offrent le meilleur équilibre entre météo et fréquentation. Pas de visa : une carte d'identité ou un passeport en cours de validité suffit. Attention, voyager avec un document périmé ou sans papiers est lourdement sanctionné, et de façon systématique. Tout le pays est en vigilance normale : les risques sont surtout naturels, avec des fortes pluies à l'automne et en hiver, et des séismes dans certaines régions.",
     "En une semaine, tu enchaînes Ljubljana et les grottes de Škocjan, Bled et Bohinj, la vallée de la Soča par le col de Vršič, puis Piran avant de rentrer. Avec cinq jours et l'envie de bouger, vise plutôt l'aventure alpine, entre randonnée dans le Triglav et rafting à Bovec. Ce guide te donne, étape par étape, les lieux à voir, les coins plus discrets et les infos pratiques pour dormir, manger et te déplacer."
   ],
@@ -149,41 +149,51 @@
   "cities": [
     {
       "slug": "ljubljana",
+      "index": true,
       "name": "Ljubljana",
       "nights": "2 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Une petite capitale verte et piétonne, où l'on flâne le long d'une rivière bordée de terrasses. On s'y sent bien dès le premier soir : le point de départ idéal pour ton voyage.",
+      "summary": "Une petite capitale verte, où l'on flâne le long de la Ljubljanica, entre ponts et halles dessinés par l'architecte Plečnik. Sa vieille ville piétonne se fait à pied : le point de départ idéal pour ton voyage.",
       "story": [
-        "Une petite capitale verte et piétonne, où l'on se sent bien dès le premier soir : le point de départ idéal. Commence par le Triple Pont et la place Prešeren, le cœur battant de la ville signé par l'architecte Plečnik, avec l'église franciscaine rose en toile de fond. Puis monte au château en funiculaire et laisse ton regard filer jusqu'aux Alpes.",
-        "Redescends vers le marché central, ses étals colorés et ses bonnes odeurs. Au printemps et en été, ne manque pas le marché en plein air du vendredi. Et pour une autre facette de la ville, file à Metelkova, une ancienne caserne devenue centre culturel alternatif, couverte de couleurs et pleine de surprises."
+        "Une petite capitale verte, où l'on flâne le long de la Ljubljanica : tout part du Triple Pont et de la place Prešeren. Ces trois ponts redessinés par Plečnik mènent au cœur de la ville, bordé par l'église franciscaine, rose comme le veut la couleur de son ordre. De là, monte en funiculaire jusqu'au château médiéval qui domine le centre, et grimpe à sa tour d'observation.",
+        "Redescends vers le marché central : ses halles à colonnade, signées Plečnik elles aussi, longent la rivière jusqu'au pont des Dragons. Fleurs, poisson, pain, fromages et viandes s'y vendent tous les jours sauf le dimanche. Au bout, le pont de style Sécession viennoise est gardé par quatre dragons de cuivre, l'emblème de la ville, que tu retrouves jusque sur son blason.",
+        "Pour une autre facette, file à Metelkova : d'anciennes casernes occupées depuis 1993 par des artistes et des associations, devenues centre culturel autonome, entre ateliers, expositions et concerts. Et pour souffler, le parc Tivoli, le grand parc de la ville, se traverse par la promenade Jakopič dessinée par Plečnik, avec le musée d'histoire contemporaine installé dans le manoir Cekin, en bordure."
       ],
-      "sleep": "Dans la vieille ville, autour de la place Prešeren, pour tout faire à pied.",
+      "sleep": "Dans la vieille ville, autour de la place Prešeren, qui fait partie de la zone piétonne : tout se fait à pied.",
       "see": [
         {
           "name": "Le Triple Pont et la place Prešeren",
-          "note": "Le cœur battant de la ville, signé par l'architecte Plečnik, avec l'église franciscaine rose en toile de fond."
+          "note": "Trois ponts sur la Ljubljanica, redessinés par Plečnik, mènent à la place centrale. L'église franciscaine la borde, rose comme le veut la couleur de l'ordre franciscain."
         },
         {
           "name": "Le château",
-          "note": "Monte en funiculaire et laisse ton regard filer jusqu'aux Alpes."
+          "note": "Un château médiéval sur la colline qui domine le centre. Monte en funiculaire, puis grimpe à sa tour d'observation."
         },
         {
           "name": "Le marché central",
-          "note": "Étals colorés et bonnes odeurs. Au printemps et en été, ne manque pas le marché en plein air du vendredi."
+          "note": "Les halles à colonnade de Plečnik longent la rivière, entre le Triple Pont et le pont des Dragons. Fleurs, poisson, pain, fromages et viandes, tous les jours sauf le dimanche."
+        },
+        {
+          "name": "Le pont des Dragons",
+          "note": "Un pont de style Sécession viennoise, gardé par quatre dragons de cuivre à ses angles. Le dragon est l'emblème de la ville, jusque sur son blason."
         }
       ],
       "hidden": [
         {
           "name": "Metelkova",
-          "note": "Une ancienne caserne devenue centre culturel alternatif, couverte de couleurs et pleine de surprises."
+          "note": "D'anciennes casernes occupées depuis 1993 par des artistes et des associations, devenues centre culturel autonome. Ateliers, expositions et concerts s'y succèdent."
+        },
+        {
+          "name": "Le parc Tivoli",
+          "note": "Le grand parc de la ville, traversé par la promenade Jakopič dessinée par Plečnik. Le musée d'histoire contemporaine occupe le manoir Cekin, en bordure du parc."
         }
       ],
-      "eat": "Des štruklji (roulés farcis) et un verre de vin slovène, en terrasse au bord de l'eau.",
-      "getAround": "À pied et à vélo ; le centre est piéton.",
-      "tip": "Les grottes de Postojna et de Škocjan sont à moins d'une heure. Pense à réserver les visites guidées.",
+      "eat": "Des štruklji, roulés de pâte farcis, sucrés ou salés : pomme, noix, pavot, fromage frais ou estragon, cuits à la vapeur, à l'eau ou au four. Et le marché central pour les produits frais.",
+      "getAround": "À pied dans la vieille ville piétonne. Pour aller plus loin, les vélos en libre-service BicikeLJ couvrent le centre élargi, et le funiculaire monte au château.",
+      "tip": "Le marché central est ouvert tous les jours sauf le dimanche : garde-le pour un autre jour de la semaine.",
       "photo": {
         "src": "/images/destinations/slovenie/ljubljana.jpg",
         "alt": "La place Prešeren, l'église franciscaine rose et le Triple Pont, à Ljubljana",
@@ -196,40 +206,50 @@
     },
     {
       "slug": "bled",
+      "index": true,
       "name": "Le lac de Bled",
       "nights": "2 nuits",
       "for": [
         "tous"
       ],
-      "summary": "Un lac alpin, son île, son église et un château perché sur la falaise, avec les sommets enneigés qui se reflètent dans l'eau. C'est la carte postale du pays, et elle tient toutes ses promesses.",
+      "summary": "Un lac glaciaire, sa petite île et son église, et un château perché sur un rocher au-dessus de l'eau. C'est la carte postale du pays, et un point de départ pour randonner dans le parc national du Triglav.",
       "story": [
-        "Un lac alpin, son île, son église et un château perché sur la falaise, avec les sommets enneigés qui se reflètent dans l'eau : c'est la carte postale du pays, et elle tient toutes ses promesses. Pour gagner l'île de Bled, on glisse en pletna, la barque traditionnelle, au rythme des rames. Puis le château de Bled offre la vue plongeante sur le lac, son île et les Alpes.",
-        "Non loin, les gorges de Vintgar se découvrent depuis une passerelle en bois suspendue au-dessus d'une rivière émeraude. Les billets se prennent en ligne. Et pour la plus belle vue de toutes, grimpe au point de vue d'Ojstrica : une courte montée, et le lac s'étale à tes pieds."
+        "C'est la carte postale du pays : un lac glaciaire, sa petite île et son église, et un château perché au-dessus de l'eau. Pour gagner l'île de Bled, on accoste en pletna, la barque traditionnelle menée par un rameur debout. Un escalier de 99 marches monte ensuite à l'église de l'Assomption, dont on fait sonner la cloche pour porter chance.",
+        "Au bord de sa falaise, le château médiéval de Bled domine le lac et abrite un musée sur son histoire, ainsi qu'une chapelle peinte de fresques en trompe-l'œil. À quelques kilomètres, les gorges de Vintgar suivent la Radovna entre des parois à pic, sur des passerelles en bois jusqu'à la cascade de Šum. Et Radovljica, vieille ville au confluent des deux Sava, expose dans son musée de l'Apiculture des panneaux de ruches peints, un art populaire slovène.",
+        "Pour souffler, le plateau de Pokljuka, à l'ouest de Bled, étend ses forêts et ses alpages dans le parc national du Triglav : un point de départ courant pour les randonneurs, et un site de biathlon l'hiver. De retour au bourg, entre dans l'église Saint-Martin, néogothique, du début du XXe siècle : sur sa Cène peinte par Slavko Pengov, Judas porte les traits de Lénine."
       ],
-      "sleep": "Autour du lac pour l'avoir sous les yeux au réveil, ou dans les villages voisins pour des prix plus doux.",
+      "sleep": "Au bord du lac, à Bled, ou à Radovljica, petite ville historique à quelques kilomètres.",
       "see": [
         {
           "name": "L'île de Bled",
-          "note": "On y glisse en pletna, la barque traditionnelle, au rythme des rames."
+          "note": "On y accoste en pletna, la barque traditionnelle menée par un rameur debout. Un escalier de 99 marches monte à l'église de l'Assomption, dont on fait sonner la cloche pour porter chance."
         },
         {
           "name": "Le château de Bled",
-          "note": "Pour la vue plongeante sur le lac, son île et les Alpes."
+          "note": "Un château médiéval au bord d'une falaise, au-dessus du lac. Il abrite un musée sur l'histoire du lac et une chapelle peinte de fresques en trompe-l'œil."
         },
         {
           "name": "Les gorges de Vintgar",
-          "note": "Une passerelle en bois suspendue au-dessus d'une rivière émeraude. Les billets se prennent en ligne."
+          "note": "À quelques kilomètres de Bled, la Radovna file entre des parois à pic. Des passerelles en bois longent l'eau jusqu'à la cascade de Šum."
+        },
+        {
+          "name": "Radovljica",
+          "note": "Une vieille ville à quelques kilomètres du lac, au confluent des deux Sava. Son musée de l'Apiculture expose les panneaux de ruches peints, un art populaire slovène."
         }
       ],
       "hidden": [
         {
-          "name": "Le point de vue d'Ojstrica",
-          "note": "Une courte montée, et le lac s'étale à tes pieds : la plus belle vue de toutes."
+          "name": "Le plateau de Pokljuka",
+          "note": "Un haut plateau de forêts et d'alpages dans le parc national du Triglav, à l'ouest de Bled. Un point de départ courant pour les randonneurs, et un site de biathlon l'hiver."
+        },
+        {
+          "name": "L'église Saint-Martin",
+          "note": "Dans le bourg de Bled, une église néogothique du début du XXe siècle. Sur sa Cène peinte par Slavko Pengov, Judas porte les traits de Lénine."
         }
       ],
-      "eat": "La kremšnita, le gâteau à la crème de Bled, à savourer face au lac.",
-      "getAround": "Bus depuis Ljubljana (1 h 15), puis à pied autour du lac.",
-      "tip": "En été, viens tôt : dès 10 h, le lac et Vintgar sont pris d'assaut.",
+      "eat": "La kremna rezina, ou kremšnita, le gâteau à la crème vanillée de Bled, reconnu comme spécialité protégée par l'État slovène.",
+      "getAround": "Le train s'arrête à Lesce-Bled, sur la ligne de Ljubljana, et à Bled Jezero, au-dessus de la rive ouest, sur la ligne de Bohinj. Autour du lac, tout se fait à pied.",
+      "tip": "Avant une randonnée dans le Triglav, vérifie la météo en altitude et équipe-toi bien. France Diplomatie recommande vivement un guide habilité.",
       "photo": {
         "src": "/images/destinations/slovenie/bled.jpg",
         "alt": "L'île de Bled et son église se reflétant dans le lac, devant les Alpes enneigées",
@@ -242,41 +262,51 @@
     },
     {
       "slug": "bohinj",
+      "index": true,
       "name": "Bohinj et le Triglav",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Le plus grand lac du pays, plus sauvage que Bled, au pied du parc national du Triglav. Notre petit faible, pour respirer loin de la foule.",
+      "summary": "Le plus grand lac permanent du pays, glaciaire et limpide, plus sauvage que Bled, dans le parc national du Triglav. Notre petit faible, entre baignade, cascades et randonnée en montagne.",
       "story": [
-        "Le plus grand lac du pays, plus sauvage que Bled, au pied du parc national du Triglav : c'est notre petit faible, pour respirer loin de la foule. Sur le lac de Bohinj, à toi de choisir comment profiter de l'eau limpide, en baignade, en kayak ou en faisant le tour à pied. Puis rejoins la cascade de Savica, une chute de 78 m en forme de A, qui gronde au cœur de la forêt.",
-        "Pour embrasser d'un regard le lac et les sommets, prends le téléphérique du Vogel. Et si tu cherches l'aventure, la vraie, la vallée des Sept Lacs se parcourt en randonnée de montagne sur deux jours, avec une nuit en refuge."
+        "Plus sauvage que Bled, le plus grand lac permanent du pays s'étire dans le parc national du Triglav : notre petit faible. Ses eaux claires et glaciaires abritent truites et ombles. L'été, on s'y baigne et on y pratique les sports nautiques, et l'hiver, on vient y patiner.",
+        "À l'ouest du lac, une marche depuis le refuge de Savica mène à la cascade du même nom, une chute de 78 m nourrie par une source karstique, qui alimente à son tour le lac. L'entrée est payante. Au-dessus de l'eau, le téléphérique du Vogel grimpe vers la station, en bordure du parc national, pour le ski de piste et de fond. Sur la rive, juste à côté de Ribčev Laz, l'église Saint-Jean-Baptiste, d'origine romane et rebâtie en gothique, garde dans son vieux mur de cimetière des fresques en partie signées Jernej de Loka.",
+        "Pour l'aventure, la vallée des lacs du Triglav se mérite : suspendue au-dessus de la limite des arbres, elle compte une dizaine de lacs malgré son nom de vallée des Sept Lacs, avec deux refuges à plusieurs heures de marche de Bohinj. Plus près, la Sava Bohinjka naît à la sortie du lac, de la rencontre de la Jezernica et de la Mostnica, et attire l'été kayakistes et pêcheurs."
       ],
-      "sleep": "Dans les villages de Ribčev Laz ou Stara Fužina, entre lac et montagne.",
+      "sleep": "À Ribčev Laz, sur la rive du lac, un village fait surtout d'hôtels et de maisons de vacances.",
       "see": [
         {
           "name": "Le lac de Bohinj",
-          "note": "Baignade, kayak ou tour du lac à pied : à toi de choisir comment profiter de cette eau limpide."
+          "note": "Un lac glaciaire aux eaux claires, où vivent truites et ombles. L'été, on s'y baigne et on y fait du sport nautique, l'hiver on y patine."
         },
         {
           "name": "La cascade de Savica",
-          "note": "Une chute de 78 m en forme de A, qui gronde au cœur de la forêt."
+          "note": "Une chute de 78 m nourrie par une source karstique, qui alimente le lac. On y monte à pied depuis le refuge de Savica, à l'ouest du lac. L'entrée est payante."
         },
         {
           "name": "Le téléphérique du Vogel",
-          "note": "Monte pour embrasser d'un regard le lac et les sommets."
+          "note": "Il grimpe vers la station du Vogel, au-dessus du lac, en bordure du parc national. Ski de piste et de fond l'hiver."
+        },
+        {
+          "name": "L'église Saint-Jean-Baptiste",
+          "note": "Sur la rive, juste à côté de Ribčev Laz, une église d'origine romane rebâtie en gothique, dans un vieux mur de cimetière. Une partie de ses fresques est de Jernej de Loka."
         }
       ],
       "hidden": [
         {
-          "name": "La vallée des Sept Lacs",
-          "note": "Une randonnée de montagne sur deux jours, avec une nuit en refuge. L'aventure, la vraie."
+          "name": "La vallée des lacs du Triglav",
+          "note": "Une vallée suspendue au-dessus de la limite des arbres, avec une dizaine de lacs malgré son nom de vallée des Sept Lacs. Deux refuges l'encadrent, à plusieurs heures de marche de Bohinj."
+        },
+        {
+          "name": "La Sava Bohinjka",
+          "note": "La rivière naît à la sortie du lac, de la rencontre de la Jezernica et de la Mostnica. Kayakistes et pêcheurs s'y retrouvent l'été."
         }
       ],
-      "eat": "Les fromages d'alpage et la truite, des saveurs de montagne.",
-      "getAround": "Bus depuis Bled ; voiture pour plus de liberté.",
-      "tip": "En été, réserve les refuges de montagne à l'avance.",
+      "eat": "La kranjska klobasa, saucisse de porc de Carniole, la région de Bohinj, protégée au niveau européen. Et les champignons, que les Slovènes aiment cueillir.",
+      "getAround": "La ligne de Bohinj, de Jesenice à Nova Gorica, traverse la vallée par le tunnel de Bohinj et passe aussi à Bled. Sur place, à vélo ou à pied, par les sentiers de la vallée.",
+      "tip": "Des ours vivent dans ces montagnes : ne t'approche jamais, ne nourris pas l'animal et laisse-lui de quoi s'enfuir, comme le conseille France Diplomatie.",
       "photo": {
         "src": "/images/destinations/slovenie/bohinj.jpg",
         "alt": "Le lac de Bohinj, son pont de pierre et son église se reflétant dans l'eau",
@@ -289,41 +319,51 @@
     },
     {
       "slug": "soca",
+      "index": true,
       "name": "La vallée de la Soča",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "avantgardiste"
       ],
-      "summary": "Une rivière turquoise qui serpente entre les montagnes, d'une couleur presque irréelle. Le terrain de jeu du rafting, du canyoning et de la randonnée.",
+      "summary": "Une rivière alpine d'un vert émeraude, qui file entre les montagnes de Bovec à Kobarid. Le terrain de jeu du rafting et du kayak, dans une vallée marquée par le front de la Première Guerre mondiale.",
       "story": [
-        "Une rivière turquoise qui serpente entre les montagnes, d'une couleur presque irréelle : la vallée est faite pour le rafting, le canyoning et la randonnée. Pour y arriver, la route du col de Vršič enchaîne cinquante virages entre Kranjska Gora et la vallée, avec la montagne à chaque lacet. Accroche-toi. En bas, dévale les eaux turquoise de la Soča en rafting ou en kayak, avec un guide.",
-        "Pour l'histoire, le musée de Kobarid est consacré au front de la Première Guerre mondiale et fait comprendre le passé de ces montagnes. Près de Kobarid aussi, la cascade de Kozjak tombe au fond d'une grotte, cachée. Un lieu presque secret."
+        "Ici, tout tourne autour d'une rivière alpine d'un vert émeraude, qui file de Bovec à Kobarid. Dans ses eaux vit la truite marbrée, et autour de Bovec, on la descend en rafting ou en kayak, avec des professionnels qualifiés. Pour y arriver, la route du col de Vršič enchaîne cinquante lacets depuis Kranjska Gora : c'est la route russe, bâtie par des prisonniers de guerre russes, et son sommet reste impraticable une bonne partie de l'hiver.",
+        "La vallée garde la mémoire du front de la Première Guerre mondiale. En plein centre de Kobarid, le musée raconte la bataille de Caporetto de 1917, dont Hemingway a décrit la retraite italienne dans L'Adieu aux armes. Sur la route entre Bovec et Kobarid, la cascade de Boka tombe en deux paliers depuis une source karstique : tu la vois de la route, et un chemin y monte depuis le parking.",
+        "Sur le versant nord du col, à deux pas de la route, une chapelle orthodoxe rappelle aussi les prisonniers de guerre russes qui l'ont bâtie pendant la Grande Guerre. Et à Kobarid, le pont Napoléon, devenu symbole de la ville, offre la vue sur la Soča et les montagnes alentour."
       ],
-      "sleep": "À Bovec ou Kobarid, au plus près de la rivière.",
+      "sleep": "À Bovec ou à Kobarid, au plus près de la rivière.",
       "see": [
         {
           "name": "La rivière Soča",
-          "note": "Dévale ses eaux turquoise en rafting ou en kayak, avec un guide."
+          "note": "Une eau émeraude où vit la truite marbrée. Autour de Bovec, on la descend en rafting ou en kayak, avec des professionnels qualifiés."
         },
         {
           "name": "La route du col de Vršič",
-          "note": "Cinquante virages entre Kranjska Gora et la vallée, avec la montagne à chaque lacet. Accroche-toi."
+          "note": "Cinquante lacets entre Kranjska Gora et la vallée, sur la route russe, bâtie par des prisonniers de guerre russes. Le haut est impraticable une bonne partie de l'hiver."
         },
         {
           "name": "Le musée de Kobarid",
-          "note": "Consacré au front de la Première Guerre mondiale, pour comprendre l'histoire de ces montagnes."
+          "note": "En plein centre, il raconte la bataille de Caporetto de 1917, dont Hemingway a décrit la retraite italienne dans L'Adieu aux armes."
+        },
+        {
+          "name": "La cascade de Boka",
+          "note": "Une chute en deux paliers, alimentée par une source karstique, visible depuis la route entre Bovec et Kobarid. Un chemin y monte depuis le parking."
         }
       ],
       "hidden": [
         {
-          "name": "La cascade de Kozjak",
-          "note": "Une chute cachée au fond d'une grotte, près de Kobarid. Un lieu presque secret."
+          "name": "La chapelle russe du Vršič",
+          "note": "Sur le versant nord du col, à deux pas de la route, une chapelle orthodoxe bâtie par des prisonniers de guerre russes pendant la Grande Guerre."
+        },
+        {
+          "name": "Le pont Napoléon",
+          "note": "À Kobarid, un pont devenu symbole de la ville, avec la vue sur la Soča et les montagnes alentour."
         }
       ],
-      "eat": "Les plats montagnards de la vallée, généreux après une journée dehors.",
-      "getAround": "Voiture conseillée ; le col de Vršič est fermé en hiver.",
-      "tip": "Même en été, l'eau reste très froide : prévois une combinaison pour les activités.",
+      "eat": "Les štruklji de Kobarid et les krafi de Bovec, variantes locales des roulés de pâte farcis, et le fromage de Bovec, au lait de brebis, protégé au niveau européen.",
+      "getAround": "Voiture conseillée. Depuis Kranjska Gora, la route du col de Vršič descend dans la vallée, mais elle est impraticable une bonne partie de l'hiver.",
+      "tip": "Pour le rafting et le canyoning, France Diplomatie conseille de passer par des professionnels qualifiés. La vallée est aussi la zone la plus sismique du pays.",
       "photo": {
         "src": "/images/destinations/slovenie/soca.jpg",
         "alt": "Un pêcheur à la mouche dans la rivière Soča, au pied des montagnes",
@@ -336,34 +376,49 @@
     },
     {
       "slug": "piran",
+      "index": true,
       "name": "Piran",
       "nights": "1 à 2 nuits",
       "for": [
         "souvenirs"
       ],
-      "summary": "Une petite ville vénitienne posée sur une presqu'île, avec ses ruelles, sa grande place et le clocher qui se dore au coucher du soleil. La parenthèse marine des 47 km de côte slovène.",
+      "summary": "Une petite ville d'héritage vénitien à la pointe d'une presqu'île, avec ses ruelles étroites et sa grande place ouverte sur l'Adriatique. La parenthèse marine de ton voyage, sur la côte slovène.",
       "story": [
-        "Une petite ville vénitienne posée sur une presqu'île, avec ses ruelles, sa grande place et son clocher qui se dore au coucher du soleil : c'est la parenthèse marine des 47 km de côte slovène. La place Tartini, cœur de la ville grand ouvert sur la mer, se vit à la tombée du jour.",
-        "Grimpe ensuite au clocher de l'église Saint-Georges pour voir les toits de la ville plonger dans l'Adriatique. Et un peu plus loin, aux salines de Sečovlje, le sel est encore récolté à la main, entre eau et lumière."
+        "À la pointe d'une presqu'île, cette petite ville d'héritage vénitien déroule ses ruelles étroites jusqu'à l'Adriatique. Son cœur, la place Tartini, était autrefois un bassin du port, comblé à la fin du XIXe siècle. La statue de bronze du violoniste Tartini, né à Piran, y fait face à la maison vénitienne gothique.",
+        "Grimpe ensuite à l'église Saint-Georges, sur la colline : une église de la Renaissance vénitienne, dont le clocher reprend celui de Saint-Marc à Venise. Depuis la pelouse devant le portail, la vue file sur le golfe de Trieste. Autour de la ville, des pans de remparts de différentes époques, élevés contre les incursions ottomanes, tiennent encore debout. À l'embouchure de la Dragonja, les salines de Sečovlje produisent toujours le sel de façon traditionnelle, dans une zone humide protégée riche en oiseaux, avec un musée du sel.",
+        "Pour souffler, suis la promenade au bord de l'eau qui file à l'est de la ville jusqu'au petit hameau balnéaire de Fiesa. Et au nord de Strunjan, une réserve naturelle protège un tronçon de côte restée sauvage sur le golfe de Trieste."
       ],
-      "sleep": "Dans la vieille ville, pour t'endormir au bruit de la mer.",
+      "sleep": "Dans la vieille ville, entre la place Tartini et les remparts.",
       "see": [
         {
           "name": "La place Tartini",
-          "note": "Le cœur de la ville, grand ouvert sur la mer, à vivre à la tombée du jour."
+          "note": "L'ancien bassin du port, comblé à la fin du XIXe siècle, est devenu la grande place de la ville. La statue de bronze du violoniste Tartini, né à Piran, y fait face à la maison vénitienne gothique."
         },
         {
-          "name": "Le clocher de l'église Saint-Georges",
-          "note": "Grimpe pour voir les toits de la ville plonger dans l'Adriatique."
+          "name": "L'église Saint-Georges",
+          "note": "Sur la colline au-dessus de la ville, une église de la Renaissance vénitienne. Son clocher reprend celui de Saint-Marc à Venise, et la pelouse devant le portail ouvre la vue sur le golfe de Trieste."
         },
         {
           "name": "Les salines de Sečovlje",
-          "note": "Ici, le sel est encore récolté à la main, entre eau et lumière."
+          "note": "À l'embouchure de la Dragonja, des salines où le sel est encore produit de façon traditionnelle. C'est aussi une zone humide protégée, riche en oiseaux, avec un musée du sel."
+        },
+        {
+          "name": "Les remparts",
+          "note": "Des pans de murailles de différentes époques, élevés contre les incursions ottomanes, entourent encore la ville."
         }
       ],
-      "hidden": [],
-      "eat": "Les poissons grillés et la fleur de sel locale, face à l'Adriatique.",
-      "getAround": "La vieille ville est interdite aux voitures : parking à l'entrée et navette.",
+      "hidden": [
+        {
+          "name": "La promenade de Fiesa",
+          "note": "À l'est de la ville, une promenade au bord de l'eau relie Piran au petit hameau balnéaire de Fiesa."
+        },
+        {
+          "name": "La réserve naturelle de Strunjan",
+          "note": "Au nord de Strunjan, un tronçon de côte restée sauvage sur le golfe de Trieste, protégé en réserve naturelle."
+        }
+      ],
+      "eat": "Le sel de Piran, récolté à la main dans les salines, et l'huile d'olive extra vierge d'Istrie slovène, tous deux protégés au niveau européen.",
+      "getAround": "En haute saison, on ne se gare plus sur la place Tartini : laisse la voiture au parking de Fornače. Des bus relient Piran à Portorož, Izola, Koper et Sečovlje.",
       "tip": "La côte croate et l'Istrie sont toutes proches : jette un œil à notre guide Croatie.",
       "photo": {
         "src": "/images/destinations/slovenie/piran.jpg",
@@ -377,6 +432,7 @@
     },
     {
       "slug": "karst",
+      "index": true,
       "name": "Le Karst (Postojna, Škocjan)",
       "nights": "1 à 2 nuits",
       "for": [
@@ -385,33 +441,42 @@
       ],
       "summary": "Des grottes immenses creusées par l'eau, un château bâti dans une falaise et le berceau des chevaux lipizzans. Le Karst se glisse entre Ljubljana et la côte, sur la route de Piran.",
       "story": [
-        "Sur la route de Piran, entre Ljubljana et la côte, le Karst cache des grottes immenses creusées par l'eau. Dans la grotte de Postojna, un petit train électrique t'emmène sous terre, puis la visite continue à pied avec un guide. Tu y verras le protée, un amphibien des cavernes. Classées par l'UNESCO, les grottes de Škocjan sont creusées par la rivière Reka, qui s'engouffre sous terre dans un canyon géant, à découvrir en visite guidée.",
-        "À quelques kilomètres de Postojna, le château de Predjama, de style Renaissance, est bâti dans l'entrée d'une grotte. Et pour finir, le haras de Lipica, fondé au XVIe siècle, est le berceau des chevaux lipizzans, avec visites guidées et musée."
+        "Sur la route de Piran, entre Ljubljana et la côte, le Karst cache des grottes immenses creusées par l'eau. La grotte de Postojna, œuvre de la rivière Pivka, se découvre d'abord en petit train électrique, puis à pied, et un aquarium y montre le protée, un amphibien des cavernes. Classées par l'UNESCO, les grottes de Škocjan suivent la Reka, qui disparaît sous terre et file au fond d'un immense canyon souterrain.",
+        "À quelques kilomètres de la grotte de Postojna, le château de Predjama, de style Renaissance, est bâti dans l'entrée d'une grotte. Sur le plateau, le village fortifié de Štanjel fait face à la vallée de la Vipava, et en contrebas, le jardin Ferrari, dessiné par Max Fabiani, ouvre la vue sur le paysage karstique.",
+        "Pour finir, le haras de Lipica, fondé au XVIe siècle par l'archiduc Charles, est le berceau du cheval lipizzan : on y plante un tilleul pour chaque poulain né. Et près de Lokev, la grotte de Vilenica reçoit des visiteurs depuis le XVIIe siècle et accueille chaque année un festival littéraire."
       ],
-      "sleep": "À Postojna pour les grottes, ou dans un village du Karst, près de Lipica ou de Divača.",
+      "sleep": "À Postojna pour la grotte et le château de Predjama, ou près de Lipica, au cœur du Karst.",
       "see": [
         {
           "name": "La grotte de Postojna",
-          "note": "Un petit train électrique t'emmène sous terre, puis la visite continue à pied avec un guide. Tu y verras le protée, un amphibien des cavernes."
+          "note": "Creusée par la rivière Pivka, elle se découvre en petit train électrique, puis à pied. Un aquarium y montre le protée, un amphibien des cavernes."
         },
         {
           "name": "Les grottes de Škocjan",
-          "note": "Classées par l'UNESCO, elles sont creusées par la rivière Reka, qui s'engouffre sous terre dans un canyon géant. À découvrir en visite guidée."
+          "note": "Classées par l'UNESCO, elles sont creusées par la rivière Reka, qui disparaît sous terre et file au fond d'un immense canyon souterrain."
         },
         {
           "name": "Le château de Predjama",
-          "note": "Un château Renaissance bâti dans l'entrée d'une grotte, à quelques kilomètres de Postojna."
+          "note": "Un château Renaissance bâti dans l'entrée d'une grotte, à quelques kilomètres de la grotte de Postojna."
+        },
+        {
+          "name": "Štanjel",
+          "note": "Un village fortifié sur le plateau du Karst, face à la vallée de la Vipava. En contrebas, le jardin Ferrari, dessiné par Max Fabiani, ouvre la vue sur le paysage karstique."
         }
       ],
       "hidden": [
         {
           "name": "Le haras de Lipica",
-          "note": "Le berceau des chevaux lipizzans, fondé au XVIe siècle, avec visites guidées et musée."
+          "note": "Le berceau du cheval lipizzan, fondé au XVIe siècle par l'archiduc Charles. On y plante un tilleul pour chaque poulain né."
+        },
+        {
+          "name": "La grotte de Vilenica",
+          "note": "Près de Lokev, une grotte qui reçoit des visiteurs depuis le XVIIe siècle. Elle accueille chaque année un festival littéraire."
         }
       ],
-      "eat": "Le pršut, le jambon sec du Karst, et le teran, un vin rouge puissant de la région.",
-      "getAround": "Voiture conseillée pour enchaîner les grottes, le château et Lipica. Postojna est sur la route entre Ljubljana et la côte.",
-      "tip": "Sous terre, il fait frais toute l'année : emporte une veste, même en plein été. En haute saison, réserve les visites à l'avance."
+      "eat": "Le kraški pršut, jambon sec du plateau protégé au niveau européen, le miel du Karst et le teran, vin rouge du cépage terrano.",
+      "getAround": "Voiture conseillée pour enchaîner les grottes, le château de Predjama, Štanjel et Lipica.",
+      "tip": "Le château de Predjama n'est qu'à quelques kilomètres de la grotte de Postojna : enchaîne les deux dans la même journée."
     }
   ],
   "itineraries": [
@@ -535,7 +600,6 @@
     "Carte d'identité ou passeport en cours de validité, pour chaque voyageur",
     "Carte européenne d'assurance maladie",
     "Vignette d'autoroute électronique si tu conduis",
-    "Billets en ligne pour Vintgar et les grottes",
     "Équipement de randonnée et veste chaude"
   ],
   "faq": [
