@@ -127,6 +127,7 @@
   "cities": [
     {
       "slug": "marigot-grand-case",
+      "index": true,
       "name": "Marigot et Grand-Case",
       "nights": "3 nuits",
       "for": [
@@ -135,33 +136,42 @@
       ],
       "summary": "Marigot, sa marina et son fort qui veille sur la baie, puis Grand-Case, le village où l'on vient avant tout pour bien manger. Prévois l'appétit : c'est ici que l'île se savoure.",
       "story": [
-        "C'est ici que l'île se savoure, alors prévois l'appétit. Marigot a sa marina et son fort, qui veille sur la baie : grimpe au fort Louis pour embrasser la baie de Marigot et sa marina. Le marché de Marigot sent les épices, et ses étals d'artisanat se fouillent sans se presser.",
-        "Grand-Case est le village où l'on vient avant tout pour bien manger. Sa rue des restaurants réunit toute la gastronomie de l'île, à parcourir de table en table. Pour le vrai goût de l'île, va aussi aux lolos de Grand-Case, des grills populaires en bord de route, où la fumée annonce le festin."
+        "C'est ici que l'île se savoure, alors prévois l'appétit. Marigot a sa marina et son fort, qui veille sur la baie : le fort Louis, bâti en 1789 pour protéger les entrepôts du port, domine le bourg et la baie de Marigot. Endommagé par l'ouragan Irma, il a reçu des travaux d'urgence en 2018. En contrebas, la rue de la République garde ses façades du XIXe siècle : rez-de-chaussée en pierre, étage en bois, galeries ornées de frises ajourées et couleurs vives.",
+        "Grand-Case, elle, est le village où l'on vient avant tout pour bien manger. Atout France l'appelle la « capitale gastronomique de la Caraïbe », et ses restaurants et bars de plage bordent une longue plage de sable. Pendant plusieurs mois, les Mardis de Grand-Case animent chaque mardi soir sa rue principale, avec un marché artisanal, de la musique et des défilés inspirés du carnaval.",
+        "Pour le vrai goût de l'île, va aux lolos de Grand-Case : de petits restaurants organisés autour de leur barbecue, qui servent colombo de crabe, queue de bœuf ou crab and rice. Et pour un moment de mémoire, passe au cimetière de Marigot, où repose l'abolitionniste Auguste-François Perrinon, mort en 1861, qui avait monté une affaire de salines à Grand-Case."
       ],
       "sleep": "À Grand-Case, pour dîner à deux pas, ou à Marigot.",
       "see": [
         {
-          "name": "Le marché de Marigot",
-          "note": "Un parfum d'épices et des étals d'artisanat à fouiller."
+          "name": "Le fort Louis",
+          "note": "Bâti en 1789 pour protéger les entrepôts du port, il domine le bourg et la baie de Marigot. Endommagé par Irma, il a reçu des travaux d'urgence en 2018."
         },
         {
-          "name": "Le fort Louis",
-          "note": "Grimpe-y pour embrasser la baie de Marigot et sa marina."
+          "name": "La rue de la République",
+          "note": "À Marigot, des façades du XIXe siècle : rez-de-chaussée en pierre, étage en bois, galeries ornées de frises ajourées et couleurs vives."
         },
         {
           "name": "La rue des restaurants de Grand-Case",
-          "note": "Toute la gastronomie de l'île réunie dans une seule rue, à parcourir de table en table."
+          "note": "Atout France qualifie Grand-Case de « capitale gastronomique de la Caraïbe » : restaurants et bars de plage bordent une longue plage de sable."
+        },
+        {
+          "name": "Les Mardis de Grand-Case",
+          "note": "Chaque mardi soir, pendant plusieurs mois, la rue principale s'anime avec un marché artisanal, de la musique et des défilés inspirés du carnaval."
         }
       ],
       "hidden": [
         {
           "name": "Les lolos de Grand-Case",
-          "note": "Des grills populaires en bord de route, où la fumée annonce le festin. Le vrai goût de l'île."
+          "note": "De petits restaurants organisés autour de leur barbecue, à Grand-Case et à Marigot : colombo de crabe, queue de bœuf ou crab and rice. Le vrai goût de l'île."
+        },
+        {
+          "name": "La tombe de Perrinon",
+          "note": "Au cimetière de Marigot repose l'abolitionniste Auguste-François Perrinon, mort en 1861, qui avait monté une affaire de salines à Grand-Case."
         }
       ],
-      "eat": "Les accras, le colombo et les langoustes grillées.",
-      "getAround": "Location de voiture ou taxi.",
-      "tip": "En haute saison, réserve ta table à Grand-Case : sinon, tu risques de tourner en rond le ventre vide.",
+      "eat": "Le johnny cake avec la morue salée au petit déjeuner, les acras de morue, le colombo de crabe et le crab and rice des lolos.",
+      "getAround": "Location de voiture ou taxi, à tarifs officiels. Des minibus relient aussi la gare routière de Marigot au Quartier d'Orléans.",
+      "tip": "En haute saison, réserve ta table à Grand-Case : les restaurants y sont nombreux, mais très demandés.",
       "photo": {
         "src": "/images/destinations/saint-martin/marigot-grand-case.jpg",
         "alt": "La marina de Marigot et la colline du fort Louis",
@@ -174,41 +184,51 @@
     },
     {
       "slug": "orient-bay-pinel",
+      "index": true,
       "name": "Orient Bay et l'île Pinel",
       "nights": "2 à 3 nuits",
       "for": [
         "souvenirs",
         "experimentateur"
       ],
-      "summary": "Une grande plage sur la côte est, des voiliers au mouillage et un îlot à rejoindre en petit bateau. La journée parfaite se dessine toute seule, entre baignade et snorkeling.",
+      "summary": "Une grande plage sur la côte est, la plus fréquentée de la partie française, et des îlots protégés à rejoindre en petit bateau. La journée parfaite se dessine toute seule, entre baignade et snorkeling.",
       "story": [
-        "Une grande plage sur la côte est, des voiliers au mouillage et un îlot à rejoindre en petit bateau : la journée parfaite se dessine toute seule. La plage d'Orient Bay est le terrain de jeu des sports nautiques. Depuis Cul-de-Sac, une courte navette file vers l'île Pinel, pour la plage et le snorkeling dans l'eau claire.",
-        "La réserve naturelle protège des îlots et des fonds marins, à explorer masque sur le nez. Pour te sentir loin de tout, embarque vers l'îlet Tintamarre, une île sauvage au large, que l'on rejoint en bateau."
+        "Une grande plage sur la côte est, des îlots protégés à rejoindre en petit bateau : la journée parfaite se dessine toute seule. La plage d'Orient Bay, la plus fréquentée de la partie française, est le terrain de jeu des sports nautiques, du kayak de mer au catamaran. À Cul-de-Sac, des barques navettes filent vers l'îlet Pinel, tout proche : sa plage ouest avance une langue de sable dans la mer, des sentiers parcourent l'île et un parcours sous-marin se suit en apnée.",
+        "Tout autour, la réserve naturelle protège depuis 1998 récifs coralliens, herbiers et îlots, où passent dauphins, baleines à bosse et tortues marines. Masque sur le nez, file aussi vers le Rocher Créole, îlot entièrement protégé et site de plongée réputé, où les pélicans viennent dormir.",
+        "Pour te sentir loin de tout, embarque vers l'îlet Tintamarre, une île sauvage au large : la plage de Baie Blanche, les vestiges d'un ancien terrain d'aviation et une forêt sèche où nichent les paille-en-queue. Plus près, les Salines d'Orient, ancienne saline intégrée à la réserve, attirent les oiseaux des étangs, comme l'échasse d'Amérique."
       ],
       "sleep": "À Orient Bay ou au Cul-de-Sac.",
       "see": [
         {
           "name": "La plage d'Orient Bay",
-          "note": "Le terrain de jeu des sports nautiques."
+          "note": "La plus fréquentée de la partie française, sur la côte est : le terrain de jeu des sports nautiques, du kayak de mer au catamaran."
         },
         {
           "name": "L'île Pinel",
-          "note": "Une courte navette depuis Cul-de-Sac, puis plage et snorkeling dans l'eau claire."
+          "note": "Une courte traversée en barque navette depuis Cul-de-Sac. Sa plage ouest avance une langue de sable dans la mer, avec des sentiers et un parcours sous-marin en apnée."
         },
         {
           "name": "La réserve naturelle",
-          "note": "Des îlots et des fonds marins protégés, à explorer masque sur le nez."
+          "note": "Créée en 1998, elle protège récifs coralliens, herbiers et îlots, où passent dauphins, baleines à bosse et tortues. Quatre sentiers de découverte la parcourent."
+        },
+        {
+          "name": "Le Rocher Créole",
+          "note": "Un îlot entièrement protégé de la réserve, site de plongée réputé, où les pélicans viennent dormir."
         }
       ],
       "hidden": [
         {
           "name": "L'îlet Tintamarre",
-          "note": "Une île sauvage au large, à rejoindre en bateau pour te sentir loin de tout."
+          "note": "Une île sauvage au large : la plage de Baie Blanche, les vestiges d'un ancien terrain d'aviation et une forêt sèche où nichent les paille-en-queue."
+        },
+        {
+          "name": "Les Salines d'Orient",
+          "note": "Une ancienne saline intégrée à la réserve naturelle, dont les étangs attirent de nombreux oiseaux, comme l'échasse d'Amérique."
         }
       ],
-      "eat": "Le poisson grillé sur la plage, face à la mer.",
-      "getAround": "Voiture ; navette pour Pinel.",
-      "tip": "Respecte bien les règles de la réserve naturelle : c'est grâce à elles que tout reste aussi beau.",
+      "eat": "Les crabes farcis, la fricassée de lambis et, pour finir, un verre de guavaberry, liqueur de rhum à la petite baie sauvage.",
+      "getAround": "Voiture ; barques navettes pour Pinel depuis Cul-de-Sac, en journée. Tintamarre et le Rocher Créole se rejoignent en excursion en bateau.",
+      "tip": "Depuis 2011, des sargasses s'échouent sur les côtes, surtout en juin et juillet, parfois avec des émanations à Cul-de-Sac : renseigne-toi avant d'y aller.",
       "photo": {
         "src": "/images/destinations/saint-martin/orient-bay-pinel.jpg",
         "alt": "Voiliers au mouillage dans une baie de Saint-Martin, en route vers l'île Pinel",

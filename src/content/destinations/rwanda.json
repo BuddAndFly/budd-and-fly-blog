@@ -23,7 +23,7 @@
   },
   "summary": "Le Rwanda se visite de juin à septembre et de décembre à février. Les Français obtiennent à l'arrivée un visa touristique gratuit de 30 jours. Tout le pays est en vigilance renforcée, surtout à cause des routes, et la prudence s'impose près des frontières congolaise et burundaise. Gorilles des Volcans, forêt de Nyungwe et lac Kivu : tout tient dans un séjour compact, et c'est ce qu'on aime.",
   "intro": [
-    "Au Rwanda, tout tient dans un séjour compact, et c'est ce qu'on aime. Kigali, capitale propre et vallonnée, t'aide à comprendre le pays au mémorial du génocide. Sur les pentes des volcans Virunga, une heure avec une famille de gorilles vaut à elle seule le voyage. Puis viennent la forêt de Nyungwe et sa passerelle dans la canopée, les rives paisibles du lac Kivu, et les savanes de l'Akagera, seule destination « Big Five » du pays.",
+    "Au Rwanda, tout tient dans un séjour compact, et c'est ce qu'on aime. Kigali, capitale propre et vallonnée, t'aide à comprendre le pays au mémorial du génocide. Sur les pentes des volcans Virunga, la rencontre avec une famille de gorilles vaut à elle seule le voyage. Puis viennent la forêt de Nyungwe et sa passerelle dans la canopée, les rives paisibles du lac Kivu, et les savanes de l'Akagera, seule destination « Big Five » du pays.",
     "Pars de juin à septembre ou de décembre à février, pendant les saisons sèches. Les Français obtiennent à l'arrivée un visa touristique gratuit de 30 jours, pour une entrée simple : après toute sortie du territoire, il faut en redemander un. Tout le pays est en vigilance renforcée, surtout à cause des routes, non éclairées hors de Kigali. La prudence s'impose aussi près des frontières congolaise et burundaise.",
     "Compte huit jours pour un premier voyage : Kigali, les gorilles des Volcans, le lac Kivu de Gisenyi à Kibuye, puis Nyungwe avant le retour. En cinq jours, tu peux aussi combiner Kigali, les gorilles et un safari dans l'Akagera. Ce guide te raconte chaque étape, puis rassemble les infos pratiques pour préparer le départ."
   ],
@@ -149,6 +149,7 @@
   "cities": [
     {
       "slug": "kigali",
+      "index": true,
       "name": "Kigali",
       "nights": "2 nuits",
       "for": [
@@ -157,33 +158,42 @@
       ],
       "summary": "Une capitale propre et vallonnée, ses collines piquées de tours, et le mémorial qui raconte le génocide des Tutsi de 1994. Une étape qui bouleverse, et qui aide à comprendre le pays.",
       "story": [
-        "Kigali est une capitale propre et vallonnée, dont les collines sont piquées de tours. C'est une étape qui bouleverse, et qui aide à comprendre le pays. Commence par le mémorial du génocide de Gisozi, qui raconte le génocide des Tutsi de 1994. Une visite indispensable : prends le temps qu'il faut.",
-        "La ville se vit aussi au présent. Au marché de Kimironko, les tissus et les produits locaux s'étalent à profusion, de quoi remplir ta valise. Au centre culturel Inema, l'art contemporain rwandais se montre vivant et inventif. Et pour découvrir un quartier de l'intérieur, pars à Nyamirambo pour une balade guidée par une association de femmes."
+        "Capitale propre et vallonnée, aux collines piquées de tours, Kigali est une étape qui bouleverse et qui aide à comprendre le pays. Commence à Gisozi, au mémorial du génocide : il raconte le génocide des Tutsi de 1994 et sert de lieu de sépulture aux victimes. Une salle est consacrée aux enfants, avec leurs photos et leurs derniers mots. Prends le temps qu'il faut.",
+        "Près du centre d'affaires, la maison Kandt, première maison de style européen de la ville, bâtie en 1908, est devenue un musée. Il retrace l'histoire du Rwanda avant et pendant la colonisation allemande, et montre aussi des reptiles vivants. Change ensuite de colline pour le marché de Kimironko, grand marché officiel du quartier de Bibare. Au centre culturel Inema, fondé en 2012 par des frères peintres, l'art contemporain rwandais a trouvé sa vitrine.",
+        "Pour une autre facette de la ville, file à Nyamirambo, deuxième quartier bâti de Kigali dans les années 1920, longtemps surnommé le quartier musulman. Sa mosquée verte date des années 1930, et ses soirées sont animées. Et pour respirer, le parc écotouristique de Nyandungu a fait d'une zone humide restaurée un lieu de promenade, avec ses bassins, ses forêts-galeries et son jardin de plantes médicinales."
       ],
-      "sleep": "À Kiyovu ou à Kimihurura.",
+      "sleep": "Dans le centre, sur la colline de Nyarugenge, à Kiyovu, quartier résidentiel aisé juste à l'est, ou à Kimihurura.",
       "see": [
         {
           "name": "Le mémorial du génocide de Gisozi",
-          "note": "Une visite indispensable pour comprendre le pays. Prends le temps qu'il faut."
+          "note": "Il raconte le génocide des Tutsi de 1994 et sert de lieu de sépulture aux victimes. Une salle est consacrée aux enfants, avec leurs photos et leurs derniers mots. Prends le temps qu'il faut."
+        },
+        {
+          "name": "Le musée de la maison Kandt",
+          "note": "La première maison de style européen de Kigali, bâtie en 1908 près du centre d'affaires. Le musée retrace l'histoire du pays avant et pendant la colonisation allemande, avec aussi des reptiles vivants."
         },
         {
           "name": "Le marché de Kimironko",
-          "note": "Des tissus et des produits locaux à profusion, de quoi remplir ta valise."
+          "note": "Un grand marché officiel du district de Gasabo, dans le quartier de Bibare. Garde un œil sur tes affaires : France Diplomatie signale des vols dans les zones animées."
         },
         {
           "name": "Le centre culturel Inema",
-          "note": "L'art contemporain rwandais, vivant et inventif."
+          "note": "Fondé en 2012 par des frères peintres, ce centre d'art et sa galerie montrent l'art contemporain rwandais et servent de tremplin aux artistes du pays."
         }
       ],
       "hidden": [
         {
           "name": "Le quartier de Nyamirambo",
-          "note": "Une balade guidée par une association de femmes, pour découvrir le quartier de l'intérieur."
+          "note": "Le deuxième quartier bâti de la ville, dans les années 1920, longtemps surnommé le quartier musulman. Sa mosquée verte date des années 1930, et ses soirées sont animées."
+        },
+        {
+          "name": "Le parc écotouristique de Nyandungu",
+          "note": "Une zone humide restaurée entre Gasabo et Kicukiro, aménagée en 2020 : bassins, forêts-galeries, jardin de plantes médicinales, allées et centre d'information."
         }
       ],
-      "eat": "Les brochettes et l'isombe, à base de feuilles de manioc.",
-      "getAround": "Motos-taxis (casque fourni) et VTC.",
-      "tip": "Le dernier samedi du mois, l'umuganda (travaux communautaires) ralentit la ville le matin : organise-toi en conséquence.",
+      "eat": "Les brochettes de chèvre ou de bœuf grillées, et l'isombe, des feuilles de manioc cuites avec de l'arachide, servi avec de l'ugali, du riz ou des haricots.",
+      "getAround": "Bus en ville (carte Tap & Go), motos-taxis très répandues et taxis réservables par application. France Diplomatie conseille de préférer les taxis voitures aux motos-taxis, de jour comme de nuit.",
+      "tip": "Le dernier samedi du mois, l'umuganda, matinée de travaux communautaires obligatoires, ralentit la ville : organise-toi en conséquence.",
       "photo": {
         "src": "/images/destinations/rwanda/kigali.jpg",
         "alt": "Les collines et les tours du centre de Kigali",
@@ -196,6 +206,7 @@
     },
     {
       "slug": "volcans",
+      "index": true,
       "name": "Le parc national des Volcans",
       "nights": "2 nuits",
       "for": [
@@ -204,33 +215,42 @@
       ],
       "summary": "Les gorilles de montagne et les singes dorés, sur les pentes des volcans Virunga qui dominent les cultures. Le moment dont tout le monde rêve, et qui vaut à lui seul le voyage.",
       "story": [
-        "Voici le moment dont tout le monde rêve. Sur les pentes des volcans Virunga, qui dominent les cultures, le pistage des gorilles t'offre une heure avec une famille, les yeux dans les yeux. Le permis est indispensable. Les singes dorés demandent un permis bien moins cher, pour une rencontre tout aussi chouette.",
-        "Pour les bons marcheurs, la tombe de Dian Fossey se rejoint par une randonnée exigeante vers Karisoke, qui se mérite. Et pour souffler, les lacs jumeaux Burera et Ruhondo offrent une vue superbe sur les volcans, de l'autre côté de l'eau."
+        "Voici le moment dont tout le monde rêve. Sur les pentes des volcans Virunga, qui dominent les cultures, le parc est d'abord connu pour le gorille de montagne. Le pistage te fait marcher entre bambous, prairies et marécages jusqu'à une famille habituée à l'homme, toujours avec un guide officiel. Le permis est indispensable : réserve-le tôt.",
+        "Les singes dorés, au pelage doré-orangé, vivent eux aussi dans ces forêts d'altitude, surtout près des bambous dont ils se nourrissent. À Karisoke, entre le Karisimbi et le Bisoke, la tombe de Dian Fossey rappelle la primatologue, enterrée en 1985 dans le cimetière de gorilles qu'elle avait aménagé, près de Digit. Le mont Bisoke, volcan actif, cache un lac de cratère à son sommet : il se gravit en une journée, par une montée raide mais praticable.",
+        "Pour souffler, rejoins les lacs jumeaux Burera et Ruhondo, nés de coulées de lave près de Musanze et séparés par une étroite bande de terre et une chute d'une centaine de mètres. En ville, le mémorial du génocide de Musanze occupe l'ancienne cour d'appel, où des centaines de Tutsi ont été tués en avril 1994. Les victimes du district y reposent depuis 2022."
       ],
-      "sleep": "À Musanze (Ruhengeri) ou en lodge près du parc.",
+      "sleep": "À Musanze (Ruhengeri), porte d'entrée du parc, dont les hôtels accueillent surtout les visiteurs des gorilles.",
       "see": [
         {
           "name": "Le pistage des gorilles",
-          "note": "Une heure avec une famille, les yeux dans les yeux. Permis indispensable."
+          "note": "Une marche entre bambous, prairies et marécages jusqu'à une famille de gorilles de montagne habituée à l'homme, toujours avec un guide officiel. Permis indispensable, à réserver tôt."
         },
         {
           "name": "Les singes dorés",
-          "note": "Un permis bien moins cher, pour une rencontre tout aussi chouette."
+          "note": "Une sous-espèce menacée au pelage doré-orangé, qui vit dans les forêts d'altitude des Virunga, surtout près des bambous dont elle se nourrit."
         },
         {
           "name": "La tombe de Dian Fossey",
-          "note": "Une randonnée exigeante vers Karisoke, qui se mérite."
+          "note": "À Karisoke, entre le Karisimbi et le Bisoke, la primatologue est enterrée depuis 1985 dans le cimetière de gorilles qu'elle avait aménagé, près de Digit."
+        },
+        {
+          "name": "Le mont Bisoke",
+          "note": "Un volcan actif dont le sommet, côté rwandais, abrite un lac de cratère. Il se gravit en une journée : la montée est raide mais praticable."
         }
       ],
       "hidden": [
         {
           "name": "Les lacs jumeaux Burera et Ruhondo",
-          "note": "Une vue superbe sur les volcans, de l'autre côté de l'eau."
+          "note": "Près de Musanze, deux lacs nés de coulées de lave, séparés par une étroite bande de terre et une chute d'une centaine de mètres. Le Burera borde les pentes du mont Muhabura."
+        },
+        {
+          "name": "Le mémorial du génocide de Musanze",
+          "note": "Dans l'ancienne cour d'appel, au centre de Musanze, où des centaines de Tutsi ont été tués en avril 1994. Les victimes du district y reposent depuis 2022."
         }
       ],
-      "eat": "Les pommes de terre de Musanze, les meilleures du pays.",
-      "getAround": "Route depuis Kigali (environ 2 h 30).",
-      "tip": "Sois honnête avec les rangers sur ta condition physique : ils attribuent les familles de gorilles selon la difficulté.",
+      "eat": "Les pommes de terre, très cultivées dans le district de Musanze, et l'ugali, une pâte ferme de farine de maïs ou de manioc.",
+      "getAround": "Environ deux heures de route depuis l'aéroport de Kigali, avec un chauffeur. L'entrée du parc se fait près du village de Kinigi, où se trouve son siège.",
+      "tip": "Les Virunga culminent entre 2 400 et 4 500 m : assure-toi de ta forme et de ton équipement avant de marcher, et suis toujours ton guide.",
       "photo": {
         "src": "/images/destinations/rwanda/volcans.jpg",
         "alt": "Les cônes des volcans des Virunga au-dessus des cultures, au parc national des Volcans",
@@ -243,6 +263,7 @@
     },
     {
       "slug": "nyungwe-kivu",
+      "index": true,
       "name": "Nyungwe et le lac Kivu",
       "nights": "4 nuits",
       "for": [
@@ -251,33 +272,42 @@
       ],
       "summary": "Une forêt de montagne, ses chimpanzés et sa passerelle suspendue, puis les rives paisibles du lac Kivu, où le soleil se couche sur l'eau. De quoi souffler après l'aventure.",
       "story": [
-        "Après l'aventure des volcans, place à la forêt de montagne de Nyungwe. Sa passerelle dans la canopée te suspend à 50 m au-dessus de la forêt, la tête dans les arbres. Accroche-toi. Le pistage des chimpanzés, lui, se passe tôt le matin, quand la forêt s'éveille.",
-        "Puis viennent les rives paisibles du lac Kivu, où le soleil se couche sur l'eau. Une sortie sur le lac en bateau te fait passer entre les îles et les pêcheurs, au rythme lent du lac. À ton rythme aussi, la Congo Nile Trail, piste de randonnée et de vélo, longe le lac pour qui veut prolonger l'échappée."
+        "Après l'aventure des volcans, place à la forêt de montagne de Nyungwe. La plupart des visiteurs viennent y suivre les chimpanzés, et la forêt abrite aussi le colobe du Ruwenzori et le cercopithèque de L'Hoest. Depuis le centre d'accueil d'Uwinka, une randonnée mène à la passerelle dans la canopée, un pont suspendu à plus de 50 m au-dessus de la forêt. La tête dans les arbres.",
+        "Viennent ensuite les rives paisibles du lac Kivu, où le soleil se couche sur l'eau. Le lac compte des centaines d'îles, et le plus simple est de l'explorer en bateau d'excursion couvert. Près de Karongi, l'île Napoléon (Nyamunini), zone protégée, abrite une importante colonie de chauves-souris frugivores. Au nord, les plages de Gisenyi alignent trois étendues de sable et se prêtent aux sports nautiques.",
+        "Pour prolonger l'échappée à ton rythme, la Congo Nile Trail relie Rusizi à Rubavu, à pied ou à VTT, par étapes d'une journée. Et à quelques kilomètres de Gisenyi, les sources chaudes de Nyamyumba, les Amashyuza, remplissent deux bassins d'eau chaude au bord du lac, près d'un grand marché aux poissons."
       ],
-      "sleep": "En lodge près de Nyungwe, puis à Kibuye (Karongi) ou à Gisenyi (Rubavu).",
+      "sleep": "Près de Nyungwe, puis au bord du lac Kivu, à Kibuye (Karongi) ou à Gisenyi (Rubavu), petites villes de villégiature.",
       "see": [
         {
           "name": "La passerelle dans la canopée de Nyungwe",
-          "note": "À 50 m au-dessus de la forêt, la tête dans les arbres. Accroche-toi !"
+          "note": "Un pont suspendu à plus de 50 m au-dessus de la forêt, au bout d'une randonnée depuis le centre d'accueil d'Uwinka. La tête dans les arbres."
         },
         {
           "name": "Le pistage des chimpanzés",
-          "note": "Ça se passe tôt le matin, quand la forêt s'éveille."
+          "note": "La raison qui amène la plupart des visiteurs à Nyungwe. La forêt abrite aussi le colobe du Ruwenzori et le cercopithèque de L'Hoest, parmi une douzaine d'autres primates."
         },
         {
           "name": "Le lac Kivu en bateau",
-          "note": "Des îles et des pêcheurs, au rythme lent du lac."
+          "note": "Des centaines d'îles, à explorer en bateau d'excursion couvert. Près de Karongi, l'île Napoléon (Nyamunini), zone protégée, abrite une importante colonie de chauves-souris frugivores."
+        },
+        {
+          "name": "Les plages de Gisenyi",
+          "note": "À Rubavu (Gisenyi), au nord du lac, trois plages de sable et des sports nautiques. La ville touche la frontière congolaise : reste prudent."
         }
       ],
       "hidden": [
         {
           "name": "La Congo Nile Trail",
-          "note": "Une piste de randonnée et de vélo qui longe le lac, à parcourir à ton rythme."
+          "note": "Entre Rusizi et Rubavu, une piste de randonnée et de VTT le long du lac, en étapes d'une journée, avec de quoi manger et dormir à chaque arrivée."
+        },
+        {
+          "name": "Les sources chaudes de Nyamyumba",
+          "note": "Les Amashyuza, à quelques kilomètres de Gisenyi au bord du lac : deux bassins d'eau chaude, parfois bouillante, à côté d'un grand marché aux poissons."
         }
       ],
-      "eat": "Le sambaza, de petits poissons du lac frits.",
-      "getAround": "Chauffeur ou bus.",
-      "tip": "Évite les postes-frontières avec la RDC à Gisenyi et Cyangugu : la RDC voisine est très dangereuse.",
+      "eat": "Le sambaza, petites sardines du lac frites et mangées entières, et le tilapia grillé ou frit.",
+      "getAround": "Chauffeur ou bus entre les villes. Hors de Kigali, les routes ne sont pas éclairées : France Diplomatie conseille d'éviter de rouler la nuit.",
+      "tip": "À Nyungwe, randonne en tour organisé. Près de la RDC, sois très prudent : les postes-frontières de Gisenyi et de Cyangugu n'ouvrent qu'en journée et peuvent fermer sans préavis.",
       "photo": {
         "src": "/images/destinations/rwanda/nyungwe-kivu.jpg",
         "alt": "Coucher de soleil sur le lac Kivu depuis un balcon au bord de l'eau",
@@ -290,6 +320,7 @@
     },
     {
       "slug": "akagera",
+      "index": true,
       "name": "Le parc national de l'Akagera",
       "nights": "2 nuits",
       "for": [
@@ -298,33 +329,42 @@
       ],
       "summary": "Des savanes, des collines et des lacs bordés de papyrus, à l'est du pays, le long de la frontière tanzanienne. Avec le retour des lions et des rhinocéros, c'est la seule destination « Big Five » du Rwanda.",
       "story": [
-        "À l'est du pays, le long de la frontière tanzanienne, l'Akagera déroule ses savanes, ses collines et ses lacs bordés de papyrus. Avec le retour des lions et des rhinocéros grâce à des réintroductions, c'est la seule destination « Big Five » du Rwanda. Pendant le safari, éléphants, girafes et buffles complètent le tableau. Ouvre l'œil sur les pistes.",
-        "Une sortie sur le lac Ihema en bateau te met face aux hippopotames et aux crocodiles, tandis que les oiseaux occupent toutes les rives. Les lacs et les marais de papyrus couvrent plus d'un tiers du parc, et les oiseaux y sont chez eux. Parmi eux, le bec-en-sabot, oiseau étrange au bec énorme, vit au lac Ihema : le voir demande de la patience et un peu de chance."
+        "À l'est du pays, le long de la frontière tanzanienne, l'Akagera déroule ses savanes, ses collines et ses lacs bordés de papyrus. Avec le retour des lions et des rhinocéros grâce à des réintroductions depuis 2015, c'est la seule destination « Big Five » du Rwanda. Pendant le safari, éléphants, buffles, girafes et léopards complètent le tableau. Ouvre l'œil sur les pistes.",
+        "Dans la savane d'acacias, les antilopes sont partout : topis, impalas, élands du Cap, antilopes rouannes, cobes et oribis, au milieu des zèbres. Au sud du parc, le lac Ihema abrite hippopotames et crocodiles, et les oiseaux occupent toutes ses rives. Reliés entre eux, les lacs et les marais de papyrus couvrent plus d'un tiers du parc : près de 500 espèces d'oiseaux y ont été recensées.",
+        "Parmi elles, le bec-en-sabot, oiseau étrange au bec énorme, fait partie des espèces du lac Ihema : le voir demande de la patience et un peu de chance. Garde aussi un œil sur les primates de l'Akagera, moins attendus dans la savane : babouins olive, vervets, singes bleus et galagos vivent dans le parc."
       ],
       "sleep": "Dans un lodge du parc ou de ses abords.",
       "see": [
         {
           "name": "Le safari « Big Five »",
-          "note": "Lions et rhinocéros sont revenus grâce à des réintroductions, aux côtés des éléphants, des girafes et des buffles. Ouvre l'œil sur les pistes."
+          "note": "Lions et rhinocéros sont revenus grâce à des réintroductions depuis 2015, aux côtés des éléphants, des buffles, des girafes et des léopards. Ouvre l'œil sur les pistes."
         },
         {
-          "name": "Le lac Ihema en bateau",
-          "note": "Hippopotames et crocodiles vivent dans le lac, et les oiseaux sont partout sur les rives."
+          "name": "Le lac Ihema",
+          "note": "Le principal lac du parc, au sud : hippopotames et crocodiles y vivent, et les oiseaux sont partout sur les rives."
         },
         {
           "name": "Les lacs et les marais de papyrus",
-          "note": "Ils couvrent plus d'un tiers du parc : un refuge pour les oiseaux."
+          "note": "Reliés entre eux, ils couvrent plus d'un tiers du parc, le long de la rivière Kagera. Près de 500 espèces d'oiseaux y ont été recensées."
+        },
+        {
+          "name": "Les antilopes de la savane",
+          "note": "Topis, impalas, élands du Cap, antilopes rouannes, cobes et oribis partagent la savane d'acacias avec les zèbres."
         }
       ],
       "hidden": [
         {
           "name": "Le bec-en-sabot",
           "note": "Cet oiseau étrange au bec énorme fait partie des espèces du lac Ihema. Le voir demande de la patience et un peu de chance."
+        },
+        {
+          "name": "Les primates de l'Akagera",
+          "note": "Moins attendus dans la savane : babouins olive, vervets, singes bleus et galagos vivent aussi dans le parc."
         }
       ],
       "eat": "Le tilapia grillé et le matoke, des bananes plantains bouillies ou cuites à la vapeur.",
-      "getAround": "Route depuis Kigali, avec un chauffeur-guide ou au volant de ta propre voiture.",
-      "tip": "Prends des jumelles : entre les oiseaux des marais et les animaux de la savane, tu ne les lâcheras pas."
+      "getAround": "Environ deux heures et demie de route depuis Kigali, avec un chauffeur-guide ou au volant de ta propre voiture. Rentre avant la nuit : France Diplomatie conseille d'éviter de rouler de nuit hors de Kigali.",
+      "tip": "Prends des jumelles : près de 500 espèces d'oiseaux ont été recensées dans le parc, sans compter les animaux de la savane."
     }
   ],
   "itineraries": [
@@ -395,7 +435,7 @@
     },
     {
       "title": "Les motos-taxis",
-      "text": "Très courants à Kigali, avec casque."
+      "text": "Très courants à Kigali, mais France Diplomatie conseille de leur préférer les taxis voitures, de jour comme de nuit."
     }
   ],
   "culture": [

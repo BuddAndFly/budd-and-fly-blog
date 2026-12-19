@@ -23,7 +23,7 @@
   },
   "summary": "Saint-Barthélemy se visite de décembre à avril. Pour un Français, la carte d'identité suffit, mais un passeport devient obligatoire si ton trajet transite par un pays étranger. Petite île escarpée, elle se découvre entre le port de Gustavia et une quinzaine de plages, à tester une par une.",
   "intro": [
-    "Saint-Barthélemy est une petite île escarpée qui se découvre entre deux plaisirs simples. D'un côté, le port de Gustavia et ses toits rouges, héritage de la période suédoise. De l'autre, une quinzaine de plages aux eaux turquoise, souvent sauvages et toutes publiques. Le vrai luxe de l'île, c'est celui-là : passer d'une anse à l'autre et les tester une par une.",
+    "Saint-Barthélemy est une petite île escarpée qui se découvre entre deux plaisirs simples. D'un côté, le port de Gustavia et ses maisons de bois, héritage de la période suédoise. De l'autre, une quinzaine de plages aux eaux turquoise, souvent sauvages et toutes publiques. Le vrai luxe de l'île, c'est celui-là : passer d'une anse à l'autre et les tester une par une.",
     "Le bon moment, c'est de décembre à avril, pendant la saison sèche. Côté papiers, une carte d'identité suffit pour un Français, mais un passeport devient obligatoire si ton vol transite par un pays étranger : vérifie ton itinéraire avant de partir. Compte cinq jours pour profiter de Gustavia puis des plages de Saline, Gouverneur et Colombier, ou trois jours pour une escale. Dans ce guide, tu trouves les lieux à voir et tout le pratique pour ton séjour."
   ],
   "whenIntro": "À Saint-Barthélemy, l'année se partage entre une saison sèche, de décembre à mai, et une saison des ouragans, de juin à novembre.",
@@ -125,41 +125,51 @@
   "cities": [
     {
       "slug": "gustavia",
+      "index": true,
       "name": "Gustavia",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Le petit port de l'île et ses toits rouges, héritage de la période suédoise. On s'y balade le nez au vent, entre quais et maisons.",
+      "summary": "Le petit port de l'île, rebaptisé en l'honneur d'un roi de Suède, garde quelques maisons de bois de la période suédoise. On s'y balade le nez au vent, entre quais, ruines de forts et musée.",
       "story": [
-        "Le petit port de l'île garde ses toits rouges, héritage de la période suédoise, et on s'y balade le nez au vent. Les quais et les maisons du port de Gustavia se parcourent à pied. Monte ensuite au fort Karl pour la vue plongeante sur le port.",
-        "À deux pas du centre, Shell Beach est une plage de coquillages, pratique pour une baignade improvisée entre deux balades. Et pour comprendre où tu as posé ton sac, le musée territorial raconte l'histoire de l'île dans le Wall House."
+        "Le petit port de l'île s'appelait autrefois le Carénage, avant d'être rebaptisé en 1787 en l'honneur du roi de Suède Gustave III. On s'y balade le nez au vent, le long des quais du port de Gustavia, où quelques maisons de bois aux balcons ouvragés rappellent encore la période suédoise. Sur le front de mer, l'église anglicane, bâtie entre 1853 et 1855, raconte une autre histoire : l'anglais se parlait couramment ici jusqu'à la fin de cette période.",
+        "Monte ensuite au fort Karl. Il n'en reste que des ruines, sur une petite colline qui domine Shell Beach, et le site plaît aux randonneurs. Juste en dessous, Shell Beach, accessible à pied depuis le centre, n'a pas de sable : la plage est faite de petits coquillages finement broyés.",
+        "Pour comprendre où tu as posé ton sac, file au bout de La Pointe. Le musée territorial, installé dans la Wall House, une vieille maison en pierre, raconte les périodes française, suédoise et britannique avec des cartes, des costumes anciens et des maquettes de cases créoles. Au nord de la ville, au pied du phare, le site du fort Gustave attire lui aussi les marcheurs, et sa batterie suédoise abrite aujourd'hui une station météo."
       ],
-      "sleep": "À Gustavia ou dans les quartiers voisins.",
+      "sleep": "À Gustavia ou dans les quartiers voisins. L'île compte surtout de petits hôtels et des villas en location.",
       "see": [
         {
           "name": "Le port de Gustavia",
-          "note": "Ses quais et ses maisons aux toits rouges, à parcourir à pied."
+          "note": "L'ancien Carénage, rebaptisé en 1787 en l'honneur du roi Gustave III. Quelques maisons en bois aux balcons ouvragés rappellent la période suédoise. À parcourir à pied."
         },
         {
           "name": "Le fort Karl",
-          "note": "Pour la vue plongeante sur le port."
+          "note": "Les ruines d'un des trois forts suédois de Gustavia, sur une petite colline qui domine Shell Beach. Le site plaît aux randonneurs."
         },
         {
           "name": "Shell Beach",
-          "note": "Une plage de coquillages, à deux pas du centre. Pratique pour une baignade improvisée."
+          "note": "Accessible à pied depuis le centre, l'anse de Grand Galet n'a pas de sable : elle est faite de petits coquillages finement broyés."
+        },
+        {
+          "name": "L'église anglicane",
+          "note": "Sur le front de mer, bâtie entre 1853 et 1855. Elle rappelle que l'anglais se parlait couramment à Gustavia jusqu'à la fin de la période suédoise."
         }
       ],
       "hidden": [
         {
           "name": "Le musée territorial",
-          "note": "L'histoire de l'île, racontée dans le Wall House."
+          "note": "Au bout de La Pointe, dans la Wall House, une vieille maison en pierre : les périodes française, suédoise et britannique, des costumes anciens et des maquettes de cases créoles."
+        },
+        {
+          "name": "Le fort Gustave et le phare",
+          "note": "Au nord de la ville, au pied du phare, un site apprécié des randonneurs. La batterie suédoise du fort, monument historique, abrite aujourd'hui une station météo."
         }
       ],
-      "eat": "La cuisine créole et les poissons grillés.",
-      "getAround": "À pied ; en voiture pour le reste de l'île.",
-      "tip": "Les routes sont étroites et pentues : conduis tranquillement.",
+      "eat": "La cuisine créole, souvent plus épicée, le poisson frais aux légumes vapeur à l'antillaise et la langouste grillée.",
+      "getAround": "À pied dans Gustavia et jusqu'à Shell Beach ; en voiture pour le reste de l'île. Des ferries relient le port à Marigot et Philipsburg, à Saint-Martin.",
+      "tip": "Les routes sont étroites et encombrées, et se garer est difficile : choisis une petite voiture et conduis tranquillement.",
       "photo": {
         "src": "/images/destinations/saint-barthelemy/gustavia.jpg",
         "alt": "Le port de Gustavia et ses toits rouges vus des hauteurs",
@@ -172,6 +182,7 @@
     },
     {
       "slug": "plages",
+      "index": true,
       "name": "Les plages de l'île",
       "nights": "3 nuits",
       "for": [
@@ -180,33 +191,42 @@
       ],
       "summary": "Une quinzaine de plages aux eaux turquoise, souvent sauvages et toutes publiques. Le vrai luxe de l'île, c'est celui-là.",
       "story": [
-        "Une quinzaine de plages aux eaux turquoise, souvent sauvages et toutes publiques : c'est ici que se trouve le vrai luxe de l'île. L'anse de Grande Saline est une plage sauvage, sans aucune construction à l'horizon. On adore. L'anse du Gouverneur, elle, est lovée au pied des falaises, à l'abri du monde.",
-        "L'anse de Colombier se mérite : on y accède à pied ou en bateau, et l'effort fait partie du charme. Une fois sur place, enfile masque et tuba, car les tortues de l'anse de Colombier t'attendent."
+        "Une quinzaine de plages aux eaux turquoise, souvent sauvages et toutes publiques : le vrai luxe de l'île est là. Côté sous le vent, l'anse de Grande Saline offre des eaux calmes, et derrière elle les étangs salés forment un marais où vivent des oiseaux tropicaux. On adore. L'anse du Gouverneur, sur la même côte, profite elle aussi d'eaux calmes, à l'abri de l'île.",
+        "L'anse de Colombier se mérite : aucune route n'y mène, on y vient à pied ou en bateau, et l'effort fait partie du charme. À l'extrême nord-ouest, sa plage de sable blanc n'a ni installations ni beaucoup d'ombre. Un sentier y conduit depuis Flamands, longue plage de sable blanc bordée de collines plantées de lataniers, tranquille et propice à la flânerie, avec un côté nord plus familial.",
+        "Une fois à Colombier, enfile masque et tuba : les tortues de l'anse de Colombier, des tortues vertes, viennent dans les herbiers marins de la baie, au cœur de la réserve naturelle. Pour souffler, file à Lorient, village fondé par des colons bretons, avec son église de 1850 et sa longue plage ombragée, plus calme que Saint-Jean, où se croisent enfants et surfeurs."
       ],
-      "sleep": "Au plus près de la plage de ton choix.",
+      "sleep": "Près de la plage de ton choix, à Flamands, Lorient ou Saint-Jean. L'île compte surtout de petits hôtels et des villas en location.",
       "see": [
         {
           "name": "L'anse de Grande Saline",
-          "note": "Une plage sauvage, sans aucune construction à l'horizon. On adore."
+          "note": "Côté sous le vent, une plage aux eaux calmes. Derrière elle, les étangs salés forment un marais où vivent des oiseaux tropicaux. On adore."
         },
         {
           "name": "L'anse du Gouverneur",
-          "note": "Lovée au pied des falaises, à l'abri du monde."
+          "note": "Sur la côte sous le vent, une anse aux eaux calmes, à l'abri de l'île."
         },
         {
           "name": "L'anse de Colombier",
-          "note": "Accessible à pied ou en bateau. L'effort fait partie du charme."
+          "note": "À l'extrême nord-ouest, une plage de sable blanc sans route : on y vient à pied ou en bateau. Ni installations ni beaucoup d'ombre. L'effort fait partie du charme."
+        },
+        {
+          "name": "L'anse des Flamands",
+          "note": "Une longue plage de sable blanc bordée de collines plantées de lataniers. Un lieu tranquille pour flâner, avec un côté nord plus familial."
         }
       ],
       "hidden": [
         {
           "name": "Les tortues de l'anse de Colombier",
-          "note": "Enfile masque et tuba : les tortues t'attendent."
+          "note": "Dans la baie, des herbiers marins attirent les tortues vertes et de nombreux poissons. Enfile masque et tuba : l'anse fait partie de la réserve naturelle."
+        },
+        {
+          "name": "La plage de Lorient",
+          "note": "Au bord d'un village fondé par des colons bretons, avec son église de 1850. Une longue plage ombragée, plus calme que Saint-Jean, adaptée aux enfants et appréciée des surfeurs."
         }
       ],
-      "eat": "Un pique-nique, ou la cantine de plage.",
-      "getAround": "Une petite voiture de location.",
-      "tip": "Beaucoup de plages n'ont pas d'ombre : prévois de quoi te protéger du soleil.",
+      "eat": "Un pique-nique, ou les « snacks » de l'île, pour un sandwich, une pizza ou une salade.",
+      "getAround": "Une petite voiture de location, sur des routes étroites. Pour Colombier, un sentier part de Flamands ; sinon, le bateau.",
+      "tip": "À Toiny, le courant est très fort : la plage est réservée aux surfeurs expérimentés. Pour nager, préfère les plages sous le vent, aux eaux calmes.",
       "photo": {
         "src": "/images/destinations/saint-barthelemy/plages.jpg",
         "alt": "La plage de Saint-Jean et ses eaux turquoise, à Saint-Barthélemy",

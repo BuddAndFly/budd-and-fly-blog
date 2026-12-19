@@ -143,6 +143,7 @@
   "cities": [
     {
       "slug": "citta",
+      "index": true,
       "name": "La ville de Saint-Marin",
       "nights": "1 nuit",
       "for": [
@@ -151,33 +152,42 @@
       ],
       "summary": "Une vieille ville fortifiée perchée tout en haut du mont Titano, avec ses tours accrochées au rocher et l'Adriatique à l'horizon. Le cœur de ta visite : passe-y la nuit pour la voir sans la foule.",
       "story": [
-        "Tout en haut du mont Titano, la vieille ville fortifiée accroche ses tours au rocher, avec l'Adriatique à l'horizon. Passe-y la nuit pour la voir sans la foule. Les trois tours, Guaita, Cesta et Montale, sont reliées par un chemin de crête : marche de tour en tour, le paysage à tes pieds.",
-        "Entre les deux premières, un sentier porte un nom qui donne envie de s'y aventurer : le passage des sorcières. En ville, le Palazzo Pubblico abrite le siège du gouvernement, et les remparts se longent les yeux sur l'Adriatique."
+        "Tout en haut du mont Titano, la vieille ville fortifiée accroche ses tours au rocher, avec l'Adriatique à l'horizon. Passe-y la nuit pour la voir sans la foule. Les trois tours racontent sa défense : la Guaita, la plus ancienne, a servi un temps de prison, la Cesta coiffe le plus haut sommet et abrite un musée des armes, et la Montale, fermée au public, ne s'ouvre que par une porte perchée à plusieurs mètres du sol.",
+        "Au cœur de la ville, le Palazzo Pubblico, achevé en 1894, réunit les capitaines-régents et le Grand Conseil, et accueille les cérémonies officielles. La basilique de Saint-Marin, néoclassique, garde derrière son portique de colonnes corinthiennes les reliques du saint et sa statue par Adamo Tadolini. Au palais Pergami Belluzzi, le musée d'État retrace l'histoire du pays avec des pièces archéologiques, des documents, des monnaies et des peintures.",
+        "Pour un moment plus discret, pousse la porte de l'église San Francesco, bâtie au XIVe siècle, avec son cloître et son musée de peintures. Puis monte à bord du train historique : un court tronçon de l'ancienne ligne Rimini-Saint-Marin, rouvert en 2012, passe dans le tunnel de Montale, qui abrita des réfugiés pendant la Seconde Guerre mondiale."
       ],
       "sleep": "Dans la vieille ville, pour profiter des ruelles une fois le calme revenu.",
       "see": [
         {
           "name": "Les trois tours (Guaita, Cesta, Montale)",
-          "note": "Un chemin de crête les relie : marche de tour en tour, le paysage à tes pieds."
+          "note": "La Guaita, la plus ancienne, a servi un temps de prison ; la Cesta, sur le plus haut sommet, abrite un musée des armes ; la Montale, fermée au public, ne s'ouvre que par une porte en hauteur."
         },
         {
           "name": "Le Palazzo Pubblico",
-          "note": "Le siège du gouvernement, en pleine ville."
+          "note": "Achevé en 1894, il réunit les capitaines-régents et le Grand Conseil et accueille les cérémonies officielles de la République."
         },
         {
-          "name": "Les remparts",
-          "note": "Longe-les, les yeux sur l'Adriatique."
+          "name": "La basilique de Saint-Marin",
+          "note": "Une église néoclassique au portique de colonnes corinthiennes. Sous l'autel reposent les reliques du saint, surmontées de sa statue par Adamo Tadolini."
+        },
+        {
+          "name": "Le musée d'État",
+          "note": "Au palais Pergami Belluzzi, l'histoire du pays en milliers de pièces : découvertes archéologiques, documents historiques, monnaies et peintures."
         }
       ],
       "hidden": [
         {
-          "name": "Le passage des sorcières",
-          "note": "Le sentier qui file entre les deux premières tours. Rien que le nom donne envie de s'y aventurer."
+          "name": "L'église San Francesco",
+          "note": "Bâtie au XIVe siècle pour accueillir les franciscains venus de Murata. Son cloître abrite la tombe d'un évêque, et un musée attenant conserve des peintures."
+        },
+        {
+          "name": "Le train historique",
+          "note": "Un court tronçon de l'ancienne ligne Rimini-Saint-Marin, rouvert en 2012, qui passe dans le tunnel de Montale, qui abrita des réfugiés pendant la guerre."
         }
       ],
-      "eat": "La piadina, à croquer sur le pouce, et la torta Tre Monti pour la douceur.",
-      "getAround": "À pied ; navette ou téléphérique depuis Borgo Maggiore.",
-      "tip": "Monte tôt le matin ou en fin de journée : tu passeras avant ou après les groupes et tu auras les remparts presque pour toi.",
+      "eat": "La torta Tre Monti, gâteau gaufré nappé de chocolat inspiré des trois tours, la torta Titano, et les nidi di rondine, pâtes gratinées au jambon et au fromage.",
+      "getAround": "À pied dans la vieille ville. Téléphérique fréquent depuis Borgo Maggiore, et cars directs depuis Rimini.",
+      "tip": "Garde un œil sur ton sac : France Diplomatie signale des voleurs à la tire. Laisse tes papiers au coffre et garde une photocopie sur toi.",
       "photo": {
         "src": "/images/destinations/saint-marin/citta.jpg",
         "alt": "La tour Guaita perchée sur son éperon rocheux, à Saint-Marin",
@@ -195,35 +205,39 @@
       "for": [
         "souvenirs"
       ],
-      "summary": "Un bourg paisible au pied du mont Titano, d'où un téléphérique t'emporte au-dessus des toits jusqu'à la vieille ville. Une demi-journée tranquille, loin de l'agitation des hauteurs.",
+      "summary": "Le grand bourg marchand du pays, au pied du mont Titano, d'où un téléphérique te hisse en quelques minutes jusqu'à la vieille ville. Une demi-journée tranquille, entre marché et architecture moderne.",
       "story": [
-        "Au pied du mont Titano, ce bourg paisible offre une demi-journée tranquille, loin de l'agitation des hauteurs. Le téléphérique t'emporte au-dessus des toits, qui défilent sous tes pieds jusqu'à la vieille ville.",
-        "La place du marché est le cœur vivant du bourg, et ses ruelles, bien plus calmes que celles de la vieille ville, sont idéales pour flâner sans te presser. Si tu préfères monter à pied, le sentier vers la vieille ville te fait gagner les hauteurs pas à pas."
+        "Au pied du mont Titano, l'ancien Mercatale, le « lieu du marché », reste le grand bourg marchand de Saint-Marin. La Piazza Grande en est le cœur, et le marché y fait vivre le bourg. De là, le téléphérique te hisse en quelques minutes jusqu'à la vieille ville, avec une vue sur le pays, la province de Rimini et l'Adriatique.",
+        "À Valdragone, le sanctuaire de la Consolation surprend : conçu par l'architecte Giovanni Michelucci, consacré en 1967, il a été bâti sur une église romane du XVIe siècle. Tout près, le monastère Santa Chiara, ouvert en 1971, a accueilli les clarisses venues de leur ancien couvent de la vieille ville. Et pour les curieux de nature, le centre naturaliste de Saint-Marin abrite le musée d'histoire naturelle du pays."
       ],
       "sleep": "À Borgo Maggiore ou dans la vieille ville.",
       "see": [
         {
           "name": "Le téléphérique",
-          "note": "Les toits défilent sous tes pieds jusqu'à la vieille ville."
+          "note": "Un trajet de quelques minutes jusqu'à la vieille ville, réputé pour sa vue sur Saint-Marin, la province de Rimini et l'Adriatique."
         },
         {
-          "name": "La place du marché",
-          "note": "Le cœur vivant du bourg."
+          "name": "La Piazza Grande et le marché",
+          "note": "Le bourg s'appelait autrefois Mercatale, le « lieu du marché », et reste le grand bourg marchand du pays."
         },
         {
-          "name": "Les ruelles",
-          "note": "Bien plus calmes que celles de la vieille ville : idéales pour flâner sans te presser."
+          "name": "Le sanctuaire de la Consolation",
+          "note": "À Valdragone, une église de l'architecte Giovanni Michelucci, consacrée en 1967 et bâtie sur une église romane du XVIe siècle."
         }
       ],
       "hidden": [
         {
-          "name": "Le sentier vers la vieille ville",
-          "note": "Pour celles et ceux qui préfèrent monter à pied et gagner la vieille ville pas à pas."
+          "name": "Le monastère Santa Chiara",
+          "note": "À Valdragone, un monastère moderne ouvert en 1971, où les clarisses se sont installées en quittant leur couvent de la vieille ville."
+        },
+        {
+          "name": "Le musée d'histoire naturelle",
+          "note": "Installé dans le centre naturaliste de Saint-Marin, sur la commune de Borgo Maggiore."
         }
       ],
-      "eat": "Les spécialités de la région, cousines de la cuisine de Romagne.",
-      "getAround": "Bus et téléphérique.",
-      "tip": "Prends le téléphérique : tu t'épargnes la route en lacets et tu gagnes la vue en prime.",
+      "eat": "La piada, galette garnie que l'on trouve surtout à Borgo Maggiore, cousine de la piadina de Romagne.",
+      "getAround": "Bus (cinq des huit lignes du pays s'y arrêtent), cars depuis Rimini et téléphérique, avec un grand parking à sa gare.",
+      "tip": "Le téléphérique ferme souvent quelques semaines fin février et début mars pour entretien, et par grand vent : vérifie avant de monter.",
       "photo": {
         "src": "/images/destinations/saint-marin/borgo-maggiore.jpg",
         "alt": "Une cabine du téléphérique au-dessus des toits de Borgo Maggiore",

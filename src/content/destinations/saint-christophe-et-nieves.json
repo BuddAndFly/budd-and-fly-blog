@@ -137,6 +137,7 @@
   "cities": [
     {
       "slug": "saint-kitts",
+      "index": true,
       "name": "Saint-Kitts",
       "nights": "3 nuits",
       "for": [
@@ -145,33 +146,42 @@
       ],
       "summary": "L'île principale, avec Basseterre et la forteresse de Brimstone Hill, classée à l'Unesco, dont les canons font face à la mer. Un bon point de départ.",
       "story": [
-        "L'île principale est un bon point de départ. La forteresse de Brimstone Hill, classée à l'Unesco, pointe ses canons face à la mer, et ses remparts offrent une vue sur les îles voisines. Basseterre, la capitale, se découvre à pied, au fil de ses maisons coloniales.",
-        "Les plages du sud t'attendent pour la baignade et le snorkeling, les pieds dans l'eau. Et pour changer de décor, prends le sentier du volcan Liamuiga, une randonnée en forêt sur ses flancs, à faire avec un guide."
+        "L'île principale est un bon point de départ. Sur sa colline, la forteresse de Brimstone Hill, classée à l'Unesco, a été conçue par des ingénieurs militaires britanniques et bâtie par des Africains réduits en esclavage. Une montée raide, par des rampes et des marches, mène à la citadelle Fort George et à son musée. Basseterre, la capitale, a été rebâtie pour l'essentiel après le grand incendie de 1867 : le Circus, inspiré de Piccadilly, garde sa fontaine de 1883, et Independence Square réunit la cathédrale et les plus vieux bâtiments.",
+        "Pour la baignade, file à la plage de Frigate Bay, côté sud, aux eaux calmes, appréciée des habitants de Basseterre. Et pour voir l'île autrement, monte à bord du petit train panoramique : la voie étroite, construite pour transporter la canne à sucre, fait le tour de l'île dans des voitures à impériale ouvertes.",
+        "Pour changer de décor, le sentier du volcan Liamuiga grimpe à travers la forêt tropicale puis la forêt de nuages jusqu'au bord ouest du cratère, où un lac s'est reformé. Ne pars pas seul. Plus bas, Romney Manor, sur l'ancien domaine sucrier de Wingfield, exploité par des esclaves jusqu'en 1834, abrite aujourd'hui un jardin botanique et un atelier de batik."
       ],
-      "sleep": "À Basseterre ou à Frigate Bay.",
+      "sleep": "À Basseterre ou à Frigate Bay, où se trouvent plusieurs hôtels. Vérifie la sécurité de ton hôtel et évite les lieux isolés, comme le conseille France Diplomatie.",
       "see": [
         {
           "name": "La forteresse de Brimstone Hill",
-          "note": "Ses remparts offrent une vue sur les îles voisines."
+          "note": "Classée à l'Unesco, conçue par des ingénieurs britanniques et bâtie par des Africains réduits en esclavage. Rampes et marches mènent à la citadelle Fort George et à son musée."
         },
         {
           "name": "Basseterre",
-          "note": "La capitale et ses maisons coloniales, à découvrir à pied."
+          "note": "Une capitale en damier, rebâtie après l'incendie de 1867. Le Circus, inspiré de Piccadilly, garde sa fontaine de 1883 ; Independence Square réunit la cathédrale et les vieux bâtiments."
         },
         {
-          "name": "Les plages du sud",
-          "note": "Pour la baignade et le snorkeling, les pieds dans l'eau."
+          "name": "La plage de Frigate Bay",
+          "note": "Côté sud, une plage aux eaux calmes appréciée des habitants de Basseterre. Côté nord, face à l'Atlantique, la mer est plus agitée."
+        },
+        {
+          "name": "Le petit train panoramique",
+          "note": "Une voie étroite construite pour la canne à sucre, qui fait aujourd'hui le tour de l'île pour les visiteurs, dans des voitures à impériale ouvertes."
         }
       ],
       "hidden": [
         {
           "name": "Le sentier du volcan Liamuiga",
-          "note": "Une randonnée en forêt avec un guide, sur les flancs du volcan."
+          "note": "À travers la forêt tropicale puis la forêt de nuages, jusqu'au bord ouest du cratère, où un lac s'est reformé. Ne pars pas seul."
+        },
+        {
+          "name": "Romney Manor",
+          "note": "Sur l'ancien domaine sucrier de Wingfield, exploité par des esclaves jusqu'en 1834. On y trouve aujourd'hui un jardin botanique et un atelier de batik."
         }
       ],
-      "eat": "Le goat water (ragoût de chèvre) et le poisson.",
-      "getAround": "Location de voiture ou taxi.",
-      "tip": "Petit rappel au volant : ici, on roule à gauche.",
+      "eat": "Le goat water, ragoût de chèvre au fruit à pain, à la papaye verte et aux boulettes dans une sauce tomate, et les produits de la mer.",
+      "getAround": "Location de voiture (on roule à gauche) ou taxis officiels, à plaque jaune commençant par T, avec une station au Circus. France Diplomatie conseille d'éviter les transports collectifs.",
+      "tip": "Ne reste jamais seul dans un endroit isolé, surtout la nuit : France Diplomatie signale chaque année quelques disparitions inexpliquées.",
       "photo": {
         "src": "/images/destinations/saint-christophe-et-nieves/saint-kitts.jpg",
         "alt": "Les canons sur les remparts de la forteresse de Brimstone Hill, face à la mer, à Saint-Kitts",
@@ -184,6 +194,7 @@
     },
     {
       "slug": "nevis",
+      "index": true,
       "name": "Nevis",
       "nights": "2 nuits",
       "for": [
@@ -191,33 +202,42 @@
       ],
       "summary": "L'île sœur, calme, posée au pied d'un volcan, avec sa longue plage et ses sources chaudes. Parfaite pour lever le pied.",
       "story": [
-        "L'île sœur est calme, posée au pied d'un volcan, parfaite pour lever le pied. Charlestown, sa petite capitale, est tranquille. Sur Pinney's Beach, une longue plage, on s'étale sans compter les heures.",
-        "Pour te détendre, rejoins les sources chaudes de Bath et leurs bassins d'eau chaude. Et si tu as une voiture, le tour de l'île se fait en une journée, au fil des paysages."
+        "L'île sœur est calme, posée au pied d'un volcan, parfaite pour lever le pied. Charlestown, sa petite capitale, garde des bâtiments géorgiens au rez-de-chaussée de pierre et à l'étage en bois, un style né des séismes du XVIIIe siècle. La maison natale d'Alexander Hamilton, restaurée, y abrite le musée d'histoire de Nevis.",
+        "Sur la côte caraïbe, Pinney's Beach s'étire sur plusieurs kilomètres, avec une baignade à l'abri : on s'y étale sans compter les heures. Pour te détendre, rejoins les sources chaudes de Bath, près de l'ancien Bath Hotel, hôtel et spa du XVIIIe siècle où venait l'amiral Nelson. Deux bassins d'eau chaude y ont été aménagés pour le public.",
+        "Le même Nelson s'est marié près de Charlestown, sur le domaine de Montpelier, dont il reste des ruines. Et pour une autre baignade abritée, file aux plages d'Oualie et de Nisbet : Oualie, c'était le nom donné à l'île par les Kalinago, la terre des belles eaux."
       ],
-      "sleep": "En pension ou dans une ancienne plantation.",
+      "sleep": "Dans une ancienne plantation restaurée, devenue auberge, ou dans un petit hôtel.",
       "see": [
         {
           "name": "Charlestown",
-          "note": "La petite capitale, tranquille."
+          "note": "La petite capitale, aux bâtiments géorgiens à rez-de-chaussée de pierre et étage en bois, un style né des séismes du XVIIIe siècle."
         },
         {
           "name": "Pinney's Beach",
-          "note": "Une longue plage où s'étaler sans compter les heures."
+          "note": "Plusieurs kilomètres de sable sur la côte caraïbe, avec une baignade abritée. On s'y étale sans compter les heures."
         },
         {
           "name": "Les sources chaudes de Bath",
-          "note": "Des bassins d'eau chaude où se détendre."
+          "note": "Près de l'ancien Bath Hotel, hôtel et spa du XVIIIe siècle où venait Nelson, deux bassins d'eau chaude volcanique aménagés pour le public."
+        },
+        {
+          "name": "Le musée d'histoire de Nevis",
+          "note": "Dans la maison natale d'Alexander Hamilton, restaurée, l'un des pères fondateurs des États-Unis."
         }
       ],
       "hidden": [
         {
-          "name": "Le tour de l'île",
-          "note": "En voiture, ça se fait en une journée, au fil des paysages."
+          "name": "Les ruines de Montpelier",
+          "note": "Le domaine près de Charlestown où l'amiral Nelson s'est marié. Il n'en reste que des ruines."
+        },
+        {
+          "name": "Les plages d'Oualie et de Nisbet",
+          "note": "Deux plages à la baignade abritée. Oualie, la terre des belles eaux, était le nom donné à l'île par les Kalinago."
         }
       ],
-      "eat": "Le poisson grillé.",
-      "getAround": "Ferry depuis Basseterre.",
-      "tip": "Avant de partir, vérifie les horaires du ferry."
+      "eat": "Le cook-up, ou pelau, qui mêle poulet, queue de cochon, morue salée et légumes, et le goat water, ragoût de chèvre.",
+      "getAround": "Ferry depuis Basseterre jusqu'à Charlestown, avec plusieurs traversées par jour. Sur place, voiture de location ou taxi.",
+      "tip": "Sur les plages, reste attentif : France Diplomatie signale des accidents dus à des bateaux à moteur et des scooters des mers trop près du rivage."
     }
   ],
   "itineraries": [
