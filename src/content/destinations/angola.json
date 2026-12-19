@@ -118,36 +118,45 @@
   "cities": [
     {
       "slug": "luanda",
+      "index": true,
       "name": "Luanda",
       "nights": "2 nuits",
       "for": [
         "technofluenceur"
       ],
-      "summary": "La capitale, posée entre sa baie, l'Ilha et sa forteresse, ses tours alignées face à l'eau. On y passe forcément, alors autant en profiter.",
-      "sleep": "Dans le centre, ou sur la baie.",
+      "summary": "La capitale, posée sur sa baie, entre la forteresse de São Miguel et la longue promenade de la Marginal. On y passe forcément : prends le temps de ses musées, qui racontent l'histoire du pays.",
+      "sleep": "Dans le centre, près de la baie et de la Marginal. Évite de marcher seul, même en centre-ville, et de sortir à pied la nuit.",
       "see": [
         {
           "name": "La forteresse de São Miguel",
-          "note": "Pour la vue sur la baie et ses tours, tout simplement."
+          "note": "Bâtie en 1576 par Paulo Dias de Novais, c'est le fort le mieux conservé de la ville. Elle abrite le musée des Forces armées, avec ses céramiques et les grandes statues de sa cour."
         },
         {
           "name": "La Marginal",
-          "note": "La promenade du front de mer, parfaite pour sentir battre le cœur de la ville."
+          "note": "L'avenue du 4-Février, ancienne Avenida Marginal, longe la baie de Luanda. La promenade du front de mer, pour sentir battre le cœur de la ville."
         },
         {
           "name": "Le musée national de l'esclavage",
-          "note": "Un passage qui marque profondément, au sud de la ville."
+          "note": "À Morro da Cruz, il jouxte la chapelle de la Casa Grande, du XVIIe siècle, où l'on baptisait les esclaves avant leur embarquement vers les Amériques. Un passage qui marque profondément."
+        },
+        {
+          "name": "Le mémorial Agostinho Neto",
+          "note": "Le monument dédié au premier président de l'Angola, devenu en 2011 l'un des musées de la ville."
         }
       ],
       "hidden": [
         {
-          "name": "Le miradouro da Lua",
-          "note": "Au sud de Luanda, des falaises sculptées par l'érosion. On se croirait sur une autre planète."
+          "name": "Le Miradouro da Lua",
+          "note": "Au sud de Luanda, des falaises sculptées par l'érosion, qui donnent son nom à ce belvédère de la Lune. On se croirait sur une autre planète."
+        },
+        {
+          "name": "Le parc national de Quiçama",
+          "note": "À environ 70 km de la capitale, bordé au nord par le fleuve Cuanza. Le braconnage l'avait vidé : depuis 2001, des éléphants y ont été réintroduits depuis le Botswana et l'Afrique du Sud."
         }
       ],
-      "eat": "La muamba de galinha (poulet à l'huile de palme) et le funge.",
-      "getAround": "Taxi ou voiture avec chauffeur.",
-      "tip": "Pour circuler, prends uniquement les taxis que ton hôtel te recommande.",
+      "eat": "La muamba de galinha, poulet à l'huile de palme et au gombo, servi avec du riz ou du funge, une bouillie de manioc. Goûte aussi le calulu, poisson séché mijoté avec des légumes et de l'huile de palme.",
+      "getAround": "Taxis de compagnies identifiées uniquement : à Luanda, deux d'entre elles proposent une réservation par application. Évite les transports en commun, candongueiros compris : les accidents sont fréquents.",
+      "tip": "Le soir, sois vigilant sur l'Ilha, et évite la nuit les municipalités de la périphérie. Garde peu d'objets de valeur sur toi et, en cas d'agression, ne résiste pas.",
       "photo": {
         "src": "/images/destinations/angola/luanda.jpg",
         "alt": "La baie de Luanda et ses tours vues depuis la forteresse",
@@ -166,31 +175,31 @@
         "tous",
         "avantgardiste"
       ],
-      "summary": "Dans la province de Malanje, des chutes franchement spectaculaires qui grondent au milieu de la végétation. Rien que pour elles, le détour vaut le coup.",
-      "sleep": "Dans un lodge près des chutes.",
+      "summary": "Dans la province de Malanje, la rivière Lucala chute d'une centaine de mètres sur quelque 400 m de large. Parmi les plus grandes chutes d'Afrique en volume, elles valent à elles seules le détour.",
+      "sleep": "À Malanje, la capitale de la province, ou près des chutes, dans la commune de Calandula.",
       "see": [
         {
           "name": "Les chutes de Kalandula",
-          "note": "Un belvédère pour la vue d'ensemble, puis un sentier qui descend vers le bas, au plus près de l'eau."
+          "note": "Autrefois appelées chutes du Duc-de-Bragance, elles tombent de 105 m sur la rivière Lucala. L'une des plus grandes chutes d'Afrique par le volume d'eau."
         },
         {
           "name": "Les pierres noires de Pungo Andongo",
-          "note": "Des rochers géants et noirs, surgis du paysage. Ils font leur petit effet."
+          "note": "D'immenses rochers monolithiques qui surgissent de la savane, dans la commune de Cacuso. Ils font leur petit effet."
         },
         {
-          "name": "La campagne de Malanje",
-          "note": "Des paysages verts à perte de vue, qui défilent par la fenêtre."
+          "name": "Le parc national de Cangandala",
+          "note": "Près de Malanje, entre le Cuanza et deux de ses affluents, il a été créé pour protéger l'hippotrague noir géant, une antilope en danger critique d'extinction."
         }
       ],
       "hidden": [
         {
-          "name": "Le bas des chutes",
-          "note": "On y accède par un sentier, au plus près de la puissance de l'eau. Ça vaut le coup, mais avec prudence."
+          "name": "Les ruines de la forteresse de Pungo-Andongo",
+          "note": "La petite ville de Pungo-Andongo fut la dernière capitale du royaume du Ndongo, prise par les Portugais en 1671. Il reste les ruines de la forteresse qu'ils y ont bâtie."
         }
       ],
-      "eat": "La cuisine de la région.",
-      "getAround": "Voiture avec chauffeur depuis Luanda.",
-      "tip": "Prévois une vraie longue journée de route, et pars tôt.",
+      "eat": "Le funge, bouillie de manioc servie avec du poisson, du poulet ou des haricots. À Malanje, la spécialité est la jinguinga, à base de tripes et de sang de chèvre.",
+      "getAround": "Les chutes sont à quelque 360 km de Luanda : voiture avec chauffeur, de jour uniquement et sur les grands axes. Évite les transports en commun, très accidentogènes.",
+      "tip": "Pars tôt : France Diplomatie conseille de ne rouler que de jour. Le choléra circulait à Malanje fin 2026 : suis les consignes des autorités sanitaires locales.",
       "photo": {
         "src": "/images/destinations/angola/kalandula.jpg",
         "alt": "Les chutes de Kalandula entre la végétation",
@@ -209,31 +218,35 @@
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Le plateau de Lubango, les lacets vertigineux de la Serra da Leba, puis le désert du Namibe et ses dunes. C'est le grand final du voyage.",
-      "sleep": "À Lubango.",
+      "summary": "Le plateau de Lubango, les lacets de la Serra da Leba, puis le désert du Namib et ses welwitschias. C'est le grand final du voyage, entre falaises vertigineuses et océan.",
+      "sleep": "À Lubango, capitale de la Huíla, perchée à plus de 1 700 m d'altitude, ou à Moçâmedes, sur la côte, pour le désert.",
       "see": [
         {
           "name": "La route de la Serra da Leba",
-          "note": "Des lacets spectaculaires qui serpentent dans la montagne, à photographier d'en haut."
+          "note": "Une route en lacets, la Leba, grimpe la Serra da Leba jusqu'à plus de 1 800 m d'altitude, près de Lubango."
         },
         {
           "name": "La faille de Tundavala",
-          "note": "Un précipice impressionnant où le regard plonge. Si tu as le vertige, reste bien en retrait."
+          "note": "À une vingtaine de kilomètres de Lubango, un canyon s'ouvre au bord de l'escarpement : la plaine est environ mille mètres plus bas. Si tu as le vertige, reste bien en retrait."
         },
         {
-          "name": "Le désert du Namibe",
-          "note": "Des dunes et des welwitschias, ces plantes étonnantes qui défient le désert."
+          "name": "Le parc national d'Iona",
+          "note": "Le plus vaste et le plus ancien parc national d'Angola, dans le nord du désert du Namib, entre dunes mouvantes et fleuve Cunene. C'est le principal habitat du welwitschia, qui ne garde que deux feuilles toute sa vie."
+        },
+        {
+          "name": "Moçâmedes",
+          "note": "La capitale de la province du Namibe, grand port né de la pêche, au bord du désert. Le chemin de fer de Moçâmedes la reliait à Lubango dès 1923."
         }
       ],
       "hidden": [
         {
           "name": "Le Cristo Rei de Lubango",
-          "note": "Une statue qui veille sur toute la ville, avec la vue qui va avec."
+          "note": "Une statue de marbre blanc de 30 m, érigée en 1957 et inspirée du Christ rédempteur de Rio, qui veille sur la ville."
         }
       ],
-      "eat": "Le poisson du Namibe.",
-      "getAround": "Voiture avec chauffeur, 4x4 pour le désert.",
-      "tip": "Pour le désert, passe par un opérateur local : tu t'éviteras bien des galères.",
+      "eat": "À Lubango, le leite azedo com pirão de milho, lait caillé et bouillie de maïs, spécialité de la Huíla. Sur la côte, Moçâmedes vit de la pêche : place au poisson.",
+      "getAround": "Lubango a un aéroport. Ensuite, voiture avec chauffeur, de jour seulement et sur les grands axes. Évite les transports en commun, très accidentogènes.",
+      "tip": "Hors des grands axes, des mines peuvent subsister, en général signalées. Pour le désert, ne quitte pas les pistes sans un guide qui connaît le terrain.",
       "photo": {
         "src": "/images/destinations/angola/lubango.jpg",
         "alt": "Les lacets de la route de la Serra da Leba, près de Lubango",

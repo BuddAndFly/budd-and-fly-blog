@@ -123,37 +123,46 @@
   "cities": [
     {
       "slug": "andorre-la-vieille",
+      "index": true,
       "name": "Andorre-la-Vieille et Escaldes",
       "nights": "2 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Une capitale nichée au fond de la vallée, entre les montagnes, avec son vieux quartier de pierre. Flâne dans ses ruelles, puis file te détendre dans les bains thermaux d'Escaldes-Engordany.",
-      "sleep": "Dans le Barri Antic, au cœur du vieux quartier, ou à Escaldes.",
+      "summary": "Une capitale nichée au fond de la vallée, à plus de mille mètres d'altitude, avec son vieux quartier de pierre. Flâne dans ses ruelles, puis file te détendre dans les bassins de Caldea, à Escaldes-Engordany.",
+      "sleep": "Dans le quartier historique d'Andorre-la-Vieille, près de la Casa de la Vall, ou à Escaldes-Engordany, près de Caldea et du départ vers la vallée du Madriu.",
       "see": [
         {
           "name": "La Casa de la Vall",
-          "note": "L'ancienne maison du Parlement andorran, idéale pour comprendre ce drôle de petit pays."
+          "note": "Construite en 1580 pour la famille Busquets, elle fut le siège historique du Conseil général, le Parlement andorran. Elle se visite avec un guide : cherche l'armoire aux sept clés."
         },
         {
           "name": "Le Barri Antic",
-          "note": "Laisse-toi perdre avec plaisir dans les ruelles de pierre du vieux quartier."
+          "note": "Le quartier historique de la capitale, avec des bâtiments du XVe au début du XXe siècle. Laisse-toi perdre avec plaisir dans ses ruelles."
         },
         {
           "name": "Caldea",
-          "note": "Le centre thermal d'Escaldes-Engordany, pour te délasser dans l'eau chaude après la rando (ou les boutiques)."
+          "note": "Le centre de balnéothérapie d'Escaldes-Engordany, un bâtiment de verre et d'acier coiffé d'une haute tour, signé Jean-Michel Ruols. Parfait pour te délasser après la rando, ou les boutiques."
+        },
+        {
+          "name": "L'église Santa Coloma",
+          "note": "La plus ancienne église d'Andorre, à Santa Coloma, dans la paroisse de la capitale. Ses peintures murales du XIIe siècle, parties à Berlin en 1933, sont revenues en Andorre en 2007."
         }
       ],
       "hidden": [
         {
           "name": "L'église Sant Esteve",
-          "note": "Une église romane, discrète et belle, en plein cœur de la capitale."
+          "note": "L'église de la capitale, sur la place du Prince-Benlloch. Son abside romane, la plus grande de la principauté, date des XIe et XIIe siècles."
+        },
+        {
+          "name": "Le pont de la Margineda",
+          "note": "Un pont de pierre des XIVe et XVe siècles qui enjambe la Gran Valira, à Santa Coloma. Il est inscrit au patrimoine culturel d'Andorre."
         }
       ],
-      "eat": "La cuisine de montagne, généreuse : escudella (pot-au-feu) et trinxat (chou et pomme de terre).",
-      "getAround": "À pied, et bus nationaux vers les vallées.",
-      "tip": "Fuis les samedis : c'est le jour où les acheteurs envahissent la capitale.",
+      "eat": "La cuisine de montagne, généreuse : l'escudella, un pot-au-feu servi aussi en soupe, et le trinxat, chou et pomme de terre écrasés avec de la ventrèche. Puis les embotits, les charcuteries du pays.",
+      "getAround": "À pied dans le centre. Le pays n'a ni train ni aéroport : des bus couvrent les villes et de nombreux villages, et des cars relient Andorre-la-Vieille aux aéroports de Barcelone et de Toulouse.",
+      "tip": "L'Andorre n'est pas dans l'espace Schengen : on y entre par un poste-frontière. Garde ton passeport ou ta carte d'identité à portée de main.",
       "photo": {
         "src": "/images/destinations/andorre/andorre-la-vieille.jpg",
         "alt": "Andorre-la-Vieille et Escaldes au fond de la vallée, entre les montagnes",
@@ -166,37 +175,46 @@
     },
     {
       "slug": "madriu",
+      "index": true,
       "name": "La vallée du Madriu",
       "nights": "1 à 2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Une vallée glaciaire préservée, classée à l'Unesco, où aucune route goudronnée n'arrive, avec ses lacs bordés de pins. Ici, on avance à pied, et c'est tout son charme.",
-      "sleep": "En refuge de montagne, ou à Escaldes.",
+      "summary": "Une vallée glaciaire classée à l'Unesco, où l'on n'arrive qu'à pied, entre lacs d'altitude, pâturages et cabanes de bergers. Ici, on avance à pied, et c'est tout son charme.",
+      "sleep": "Au refuge gardé de l'Illa, ouvert toute l'année, dans un refuge non gardé, ou à Escaldes-Engordany, là où la rivière Madriu rejoint la Valira d'Orient.",
       "see": [
         {
           "name": "Le sentier de la vallée",
-          "note": "Bergeries, terrasses et lacs jalonnent la marche : chaque pas réserve une surprise."
+          "note": "La vallée n'est accessible que par des chemins de randonnée, le GR 7 en tête. En chemin, des terrasses autrefois cultivées, des enclos de pierre sèche et des cabanes de bergers."
         },
         {
-          "name": "Les lacs d'altitude",
-          "note": "Ils t'attendent tout au bout de la vallée, bordés de pins : la récompense de la journée."
+          "name": "Les hameaux d'Entremesaigües et de Ràmio",
+          "note": "Deux petits hameaux au fond de la vallée, autrefois habités toute l'année. Aujourd'hui, on n'y vit plus que l'été, quand les troupeaux montent aux pâturages."
         },
         {
-          "name": "Les refuges gardés et non gardés",
-          "note": "Gardés ou non, ils te permettent de prolonger la randonnée sur plusieurs jours, au cœur des montagnes."
+          "name": "L'estany de l'Illa",
+          "note": "L'un des treize lacs glaciaires de la vallée, le deuxième plus grand d'Andorre. Son refuge, gardé et ouvert toute l'année, permet d'y passer la nuit."
+        },
+        {
+          "name": "Les vallées de Perafita et de Claror",
+          "note": "Deux vallées voisines, chacune avec sa rivière, qui forment le site classé avec le Madriu. Des refuges non gardés, comme ceux de Perafita et de Claror, jalonnent les sentiers."
         }
       ],
       "hidden": [
         {
           "name": "La vallée d'Incles",
-          "note": "Une autre vallée sauvage, près de Canillo, pour celles et ceux qui en redemandent."
+          "note": "À Canillo, une autre vallée glaciaire, le principal site de randonnée du pays. Au fond, l'estany Primer de Juclà, le plus grand lac d'Andorre."
+        },
+        {
+          "name": "Les oiseaux du Madriu",
+          "note": "Sur un dixième du territoire, la vallée abrite environ 70 % des espèces d'oiseaux d'Andorre. Garde tes jumelles à portée de main."
         }
       ],
-      "eat": "Un pique-nique au bord de l'eau : il n'y a pas de restaurant dans la vallée.",
-      "getAround": "À pied depuis Escaldes-Engordany.",
-      "tip": "Emporte de l'eau et une couche chaude, même s'il fait beau au départ : en montagne, la météo tourne vite.",
+      "eat": "Emporte ton pique-nique : la vallée ne se parcourt qu'à pied. Au retour, à Escaldes, goûte l'escudella et les embotits, les charcuteries du pays.",
+      "getAround": "À pied uniquement, par les sentiers. Le GR 7 est la voie d'accès principale, et le GR 11 et le tour de l'Andorre en GRP traversent aussi la vallée.",
+      "tip": "Renseigne-toi sur la météo et les sentiers avant de partir : en montagne, des accidents graves sont dus à des imprudences, rappelle France Diplomatie.",
       "photo": {
         "src": "/images/destinations/andorre/madriu.jpg",
         "alt": "Un lac d'altitude bordé de pins dans la vallée du Madriu-Perafita-Claror",
@@ -209,37 +227,46 @@
     },
     {
       "slug": "ordino",
+      "index": true,
       "name": "Ordino et le nord",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Le village le plus traditionnel de la principauté, ses maisons au pied des sommets enneigés, et la porte d'entrée du parc naturel de Sorteny. Si tu cherches l'Andorre authentique, c'est par là.",
-      "sleep": "À Ordino, au calme.",
+      "summary": "Un village au vieux centre préservé, au pied des sommets, et la porte d'entrée du parc naturel de Sorteny. Le nord de l'Andorre se découvre à pied, de lacs glaciaires en églises romanes.",
+      "sleep": "À Ordino, près du centre historique, ou plus haut dans la vallée, à El Serrat, au départ du sentier de Sorteny. Le refuge gardé de la Borda de Sorteny accueille aussi les randonneurs.",
       "see": [
         {
           "name": "Le village d'Ordino",
-          "note": "Des maisons de pierre et des ruelles où l'on flâne sans but, les montagnes en toile de fond."
+          "note": "Un vaste centre médiéval et l'église Sant Corneli i Sant Cebrià, citée dès 839 et bâtie surtout aux XIIe et XIIIe siècles. Flâne dans les ruelles, les montagnes en toile de fond."
         },
         {
           "name": "Le parc naturel de la vallée de Sorteny",
-          "note": "Des sentiers de randonnée et, en été, des fleurs de montagne à perte de vue."
+          "note": "Un parc créé en 1999, avec plus de 750 espèces de plantes de haute montagne. Un sentier y mène depuis El Serrat, et un jardin botanique présente des plantes médicinales."
         },
         {
-          "name": "Le lac de Tristaina",
-          "note": "Des lacs d'altitude cachés au fond de la vallée, comme des secrets bien gardés."
+          "name": "Les lacs de Tristaina",
+          "note": "Trois lacs glaciaires nichés dans un cirque, à l'extrémité nord-ouest de la principauté. La randonnée, très appréciée, part d'Arcalís."
+        },
+        {
+          "name": "La maison d'Areny-Plandolit",
+          "note": "Une demeure bâtie en 1633 dans le village, rachetée en 1972 par le Conseil général et transformée en musée d'histoire et d'ethnologie."
         }
       ],
       "hidden": [
         {
           "name": "Le sanctuaire de Meritxell",
-          "note": "À Canillo, le sanctuaire de la sainte patronne de l'Andorre, un lieu à part."
+          "note": "À Canillo, le sanctuaire de Notre-Dame de Meritxell, patronne de l'Andorre. L'ancien a brûlé en 1972 : le nouveau, conçu par l'agence de Ricardo Bofill, a été inauguré en 1976."
+        },
+        {
+          "name": "L'église Sant Martí de la Cortinada",
+          "note": "Une église romane du hameau de La Cortinada, connue pour ses peintures murales du XIIe siècle."
         }
       ],
-      "eat": "Les fromages et charcuteries de montagne, à partager.",
-      "getAround": "Bus depuis Andorre-la-Vieille.",
-      "tip": "Tu viens skier ? La station voisine d'Arcalís est plus calme que les grands domaines, et ça change tout.",
+      "eat": "Les embotits, les charcuteries du pays, et les fromages de brebis et de chèvre, à partager. Les champignons sauvages ont aussi une belle place dans la cuisine andorrane.",
+      "getAround": "La ligne de bus 6 du réseau national dessert la paroisse en journée. Le parc de Sorteny se rejoint à pied depuis El Serrat, et la route continue jusqu'à Arcalís.",
+      "tip": "Sorteny se visite surtout l'été, mais le parc reste accessible en raquettes l'hiver. Avant de monter, vérifie l'état des routes, surtout en période d'intempéries.",
       "photo": {
         "src": "/images/destinations/andorre/ordino.jpg",
         "alt": "Maisons d'Ordino au pied des montagnes enneigées",

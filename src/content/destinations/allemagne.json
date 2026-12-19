@@ -229,6 +229,7 @@
     },
     {
       "slug": "baviere",
+      "index": true,
       "name": "Les Alpes bavaroises",
       "nights": "2 nuits",
       "for": [
@@ -236,30 +237,38 @@
         "souvenirs"
       ],
       "summary": "Des châteaux de conte de fées au milieu des forêts, des lacs alpins et des villages aux façades peintes. C'est la Bavière des cartes postales, et elle tient toutes ses promesses.",
-      "sleep": "À Füssen ou à Garmisch-Partenkirchen.",
+      "sleep": "À Füssen pour Neuschwanstein, à Garmisch-Partenkirchen pour la Zugspitze et les gorges de la Partnach, à Berchtesgaden pour le Königssee.",
       "see": [
         {
           "name": "Le château de Neuschwanstein",
-          "note": "Le château de conte de fées par excellence. Réserve tes billets à l'avance : la visite guidée est obligatoire."
+          "note": "Le château de Louis II domine le village de Hohenschwangau, près de Füssen. L'intérieur se visite seulement en visite guidée. Pour la photo, avance sur le pont Marienbrücke, juste derrière."
         },
         {
           "name": "La Zugspitze",
-          "note": "Le plus haut sommet d'Allemagne, rejoint en train à crémaillère puis en téléphérique. L'ascension fait partie du plaisir."
+          "note": "Le point culminant de l'Allemagne, sur la frontière autrichienne. Monte en train à crémaillère depuis Garmisch-Partenkirchen, ou en téléphérique depuis le lac d'Eibsee."
         },
         {
           "name": "Le lac Königssee",
-          "note": "Glisse sur ses eaux en bateau électrique, près de Berchtesgaden."
+          "note": "Dans le parc national de Berchtesgaden, seuls les bateaux électriques, à rames ou à pédales y naviguent. Les bateaux font escale à Saint-Barthélemy, puis à Salet, d'où l'on rejoint l'Obersee."
+        },
+        {
+          "name": "Le château de Linderhof",
+          "note": "Près d'Oberammergau et de l'abbaye d'Ettal, un château néo-rococo bâti pour Louis II. Dans le parc, la grotte de Vénus, entièrement artificielle, recrée une scène du Tannhäuser de Wagner."
         }
       ],
       "hidden": [
         {
           "name": "Oberammergau",
-          "note": "Un village aux façades couvertes de peintures, la fameuse Lüftlmalerei. Promène-toi le nez en l'air."
+          "note": "Un village aux façades couvertes de peintures, la fameuse Lüftlmalerei, connu aussi pour la sculpture sur bois. Tous les dix ans, ses habitants y jouent la Passion, une tradition née en 1634."
+        },
+        {
+          "name": "Les gorges de la Partnach",
+          "note": "Près de Garmisch-Partenkirchen, le torrent de la Partnach a creusé une gorge profonde, classée monument naturel. Elle se visite toute l'année, en partie par une galerie creusée dans la roche."
         }
       ],
-      "eat": "Le schweinshaxe (jarret de porc) et le kaiserschmarrn (crêpe émiettée), parfaits après une journée au grand air.",
-      "getAround": "Train régional depuis Munich puis bus, ou voiture pour plus de liberté.",
-      "tip": "Arrive à Neuschwanstein tôt le matin, avant les cars d'excursion : tu profiteras du château bien plus au calme.",
+      "eat": "Le schweinshaxe, jarret de porc rôti, servi avec des boulettes de pomme de terre et du chou rouge. En dessert, le kaiserschmarrn, crêpe épaisse émiettée et saupoudrée de sucre glace, avec une compote de prunes.",
+      "getAround": "Trains régionaux depuis Munich jusqu'à Füssen ou Garmisch-Partenkirchen. Berchtesgaden se rejoint par le S-Bahn de Salzbourg, via Freilassing. Une voiture aide pour passer d'une vallée à l'autre.",
+      "tip": "Les billets de Neuschwanstein se vendent uniquement au centre de Hohenschwangau. En été, sans réservation, l'attente peut durer des heures : réserve ta visite à l'avance.",
       "photo": {
         "src": "/images/destinations/allemagne/baviere.jpg",
         "alt": "Le château de Neuschwanstein au milieu des forêts des Alpes bavaroises",
@@ -272,37 +281,46 @@
     },
     {
       "slug": "hambourg",
+      "index": true,
       "name": "Hambourg",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "technofluenceur"
       ],
-      "summary": "Une grande ville portuaire, ses canaux et ses entrepôts de briques qui s'embrasent au crépuscule. Au milieu, une philharmonie spectaculaire qu'on ne se lasse pas de regarder.",
-      "sleep": "Près de l'Alster ou à St. Pauli.",
+      "summary": "Un grand port sur l'Elbe, des entrepôts de briques le long des canaux et une philharmonie de verre posée sur un ancien entrepôt. Ici, tout se vit au bord de l'eau, à pied ou en ferry.",
+      "sleep": "Près de l'Alster et de l'hôtel de ville pour tout faire à pied. À St. Pauli, près des Landungsbrücken et de la Reeperbahn, pour les soirées.",
       "see": [
         {
           "name": "La Speicherstadt",
-          "note": "Le quartier des entrepôts de briques, classé à l'Unesco. Magique au crépuscule, au fil des canaux."
+          "note": "Des entrepôts de briques néogothiques au bord des canaux, classés à l'Unesco avec le quartier des Kontorhaus voisin. Balade-toi de pont en pont, le long du Brooksfleet."
         },
         {
           "name": "L'Elbphilharmonie",
-          "note": "Bonne nouvelle : sa plaza panoramique est accessible, pour embrasser le port d'un regard."
+          "note": "La salle de concert de Herzog & de Meuron, ouverte en 2017 dans HafenCity, coiffe un ancien entrepôt de briques. Sa Plaza, une terrasse panoramique sur le port, est ouverte au public."
         },
         {
           "name": "Le marché aux poissons",
-          "note": "Ça se passe le dimanche, très tôt le matin. Courage, l'ambiance vaut le réveil."
+          "note": "À Altona, au bord de l'Elbe, le Fischmarkt se tient le dimanche, très tôt le matin. Courage, mets ton réveil : il est fini bien avant midi."
+        },
+        {
+          "name": "Les Landungsbrücken et le vieux tunnel de l'Elbe",
+          "note": "Depuis les pontons de St. Pauli, de grands ascenseurs descendent dans le tunnel ouvert en 1911 sous le fleuve. Piétons et vélos y passent jour et nuit, entre des décors de poissons et de crabes."
         }
       ],
       "hidden": [
         {
           "name": "Le quartier de Blankenese",
-          "note": "Des ruelles en escalier qui dégringolent jusqu'au bord de l'Elbe. Un air de village en pleine ville."
+          "note": "Un ancien village de pêcheurs sur la rive droite de l'Elbe, à flanc de colline. Ses ruelles piétonnes et ses milliers de marches dégringolent jusqu'au fleuve."
+        },
+        {
+          "name": "La Chilehaus",
+          "note": "Dans le quartier des Kontorhaus, un immeuble de bureaux en briques bâti de 1922 à 1924 par Fritz Höger. Sa pointe rappelle la proue d'un navire."
         }
       ],
-      "eat": "Le fischbrötchen (sandwich au poisson) et le franzbrötchen, une viennoiserie à la cannelle.",
-      "getAround": "Métro, et ferry du port inclus dans les transports publics.",
-      "tip": "Saute dans le ferry de la ligne 62 : une croisière dans le port pour le prix d'un simple ticket.",
+      "eat": "Le fischbrötchen, petit pain garni de hareng mariné ou de rollmops. Le labskaus, plat de marin au corned-beef, pommes de terre et oignon, servi avec un œuf au plat et de la betterave. Au goûter, un franzbrötchen à la cannelle.",
+      "getAround": "U-Bahn, S-Bahn, bus et ferries du port réunis dans un même réseau, le HVV. Les ferries HADAG partent des Landungsbrücken vers Altona et Finkenwerder.",
+      "tip": "La ligne de ferry 62, des Landungsbrücken à Finkenwerder, fait partie du réseau HVV : une balade sur le port avec un ticket ordinaire. Les tours du port sans escale n'en font pas partie.",
       "photo": {
         "src": "/images/destinations/allemagne/hambourg.jpg",
         "alt": "Le Wasserschloss entre les canaux de la Speicherstadt au crépuscule, à Hambourg",
@@ -315,37 +333,46 @@
     },
     {
       "slug": "rhin",
+      "index": true,
       "name": "La vallée du Rhin et Cologne",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une cathédrale gothique géante qui veille sur le Rhin, puis le fleuve romantique, ses villages vignerons et ses châteaux. Un voyage au fil de l'eau, en bateau comme en train.",
-      "sleep": "À Cologne, ou au bord du fleuve à Bacharach ou Boppard.",
+      "summary": "Une cathédrale gothique immense qui veille sur le Rhin, puis une vallée classée à l'Unesco, ses vignes en terrasses et ses châteaux perchés. Un voyage au fil de l'eau, en bateau comme en train.",
+      "sleep": "À Cologne, près de la cathédrale, ou à Coblence, au confluent de la Moselle. Pour la vallée, au bord du fleuve à Bacharach ou Boppard.",
       "see": [
         {
           "name": "La cathédrale de Cologne",
-          "note": "Grimpe les 533 marches de la tour sud pour la vue. Tes mollets s'en souviendront."
+          "note": "Classée à l'Unesco, achevée en 1880 selon les plans médiévaux, elle garde la châsse des Rois mages. Grimpe les 533 marches de l'escalier en colimaçon jusqu'à la plateforme panoramique."
         },
         {
           "name": "La croisière Coblence-Bingen",
-          "note": "La portion classée à l'Unesco, avec au passage le rocher de la Lorelei. Châteaux et vignes défilent."
+          "note": "La vallée du Rhin moyen, classée à l'Unesco entre Coblence et Rüdesheim. Vignes en terrasses, châteaux perchés et rocher de la Lorelei défilent sous tes yeux."
         },
         {
           "name": "Le château d'Eltz",
-          "note": "Caché dans une forêt près de la Moselle, comme sorti d'un conte."
+          "note": "Dans les collines au-dessus de la Moselle, entre Coblence et Trèves, il se dresse sur un éperon que l'Elzbach entoure sur trois côtés. Il appartient toujours à une branche de la famille d'Eltz."
+        },
+        {
+          "name": "La forteresse d'Ehrenbreitstein",
+          "note": "À Coblence, elle domine le confluent du Rhin et de la Moselle, face au Deutsches Eck. Un téléphérique y monte depuis la ville en traversant le Rhin."
         }
       ],
       "hidden": [
         {
           "name": "Bacharach",
-          "note": "Un village de maisons à colombages au bord du fleuve, tout simplement charmant."
+          "note": "Un village de maisons à colombages au bord du fleuve, en partie ceint de remparts. Passe voir les ruines gothiques de la chapelle Werner, puis lève les yeux vers le château de Stahleck, devenu auberge de jeunesse."
+        },
+        {
+          "name": "La Marksburg",
+          "note": "Au-dessus de Braubach, l'un des deux seuls châteaux perchés entre Bingen et Coblence à n'avoir jamais été détruits. Il se visite et abrite le siège de l'association allemande des châteaux."
         }
       ],
-      "eat": "La kölsch, la bière de Cologne servie en petits verres, et le riesling local.",
-      "getAround": "Train le long des deux rives, et bateaux de ligne.",
-      "tip": "Le bon combo : descends le fleuve en bateau, remonte en train.",
+      "eat": "La kölsch, la bière de Cologne, servie dans un verre étroit de 20 cl, la Stange, par des serveurs qu'on appelle Köbes. Dans la vallée, le riesling, le cépage le plus planté du Rhin moyen.",
+      "getAround": "Le train longe les deux rives : à gauche, la ligne Cologne, Bonn, Coblence, Bingen, Mayence, à droite, celle de Cologne à Wiesbaden par Rüdesheim. Des bateaux de croisière parcourent aussi la vallée.",
+      "tip": "Le bon combo : descends la vallée en bateau, puis remonte en train par l'une des deux rives.",
       "photo": {
         "src": "/images/destinations/allemagne/rhin.jpg",
         "alt": "La cathédrale de Cologne et le pont Hohenzollern sur le Rhin au crépuscule",
@@ -358,6 +385,7 @@
     },
     {
       "slug": "foret-noire",
+      "index": true,
       "name": "La Forêt-Noire (Fribourg, Baden-Baden)",
       "nights": "3 nuits",
       "for": [
@@ -369,33 +397,38 @@
       "see": [
         {
           "name": "Fribourg-en-Brisgau",
-          "note": "Une cathédrale gothique veille sur la vieille ville, parcourue de bächle, de petits canaux ouverts le long des trottoirs. Regarde où tu mets les pieds."
+          "note": "Une cathédrale gothique en grès rouge veille sur la vieille ville, parcourue de Bächle, de petites rigoles d'eau le long des rues. Monte au Schlossberg pour la vue sur la ville."
         },
         {
           "name": "Le Titisee et le Feldberg",
-          "note": "Le Titisee est l'un des lacs les plus fréquentés du massif, pour la baignade et la planche à voile. Juste à côté, le Feldberg est le point culminant de la Forêt-Noire."
+          "note": "Un lac glaciaire très fréquenté, pour la baignade, la voile et la planche à voile. Juste à côté, le Feldberg est le point culminant de la Forêt-Noire."
         },
         {
           "name": "Les cascades de Triberg",
-          "note": "Des chutes d'eau en pleine forêt, parmi les sites préférés des visiteurs du massif."
+          "note": "En pleine forêt, la Gutach dévale sept grands paliers, l'une des plus hautes chutes d'Allemagne. Un des sites les plus visités du massif."
+        },
+        {
+          "name": "Baden-Baden",
+          "note": "Au bord nord-ouest du massif, la ville thermale fait partie des grandes villes d'eaux d'Europe, classées à l'Unesco en 2021. Thermes, Kurhaus et parc de la Lichtentaler Allee."
         }
       ],
       "hidden": [
         {
           "name": "Le parc national de la Forêt-Noire",
-          "note": "Créé en 2014, c'est le premier parc national du Bade-Wurtemberg. Au nord du massif, la forêt y est laissée à elle-même."
+          "note": "Créé en 2014, c'est le premier parc national du Bade-Wurtemberg, sur la crête nord du massif. Autour du Ruhestein, forêts et petits lacs comme le Wildsee."
         },
         {
           "name": "Le musée allemand de l'horlogerie",
-          "note": "À Furtwangen, pour tout comprendre des pendules à coucou, l'emblème de la région."
+          "note": "Au centre de Furtwangen, une vaste collection d'horloges, dont les premières pendules à coucou du XVIIIe siècle. Pour tout comprendre de l'emblème de la région."
         }
       ],
-      "eat": "Le gâteau Forêt-Noire, au chocolat, à la crème, aux cerises acides et au kirsch, et le jambon de la Forêt-Noire.",
-      "getAround": "Train jusqu'à Fribourg ou Baden-Baden, puis voiture pour les lacs et les villages. La ligne de la Forêt-Noire traverse aussi le massif, d'Offenbourg à Singen.",
-      "tip": "Baden-Baden est connue pour ses thermes : glisse un maillot dans ton sac. En été, arrive tôt au Titisee, très fréquenté."
+      "eat": "Le gâteau Forêt-Noire, au chocolat, à la crème, aux cerises acides et au kirsch. Le jambon de la Forêt-Noire, né dans la région, et le kirschwasser, l'eau-de-vie de cerise.",
+      "getAround": "Train jusqu'à Fribourg ou Baden-Baden, puis voiture pour les lacs et les villages. La ligne de la Forêt-Noire traverse aussi le massif, d'Offenbourg à Singen, par des dizaines de tunnels.",
+      "tip": "En randonnée, surtout au printemps et en été, protège-toi des tiques : l'encéphalite à tiques est signalée. Et glisse un maillot dans ton sac pour les thermes."
     },
     {
       "slug": "dresde-suisse-saxonne",
+      "index": true,
       "name": "Dresde et la Suisse saxonne",
       "nights": "2 à 3 nuits",
       "for": [
@@ -403,37 +436,42 @@
         "tous"
       ],
       "summary": "Des coupoles baroques au bord de l'Elbe, puis des tours de grès qui surgissent de la forêt. On surnomme Dresde la Florence de l'Elbe : une belle étape entre Berlin et Prague.",
-      "sleep": "Dans la vieille ville de Dresde, près de la Frauenkirche, ou à Bad Schandau pour être au cœur de la Suisse saxonne.",
+      "sleep": "Dans la vieille ville de Dresde, près de la Frauenkirche. Dans la Suisse saxonne, à Rathen, au pied de la Bastei, ou à Bad Schandau, sur la ligne du S-Bahn.",
       "see": [
         {
           "name": "La Frauenkirche",
-          "note": "Détruite par les bombardements de février 1945, l'église a été rebâtie et achevée en 2004. Sa coupole domine à nouveau la vieille ville."
+          "note": "Détruite par les bombardements de février 1945, l'église est restée en ruine près d'un demi-siècle. Rebâtie, elle a été reconsacrée en 2005, et sa coupole domine à nouveau la vieille ville."
         },
         {
           "name": "Le Zwinger et le Semperoper",
-          "note": "Le Zwinger, ensemble baroque, et le Semperoper, l'opéra de la ville, à quelques pas l'un de l'autre au cœur de Dresde."
+          "note": "Le Zwinger, ensemble baroque de Pöppelmann avec ses jardins, abrite la galerie des maîtres anciens et la collection de porcelaine. Le Semperoper, l'opéra de Gottfried Semper, est juste à côté."
         },
         {
           "name": "La Bastei",
-          "note": "Dans la Suisse saxonne, un pont de pierre relie des pitons de grès au-dessus de l'Elbe. La vue plonge sur la vallée et le parc national."
+          "note": "Un pont de grès à sept arches enjambe un ravin, sur des rochers dressés au-dessus de l'Elbe. C'est l'emblème du parc national de la Suisse saxonne, à rejoindre depuis Rathen."
+        },
+        {
+          "name": "La Voûte verte",
+          "note": "Au château de Dresde, le trésor des princes de Saxe, ouvert au public par Auguste le Fort. Pour la Voûte verte historique, achète ton billet à l'avance, pour un créneau précis."
         }
       ],
       "hidden": [
         {
           "name": "La forteresse de Königstein",
-          "note": "Une forteresse posée sur un plateau rocheux au-dessus de l'Elbe, l'un des grands repères de la Suisse saxonne."
+          "note": "Au-dessus de la petite ville de Königstein, une forteresse posée sur une montagne tabulaire, l'une des plus grandes d'Europe. C'est aujourd'hui un musée d'histoire militaire en plein air."
         },
         {
           "name": "La terrasse de Brühl",
-          "note": "Surnommée le balcon de l'Europe, elle longe l'Elbe en surplomb, en plein centre de Dresde. Parfaite au coucher du soleil."
+          "note": "Surnommée le balcon de l'Europe, elle longe l'Elbe en surplomb, en plein centre de Dresde, devant l'Académie des beaux-arts."
         }
       ],
-      "eat": "Le stollen de Dresde, un pain de Noël aux fruits, vendu sur le Striezelmarkt, le marché de Noël de la ville.",
-      "getAround": "Dresde se visite à pied. Pour la Suisse saxonne, le S-Bahn S1 relie Dresde à Bad Schandau et Schöna, le long de l'Elbe.",
+      "eat": "Le stollen de Dresde, pain de Noël aux fruits secs et aux épices, poudré de sucre, fabriqué dans la ville. Il est à l'honneur sur le Striezelmarkt, l'un des premiers vrais marchés de Noël, sur l'Altmarkt.",
+      "getAround": "Dresde se visite à pied. Pour la Suisse saxonne, le S-Bahn S1 relie Dresde à Pirna, Bad Schandau et Schöna, puis longe l'Elbe.",
       "tip": "Viens en décembre pour le Striezelmarkt. Dans la Suisse saxonne, prends de bonnes chaussures : les sentiers grimpent entre les rochers."
     },
     {
       "slug": "route-romantique",
+      "index": true,
       "name": "La Route romantique (Würzburg, Rothenburg)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -445,24 +483,32 @@
       "see": [
         {
           "name": "Rothenburg ob der Tauber",
-          "note": "Une vieille ville médiévale très bien conservée, l'une des rares d'Allemagne aux remparts intacts. Monte à la tour de l'hôtel de ville pour la vue."
+          "note": "Une vieille ville médiévale très bien conservée, l'une des rares d'Allemagne aux remparts intacts. Monte à la tour de l'hôtel de ville : la vue embrasse presque toute la ville."
         },
         {
           "name": "La Résidence de Würzburg",
-          "note": "Le palais des princes-évêques, signé Balthasar Neumann et classé par l'UNESCO avec ses jardins. Lève les yeux dans l'escalier, sous l'immense fresque de Tiepolo."
+          "note": "Le palais des princes-évêques, signé Balthasar Neumann et classé à l'Unesco avec ses jardins. Lève les yeux dans l'escalier : Tiepolo y a peint les quatre continents au plafond."
         },
         {
           "name": "Dinkelsbühl",
-          "note": "Une ancienne ville libre impériale, toujours entourée de ses murs et de ses tours médiévales, sur la partie nord de la route."
+          "note": "Une ancienne ville libre impériale, toujours entourée de ses murs et de ses tours médiévales, sur la partie nord de la route. Entre dans l'église Saint-Georges, de style gothique."
+        },
+        {
+          "name": "Augsbourg et la Fuggerei",
+          "note": "À Augsbourg, la Fuggerei, fondée en 1516 par Jakob Fugger, est la plus ancienne cité d'habitat social encore habitée au monde. Un logement y est ouvert en musée."
         }
       ],
       "hidden": [
         {
           "name": "Nördlingen",
           "note": "Une ville aux remparts intacts, bâtie dans le Ries, un cratère creusé par une météorite. Le clocher de l'église Saint-Georges, le Daniel, est taillé dans une roche née de l'impact."
+        },
+        {
+          "name": "L'église de Wies",
+          "note": "Près de Steingaden, au pied des Alpes, une église de pèlerinage rococo des frères Zimmermann, classée à l'Unesco. Une halte sur la fin de la route, avant Füssen."
         }
       ],
-      "eat": "Les Schneeballen de Rothenburg, des boules de pâte frite couvertes de sucre ou de chocolat, et le vin de Franconie, souvent un silvaner, dans sa bouteille typique, le Bocksbeutel.",
+      "eat": "Les Schneeballen de Rothenburg, des boules de pâte frite couvertes de sucre ou de chocolat. Et le vin de Franconie, dont le silvaner, cépage historique de la région, dans sa bouteille ronde et plate, le Bocksbeutel.",
       "getAround": "La voiture est le plus simple pour suivre la route de Würzburg à Füssen et t'arrêter dans chaque ville.",
       "tip": "La route se termine à Füssen : enchaîne avec Neuschwanstein et les Alpes bavaroises."
     },
