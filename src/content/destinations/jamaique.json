@@ -23,7 +23,7 @@
   },
   "summary": "La Jamaïque se visite de décembre à avril, en dehors de la saison cyclonique. Pas de visa pour 30 jours, mais le formulaire gratuit C5 est obligatoire avant le départ. Côté sécurité, on ne va pas te mentir : tout le pays est en vigilance renforcée, Spanish Town est formellement déconseillée et l'ambassade a des capacités d'aide limitées. Ce qui t'attend ? Les plages de Negril, la côte verte de Port Antonio et le café des Blue Mountains.",
   "intro": [
-    "La Jamaïque, ce sont des plages de sable blanc, des cascades et des montagnes de brume et de café. À Negril, 11 km de sable bordent des eaux turquoise, et les falaises s'embrasent au coucher du soleil. Au nord-est, Port Antonio déroule la côte la plus verte et la plus sauvage de l'île, entre lagons, rivières et criques sous les palmiers. Plus haut, les Blue Mountains font pousser le célèbre café, et la côte nord, de Montego Bay à Ocho Rios, concentre le cœur du tourisme jamaïcain.",
+    "La Jamaïque, ce sont des plages de sable blanc, des cascades et des montagnes de brume et de café. À Negril, Seven Mile Beach borde la côte ouest et les falaises du West End filent jusqu'au phare. Au nord-est, Port Antonio déroule la côte la plus verte et la plus sauvage de l'île, entre lagons, rivières et criques sous les palmiers. Plus haut, les Blue Mountains font pousser le célèbre café, et la côte nord, de Montego Bay à Ocho Rios, concentre le cœur du tourisme jamaïcain.",
     "Pars de décembre à avril, en dehors de la saison cyclonique. Pas de visa pour un séjour touristique de 30 jours, mais le formulaire C5, gratuit, est obligatoire avant le départ : remplis-le sur le site officiel jamaïcain. Côté sécurité, on ne va pas te mentir : tout le pays est en vigilance renforcée, Spanish Town est formellement déconseillée et l'ambassade a des capacités d'aide limitées. À Kingston, ne marche pas de nuit, et préfère les VTC ou les taxis officiels.",
     "Pour un premier voyage, dix jours permettent d'enchaîner Negril, à l'arrivée à Montego Bay, puis Treasure Beach sur la côte sud et Port Antonio. Avec une semaine et l'envie de marcher, combine plutôt les Blue Mountains et la côte verte. Ce guide te donne, étape par étape, les lieux à voir, les coins plus discrets et les infos pratiques pour dormir, manger et te déplacer."
   ],
@@ -141,41 +141,51 @@
   "cities": [
     {
       "slug": "negril",
+      "index": true,
       "name": "Negril",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une plage de 11 km de sable blanc baignée d'eaux turquoise, et des falaises qui s'embrasent au coucher du soleil. Le décor est planté pour lâcher prise.",
+      "summary": "Seven Mile Beach déroule son sable sur la côte ouest, et les falaises du West End filent jusqu'au phare. Le décor est planté pour lâcher prise, juste après l'arrivée à Montego Bay.",
       "story": [
-        "Ici, le décor est planté pour lâcher prise : une plage de 11 km de sable blanc baignée d'eaux turquoise, et des falaises qui s'embrasent au coucher du soleil. Seven Mile Beach, c'est la plage emblématique, celle qu'on voit sur toutes les photos. Et en vrai, c'est encore mieux. Le soir, rejoins le Rick's Café pour le coucher de soleil sur les falaises, un moment suspendu. Des sauts dans la mer y ont causé des accidents graves : regarde, mais ne saute pas.",
-        "Dans le sud-ouest, les YS Falls dévalent en paliers, un spectacle rafraîchissant. Et pour changer de rythme, file sur la côte sud jusqu'à Treasure Beach, un village de pêcheurs tout calme où le temps semble ralentir."
+        "Ici, le décor est planté pour lâcher prise, juste après l'arrivée à Montego Bay. Seven Mile Beach déroule son sable sur un cordon de la côte ouest : malgré son nom, elle ne fait pas tout à fait sept miles. Au large, le parc marin de Negril protège les récifs, parfaits pour le snorkeling.",
+        "Les falaises du West End filent jusqu'au phare de Negril, au bout de West End Road, aussi appelée Lighthouse Road : un phare de conception belge, et depuis la pointe ouest, la vue s'ouvre sur la mer. Sur une terrasse du West End, au Rick's Café, certains sautent dans la mer, mais France Diplomatie signale des accidents graves : regarde, et ne saute pas. Pour une sortie à la journée, file aux YS Falls, les chutes de la rivière Y.S., dans la paroisse voisine de Saint Elizabeth.",
+        "En retrait de la plage, à l'est, le Great Morass est un marais traversé par la rivière Negril, où la Royal Palm Reserve protège zones humides et forêt. Et dans la paroisse de Saint Elizabeth, Treasure Beach aligne cinq criques et leurs hameaux de pêcheurs, sans complexe tout compris ni grand hôtel : c'est le berceau du tourisme communautaire."
       ],
-      "sleep": "Sur Seven Mile Beach ou sur les falaises (West End).",
+      "sleep": "Le long de Seven Mile Beach, ou sur les falaises du West End, où les hôtels offrent plus d'intimité.",
       "see": [
         {
           "name": "Seven Mile Beach",
-          "note": "La plage emblématique, celle qu'on voit sur toutes les photos. Et en vrai, c'est encore mieux."
+          "note": "La grande plage de la côte ouest, sur un cordon de sable. Malgré son nom, elle ne fait pas tout à fait sept miles. Au large, le parc marin de Negril protège les récifs, parfaits pour le snorkeling."
         },
         {
           "name": "Le Rick's Café",
-          "note": "Le coucher de soleil sur les falaises, un moment suspendu. Des sauts dans la mer ont causé des accidents graves : regarde, mais ne saute pas."
+          "note": "Une terrasse du West End d'où certains sautent dans la mer. France Diplomatie signale des accidents graves : regarde, mais ne saute pas."
         },
         {
           "name": "Les YS Falls",
-          "note": "Des cascades en paliers, dans le sud-ouest. Un spectacle rafraîchissant."
+          "note": "Les chutes de la rivière Y.S., dans la paroisse voisine de Saint Elizabeth. Une sortie à la journée depuis Negril."
+        },
+        {
+          "name": "Le phare de Negril",
+          "note": "Au bout de West End Road, aussi appelée Lighthouse Road, un phare de conception belge veille sur les falaises. Depuis la pointe ouest, la vue s'ouvre sur la mer."
         }
       ],
       "hidden": [
         {
           "name": "Treasure Beach",
-          "note": "Un village de pêcheurs tout calme sur la côte sud, où le temps semble ralentir."
+          "note": "Cinq criques et leurs hameaux de pêcheurs, dans la paroisse de Saint Elizabeth. Pas de complexe tout compris ni de grand hôtel, mais de petites maisons d'hôtes : le berceau du tourisme communautaire."
+        },
+        {
+          "name": "Le Great Morass et la Royal Palm Reserve",
+          "note": "En retrait de la plage, à l'est, un marais traversé par la rivière Negril. La Royal Palm Reserve y protège zones humides et forêt."
         }
       ],
-      "eat": "Le jerk chicken (poulet mariné épicé) et l'ackee and saltfish.",
-      "getAround": "Taxis officiels et chauffeurs.",
-      "tip": "Sur la plage, les sollicitations peuvent être insistantes : un « non merci » poli, et tu passes ton chemin.",
+      "eat": "Le jerk chicken, poulet mariné aux épices et grillé, et l'ackee and saltfish, le plat national.",
+      "getAround": "Taxis officiels à plaques rouges réservés par l'hôtel, ou VTC commandés par application. Entre les villes, des bus de compagnies établies. Évite les taxis de route et les minibus.",
+      "tip": "Préfère les plages privées : selon France Diplomatie, les plages publiques ne sont pas sûres, surtout la nuit. Évite aussi de courir sans compagnie à l'aube ou au crépuscule.",
       "photo": {
         "src": "/images/destinations/jamaique/negril.jpg",
         "alt": "La plage de sable de Negril et ses eaux turquoise",
@@ -188,41 +198,51 @@
     },
     {
       "slug": "port-antonio",
+      "index": true,
       "name": "Port Antonio et la côte nord-est",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "La côte la plus verte et la plus sauvage de l'île, entre lagons, rivières et criques bordées de palmiers. Le coin parfait pour une parenthèse nature, loin de l'agitation.",
+      "summary": "Port Antonio et ses deux ports servent de base pour la côte de Portland, entre lagons, rivières et criques. Le coin parfait pour une parenthèse nature, à l'autre bout de l'île.",
       "story": [
-        "Changement d'ambiance sur la côte la plus verte et la plus sauvage de l'île, entre lagons, rivières et criques bordées de palmiers : le coin parfait pour une parenthèse nature, loin de l'agitation. Le Blue Lagoon est un lagon profond aux eaux turquoise, d'un bleu presque irréel. Non loin, Frenchman's Cove est une crique de sable où une rivière vient se jeter dans la mer, sous les palmiers.",
-        "Pour une journée au fil de l'eau, descends le Rio Grande en radeau de bambou : un raftman local tient la barre, tu n'as plus qu'à te laisser porter. Et pour finir dans la fraîcheur, les Reach Falls tombent en pleine forêt, dans un écrin de verdure."
+        "Changement d'ambiance : Port Antonio et ses deux ports servent de base pour la côte de Portland, entre lagons, rivières et criques. Le Blue Lagoon doit sa couleur bleue à sa grande profondeur. Frenchman's Cove, crique de sable à l'écart, a servi de décor aux deux adaptations de Sa Majesté des mouches au cinéma.",
+        "Le Rio Grande, une des grandes rivières de l'île, se descend surtout en radeau de bambou, au fil de l'eau. À l'est de Port Antonio, Boston Bay a une plage publique qui attire les surfeurs, chose rare en Jamaïque, et des étals de jerk : on dit que l'assaisonnement est né ici.",
+        "En ville, la péninsule de Titchfield sépare les deux ports : c'est là qu'on a commencé à bâtir le fort George au XVIIIe siècle, face à Navy Island, l'île qu'acheta Errol Flynn. Aux abords de la ville, les ruines de Folly Mansion ont servi de décor au clip Fu-Gee-La des Fugees."
       ],
-      "sleep": "Autour de Port Antonio.",
+      "sleep": "À Port Antonio, base pratique pour rayonner le long de la côte de Portland, du Blue Lagoon à Boston Bay.",
       "see": [
         {
           "name": "Le Blue Lagoon",
-          "note": "Un lagon profond aux eaux turquoise, d'un bleu presque irréel."
+          "note": "Un lagon très profond, et c'est cette profondeur qui lui donne sa couleur bleue."
         },
         {
           "name": "Frenchman's Cove",
-          "note": "Une crique de sable où une rivière vient se jeter dans la mer, sous les palmiers."
+          "note": "Une crique de sable à l'écart, qui a servi de décor aux deux adaptations de Sa Majesté des mouches au cinéma."
         },
         {
           "name": "La descente du Rio Grande en radeau de bambou",
-          "note": "Un raftman local tient la barre : tu n'as plus qu'à te laisser porter au fil de l'eau."
+          "note": "Une des grandes rivières de l'île, dans la paroisse de Portland. On la descend surtout en radeau de bambou, au fil de l'eau."
+        },
+        {
+          "name": "Boston Bay",
+          "note": "À l'est de Port Antonio, une plage publique qui attire les surfeurs, chose rare en Jamaïque, et des étals de jerk : on dit que l'assaisonnement est né ici."
         }
       ],
       "hidden": [
         {
-          "name": "Les Reach Falls",
-          "note": "Des cascades en pleine forêt, dans un écrin de verdure."
+          "name": "La péninsule de Titchfield",
+          "note": "Le promontoire qui sépare les deux ports de la ville, où l'on a commencé à bâtir le fort George au XVIIIe siècle. En face, Navy Island, l'île qu'acheta Errol Flynn."
+        },
+        {
+          "name": "Les ruines de Folly Mansion",
+          "note": "Les ruines d'une grande demeure, aux abords de Port Antonio. Les Fugees y ont tourné des scènes de leur clip Fu-Gee-La."
         }
       ],
-      "eat": "Le jerk de Boston Bay, berceau de cette cuisine.",
-      "getAround": "Chauffeur ou voiture ; la route est longue depuis Montego Bay.",
-      "tip": "Ocho Rios et les Dunn's River Falls sont sur la route, mais prépare-toi à la foule.",
+      "eat": "Le jerk de Boston Bay, qui passe pour le berceau de l'assaisonnement, et l'ackee and saltfish. L'aki se mange au restaurant : cueilli trop tôt, il est toxique.",
+      "getAround": "Taxis officiels à plaques rouges ou chauffeur réservé par l'hôtel. France Diplomatie déconseille de conduire pour un court séjour, et plus encore de nuit.",
+      "tip": "De juin à novembre, saison des pluies et des ouragans, des routes peuvent être coupées : suis la météo et les consignes des autorités avant de prendre la route.",
       "photo": {
         "src": "/images/destinations/jamaique/port-antonio.jpg",
         "alt": "Plage de sable et palmiers à Frenchman's Cove, près de Port Antonio",
@@ -243,31 +263,42 @@
       ],
       "summary": "Des montagnes de brume et de café, où l'on grimpe de nuit jusqu'au Blue Mountain Peak pour saluer le lever du soleil. Une étape pour les plus motivés, entre brume et sommets.",
       "story": [
-        "Des montagnes de brume et de café : c'est une étape pour les plus motivés. Le grand moment, c'est le Blue Mountain Peak. On part de nuit pour arriver au sommet au lever du soleil, avec un guide, car les sentiers sont très peu balisés.",
-        "Au retour du sommet, prends le temps de visiter une plantation de café pour goûter le célèbre Blue Mountain coffee là où il pousse. Puis marche dans le jardin botanique de Holywell, dont les sentiers serpentent à travers la forêt, dans la brume."
+        "Des montagnes de brume et de café, pour les plus motivés. Le grand moment, c'est le Blue Mountain Peak, point culminant de l'île : on marche de nuit pour arriver au sommet au lever du soleil, d'où l'on voit les deux côtes et parfois Cuba. Prends un guide, car peu de sentiers sont balisés.",
+        "Le parc national des Blue and John Crow Mountains, près de Kingston, est inscrit à l'Unesco depuis 2015 pour sa nature et sa culture, et abrite l'un des deux seuls habitats connus d'un grand papillon, le Papilio homerus. Sur les pentes pousse le Blue Mountain coffee : visite une plantation de café autour de Mavis Bank ou Hagley Gap, villages de cultivateurs. Le parc de Holywell, lui, a des sentiers bien balisés, à parcourir sans guide.",
+        "Sur la route de Kingston à Buff Bay, Newcastle est une ancienne station militaire britannique d'altitude, créée dans une plantation de café pour éloigner les soldats de la fièvre jaune. Des sentiers en partent vers Catherine's Peak."
       ],
-      "sleep": "En guesthouse, au cœur des montagnes.",
+      "sleep": "À Kingston, dans les quartiers conseillés, ou dans les montagnes, où l'on vient randonner et camper.",
       "see": [
         {
           "name": "Le Blue Mountain Peak",
-          "note": "On part de nuit pour arriver au lever du soleil, avec un guide : les sentiers sont très peu balisés."
+          "note": "Le point culminant de l'île. On marche de nuit pour arriver au lever du soleil, d'où l'on voit les deux côtes et parfois Cuba. Prends un guide : peu de sentiers sont balisés."
         },
         {
           "name": "Une plantation de café",
-          "note": "Pour goûter le célèbre Blue Mountain coffee là où il pousse."
+          "note": "Le Blue Mountain coffee pousse sur les pentes, autour de villages de cultivateurs comme Mavis Bank ou Hagley Gap. Seul le café certifié de la région peut porter ce nom."
         },
         {
-          "name": "Le jardin botanique de Holywell",
-          "note": "Des sentiers qui serpentent à travers la forêt, dans la brume."
+          "name": "Le parc de Holywell",
+          "note": "Selon France Diplomatie, ses sentiers sont bien balisés, contrairement au reste des montagnes où un guide est recommandé."
+        },
+        {
+          "name": "Le parc national des Blue and John Crow Mountains",
+          "note": "Inscrit à l'Unesco en 2015 pour sa nature et sa culture, il couvre l'est de l'île, près de Kingston. C'est l'un des deux seuls habitats connus d'un grand papillon, le Papilio homerus."
         }
       ],
-      "hidden": [],
+      "hidden": [
+        {
+          "name": "Newcastle",
+          "note": "Une ancienne station militaire britannique d'altitude, créée dans une plantation de café pour éloigner les soldats de la fièvre jaune, sur la route de Kingston à Buff Bay. Des sentiers y partent vers Catherine's Peak."
+        }
+      ],
       "eat": "Le café Blue Mountain, savouré à la source.",
-      "getAround": "Chauffeur depuis Kingston (route étroite).",
+      "getAround": "Avec un chauffeur depuis Kingston : la route de Kingston à Buff Bay traverse le parc et passe par Newcastle.",
       "tip": "Le musée Bob Marley à Kingston, c'est de jour, en taxi, et on ne marche pas le soir."
     },
     {
       "slug": "cote-nord",
+      "index": true,
       "name": "La côte nord (Montego Bay, Ocho Rios)",
       "nights": "3 nuits",
       "for": [
@@ -276,8 +307,9 @@
       ],
       "summary": "Des plages, des resorts et des cascades qui dévalent jusqu'à la mer : c'est sur cette côte que bat le cœur du tourisme jamaïcain. Montego Bay est souvent ta porte d'entrée, Ocho Rios ta pause cascades.",
       "story": [
-        "C'est sur cette côte que bat le cœur du tourisme jamaïcain, entre plages, resorts et cascades qui dévalent jusqu'à la mer. Montego Bay est souvent ta porte d'entrée. Sa plage, Doctor's Cave Beach, fait partie du parc marin protégé de la baie : de quoi te baigner sans quitter la ville. Sur les hauteurs, Rose Hall, maison de plantation géorgienne devenue musée, regarde la côte et rappelle le passé sucrier de la région.",
-        "Ocho Rios, c'est ta pause cascades. Tout près, les Dunn's River Falls descendent en terrasses, comme un escalier géant, jusqu'à la mer des Caraïbes. On les remonte en chaîne humaine, derrière un guide. Et au sud de la ville, Fern Gully suit un ancien lit de rivière au fond d'une gorge, entre des centaines de variétés de fougères."
+        "C'est sur cette côte que bat le cœur du tourisme jamaïcain, entre plages, resorts et cascades qui dévalent jusqu'à la mer. Montego Bay est souvent ta porte d'entrée. Doctor's Cave Beach, la plage d'un club privé, fait partie du parc marin protégé de la baie : de quoi te baigner sans quitter la ville, sur une plage privée comme le conseille France Diplomatie. Sur les hauteurs, Rose Hall, maison de plantation géorgienne devenue musée, regarde la côte et rappelle le passé sucrier de la région.",
+        "Ocho Rios, c'est ta pause cascades. Tout près, les Dunn's River Falls descendent en terrasses, comme un escalier géant, jusqu'à la mer des Caraïbes, et on les remonte en chaîne humaine, derrière un guide. Toujours sur la côte nord, les Green Grotto Caves cachent un lac souterrain limpide : refuge d'esclaves en fuite, elles ont servi de décor à un James Bond, Vivre et laisser mourir.",
+        "Près d'Ocho Rios, Fern Gully suit un ancien lit de rivière au fond d'une gorge rocheuse, entre des centaines de variétés de fougères. Sur les hauteurs de Saint Mary, près de Port Maria, Firefly, la maison de Noël Coward devenue musée, regarde la côte, et l'écrivain repose dans son jardin."
       ],
       "sleep": "À Montego Bay, dans les quartiers du front de mer, à Ocho Rios ou dans les resorts de la côte entre les deux.",
       "see": [
@@ -287,17 +319,25 @@
         },
         {
           "name": "Doctor's Cave Beach",
-          "note": "La plage de Montego Bay, qui fait partie du parc marin protégé de la baie. Pour une baignade sans quitter la ville."
+          "note": "La plage d'un club privé de Montego Bay, au sein du parc marin protégé de la baie. Pour te baigner sans quitter la ville, sur une plage privée, comme le conseille France Diplomatie."
         },
         {
           "name": "Rose Hall",
           "note": "Une maison de plantation géorgienne devenue musée, avec vue sur la côte de Montego Bay. Elle rappelle le passé sucrier de la région."
+        },
+        {
+          "name": "Les Green Grotto Caves",
+          "note": "Des grottes de la côte nord ouvertes au public, avec un lac souterrain limpide. Refuge d'esclaves en fuite, elles ont servi de décor à un James Bond, Vivre et laisser mourir."
         }
       ],
       "hidden": [
         {
           "name": "Fern Gully",
-          "note": "Au sud d'Ocho Rios, une route qui suit un ancien lit de rivière au fond d'une gorge, entre des centaines de variétés de fougères."
+          "note": "Près d'Ocho Rios, une route qui suit un ancien lit de rivière au fond d'une gorge rocheuse, entre des centaines de variétés de fougères."
+        },
+        {
+          "name": "Firefly",
+          "note": "Sur les hauteurs de Saint Mary, près de Port Maria, la maison de Noël Coward, devenue musée, regarde la côte. L'écrivain repose dans le jardin."
         }
       ],
       "eat": "Le jerk, poulet ou porc mariné aux épices et grillé, et l'ackee and saltfish, le plat national.",
