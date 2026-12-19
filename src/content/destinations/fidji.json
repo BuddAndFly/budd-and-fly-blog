@@ -24,7 +24,7 @@
   "summary": "Plus de 300 îles, l'accueil « bula » des villages et des récifs coralliens : les Fidji, on ne les oublie pas. Viens de mai à octobre, en saison sèche, car de novembre à avril, c'est la saison des cyclones. Le visa de tourisme est gratuit à l'arrivée pour 4 mois maximum, avec un passeport valable 6 mois au-delà et un billet retour.",
   "intro": [
     "Plus de 300 îles, l'accueil « bula » des villages et des récifs coralliens : les Fidji, on ne les oublie pas. Dans les Yasawa, tu passes d'île en île en bateau, entre plages de sable blanc désertes et lagons cristallins. Les Mamanuca, tout près de Nadi, offrent leurs îlots de carte postale et du surf de classe mondiale. Taveuni, « l'île jardin », joue la carte des cascades et des coraux.",
-    "Viens de mai à octobre, en saison sèche : de novembre à avril, c'est la saison des cyclones. Le visa de tourisme est gratuit à l'arrivée, pour 4 mois maximum, avec un passeport valable 6 mois au-delà, des justificatifs de séjour et un billet retour. L'archipel est paisible, mais l'ambassade de France a des capacités d'aide limitées : vérifie ton assurance. Une sécheresse liée à El Niño impose aussi des restrictions d'eau, surtout dans le nord et les îles éloignées.",
+    "Viens de mai à octobre, en saison sèche : de novembre à avril, c'est la saison des cyclones. Le visa de tourisme est gratuit à l'arrivée, pour 4 mois maximum, avec un passeport valable 6 mois au-delà, des justificatifs de séjour et un billet retour. La criminalité est en hausse, avec des agressions signalées la nuit à Nadi et à Suva, et l'ambassade de France a des capacités d'aide limitées : vérifie ton assurance. Une sécheresse liée à El Niño impose aussi des restrictions d'eau, surtout dans le nord et les îles éloignées.",
     "Pour un premier voyage, compte douze jours : arrivée à Nadi, six jours d'île en île dans les Yasawa, puis la fin du séjour dans les Mamanuca. Ce guide te donne pour chaque étape les lieux à voir, les moments à part, où dormir et comment rejoindre les îles."
   ],
   "whenIntro": "Aux Fidji, l'année se partage en deux : la saison sèche, de mai à octobre, et la saison chaude et humide, de novembre à avril, celle des cyclones.",
@@ -140,6 +140,7 @@
   "cities": [
     {
       "slug": "yasawa",
+      "index": true,
       "name": "Les îles Yasawa",
       "nights": "5 nuits",
       "for": [
@@ -148,33 +149,42 @@
       ],
       "summary": "Une chaîne d'îles volcaniques aux plages de sable blanc désertes, à parcourir en bateau, d'île en île. Le rêve à l'état pur.",
       "story": [
-        "Une chaîne d'îles volcaniques aux plages de sable blanc désertes, à parcourir en bateau, d'île en île. Le rêve à l'état pur. Commence par le Blue Lagoon de Nanuya Lailai, pour du snorkeling dans une eau cristalline où chaque coup de palme révèle un nouveau trésor. Puis rejoins les grottes de Sawa-i-Lau : ici, on se baigne carrément dans une grotte calcaire.",
-        "De mai à octobre, près de Drawaqa, tu peux nager avec les raies manta et glisser dans l'eau aux côtés de ces géantes. Un moment fort. Pour un vrai moment de partage, prévois aussi une visite de village, avec une cérémonie du kava. Pense à une tenue couvrante."
+        "Une chaîne d'îles volcaniques, des plages de sable blanc désertes, et le bateau pour passer de l'une à l'autre. Commence par les grottes de Sawa-i-Lau : deux cavernes calcaires et leurs bassins d'eau de mer. La première reçoit la lumière par une ouverture naturelle, la seconde ne s'atteint qu'en passant sous l'eau.",
+        "De mai à octobre, le chenal peu profond de Drawaqa accueille les raies manta. Elles sont protégées, alors tu nages avec un guide, et la rencontre n'est jamais garantie. Nanuya Lailai, elle, fait face à Nanuya Levu, l'île privée du film « Le Lagon bleu », tourné en 1980, dont seul un étroit chenal la sépare. Waya, elle, est boisée et pleine de sources, avec quatre villages et le point culminant de l'archipel, à gravir en randonnée guidée si tu as de bonnes jambes.",
+        "Pour un moment de partage, de nombreux resorts organisent la visite d'un village ou d'une école, avec une cérémonie du kava. Glisse un sulu ou un paréo dans ton sac pour couvrir tes jambes. Et pour l'eau, file à Nacula, île vallonnée du nord aux quatre villages, dont les lagons turquoise font le bonheur des amateurs de snorkeling et de plongée."
       ],
-      "sleep": "En éco-lodge ou en bungalow, les pieds dans le sable.",
+      "sleep": "Dans l'un des resorts ouverts sur les îles depuis l'arrivée du tourisme, des adresses pour petits budgets, comme sur Tavewa, aux plus luxueuses.",
       "see": [
         {
-          "name": "Le Blue Lagoon de Nanuya Lailai",
-          "note": "Du snorkeling dans une eau cristalline, où chaque coup de palme révèle un nouveau trésor."
-        },
-        {
           "name": "Les grottes de Sawa-i-Lau",
-          "note": "Ici, on se baigne carrément dans une grotte calcaire. Une expérience hors du commun."
+          "note": "Deux cavernes calcaires et leurs bassins d'eau de mer : la première est éclairée par une ouverture naturelle, la seconde ne s'atteint que par un passage sous l'eau."
         },
         {
           "name": "La nage avec les raies manta",
-          "note": "Près de Drawaqa, de mai à octobre, tu glisses dans l'eau aux côtés de ces géantes. Un moment fort."
+          "note": "Dans le chenal peu profond de Drawaqa, de mai à octobre. Les raies sont protégées : on y va avec un guide, et la rencontre n'est jamais garantie."
+        },
+        {
+          "name": "Nanuya Lailai, face à l'île du « Lagon bleu »",
+          "note": "Un étroit chenal la sépare de Nanuya Levu, l'île privée où fut tourné le film « Le Lagon bleu » en 1980."
+        },
+        {
+          "name": "L'île de Waya",
+          "note": "Boisée et riche en sources, avec quatre villages et le point culminant des Yasawa. Ses sommets se gravissent en randonnée guidée, plutôt pour les bons marcheurs."
         }
       ],
       "hidden": [
         {
           "name": "Une visite de village",
-          "note": "Avec une cérémonie du kava, pour un vrai moment de partage. Prévois une tenue couvrante."
+          "note": "Beaucoup de resorts proposent de visiter un village ou une école, avec une cérémonie du kava. Prévois un sulu ou un paréo pour couvrir tes jambes."
+        },
+        {
+          "name": "L'île de Nacula",
+          "note": "Une île volcanique et vallonnée du nord de l'archipel, avec quatre villages et des lagons turquoise très prisés pour le snorkeling et la plongée."
         }
       ],
-      "eat": "Le kokoda (poisson cru mariné au citron et au coco) et le lovo, cuit sous terre.",
-      "getAround": "Catamaran rapide depuis Port Denarau.",
-      "tip": "Prends des espèces avant de partir : il n'y a aucun distributeur sur les îles.",
+      "eat": "Le kokoda, poisson cru mariné au citron et au lait de coco, et le lovo, festin cuit pendant des heures sur des pierres chaudes recouvertes de terre, avec taro, igname et manioc.",
+      "getAround": "Un catamaran rapide depuis Port Denarau, porte d'entrée des Yasawa, ou l'hydravion et l'hélicoptère pour aller plus vite.",
+      "tip": "Évite les plages isolées : les courants créés par les récifs peuvent y être très forts, et des noyades sont signalées chaque année.",
       "photo": {
         "src": "/images/destinations/fidji/yasawa.jpg",
         "alt": "Une plage de sable blanc sur l'île de Naviti, dans les Yasawa",
@@ -187,6 +197,7 @@
     },
     {
       "slug": "mamanuca",
+      "index": true,
       "name": "Les îles Mamanuca",
       "nights": "3 nuits",
       "for": [
@@ -195,27 +206,41 @@
       ],
       "summary": "Des lagons turquoise, du surf de classe mondiale et des îlots de carte postale, tout près de Nadi. La douceur insulaire à portée de bateau.",
       "story": [
-        "Tout près de Nadi, les Mamanuca alignent lagons turquoise et îlots de carte postale. La douceur insulaire à portée de bateau. Au milieu du lagon, Cloud 9 est une plateforme flottante, pour lézarder entre ciel et eau turquoise.",
-        "L'îlot de Monuriki a servi de décor au film « Seul au monde ». Tom Hanks n'est plus là, rassure-toi. Et pour les surfeurs confirmés, les spots de Cloudbreak offrent des vagues mythiques, réservées aux plus aguerris."
+        "Des lagons turquoise et des îlots de carte postale, tout près de Nadi : les Mamanuca, c'est la douceur insulaire à portée de bateau. Le petit îlot de Monuriki a servi de décor au film « Seul au monde ». Tom Hanks n'est plus là, rassure-toi. Si tu y vas en voilier, la coutume veut qu'on passe d'abord par Yanuya pour offrir le kava au chef.",
+        "Au large de Tavarua, Cloudbreak déroule une gauche puissante sur le récif, que beaucoup de surfeurs rangent parmi les meilleures vagues du monde. Elle est réservée aux confirmés. Malolo, la plus grande île de l'archipel, est volcanique et abrite deux villages et plusieurs resorts. Sa voisine Malolo Lailai, la « petite Malolo » qu'on appelle aussi Plantation Island, est le centre touristique des Mamanuca, avec sa marina et sa piste d'atterrissage.",
+        "Pour un autre visage des îles, va voir Yanuya. Faute d'eau douce, rares sont les Mamanuca à abriter un village de pêcheurs, et celui-ci est connu pour sa poterie. Puis mets la tête sous l'eau à Tokoriki, dont le récif aligne les sites de plongée et de snorkeling."
       ],
-      "sleep": "Sur une île (Mana, Malolo, Beachcomber), avec le lagon pour horizon.",
+      "sleep": "Sur l'une des îles, de Malolo Lailai, centre touristique de l'archipel, à Malolo ou Mana. Il y en a pour tous les budgets, du grand luxe aux adresses pour routards.",
       "see": [
         {
-          "name": "Cloud 9",
-          "note": "Une plateforme flottante posée au milieu du lagon, pour lézarder entre ciel et eau turquoise."
-        },
-        {
           "name": "L'îlot de Monuriki",
-          "note": "Le décor du film « Seul au monde ». Tom Hanks n'est plus là, rassure-toi."
+          "note": "Le décor du film « Seul au monde ». Tom Hanks n'est plus là, rassure-toi. Les plaisanciers passent d'abord par Yanuya pour offrir le kava au chef."
         },
         {
-          "name": "Les spots de surf de Cloudbreak",
-          "note": "Des vagues mythiques, réservées aux surfeurs confirmés."
+          "name": "La vague de Cloudbreak",
+          "note": "Une gauche puissante qui casse sur le récif, au large de Tavarua. Beaucoup de surfeurs la placent parmi les meilleures vagues du monde : réservée aux confirmés."
+        },
+        {
+          "name": "L'île de Malolo",
+          "note": "La plus grande des Mamanuca, une île volcanique avec deux villages et plusieurs resorts."
+        },
+        {
+          "name": "Malolo Lailai",
+          "note": "La « petite Malolo », aussi appelée Plantation Island, est le centre touristique de l'archipel, avec sa marina et sa piste d'atterrissage."
         }
       ],
-      "hidden": [],
-      "eat": "Le poisson grillé des resorts, face à la mer.",
-      "getAround": "Bateaux depuis Port Denarau.",
+      "hidden": [
+        {
+          "name": "Le village de Yanuya",
+          "note": "Faute d'eau douce, rares sont les îles des Mamanuca à abriter un village de pêcheurs. Celui de Yanuya est connu pour sa poterie."
+        },
+        {
+          "name": "Le récif de Tokoriki",
+          "note": "Cette île a son propre récif, riche en sites de plongée et de snorkeling."
+        }
+      ],
+      "eat": "Le poisson cuit à l'étouffée dans des feuilles de taro au lait de coco (fish-in-lolo), et le palusami, jeunes feuilles de taro au coco, au gingembre et au citron vert.",
+      "getAround": "Bateaux depuis Port Denarau, porte d'entrée des Mamanuca, en excursion à la journée ou pour plusieurs nuits. Hydravion, hélicoptère ou petit avion vers Malolo Lailai pour aller plus vite.",
       "tip": "Garde les Mamanuca pour la fin : elles se prêtent très bien à un court séjour avant de rentrer.",
       "photo": {
         "src": "/images/destinations/fidji/mamanuca.jpg",
@@ -229,6 +254,7 @@
     },
     {
       "slug": "taveuni",
+      "index": true,
       "name": "Taveuni",
       "nights": "3 nuits",
       "for": [
@@ -237,33 +263,42 @@
       ],
       "summary": "On l'appelle « l'île jardin » : des montagnes couvertes de forêt, des cascades et les coraux de Rainbow Reef. Pour une parenthèse verte et sauvage.",
       "story": [
-        "On l'appelle « l'île jardin », et elle tient sa promesse : des montagnes couvertes de forêt, des cascades et les coraux de Rainbow Reef. Dans le parc de Bouma, les cascades de Tavoro dévalent la forêt dans un décor d'un vert éclatant. Sous l'eau, le Rainbow Reef t'emmène plonger au milieu des coraux mous, dans un festival de couleurs.",
-        "Sur le 180e méridien, un panneau marque la ligne de changement de date : un pied dans chaque journée, la photo rigolote du voyage. Pour finir, suis le sentier côtier de Lavena, qui longe la côte jusqu'à une cascade se jetant directement dans la mer. Magique."
+        "On l'appelle « l'île jardin », et ses montagnes couvertes de forêt tiennent la promesse. Dans le parc national de Bouma, créé par les clans propriétaires pour protéger la forêt de l'exploitation, coulent les chutes de Bouma, les cascades les plus célèbres des Fidji. Sous l'eau, le Rainbow Reef s'étire dans le détroit de Somosomo, entre Taveuni et Vanua Levu : l'un des sites de plongée les plus réputés du Pacifique Sud, célèbre pour ses coraux mous.",
+        "Petite curiosité géographique : le 180e méridien traverse l'île de part en part. Pas de saut dans le temps pour autant, car la ligne de changement de date fait un détour et toutes les Fidji vivent le même jour. Plus haut, le lac Tagimaucia occupe un cratère volcanique et abrite une fleur rare, la tagimaucia.",
+        "Pour jouer comme les enfants du coin, marche une vingtaine de minutes depuis Waiyevo jusqu'au toboggan naturel de Waitavala, un lit de rivière qui dévale la colline. Et dans l'est de l'île, la cascade de Savulevu Yavonu finit sa course directement dans l'océan."
       ],
-      "sleep": "En lodge, au milieu de la verdure.",
+      "sleep": "Dans l'un des petits resorts ou lodges de l'île, dont plusieurs se trouvent près de l'aérodrome de Matei, au nord.",
       "see": [
         {
-          "name": "Les cascades de Tavoro",
-          "note": "Elles dévalent la forêt du parc de Bouma, dans un décor d'un vert éclatant."
+          "name": "Les chutes de Bouma",
+          "note": "Les cascades les plus célèbres des Fidji, dans le parc national de Bouma, créé par les clans propriétaires pour protéger la forêt de l'exploitation."
         },
         {
           "name": "Le Rainbow Reef",
-          "note": "Pour plonger au milieu des coraux mous, dans un festival de couleurs."
+          "note": "Dans le détroit de Somosomo, entre Taveuni et Vanua Levu, l'un des sites de plongée les plus réputés du Pacifique Sud, célèbre pour ses coraux mous."
         },
         {
-          "name": "La ligne de changement de date",
-          "note": "Un panneau planté sur le 180e méridien, un pied dans chaque journée. La photo rigolote du voyage."
+          "name": "Le 180e méridien",
+          "note": "Il traverse l'île de part en part. La ligne de changement de date, elle, fait un détour : toutes les Fidji vivent le même jour."
+        },
+        {
+          "name": "Le lac Tagimaucia",
+          "note": "Il occupe un cratère volcanique en altitude et abrite une fleur rare, la tagimaucia."
         }
       ],
       "hidden": [
         {
-          "name": "Le sentier côtier de Lavena",
-          "note": "Il longe la côte jusqu'à une cascade qui se jette directement dans la mer. Magique."
+          "name": "Le toboggan naturel de Waitavala",
+          "note": "À une vingtaine de minutes à pied de Waiyevo, un lit de rivière qui dévale la colline. Les enfants du coin l'adorent."
+        },
+        {
+          "name": "La cascade de Savulevu Yavonu",
+          "note": "Dans l'est de l'île, elle se jette directement dans l'océan."
         }
       ],
-      "eat": "Les fruits tropicaux gorgés de soleil et le chocolat local.",
-      "getAround": "Vol intérieur depuis Nadi.",
-      "tip": "Emporte des chaussures qui ne craignent rien : les sentiers sont boueux.",
+      "eat": "Ce qui pousse sur cette île agricole : fruits tropicaux, taro, vanille et café, sans oublier le kava, cultivé ici aussi.",
+      "getAround": "Vols intérieurs depuis Nadi ou Suva jusqu'à l'aérodrome de Matei, au nord de l'île.",
+      "tip": "La côte est reçoit énormément de pluie : emporte un vêtement de pluie et des chaussures qui ne craignent rien pour les sentiers.",
       "photo": {
         "src": "/images/destinations/fidji/taveuni.jpg",
         "alt": "Le mont Uluiqalau couvert de forêt, à Taveuni",
@@ -276,6 +311,7 @@
     },
     {
       "slug": "viti-levu",
+      "index": true,
       "name": "Viti Levu (Nadi, la Coral Coast, Pacific Harbour)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -284,8 +320,9 @@
       ],
       "summary": "Des dunes face au Pacifique, des villages aux toits de chaume dans les montagnes et des plongées avec les requins : Viti Levu, la grande île, mérite mieux qu'une escale. C'est là que tu atterris, alors prends le temps d'en profiter.",
       "story": [
-        "C'est là que tu atterris, et la grande île mérite mieux qu'une escale. À l'embouchure de la rivière Sigatoka, les dunes de Sigatoka forment le premier parc national des Fidji. Le vent y fait parfois affleurer des tessons de poterie très anciens. À Nadi, le temple Sri Siva Subramaniya, lieu de pèlerinage hindou, rappelle la place de la communauté indo-fidjienne dans le pays.",
-        "Pacific Harbour, surnommée la capitale de l'aventure des Fidji, promet plongée avec les requins et rafting, avec au large les récifs coralliens de l'île de Beqa. Dans les montagnes du centre, le village de Navala est resté entièrement traditionnel, avec plus de deux cents maisons au toit de chaume. Une petite participation est demandée aux visiteurs."
+        "C'est là que tu atterris, et la grande île mérite mieux qu'une escale. À l'embouchure de la rivière Sigatoka, les dunes de Sigatoka forment le premier parc national des Fidji, et le vent y fait parfois affleurer des tessons de poterie très anciens. Pacific Harbour, elle, se présente comme la capitale de l'aventure des Fidji : plongée avec les requins, rafting, et au large les récifs coralliens de l'île de Beqa.",
+        "À Nadi, le temple Sri Siva Subramaniya est le plus grand temple hindou de l'hémisphère sud. De style dravidien, c'est un haut lieu de la communauté indo-fidjienne : les visites guidées sont possibles, mais les sanctuaires restent réservés aux fidèles. Suva, la capitale, abrite dans son jardin botanique le musée des Fidji, la plus importante collection d'objets fidjiens au monde, avec une grande pirogue double, la Ratu Finau, et le gouvernail du Bounty.",
+        "Ce jardin, ce sont les jardins Thurston, entre Albert Park et Government House, pour une pause sous les palmiers royaux, entre fougères arborescentes, nénuphars et kiosque à musique. Pour un tout autre voyage, monte dans les montagnes du centre jusqu'au village de Navala, resté entièrement traditionnel, avec plus de deux cents maisons au toit de chaume. Une petite participation est demandée aux visiteurs."
       ],
       "sleep": "Autour de Nadi pour l'arrivée, sur la Coral Coast pour la plage, ou à Pacific Harbour pour les activités.",
       "see": [
@@ -299,18 +336,26 @@
         },
         {
           "name": "Le temple Sri Siva Subramaniya à Nadi",
-          "note": "Un temple hindou, lieu de pèlerinage, qui rappelle la place de la communauté indo-fidjienne dans le pays."
+          "note": "Le plus grand temple hindou de l'hémisphère sud, de style dravidien, haut lieu de la communauté indo-fidjienne. Visites guidées possibles, sanctuaires réservés aux fidèles."
+        },
+        {
+          "name": "Le musée des Fidji à Suva",
+          "note": "Dans le jardin botanique de la capitale, la plus importante collection d'objets fidjiens au monde, dont une grande pirogue double, la Ratu Finau, et le gouvernail du Bounty."
         }
       ],
       "hidden": [
         {
           "name": "Le village de Navala",
           "note": "Dans les montagnes du centre, un village resté entièrement traditionnel, avec plus de deux cents maisons au toit de chaume. Une petite participation est demandée aux visiteurs."
+        },
+        {
+          "name": "Les jardins Thurston",
+          "note": "Le jardin botanique de Suva, entre Albert Park et Government House : allées de palmiers royaux, fougères arborescentes, nénuphars et kiosque à musique."
         }
       ],
       "eat": "Le kokoda, poisson cru mariné au citron et au lait de coco, le lovo cuit au four enterré, et les currys indo-fidjiens avec riz et dhal.",
-      "getAround": "Une grande route fait le tour de l'île, de Nadi à Suva en passant par la Coral Coast : voiture de location ou bus.",
-      "tip": "Pour visiter un village comme Navala, apporte un peu de racine de kava à offrir : c'est le sevusevu, le geste d'accueil traditionnel."
+      "getAround": "Une seule grande route fait le tour de l'île, par Nadi, la Coral Coast et Suva : voiture de location, ou bus entre les villes. Compte environ trois heures de Nadi à Suva par le sud.",
+      "tip": "Pour Navala, apporte un peu de kava à offrir : c'est le sevusevu, le geste d'accueil. Le soir, à Nadi près des bars et à Suva, des agressions sont signalées : sors en groupe."
     }
   ],
   "itineraries": [
@@ -423,7 +468,7 @@
     },
     {
       "q": "Les Fidji sont-elles sûres ?",
-      "a": "L'archipel est paisible, mais l'ambassade a des capacités d'aide limitées : vérifie ton assurance."
+      "a": "France Diplomatie signale une criminalité en hausse, et l'ambassade a des capacités d'aide limitées : vérifie ton assurance."
     }
   ],
   "practical": {

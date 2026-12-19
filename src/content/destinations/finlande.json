@@ -23,7 +23,7 @@
   },
   "summary": "La Finlande, c'est deux voyages en un : la Laponie enneigée de décembre à mars (aurores, chiens de traîneau et Père Noël à Rovaniemi), et les lacs sous le soleil de minuit de juin à août. Bonne nouvelle, une carte d'identité suffit. Et Helsinki se marie très bien avec l'un comme avec l'autre.",
   "intro": [
-    "La Finlande, c'est deux voyages en un. L'hiver, la Laponie se couvre de neige : aurores au-dessus des arbres, chiens de traîneau, et le village du Père Noël qui brille à Rovaniemi, pile sur le cercle polaire. L'été, place aux milliers de lacs sous le soleil de minuit, aux chalets au bord de l'eau et au sauna comme art de vivre. Et Helsinki, ouverte sur la mer, se marie très bien avec l'un comme avec l'autre.",
+    "La Finlande, c'est deux voyages en un. L'hiver, la Laponie se couvre de neige : aurores au-dessus des arbres, chiens de traîneau, et le village du Père Noël qui brille à Rovaniemi, où une ligne blanche marque le cercle polaire. L'été, place aux milliers de lacs sous le soleil de minuit, aux chalets au bord de l'eau et au sauna comme art de vivre. Et Helsinki, ouverte sur la mer, se marie très bien avec l'un comme avec l'autre.",
     "Pour la Laponie, vise décembre à mars ; pour les lacs, juin à août. Côté papiers, c'est simple : la Finlande est dans l'Union européenne, et une carte d'identité ou un passeport en cours de validité suffit. Si ta carte fait partie de celles prolongées de 5 ans, France Diplomatie recommande vivement un passeport. Le pays est en vigilance normale et la criminalité est faible. En hiver, le vrai sujet, c'est la neige et le verglas, y compris en centre-ville.",
     "Six jours suffisent pour un premier hiver en Laponie : une journée à Helsinki avec un sauna public, puis cinq à Rovaniemi ou Saariselkä pour les aurores, le traîneau et les raquettes. En été, compte huit jours entre Helsinki, Suomenlinna et les lacs de Savonlinna. Ce guide t'aide à choisir ta saison et tes étapes, et te donne tout le pratique pour circuler du sud au Grand Nord."
   ],
@@ -150,6 +150,7 @@
   "cities": [
     {
       "slug": "helsinki",
+      "index": true,
       "name": "Helsinki",
       "nights": "2 à 3 nuits",
       "for": [
@@ -158,38 +159,42 @@
       ],
       "summary": "Une capitale ouverte sur la mer, où l'on passe d'une boutique de design à un sauna public, puis à une forteresse sur les îles. Un début de voyage tout en fraîcheur.",
       "story": [
-        "On passe ici d'une boutique de design à un sauna public, puis à une forteresse sur les îles : un début de voyage tout en fraîcheur. Cette forteresse, c'est Suomenlinna, posée sur des îles : tu la rejoins en ferry public, le vent du large dans les cheveux.",
-        "De retour en ville, monte vers la place du Sénat, le cœur néoclassique d'Helsinki, où la cathédrale blanche trône en haut de ses marches. Puis offre-toi le rituel local dans un sauna public, au Löyly ou à l'Allas Sea Pool : la chaleur, puis le plongeon dans la mer. Frissons garantis.",
-        "Pour sortir des sentiers battus, pousse la porte de l'église du Rocher, Temppeliaukio, creusée dans le granit : la roche brute t'enveloppe. Étonnant. Termine dans le quartier du design, entre boutiques et ateliers de créateurs, pour dénicher la pièce qui te suivra à la maison."
+        "Une capitale ouverte sur la mer, où l'on passe d'une boutique de design à un sauna public, puis à une forteresse sur les îles. Cette forteresse maritime, c'est Suomenlinna, bâtie au XVIIIe siècle et classée à l'Unesco. Le ferry public y file toute l'année depuis la place du Marché.",
+        "De retour en ville, monte vers la place du Sénat, le cœur néoclassique dessiné par Carl Ludvig Engel, où la « cathédrale blanche » et son dôme vert trônent en haut des marches. En face, sur une colline de la presqu'île de Katajanokka, la cathédrale Uspenski, bâtie en briques, est la plus grande église orthodoxe d'Europe du Nord. Puis offre-toi un sauna public : le sauna finlandais est inscrit au patrimoine immatériel de l'Unesco, et ses versions publiques renaissent en ville. La chaleur, puis le plongeon dans la mer.",
+        "Plus discrète, l'église du Rocher, Temppeliaukio, est creusée dans le granit, sous une coupole de cuivre cerclée de lumière. On y célèbre des offices et on y donne des concerts. Termine dans le quartier du design, autour de Punavuori, entre boutiques de créateurs, ateliers et galeries, avec le musée du Design en son centre."
       ],
-      "sleep": "Dans le centre, à Kamppi ou Punavuori, pour tout avoir à portée de main.",
+      "sleep": "Dans le centre, à Kamppi ou à Punavuori, le quartier bohème du design, pour tout avoir à portée de main.",
       "see": [
         {
           "name": "Suomenlinna",
-          "note": "Une forteresse posée sur des îles, à rejoindre en ferry public, le vent du large dans les cheveux."
+          "note": "Une forteresse maritime du XVIIIe siècle posée sur des îles, classée à l'Unesco. Le ferry public part toute l'année de la place du Marché."
         },
         {
           "name": "La cathédrale et la place du Sénat",
-          "note": "Le cœur néoclassique de la ville, avec la cathédrale blanche qui trône en haut de ses marches."
+          "note": "Le cœur néoclassique de la ville, dessiné par Carl Ludvig Engel, avec la « cathédrale blanche » et son dôme vert en haut de ses marches."
+        },
+        {
+          "name": "La cathédrale Uspenski",
+          "note": "La plus grande église orthodoxe d'Europe du Nord, bâtie en briques sur une colline de la presqu'île de Katajanokka, face à la ville."
         },
         {
           "name": "Un sauna public",
-          "note": "Löyly ou Allas Sea Pool : la chaleur du sauna, puis le plongeon dans la mer. Frissons garantis."
+          "note": "Le sauna finlandais est inscrit au patrimoine immatériel de l'Unesco, et les saunas publics renaissent en ville. La chaleur, puis le plongeon dans la mer."
         }
       ],
       "hidden": [
         {
           "name": "L'église du Rocher (Temppeliaukio)",
-          "note": "Une église creusée dans le granit, où la roche brute t'enveloppe. Étonnante."
+          "note": "Une église creusée dans le granit, sous une coupole de cuivre cerclée de lumière. On y célèbre des offices et on y donne des concerts."
         },
         {
           "name": "Le quartier du design",
-          "note": "Des boutiques et des ateliers de créateurs, pour dénicher la pièce qui te suivra à la maison."
+          "note": "Autour de Punavuori, des rues de boutiques de créateurs, d'ateliers et de galeries, avec le musée du Design en son centre."
         }
       ],
-      "eat": "La soupe de saumon (lohikeitto), réconfortante, et les korvapuusti, brioches à la cannelle à savourer avec un café.",
-      "getAround": "Tram, métro et ferries.",
-      "tip": "Tallinn, en Estonie, n'est qu'à 2 h de ferry : l'excursion d'une journée parfaite.",
+      "eat": "La soupe de saumon (lohikeitto), à la crème et à l'aneth, et les korvapuusti, brioches à la cannelle et à la cardamome, à savourer avec un café.",
+      "getAround": "Tram, métro, bus, trains de banlieue et ferries : le réseau public couvre toute la ville, complété par des vélos en libre-service.",
+      "tip": "Tallinn, la capitale estonienne, n'est qu'à 80 km de l'autre côté du golfe, et plusieurs lignes de ferry la relient à Helsinki. Une belle excursion.",
       "photo": {
         "src": "/images/destinations/finlande/helsinki.jpg",
         "alt": "La cathédrale blanche de Helsinki au sommet de ses marches, place du Sénat",
@@ -202,6 +207,7 @@
     },
     {
       "slug": "rovaniemi",
+      "index": true,
       "name": "Rovaniemi",
       "nights": "3 nuits",
       "for": [
@@ -210,28 +216,42 @@
       ],
       "summary": "La capitale de la Laponie, posée sur le cercle polaire, où le village du Père Noël brille dans la neige à la nuit tombée. Une étape féerique, qu'on ait gardé son âme d'enfant ou non.",
       "story": [
-        "La capitale de la Laponie est posée sur le cercle polaire, et son village du Père Noël en fait une étape féerique, qu'on ait gardé son âme d'enfant ou non. Il se dresse pile sur le cercle polaire arctique, illuminé et enneigé comme dans un conte, et brille dans la neige à la nuit tombée.",
-        "Avant de partir explorer, passe par le musée Arktikum : il t'aide à comprendre l'Arctique et la culture sami, avant de t'y plonger pour de vrai. Ensuite, place à la sortie en traîneau. Chiens ou rennes, à toi de choisir, et tu files à travers l'immensité blanche."
+        "Au confluent du Kemijoki et de l'Ounasjoki, la capitale de la Laponie se savoure qu'on ait gardé son âme d'enfant ou non. À quelques kilomètres au nord-est, le village du Père Noël brille dans la neige à la nuit tombée. Une ligne blanche y marque le cercle polaire, à sa position de 1865, et le Père Noël reçoit dans son bureau.",
+        "En ville, commence par le musée Arktikum, posé au bord de l'Ounasjoki : musée régional de la Laponie et centre scientifique sur l'Arctique, il raconte l'histoire, la culture et la vie d'aujourd'hui dans le Grand Nord. Puis place au traîneau, tiré par des huskies ou par des rennes, souvent avec la visite d'une ferme d'élevage. Les amateurs d'architecture iront voir les bâtiments d'Alvar Aalto, l'hôtel de ville, la salle Lappia et la bibliothèque, dans une ville reconstruite dont les grandes rues dessinent une tête de renne et ses bois.",
+        "Pour prendre de la hauteur, traverse la rivière jusqu'à la colline d'Ounasvaara et sa station de ski. Son sommet garde des traces des premiers habitants de la région. Au retour, passe par le pont Jätkänkynttilä, qui enjambe le Kemijoki sous sa flamme éternelle."
       ],
-      "sleep": "En ville, ou dans un chalet ou un igloo de verre en forêt, pour t'endormir sous le ciel arctique.",
+      "sleep": "En centre-ville, au confluent du Kemijoki et de l'Ounasjoki, ou plus au nord, du côté du village du Père Noël.",
       "see": [
         {
           "name": "Le village du Père Noël",
-          "note": "Pile sur le cercle polaire arctique, illuminé et enneigé comme dans un conte."
+          "note": "À quelques kilomètres au nord-est de la ville. Une ligne blanche y marque le cercle polaire, à sa position de 1865, et le Père Noël reçoit dans son bureau."
         },
         {
           "name": "Le musée Arktikum",
-          "note": "Pour comprendre l'Arctique et la culture sami, avant de t'y plonger pour de vrai."
+          "note": "Au bord de l'Ounasjoki, le musée régional de la Laponie et un centre scientifique sur l'Arctique : histoire, culture et vie d'aujourd'hui dans le Grand Nord."
         },
         {
           "name": "Une sortie en traîneau",
-          "note": "Tiré par des chiens ou par des rennes, à toi de choisir, tu files à travers l'immensité blanche."
+          "note": "Tiré par des huskies ou par des rennes, souvent avec la visite d'une ferme d'élevage. Une sortie d'hiver à réserver auprès des prestataires locaux."
+        },
+        {
+          "name": "Les bâtiments d'Alvar Aalto",
+          "note": "L'hôtel de ville, la salle Lappia et la bibliothèque portent la signature de l'architecte. Les grandes rues de la ville reconstruite dessinent une tête de renne et ses bois."
         }
       ],
-      "hidden": [],
-      "eat": "La viande de renne sautée (poronkäristys) et les baies arctiques, acidulées.",
-      "getAround": "Vol depuis Helsinki ou train de nuit (environ 10 à 12 h).",
-      "tip": "Pour Noël, réserve des mois à l'avance : c'est la saison la plus chère, et de loin.",
+      "hidden": [
+        {
+          "name": "La colline d'Ounasvaara",
+          "note": "Juste en face de la ville, de l'autre côté de la rivière, avec sa station de ski. À son sommet, on a trouvé des traces des premiers habitants de la région."
+        },
+        {
+          "name": "Le pont Jätkänkynttilä",
+          "note": "Il enjambe le Kemijoki, surmonté de sa flamme éternelle."
+        }
+      ],
+      "eat": "La poronkäristys, fines tranches de renne sautées, servie avec une purée et des airelles écrasées au sucre.",
+      "getAround": "Vol depuis Helsinki vers l'aéroport, à une dizaine de kilomètres au nord du centre, ou train de jour comme de nuit, qui embarque aussi les voitures.",
+      "tip": "Décembre et Noël attirent les foules : réserve longtemps à l'avance. Et équipe-toi pour la neige et le verglas, y compris en ville.",
       "photo": {
         "src": "/images/destinations/finlande/rovaniemi.jpg",
         "alt": "Le village du Père Noël enneigé et illuminé à la nuit tombée, à Rovaniemi",
@@ -244,6 +264,7 @@
     },
     {
       "slug": "laponie-du-nord",
+      "index": true,
       "name": "La Laponie du nord (Saariselkä, Inari)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -252,28 +273,42 @@
       ],
       "summary": "Plus loin, plus calme : des collines arrondies, des forêts enneigées et des aurores qui dansent au-dessus des arbres. Le Grand Nord en version paisible, avec Inari, cœur de la culture sami.",
       "story": [
-        "Plus loin, plus calme : des collines arrondies et des forêts enneigées composent un Grand Nord en version paisible. La nuit, loin des lumières et par ciel clair, lève les yeux et croise les doigts : les aurores boréales peuvent embraser le ciel de vert et danser au-dessus des arbres.",
-        "Inari est le cœur de la culture sami, et le musée sami Siida te fait découvrir ce peuple autochtone du Grand Nord et son lien profond à ces terres. Côté nature, le parc national Urho Kekkonen se parcourt en ski de fond ou en raquettes, dans le silence ouaté de la forêt."
+        "Plus loin, plus calme : des collines arrondies, des forêts enneigées, un Grand Nord en version paisible. Le cercle polaire traverse la Laponie, alors loin des lumières, par nuit claire, lève les yeux et croise les doigts pour voir les aurores boréales embraser le ciel de vert. Au bord du lac Inari, le musée sami Siida réunit le musée sami et le centre nature de la Laponie du Nord. Élu musée européen de l'année en 2024, il ouvre l'été une partie en plein air.",
+        "Côté nature, le parc national Urho Kekkonen touche Saariselkä : sentiers balisés faciles à l'ouest, grands espaces sauvages pour les longues randonnées ailleurs, avec Kiilopää comme point de départ fréquent. Autre géant, le parc national de Lemmenjoki, le plus grand de Finlande, suit la rivière du même nom. L'été, des chercheurs d'or y travaillent encore, à la batée et à la pelle.",
+        "Pour approcher la culture sami de plus près, embarque l'été au port du musée Siida pour une sortie guidée vers l'île d'Ukko, ancien lieu sacré et de sacrifice des Samis d'Inari. Puis passe devant le centre culturel Sajos, au bord de la Juutuanjoki : son bâtiment inspiré des traditions samies abrite le Parlement sami de Finlande."
       ],
-      "sleep": "Dans un chalet avec sauna à Saariselkä, ou au bord du lac Inari.",
+      "sleep": "À Saariselkä, village de vacances au pied des collines, ou à Inari, au bord du grand lac.",
       "see": [
         {
           "name": "Les aurores boréales",
-          "note": "Loin des lumières, par nuit claire, lève les yeux et croise les doigts pour voir le ciel s'embraser de vert."
+          "note": "Le cercle polaire traverse la Laponie : loin des lumières, par nuit claire, lève les yeux et croise les doigts pour voir le ciel s'embraser de vert."
         },
         {
           "name": "Le musée sami Siida",
-          "note": "Pour découvrir la culture du peuple autochtone du Grand Nord et son lien profond à ces terres."
+          "note": "Au bord du lac Inari, le musée sami et le centre nature de la Laponie du Nord, élu musée européen de l'année en 2024. L'été, une partie en plein air s'y ajoute."
         },
         {
           "name": "Le parc national Urho Kekkonen",
-          "note": "Ski de fond et raquettes au programme, dans le silence ouaté de la forêt."
+          "note": "Des sentiers balisés faciles à l'ouest, une nature sauvage pour les longues randonnées ailleurs. On part souvent de Kiilopää, et le parc touche Saariselkä."
+        },
+        {
+          "name": "Le parc national de Lemmenjoki",
+          "note": "Le plus grand parc national de Finlande, le long de la rivière du même nom. L'été, des chercheurs d'or y travaillent encore, à la batée et à la pelle."
         }
       ],
-      "hidden": [],
-      "eat": "Le fromage de lait de renne et le poisson du lac Inari.",
-      "getAround": "Vol vers Ivalo ; voiture ou navettes.",
-      "tip": "Il peut faire moins de −30 °C : sans vêtements techniques, tu ne tiendras pas longtemps.",
+      "hidden": [
+        {
+          "name": "L'île d'Ukko",
+          "note": "Une île du lac Inari, ancien lieu sacré et de sacrifice des Samis d'Inari. L'été, des sorties guidées partent du port du musée Siida."
+        },
+        {
+          "name": "Le centre culturel Sajos",
+          "note": "À Inari, au bord de la Juutuanjoki, un bâtiment inspiré des traditions samies qui abrite le Parlement sami de Finlande."
+        }
+      ],
+      "eat": "Le leipäjuusto, fromage grillé servi avec des plaquebières, et les poissons du lac Inari : truite, omble chevalier ou corégone.",
+      "getAround": "Vol vers Ivalo, l'aéroport le plus au nord de l'Union européenne, à 25 km de Saariselkä, puis voiture.",
+      "tip": "En plein hiver, le froid peut descendre vers −40 °C. En randonnée, ne pars jamais en solo, et sache que le réseau mobile est faible hors des villes.",
       "photo": {
         "src": "/images/destinations/finlande/laponie-du-nord.jpg",
         "alt": "Une aurore boréale verte au-dessus de la forêt enneigée, près d'Inari en Laponie",
@@ -286,6 +321,7 @@
     },
     {
       "slug": "lacs",
+      "index": true,
       "name": "La région des lacs (Savonlinna)",
       "nights": "3 nuits",
       "for": [
@@ -293,28 +329,42 @@
       ],
       "summary": "Des milliers de lacs et de forêts, des chalets au bord de l'eau et le sauna comme art de vivre. L'été finlandais dans toute sa douceur, à savourer sans se presser.",
       "story": [
-        "Des milliers de lacs et de forêts, des chalets au bord de l'eau : autour de Savonlinna, l'été finlandais se savoure dans toute sa douceur, sans se presser. Le château d'Olavinlinna, médiéval, est posé sur une île et se reflète dans le lac. L'été, il accueille un festival d'opéra.",
-        "Au parc national de Linnansaari, pagaie en canoë sur l'eau calme et ouvre l'œil : avec un peu de chance, tu apercevras le phoque du Saimaa. Puis termine la journée au sauna au bord du lac. La chaleur, un plongeon dans l'eau : l'été finlandais résumé en un geste."
+        "Des milliers de lacs et de forêts, des maisons de vacances au bord de l'eau : autour de Savonlinna, l'été finlandais se savoure sans se presser. Le château d'Olavinlinna, du XVe siècle, se dresse sur une île du détroit de Kyrönsalmi, entre deux lacs. Chaque été, il devient la scène du festival d'opéra de Savonlinna.",
+        "Au milieu du lac Haukivesi, le parc national de Linnansaari mêle forêts restées sauvages et ancienne ferme où l'on pratique encore l'écobuage. C'est aussi le domaine du phoque du Saimaa, en danger critique. Le soir, retrouve le sauna au bord du lac : quand la chaleur devient trop forte, la tradition veut qu'on plonge dans l'eau. Entre deux baignades, longe la crête de Punkaharju, célèbre paysage national protégé entre les lacs, avec tout près le musée de la Forêt Lusto.",
+        "À Kerimäki, la plus grande église en bois du monde a été bâtie au XIXe siècle pour accueillir la moitié des habitants de la région. Sans chauffage, elle laisse la place l'hiver à une petite église. Pour pagayer au calme, rejoins le parc national de Kolovesi : falaises qui plongent dans l'eau, peintures rupestres et phoques du Saimaa, à découvrir en kayak, en canoë ou à la rame, car les bateaux à moteur y sont interdits."
       ],
-      "sleep": "Dans un chalet (mökki) au bord d'un lac, avec l'eau pour seule voisine.",
+      "sleep": "Dans un mökki, la maison de vacances finlandaise, au bord d'un lac, ou en ville à Savonlinna, près du château.",
       "see": [
         {
           "name": "Le château d'Olavinlinna",
-          "note": "Un château médiéval posé sur une île, qui se reflète dans le lac. L'été, il accueille un festival d'opéra."
+          "note": "Un château du XVe siècle bâti sur une île du détroit de Kyrönsalmi, entre deux lacs. Chaque été, il sert de scène au festival d'opéra de Savonlinna."
         },
         {
           "name": "Le parc national de Linnansaari",
-          "note": "Pagaie en canoë sur l'eau calme et, avec un peu de chance, tu apercevras le phoque du Saimaa."
+          "note": "Au milieu du lac Haukivesi, des forêts restées sauvages, une ancienne ferme où l'on pratique encore l'écobuage, et le phoque du Saimaa, en danger critique."
         },
         {
           "name": "Le sauna au bord du lac",
-          "note": "La chaleur du sauna, puis un plongeon dans le lac : l'été finlandais résumé en un geste."
+          "note": "On en trouve sur les rives de tous les lacs. La tradition : quand la chaleur devient trop forte, on plonge dans l'eau."
+        },
+        {
+          "name": "La crête de Punkaharju",
+          "note": "Un célèbre paysage national protégé, entre les lacs, avec tout près le musée de la Forêt Lusto."
         }
       ],
-      "hidden": [],
-      "eat": "Le muikku, petit poisson du lac frit et croustillant.",
-      "getAround": "Train et bus depuis Helsinki ; voiture pour plus de liberté.",
-      "tip": "En été, les moustiques sont de la partie : n'oublie pas ton répulsif.",
+      "hidden": [
+        {
+          "name": "L'église de Kerimäki",
+          "note": "La plus grande église en bois du monde, bâtie au XIXe siècle pour accueillir la moitié des habitants de la région. Sans chauffage, elle cède la place l'hiver à une petite église."
+        },
+        {
+          "name": "Le parc national de Kolovesi",
+          "note": "Des falaises qui plongent dans l'eau, des peintures rupestres et le phoque du Saimaa. Les bateaux à moteur y sont interdits : on y va en kayak, en canoë ou à la rame."
+        }
+      ],
+      "eat": "Le lörtsy, chausson en demi-lune né à Savonlinna, à la viande ou à la pomme, et le muikku, petit poisson des lacs.",
+      "getAround": "Train depuis Helsinki jusqu'à Savonlinna, environ quatre heures, puis voiture pour plus de liberté entre les lacs et les parcs.",
+      "tip": "Le festival d'opéra a lieu chaque été au château d'Olavinlinna : si tu veux y assister, réserve tes places tôt.",
       "photo": {
         "src": "/images/destinations/finlande/lacs.jpg",
         "alt": "Le château d'Olavinlinna se reflétant dans le lac, à Savonlinna",
@@ -327,6 +377,7 @@
     },
     {
       "slug": "turku",
+      "index": true,
       "name": "Turku et l'archipel",
       "nights": "2 nuits",
       "for": [
@@ -336,8 +387,8 @@
       "summary": "La plus vieille ville du pays, au bord de l'Aura, et des milliers d'îles reliées par des ponts et des ferries. Accessible en train depuis Helsinki, elle se glisse bien dans un séjour d'été.",
       "story": [
         "La plus vieille ville du pays s'étire au bord de l'Aura, et se glisse bien dans un séjour d'été, en train depuis Helsinki. Sa cathédrale, consacrée en 1300, est la seule basilique médiévale de Finlande. Le château de Turku, une forteresse fondée dans les années 1280, raconte plus de sept siècles d'histoire et abrite aussi un musée.",
-        "Prends ensuite la route de l'archipel, une boucle au départ de Turku. Tu passes d'île en île par des ponts et des ferries, au milieu de la mer de l'Archipel et de ses milliers d'îles.",
-        "Plus discret, Luostarinmäki est un musée de l'artisanat installé dans un quartier de maisons en bois du XVIIIe siècle. À l'ouest de Turku, la station balnéaire de Naantali a sa vieille ville et le parc Moomin World, sur l'île de Kailo."
+        "En plein centre, Aboa Vetus & Ars Nova réunit sous un même palais des vestiges du Turku médiéval, découverts pendant les travaux, et un musée d'art contemporain. Prends ensuite la route de l'archipel, une boucle au départ de Turku. En voiture ou à vélo, tu passes d'île en île par des ponts et des ferries, gratuits pour la plupart.",
+        "Plus discret, Luostarinmäki est un musée de l'artisanat en plein air, dans un quartier de maisons en bois de la fin du XVIIIe siècle. À l'ouest de Turku, la station balnéaire de Naantali a sa vieille ville et le parc Moomin World, sur l'île de Kailo."
       ],
       "sleep": "Dans le centre de Turku, au bord de l'Aura, ou à Naantali, la petite station balnéaire voisine.",
       "see": [
@@ -351,21 +402,25 @@
         },
         {
           "name": "La route de l'archipel",
-          "note": "Une boucle au départ de Turku, d'île en île par des ponts et des ferries, au milieu de la mer de l'Archipel."
+          "note": "Une boucle au départ de Turku, d'île en île par des ponts et des ferries, gratuits pour la plupart. Elle se parcourt en voiture ou à vélo."
+        },
+        {
+          "name": "Aboa Vetus & Ars Nova",
+          "note": "Sous un palais du centre, des vestiges du Turku médiéval découverts pendant les travaux, et un musée d'art contemporain."
         }
       ],
       "hidden": [
         {
           "name": "Luostarinmäki",
-          "note": "Un musée de l'artisanat installé dans un quartier de maisons en bois du XVIIIe siècle."
+          "note": "Un musée de l'artisanat en plein air, installé dans un quartier de maisons en bois de la fin du XVIIIe siècle."
         },
         {
           "name": "Naantali",
           "note": "Une station balnéaire à l'ouest de Turku, avec sa vieille ville et le parc Moomin World sur l'île de Kailo."
         }
       ],
-      "eat": "Le hareng de la Baltique et la truite, pêchés ou élevés dans l'archipel.",
-      "getAround": "Train depuis Helsinki, puis voiture ou vélo pour l'archipel. Depuis le port, des ferries partent vers Stockholm et Mariehamn.",
+      "eat": "Le hareng de la Baltique et la truite arc-en-ciel, spécialités de l'archipel. Turku a même été déclarée capitale gastronomique de la Finlande.",
+      "getAround": "Train depuis Helsinki, puis voiture ou vélo pour l'archipel. Pour traverser l'Aura, prends le Föri, un petit bac en service depuis 1903. Depuis le port, des ferries partent vers Stockholm et Mariehamn.",
       "tip": "Viens en été : beaucoup d'îles de l'archipel se remplissent avec les maisons de vacances, et tout s'anime."
     }
   ],
