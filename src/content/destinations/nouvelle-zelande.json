@@ -149,42 +149,51 @@
   "cities": [
     {
       "slug": "auckland-northland",
+      "index": true,
       "name": "Auckland et le Northland",
       "nights": "3 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "La ville des voiles et de ses volcans endormis, puis plus au nord, la baie des Îles, ses îlots rocheux et les kauris géants. Une entrée en douceur dans un pays de grands espaces.",
+      "summary": "La ville des voiles et ses volcans endormis, puis plus au nord, la baie des Îles semée d'îlots et la forêt des kauris géants. Une entrée en douceur dans un pays de grands espaces.",
       "story": [
-        "Une entrée en douceur dans un pays de grands espaces. Auckland, la ville des voiles, se découvre d'en haut : grimpe au mont Eden jusqu'au bord du cratère, et toute la ville s'étale à tes pieds. Puis prends le ferry pour l'île de Waiheke, ses vignobles et ses plages, le temps d'une journée douce.",
-        "Plus au nord, la baie des Îles aligne ses îlots rocheux dans des eaux turquoise où passent les dauphins. C'est aussi là que se trouve le site historique de Waitangi.",
-        "Pour finir, enfonce-toi dans la forêt de Waipoua, celle des kauris géants. Elle abrite Tāne Mahuta, le plus grand kauri vivant. Impressionnant : à son pied, on se sent minuscule."
+        "Une entrée en douceur dans un pays de grands espaces. Auckland, la ville des voiles, s'étend sur un champ de volcans endormis. Grimpe au mont Eden, le point naturel le plus haut de l'isthme, à pied puisque la route du sommet est fermée à la plupart des voitures : depuis la passerelle, le regard plonge dans le cratère puis file sur toute la ville. Puis entre à l'Auckland War Memorial Museum, sur une ancienne colline volcanique du Domain, pour sa collection maorie et polynésienne, la maison de réunion sculptée Hotunui et la pirogue de guerre Te Toki-a-Tapiri.",
+        "Un autre jour, prends le ferry jusqu'au quai de Matiatia : l'île de Waiheke, surnommée « l'île du vin », mêle vignobles et plages comme Oneroa et Palm Beach. Plus au nord, la baie des Îles est semée d'îles et d'histoire. À Waitangi fut signé le traité du même nom, et Russell, l'ancienne Kororāreka, fut le premier établissement européen permanent du pays.",
+        "Pour sortir des sentiers battus, deux escapades. L'île de Rangitoto est le plus jeune volcan d'Auckland, né d'éruptions il y a environ six siècles : grimpe au sommet, traverse ses tunnels de lave et sa forêt de pōhutukawa. Sur la côte ouest du Northland, la forêt de Waipoua abrite Tāne Mahuta, le plus grand kauri vivant du pays, et Te Matua Ngahere, le plus large par sa circonférence. À leur pied, on se sent minuscule."
       ],
-      "sleep": "À Ponsonby ou dans le centre ; à Paihia dans la baie des Îles.",
+      "sleep": "À Ponsonby ou dans le centre d'Auckland. Dans la baie des Îles, à Paihia, à Russell ou à Kerikeri, les villes historiques de la baie.",
       "see": [
         {
           "name": "Le mont Eden",
-          "note": "Grimpe jusqu'au bord du cratère, et toute la ville s'étale à tes pieds."
+          "note": "Le point naturel le plus haut de l'isthme d'Auckland. Depuis la passerelle, la vue plonge dans le cratère et file sur toute la ville. La route du sommet est fermée à la plupart des voitures : monte à pied."
         },
         {
           "name": "L'île de Waiheke",
-          "note": "Des vignobles et des plages, à rejoindre en ferry pour une journée douce."
+          "note": "Surnommée « l'île du vin », elle mêle vignobles et plages, comme Oneroa et Palm Beach. Le ferry la relie au centre d'Auckland, au quai de Matiatia."
         },
         {
           "name": "La baie des Îles",
-          "note": "Des dauphins dans les eaux turquoise, et le site historique de Waitangi."
+          "note": "Une baie semée d'îles, avec Waitangi, où fut signé le traité de Waitangi, et Russell, l'ancienne Kororāreka, premier établissement européen permanent du pays."
+        },
+        {
+          "name": "L'Auckland War Memorial Museum",
+          "note": "Sur une ancienne colline volcanique du Domain, une riche collection maorie et polynésienne, dont la maison de réunion sculptée Hotunui et la pirogue de guerre Te Toki-a-Tapiri."
         }
       ],
       "hidden": [
         {
           "name": "La forêt de Waipoua",
-          "note": "Elle abrite Tāne Mahuta, le plus grand kauri vivant. Impressionnant, on se sent minuscule."
+          "note": "Sur la côte ouest du Northland, elle abrite Tāne Mahuta, le plus grand kauri vivant du pays, et Te Matua Ngahere, le plus large par sa circonférence. On se sent minuscule."
+        },
+        {
+          "name": "L'île de Rangitoto",
+          "note": "Le plus jeune volcan d'Auckland, né d'éruptions il y a environ six siècles. Grimpe au sommet, traverse des tunnels de lave et une forêt de pōhutukawa."
         }
       ],
-      "eat": "Les fish and chips et la pavlova.",
-      "getAround": "Bus et ferries ; voiture pour le Northland.",
-      "tip": "Waiheke, c'est une journée parfaite au départ du port d'Auckland.",
+      "eat": "Les fish and chips et la pavlova, puis un verre de vin de Waiheke, l'île que l'on surnomme « l'île du vin ».",
+      "getAround": "Bus et ferries à Auckland : les bateaux partent du centre pour Waiheke et Rangitoto. Voiture pour le Northland, et des bateaux font la navette entre Paihia et Russell.",
+      "tip": "Dans la forêt de Waipoua, reste sur les sentiers : les kauris sont menacés par une maladie, et l'afflux de visiteurs fait craindre sa propagation.",
       "photo": {
         "src": "/images/destinations/nouvelle-zelande/auckland-northland.jpg",
         "alt": "Îlots rocheux et eaux turquoise dans la baie des Îles",
@@ -197,41 +206,50 @@
     },
     {
       "slug": "rotorua-tongariro",
+      "index": true,
       "name": "Rotorua et Tongariro",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des geysers, des bassins fumants, des boues qui bouillonnent, la culture maorie et la plus belle randonnée d'une journée du pays. Ça fait beaucoup, et on ne s'en plaint pas.",
+      "summary": "Des geysers, des bassins fumants, des boues qui bouillonnent, la culture maorie et l'une des randonnées d'un jour les plus populaires du pays. Ça fait beaucoup, et on ne s'en plaint pas.",
       "story": [
-        "Des geysers, des bassins fumants, des boues qui bouillonnent, la culture maorie et la plus belle randonnée d'une journée du pays. Ça fait beaucoup, et on ne s'en plaint pas. À Wai-O-Tapu, les bassins aux couleurs irréelles fument, et le geyser Lady Knox entre en scène.",
-        "Garde des forces pour la Tongariro Alpine Crossing : 19 km entre volcans et lacs émeraude, dans des paysages d'une autre planète. Tes mollets s'en souviendront. Le soir venu, offre-toi une soirée culturelle maorie, avec hangi, un repas cuit sous terre, et haka, à vivre de tout près.",
-        "Pour changer de monde, file près de Matamata, à Hobbiton. Le décor du film se visite, et en le parcourant c'est comme si tu entrais dans l'histoire. Pense à réserver avant de t'y rendre : la réservation y est obligatoire."
+        "Ici, la terre fume, bouillonne et jaillit. À une trentaine de kilomètres au sud de Rotorua, Wai-O-Tapu aligne des sources chaudes réputées pour leurs couleurs : la Champagne Pool, l'Artist's Palette, des mares de boue bouillante et le geyser Lady Knox. En ville, dans la vallée de Whakarewarewa, le centre culturel maori de Te Puia abrite des écoles de sculpture et de tissage, et le geyser Pōhutu, qui jaillit à peu près toutes les heures.",
+        "Rotorua est aussi réputée pour son tourisme culturel maori : offre-toi une soirée pour goûter au hāngī, cuit sur des pierres chauffées dans un four creusé dans le sol. Garde ensuite des forces pour la Tongariro Alpine Crossing, l'une des randonnées d'un jour les plus populaires du pays : 19 km entre volcans, au pied du Ngauruhoe, par le Red Crater et les Emerald Lakes, colorés par les minéraux volcaniques. Tes mollets s'en souviendront.",
+        "Pour changer de monde, file dans une ferme près de Matamata, à Hobbiton. Le décor du film se découvre en visite guidée, de Bag End à l'arbre de la fête, jusqu'à l'auberge du Dragon vert, où l'on sert à boire. Près de Taupō, les chutes de Huka offrent un autre spectacle : à sa sortie du lac, la rivière Waikato se resserre dans un étroit canyon avant de plonger, sous un pont et un belvédère."
       ],
-      "sleep": "À Rotorua, et à National Park ou Taupō.",
+      "sleep": "À Rotorua, sur la rive sud du lac du même nom, puis à National Park ou Taupō pour le Tongariro.",
       "see": [
         {
           "name": "Wai-O-Tapu",
-          "note": "Des bassins aux couleurs irréelles qui fument, et le geyser Lady Knox."
+          "note": "À une trentaine de kilomètres au sud de Rotorua, des sources chaudes réputées pour leurs couleurs : la Champagne Pool, l'Artist's Palette, des mares de boue bouillante et le geyser Lady Knox."
         },
         {
-          "name": "Une soirée culturelle maorie",
-          "note": "Au programme, hangi (un repas cuit sous terre) et haka, à vivre de tout près."
+          "name": "Te Puia et la vallée de Whakarewarewa",
+          "note": "Au sud de la ville, le centre culturel maori de Te Puia abrite des écoles de sculpture et de tissage, et le geyser Pōhutu, qui jaillit à peu près toutes les heures."
         },
         {
           "name": "La Tongariro Alpine Crossing",
-          "note": "19 km entre volcans et lacs émeraude, des paysages d'une autre planète. Tes mollets s'en souviendront."
+          "note": "19 km entre volcans, au pied du Ngauruhoe, par le Red Crater et les Emerald Lakes, colorés par les minéraux volcaniques. Tes mollets s'en souviendront."
+        },
+        {
+          "name": "Une soirée culturelle maorie",
+          "note": "Rotorua est réputée pour son tourisme culturel maori. Goûte au hāngī, cuit sur des pierres chauffées dans un four creusé dans le sol."
         }
       ],
       "hidden": [
         {
           "name": "Hobbiton",
-          "note": "Le décor du film, près de Matamata, comme si tu entrais dans l'histoire. Réservation obligatoire."
+          "note": "Le décor du film, dans une ferme près de Matamata, se découvre en visite guidée : Bag End, l'arbre de la fête et l'auberge du Dragon vert, où l'on sert à boire."
+        },
+        {
+          "name": "Les chutes de Huka",
+          "note": "Près de Taupō, la rivière Waikato, qui sort du lac, se resserre dans un étroit canyon avant de plonger. Un pont et un belvédère permettent de les admirer."
         }
       ],
-      "eat": "Le hangi maori.",
-      "getAround": "Voiture.",
+      "eat": "Le hāngī maori, cuit sur des pierres chauffées dans un four creusé dans le sol.",
+      "getAround": "Voiture. La Tongariro Alpine Crossing ne fait pas de boucle : des navettes relient les deux extrémités du sentier.",
       "tip": "Avant la Tongariro Crossing, regarde la météo : en altitude, elle peut tourner très vite.",
       "photo": {
         "src": "/images/destinations/nouvelle-zelande/rotorua-tongariro.jpg",
@@ -245,42 +263,51 @@
     },
     {
       "slug": "queenstown-fiordland",
+      "index": true,
       "name": "Queenstown et le Fiordland",
       "nights": "4 nuits",
       "for": [
         "experimentateur",
         "avantgardiste"
       ],
-      "summary": "La capitale de l'aventure, au bord d'un lac alpin, et pas loin, les fjords spectaculaires de Milford Sound dominés par des sommets enneigés. Ici, l'adrénaline et la beauté se partagent l'affiche.",
+      "summary": "Une ville tournée vers l'aventure et le ski, au bord du lac Wakatipu, et pas loin, les fjords de Milford Sound bordés de parois à pic. Ici, l'adrénaline et la beauté se partagent l'affiche.",
       "story": [
-        "Bienvenue dans la capitale de l'aventure, au bord d'un lac alpin, où l'adrénaline et la beauté se partagent l'affiche. À Queenstown, le Skyline te hisse en télécabine, puis la luge te fait redescendre en riant.",
-        "Pas loin, ce sont les fjords spectaculaires de Milford Sound, dominés par des sommets enneigés. La croisière se faufile entre falaises vertigineuses et cascades, et l'on ne sait plus où regarder.",
-        "Pour souffler, garde une journée pour Wanaka, son arbre qui pousse dans le lac, une image poétique, et le Roys Peak. Et si tu préfères le calme aux croisières de Milford, choisis Doubtful Sound : un fjord plus sauvage, et surtout plus tranquille, pour en profiter en paix."
+        "Bienvenue au bord du lac Wakatipu, dans une ville tournée vers l'aventure et le ski, où l'adrénaline et la beauté se partagent l'affiche. À Queenstown, le Skyline te hisse en télécabine au Bob's Peak, face au lac et aux Remarkables, puis la luge te fait redescendre, sur la piste douce ou sur la plus raide. Tout près, Arrowtown, ancien village de la ruée vers l'or au bord de la rivière Arrow, garde ses maisons d'époque et les cabanes restaurées des mineurs chinois.",
+        "Cap sur le parc national de Fiordland et Milford Sound : des parois à pic, le Mitre Peak, les chutes Lady Bowen et Stirling. Les croisières durent en général une à deux heures. Côté lacs, Wanaka a son saule qui pousse dans l'eau, star des photos, et des sommets comme le Roys Peak pour la vue. C'est aussi la porte du parc national du Mont Aspiring.",
+        "Pour souffler, choisis Doubtful Sound. Impossible d'y aller en voiture : on traverse le lac Manapouri en bateau, puis le col Wilmot en bus, pour retrouver dans le fjord des grands dauphins, des otaries et des manchots. Ou pousse jusqu'à Glenorchy, au bout du lac Wakatipu : de là part le Routeburn Track, l'une des Great Walks, dans des paysages qui ont servi de décor au Seigneur des anneaux."
       ],
-      "sleep": "À Queenstown, Wanaka et Te Anau.",
+      "sleep": "À Queenstown, à Wanaka et à Te Anau, point de départ de la route de Milford et porte du Fiordland.",
       "see": [
         {
           "name": "Milford Sound",
-          "note": "Une croisière entre falaises vertigineuses et cascades."
+          "note": "Dans le parc national de Fiordland, des parois à pic, le Mitre Peak et les chutes Lady Bowen et Stirling. Les croisières durent en général une à deux heures."
         },
         {
           "name": "Le Skyline de Queenstown",
-          "note": "Une télécabine pour monter, puis la luge pour redescendre en riant."
+          "note": "La télécabine monte au Bob's Peak, face au lac Wakatipu et aux Remarkables. Redescends en luge, sur la piste douce ou sur la plus raide."
         },
         {
           "name": "Wanaka",
-          "note": "L'arbre qui pousse dans le lac, une image poétique, et le Roys Peak."
+          "note": "Le saule qui pousse dans le lac, star des photos, et des sommets comme le Roys Peak pour la vue. La ville est aussi la porte du parc national du Mont Aspiring."
+        },
+        {
+          "name": "Arrowtown",
+          "note": "Un ancien village de la ruée vers l'or, au bord de la rivière Arrow, avec ses maisons d'époque et les cabanes restaurées des mineurs chinois. Un festival y fête l'automne en avril."
         }
       ],
       "hidden": [
         {
           "name": "Doubtful Sound",
-          "note": "Un fjord plus sauvage, et surtout plus calme, pour en profiter en paix."
+          "note": "Impossible d'y aller en voiture : bateau sur le lac Manapouri, puis bus par le col Wilmot. Dans le fjord vivent des grands dauphins, des otaries et des manchots."
+        },
+        {
+          "name": "Glenorchy",
+          "note": "Au bout du lac Wakatipu, le village d'où part le Routeburn Track, l'une des Great Walks. Ses paysages ont servi de décor au Seigneur des anneaux."
         }
       ],
-      "eat": "Le burger de Fergburger et le pinot noir de Central Otago.",
-      "getAround": "Voiture ; route de Milford longue (environ 4 h depuis Queenstown).",
-      "tip": "Dors à Te Anau : tu arriveras à Milford Sound avant les cars.",
+      "eat": "Le pinot noir de Central Otago, le cépage roi de la région, à goûter dans la vallée de Gibbston, près de Queenstown.",
+      "getAround": "Voiture. La route de Milford part de Te Anau et passe par le tunnel Homer ; depuis Queenstown, le trajet est long.",
+      "tip": "Dors à Te Anau la veille : Milford Sound y est bien plus proche qu'à Queenstown, d'où partent la plupart des cars.",
       "photo": {
         "src": "/images/destinations/nouvelle-zelande/queenstown-fiordland.jpg",
         "alt": "Le Mitre Peak enneigé dominant Milford Sound",
@@ -293,41 +320,51 @@
     },
     {
       "slug": "cote-ouest-mont-cook",
+      "index": true,
       "name": "La côte ouest et Aoraki / Mont Cook",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Des glaciers qui descendent jusqu'à la forêt tropicale, et le plus haut sommet du pays qui veille sur des lacs turquoise. La nuit, le ciel étoilé finit de t'éblouir.",
+      "summary": "Des glaciers qui descendent jusqu'à la forêt pluviale, et le plus haut sommet du pays qui veille sur des lacs turquoise. La nuit, le ciel étoilé finit de t'éblouir.",
       "story": [
-        "Sur la côte ouest, les glaciers descendent jusqu'à la forêt tropicale. Fox et Franz Josef s'approchent en héliportage ou depuis les belvédères, pour voir de près ces géants de glace. En chemin, à Punakaiki, les Pancake Rocks dressent leurs rochers feuilletés comme des crêpes. Étonnant.",
-        "Changement de décor avec Aoraki : le plus haut sommet du pays veille sur des lacs turquoise. Le Hooker Valley Track est une randonnée facile, face au mont Cook et à ses neiges. Au lac Tekapo, l'eau est turquoise le jour, et la nuit le ciel étoilé est protégé : magique à toute heure, il finit de t'éblouir."
+        "Sur la côte ouest, les glaciers Fox et Franz Josef finissent leur course près de la forêt pluviale. On ne marche plus jusqu'à la glace : admire-les depuis les belvédères, ou monte en hélicoptère pour une marche guidée sur le glacier. Près du village de Fox Glacier, le lac Matheson se parcourt par un sentier facile : ses eaux sombres renvoient les reflets de l'Aoraki et du mont Tasman, à l'aube ou au crépuscule, par temps calme.",
+        "Sur la même côte, à Punakaiki, dans le parc national de Paparoa, les Pancake Rocks empilent leurs couches de calcaire comme des crêpes. À marée haute, par forte houle, les souffleurs projettent l'eau à travers la roche. Étonnant.",
+        "Changement de décor avec l'Aoraki, le plus haut sommet du pays. Le Hooker Valley Track, une balade facile, part du camping de White Horse Hill, franchit trois ponts suspendus et mène au lac Hooker, où flottent des icebergs l'été, face à la montagne. En repartant, longe le lac Pukaki, coloré de bleu par la farine glaciaire, puis le lac Tekapo, turquoise, avec l'église du Bon-Berger et les lupins en fleur de mi-novembre à fin décembre."
       ],
-      "sleep": "À Franz Josef et au village du Mont Cook.",
+      "sleep": "À Franz Josef ou à Fox Glacier pour les glaciers, au village du Mont Cook, base des randonnées, et à Tekapo.",
       "see": [
         {
           "name": "Le Hooker Valley Track",
-          "note": "Une randonnée facile, face au mont Cook et à ses neiges."
+          "note": "Une balade facile depuis le camping de White Horse Hill, par trois ponts suspendus, jusqu'au lac Hooker, où flottent des icebergs l'été, face à l'Aoraki."
         },
         {
           "name": "Le lac Tekapo",
-          "note": "Une eau turquoise le jour, un ciel étoilé protégé la nuit : magique à toute heure."
+          "note": "Une eau turquoise, teintée par la farine glaciaire, l'église du Bon-Berger, parmi les plus photographiées du pays, et des lupins en fleur de mi-novembre à fin décembre."
         },
         {
           "name": "Les glaciers Fox et Franz Josef",
-          "note": "En héliportage, ou depuis les belvédères, pour approcher ces géants de glace."
+          "note": "Ils finissent près de la forêt pluviale. On ne marche plus jusqu'à la glace : admire-les depuis les belvédères, ou monte en hélicoptère pour une marche guidée sur le glacier."
+        },
+        {
+          "name": "Le lac Pukaki",
+          "note": "Un lac bleu, coloré par la farine glaciaire. La route qui longe sa rive ouest file jusqu'au village du Mont Cook, avec les grands sommets en ligne de mire."
         }
       ],
       "hidden": [
         {
           "name": "Les Pancake Rocks",
-          "note": "Des rochers feuilletés comme des crêpes, à Punakaiki. Étonnant."
+          "note": "À Punakaiki, dans le parc national de Paparoa, des couches de calcaire empilées comme des crêpes. À marée haute, par forte houle, les souffleurs projettent l'eau."
+        },
+        {
+          "name": "Le lac Matheson",
+          "note": "Près de Fox Glacier, un sentier facile fait le tour de ce lac aux eaux sombres, célèbre pour ses reflets de l'Aoraki et du mont Tasman, à l'aube ou au crépuscule par temps calme."
         }
       ],
-      "eat": "Le saumon du lac Tekapo.",
-      "getAround": "Voiture.",
-      "tip": "Le ciel du Mackenzie est une réserve internationale de ciel étoilé. Alors sors la nuit, et lève les yeux.",
+      "eat": "Les beignets de whitebait, de tout petits poissons pêchés en saison, notamment sur la côte ouest : la façon la plus populaire de les cuisiner dans le pays.",
+      "getAround": "Voiture. Pour le Mont Cook, la route qui longe le lac Pukaki mène jusqu'au village.",
+      "tip": "Le ciel du Mackenzie, avec Tekapo et Pukaki, forme une réserve internationale de ciel étoilé. Alors sors la nuit, et lève les yeux.",
       "photo": {
         "src": "/images/destinations/nouvelle-zelande/cote-ouest-mont-cook.jpg",
         "alt": "L'Aoraki / mont Cook enneigé au-dessus du lac Pukaki",
@@ -340,6 +377,7 @@
     },
     {
       "slug": "wellington",
+      "index": true,
       "name": "Wellington",
       "nights": "2 nuits",
       "for": [
@@ -348,33 +386,37 @@
       ],
       "summary": "Une capitale compacte coincée entre collines et port, réputée pour ses cafés, son vent et son cinéma : Wellington se vit à pied. L'escale parfaite avant de prendre le ferry pour l'île du Sud.",
       "story": [
-        "Compacte et coincée entre collines et port, la capitale est réputée pour ses cafés, son vent et son cinéma, et elle se vit à pied. Au bord du port, Te Papa, le musée national, mêle histoire, nature et culture maorie : de quoi y passer une demi-journée sans voir le temps filer.",
-        "Prends ensuite le Cable Car, le funiculaire qui grimpe de Lambton Quay jusqu'à Kelburn, au-dessus de la ville et du port. En haut, le jardin botanique se redescend tranquillement à pied. Pour une autre vue, fais comme les habitants et monte au mont Victoria : du sommet, on embrasse presque toute la ville d'un seul regard.",
-        "En pleine ville, Zealandia est un sanctuaire de forêt entièrement clôturé, où vivent des oiseaux rares comme le takahē et le kākā, et même des tuataras. Les fans de cinéma filent à Miramar, où sont installés le studio Wētā Workshop et toute une industrie des effets spéciaux, d'où le surnom de « Wellywood ». L'escale parfaite avant le ferry pour l'île du Sud."
+        "Compacte, coincée entre collines et port, la capitale est réputée pour ses cafés, son vent et son cinéma, et elle se vit à pied. Au bord de l'eau, Te Papa, le musée national, réunit histoire naturelle, trésors maoris, art, un calmar colossal et le marae Rongomaraeroa. Côté pouvoir, le Beehive, la « ruche » qui abrite l'exécutif du Parlement, doit son surnom à sa forme ronde qui monte en gradins.",
+        "Prends ensuite le Cable Car, le funiculaire qui grimpe de Lambton Quay jusqu'à Kelburn, sur les collines qui dominent la ville et le port. En haut, le jardin botanique se redescend à pied. Pour une autre vue, monte par les sentiers au belvédère du mont Victoria, très fréquenté : la colline a même servi de décor au Seigneur des anneaux.",
+        "Au-dessus de Karori, Zealandia est le premier sanctuaire urbain entièrement clôturé : takahē, kākā, tuatara, et des kiwis souvent aperçus lors des visites nocturnes. Les fans de cinéma filent à Miramar, le quartier de Wētā Workshop, studio d'effets spéciaux du Seigneur des anneaux, d'où le surnom de « Wellywood ». La Wētā Cave y sert de point de départ aux visites. L'escale parfaite avant le ferry pour l'île du Sud."
       ],
       "sleep": "Dans le centre, entre Lambton Quay et Cuba Street, ou près du front de mer de Te Papa.",
       "see": [
         {
           "name": "Te Papa",
-          "note": "Le musée national de Nouvelle-Zélande, au bord du port. Histoire, nature et culture maorie, de quoi y passer une demi-journée sans voir le temps filer."
+          "note": "Le musée national de Nouvelle-Zélande, au bord de l'eau. Histoire naturelle, trésors maoris, art, un calmar colossal et le marae Rongomaraeroa."
         },
         {
           "name": "Le Cable Car et le jardin botanique",
-          "note": "Le funiculaire grimpe de Lambton Quay jusqu'à Kelburn, au-dessus de la ville et du port. En haut, le jardin botanique, à redescendre tranquillement à pied."
+          "note": "Le funiculaire grimpe de Lambton Quay jusqu'à Kelburn, sur les collines qui dominent la ville et le port. En haut, le jardin botanique, à redescendre à pied."
         },
         {
           "name": "Le mont Victoria",
-          "note": "Une balade très appréciée des habitants. Du sommet, on embrasse presque toute la ville d'un seul regard."
+          "note": "Son belvédère au sommet, très fréquenté, offre la vue sur Wellington. Monte à pied par les sentiers : la colline a servi de décor au Seigneur des anneaux."
+        },
+        {
+          "name": "Le Beehive",
+          "note": "La « ruche », aile de l'exécutif du Parlement, doit son surnom à sa forme ronde qui monte en gradins, comme une ruche de paille tressée."
         }
       ],
       "hidden": [
         {
           "name": "Zealandia",
-          "note": "Un sanctuaire de forêt entièrement clôturé, en pleine ville, où vivent des oiseaux rares comme le takahē et le kākā, et même des tuataras."
+          "note": "Le premier sanctuaire urbain entièrement clôturé, au-dessus de Karori. Takahē, kākā, tuatara, et des kiwis souvent aperçus lors des visites nocturnes."
         },
         {
           "name": "Miramar, le quartier du cinéma",
-          "note": "Le studio Wētā Workshop et toute une industrie des effets spéciaux y sont installés, d'où le surnom de « Wellywood »."
+          "note": "Le quartier de Wētā Workshop, studio d'effets spéciaux du Seigneur des anneaux, d'où le surnom de « Wellywood ». La Wētā Cave, entrée publique du studio, est le point de départ des visites."
         }
       ],
       "eat": "Un flat white dans l'un des innombrables cafés de la ville, puis l'agneau, les produits de la mer et la pavlova.",
@@ -383,6 +425,7 @@
     },
     {
       "slug": "abel-tasman-marlborough",
+      "index": true,
       "name": "Le nord de l'île du Sud (Abel Tasman, Nelson, Marlborough)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -391,29 +434,37 @@
       ],
       "summary": "Un sentier côtier qui file de crique en crique, une ville baignée de soleil et des vignobles à perte de vue : le haut de l'île du Sud est un premier contact tout en douceur. Tu y arrives directement en ferry depuis Wellington.",
       "story": [
-        "Le haut de l'île du Sud est un premier contact tout en douceur, et l'arrivée se fait directement en ferry depuis Wellington. La traversée passe par les Marlborough Sounds, des vallées noyées par la mer, jusqu'à Picton. Une arrivée qu'on n'oublie pas.",
-        "Le sentier côtier du parc national Abel Tasman fait partie des Great Walks du pays et file de crique en crique. Rando, kayak, ou bateau-taxi pour rejoindre une plage et rentrer à pied. Autour de Blenheim, dans la vallée de la Wairau, les vignobles de Marlborough s'étendent à perte de vue et donnent des sauvignons blancs réputés dans le monde entier.",
-        "Prends aussi le temps de Nelson, surnommée « Sunny Nelson » pour son ensoleillement et connue pour ses artistes et artisans. Grimpe sur la colline botanique jusqu'au monument du « centre de la Nouvelle-Zélande »."
+        "Le haut de l'île du Sud est un premier contact tout en douceur, et l'arrivée se fait directement en ferry depuis Wellington. La traversée passe par les Marlborough Sounds, un dédale de vallées noyées par la mer, jusqu'à Picton. Pour les voir d'en haut, le Queen Charlotte Track file de Ship Cove à Anakiwa sur les crêtes entre les sounds, avec la vue des deux côtés, à pied ou à VTT, avec des bateaux depuis Picton.",
+        "Le sentier côtier du parc national Abel Tasman, une Great Walk, file de plage en plage dans la forêt du littoral. Combine marche et kayak de mer, ou prends un bateau-taxi pour une rando d'un jour. Autour de Blenheim, dans la vallée de la Wairau, s'étendent les vignobles de Marlborough, la plus grande région viticole du pays, qui donne des sauvignons blancs reconnus dans le monde entier.",
+        "Prends aussi le temps de Nelson, « Sunny Nelson », l'une des villes les plus ensoleillées du pays, qui vit au rythme de ses artistes et artisans. Sur la colline botanique, un monument marque le « centre de la Nouvelle-Zélande ». Près de Tākaka, dans la Golden Bay, un sentier mène aux sources de Te Waikoropupū, à l'eau d'une limpidité rare, un lieu sacré pour les Maoris."
       ],
-      "sleep": "À Nelson ou à Motueka pour Abel Tasman, à Mārahau ou Kaiteriteri au bord du parc, et à Blenheim pour les vignobles.",
+      "sleep": "À Nelson ou à Motueka, à Mārahau, point de départ du sentier d'Abel Tasman, à Picton, au fond du Queen Charlotte Sound, et à Blenheim pour les vignobles.",
       "see": [
         {
           "name": "Le parc national Abel Tasman",
-          "note": "Son sentier côtier fait partie des Great Walks du pays. Rando, kayak, ou bateau-taxi pour rejoindre une plage et rentrer à pied."
+          "note": "Son sentier côtier, une Great Walk, file de plage en plage dans la forêt du littoral. Combine marche et kayak de mer, ou prends un bateau-taxi pour une rando d'un jour."
         },
         {
           "name": "Les Marlborough Sounds",
-          "note": "Des vallées noyées par la mer, que le ferry depuis Wellington traverse jusqu'à Picton. Une arrivée sur l'île du Sud qu'on n'oublie pas."
+          "note": "Un dédale de vallées noyées par la mer, que le ferry depuis Wellington traverse jusqu'à Picton. Une arrivée sur l'île du Sud qu'on n'oublie pas."
         },
         {
           "name": "Les vignobles de Marlborough",
-          "note": "Autour de Blenheim, dans la vallée de la Wairau, naissent des sauvignons blancs réputés dans le monde entier."
+          "note": "Autour de Blenheim, dans la vallée de la Wairau, la plus grande région viticole du pays donne des sauvignons blancs reconnus dans le monde entier."
+        },
+        {
+          "name": "Le Queen Charlotte Track",
+          "note": "Un long sentier de Ship Cove à Anakiwa, sur les crêtes entre les sounds, avec la vue des deux côtés. Ouvert aussi aux VTT, avec des bateaux depuis Picton."
         }
       ],
       "hidden": [
         {
           "name": "Nelson",
-          "note": "Surnommée « Sunny Nelson » pour son ensoleillement, elle est connue pour ses artistes et artisans. Grimpe au monument du « centre de la Nouvelle-Zélande », sur la colline botanique."
+          "note": "« Sunny Nelson », l'une des villes les plus ensoleillées du pays, vit au rythme de ses artistes et artisans. Sur la colline botanique, un monument marque le « centre de la Nouvelle-Zélande »."
+        },
+        {
+          "name": "Les sources de Te Waikoropupū",
+          "note": "Près de Tākaka, dans la Golden Bay, des sources à l'eau d'une limpidité rare, parmi les plus claires jamais mesurées. Un lieu sacré pour les Maoris, à découvrir par un sentier."
         }
       ],
       "eat": "Un verre de sauvignon blanc de Marlborough, et les moules vertes de Havelock, qui se proclame capitale mondiale de ces coquillages.",
