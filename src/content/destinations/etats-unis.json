@@ -330,6 +330,7 @@
     },
     {
       "slug": "parcs-de-l-ouest",
+      "index": true,
       "name": "Les parcs de l'Ouest",
       "nights": "5 à 7 nuits",
       "for": [
@@ -338,11 +339,11 @@
       ],
       "summary": "Des buttes rouges, des canyons vertigineux et des falaises de granit : les grands paysages de l'Ouest défilent kilomètre après kilomètre. Le cœur mythique du road trip.",
       "story": [
-        "C'est le cœur mythique du road trip : buttes rouges, canyons vertigineux et falaises de granit défilent kilomètre après kilomètre. Au Grand Canyon, sur la rive sud, rejoins un point de vue au lever ou au coucher du soleil pour voir le canyon s'embraser, puis pars en randonnée sur le Bright Angel Trail.",
-        "Zion et Bryce Canyon, tout proches l'un de l'autre, alignent canyons rouges et cheminées de fée : un double émerveillement. À Monument Valley, en territoire navajo, les buttes mythiques des westerns te feraient presque guetter des cavaliers. Yosemite, enfin, réunit falaises de granit et séquoias majestueux ; en saison, une réservation d'entrée est parfois exigée.",
-        "Pour une parenthèse à part, Antelope Canyon est un canyon étroit aux parois ondulées, où la lumière dessine des formes irréelles. La visite se fait obligatoirement avec un guide navajo."
+        "Buttes rouges, canyons vertigineux, falaises de granit : c'est le cœur mythique du road trip, et les paysages défilent kilomètre après kilomètre. Au Grand Canyon, côté rive sud, rejoins un point de vue au lever ou au coucher du soleil pour voir le canyon s'embraser, puis descends sur le Bright Angel Trail. Plus loin, Zion et Bryce Canyon, deux parcs du sud de l'Utah à enchaîner, alignent canyons rouges et cheminées de fée : un double émerveillement.",
+        "En territoire navajo, Monument Valley dresse les buttes mythiques des westerns, au point qu'on guette presque des cavaliers à l'horizon. Yosemite, lui, réunit falaises de granit et séquoias géants. Il n'impose plus de réservation d'entrée en 2026, mais conseille de venir en semaine et de pousser aussi jusqu'à Tuolumne Meadows, Wawona ou Hetch Hetchy.",
+        "Autour de la ville de Page, deux haltes valent le détour. Antelope Canyon est un canyon étroit aux parois ondulées, où la lumière dessine des formes irréelles, et il se visite obligatoirement avec un guide navajo. Tout près, à Horseshoe Bend, le Colorado trace un méandre en fer à cheval au pied d'une haute falaise : un sentier mène au belvédère depuis le parking de la route 89."
       ],
-      "sleep": "Dans les lodges des parcs ou les motels des villes voisines, à réserver très tôt.",
+      "sleep": "Dans les lodges des parcs ou les villes voisines : Springdale aux portes de Zion, Tusayan près de l'entrée sud du Grand Canyon, Page pour Antelope Canyon. Réserve très tôt.",
       "see": [
         {
           "name": "Le Grand Canyon (rive sud)",
@@ -350,7 +351,7 @@
         },
         {
           "name": "Zion et Bryce Canyon",
-          "note": "Des canyons rouges et des cheminées de fée, dans deux parcs tout proches l'un de l'autre. Un double émerveillement."
+          "note": "Des canyons rouges et les cheminées de fée de Bryce, dans deux parcs du sud de l'Utah à enchaîner. Un double émerveillement."
         },
         {
           "name": "Monument Valley",
@@ -358,17 +359,21 @@
         },
         {
           "name": "Yosemite",
-          "note": "Des falaises de granit et des séquoias majestueux. En saison, une réservation d'entrée est parfois exigée."
+          "note": "Des falaises de granit et des séquoias géants. Le parc n'impose plus de réservation d'entrée en 2026, mais conseille de venir en semaine et de découvrir aussi Tuolumne Meadows, Wawona ou Hetch Hetchy."
         }
       ],
       "hidden": [
         {
           "name": "Antelope Canyon",
           "note": "Un canyon étroit aux parois ondulées, où la lumière dessine des formes irréelles. La visite se fait obligatoirement avec un guide navajo."
+        },
+        {
+          "name": "Horseshoe Bend",
+          "note": "Près de la ville de Page, comme Antelope Canyon, le Colorado dessine un méandre en fer à cheval au pied d'une haute falaise. Un sentier mène au belvédère depuis le parking de la route 89."
         }
       ],
-      "eat": "Les diners de bord de route, et des provisions pour les journées dans les parcs.",
-      "getAround": "Voiture indispensable. Les distances sont énormes : prévois des étapes de 3 à 5 heures de route maximum.",
+      "eat": "Les diners de bord de route, le frybread, pain frit servi en territoire navajo, et le Navajo taco, ce même pain garni comme un taco. Et des provisions pour les journées dans les parcs.",
+      "getAround": "Voiture indispensable. Les distances sont énormes : prévois des étapes de 3 à 5 heures de route maximum. La rive nord du Grand Canyon ferme du 1er décembre au 15 mai, à cause de la neige.",
       "tip": "En été, la chaleur peut être dangereuse. Pars marcher à l'aube et emporte beaucoup plus d'eau que tu ne le penses.",
       "photo": {
         "src": "/images/destinations/etats-unis/parcs-de-l-ouest.jpg",
@@ -382,6 +387,7 @@
     },
     {
       "slug": "la-nouvelle-orleans",
+      "index": true,
       "name": "La Nouvelle-Orléans",
       "nights": "3 nuits",
       "for": [
@@ -390,8 +396,9 @@
       ],
       "summary": "Du jazz qui s'échappe des clubs, des balcons fleuris et un héritage français partout : une ville festive et chaleureuse, qui ne ressemble à aucune autre aux États-Unis.",
       "story": [
-        "Du jazz qui s'échappe des clubs, des balcons fleuris et un héritage français partout : La Nouvelle-Orléans ne ressemble à aucune autre ville des États-Unis. Commence par le Quartier français, ses balcons en fer forgé, Jackson Square et la musique à chaque coin de rue. On s'y perd avec bonheur.",
-        "Le soir, direction Frenchmen Street et ses clubs de jazz, où jouent les musiciens du coin. De jour, monte dans le tramway qui remonte St. Charles Avenue pour découvrir les grandes demeures du XIXe siècle du Garden District. Et pour souffler, pars en bateau dans les bayous, au fil de l'eau, à la rencontre des alligators."
+        "Ici, le jazz s'échappe des clubs, les balcons sont fleuris et l'héritage français se lit partout : une ville festive et chaleureuse, qui ne ressemble à aucune autre aux États-Unis. Commence par le Quartier français, ses balcons en fer forgé, Jackson Square et la musique à chaque coin de rue. On s'y perd avec bonheur. Le soir, rejoins Frenchmen Street, où les musiciens du coin font swinguer les clubs de jazz.",
+        "De jour, monte dans le tramway qui remonte St. Charles Avenue pour admirer les grandes demeures du XIXe siècle du Garden District. Celui de Canal Street t'emmène à City Park, un immense parc planté de vieux chênes verts, où t'attendent le musée d'art de La Nouvelle-Orléans, son jardin de sculptures et le jardin botanique.",
+        "Pour souffler, pars en bateau dans les bayous, au fil de l'eau, à la rencontre des alligators. Et juste au-delà du Quartier français, le cimetière Saint-Louis n° 1 aligne ses tombeaux hors de terre, dont l'un abriterait la prêtresse vaudou Marie Laveau. Fermé à la visite libre depuis 2015, il s'ouvre aux visites guidées."
       ],
       "sleep": "Le Quartier français pour l'ambiance, le Garden District ou le quartier Marigny pour le calme.",
       "see": [
@@ -406,17 +413,25 @@
         {
           "name": "Le Garden District",
           "note": "Les grandes demeures du XIXe siècle, à découvrir depuis le tramway qui remonte St. Charles Avenue."
+        },
+        {
+          "name": "City Park",
+          "note": "Un immense parc planté de vieux chênes verts, avec le musée d'art de La Nouvelle-Orléans, son jardin de sculptures et le jardin botanique. Le tramway de Canal Street y mène."
         }
       ],
       "hidden": [
         {
           "name": "Les bayous",
           "note": "Une sortie en bateau dans les marais, au fil de l'eau, à la rencontre des alligators."
+        },
+        {
+          "name": "Le cimetière Saint-Louis n° 1",
+          "note": "Juste au-delà du Quartier français, ses tombeaux hors de terre abriteraient la prêtresse vaudou Marie Laveau. Fermé à la visite libre depuis 2015, il s'ouvre aux visites guidées."
         }
       ],
-      "eat": "Le gumbo, le jambalaya, le po'boy, et les beignets tout chauds du Café du Monde.",
-      "getAround": "À pied dans le centre, et en tramways historiques pour le reste.",
-      "tip": "La nuit, évite de marcher seul en dehors des rues animées. Et de juin à novembre, garde un œil sur les alertes ouragans.",
+      "eat": "Le gumbo, le jambalaya, le po'boy, et les beignets saupoudrés de sucre glace, à manger tout chauds au petit-déjeuner : c'est le beignet officiel de la Louisiane.",
+      "getAround": "À pied dans le centre, et en tramway pour le reste : la ligne de St. Charles, ouverte en 1835, file vers le Garden District, celle de Canal Street vers City Park, celle du Riverfront longe le Mississippi.",
+      "tip": "La nuit, évite de marcher en solo en dehors des rues animées. Et de juin à novembre, garde un œil sur les alertes ouragans.",
       "photo": {
         "src": "/images/destinations/etats-unis/la-nouvelle-orleans.jpg",
         "alt": "Balcons fleuris du Quartier français, à La Nouvelle-Orléans",
@@ -477,6 +492,7 @@
     },
     {
       "slug": "hawai",
+      "index": true,
       "name": "Hawaï (Oahu, Maui)",
       "nights": "5 à 6 nuits",
       "for": [
@@ -485,9 +501,9 @@
       ],
       "summary": "Les vagues de la côte nord d'Oahu, le soleil qui se lève sur le cratère du Haleakalā et une route qui serpente dans la forêt tropicale de Maui. Prends le temps de voir au moins deux îles.",
       "story": [
-        "À Hawaï, prends le temps de voir au moins deux îles. À Oahu, Waikiki, la plage de Honolulu, offre une vague longue et douce, idéale pour débuter le surf. Au-dessus, un sentier grimpe sur l'ancien cône volcanique de Diamond Head, avec vue sur toute la côte sud. En hiver, la côte nord d'Oahu change de visage : la houle y forme des vagues énormes, et les surfeurs se retrouvent à Pipeline ou Waimea Bay. Fais une pause à Haleiwa, la petite ville du coin.",
-        "À Maui, monte au sommet du Haleakalā pour voir le jour se lever sur le cratère. Puis prends la route de Hana, qui serpente dans la forêt tropicale, de pont étroit en cascade.",
-        "Pour souffler, nage au masque et tuba dans Hanauma Bay, une baie protégée à l'est de Honolulu, au-dessus du récif : regarde les poissons, mais ne touche pas le corail. Et au bout de la route de Hana, dans le parc du Haleakalā, les bassins d'Ohe'o s'étagent en cascade, avec un sentier jusqu'au pied de la chute Waimoku."
+        "Deux îles au moins, c'est le bon rythme pour Hawaï. À Oahu, Waikiki, la plage de Honolulu, déroule une vague longue et douce, idéale pour débuter le surf. Au-dessus, un sentier grimpe sur l'ancien cône volcanique de Diamond Head, avec vue sur toute la côte sud. En hiver, la côte nord change de visage : la houle y forme des vagues énormes et les surfeurs se retrouvent à Pipeline ou Waimea Bay. Fais une pause à Haleiwa, la petite ville du coin.",
+        "Toujours à Oahu, Pearl Harbor garde la mémoire de l'attaque du 7 décembre 1941 : le mémorial de l'USS Arizona enjambe sans la toucher l'épave du cuirassé, et tout part du centre des visiteurs, sur réservation de préférence. À Maui, monte au sommet du Haleakalā voir le jour se lever sur le cratère, un lever de soleil qui se réserve à l'avance. Puis prends la route de Hana, qui serpente dans la forêt tropicale, de pont étroit en cascade.",
+        "Pour souffler, nage au masque et tuba dans Hanauma Bay, une baie protégée à l'est de Honolulu : regarde les poissons au-dessus du récif, mais ne touche pas le corail. Et au bout de la route de Hana, dans le parc du Haleakalā, les bassins d'Ohe'o s'étagent en cascade. On ne s'y baigne pas, mais un sentier mène jusqu'au pied de la chute Waimoku."
       ],
       "sleep": "À Oahu, Waikiki pour la plage et l'animation, ou Haleiwa pour l'ambiance surf de la côte nord. À Maui, loge près des plages et garde une journée pour la route de Hana.",
       "see": [
@@ -501,7 +517,11 @@
         },
         {
           "name": "Le Haleakalā et la route de Hana",
-          "note": "À Maui, monte au sommet du volcan pour voir le jour se lever sur le cratère. Puis la route de Hana serpente dans la forêt tropicale, de pont étroit en cascade."
+          "note": "À Maui, monte au sommet du volcan voir le jour se lever sur le cratère : le lever de soleil se réserve à l'avance. Puis la route de Hana serpente dans la forêt tropicale, de pont étroit en cascade."
+        },
+        {
+          "name": "Pearl Harbor et le mémorial de l'USS Arizona",
+          "note": "À Oahu, le mémorial enjambe sans la toucher l'épave du cuirassé coulé lors de l'attaque du 7 décembre 1941. Tout part du centre des visiteurs, et la réservation est conseillée."
         }
       ],
       "hidden": [
@@ -511,7 +531,7 @@
         },
         {
           "name": "Les bassins d'Ohe'o",
-          "note": "Au bout de la route de Hana, dans le parc du Haleakalā, des bassins en cascade et un sentier jusqu'au pied de la chute Waimoku."
+          "note": "Au bout de la route de Hana, dans le parc du Haleakalā, des bassins en cascade, fermés à la baignade, et un sentier jusqu'au pied de la chute Waimoku."
         }
       ],
       "eat": "Le poke, du poisson cru assaisonné, le loco moco (riz, steak haché, sauce et œuf), le plate lunch et la shave ice, une glace pilée parfumée.",
@@ -664,6 +684,7 @@
     },
     {
       "slug": "seattle-nord-ouest-pacifique",
+      "index": true,
       "name": "Seattle et le Nord-Ouest pacifique (Mount Rainier, Olympic)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -672,15 +693,15 @@
       ],
       "summary": "Un marché qui sent le poisson frais au-dessus de la baie, un volcan enneigé à l'horizon et des forêts couvertes de mousse. Seattle ouvre la porte de deux grands parcs nationaux, à enchaîner en road trip.",
       "story": [
-        "Un volcan enneigé à l'horizon, des forêts couvertes de mousse, et Seattle comme porte d'entrée vers deux grands parcs nationaux à enchaîner en road trip. En ville, le marché de Pike Place, marché public historique, domine la baie d'Elliott depuis le début du XXe siècle ; au comptoir des poissonniers, les vendeurs se lancent les poissons par-dessus le comptoir.",
-        "Cap ensuite sur le Mount Rainier, le grand volcan enneigé de la région : monte jusqu'à Paradise ou Sunrise pour marcher dans les prairies d'altitude, couvertes de fleurs sauvages au cœur de l'été. Le parc national Olympic réunit trois mondes : la forêt pluviale de Hoh, où la mousse recouvre les arbres, les panoramas de Hurricane Ridge et des plages sauvages comme Ruby Beach.",
-        "Pour prolonger, embarque à Anacortes sur les ferries de l'État vers les îles San Juan, réputées pour leurs orques. Sur l'île San Juan, le parc de Lime Kiln Point est un bon poste d'observation."
+        "Un volcan enneigé à l'horizon, des forêts couvertes de mousse : Seattle ouvre la porte de deux grands parcs nationaux, à enchaîner en road trip. En ville, le marché de Pike Place, ouvert en 1907, domine la baie d'Elliott, et chez les poissonniers, les employés se lancent les saumons au lieu de se les passer de main en main. Monte ensuite au Space Needle, la tour de Seattle Center bâtie pour l'Exposition universelle de 1962 : son plancher de verre tournant offre la ville, les Olympic, les Cascades et le Mount Rainier.",
+        "Ce Mount Rainier, grand volcan enneigé de la région, se rejoint ensuite : monte à Paradise ou Sunrise pour marcher dans les prairies d'altitude, couvertes de fleurs sauvages au cœur de l'été. Le parc national Olympic réunit trois mondes : la forêt pluviale de Hoh, où la mousse recouvre les arbres, les panoramas de Hurricane Ridge et des plages sauvages comme Ruby Beach.",
+        "Pour une escapade plus courte, file à l'est de la ville, entre Snoqualmie et Fall City, voir les chutes de Snoqualmie, connues pour la série Twin Peaks : un belvédère près du parking, puis un sentier en forêt jusqu'à leur pied. Et pour prolonger, embarque à Anacortes sur les ferries de l'État vers les îles San Juan, réputées pour leurs orques ; sur l'île San Juan, le parc de Lime Kiln Point est un bon poste d'observation."
       ],
       "sleep": "À Seattle, dans le centre ou à Capitol Hill. Ensuite à Port Angeles pour le parc Olympic, et près de l'entrée Nisqually pour le Mount Rainier.",
       "see": [
         {
           "name": "Le marché de Pike Place",
-          "note": "Le marché public historique de Seattle domine la baie d'Elliott depuis le début du XXe siècle. Au comptoir des poissonniers, les vendeurs se lancent les poissons par-dessus le comptoir."
+          "note": "Ouvert en 1907, le marché public de Seattle domine la baie d'Elliott. Chez les poissonniers, les employés se lancent les saumons au lieu de se les passer de main en main."
         },
         {
           "name": "Le Mount Rainier",
@@ -689,20 +710,29 @@
         {
           "name": "Le parc national Olympic",
           "note": "La forêt pluviale de Hoh, où la mousse recouvre les arbres, les panoramas de Hurricane Ridge et des plages sauvages comme Ruby Beach. Trois mondes dans un seul parc."
+        },
+        {
+          "name": "Le Space Needle",
+          "note": "La tour de Seattle Center, construite pour l'Exposition universelle de 1962. Son plancher de verre tournant offre la vue sur la ville, les Olympic, les Cascades et le Mount Rainier."
         }
       ],
       "hidden": [
         {
           "name": "Les îles San Juan",
           "note": "Depuis Anacortes, les ferries de l'État rejoignent ces îles réputées pour leurs orques. Sur l'île San Juan, le parc de Lime Kiln Point est un bon poste d'observation."
+        },
+        {
+          "name": "Les chutes de Snoqualmie",
+          "note": "À l'est de Seattle, entre Snoqualmie et Fall City, une cascade connue pour la série Twin Peaks. Un belvédère près du parking, et un sentier en forêt qui descend à son pied."
         }
       ],
       "eat": "Le saumon et les fruits de mer, à goûter au marché de Pike Place. Et le café, que la ville cultive avec passion depuis ses premiers coffeehouses.",
-      "getAround": "Le métro léger relie l'aéroport au centre de Seattle. Pour les parcs et les îles, prends une voiture et les ferries de l'État de Washington.",
+      "getAround": "Le métro léger relie l'aéroport au centre de Seattle, et un monorail file du centre-ville à Seattle Center. Pour les parcs et les îles, prends une voiture et les ferries de l'État de Washington.",
       "tip": "D'octobre à mars, il pleut souvent : vise l'été pour les parcs. En hiver, le Mount Rainier n'est accessible en voiture que par l'entrée Nisqually."
     },
     {
       "slug": "san-diego",
+      "index": true,
       "name": "San Diego et la Californie du Sud (Joshua Tree)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -711,8 +741,8 @@
       ],
       "summary": "Des otaries sur les rochers, des musées dans un immense parc et, à l'intérieur des terres, le désert de Joshua Tree. La Californie du Sud se savoure au soleil, en prolongement de Los Angeles.",
       "story": [
-        "La Californie du Sud se savoure au soleil, en prolongement de Los Angeles. À San Diego, Balboa Park est un grand parc urbain aux bâtiments de style colonial espagnol, hérités de l'Exposition Panama-Californie, avec ses musées, ses jardins et le zoo de San Diego. Dans la crique de La Jolla Cove, en réserve marine, les otaries de Californie se reposent sur les rochers : prends masque et tuba pour explorer les fonds.",
-        "À l'intérieur des terres, le parc national de Joshua Tree marque la rencontre des déserts de Mojave et du Colorado : arbres de Josué, chaos de rochers prisés des grimpeurs et jardin de cactus Cholla. Monte à Keys View pour la vue sur la vallée de Coachella.",
+        "Soleil, océan et désert : la Californie du Sud se savoure en prolongement de Los Angeles. À San Diego, Balboa Park est un grand parc urbain aux bâtiments de style colonial espagnol, hérités de l'Exposition Panama-Californie, avec ses musées, ses jardins et le zoo de San Diego. Dans la crique de La Jolla Cove, en réserve marine, les otaries de Californie se reposent sur les rochers : prends masque et tuba pour explorer les fonds.",
+        "À la pointe de Point Loma, le Cabrillo National Monument rappelle le débarquement de Juan Rodríguez Cabrillo en 1542, avec son vieux phare, ses flaques de marée et, de décembre à mars, les baleines grises qui passent au large. Changement de décor à l'intérieur des terres : le parc national de Joshua Tree marque la rencontre des déserts de Mojave et du Colorado, entre arbres de Josué, chaos de rochers prisés des grimpeurs et jardin de cactus Cholla. Monte à Keys View pour la vue sur la vallée de Coachella.",
         "Pour souffler, la réserve de Torrey Pines déroule ses sentiers sur les falaises au-dessus du Pacifique, au milieu du pin de Torrey, un arbre très rare, avec la plage de Torrey Pines en contrebas. Et le parc historique d'Old Town fait revivre San Diego aux époques mexicaine et américaine des débuts, dans des maisons anciennes devenues petits musées."
       ],
       "sleep": "À San Diego, dans le centre ou à La Jolla. Pour Joshua Tree, à Twentynine Palms ou à Palm Springs.",
@@ -728,6 +758,10 @@
         {
           "name": "Le parc national de Joshua Tree",
           "note": "Là où se rencontrent les déserts de Mojave et du Colorado : arbres de Josué, chaos de rochers prisés des grimpeurs et jardin de cactus Cholla. Monte à Keys View pour la vue sur la vallée de Coachella."
+        },
+        {
+          "name": "Le Cabrillo National Monument",
+          "note": "À la pointe de Point Loma, il rappelle le débarquement de Juan Rodríguez Cabrillo en 1542. Vieux phare, flaques de marée et, de décembre à mars, baleines grises au large."
         }
       ],
       "hidden": [
@@ -746,16 +780,18 @@
     },
     {
       "slug": "big-sur",
+      "index": true,
       "name": "Big Sur et la côte centrale (Monterey, Carmel)",
       "nights": "2 à 3 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Une route suspendue entre falaises et Pacifique, des ponts au-dessus du vide et une cascade qui tombe droit dans la mer. Big Sur se parcourt sur la Highway 1, entre San Francisco et Los Angeles.",
+      "summary": "Une route suspendue entre falaises et Pacifique, des ponts au-dessus du vide et une cascade qui se jette dans la mer à marée haute. Big Sur se parcourt sur la Highway 1, entre San Francisco et Los Angeles.",
       "story": [
-        "Une route suspendue entre falaises et Pacifique, des ponts au-dessus du vide : Big Sur se parcourt sur la Highway 1, entre San Francisco et Los Angeles. Arrête-toi au pont de Bixby Creek, une arche qui enjambe un canyon débouchant sur l'océan, et un arrêt photo très prisé. Dans le parc d'État Julia Pfeiffer Burns, McWay Falls tombe directement dans l'océan, l'une des deux seules cascades de Californie dans ce cas ; le parking est très réduit.",
-        "À Monterey, sur Cannery Row, l'aquarium de la baie abrite une forêt de kelp vivante et des loutres de mer recueillies. Juste au sud de Carmel, Point Lobos est une réserve naturelle aux sentiers côtiers, où vivent loutres de mer et phoques communs. Et près de San Simeon, à Piedras Blancas, une grande colonie d'éléphants de mer s'observe toute l'année depuis un parking et une passerelle, au bord de la Highway 1."
+        "Entre falaises et Pacifique, la route semble suspendue au-dessus du vide : Big Sur se parcourt sur la Highway 1, entre San Francisco et Los Angeles. Arrête-toi au pont de Bixby Creek, une arche qui enjambe un canyon débouchant sur l'océan, un arrêt photo très prisé. Dans le parc d'État Julia Pfeiffer Burns, McWay Falls se jette directement dans l'océan à marée haute, l'une des deux seules cascades de Californie dans ce cas. Un court sentier mène au point de vue, mais la plage reste inaccessible.",
+        "Au nord, à Monterey, l'aquarium de la baie, sur Cannery Row, abrite une forêt de kelp vivante et des loutres de mer recueillies. Au sud, au-dessus de San Simeon, Hearst Castle est le domaine du magnat de la presse William Randolph Hearst, conçu par l'architecte Julia Morgan : un musée des parcs de l'État de Californie, avec sa piscine de Neptune.",
+        "Hors des grands arrêts, Point Lobos, juste au sud de Carmel, est une réserve naturelle aux sentiers côtiers où vivent loutres de mer et phoques communs. Et près de San Simeon, à Piedras Blancas, une grande colonie d'éléphants de mer s'observe toute l'année depuis un parking et une passerelle, au bord de la Highway 1."
       ],
       "sleep": "À Monterey ou à Carmel-by-the-Sea au nord, à Cambria au sud.",
       "see": [
@@ -765,11 +801,15 @@
         },
         {
           "name": "McWay Falls",
-          "note": "Dans le parc d'État Julia Pfeiffer Burns, une cascade tombe directement dans l'océan, l'une des deux seules de Californie. Le parking est très réduit."
+          "note": "Dans le parc d'État Julia Pfeiffer Burns, une cascade qui se jette directement dans l'océan à marée haute, l'une des deux seules de Californie. Un court sentier mène au point de vue, la plage reste inaccessible."
         },
         {
           "name": "Monterey et son aquarium",
           "note": "Sur Cannery Row, l'aquarium de la baie de Monterey abrite une forêt de kelp vivante et des loutres de mer recueillies."
+        },
+        {
+          "name": "Hearst Castle",
+          "note": "Au-dessus de San Simeon, le domaine du magnat de la presse William Randolph Hearst, conçu par l'architecte Julia Morgan. C'est aujourd'hui un musée des parcs de l'État de Californie, avec sa piscine de Neptune."
         }
       ],
       "hidden": [
@@ -788,6 +828,7 @@
     },
     {
       "slug": "yellowstone-grand-teton",
+      "index": true,
       "name": "Yellowstone et Grand Teton",
       "nights": "4 à 5 nuits",
       "for": [
@@ -796,8 +837,8 @@
       ],
       "summary": "Des geysers qui jaillissent, des sources aux couleurs vives, des bisons sur la route, puis les pics des Teton au-dessus des lacs. Deux parcs voisins, reliés par une route, pour un grand voyage nature.",
       "story": [
-        "Deux parcs voisins, reliés par une route, pour un grand voyage nature : des geysers, des sources aux couleurs vives, des bisons sur la route, puis les pics des Teton au-dessus des lacs. Commence par Old Faithful, le geyser le plus célèbre du parc, qui jaillit environ toutes les heures et demie ; autour, dans l'Upper Geyser Basin, des passerelles mènent à d'autres geysers et sources chaudes. Dans le Midway Geyser Basin, Grand Prismatic Spring doit ses couleurs vives aux tapis de microbes qui vivent dans l'eau brûlante.",
-        "À Grand Teton, les sommets de la chaîne jaillissent de la vallée de Jackson Hole sans aucun contrefort. Un bateau traverse le lac Jenny, et une courte marche mène à Hidden Falls.",
+        "Geysers qui jaillissent, sources aux couleurs vives, bisons sur la route, puis les pics des Teton au-dessus des lacs : deux parcs voisins, reliés par une route, pour un grand voyage nature. Commence par Old Faithful, le geyser le plus célèbre du parc, qui jaillit environ toutes les heures et demie ; autour, dans l'Upper Geyser Basin, des passerelles mènent à d'autres geysers et sources chaudes. Dans le Midway Geyser Basin, Grand Prismatic Spring doit ses couleurs vives aux tapis de microbes qui vivent dans l'eau brûlante.",
+        "Au nord, près de l'ancien Fort Yellowstone, Mammoth Hot Springs étage ses terrasses de travertin formées par l'eau chaude, à parcourir sur des passerelles, et les wapitis sont fréquents dans le secteur. Plus au sud, à Grand Teton, les sommets jaillissent de la vallée de Jackson Hole sans aucun contrefort. Un bateau traverse le lac Jenny, et une courte marche mène à Hidden Falls.",
         "Pour observer la faune, file dans la vallée de Lamar, surnommée le Serengeti de l'Amérique : l'un des meilleurs endroits de Yellowstone pour voir bisons et loups. Viens tôt, jumelles en main. Et prends le temps du Grand Canyon de Yellowstone, creusé par la rivière dans la roche volcanique, où les Lower Falls forment les plus hautes chutes du parc."
       ],
       "sleep": "À West Yellowstone ou à Gardiner, aux portes de Yellowstone, et à Jackson pour Grand Teton.",
@@ -813,6 +854,10 @@
         {
           "name": "Le lac Jenny et la chaîne Teton",
           "note": "Les sommets des Teton jaillissent de la vallée de Jackson Hole sans aucun contrefort. Un bateau traverse le lac Jenny, et une courte marche mène à Hidden Falls."
+        },
+        {
+          "name": "Mammoth Hot Springs",
+          "note": "Près de l'entrée nord et de l'ancien Fort Yellowstone, des terrasses de travertin formées par l'eau chaude, à parcourir sur des passerelles. Les wapitis sont fréquents dans le secteur."
         }
       ],
       "hidden": [
@@ -826,11 +871,12 @@
         }
       ],
       "eat": "La cuisine des ranchs, bœuf grillé et gibier. Et la huckleberry, petite baie sauvage des montagnes du Montana et de l'Idaho, en glace, en confiture ou en tarte.",
-      "getAround": "Une voiture est indispensable. Les deux parcs sont reliés par la John D. Rockefeller Jr. Memorial Parkway. La plupart des routes de Yellowstone sont fermées aux voitures de novembre au printemps.",
+      "getAround": "Une voiture est indispensable. Les deux parcs sont reliés par la John D. Rockefeller Jr. Memorial Parkway. La plupart des routes de Yellowstone sont fermées aux voitures de novembre au printemps, mais l'entrée nord reste ouverte toute l'année.",
       "tip": "Reste toujours sur les passerelles près des sources chaudes. Et garde tes distances avec les bisons et les ours, même pour une photo."
     },
     {
       "slug": "nashville-memphis",
+      "index": true,
       "name": "Nashville et Memphis",
       "nights": "4 nuits",
       "for": [
@@ -839,7 +885,7 @@
       ],
       "summary": "La country à Nashville, le blues et le rock'n'roll à Memphis : deux villes du Tennessee où la musique se vit tous les soirs. Reliées par l'Interstate 40, elles se combinent bien avec La Nouvelle-Orléans.",
       "story": [
-        "La country à Nashville, le blues et le rock'n'roll à Memphis : dans ces deux villes du Tennessee, la musique se vit tous les soirs. Dans le centre de Nashville, bars et salles de concert s'enchaînent autour de Broadway, et le Ryman Auditorium, ancienne scène du Grand Ole Opry surnommée « Mother Church of Country Music », se visite en journée.",
+        "Country à Nashville, blues et rock'n'roll à Memphis : dans ces deux villes du Tennessee, la musique se vit tous les soirs. Dans le centre de Nashville, bars et salles de concert s'enchaînent autour de Broadway, et le Ryman Auditorium, ancienne scène du Grand Ole Opry surnommée « Mother Church of Country Music », se visite en journée. Tout près, le Country Music Hall of Fame and Museum expose instruments, costumes de scène et la Cadillac dorée d'Elvis Presley, et abrite l'atelier d'affiches Hatch Show Print.",
         "Par l'Interstate 40, rejoins Memphis et Beale Street, désignée officiellement « Home of the Blues » par le Congrès, avec ses clubs de blues et ses restaurants. Au sud de la ville, Graceland est la demeure où Elvis Presley a vécu jusqu'à sa mort, devenue maison-musée ; il repose dans le jardin de la Méditation, à côté de la maison.",
         "Deux visites plus discrètes complètent le tableau. Le National Civil Rights Museum, installé dans l'ancien Lorraine Motel où Martin Luther King a été assassiné, retrace le combat pour les droits civiques : une visite forte. Et Sun Studio, le petit studio de Memphis où Elvis Presley, Johnny Cash et Jerry Lee Lewis ont enregistré dans les années cinquante, se visite lui aussi."
       ],
@@ -856,6 +902,10 @@
         {
           "name": "Graceland",
           "note": "La demeure où Elvis Presley a vécu jusqu'à sa mort, devenue maison-musée. Il repose dans le jardin de la Méditation, à côté de la maison."
+        },
+        {
+          "name": "Le Country Music Hall of Fame and Museum",
+          "note": "Au cœur du centre de Nashville, le musée de la country expose instruments, costumes de scène et la Cadillac dorée d'Elvis Presley. L'atelier d'affiches Hatch Show Print y est installé."
         }
       ],
       "hidden": [
@@ -874,6 +924,7 @@
     },
     {
       "slug": "texas",
+      "index": true,
       "name": "Le Texas (Austin, San Antonio)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -882,7 +933,7 @@
       ],
       "summary": "Le barbecue fumé, la musique live d'Austin et les missions espagnoles de San Antonio : le Texas côté culture et gourmandise. Les deux villes, voisines sur l'Interstate 35, se combinent sans peine.",
       "story": [
-        "Barbecue fumé, musique live et missions espagnoles : voilà le Texas côté culture et gourmandise, entre deux villes voisines sur l'Interstate 35. Austin a pour devise « Live Music Capital of the World », et Sixth Street, cœur de sa vie nocturne, aligne clubs et salles de concert.",
+        "Barbecue fumé, musique live et missions espagnoles : voilà le Texas côté culture et gourmandise, entre deux villes voisines sur l'Interstate 35. Austin a pour devise « Live Music Capital of the World », et Sixth Street, cœur de sa vie nocturne, aligne clubs et salles de concert. Au bout de Congress Avenue, le Capitole du Texas, habillé de granit rouge local, est plus haut que celui de Washington.",
         "À San Antonio, le River Walk longe la rivière un niveau sous la rue, avec ses restaurants, ses boutiques et ses bateaux qui glissent sur l'eau. L'Alamo, ancienne mission espagnole et lieu d'une bataille de la révolution texane, est aujourd'hui un musée ; quatre autres missions, inscrites avec lui à l'UNESCO, se rejoignent par un sentier le long de la rivière.",
         "À la tombée de la nuit, à Austin, guette sous le pont de Congress Avenue l'envol d'une immense colonie de chauves-souris, qui passent l'été au Texas et l'hiver au Mexique. Et pour souffler, pars à l'ouest dans le Hill Country, des collines marquées par l'immigration allemande, avec la petite ville de Fredericksburg, les vignobles du Texas et le dôme de granit d'Enchanted Rock."
       ],
@@ -899,6 +950,10 @@
         {
           "name": "La musique live d'Austin",
           "note": "La ville a pour devise « Live Music Capital of the World ». Sixth Street, cœur de la vie nocturne, aligne clubs et salles de concert."
+        },
+        {
+          "name": "Le Capitole du Texas",
+          "note": "Au bout de Congress Avenue, dans le centre d'Austin, le siège du gouvernement texan est habillé de granit rouge local. Il est plus haut que le Capitole de Washington."
         }
       ],
       "hidden": [
@@ -917,6 +972,7 @@
     },
     {
       "slug": "alaska",
+      "index": true,
       "name": "L'Alaska (Denali, la péninsule de Kenai, Juneau)",
       "nights": "6 à 8 nuits",
       "for": [
@@ -924,9 +980,9 @@
       ],
       "summary": "Des glaciers qui se jettent dans la mer, des grizzlis au bord de la piste et le sommet de Denali au-dessus des nuages. L'Alaska se vit l'été, entre train, croisières dans les fjords et grands parcs.",
       "story": [
-        "Des glaciers qui se jettent dans la mer, des grizzlis au bord de la piste et le sommet de Denali au-dessus des nuages : l'Alaska se vit l'été. Le parc national de Denali entoure la plus haute montagne d'Amérique du Nord ; une seule route s'y enfonce, parcourue en bus, et grizzlis, orignaux, caribous et mouflons de Dall s'y montrent.",
-        "Depuis Seward, les bateaux du parc national de Kenai Fjords filent dans la baie de la Résurrection jusqu'aux glaciers qui tombent dans la mer, entre otaries, macareux et baleines ; Exit Glacier, lui, se rejoint par la route. Autre ambiance à Juneau, la capitale, qui n'a aucune route vers le reste du continent : on y arrive en bateau ou en avion. De courts sentiers y mènent face au glacier Mendenhall et aux chutes Nugget.",
-        "Au confluent de trois rivières, Talkeetna est un petit bourg au centre historique, et la base des expéditions vers Denali. C'est d'ici que partent les vols panoramiques."
+        "Des glaciers qui se jettent dans la mer, des grizzlis au bord de la piste et le sommet de Denali au-dessus des nuages : l'Alaska se vit l'été, entre train, croisières dans les fjords et grands parcs. Le parc national de Denali entoure la plus haute montagne d'Amérique du Nord ; une seule route s'y enfonce, parcourue en bus, et grizzlis, orignaux, caribous et mouflons de Dall s'y montrent.",
+        "Depuis Seward, les bateaux du parc national de Kenai Fjords filent dans la baie de la Résurrection jusqu'aux glaciers qui tombent dans la mer, entre otaries, macareux et baleines ; Exit Glacier, lui, se rejoint par la route. Juneau, la capitale, n'a aucune route vers le reste du continent : on y arrive en bateau ou en avion, et de courts sentiers mènent face au glacier Mendenhall et aux chutes Nugget. À l'ouest, le parc national de Glacier Bay n'a pas de route non plus : on y entre en bateau de croisière ou par Gustavus, et sept glaciers y plongent dans la mer, sous le regard des baleines à bosse.",
+        "Au confluent de trois rivières, Talkeetna est un petit bourg au centre historique, base des expéditions vers Denali, d'où partent les vols panoramiques. Et à Anchorage, l'Alaska Native Heritage Center présente les onze grandes cultures autochtones de l'Alaska, entre habitations traditionnelles autour d'un lac, danses, jeux, récits et œuvres d'artistes."
       ],
       "sleep": "À Anchorage pour arriver, puis à Seward pour les fjords, à Talkeetna, et du côté de Healy pour l'entrée de Denali.",
       "see": [
@@ -941,20 +997,29 @@
         {
           "name": "Juneau et le glacier Mendenhall",
           "note": "La capitale de l'Alaska n'a aucune route vers le reste du continent : on y arrive en bateau ou en avion. De courts sentiers mènent face au glacier et aux chutes Nugget."
+        },
+        {
+          "name": "Le parc national de Glacier Bay",
+          "note": "À l'ouest de Juneau, aucune route n'y mène : on y entre en bateau de croisière, ou par Gustavus, en avion ou en ferry. Sept glaciers y plongent dans la mer, et des baleines à bosse croisent au large."
         }
       ],
       "hidden": [
         {
           "name": "Talkeetna",
           "note": "Au confluent de trois rivières, ce petit bourg au centre historique est la base des expéditions vers Denali. Les vols panoramiques partent d'ici."
+        },
+        {
+          "name": "L'Alaska Native Heritage Center",
+          "note": "À Anchorage, ce centre présente les onze grandes cultures autochtones de l'Alaska : habitations traditionnelles autour d'un lac, danses, jeux et récits, et œuvres d'artistes autochtones."
         }
       ],
       "eat": "Le saumon sauvage, le flétan et le crabe, fruits des grandes pêcheries du Pacifique Nord et de la mer de Béring.",
       "getAround": "L'Alaska Railroad relie Seward, Anchorage, Talkeetna, Denali et Fairbanks ; le train de Denali ne roule qu'en été. Sinon, voiture, et ferries de l'Alaska Marine Highway pour Juneau et l'Inside Passage.",
-      "tip": "À partir de la mi-mai, les crues rendent rivières et eaux vives dangereuses. À Denali, la route du parc est coupée à mi-parcours : vérifie sa réouverture."
+      "tip": "À Denali, les bus ne vont pas au-delà d'East Fork en 2026. Le parc prévoit de rouvrir toute la route aux bus en 2027 : vérifie l'état de la route avant de réserver."
     },
     {
       "slug": "nouvelle-angleterre",
+      "index": true,
       "name": "La Nouvelle-Angleterre (Maine, Vermont, Cape Cod)",
       "nights": "5 à 6 nuits",
       "for": [
@@ -963,8 +1028,8 @@
       ],
       "summary": "Des phares sur les rochers du Maine, les collines du Vermont rougies par l'automne et les dunes de Cape Cod. La Nouvelle-Angleterre se découvre en voiture, en prolongeant un séjour à Boston.",
       "story": [
-        "Des phares sur les rochers du Maine, les collines du Vermont rougies par l'automne et les dunes de Cape Cod : la Nouvelle-Angleterre se découvre en voiture, en prolongeant un séjour à Boston. Dans le Maine, le parc national d'Acadia occupe l'île des Monts Déserts : la Park Loop Road longe la côte, d'anciens chemins de calèche filent à travers bois, et au sommet de Cadillac Mountain, on vient voir le lever du soleil.",
-        "Dans le Vermont, Stowe est un village de montagne réputé pour le ski, au pied du mont Mansfield, point culminant de l'État ; à l'automne, les forêts des Green Mountains virent au rouge, à l'orange et à l'or. Sur Cape Cod, le parc national côtier protège plages et dunes, avec des pistes cyclables, et tout au bout, Provincetown, colonie d'artistes historique, s'anime le long de Commercial Street.",
+        "Phares sur les rochers du Maine, collines du Vermont rougies par l'automne, dunes de Cape Cod : la Nouvelle-Angleterre se découvre en voiture, en prolongeant un séjour à Boston. Dans le Maine, le parc national d'Acadia occupe l'île des Monts Déserts : la Park Loop Road longe la côte, d'anciens chemins de calèche filent à travers bois, et au sommet de Cadillac Mountain, on vient voir le lever du soleil.",
+        "Dans le Vermont, Stowe est un village de montagne réputé pour le ski, au pied du mont Mansfield, point culminant de l'État ; à l'automne, les forêts des Green Mountains virent au rouge, à l'orange et à l'or. Sur Cape Cod, le parc national côtier protège plages et dunes, avec des pistes cyclables, et tout au bout, Provincetown, colonie d'artistes historique, s'anime le long de Commercial Street. Dans le Rhode Island, à Newport, le Cliff Walk longe le rivage face aux demeures de l'âge d'or, dont The Breakers, résidence d'été des Vanderbilt devenue musée.",
         "Pour les amateurs de routes, la Kancamagus Highway traverse les White Mountains du New Hampshire entre Lincoln et Conway, très prisée en septembre et octobre pour les couleurs d'automne. Et à Cape Elizabeth, à l'entrée du port de Portland, le phare de Portland Head abrite un musée maritime dans l'ancienne maison du gardien."
       ],
       "sleep": "À Bar Harbor pour Acadia, à Portland dans le Maine, à Stowe ou Woodstock dans le Vermont, et à Provincetown sur Cape Cod.",
@@ -980,6 +1045,10 @@
         {
           "name": "Cape Cod",
           "note": "Le parc national côtier protège plages et dunes, avec des pistes cyclables. Tout au bout, Provincetown, colonie d'artistes historique, s'anime le long de Commercial Street."
+        },
+        {
+          "name": "Newport et le Cliff Walk",
+          "note": "Dans le Rhode Island, ce sentier longe le rivage face aux demeures de l'âge d'or, dont The Breakers, résidence d'été des Vanderbilt devenue musée. Le premier National Recreation Trail de Nouvelle-Angleterre."
         }
       ],
       "hidden": [
