@@ -111,6 +111,7 @@
   "cities": [
     {
       "slug": "paris",
+      "index": true,
       "name": "Paris",
       "nights": "3 à 4 nuits",
       "for": [
@@ -118,35 +119,39 @@
         "experimentateur",
         "technofluenceur"
       ],
-      "summary": "La tour Eiffel au coucher du soleil, des musées immenses et des bords de Seine classés à l'Unesco. On a beau y revenir, on en redemande à chaque fois.",
-      "sleep": "Au Marais, à Saint-Germain ou dans le 11e arrondissement, pour vivre la ville comme un habitant.",
+      "summary": "La tour Eiffel au coucher du soleil, des musées immenses et des bords de Seine inscrits à l'Unesco. Choisis quelques musées, garde du temps pour flâner d'un quartier à l'autre, et tu en redemanderas.",
+      "sleep": "Au Marais pour tout faire à pied, à Saint-Germain-des-Prés, dans le 6e arrondissement, ou dans le 11e pour vivre la ville comme un habitant.",
       "see": [
         {
           "name": "Le Louvre et le musée d'Orsay",
-          "note": "Des chefs-d'œuvre à perte de vue. Pense à réserver, tu gagneras du temps."
+          "note": "La Joconde et des collections à perte de vue au Louvre, puis les impressionnistes dans l'ancienne gare d'Orsay, sur l'autre rive. Pense à réserver, tu gagneras du temps."
         },
         {
           "name": "Les bords de Seine et Notre-Dame",
-          "note": "À pied, de l'île de la Cité jusqu'au Louvre, en suivant le fil de l'eau."
+          "note": "Des quais inscrits à l'Unesco, à suivre à pied de l'île de la Cité jusqu'au Louvre. Notre-Dame a rouvert fin 2024, et la Sainte-Chapelle et ses immenses vitraux sont sur la même île."
         },
         {
           "name": "Montmartre",
-          "note": "Vas-y tôt le matin, quand la butte est encore calme, avant la foule."
+          "note": "Monte jusqu'au Sacré-Cœur par l'escalier ou le funiculaire, puis flâne autour de la place du Tertre. Vas-y tôt le matin, quand la butte est encore calme."
+        },
+        {
+          "name": "La tour Eiffel et le Trocadéro",
+          "note": "Au bord de la Seine, au bout du Champ-de-Mars. Réserve ta montée à l'avance, ou contemple-la depuis le Trocadéro, sur l'autre rive."
         }
       ],
       "hidden": [
         {
           "name": "Le canal Saint-Martin",
-          "note": "Ses passerelles et ses cafés, pour une pause tranquille au bord de l'eau."
+          "note": "Ses écluses, ses passerelles et ses cafés, dans le 10e arrondissement. Une pause tranquille au bord de l'eau."
         },
         {
-          "name": "La Coulée verte",
-          "note": "Une promenade plantée, perchée sur un ancien viaduc, pour voir Paris depuis la verdure."
+          "name": "La Coulée verte René-Dumont",
+          "note": "Une promenade plantée sur le tracé d'une ancienne voie ferrée, qui part de la Bastille. Sur le viaduc des Arts, tu marches au-dessus de l'avenue Daumesnil."
         }
       ],
-      "eat": "Un bistrot de quartier, une boulangerie au petit matin et un marché couvert.",
-      "getAround": "Métro, RER, vélos en libre-service et marche.",
-      "tip": "Les musées nationaux sont souvent gratuits le premier dimanche de certains mois. Vérifie avant d'y aller.",
+      "eat": "Un croissant de boulangerie au petit matin, un plat du jour dans un bistrot de quartier, et un tour au marché pour composer un pique-nique au bord de la Seine.",
+      "getAround": "Le métro dessert toute la ville et le RER file vers la banlieue. Vélib' en libre-service un peu partout, mais c'est à pied qu'on découvre le mieux les quartiers.",
+      "tip": "Les grands sites (Louvre, tour Eiffel, Sainte-Chapelle) se réservent en ligne : cale tes créneaux avant de partir, surtout au printemps et en été.",
       "photo": {
         "src": "/images/destinations/france/paris.jpg",
         "alt": "La tour Eiffel et la Seine au coucher du soleil, à Paris",
@@ -331,6 +336,7 @@
     },
     {
       "slug": "cote-d-azur",
+      "index": true,
       "name": "La Côte d'Azur (Nice, Cannes, Antibes)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -338,34 +344,38 @@
         "technofluenceur",
         "tous"
       ],
-      "summary": "La Méditerranée bleue au pied des collines, les façades colorées du Vieux-Nice et la Croisette sous les palmiers. Pose-toi à Nice et rayonne en train le long de la côte, de Cannes jusqu'à Menton.",
+      "summary": "La Méditerranée bleue au pied des collines, les ruelles du Vieux-Nice et la Croisette sous les palmiers. Pose-toi à Nice et rayonne en train le long de la côte, de Cannes jusqu'à Menton.",
       "sleep": "À Nice, dans le Vieux-Nice ou près de la gare pour rayonner en train. Ou à Antibes, plus petite, entre vieille ville et port.",
       "see": [
         {
           "name": "Nice, de la Promenade des Anglais au Vieux-Nice",
-          "note": "Les chaises bleues face à la baie des Anges, le marché aux fleurs du cours Saleya, puis la vue depuis la colline du Château. Nice est inscrite à l'Unesco."
+          "note": "Les chaises bleues face à la baie des Anges, le marché aux fleurs du cours Saleya, puis la colline du Château, berceau de la ville. Nice est inscrite à l'Unesco pour sa villégiature d'hiver."
         },
         {
           "name": "Cannes, la Croisette et les îles de Lérins",
-          "note": "La Croisette et ses palmiers, le vieux quartier du Suquet sur sa colline, puis une navette vers Sainte-Marguerite et son fort royal, ou Saint-Honorat et son abbaye."
+          "note": "La Croisette, le vieux quartier du Suquet sur sa colline, puis une navette vers Sainte-Marguerite et son fort royal, ou Saint-Honorat et son abbaye."
         },
         {
           "name": "Antibes et le cap d'Antibes",
-          "note": "Le musée Picasso dans le château Grimaldi, la vieille ville, puis le sentier du littoral du cap, entre rochers et vue sur les îles de Lérins."
+          "note": "Le musée Picasso dans le château Grimaldi, la vieille ville, puis le sentier du littoral du cap, qui se faufile entre les rochers au ras de l'eau."
+        },
+        {
+          "name": "Villefranche-sur-Mer et le cap Ferrat",
+          "note": "La rade, le port de pêche et sa chapelle Saint-Pierre décorée par Jean Cocteau. Puis, sur le cap Ferrat voisin, la villa Ephrussi de Rothschild et ses jardins face à la mer."
         }
       ],
       "hidden": [
         {
           "name": "Èze",
-          "note": "Un village médiéval perché au-dessus de la mer, avec un jardin exotique dans les ruines du château. Le chemin de Nietzsche redescend jusqu'au bord de l'eau."
+          "note": "Un village perché au-dessus de la mer, avec un jardin exotique dans les ruines du château. Le chemin de Nietzsche serpente jusqu'au bord de l'eau."
         },
         {
           "name": "Saint-Paul-de-Vence",
           "note": "Un village de l'arrière-pays ceint de remparts du XVIe siècle, avec la Fondation Maeght et la tombe de Chagall au cimetière."
         }
       ],
-      "eat": "La socca, galette de pois chiche dégustée brûlante, la pissaladière aux oignons confits, le pan bagnat, les petits farcis et la vraie salade niçoise, sans vinaigrette.",
-      "getAround": "Le TER longe la côte et relie Cannes, Antibes, Nice, Villefranche-sur-Mer, Èze-sur-Mer et Monaco, tout proche, jusqu'à Menton. À Nice, le tram relie l'aéroport au port. Voiture utile pour l'arrière-pays.",
+      "eat": "La socca, galette de pois chiche cuite au four à bois, la pissaladière aux oignons et aux anchois, le pan bagnat, les petits farcis et la salade niçoise, toute en crudités.",
+      "getAround": "Le TER longe la côte, de Cannes à Menton en passant par Antibes, Nice et Villefranche. À Nice, le tram file de l'aéroport au port. Voiture utile pour l'arrière-pays.",
       "tip": "En juillet et août, la côte est très fréquentée : vise le printemps ou septembre, et monte dans les villages perchés tôt le matin."
     },
     {

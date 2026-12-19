@@ -184,6 +184,7 @@
     },
     {
       "slug": "chiang-mai",
+      "index": true,
       "name": "Chiang Mai",
       "nights": "3 nuits",
       "for": [
@@ -191,35 +192,39 @@
         "avantgardiste",
         "tous"
       ],
-      "summary": "La grande ville du nord, plus douce et plus verte, où les temples de la vieille ville côtoient les montagnes. Entre cours de cuisine et balades, on respire enfin.",
-      "sleep": "Dans la vieille ville entourée de douves pour tout faire à pied, ou à Nimman pour les cafés et les sorties.",
+      "summary": "La grande ville du nord, ancienne capitale du royaume de Lanna, où les temples de la vieille ville côtoient les montagnes. Plus douce et plus verte que Bangkok, on y respire enfin.",
+      "sleep": "Dans la vieille ville entourée de douves et de restes de remparts, pour rejoindre temples et marché du dimanche à pied, ou près du bazar de nuit.",
       "see": [
         {
           "name": "Le Wat Phra That Doi Suthep",
-          "note": "Le temple aux dorures éclatantes perché sur la montagne qui domine la ville, avec la vue en prime."
+          "note": "Le temple phare de la ville, aux dorures éclatantes, perché sur la montagne au nord-ouest. Avec la vue en prime."
         },
         {
           "name": "Les temples de la vieille ville",
-          "note": "Wat Chedi Luang et Wat Phra Singh, à enchaîner à pied, de cour en cour."
+          "note": "Wat Chedi Luang et son grand chedi de style Lanna abîmé par un séisme, Wat Phra Singh, modèle d'architecture du nord, et Wat Chiang Man, le doyen. À enchaîner à pied."
         },
         {
           "name": "Le marché de nuit du dimanche",
-          "note": "La grande rue piétonne de la vieille ville s'anime d'artisanat et de cuisine. Viens le ventre vide."
+          "note": "Chaque dimanche soir, la rue Ratchadamnoen, dans la vieille ville, devient piétonne et s'anime d'artisanat et de cuisine. Viens le ventre vide."
+        },
+        {
+          "name": "Le Doi Inthanon",
+          "note": "Le toit de la Thaïlande, dans un parc national riche en oiseaux. Sur la route du sommet, la cascade de Wachirathan et les deux chedis royaux, en une journée au grand air."
         }
       ],
       "hidden": [
         {
-          "name": "Le Doi Inthanon",
-          "note": "Le plus haut sommet du pays, ses cascades et ses rizières, en une journée au grand air."
+          "name": "Le Wat Umong",
+          "note": "Un temple de forêt au pied du Doi Suthep, avec des tunnels ornés de Bouddhas sous le chedi. Les moines y accueillent ceux qui veulent s'initier à la méditation."
         },
         {
-          "name": "Un cours de cuisine thaïe",
-          "note": "Avec un passage au marché. La meilleure façon de rapporter un souvenir, et de le refaire à la maison."
+          "name": "Le marché de Wua Lai",
+          "note": "Le samedi, au sud de la vieille ville, passé la porte de Chiang Mai, la rue des orfèvres en argent accueille son marché d'artisanat."
         }
       ],
-      "eat": "Le khao soi, soupe de nouilles au curry typique du nord, parfumée et réconfortante.",
-      "getAround": "À pied dans la vieille ville, en « songthaew » (pick-up partagé rouge) ou par application pour le reste.",
-      "tip": "Pour voir des éléphants, choisis un refuge qui interdit la monte et les spectacles. Aucune exception.",
+      "eat": "Le khao soi, nouilles aux œufs dans un curry au lait de coco, coiffées de nouilles frites croustillantes : le plat emblème de Chiang Mai. Goûte aussi la sai ua, saucisse de porc aux herbes et à la pâte de curry.",
+      "getAround": "À pied dans la vieille ville, puis en tuk-tuk, en « songthaew » (pick-up partagé) ou en bus. Depuis Bangkok, avion ou train de nuit jusqu'à la gare de Chiang Mai.",
+      "tip": "Pour voir des éléphants, choisis un refuge qui interdit la monte et les spectacles. Et de décembre à avril, la fumée dégrade souvent la qualité de l'air, surtout en mars.",
       "photo": {
         "src": "/images/destinations/thailande/chiang-mai.jpg",
         "alt": "Les dorures du temple du Doi Suthep, à Chiang Mai",
@@ -356,6 +361,7 @@
     },
     {
       "slug": "phuket",
+      "index": true,
       "name": "Phuket et les îles Phi Phi",
       "nights": "3 à 4 nuits",
       "for": [
@@ -371,21 +377,29 @@
         },
         {
           "name": "Le Big Buddha et le cap Promthep",
-          "note": "La grande statue du Bouddha qui veille sur la baie de Chalong, puis la pointe sud de l'île et son point de vue très prisé."
+          "note": "La grande statue du Bouddha qui veille sur la baie de Chalong, non loin du Wat Chalong, puis la pointe sud de l'île et son point de vue très prisé."
         },
         {
           "name": "Les îles Phi Phi",
-          "note": "Phi Phi Don et son village sans voitures, Phi Phi Le et sa baie de Maya, dans un parc national marin aux falaises calcaires."
+          "note": "Phi Phi Don et son village de Ton Sai, où l'on circule à pied ou à vélo, Phi Phi Le et sa baie de Maya, dans un parc national marin aux falaises calcaires."
+        },
+        {
+          "name": "Les plages de la côte ouest",
+          "note": "Patong, Karon et Kata ont fait décoller le tourisme sur l'île. Patong pour l'animation, Kata et Karon pour poser ta serviette plus tranquillement."
         }
       ],
       "hidden": [
         {
           "name": "La baie de Phang Nga",
-          "note": "Des dizaines d'îles et de pitons calcaires entre Phuket et le continent, dont Ko Tapu, surnommée l'île de James Bond. Un parc national."
+          "note": "Des dizaines d'îles et de pitons calcaires entre Phuket et le continent, dont Khao Phing Kan, l'île de James Bond. Un parc national qui protège aussi de vastes mangroves."
+        },
+        {
+          "name": "Le parc national de Sirinat",
+          "note": "Au nord-ouest de l'île, autour de l'aéroport, il protège les plages de Nai Yang et Mai Khao, où les tortues marines viennent pondre, et un coin de mangrove."
         }
       ],
       "eat": "Phuket est ville créative de la gastronomie de l'Unesco pour sa cuisine multiculturelle : goûte-la dans la vieille ville, et les fruits de mer au bord de l'eau.",
-      "getAround": "Songthaews entre la ville et les plages, bus depuis l'aéroport vers la vieille ville. Ferries, vedettes et bateaux à longue queue vers Phi Phi, depuis Phuket ou Krabi.",
+      "getAround": "Songthaews entre la ville et les plages, bus depuis l'aéroport vers la vieille ville et les grandes plages. Ferries, vedettes et bateaux à longue queue vers Phi Phi, depuis Phuket ou Krabi, et ferries vers Koh Lanta.",
       "tip": "Les deux-roues sont de loin les plus touchés par les accidents mortels, et un permis international est exigé : préfère les songthaews et les taxis."
     },
     {
@@ -527,6 +541,49 @@
       "eat": "La cuisine thaïe du centre du pays : currys, sautés et salades épicées, et les poissons de rivière.",
       "getAround": "En train depuis Bangkok (gare de Thon Buri) jusqu'à Kanchanaburi et Nam Tok. Pour Erawan, plus au nord-ouest, prévois un bus ou un chauffeur.",
       "tip": "France Diplomatie déconseille formellement toute la frontière birmane, à l'ouest de la province : ne t'en approche pas, même pour un passage frontalier."
+    },
+    {
+      "slug": "pattaya",
+      "index": true,
+      "name": "Pattaya",
+      "nights": "2 nuits",
+      "for": [
+        "tous",
+        "souvenirs"
+      ],
+      "summary": "Une plage qui longe tout le centre-ville, des îles au large et un immense sanctuaire de bois sculpté. La grande station balnéaire du golfe, à rejoindre en bus depuis Bangkok, pour une pause mer en début ou en fin de voyage.",
+      "sleep": "Le long de la plage de Pattaya pour l'animation, à Jomtien, au sud, pour plus de calme, ou au nord, vers Naklua.",
+      "see": [
+        {
+          "name": "Le sanctuaire de la Vérité",
+          "note": "Un immense édifice tout en bois sculpté à la main, toujours en chantier, qui illustre les grandes religions d'Orient et le cycle de la vie. Tu y croises des sculpteurs au travail."
+        },
+        {
+          "name": "Koh Larn",
+          "note": "La principale île au large de Pattaya, reliée au continent par des ferries. Ses plages sont surtout sur la côte ouest, comme Tawaen, très fréquentée, avec son petit port."
+        },
+        {
+          "name": "La colline de Phra Tamnak",
+          "note": "Au sud de la ville, la « colline du Bouddha » doit son surnom aux temples de son sommet, dont le Wat Phra Yai. On y monte pour ses points de vue."
+        },
+        {
+          "name": "La plage de Jomtien",
+          "note": "Au sud, séparée de Pattaya par la route Thepprasit, une plage plus calme où la mer est plus propre, bordée de résidences et d'hôtels."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Khao Chi Chan",
+          "note": "Une colline calcaire à Na Chom Thian, près de Pattaya, où un immense Bouddha a été gravé dans la roche puis rehaussé de feuilles d'or."
+        },
+        {
+          "name": "Le Wat Yansangwararam",
+          "note": "Un vaste ensemble bouddhiste de jardins et de lacs à Huai Yai, placé sous le patronage du roi Bhumibol. Des pavillons de styles variés, thaï du nord, japonais ou indien, bordent le lac."
+        }
+      ],
+      "eat": "Le khao lam, riz gluant cuit dans des tronçons de bambou avec lait de coco et haricots noirs, fierté de la province de Chonburi. Et des fruits de mer, avec la sauce sriracha, née à Si Racha, dans la même province.",
+      "getAround": "Bus depuis les gares routières de Bangkok (Mo Chit, Ekkamai, terminal Sud). Sur place, les songthaews, surnommés « baht buses », circulent entre les plages. Ferries pour Koh Larn, aéroport d'U-Tapao au sud de la ville.",
+      "tip": "Les escroqueries à la carte bancaire sont surtout signalées à Pattaya et Phuket : sois prudent aux distributeurs et garde un œil sur ta carte quand tu paies."
     }
   ],
   "itineraries": [

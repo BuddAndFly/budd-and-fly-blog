@@ -128,41 +128,46 @@
   "cities": [
     {
       "slug": "rio-de-janeiro",
+      "index": true,
       "name": "Rio de Janeiro",
       "nights": "4 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Une ville spectaculaire, lovée entre mornes, baie et océan. Pain de Sucre, Corcovado, plages mythiques : tout y est.",
-      "sleep": "À Ipanema, Leblon ou Copacabana, près du métro.",
+      "summary": "Une ville spectaculaire, lovée entre mornes, baie et océan. Pain de Sucre, Corcovado, plages mythiques : tout y est, à condition de rester vigilant.",
+      "sleep": "À Ipanema, Leblon ou Copacabana, près du métro : ces quartiers ont une présence policière renforcée. Évite de loger dans le Centro.",
       "see": [
         {
           "name": "Le Christ rédempteur",
-          "note": "Au Corcovado, à faire tôt le matin, la ville à tes pieds."
+          "note": "Au sommet du Corcovado, dans le parc national de Tijuca, la ville à tes pieds. Monte-y tôt, en train ou en minibus officiel, jamais seul par la forêt."
         },
         {
           "name": "Le Pain de Sucre",
-          "note": "Monte en téléphérique au coucher du soleil, et regarde la baie s'embraser."
+          "note": "Deux téléphériques, avec une halte au Morro da Urca, jusqu'au sommet posé à l'entrée de la baie de Guanabara. Au coucher du soleil, regarde la baie s'embraser."
         },
         {
           "name": "La plage d'Ipanema",
-          "note": "Pour le coucher du soleil, file ensuite sur la pierre d'Arpoador."
+          "note": "Pour le coucher du soleil, file ensuite sur la pointe d'Arpoador, entre Ipanema et Copacabana : en plein été, la foule y applaudit le soleil qui plonge dans la mer."
+        },
+        {
+          "name": "Le jardin botanique",
+          "note": "Fondé par le roi Jean VI au pied du Corcovado, avec sa grande allée de palmiers royaux. Les singes capucins et les ouistitis y sont souvent de sortie."
         }
       ],
       "hidden": [
         {
           "name": "L'escalier Selarón",
-          "note": "Couvert de carreaux colorés, à voir en journée."
+          "note": "Entre Lapa et Santa Teresa, des marches couvertes de carreaux venus du monde entier par l'artiste Jorge Selarón. Viens en journée et garde tes affaires à l'œil."
         },
         {
-          "name": "Le jardin botanique",
-          "note": "Des palmiers impériaux et des toucans, en pleine ville. Une bouffée de vert."
+          "name": "Le musée de Demain",
+          "note": "Un musée des sciences signé Santiago Calatrava, au bord de l'eau dans le port rénové, sur l'avenir de la planète. Viens en semaine et en journée."
         }
       ],
-      "eat": "La feijoada (le samedi), des jus de fruits frais et une caipirinha.",
-      "getAround": "Métro et VTC.",
-      "tip": "À la plage, n'emporte que le strict nécessaire : le reste peut rester à l'hôtel.",
+      "eat": "La feijoada, haricots noirs mijotés avec du porc, traditionnellement servie le samedi, des jus de fruits frais et une caipirinha (cachaça, citron vert et sucre).",
+      "getAround": "Métro, sûr d'après France Diplomatie, et VTC par application plutôt que le bus. Évite les motos-taxis.",
+      "tip": "À la plage, n'emporte que le strict nécessaire et laisse passeport et bijoux au coffre de l'hôtel : Copacabana et Ipanema concentrent l'essentiel des vols.",
       "photo": {
         "src": "/images/destinations/bresil/rio-de-janeiro.jpg",
         "alt": "Le Pain de Sucre dominant la baie de Guanabara, à Rio de Janeiro",

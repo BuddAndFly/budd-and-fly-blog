@@ -125,41 +125,46 @@
   "cities": [
     {
       "slug": "dubai",
+      "index": true,
       "name": "Dubaï",
       "nights": "3 à 4 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Des tours record qui s'illuminent la nuit, des souks traditionnels et des plages : Dubaï joue la démesure. Mais le vieux Dubaï est toujours là, à une traversée d'abra.",
-      "sleep": "À Downtown pour les tours, ou près de la crique pour le vieux Dubaï.",
+      "summary": "Des tours vertigineuses qui s'illuminent le soir, des souks parfumés et des plages au bord du golfe : Dubaï joue la démesure. Mais le vieux Dubaï est toujours là, à une traversée d'abra, et c'est souvent lui qu'on préfère.",
+      "sleep": "Downtown pour la Burj Khalifa et le métro, Bur Dubaï ou Deira près de la crique pour l'ambiance du vieux Dubaï, Dubai Marina pour la plage et le tramway.",
       "see": [
         {
-          "name": "Burj Khalifa",
-          "note": "La plus haute tour du monde, et une vue vertigineuse. Pense à réserver ton billet."
+          "name": "La Burj Khalifa et Downtown",
+          "note": "La plus haute tour du monde domine le quartier de Downtown. Monte à son observatoire, At the Top, pour voir la ville s'étirer entre la mer et le désert."
         },
         {
-          "name": "La crique et les souks",
-          "note": "Traversée en abra (bateau-taxi), puis balade dans les souks de l'or et des épices, entre parfums et reflets dorés."
+          "name": "La crique et les souks de Deira",
+          "note": "Traverse la crique en abra, le bateau-taxi traditionnel, puis perds-toi dans le souk de l'or et le souk aux épices voisin, entre encens, épices et bijoux."
         },
         {
           "name": "Le quartier d'Al Fahidi",
-          "note": "Ses maisons à tours à vent racontent le Dubaï d'avant. Une parenthèse paisible."
+          "note": "Le vieux Bur Dubaï : des maisons à cour reconnaissables à leurs tours à vent, devenues petits musées, galeries et cafés. Une parenthèse paisible."
+        },
+        {
+          "name": "Le Dubai Frame",
+          "note": "Un cadre géant posé dans le parc Zabeel. Depuis son sommet, tu vois le vieux Dubaï d'un côté et la ville nouvelle de l'autre."
         }
       ],
       "hidden": [
         {
           "name": "Alserkal Avenue",
-          "note": "Des galeries d'art installées dans d'anciens entrepôts, pour une facette plus créative de la ville."
+          "note": "Dans la zone industrielle d'Al Quoz, d'anciens entrepôts devenus galeries d'art, studios de design et salle de spectacle. La facette créative de la ville."
         },
         {
           "name": "Hatta",
-          "note": "Des montagnes et du kayak sur un barrage, à 1 h 30. Le grand bol d'air."
+          "note": "Une enclave de Dubaï dans les montagnes du Hajar, près de la frontière omanaise : kayak sur le lac du barrage et village patrimonial restauré. Le grand bol d'air."
         }
       ],
-      "eat": "Des shawarmas, un machboos (riz épicé) et des dattes.",
-      "getAround": "Métro, abra et taxis.",
-      "tip": "Traverse la crique en abra : ça coûte une pièce, et c'est la plus belle visite de Dubaï.",
+      "eat": "Un shawarma dans les petites échoppes de Deira ou d'Al Karama, un machboos (riz épicé à la viande, plat phare du Golfe), et des luqaimat, beignets nappés de sirop de dattes.",
+      "getAround": "Métro automatique (lignes rouge et verte) avec la carte Nol, tramway à Dubai Marina, abras pour traverser la crique et taxis officiels de couleur crème.",
+      "tip": "Avant de partir, lis les conseils de France Diplomatie : tout le pays est en vigilance renforcée à cause des tensions régionales. Inscris-toi sur Fil d'Ariane.",
       "photo": {
         "src": "/images/destinations/emirats-arabes-unis/dubai.jpg",
         "alt": "Les tours et les avenues illuminées de Dubaï vues d'en haut, la nuit",

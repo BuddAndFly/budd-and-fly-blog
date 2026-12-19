@@ -126,41 +126,46 @@
   "cities": [
     {
       "slug": "le-cap",
+      "index": true,
       "name": "Le Cap et la péninsule",
       "nights": "4 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Une ville blottie entre l'océan et la montagne de la Table, des quartiers colorés et, tout au bout de la péninsule, le cap de Bonne-Espérance. Difficile de rêver plus beau décor.",
-      "sleep": "À Sea Point, à Gardens ou au V&A Waterfront, pour avoir la ville et l'océan à portée de main.",
+      "summary": "Une ville blottie entre l'océan et la montagne de la Table, des quartiers colorés et, tout au bout de la péninsule, le cap de Bonne-Espérance. Compte plusieurs jours pour la ville, la montagne et la route côtière.",
+      "sleep": "À Sea Point, à Gardens ou au V&A Waterfront, pour avoir la ville et l'océan à portée de main. Évite de sortir seul le soir, notamment vers Long Street.",
       "see": [
         {
           "name": "La montagne de la Table",
-          "note": "En téléphérique ou à pied, par un jour bien clair, pour voir la ville et l'océan à tes pieds."
+          "note": "En téléphérique, dont les cabines tournent sur elles-mêmes, ou à pied par le sentier de Platteklip Gorge, raide et sans ombre. Choisis un jour bien clair, sans la « nappe » de nuages."
         },
         {
           "name": "Le cap de Bonne-Espérance",
-          "note": "Le bout de la péninsule face à l'océan, et en bonus les manchots de Boulders Beach."
+          "note": "Le bout de la péninsule, dans le parc national de la montagne de la Table, avec babouins, autruches et élands. Sur la route, les manchots de Boulders Beach, à Simon's Town."
         },
         {
           "name": "Robben Island",
-          "note": "L'île-prison où fut enfermé Nelson Mandela, un lieu qui marque. Réserve bien à l'avance."
+          "note": "L'île-prison où fut enfermé Nelson Mandela, classée à l'Unesco. Les ferries partent du V&A Waterfront, beaucoup de guides sont d'anciens détenus, et les traversées dépendent de la météo."
+        },
+        {
+          "name": "Le jardin botanique de Kirstenbosch",
+          "note": "Sur le versant est de la montagne de la Table, un jardin dédié à la flore du Cap et à ses protées. Marche sur la passerelle dans la canopée, surnommée « boomslang »."
         }
       ],
       "hidden": [
         {
           "name": "Bo-Kaap",
-          "note": "Le quartier aux maisons colorées, superbe à photographier. Reste vigilant, de jour comme de nuit : France Diplomatie y signale des vols et des agressions."
+          "note": "Le quartier aux maisons colorées et aux rues pavées, cœur de la culture malaise du Cap, sur les pentes de Signal Hill. Reste vigilant, de jour comme de nuit : France Diplomatie y signale des vols et des agressions."
         },
         {
           "name": "Chapman's Peak Drive",
-          "note": "Une route côtière spectaculaire face à l'océan, à savourer lentement, virage après virage."
+          "note": "Une route à péage taillée dans la falaise entre Hout Bay et Noordhoek, au-dessus de l'Atlantique. Arrête-toi aux belvédères, et vérifie avant qu'elle est ouverte."
         }
       ],
-      "eat": "Le bobotie, un gratin épicé qui réchauffe, et des poissons tout juste grillés.",
-      "getAround": "VTC en ville, voiture pour explorer la péninsule.",
-      "tip": "Sur la montagne de la Table, ne randonne jamais seul, et pars tôt.",
+      "eat": "La cuisine malaise du Cap : le bobotie, viande hachée épicée cuite sous une couche d'œuf, avec du riz jaune, et le poisson mariné. Et un braai, le barbecue sud-africain, avec des boerewors.",
+      "getAround": "VTC via une application en ville, y compris depuis l'aéroport. Voiture pour la péninsule, en restant sur les grands axes. Le bus MyCiTi relie le centre, le Waterfront, Sea Point et Hout Bay.",
+      "tip": "Sur la montagne de la Table et Lion's Head, randonne en groupe, jamais seul : France Diplomatie y signale des agressions. Arrive de jour à l'aéroport, transfert réservé.",
       "photo": {
         "src": "/images/destinations/afrique-du-sud/le-cap.jpg",
         "alt": "La montagne de la Table vue depuis le port du Waterfront, au Cap",
@@ -323,6 +328,49 @@
       "eat": "Le bunny chow, né à Durban dans la communauté indienne : un pain de mie évidé et garni de curry, qu'on mange avec les doigts.",
       "getAround": "Vol vers l'aéroport King Shaka de Durban, puis voiture : la côte et iSimangaliso au nord, le Drakensberg à l'intérieur des terres.",
       "tip": "Ne roule pas de nuit hors des villes et reste prudent sur le front de mer de Durban, à toute heure. En montagne, randonne en groupe plutôt que seul."
+    },
+    {
+      "slug": "johannesburg",
+      "index": true,
+      "name": "Johannesburg et Pretoria",
+      "nights": "2 nuits",
+      "for": [
+        "experimentateur",
+        "tous"
+      ],
+      "summary": "Johannesburg raconte l'apartheid et la lutte pour la liberté, de Soweto aux collines de Pretoria. Une étape d'histoire forte, souvent placée au début ou à la fin du voyage, avant ou après le Kruger.",
+      "sleep": "Dans le nord de la ville, à Sandton ou Rosebank, desservis par le Gautrain. France Diplomatie appelle à éviter le vieux centre et plusieurs quartiers, et à la vigilance à Melville.",
+      "see": [
+        {
+          "name": "Le musée de l'Apartheid",
+          "note": "Près de Gold Reef City, au sud de la ville. À l'entrée, tu es dirigé au hasard vers la porte « blancs » ou « non-blancs » : une plongée saisissante dans l'histoire du pays."
+        },
+        {
+          "name": "Soweto",
+          "note": "Vilakazi Street, la rue des maisons de Nelson Mandela et Desmond Tutu, et le musée Hector Pieterson, qui raconte le soulèvement de 1976. France Diplomatie conseille de s'en tenir aux visites organisées."
+        },
+        {
+          "name": "Le Berceau de l'humanité",
+          "note": "Au nord-ouest de Johannesburg, un site fossile classé à l'Unesco, avec les grottes de Sterkfontein. Le centre de Maropeng montre fossiles et outils de pierre et propose la visite des grottes."
+        },
+        {
+          "name": "Les Union Buildings, à Pretoria",
+          "note": "Le siège du gouvernement, dessiné par Herbert Baker, sur la colline de Meintjieskop. Ses jardins en terrasses accueillent une grande statue de Nelson Mandela."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Constitution Hill",
+          "note": "L'ancienne prison du Old Fort, où furent détenus Gandhi et Mandela, devenue musée à côté de la Cour constitutionnelle. Elle jouxte Hillbrow, quartier à éviter : renseigne-toi sur ton trajet."
+        },
+        {
+          "name": "Le monument Voortrekker",
+          "note": "Un monument de granit sur une colline au sud de Pretoria, qui retrace le Grand Trek. À l'intérieur, une longue frise de marbre sculptée raconte l'épopée des pionniers."
+        }
+      ],
+      "eat": "Un braai, le barbecue sud-africain, avec des boerewors, du pap de maïs et du chakalaka, une sauce de légumes épicée. Dans les townships, le kota, quart de pain garni.",
+      "getAround": "Le Gautrain relie l'aéroport OR Tambo à Sandton, Rosebank et Pretoria. Ailleurs, voiture ou taxi réservé : France Diplomatie déconseille les taxis-minibus et la marche à la nuit tombée.",
+      "tip": "Choisis un vol qui arrive de jour, puis prends le Gautrain ou un transfert réservé : France Diplomatie signale des vols à main armée au départ de l'aéroport OR Tambo."
     }
   ],
   "itineraries": [

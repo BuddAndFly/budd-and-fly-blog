@@ -128,37 +128,46 @@
   "cities": [
     {
       "slug": "dublin",
+      "index": true,
       "name": "Dublin",
       "nights": "3 nuits",
       "for": [
         "experimentateur",
         "tous"
       ],
-      "summary": "Une capitale à taille humaine, où la musique live s'échappe des pubs et où les quais de la Liffey s'illuminent en fin de journée. On s'y sent bien tout de suite, entre bibliothèques anciennes et maisons géorgiennes.",
-      "sleep": "Autour de St Stephen's Green, ou à Temple Bar si tu ne crains pas le bruit le soir.",
+      "summary": "Une capitale à taille humaine, coupée en deux par la Liffey, où les pubs s'animent dès la fin de journée. On s'y sent bien tout de suite, entre bibliothèques anciennes et places géorgiennes.",
+      "sleep": "Autour de St Stephen's Green et de Merrion Square, dans le quartier géorgien, ou à Temple Bar si tu ne crains pas le bruit le soir.",
       "see": [
         {
           "name": "Trinity College et le Livre de Kells",
-          "note": "Un manuscrit enluminé du IXe siècle, puis la Long Room et ses rayonnages qui font tourner les têtes."
+          "note": "Un manuscrit enluminé vers l'an 800, exposé dans la vieille bibliothèque. Sa Long Room, longue salle bordée de bustes de marbre, fait l'objet d'une grande restauration."
         },
         {
           "name": "Le Guinness Storehouse",
-          "note": "L'histoire de la bière, puis une pinte avec vue sur la ville pour finir en beauté."
+          "note": "L'histoire de la bière dans la brasserie de St James's Gate, puis une pinte au Gravity Bar, tout en haut, avec vue sur la ville."
         },
         {
           "name": "Kilmainham Gaol",
-          "note": "L'ancienne prison, au cœur de l'histoire de l'indépendance. Une visite qui marque. Pense à réserver en ligne."
+          "note": "L'ancienne prison où furent exécutés les chefs de l'insurrection de Pâques 1916. Une visite guidée qui marque. Pense à réserver en ligne."
+        },
+        {
+          "name": "La cathédrale Saint-Patrick",
+          "note": "La cathédrale nationale de l'Église d'Irlande, dont Jonathan Swift fut le doyen et où il repose. Le petit parc voisin invite à la pause."
         }
       ],
       "hidden": [
         {
           "name": "Howth",
-          "note": "Un port de pêche et une balade sur les falaises, le vent du large en plein visage, à 30 minutes en train."
+          "note": "Un port de pêche bien vivant et un sentier en boucle sur les falaises de Howth Head, le vent du large en plein visage. Le DART t'y dépose."
+        },
+        {
+          "name": "Phoenix Park",
+          "note": "Un immense parc clos de murs, où vit une harde de daims sauvages depuis le XVIIe siècle. Le zoo de Dublin et la résidence présidentielle s'y trouvent."
         }
       ],
-      "eat": "L'Irish stew, le fish and chips et un Irish breakfast bien copieux.",
-      "getAround": "À pied, en tram (Luas) et en train côtier (DART).",
-      "tip": "Pour la musique traditionnelle, sors de Temple Bar : les meilleures sessions ont souvent lieu dans d'autres pubs.",
+      "eat": "L'Irish stew à l'agneau et aux pommes de terre, le coddle, ragoût de saucisses et de lard typique de Dublin, et un Irish breakfast bien copieux.",
+      "getAround": "À pied dans le centre, en tram (Luas) et en train côtier (DART), de Howth à Greystones, avec vue sur la baie.",
+      "tip": "Le climat est doux mais changeant, avec des averses fréquentes : glisse toujours une veste imperméable dans ton sac, même en été.",
       "photo": {
         "src": "/images/destinations/irlande/dublin.jpg",
         "alt": "Le pont Ha'penny et les quais de la Liffey en fin de journée, à Dublin",

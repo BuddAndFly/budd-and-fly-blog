@@ -125,41 +125,46 @@
   "cities": [
     {
       "slug": "taipei",
+      "index": true,
       "name": "Taipei",
       "nights": "4 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Une capitale animée, entre marchés de nuit qui grésillent, temples colorés et sources chaudes, le tout cerné de montagnes. L'endroit parfait pour entrer dans le pays par la gourmandise.",
-      "sleep": "Autour de Ximending ou de Zhongshan.",
+      "summary": "Une capitale cernée de montagnes, où les marchés de nuit grésillent sous les néons et où les temples embaument l'encens. L'endroit parfait pour entrer dans le pays par la gourmandise.",
+      "sleep": "Ximending pour l'animation et le métro, Zhongshan pour un quartier pratique et très bien desservi, Xinyi pour dormir au pied de Taipei 101.",
       "see": [
         {
           "name": "Taipei 101",
-          "note": "Un observatoire au sommet de l'ancienne plus haute tour du monde, avec toute la ville à tes pieds."
+          "note": "L'ancienne plus haute tour du monde, dans le quartier de Xinyi. De l'observatoire, toute la ville est à tes pieds, et tu vois l'énorme amortisseur qui stabilise la tour."
         },
         {
           "name": "Le temple Longshan",
-          "note": "Le plus ancien de la ville, à découvrir au milieu des fidèles."
+          "note": "Dans le vieux quartier de Wanhua, un temple fondé par des colons du Fujian et dédié à Guanyin. Les fidèles s'y pressent entre encens et offrandes : observe en silence."
         },
         {
-          "name": "Le marché de nuit de Raohe ou Shilin",
-          "note": "Pour la street-food taïwanaise, d'échoppe en échoppe. Viens le ventre vide."
+          "name": "Le musée national du Palais",
+          "note": "À Shilin, l'immense collection impériale des dynasties Ming et Qing. Ne rate pas le chou de jade et la pierre en forme de viande."
+        },
+        {
+          "name": "Les marchés de nuit de Raohe et Shilin",
+          "note": "Shilin, le plus célèbre, à côté de la station Jiantan, ou Raohe, qui commence au temple Ciyou. Tofu puant, omelette aux huîtres : va d'échoppe en échoppe."
         }
       ],
       "hidden": [
         {
           "name": "Jiufen",
-          "note": "Un village de thé accroché à flanc de colline, à 1 h."
+          "note": "Une ancienne ville de chercheurs d'or accrochée aux collines, avec sa ruelle étroite bordée de maisons de thé. En train jusqu'à Ruifang, puis en bus."
         },
         {
           "name": "Beitou",
-          "note": "Des sources chaudes accessibles en métro, pour un bain délassant."
+          "note": "Le quartier des sources chaudes, au bout d'une petite ligne de métro née pour mener les baigneurs. Musée des sources chaudes, vallée thermale et bains délassants."
         }
       ],
-      "eat": "Les xiaolongbao, le thé aux perles (bubble tea) et le tofu puant (pour les curieux).",
-      "getAround": "Métro avec carte EasyCard.",
-      "tip": "Grimpe Elephant Mountain au coucher du soleil : c'est la meilleure vue sur Taipei 101.",
+      "eat": "Les xiaolongbao, la soupe de nouilles au bœuf, le lu rou fan (riz au porc braisé) et le tofu puant pour les curieux. Le tout avec un thé aux perles, né à Taïwan.",
+      "getAround": "Métro simple et bien signalé, avec la carte EasyCard, valable aussi dans les bus, les trains, les supérettes et pour les vélos YouBike.",
+      "tip": "Grimpe le sentier de la montagne de l'Éléphant, depuis la station Xiangshan, à la tombée du jour : la vue sur Taipei 101 qui s'allume est superbe.",
       "photo": {
         "src": "/images/destinations/taiwan/taipei.jpg",
         "alt": "La tour Taipei 101 dominant la ville au coucher du soleil",

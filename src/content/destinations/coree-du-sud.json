@@ -128,41 +128,46 @@
   "cities": [
     {
       "slug": "seoul",
+      "index": true,
       "name": "Séoul",
       "nights": "4 à 5 nuits",
       "for": [
         "experimentateur",
         "tous"
       ],
-      "summary": "Une mégapole ultra-moderne qui cache des palais royaux, des marchés de nuit et toute la culture K-pop. On ne sait plus où donner de la tête, et c'est tout le plaisir.",
-      "sleep": "Autour de Myeongdong ou d'Insadong pour le centre, Hongdae pour l'ambiance.",
+      "summary": "Une mégapole ultra-moderne qui cache des palais royaux, des ruelles de maisons traditionnelles et des marchés où ça grésille. On ne sait plus où donner de la tête, et c'est tout le plaisir.",
+      "sleep": "Myeongdong ou Insadong pour le centre, Hongdae, le quartier étudiant, pour les concerts et la vie nocturne.",
       "see": [
         {
           "name": "Le palais Gyeongbokgung",
-          "note": "Viens en hanbok, l'habit traditionnel : l'entrée est gratuite, et tu te fonds dans le décor."
+          "note": "Le grand palais royal, avec sa relève de la garde et le musée national du folklore dans son enceinte. Viens en hanbok, l'habit traditionnel : l'entrée est gratuite."
         },
         {
           "name": "Le village de Bukchon",
-          "note": "Des maisons traditionnelles hanok où vivent encore des habitants. On y flâne en respectant le silence."
+          "note": "Des ruelles de maisons traditionnelles hanok où vivent encore des habitants. Viens aux heures de visite autorisées, parle bas et ne laisse rien derrière toi."
         },
         {
           "name": "Le marché de Gwangjang",
-          "note": "Le temple de la street-food coréenne, entre vapeurs et étals. Viens le ventre vide."
+          "note": "Le temple de la street-food coréenne : galettes de haricot mungo (bindaetteok) frites sous tes yeux et petits gimbap. Viens le ventre vide."
+        },
+        {
+          "name": "Namsan et la N Seoul Tower",
+          "note": "Monte en téléphérique jusqu'à la tour, au sommet de la colline de Namsan, pour voir Séoul s'étendre à perte de vue, surtout à la tombée de la nuit."
         }
       ],
       "hidden": [
         {
           "name": "Le jardin secret de Changdeokgung",
-          "note": "Une visite guidée sur réservation, qui vaut le petit effort d'organisation. Un vrai moment de calme en pleine ville."
+          "note": "Derrière le palais classé par l'Unesco, un jardin de pavillons et d'étangs. Certaines parties se visitent en visite guidée sur réservation : ça vaut le petit effort."
         },
         {
           "name": "La muraille de Séoul",
-          "note": "Une randonnée en pleine ville, avec en récompense Séoul qui s'illumine le soir."
+          "note": "Des sentiers longent l'ancienne enceinte de la ville, comme sur les collines de Bugaksan ou de Naksan. Une randonnée en pleine ville, et Séoul qui s'illumine le soir."
         }
       ],
-      "eat": "Un barbecue coréen, un bibimbap et du poulet frit coréen.",
-      "getAround": "Métro avec carte T-money.",
-      "tip": "Oublie Google Maps : en Corée, les applications de cartes locales marchent bien mieux."
+      "eat": "Un barbecue coréen grillé à table (samgyeopsal, bulgogi), un bibimbap et, au marché, des bindaetteok bien croustillants.",
+      "getAround": "Métro très complet, avec une carte T-money rechargeable, valable aussi dans les bus, certains taxis et les supérettes.",
+      "tip": "Le soir à Hongdae, Itaewon ou Gangnam, surveille ton verre et sors accompagné : France Diplomatie signale des cas de drogue versée à l'insu des victimes."
     },
     {
       "slug": "gyeongju",

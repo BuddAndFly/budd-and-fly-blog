@@ -125,6 +125,7 @@
   "cities": [
     {
       "slug": "berlin",
+      "index": true,
       "name": "Berlin",
       "nights": "3 à 4 nuits",
       "for": [
@@ -132,34 +133,38 @@
         "tous"
       ],
       "summary": "Une capitale qui porte l'histoire du XXe siècle à chaque coin de rue, entre grands musées et vestiges du Mur. Entre deux visites, profite de ses parcs immenses, puis de ses nuits animées.",
-      "sleep": "À Mitte pour tout visiter à pied, à Kreuzberg ou Friedrichshain pour l'ambiance.",
+      "sleep": "À Mitte pour tout visiter à pied, autour de l'île aux Musées et de Hackescher Markt. À Kreuzberg ou Friedrichshain pour l'ambiance, les bars et l'East Side Gallery.",
       "see": [
         {
           "name": "La porte de Brandebourg et le Reichstag",
-          "note": "La coupole se visite gratuitement, sur réservation. Le soir venu, la porte s'illumine."
+          "note": "La porte ouvre sur Pariser Platz et Unter den Linden, le Reichstag est juste au nord. Sa coupole de verre se visite sur inscription préalable, avec une vue tout autour de la ville."
         },
         {
           "name": "Le mémorial du Mur",
-          "note": "Rue Bernauer Strasse, un lieu chargé d'émotion, à compléter avec l'East Side Gallery."
+          "note": "Sur la Bernauer Strasse, un morceau du Mur et de son no man's land conservés tels quels, avec un centre de documentation en face. Complète avec l'East Side Gallery, fresques peintes sur le Mur au bord de la Spree."
         },
         {
           "name": "L'île aux Musées",
-          "note": "Cinq musées d'un coup, tous classés à l'Unesco : une plongée dans l'art."
+          "note": "Cinq musées sur la pointe nord d'une île de la Spree, classés à l'Unesco, dont le Neues Museum et l'Alte Nationalgalerie. La cathédrale de Berlin est juste à côté."
+        },
+        {
+          "name": "Le mémorial aux Juifs assassinés d'Europe",
+          "note": "À un pâté de maisons de la porte de Brandebourg, un champ de stèles de béton conçu par Peter Eisenman. On s'y perd entre les blocs, puis on descend au centre d'information, sous le mémorial."
         }
       ],
       "hidden": [
         {
           "name": "Tempelhofer Feld",
-          "note": "Un ancien aéroport devenu parc géant. Oui, tu te balades sur les pistes, avec le ciel immense au-dessus de toi."
+          "note": "L'ancien aéroport de Tempelhof, à cheval sur Neukölln et Tempelhof, devenu un immense parc. Tu te balades sur les anciennes pistes, avec le ciel immense au-dessus de toi."
         },
         {
           "name": "Les cours de Hackesche Höfe",
-          "note": "Une enfilade de cours intérieures Art nouveau qu'on découvre en poussant les portes, l'une après l'autre."
+          "note": "Huit cours intérieures en enfilade, dessinées dans le style Jugendstil, près de Hackescher Markt. La première a une façade de briques vernissées colorées."
         }
       ],
-      "eat": "La currywurst, le döner berlinois, puis un café dans le quartier de Neukölln.",
-      "getAround": "Métro (U-Bahn), S-Bahn et vélo.",
-      "tip": "Pense à composter ton ticket avant de monter : les contrôleurs passent souvent.",
+      "eat": "La currywurst, née à Berlin-Ouest, servie avec des frites ou un petit pain. Le döner en pain pita, popularisé à Berlin par les immigrés turcs. Puis un café dans le quartier de Neukölln.",
+      "getAround": "Métro (U-Bahn), S-Bahn, tram et bus sur un même réseau, plus le vélo. Pas de portiques : des contrôleurs en civil vérifient les billets à bord. Un ticket zones AB suffit pour la ville.",
+      "tip": "La plupart des titres doivent être compostés avant le premier trajet : les contrôleurs en civil passent souvent.",
       "photo": {
         "src": "/images/destinations/allemagne/berlin.jpg",
         "alt": "La porte de Brandebourg illuminée à la tombée de la nuit, à Berlin",
@@ -172,6 +177,7 @@
     },
     {
       "slug": "munich",
+      "index": true,
       "name": "Munich",
       "nights": "2 à 3 nuits",
       "for": [
@@ -179,30 +185,38 @@
         "technofluenceur"
       ],
       "summary": "La capitale bavaroise, ce sont des brasseries animées, de grands musées et les Alpes qui pointent à l'horizon. De quoi te régaler sur tous les plans.",
-      "sleep": "Dans l'Altstadt ou à Maxvorstadt.",
+      "sleep": "Dans l'Altstadt, autour de Marienplatz, pour tout faire à pied. À Maxvorstadt, le quartier des musées et de l'université, plus calme et bien desservi par le métro.",
       "see": [
         {
           "name": "Marienplatz",
-          "note": "Lève les yeux vers l'hôtel de ville et laisse-toi surprendre par son carillon."
+          "note": "Lève les yeux vers le nouvel hôtel de ville et son carillon, le Glockenspiel, inspiré des tournois médiévaux. À côté, l'ancien hôtel de ville gothique et la colonne mariale, coiffée d'une Vierge dorée."
         },
         {
           "name": "Le Jardin anglais",
-          "note": "Un grand parc où des surfeurs domptent la vague de l'Eisbach, en pleine ville."
+          "note": "Un grand parc où des surfeurs domptent la vague de l'Eisbach, en pleine ville. Monte au Monopteros, petit temple grec sur une butte, puis pose-toi au biergarten de la tour chinoise."
         },
         {
           "name": "Le Viktualienmarkt",
-          "note": "Le marché gourmand du centre, à arpenter le ventre vide, de stand en stand."
+          "note": "Le marché gourmand du centre, ouvert tous les jours sauf dimanche et jours fériés. Fleurs, fromages, gibier, épices : arpente-le le ventre vide, de stand en stand."
+        },
+        {
+          "name": "Le Deutsches Museum",
+          "note": "Le grand musée des sciences et des techniques, sur une île de l'Isar. Avions, mines, navigation : de quoi passer une journée entière, même si tu n'es pas fan de technique."
         }
       ],
       "hidden": [
         {
           "name": "Le château de Nymphenburg",
-          "note": "L'ancienne résidence d'été des rois de Bavière, rien que ça. Prends le temps de flâner."
+          "note": "La résidence d'été des Wittelsbach, souverains de Bavière, où est né Louis II. Flâne dans le parc jusqu'au pavillon rococo de l'Amalienburg, puis visite le musée des carrosses."
+        },
+        {
+          "name": "L'Olympiapark",
+          "note": "Le parc des Jeux de 1972, avec son toit suspendu dessiné par Frei Otto et Günther Behnisch, un lac et une colline. La tour olympique offre une plateforme panoramique sur la ville."
         }
       ],
-      "eat": "Un bretzel, une weisswurst le matin, puis une bière en plein air dans un biergarten.",
-      "getAround": "Métro, tram et S-Bahn.",
-      "tip": "Pendant l'Oktoberfest, les prix des hôtels s'envolent. Si tu vises ces dates, réserve très tôt.",
+      "eat": "Une weisswurst le matin, sans la peau, avec de la moutarde douce, un bretzel et une bière blanche. Puis une bière en plein air dans un biergarten, comme celui de la tour chinoise.",
+      "getAround": "U-Bahn, S-Bahn, tram et bus, réunis dans un même réseau tarifaire (MVV). Le centre se fait très bien à pied.",
+      "tip": "L'Oktoberfest se tient sur la Theresienwiese de mi-septembre au premier dimanche d'octobre. La foule est énorme : si tu vises ces dates, réserve ton logement très tôt.",
       "photo": {
         "src": "/images/destinations/allemagne/munich.jpg",
         "alt": "Le nouvel hôtel de ville sur la Marienplatz, à Munich",
@@ -451,6 +465,49 @@
       "eat": "Les Schneeballen de Rothenburg, des boules de pâte frite couvertes de sucre ou de chocolat, et le vin de Franconie, souvent un silvaner, dans sa bouteille typique, le Bocksbeutel.",
       "getAround": "La voiture est le plus simple pour suivre la route de Würzburg à Füssen et t'arrêter dans chaque ville.",
       "tip": "La route se termine à Füssen : enchaîne avec Neuschwanstein et les Alpes bavaroises."
+    },
+    {
+      "slug": "francfort",
+      "index": true,
+      "name": "Francfort-sur-le-Main",
+      "nights": "2 nuits",
+      "for": [
+        "experimentateur",
+        "tous"
+      ],
+      "summary": "Des gratte-ciel au bord du Main, une vieille ville reconstruite et une rive entière dédiée aux musées. Une étape facile à l'arrivée ou au départ de l'aéroport, avant de filer vers le Rhin.",
+      "sleep": "Dans l'Innenstadt, près du Römerberg et de la cathédrale, pour tout faire à pied. À Sachsenhausen, de l'autre côté du Main, pour les tavernes à cidre et les soirées.",
+      "see": [
+        {
+          "name": "Le Römerberg et la nouvelle vieille ville",
+          "note": "La place de l'hôtel de ville, le Römer, où se tient le marché de Noël. Entre le Römerberg et la cathédrale, des maisons reconstruites retracent l'ancien chemin du couronnement."
+        },
+        {
+          "name": "La cathédrale Saint-Barthélemy",
+          "note": "Une église gothique au clocher élancé, où les empereurs du Saint-Empire étaient couronnés. Elle domine la vieille ville, à deux pas du Römer."
+        },
+        {
+          "name": "Le Museumsufer",
+          "note": "Une rangée de musées sur les deux rives du Main, autour du Städel et de ses maîtres anciens comme Dürer. Le samedi, un grand marché aux puces s'installe sur le quai côté Sachsenhausen."
+        },
+        {
+          "name": "Sachsenhausen et ses tavernes",
+          "note": "Le vieux quartier de la rive sud garde des ruelles pavées. On y boit l'Apfelwein, le cidre local, servi dans un pichet de grès gris et bleu, le Bembel."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Le Main Tower",
+          "note": "Le seul gratte-ciel de la ville avec une plateforme panoramique ouverte au public. Vue directe sur la forêt de tours de « Mainhattan » et le fleuve."
+        },
+        {
+          "name": "Le Palmengarten",
+          "note": "Un jardin botanique dans le quartier du Westend, avec une grande serre à palmiers et des serres tropicales. Un bol d'air vert à quelques stations du centre."
+        }
+      ],
+      "eat": "La grüne Soße, une sauce froide à sept herbes servie avec des pommes de terre et des œufs durs. Le Handkäse mit Musik, fromage aux oignons, avec un verre d'Apfelwein.",
+      "getAround": "U-Bahn, S-Bahn et tram. Le S-Bahn passe en tunnel sous le centre et file vers la banlieue. Traverse le Main à pied par l'Eiserner Steg, la passerelle vers Sachsenhausen.",
+      "tip": "Pour la maison natale de Goethe, passe par le Deutsches Romantik-Museum voisin : un seul billet ouvre les deux."
     }
   ],
   "itineraries": [

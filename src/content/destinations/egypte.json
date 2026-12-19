@@ -129,6 +129,7 @@
   "cities": [
     {
       "slug": "le-caire",
+      "index": true,
       "name": "Le Caire et Gizeh",
       "nights": "3 nuits",
       "for": [
@@ -136,8 +137,8 @@
         "technofluenceur",
         "tous"
       ],
-      "summary": "Une mégapole qui bouillonne, avec les pyramides à ses portes, les mosquées du Caire islamique et le tout nouveau Grand Musée égyptien. Accroche-toi, ça secoue, et c'est génial.",
-      "sleep": "Zamalek pour le calme au bord du Nil, ou près des pyramides à Gizeh pour la vue.",
+      "summary": "Une mégapole qui bouillonne au bord du Nil, avec les pyramides à ses portes, les minarets du Caire islamique et le Grand Musée égyptien. Accroche-toi, ça secoue, et c'est génial.",
+      "sleep": "Zamalek, sur une île du Nil, pour un quartier aisé et verdoyant, ou près des pyramides à Gizeh pour la vue et le Grand Musée égyptien tout proche.",
       "see": [
         {
           "name": "Les pyramides de Gizeh et le Sphinx",
@@ -145,26 +146,30 @@
         },
         {
           "name": "Le Grand Musée égyptien",
-          "note": "Le trésor de Toutankhamon réuni tout près des pyramides, de quoi rester bouche bée. Pense à réserver en ligne."
+          "note": "Tout le trésor de Toutankhamon réuni pour la première fois au même endroit, tout près des pyramides, et la statue colossale de Ramsès II dans le grand hall. De quoi rester bouche bée."
         },
         {
           "name": "Le Caire islamique",
-          "note": "La rue Al-Muizz et ses mosquées, puis le souk de Khan el-Khalili pour te perdre un peu entre les échoppes."
+          "note": "La rue Al-Muizz, de la porte Bab al-Futuh à Bab Zuweila, bordée de mosquées et de madrasas, puis le souk de Khan el-Khalili juste à côté pour te perdre entre les échoppes."
+        },
+        {
+          "name": "La citadelle de Saladin",
+          "note": "Perchée sur sa colline, elle domine la ville. Monte jusqu'à la mosquée de Méhémet-Ali, tout en haut, et profite de la vue sur Le Caire."
         }
       ],
       "hidden": [
         {
           "name": "Saqqarah et Dahchour",
-          "note": "La pyramide à degrés et la pyramide rhomboïdale, avec beaucoup moins de monde autour. Un vrai privilège."
+          "note": "La pyramide à degrés de Djéser, attribuée à l'architecte Imhotep, puis la pyramide rhomboïdale et la pyramide rouge de Dahchour, un peu plus au sud."
         },
         {
           "name": "Le Caire copte",
-          "note": "L'église suspendue et les ruelles du vieux quartier chrétien, pour une flânerie hors du temps."
+          "note": "L'église suspendue, bâtie sur une porte de l'ancienne forteresse romaine de Babylone, et les ruelles du vieux quartier chrétien, pour une flânerie hors du temps."
         }
       ],
-      "eat": "Un koshari (riz, lentilles, pâtes, sauce tomate) et le ful medames au petit déjeuner.",
-      "getAround": "VTC par application, plus simple et plus sûr que de négocier un taxi. Le métro est pratique et très bon marché.",
-      "tip": "Autour des pyramides, vendeurs et loueurs de chameaux sont insistants. Fixe toujours le prix avant d'accepter quoi que ce soit.",
+      "eat": "Un koshari, le plat national (pâtes, riz, lentilles, pois chiches, sauce tomate à l'ail et oignons frits), et le ful medames, des fèves mijotées, au petit déjeuner avec du pain.",
+      "getAround": "VTC par application, très utilisés : installe-toi à l'arrière. En taxi, fixe le prix avant de monter. Le métro a des voitures réservées aux femmes.",
+      "tip": "Range ton appareil devant les militaires, les policiers et les bâtiments officiels : les photos y sont interdites, et la règle est appliquée strictement.",
       "photo": {
         "src": "/images/destinations/egypte/le-caire.jpg",
         "alt": "La mosquée de Méhémet-Ali, dans la citadelle du Caire",

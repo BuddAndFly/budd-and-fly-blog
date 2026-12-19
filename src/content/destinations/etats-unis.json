@@ -187,6 +187,7 @@
     },
     {
       "slug": "san-francisco",
+      "index": true,
       "name": "San Francisco",
       "nights": "3 nuits",
       "for": [
@@ -194,34 +195,38 @@
         "souvenirs"
       ],
       "summary": "Des collines, des tramways à câble et du brouillard qui enveloppe le Golden Gate. Chaque quartier a son caractère, et c'est le point de départ rêvé du road trip californien.",
-      "sleep": "Union Square pour le pratique, Nob Hill ou North Beach pour le charme. Renseigne-toi sur les rues à éviter autour du Tenderloin.",
+      "sleep": "Union Square pour le pratique, Nob Hill ou North Beach pour le charme. Évite les rues du Tenderloin et des abords de Civic Center.",
       "see": [
         {
           "name": "Le Golden Gate",
-          "note": "Traverse-le à vélo jusqu'à Sausalito, puis rentre en ferry, la ville face à toi."
+          "note": "Traverse-le à vélo jusqu'à Sausalito, puis rentre en ferry jusqu'au Ferry Building, la ville face à toi."
         },
         {
           "name": "Alcatraz",
-          "note": "L'ancienne prison sur son île, chargée d'atmosphère. Réserve plusieurs semaines à l'avance, ça part vite."
+          "note": "L'ancienne prison sur son île, chargée d'atmosphère. Le ferry part du Pier 33, entre le Ferry Building et Fisherman's Wharf : réserve bien à l'avance."
         },
         {
           "name": "Les cable cars",
-          "note": "Le tramway à câble qui grimpe les collines, un vrai bonheur. Vas-y tôt le matin pour éviter la file."
+          "note": "Le tramway à câble qui grimpe les collines, entre Union Square et Fisherman's Wharf ou sur California Street. La file peut être longue : vas-y tôt le matin."
+        },
+        {
+          "name": "Chinatown",
+          "note": "La plus ancienne Chinatown d'Amérique du Nord. Entre par la Dragon Gate sur Grant Avenue, puis file sur Stockton Street, côté marchés et épiceries."
         }
       ],
       "hidden": [
         {
           "name": "Les Painted Ladies et Haight-Ashbury",
-          "note": "Des maisons victoriennes aux façades peintes et le quartier hippie historique, à arpenter le nez en l'air."
+          "note": "Des maisons victoriennes aux façades peintes face au parc Alamo Square, puis le quartier du Summer of Love, à arpenter le nez en l'air."
         },
         {
           "name": "Muir Woods",
-          "note": "Une forêt de séquoias géants au nord du pont, où l'on se sent tout petit. Sur réservation."
+          "note": "Une forêt de séquoias géants au nord du pont, où l'on se sent tout petit. Réserve ta place de parking à l'avance, c'est obligatoire."
         }
       ],
-      "eat": "Le clam chowder fumant dans un pain au levain, et les burritos de Mission.",
-      "getAround": "Bus, tramways, et métro régional (BART) depuis l'aéroport. Pas besoin de voiture en ville.",
-      "tip": "Les vols dans les voitures sont très fréquents. Ne laisse absolument rien de visible, même pour quelques minutes.",
+      "eat": "Les fruits de mer des stands de Fisherman's Wharf, les burritos du quartier de Mission, nés dans les années soixante, et les étals du Ferry Building, sur l'Embarcadero.",
+      "getAround": "Bus, cable cars et métro régional (BART), qui relie l'aéroport au centre. Pas besoin de voiture en ville, et des ferries traversent la baie depuis le Ferry Building.",
+      "tip": "Les bris de vitre pour voler dans les voitures sont très fréquents. Ne laisse strictement rien dans ton véhicule, même dans le coffre.",
       "photo": {
         "src": "/images/destinations/etats-unis/san-francisco.jpg",
         "alt": "Le Golden Gate Bridge, à San Francisco",
@@ -234,36 +239,45 @@
     },
     {
       "slug": "los-angeles",
+      "index": true,
       "name": "Los Angeles",
       "nights": "2 à 3 nuits",
       "for": [
         "experimentateur"
       ],
-      "summary": "Une ville immense et éclatée, entre Hollywood, plages et musées, jusqu'au bout de la Route 66 à Santa Monica. On en profite mieux en voiture, avec un programme bien calé.",
-      "sleep": "Santa Monica pour la plage et l'océan, West Hollywood pour sortir.",
+      "summary": "Une ville immense et éclatée, entre Hollywood, plages et musées, jusqu'au bout de la Route 66 à Santa Monica. On en profite mieux en voiture, avec un programme bien calé quartier par quartier.",
+      "sleep": "Santa Monica pour la plage et l'océan, West Hollywood pour sortir, ou le centre-ville pour les musées.",
       "see": [
         {
           "name": "L'observatoire Griffith",
-          "note": "La ville qui s'étend à perte de vue et le panneau Hollywood, dans la lumière du coucher de soleil."
+          "note": "Gratuit depuis son ouverture, il domine le bassin de Los Angeles, avec le panneau Hollywood tout proche. Monte-y au coucher du soleil, quand la ville s'allume."
         },
         {
           "name": "Le Getty Center",
-          "note": "Un musée gratuit (le parking, lui, est payant) perché sur une colline, avec son architecture et ses jardins."
+          "note": "Un musée à l'accès gratuit, perché sur une colline des montagnes de Santa Monica, que l'on rejoint en petit train depuis le parking. Architecture, jardin central et vue sur la ville."
         },
         {
           "name": "Santa Monica et Venice Beach",
-          "note": "La jetée, la promenade au bord de l'océan, et les canaux de Venice pour une flânerie tranquille."
+          "note": "La jetée, la promenade au bord de l'océan, et les canaux de Venice, creusés au début du XXe siècle, pour une flânerie tranquille entre les maisons."
+        },
+        {
+          "name": "Hollywood Boulevard et la Walk of Fame",
+          "note": "Des étoiles de laiton incrustées dans les trottoirs de Hollywood Boulevard et de Vine Street, aux noms des stars du cinéma et de la musique. Garde un œil sur tes affaires."
         }
       ],
       "hidden": [
         {
-          "name": "Le centre historique et The Broad",
-          "note": "De l'art contemporain gratuit sur réservation, et l'architecture saisissante du Walt Disney Concert Hall."
+          "name": "Le centre-ville et The Broad",
+          "note": "Un musée d'art contemporain dont la collection permanente est gratuite, juste à côté du Walt Disney Concert Hall signé Frank Gehry."
+        },
+        {
+          "name": "Olvera Street",
+          "note": "La rue piétonne historique d'El Pueblo, le berceau de la ville, bordée d'étals et de restaurants. On y visite l'Ávila Adobe, la plus ancienne maison encore debout de Los Angeles."
         }
       ],
-      "eat": "Les tacos des camions de rue et les marchés couverts comme Grand Central Market.",
-      "getAround": "La voiture est quasiment indispensable. Évite les heures de pointe sur les autoroutes.",
-      "tip": "Regroupe tes visites par quartier : traverser la ville peut te prendre plus d'une heure.",
+      "eat": "Les food trucks, très présents en ville, et les comptoirs du Grand Central Market, le marché couvert historique du centre-ville.",
+      "getAround": "La voiture est quasiment indispensable dans cette ville très étalée. Évite les heures de pointe sur les autoroutes et regroupe tes visites par secteur.",
+      "tip": "Regroupe tes visites par quartier : traverser la ville prend du temps. À Hollywood, Santa Monica et Venice Beach, surveille ton téléphone, les vols sont fréquents.",
       "photo": {
         "src": "/images/destinations/etats-unis/los-angeles.jpg",
         "alt": "Le panneau de fin de la Route 66 sur la jetée de Santa Monica, à Los Angeles",
@@ -366,6 +380,7 @@
     },
     {
       "slug": "floride",
+      "index": true,
       "name": "La Floride (Miami, Orlando, les Keys)",
       "nights": "5 à 6 nuits",
       "for": [
@@ -373,19 +388,23 @@
         "tous"
       ],
       "summary": "Les hôtels Art déco de South Beach, les alligators des Everglades et une route qui file d'île en île jusqu'à Key West. La Floride se vit en road trip, entre plages, marais sauvages et parcs à thème d'Orlando.",
-      "sleep": "South Beach ou Wynwood à Miami, près d'International Drive à Orlando pour les parcs, puis Key Largo ou Key West dans les Keys.",
+      "sleep": "South Beach ou Wynwood à Miami, sur International Drive à Orlando pour les parcs, puis Key Largo ou Key West dans les Keys.",
       "see": [
         {
           "name": "South Beach et le quartier Art déco",
-          "note": "Ocean Drive longe le parc Lummus et la plage, bordée d'hôtels Art déco. Le décor parfait pour une première balade au bord de l'Atlantique."
+          "note": "Ocean Drive aligne ses hôtels Art déco face à la plage. Le décor parfait pour une première balade au bord de l'Atlantique, de jour comme le soir."
         },
         {
           "name": "Les Everglades",
-          "note": "Sur l'Anhinga Trail, alligators, hérons et tortues se laissent observer de près. À l'ouest de Miami, Shark Valley mène à une tour d'observation au milieu des herbes."
+          "note": "Sur l'Anhinga Trail, une passerelle dans les marais, alligators, oiseaux et tortues se laissent observer de près. À l'ouest de Miami, Shark Valley a sa tour d'observation et ses visites en petit train."
         },
         {
           "name": "La route des Keys jusqu'à Key West",
-          "note": "L'Overseas Highway saute d'île en île au-dessus de la mer. Au bout, flâne sur Duval Street et regarde le soleil se coucher depuis Mallory Square."
+          "note": "L'Overseas Highway saute d'île en île au-dessus de la mer. Au bout, flâne sur Duval Street et regarde le soleil se coucher depuis Mallory Square, une tradition locale."
+        },
+        {
+          "name": "Les parcs à thème d'Orlando",
+          "note": "Walt Disney World, au sud-ouest d'Orlando, et Universal Orlando, avec son monde de Harry Potter, réunissent plusieurs parcs à thème. Chaque parc mérite sa journée."
         }
       ],
       "hidden": [
@@ -398,9 +417,9 @@
           "note": "Sur Merritt Island, côté Atlantique : la navette Atlantis, et une fusée Saturn V que l'on rejoint en bus. Une belle échappée depuis Orlando."
         }
       ],
-      "eat": "Le sandwich cubain, emblème de Miami, et la key lime pie, la tarte au citron vert des Keys, devenue la tarte officielle de l'État.",
-      "getAround": "Prends une voiture pour relier Miami, Orlando, les Everglades et les Keys. L'Overseas Highway relie le continent à Key West.",
-      "tip": "De juin à novembre, c'est la saison des ouragans : suis les alertes. Sois très prudent sur les routes, et à Miami Beach, surveille tes affaires."
+      "eat": "Le sandwich cubain, né chez les ouvriers cubains de Floride et star de Miami, un café à Little Havana, et la key lime pie, la tarte au citron vert des Keys, devenue la tarte officielle de l'État.",
+      "getAround": "Prends une voiture pour relier Miami, Orlando, les Everglades et les Keys. L'Overseas Highway relie le continent à Key West. Le long d'International Drive, un trolley dessert hôtels et attractions.",
+      "tip": "De début juin à novembre, c'est la saison des ouragans : suis les alertes. Sois très prudent sur les routes, et à Miami Beach, surveille tes affaires."
     },
     {
       "slug": "hawai",
@@ -442,13 +461,14 @@
     },
     {
       "slug": "las-vegas",
+      "index": true,
       "name": "Las Vegas",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "technofluenceur"
       ],
-      "summary": "Des hôtels-casinos qui recréent Venise, Paris ou l'Égypte, des fontaines qui dansent et des néons en plein désert. Une ou deux nuits suffisent, et c'est une porte d'entrée pratique vers les parcs de l'Ouest.",
+      "summary": "Des hôtels-casinos qui recréent Venise ou New York, des fontaines qui dansent et des néons en plein désert. Une ou deux nuits suffisent, et c'est une porte d'entrée pratique vers les parcs de l'Ouest.",
       "sleep": "Sur le Strip pour être au cœur du spectacle, ou dans le centre-ville, autour de Fremont Street, parmi les casinos historiques.",
       "see": [
         {
@@ -457,29 +477,34 @@
         },
         {
           "name": "Fremont Street",
-          "note": "Le vieux Las Vegas, avec ses casinos historiques et sa rue piétonne couverte d'un immense écran qui s'illumine chaque soir. Les plus audacieux la survolent en tyrolienne."
+          "note": "Le vieux Las Vegas, avec ses casinos historiques et sa rue piétonne sous une immense voûte lumineuse qui s'anime le soir. Les plus audacieux la survolent en tyrolienne."
         },
         {
           "name": "Red Rock Canyon",
           "note": "À l'ouest de la ville, une route en boucle traverse des falaises de grès rouge. Randonnée, escalade et grand calme, tout près des casinos."
+        },
+        {
+          "name": "Le barrage Hoover",
+          "note": "Au sud-est de la ville, près de Boulder City, ce barrage de béton retient le lac Mead, à cheval entre le Nevada et l'Arizona. Une belle demi-journée en voiture."
         }
       ],
       "hidden": [
         {
           "name": "Le Neon Museum",
-          "note": "Les anciennes enseignes des casinos reposent dans un « cimetière » à ciel ouvert, au nord de Fremont Street. Les visites affichent souvent complet : réserve."
+          "note": "Les anciennes enseignes des casinos reposent dans un « cimetière » à ciel ouvert, le long de Las Vegas Boulevard, au nord du centre. L'accueil se fait dans le hall de l'ancien motel La Concha."
         },
         {
           "name": "Valley of Fire",
-          "note": "Au nord-est de Las Vegas, le premier parc d'État du Nevada : des rochers rouges qui semblent s'embraser au soleil, et des pétroglyphes."
+          "note": "Au nord-est de Las Vegas, le plus ancien parc d'État du Nevada : des rochers de grès rouge qui semblent s'embraser au soleil, et des pétroglyphes laissés par les anciens peuples."
         }
       ],
-      "eat": "Les buffets à volonté des hôtels-casinos, une tradition lancée à Las Vegas.",
-      "getAround": "À pied et en monorail le long du Strip. Pour Red Rock Canyon, Valley of Fire, le barrage Hoover ou les parcs de l'Ouest, loue une voiture.",
-      "tip": "L'été, la chaleur du désert est écrasante : randonne tôt le matin et emporte beaucoup d'eau. Le printemps et l'automne sont plus agréables."
+      "eat": "Les buffets à volonté des hôtels-casinos, une formule née à Las Vegas dans les années quarante.",
+      "getAround": "À pied le long du Strip, et en monorail, qui le longe côté est. Pour Red Rock Canyon, Valley of Fire, le barrage Hoover ou les parcs de l'Ouest, loue une voiture.",
+      "tip": "De juin à septembre, la chaleur du désert est écrasante : randonne tôt le matin et emporte beaucoup d'eau. Le printemps et l'automne sont plus agréables."
     },
     {
       "slug": "washington-et-boston",
+      "index": true,
       "name": "Washington et Boston",
       "nights": "4 nuits",
       "for": [
@@ -495,11 +520,15 @@
         },
         {
           "name": "Le Freedom Trail",
-          "note": "Une ligne de briques au sol relie les grands lieux historiques de Boston, du Boston Common à Bunker Hill, via la maison de Paul Revere et l'Old North Church."
+          "note": "Une ligne rouge au sol relie les grands lieux historiques de Boston, du Boston Common à Bunker Hill, via la maison de Paul Revere et l'Old North Church."
         },
         {
           "name": "Beacon Hill",
-          "note": "Trottoirs de brique, becs de gaz et maisons du début du XIXe siècle. Acorn Street, ruelle pavée, est l'une des rues les plus photographiées du pays."
+          "note": "Trottoirs de brique, becs de gaz et maisons en rangée du début du XIXe siècle. Perds-toi dans ses rues étroites, aux portes et ferronneries soignées."
+        },
+        {
+          "name": "Le cimetière national d'Arlington",
+          "note": "De l'autre côté du Potomac, en Virginie : la tombe de John F. Kennedy et la tombe du Soldat inconnu, gardée en permanence par des soldats."
         }
       ],
       "hidden": [
@@ -514,10 +543,11 @@
       ],
       "eat": "Le half-smoke, la saucisse fumée et épicée de Washington. À Boston, la clam chowder, une soupe crémeuse aux palourdes, et le lobster roll.",
       "getAround": "Les trains Amtrak relient Washington à Boston en passant par New York, dont l'Acela, leur train à grande vitesse. Sur place, métro et marche dans les deux villes.",
-      "tip": "Le soir, évite de marcher seul dans les quartiers nord-est et sud-est de Washington. À Boston, attention aux pickpockets dans les coins touristiques."
+      "tip": "À Washington, évite de marcher seul la nuit dans les quartiers nord-est et sud-est. À Boston, reste vigilant au North End, à Chinatown et à Fenway."
     },
     {
       "slug": "chicago",
+      "index": true,
       "name": "Chicago",
       "nights": "3 nuits",
       "for": [
@@ -533,11 +563,15 @@
         },
         {
           "name": "La croisière architecture sur la rivière",
-          "note": "Des guides racontent les gratte-ciel depuis le bateau, à la belle saison. Ensuite, balade sur le Riverwalk, la promenade aménagée le long de la berge."
+          "note": "Des guides racontent les gratte-ciel depuis le bateau, sur la rivière Chicago. Ensuite, balade sur le Riverwalk, la promenade aménagée le long de la berge."
         },
         {
           "name": "Le Skydeck de la Willis Tower",
           "note": "Tout en haut de la tour, des cabines de verre avancent au-dessus du vide : la rue est sous tes pieds."
+        },
+        {
+          "name": "Le Museum Campus",
+          "note": "Au bord du lac, le Field Museum et son T. rex Sue, l'aquarium Shedd et le planétarium Adler se suivent sur une même esplanade piétonne."
         }
       ],
       "hidden": [
@@ -552,7 +586,7 @@
       ],
       "eat": "La deep-dish pizza, à la croûte haute et au fromage sous la sauce, et le hot-dog façon Chicago, garni de cornichon, piments et sel de céleri, mais jamais de ketchup.",
       "getAround": "Le « L », le métro de Chicago, relie les deux aéroports au centre et va jusqu'à Oak Park. Le centre se découvre très bien à pied.",
-      "tip": "L'hiver est froid et venteux : vise plutôt la fin du printemps ou l'été. Évite aussi certains quartiers du South Side et du West Side."
+      "tip": "L'hiver est froid et souvent neigeux : vise plutôt la fin du printemps ou l'été. Renseigne-toi avant d'aller dans certains quartiers du South Side et du West Side."
     },
     {
       "slug": "seattle-nord-ouest-pacifique",

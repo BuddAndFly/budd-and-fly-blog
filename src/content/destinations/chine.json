@@ -130,41 +130,46 @@
   "cities": [
     {
       "slug": "pekin",
+      "index": true,
       "name": "Pékin",
       "nights": "4 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Des toits de tuiles dorées dans la Cité interdite, le temple du Ciel, les hutongs et la Grande Muraille à une heure de route. La capitale impériale remplit plusieurs journées sans que tu voies le temps passer.",
-      "sleep": "Près des hutongs du centre (Dongcheng), au cœur de la vie de quartier.",
+      "summary": "Des toits de tuiles jaunes à perte de vue dans la Cité interdite, le temple du Ciel, les hutongs et la Grande Muraille à portée d'excursion. La capitale impériale remplit plusieurs journées sans que tu voies le temps passer.",
+      "sleep": "Près des hutongs du centre, dans le district de Dongcheng, au cœur de la vie de quartier, entre la Cité interdite et le temple des Lamas.",
       "see": [
         {
           "name": "La Cité interdite",
-          "note": "Des palais aux toits dorés à perte de vue. Réservation nominative en ligne avec ton passeport, et attention : c'est fermé le lundi."
+          "note": "Des palais aux toits de tuiles jaunes, la couleur de l'empereur. Réservation nominative en ligne avec ton passeport, entrée par la porte du Midi, et c'est fermé le lundi, sauf jour férié."
         },
         {
           "name": "La Grande Muraille à Mutianyu",
-          "note": "Moins bondée que Badaling, et un téléphérique t'attend pour grimper. Que demander de plus ?"
+          "note": "Une portion restaurée et hérissée de tours de guet, dans le district de Huairou. Télésiège ou télécabine pour grimper, et même une luge sur rail pour redescendre."
         },
         {
           "name": "Le temple du Ciel",
-          "note": "Viens le matin, quand les habitants y pratiquent le tai-chi dans le calme. C'est là qu'il est le plus beau."
+          "note": "Le sanctuaire où l'empereur priait pour de bonnes récoltes, inscrit à l'UNESCO. Viens le matin : les habitants investissent le parc pour danser, chanter et faire de l'exercice."
+        },
+        {
+          "name": "Le temple des Lamas (Yonghe)",
+          "note": "Un temple bouddhiste tibétain toujours en activité, ancienne résidence d'un prince devenu empereur. Ne rate pas le grand Bouddha Maitreya sculpté dans un seul bloc de santal blanc."
         }
       ],
       "hidden": [
         {
           "name": "Les hutongs autour de Shichahai",
-          "note": "Des ruelles anciennes et des lacs, à parcourir à vélo au rythme du quartier."
+          "note": "Trois lacs bordés de ruelles anciennes et de maisons à cour carrée, près des tours de la Cloche et du Tambour. Barque aux beaux jours, patins à glace l'hiver."
         },
         {
           "name": "Le palais d'Été",
-          "note": "Des jardins impériaux au bord d'un lac, pour souffler un peu loin de l'agitation."
+          "note": "Des jardins impériaux autour du lac Kunming, avec la colline de la Longévité, la Longue Galerie peinte et le pont aux Dix-Sept Arches. De quoi souffler loin de l'agitation."
         }
       ],
-      "eat": "Le canard laqué, à la peau croustillante, et les raviolis jiaozi.",
-      "getAround": "Le métro, très pratique.",
-      "tip": "Avant le départ, installe une application de paiement mobile chinoise qui accepte les cartes étrangères. Sur place, tu nous remercieras.",
+      "eat": "Le canard laqué, à la peau fine et croustillante, découpé devant toi et roulé dans de fines crêpes avec ciboule, concombre et sauce sucrée aux haricots. Et les raviolis jiaozi, bouillis, vapeur ou poêlés, que le nord de la Chine mange toute l'année.",
+      "getAround": "Le métro, très étendu, dessert l'essentiel : paie par QR code dans une appli ou avec la carte Yikatong. Des lignes express filent vers les deux aéroports. Pour Mutianyu, prévois une excursion à la journée. Train rapide vers Shanghai depuis Pékin-Sud.",
+      "tip": "Avant le départ, installe une application de paiement mobile comme Alipay, qui accepte les cartes Visa et Mastercard étrangères. Sur place, tu nous remercieras.",
       "photo": {
         "src": "/images/destinations/chine/pekin.jpg",
         "alt": "Un palais aux toits de tuiles dorées dans la Cité interdite, à Pékin",
@@ -220,37 +225,46 @@
     },
     {
       "slug": "shanghai",
+      "index": true,
       "name": "Shanghai",
       "nights": "3 nuits",
       "for": [
         "experimentateur",
         "technofluenceur"
       ],
-      "summary": "Des gratte-ciel futuristes qui s'illuminent face au Bund colonial, et des villes d'eau tout autour. Le grand écart, version chinoise.",
-      "sleep": "Dans l'ancienne Concession française, sous les platanes, ou près du Bund.",
+      "summary": "Des gratte-ciel futuristes qui s'illuminent face aux façades européennes du Bund, et des villes d'eau tout autour. Le grand écart, version chinoise, à enchaîner en train avec Hangzhou et Suzhou.",
+      "sleep": "Près du Bund et de la rue de Nankin, pour tout faire à pied le soir, ou dans l'ancienne Concession française, sous les platanes, entre cafés et boutiques.",
       "see": [
         {
           "name": "Le Bund",
-          "note": "Face aux gratte-ciel de Pudong, qui s'illuminent le soir. Un spectacle hypnotique."
+          "note": "Une promenade au bord du Huangpu, bordée d'édifices gothiques, néoclassiques ou Art déco, face aux tours de Lujiazui. Reviens à la nuit tombée, quand les deux rives s'illuminent."
         },
         {
           "name": "Le jardin Yu",
-          "note": "Un jardin classique en plein cœur de la vieille ville, une bulle de calme."
+          "note": "Un jardin de l'époque Ming au cœur de la vieille ville, près du temple du Dieu de la Ville. Cherche le pont en zigzag et la maison de thé sur l'étang, puis flâne dans le bazar voisin."
         },
         {
           "name": "L'ancienne Concession française",
-          "note": "Des rues bordées de platanes, pour flâner sans but à l'ombre des arbres."
+          "note": "Des rues bordées de platanes et de maisons shikumen. Remonte la rue Wukang et ses cafés, puis file à Xintiandi, ancien quartier de ruelles devenu lieu de sorties."
+        },
+        {
+          "name": "Lujiazui et la tour de Shanghai",
+          "note": "De l'autre côté du fleuve, à Pudong, trois tours géantes se côtoient. Celle de Shanghai ouvre ses étages d'observation au public, avec la ville à tes pieds."
         }
       ],
       "hidden": [
         {
-          "name": "Suzhou",
-          "note": "Des jardins classiques et des canaux, à 30 minutes de train rapide. Une échappée poétique."
+          "name": "Zhujiajiao",
+          "note": "Une ville d'eau du district de Qingpu, en périphérie de Shanghai : des canaux, des ponts de pierre comme le pont Fangsheng et un ancien bureau de poste de l'époque Qing."
+        },
+        {
+          "name": "Le temple du Bouddha de jade",
+          "note": "Un temple fondé à la fin du XIXe siècle autour de deux Bouddhas de jade venus de Birmanie, l'un assis, l'autre couché. La vie monastique y suit toujours son cours."
         }
       ],
-      "eat": "Les xiaolongbao, des raviolis vapeur au bouillon brûlant.",
-      "getAround": "Un métro immense et efficace.",
-      "tip": "Garde une journée pour Hangzhou et son lac de l'Ouest, à seulement 1 h de train.",
+      "eat": "Les xiaolongbao, raviolis vapeur au bouillon brûlant servis dans leur panier de bambou : perce un petit trou et aspire le bouillon d'abord. Au petit-déjeuner, les shengjian, petits pains poêlés au fond croustillant, parsemés de sésame et de ciboule.",
+      "getAround": "Un métro immense et efficace. Depuis l'aéroport de Pudong, le train à sustentation magnétique file jusqu'à Longyang Road, où tu prends le métro. Train rapide vers Pékin depuis la gare de Hongqiao.",
+      "tip": "Tout étranger doit être enregistré auprès de la police dans les 24 heures. L'hôtel s'en charge en général ; chez un particulier, c'est à toi de le faire au poste de police du quartier.",
       "photo": {
         "src": "/images/destinations/chine/shanghai.jpg",
         "alt": "Les gratte-ciel illuminés de Pudong vus depuis le Bund, à Shanghai",
@@ -488,6 +502,7 @@
     },
     {
       "slug": "hong-kong-macao",
+      "index": true,
       "name": "Hong Kong et Macao",
       "nights": "3 à 4 nuits",
       "for": [
@@ -503,11 +518,15 @@
         },
         {
           "name": "Le Grand Bouddha de Lantau",
-          "note": "Une immense statue de bronze assise sur un lotus à Ngong Ping, près du monastère Po Lin, sur l'île de Lantau."
+          "note": "Une immense statue de bronze assise sur un lotus à Ngong Ping, près du monastère Po Lin, sur l'île de Lantau. Monte en télécabine Ngong Ping 360 depuis Tung Chung, ou en bus."
         },
         {
           "name": "Le centre historique de Macao",
           "note": "Une vingtaine de lieux inscrits à l'UNESCO où se mêlent cultures chinoise et portugaise : la façade de Saint-Paul, la place du Senado, des églises et des temples."
+        },
+        {
+          "name": "La crête du Dragon's Back",
+          "note": "Une crête du sud-est de l'île de Hong Kong, dans le parc de Shek O, sur le sentier Hong Kong Trail. Une randonnée très prisée, qui finit à la plage de Big Wave Bay."
         }
       ],
       "hidden": [
@@ -523,6 +542,92 @@
       "eat": "À Hong Kong, les dim sum, petites bouchées cantonaises à partager autour d'un thé (yum cha), et les stands du marché de nuit de Temple Street. À Macao, les tartes à l'œuf héritées du pastel de nata, et le minchi de la cuisine macanaise.",
       "getAround": "À Hong Kong, le métro MTR, les trams de l'île et les ferries ; la carte Octopus paie presque tout. Vers Macao, ferries rapides depuis Sheung Wan, Tsim Sha Tsui ou l'aéroport, ou bus par le pont Hong Kong-Zhuhai-Macao.",
       "tip": "Passeport valable 1 mois après le séjour à Hong Kong, 3 mois à Macao. La loi sur la sécurité nationale s'applique aux étrangers, même pour des propos sur les réseaux sociaux."
+    },
+    {
+      "slug": "canton-shenzhen",
+      "index": true,
+      "name": "Canton et Shenzhen",
+      "nights": "2 à 3 nuits",
+      "for": [
+        "experimentateur",
+        "technofluenceur"
+      ],
+      "summary": "Les maisons de thé de Canton, ses palais sculptés et ses villas coloniales au bord de la rivière des Perles, puis la ville-laboratoire de Shenzhen. Une belle porte d'entrée en Chine continentale depuis Hong Kong, en train rapide.",
+      "sleep": "À Canton, sur l'île de Shamian pour le calme et les vieilles façades, ou près d'une station de métro du centre. À Shenzhen, à Futian, près de la gare reliée à Hong Kong.",
+      "see": [
+        {
+          "name": "L'académie de la famille Chen",
+          "note": "Un temple-école de la fin de l'époque Qing, couvert de sculptures sur bois, pierre et brique, et de céramiques jusqu'au faîte des toits. Il abrite le musée d'Art populaire du Guangdong."
+        },
+        {
+          "name": "L'île de Shamian",
+          "note": "Un banc de sable de la rivière des Perles, partagé jadis entre concessions française et britannique. Des allées piétonnes ombragées, bordées de demeures à vérandas, pour flâner."
+        },
+        {
+          "name": "La tour de Canton",
+          "note": "La silhouette de la ville, dans le district de Haizhu, qui s'allume de mille couleurs le soir. Monte à ses plateformes d'observation, ou ose la passerelle en spirale à mi-hauteur."
+        },
+        {
+          "name": "Le parc Yuexiu",
+          "note": "Une colline verte en plein centre, avec la tour Zhenhai, pagode à cinq étages qui abrite le musée de Canton, et la statue des Cinq Chèvres, emblème de la ville."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Dafen, à Shenzhen",
+          "note": "Un village d'artistes du district de Longgang, où des milliers de peintres copient des chefs-d'œuvre à la main, et créent aussi leurs propres toiles."
+        },
+        {
+          "name": "Huaqiangbei, à Shenzhen",
+          "note": "Un gigantesque marché de l'électronique autour de la rue piétonne Huaqiang, dans le district de Futian. Le métro t'y dépose directement."
+        }
+      ],
+      "eat": "La cuisine cantonaise, qu'un dicton invite à goûter à Canton : dim sum en maison de thé (yum cha), viandes rôties siu mei comme le char siu, soupe de nouilles aux wontons, congee et rouleaux de riz cheung fun.",
+      "getAround": "Métro dans les deux villes. Le train rapide relie la gare de Canton-Sud à Shenzhen-Nord, Futian et la gare de West Kowloon, à Hong Kong. Shenzhen compte aussi plusieurs postes-frontières avec Hong Kong, comme Futian, Luohu ou Shenzhen Bay.",
+      "tip": "Depuis Hong Kong, il te faut un visa ou l'exemption pour la Chine continentale, et à West Kowloon le contrôle chinois se fait en gare. De mai à novembre, surveille les alertes typhon."
+    },
+    {
+      "slug": "xiamen",
+      "index": true,
+      "name": "Xiamen et les tulou du Fujian",
+      "nights": "2 à 3 nuits",
+      "for": [
+        "souvenirs",
+        "avantgardiste"
+      ],
+      "summary": "Une île sans voitures aux villas anciennes, des temples adossés aux collines et, dans les montagnes, les grandes maisons rondes en terre des Hakkas. Le Fujian se glisse entre Shanghai et Shenzhen, en train rapide.",
+      "sleep": "Sur l'île de Xiamen, près du terminal des ferries pour Gulangyu, ou du côté du temple Nanputuo et de l'université.",
+      "see": [
+        {
+          "name": "L'île de Gulangyu",
+          "note": "Une île interdite aux voitures et aux vélos, à un saut de ferry de Xiamen, inscrite à l'UNESCO. Villas d'inspiration coloniale, jardins et pianos joués en public : on la surnomme l'« île aux pianos »."
+        },
+        {
+          "name": "Le temple Nanputuo",
+          "note": "Un temple bouddhiste fondé sous les Tang, adossé aux pics Wulao, juste à côté de l'université de Xiamen. Derrière, la colline cache grottes et bois."
+        },
+        {
+          "name": "Les tulou de Tianluokeng et Hekeng",
+          "note": "Les tulou sont de grandes demeures collectives en terre, rondes ou carrées, inscrites à l'UNESCO. Ces deux groupes, dans le comté de Nanjing, se visitent depuis Xiamen, à quelques heures de route."
+        },
+        {
+          "name": "Le fort de Hulishan",
+          "note": "Sur la côte sud de l'île, juste au sud de l'université, un fort de la fin des Qing qui garde encore son gros canon allemand Krupp."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Le rocher du Rayon de soleil",
+          "note": "Le point culminant de Gulangyu, avec la vue sur l'île, sur Xiamen et son port. Redescends ensuite par le jardin subtropical Shuzhuang."
+        },
+        {
+          "name": "Chengqilou",
+          "note": "Dans le comté de Yongding, la grande tour ronde surnommée « le roi des tulou ». Comme dans les autres, tout s'organise autour d'une vaste cour centrale, avec le temple des ancêtres."
+        }
+      ],
+      "eat": "La cuisine du Minnan : nouilles au shacha, sauce épicée façon satay, omelette aux huîtres et à la patate douce, et la gelée de vers marins, spécialité locale qui surprend.",
+      "getAround": "Métro et BRT, des bus sur voie réservée en viaduc. Les visiteurs prennent le ferry pour Gulangyu au terminal international. Trains rapides vers Fuzhou, Shenzhen ou Shanghai.",
+      "tip": "Le littoral du sud de la Chine est exposé aux typhons de mai à novembre. Suis la météo, surtout avant l'excursion vers les tulou, dans les montagnes."
     }
   ],
   "itineraries": [

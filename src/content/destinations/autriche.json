@@ -125,41 +125,46 @@
   "cities": [
     {
       "slug": "vienne",
+      "index": true,
       "name": "Vienne",
       "nights": "3 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "L'ancienne capitale impériale, ses palais qui se reflètent dans leurs bassins, ses cafés historiques et une vie musicale qui ne s'arrête jamais. On pourrait y rester des jours.",
-      "sleep": "Dans le centre (Innere Stadt), ou à Neubau, plus vivant.",
+      "summary": "L'ancienne capitale impériale, ses palais baroques, ses cafés historiques et une vie musicale qui ne s'arrête jamais. Prends le temps : ici, on passe des Habsbourg à Klimt entre deux cafés.",
+      "sleep": "Dans le centre (Innere Stadt) pour tout faire à pied, ou à Neubau, le 7e arrondissement, près du MuseumsQuartier et de la rue commerçante Mariahilfer Straße.",
       "see": [
         {
           "name": "Le château de Schönbrunn",
-          "note": "La résidence d'été des Habsbourg, et des jardins où l'on se perd avec plaisir."
+          "note": "La résidence d'été des Habsbourg, dans le quartier de Hietzing, et ses immenses jardins où l'on se perd avec plaisir."
         },
         {
           "name": "Le Belvédère",
-          "note": "C'est ici que t'attend « Le Baiser » de Klimt, dans un palais reflété dans son bassin. Rien que pour lui, on y va."
+          "note": "Deux palais baroques reliés par un jardin à la française. Au Belvédère supérieur t'attend « Le Baiser » de Klimt. Rien que pour lui, on y va."
         },
         {
           "name": "La cathédrale Saint-Étienne",
-          "note": "Monte dans la tour sud : tes mollets vont râler, tes yeux beaucoup moins."
+          "note": "Lève les yeux vers son toit de tuiles vernissées, où se dessine l'aigle à deux têtes, et vers sa haute tour sud, que les Viennois appellent « Steffl »."
+        },
+        {
+          "name": "La Hofburg",
+          "note": "Le palais impérial, en plein centre : la bibliothèque, le Trésor, la chapelle et l'École espagnole d'équitation se partagent ses ailes."
         }
       ],
       "hidden": [
         {
           "name": "Le Naschmarkt",
-          "note": "Le grand marché de Vienne, ses étals et ses parfums. Pour déjeuner, on ne fait pas mieux."
+          "note": "Le grand marché de Vienne, le long de la Wienzeile : fruits, épices, fromages et petits restaurants. Le samedi, un marché aux puces s'installe à côté."
         },
         {
           "name": "Les heurigen de Grinzing",
-          "note": "Des tavernes de vignerons aux portes de la ville, pour un verre en fin de journée, en toute simplicité."
+          "note": "Des tavernes de vignerons qui servent leur vin nouveau, aux portes de la ville, pour un verre en fin de journée, en toute simplicité."
         }
       ],
-      "eat": "Une sachertorte dans un café viennois, puis une escalope viennoise (wiener schnitzel).",
-      "getAround": "Métro, tram et marche.",
-      "tip": "Envie d'Opéra sans te ruiner ? Des places debout se vendent à petit prix le jour même.",
+      "eat": "Une sachertorte, gâteau au chocolat et à l'abricot, dans un café viennois, une escalope viennoise (wiener schnitzel), le tafelspitz (bœuf bouilli) et un apfelstrudel.",
+      "getAround": "Le métro (U-Bahn), le tram et le bus fonctionnent avec les mêmes billets. Et le centre se fait très bien à pied.",
+      "tip": "Dans un café viennois, personne ne te pressera : la tradition veut qu'on s'y attarde des heures avec un seul café et les journaux du jour.",
       "photo": {
         "src": "/images/destinations/autriche/vienne.jpg",
         "alt": "Le palais du Belvédère reflété dans son bassin, à Vienne",

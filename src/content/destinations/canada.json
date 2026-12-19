@@ -127,41 +127,46 @@
   "cities": [
     {
       "slug": "montreal-quebec",
+      "index": true,
       "name": "Montréal et Québec",
       "nights": "5 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "D'un côté Montréal, festive et multiculturelle, de l'autre Québec, ses remparts et son château sous le ciel bleu. Le tout en français, pour une entrée en douceur.",
+      "summary": "D'un côté Montréal, festive et multiculturelle, de l'autre Québec, ses remparts et sa terrasse face au Saint-Laurent. Le tout en français, pour une entrée en douceur dans le pays.",
       "sleep": "Sur le Plateau ou dans le Vieux-Montréal ; à Québec, dans le Vieux-Québec, au cœur des remparts.",
       "see": [
         {
           "name": "Le Vieux-Québec",
-          "note": "La seule ville fortifiée au nord du Mexique, classée à l'Unesco. Une balade sur ses remparts s'impose."
+          "note": "La seule ville au nord du Mexique dont les remparts subsistent, classée à l'Unesco. Longe la terrasse Dufferin face au fleuve, puis descends rue du Petit-Champlain."
         },
         {
           "name": "Le mont Royal",
-          "note": "Grimpe-y pour voir Montréal s'étaler à tes pieds."
+          "note": "Un parc boisé dessiné par Olmsted, le paysagiste de Central Park. Grimpe jusqu'au belvédère Kondiaronk pour voir Montréal s'étaler à tes pieds."
         },
         {
           "name": "Les chutes Montmorency",
-          "note": "Plus hautes que celles du Niagara, et juste à côté de Québec. Le grondement de l'eau impressionne."
+          "note": "Trente mètres de plus que celles du Niagara, juste à côté de Québec. Un téléphérique mène au sommet et un pont suspendu passe au-dessus de la chute."
+        },
+        {
+          "name": "Le Vieux-Montréal",
+          "note": "Les rues Saint-Paul et Notre-Dame, la place d'Armes et la basilique Notre-Dame, néogothique, puis le Vieux-Port, au bord du fleuve."
         }
       ],
       "hidden": [
         {
           "name": "Le marché Jean-Talon",
-          "note": "Le marché gourmand de Montréal, où l'on goûte d'étal en étal. Viens le ventre vide."
+          "note": "Le grand marché public de la Petite Italie, où l'on goûte d'étal en étal. Viens le ventre vide."
         },
         {
           "name": "L'île d'Orléans",
-          "note": "Des fermes et des produits du terroir, près de Québec, pour une échappée gourmande à la campagne."
+          "note": "Reliée à Québec par un pont, une île de fermes, de vergers, de fraises et de produits de l'érable. Fais-en le tour pour une échappée gourmande."
         }
       ],
-      "eat": "Une poutine, un smoked meat et les fameux bagels de Montréal.",
-      "getAround": "Métro à Montréal, puis train ou bus vers Québec (environ 3 h).",
-      "tip": "En été, Montréal enchaîne les festivals (jazz, rire, feux d'artifice) : jette un œil au programme avant de fixer tes dates.",
+      "eat": "Une poutine, frites, fromage en grains et sauce brune, née au Québec, un smoked meat et les bagels de Montréal, plus petits et cuits au feu de bois.",
+      "getAround": "Métro à Montréal, puis train VIA Rail ou autocar vers Québec. Dans le Vieux-Québec, un funiculaire remonte de la rue du Petit-Champlain jusqu'en haut du cap Diamant.",
+      "tip": "En été, Montréal vit au rythme des festivals, dont le Festival international de jazz et ses concerts gratuits en plein air : jette un œil au programme avant de fixer tes dates.",
       "photo": {
         "src": "/images/destinations/canada/montreal-quebec.jpg",
         "alt": "Le Château Frontenac sous un ciel bleu, à Québec",
@@ -260,6 +265,7 @@
     },
     {
       "slug": "vancouver",
+      "index": true,
       "name": "Vancouver et l'île de Vancouver",
       "nights": "4 nuits",
       "for": [
@@ -267,30 +273,38 @@
         "souvenirs"
       ],
       "summary": "Une ville coincée entre océan et montagnes, dont les gratte-ciel se reflètent dans l'eau. En face, une île de forêts pluviales, de plages sauvages et de baleines, à rejoindre en ferry.",
-      "sleep": "À Gastown ou Kitsilano ; sur l'île, à Victoria et Tofino.",
+      "sleep": "À Gastown ou Kitsilano en ville ; sur l'île, à Victoria pour la capitale et à Tofino pour l'océan.",
       "see": [
         {
           "name": "Stanley Park",
-          "note": "Le tour de la digue à vélo, entre mer et gratte-ciel. Un classique."
+          "note": "Le tour de la digue, le Seawall, à pied ou à vélo, entre mer, forêt et gratte-ciel. Un classique des beaux jours."
         },
         {
           "name": "Granville Island",
-          "note": "Un marché et des ateliers d'artisans, parfaits pour flâner."
+          "note": "Un marché public, des ateliers d'artistes et des théâtres, parfaits pour flâner. Viens-y en petit bateau-taxi depuis le centre."
         },
         {
-          "name": "Tofino",
-          "note": "Des plages sauvages, des ours et des baleines à observer. La nature à l'état brut."
+          "name": "Tofino et Long Beach",
+          "note": "Sur la côte ouest de l'île, des plages sauvages bordées de forêt pluviale, dans la réserve de parc national Pacific Rim. Surf et baleines grises au programme."
+        },
+        {
+          "name": "Victoria",
+          "note": "La capitale de la Colombie-Britannique, à la pointe sud de l'île : son port intérieur et ses bâtiments du Parlement, de la fin du XIXe siècle. On y arrive en ferry, de Tsawwassen à Swartz Bay."
         }
       ],
       "hidden": [
         {
           "name": "Le pont suspendu de Lynn Canyon",
-          "note": "Gratuit, contrairement à Capilano. Le bon plan malin, pour un frisson au-dessus du vide."
+          "note": "Gratuit, contrairement à celui de Capilano. Un frisson au-dessus du canyon, au cœur d'une forêt de North Vancouver."
+        },
+        {
+          "name": "La Sea to Sky Highway",
+          "note": "La route qui file au nord vers Squamish et Whistler, entre côte et montagnes. Une belle journée en voiture depuis la ville."
         }
       ],
-      "eat": "Le saumon sauvage et les sushis, très réputés à Vancouver.",
-      "getAround": "SkyTrain et bus ; ferry vers l'île.",
-      "tip": "En été, réserve ton ferry pour l'île à l'avance.",
+      "eat": "Le saumon sauvage du Pacifique, fierté de la province, le B.C. roll, un sushi au saumon grillé créé à Vancouver, et la Nanaimo bar, un carré sans cuisson à trois couches, crème et chocolat.",
+      "getAround": "SkyTrain et bus en ville, dont la Canada Line jusqu'à l'aéroport, et le SeaBus vers North Vancouver. Les ferries de BC Ferries rejoignent l'île.",
+      "tip": "D'avril à septembre, les feux de forêt sont fréquents en Colombie-Britannique, île de Vancouver comprise : suis les consignes des autorités locales.",
       "photo": {
         "src": "/images/destinations/canada/vancouver.jpg",
         "alt": "Les gratte-ciel du centre de Vancouver se reflétant dans l'eau depuis Stanley Park",
@@ -303,26 +317,31 @@
     },
     {
       "slug": "toronto-et-niagara",
+      "index": true,
       "name": "Toronto et les chutes du Niagara",
       "nights": "3 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Une ville cosmopolite au bord du lac Ontario, puis le grondement des chutes du Niagara, à environ soixante-dix kilomètres. Une étape facile à combiner avec Montréal et Québec.",
+      "summary": "Une ville cosmopolite au bord du lac Ontario, puis le grondement des chutes du Niagara, côté canadien. Une étape facile à combiner avec Montréal et Québec, en train ou en voiture.",
       "sleep": "À Toronto, dans le centre-ville pour tout faire à pied. Aux chutes, côté canadien, à Niagara Falls ou dans la petite ville de Niagara-on-the-Lake.",
       "see": [
         {
           "name": "Les chutes du Niagara",
-          "note": "Le Fer à cheval, côté canadien, est la plus grande des trois chutes. Approche-le en bateau jusque dans la brume, ou par les tunnels qui mènent au pied de la cascade."
+          "note": "Le Fer à cheval, côté canadien, est la plus grande des trois chutes. Approche-le en bateau, ou par les tunnels qui mènent au pied de la cascade."
         },
         {
           "name": "La tour CN",
-          "note": "Vue sur la ville, le lac Ontario et les îles depuis ses plateformes. Ose le plancher de verre, ou l'EdgeWalk, une marche encordée autour du sommet."
+          "note": "Vue sur la ville, le lac Ontario et les îles depuis ses plateformes. Ose le plancher de verre, ou l'EdgeWalk, une marche encordée sur le toit de la nacelle."
         },
         {
           "name": "Les îles de Toronto",
-          "note": "Un ferry depuis le centre-ville et te voilà sur des îles sans voitures, avec leurs plages. Idéal pour souffler en été."
+          "note": "Un ferry depuis le centre-ville et te voilà sur des îles sans voitures, avec leurs plages et leurs parcs. Idéal pour souffler en été."
+        },
+        {
+          "name": "Le Royal Ontario Museum",
+          "note": "Un grand musée d'art, de cultures du monde et d'histoire naturelle, avec ses dinosaures et ses minéraux. Entrée sur Bloor Street, au nord de Queen's Park."
         }
       ],
       "hidden": [
@@ -335,9 +354,9 @@
           "note": "Une petite ville historique au bout de la Niagara Parkway, entourée de vignobles, avec son fort et son festival de théâtre."
         }
       ],
-      "eat": "Le sandwich au peameal bacon du St. Lawrence Market, les butter tarts, petites tartelettes ontariennes, et le vin de glace de la péninsule du Niagara.",
+      "eat": "Le sandwich au peameal bacon du St. Lawrence Market, les butter tarts, petites tartelettes au beurre et au sucre, et le vin de glace de la péninsule du Niagara.",
       "getAround": "À Toronto, métro, tramway et marche. Le train UP Express relie l'aéroport Pearson à Union Station, et les trains GO desservent Niagara Falls. Une voiture aide pour la Niagara Parkway.",
-      "tip": "Le bateau au pied des chutes ne navigue qu'à la belle saison. À Toronto, garde un œil sur ton passeport et tes affaires, comme dans toute grande ville."
+      "tip": "Les tunnels au pied du Fer à cheval restent ouverts toute l'année. À Toronto, garde un œil sur ton passeport et tes affaires, comme dans toute grande ville."
     },
     {
       "slug": "maritimes",

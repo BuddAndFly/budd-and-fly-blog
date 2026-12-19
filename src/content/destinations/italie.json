@@ -373,6 +373,7 @@
     },
     {
       "slug": "milan-et-les-lacs",
+      "index": true,
       "name": "Milan et les lacs (Côme, Garde)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -388,25 +389,29 @@
         },
         {
           "name": "Le lac de Côme",
-          "note": "Bellagio sur sa pointe, Varenna et Menaggio en face : on passe de l'un à l'autre en bateau. Les jardins de la villa Melzi et de la villa Carlotta valent l'arrêt."
+          "note": "Bellagio sur sa pointe, entre les deux branches du lac, Varenna et Menaggio sur les rives : on passe de l'un à l'autre en bateau. Les jardins des villas Melzi et Carlotta valent l'arrêt."
         },
         {
           "name": "Sirmione et le lac de Garde",
-          "note": "Une presqu'île avec son château scaligère médiéval et les grottes de Catulle, les ruines d'une grande villa romaine face au lac."
+          "note": "Une presqu'île avec son château scaligère entouré de douves et les grottes de Catulle, les ruines d'une vaste demeure romaine face au lac."
+        },
+        {
+          "name": "La pinacothèque de Brera",
+          "note": "Le Christ mort de Mantegna, le Mariage de la Vierge de Raphaël et Le Baiser de Hayez, dans le palais Brera."
         }
       ],
       "hidden": [
         {
           "name": "Les Navigli",
-          "note": "Les anciens canaux de Milan, bordés de bars et de restaurants. Le quartier parfait pour un apéritif en fin de journée."
+          "note": "Les anciens canaux de Milan, dont le Naviglio Grande et le Naviglio Pavese, bordés de bars et de restaurants. Le quartier parfait pour un apéritif en fin de journée."
         },
         {
-          "name": "Limone et Riva del Garda",
-          "note": "Au nord du lac de Garde, Limone et ses citronniers, puis une piste cyclable qui file jusqu'à Riva, repaire des véliplanchistes."
+          "name": "Riva del Garda et Limone",
+          "note": "À la pointe nord du lac de Garde, Riva et ses deux ports, repaire des amateurs de voile et de planche à voile. Plus au sud, Limone cultive le citron depuis des siècles."
         }
       ],
-      "eat": "Le risotto alla milanese au safran, souvent servi avec l'osso buco, la cotoletta (escalope panée) et le panettone.",
-      "getAround": "Trains depuis Milan vers Côme, vers Varenna par la ligne de Lecco, et vers Desenzano et Peschiera pour le lac de Garde. Sur les lacs, ferries et hydroglisseurs relient les villages.",
+      "eat": "Le risotto alla milanese au safran, souvent servi avec l'osso buco, la cotoletta, côtelette de veau panée cuite au beurre, et le panettone à Noël.",
+      "getAround": "Trains depuis Milan vers Côme, vers Varenna par la ligne de Lecco, et vers Desenzano et Peschiera pour le lac de Garde. Sur les lacs, des bateaux relient les villages.",
       "tip": "Pour voir La Cène de Léonard de Vinci, au couvent de Santa Maria delle Grazie, il faut réserver : fais-le bien avant le départ."
     },
     {

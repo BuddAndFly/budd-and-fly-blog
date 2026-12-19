@@ -125,6 +125,7 @@
   "cities": [
     {
       "slug": "sydney",
+      "index": true,
       "name": "Sydney",
       "nights": "4 nuits",
       "for": [
@@ -132,30 +133,38 @@
         "experimentateur"
       ],
       "summary": "Une ville posée au bord d'une baie spectaculaire, avec son opéra, ses plages et ses balades côtières le long des falaises. On a du mal à en partir, et on comprend vite pourquoi.",
-      "sleep": "À The Rocks, à Surry Hills ou près de Bondi.",
+      "sleep": "Près de Circular Quay ou à The Rocks pour tout faire à pied, à Surry Hills pour les cafés et les bars, ou près de Bondi pour la plage.",
       "see": [
         {
           "name": "L'Opéra et le Harbour Bridge",
-          "note": "Le mieux, c'est de les découvrir depuis l'eau, en ferry au départ de Circular Quay."
+          "note": "L'Opéra, classé par l'Unesco, occupe toute la pointe de Bennelong. Le mieux, c'est de le découvrir depuis l'eau, en ferry au départ de Circular Quay, avec le pont en toile de fond."
         },
         {
           "name": "La balade côtière Bondi-Coogee",
-          "note": "Des falaises et des piscines d'eau de mer tout du long, l'océan à perte de vue : on adore."
+          "note": "Un chemin au bord des falaises qui relie Bondi aux plages du sud jusqu'à Coogee, en passant par Tamarama et Bronte. À l'arrivée, des piscines creusées dans la roche."
+        },
+        {
+          "name": "The Rocks",
+          "note": "Le quartier historique de la ville, aux maisons de grès, au pied du Harbour Bridge. Pubs anciens et marché le week-end."
         },
         {
           "name": "Les Blue Mountains",
-          "note": "Forêts d'eucalyptus et falaises vertigineuses, à seulement 2 h de train."
+          "note": "Forêts d'eucalyptus, falaises de grès et les Trois Sœurs près de Katoomba, dans un massif classé par l'Unesco. Accessible en train depuis Sydney."
         }
       ],
       "hidden": [
         {
           "name": "Le ferry pour Manly",
-          "note": "La plus belle croisière de Sydney, cheveux au vent, pour le prix d'un simple ticket."
+          "note": "Le ferry relie Circular Quay à Manly en traversant la rade, cheveux au vent. Une vraie croisière, au tarif d'un simple trajet en transports."
+        },
+        {
+          "name": "Cockatoo Island",
+          "note": "Une île de la rade classée par l'Unesco, ancienne prison de bagnards puis grand chantier naval. On y va en ferry, et on peut même y camper."
         }
       ],
-      "eat": "Un flat white, du barramundi et de longs brunchs.",
-      "getAround": "Ferries, trains et bus avec la carte Opal ou la carte bancaire.",
-      "tip": "Baigne-toi toujours entre les drapeaux rouges et jaunes des sauveteurs. Sans exception.",
+      "eat": "Un flat white dans un café de Surry Hills, et du barramundi, un poisson très demandé en Australie.",
+      "getAround": "Trains, métro, bus, tramway et ferries avec la carte Opal ou ta carte bancaire sans contact.",
+      "tip": "Baigne-toi toujours entre les drapeaux rouges et jaunes des sauveteurs : même une eau calme peut cacher un courant dangereux.",
       "photo": {
         "src": "/images/destinations/australie/sydney.jpg",
         "alt": "L'Opéra de Sydney et le Harbour Bridge",

@@ -125,6 +125,7 @@
   "cities": [
     {
       "slug": "copenhague",
+      "index": true,
       "name": "Copenhague",
       "nights": "3 nuits",
       "for": [
@@ -133,34 +134,38 @@
         "souvenirs"
       ],
       "summary": "Une capitale qui se vit à vélo, entre canaux, maisons colorées, design et nouvelle cuisine nordique. Et l'été, on se baigne carrément dans le port.",
-      "sleep": "Indre By pour le centre, Vesterbro ou Nørrebro pour l'ambiance.",
+      "sleep": "Indre By pour le centre historique, Vesterbro ou Nørrebro pour l'ambiance de quartier.",
       "see": [
         {
           "name": "Nyhavn",
-          "note": "Le canal aux maisons colorées et aux voiliers, à voir tôt le matin, avant la foule."
+          "note": "Le canal du XVIIe siècle, ses maisons colorées et ses vieux voiliers en bois. Andersen y a vécu. Viens tôt le matin, avant la foule."
         },
         {
           "name": "Les jardins de Tivoli",
-          "note": "L'un des plus anciens parcs d'attractions du monde, au charme intact."
+          "note": "Ouverts en 1843 juste à côté de la gare centrale, c'est l'un des plus anciens parcs d'attractions encore en activité au monde. Le charme est intact."
         },
         {
           "name": "Le château de Rosenborg",
-          "note": "Pour les joyaux de la Couronne, étincelants."
+          "note": "Au milieu du jardin du Roi (Kongens Have), son trésor abrite les joyaux de la Couronne, étincelants."
+        },
+        {
+          "name": "Le palais de Christiansborg",
+          "note": "Sur l'îlot de Slotsholmen, il réunit le Parlement, le bureau du Premier ministre et la Cour suprême. Monte dans sa tour pour la vue sur les toits."
         }
       ],
       "hidden": [
         {
           "name": "CopenHill",
-          "note": "Une usine de traitement des déchets avec une piste de ski et un sentier sur le toit. Oui, vraiment."
+          "note": "Une usine qui transforme les déchets en énergie, avec une piste de ski, un sentier de rando et un mur d'escalade sur son toit. Oui, vraiment."
         },
         {
           "name": "Le musée Louisiana",
-          "note": "De l'art moderne face à la mer, à 45 minutes en train. Le combo parfait."
+          "note": "De l'art moderne et un parc de sculptures face à l'Øresund, à Humlebæk, au nord de la ville. Le train régional t'y dépose."
         }
       ],
-      "eat": "Des smørrebrød (tartines garnies) et les food courts de Reffen.",
-      "getAround": "Vélo en libre-service, métro automatique et bateaux-bus.",
-      "tip": "Les pistes cyclables sont très fréquentées : roule à droite et signale tes arrêts de la main, comme les locaux.",
+      "eat": "Des smørrebrød, tartines de pain de seigle garnies, au déjeuner, une viennoiserie danoise de boulangerie, et la nouvelle cuisine nordique pour une grande occasion.",
+      "getAround": "À vélo, grâce aux pistes qui bordent la plupart des rues, en métro automatique qui roule jour et nuit et file jusqu'à l'aéroport, et à pied dans le centre.",
+      "tip": "L'été, baigne-toi au bain du port d'Islands Brygge. Après de fortes pluies, la baignade peut fermer quelques jours : vérifie avant d'y aller.",
       "photo": {
         "src": "/images/destinations/danemark/copenhague.jpg",
         "alt": "Les maisons colorées et les voiliers du port de Nyhavn, à Copenhague",

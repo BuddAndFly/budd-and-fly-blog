@@ -123,41 +123,46 @@
   "cities": [
     {
       "slug": "prague",
+      "index": true,
       "name": "Prague",
       "nights": "3 à 4 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "La « ville aux cent clochers », un ensemble gothique et baroque presque intact au bord de la Vltava, avec son château illuminé à la nuit tombée. Un décor de conte à chaque coin de rue.",
-      "sleep": "À Malá Strana ou à Vinohrady, plus calmes que la Vieille Ville.",
+      "summary": "La « ville aux cent clochers », un centre historique inscrit à l'Unesco au bord de la Vltava, avec son château qui veille sur les toits. Un décor de conte, à parcourir à pied, tôt le matin de préférence.",
+      "sleep": "À Malá Strana, au pied du château, ou dans la Vieille Ville pour tout faire à pied.",
       "see": [
         {
           "name": "Le château de Prague",
-          "note": "Avec la cathédrale Saint-Guy en prime, qui veille sur la ville."
+          "note": "Un immense ensemble de palais, de cours et d'églises, avec la cathédrale Saint-Guy en son cœur, qui veille sur la ville."
         },
         {
           "name": "Le pont Charles",
-          "note": "Viens à l'aube : tu l'auras presque pour toi, dans la lumière du matin."
+          "note": "Un pont gothique bordé de statues baroques, entre la Vieille Ville et Malá Strana. Viens à l'aube : tu l'auras presque pour toi."
         },
         {
           "name": "La place de la Vieille-Ville",
-          "note": "Et son horloge astronomique, devant laquelle tout le monde lève le nez."
+          "note": "Et son horloge astronomique, accrochée à l'hôtel de ville depuis le XVe siècle, devant laquelle tout le monde lève le nez."
+        },
+        {
+          "name": "Josefov, le quartier juif",
+          "note": "L'ancien ghetto, avec ses synagogues et son vieux cimetière juif, réunis au sein du Musée juif de Prague."
         }
       ],
       "hidden": [
         {
           "name": "Vyšehrad",
-          "note": "Une forteresse et un cimetière d'artistes, perchés au-dessus du fleuve. Paisible."
+          "note": "Une forteresse au-dessus de la Vltava, avec la basilique Saint-Pierre-et-Saint-Paul et le cimetière où reposent Dvořák, Smetana et Mucha. Paisible."
         },
         {
-          "name": "Le parc Letná",
-          "note": "Un biergarten avec vue sur les ponts. On ne fait pas mieux pour finir la journée, une bière à la main."
+          "name": "Le parc de Letná",
+          "note": "Un plateau au-dessus du fleuve, avec une vue dégagée sur la Vieille Ville et ses ponts. Le métronome géant a remplacé l'ancienne statue de Staline."
         }
       ],
-      "eat": "Le svíčková (bœuf sauce crème) et une bière pression locale bien fraîche.",
-      "getAround": "Tram et métro, et beaucoup de marche.",
-      "tip": "Valide ton ticket de tram avant de monter : les contrôleurs en civil sont fréquents.",
+      "eat": "La svíčková, du bœuf mijoté aux légumes en sauce à la crème, servi avec des knedlíky (quenelles de pain) et une touche d'airelles, et une bière tchèque à la pression.",
+      "getAround": "Tram, métro, bus et funiculaire de Petřín sur un même billet, et beaucoup de marche.",
+      "tip": "Pas de portiques : on contrôle à bord. Composte ton ticket papier au début du trajet, ou active-le dans l'appli Lítačka.",
       "photo": {
         "src": "/images/destinations/republique-tcheque/prague.jpg",
         "alt": "Le château de Prague illuminé au-dessus de la Vltava, à la tombée de la nuit",

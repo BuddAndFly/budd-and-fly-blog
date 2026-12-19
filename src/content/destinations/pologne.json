@@ -125,6 +125,7 @@
   "cities": [
     {
       "slug": "cracovie",
+      "index": true,
       "name": "Cracovie",
       "nights": "3 nuits",
       "for": [
@@ -132,35 +133,39 @@
         "technofluenceur",
         "experimentateur"
       ],
-      "summary": "L'ancienne capitale royale, sa grand-place médiévale, le château du Wawel et un quartier juif plein de vie. Et, tout près, une histoire bouleversante qu'on ne peut pas ignorer.",
-      "sleep": "Dans la vieille ville, ou à Kazimierz, l'ancien quartier juif, pour l'ambiance.",
+      "summary": "L'ancienne capitale royale, sa grand-place médiévale, la colline du Wawel et l'ancien quartier juif de Kazimierz, dans un centre inscrit à l'Unesco. Et, tout près, une histoire bouleversante qu'on ne peut pas ignorer.",
+      "sleep": "Dans la vieille ville, ceinte par le parc des Planty, ou à Kazimierz, l'ancien quartier juif, pour l'ambiance.",
       "see": [
         {
           "name": "La grand-place (Rynek)",
-          "note": "L'une des plus grandes places médiévales d'Europe, autour de sa halle aux draps. On y revient sans cesse."
+          "note": "L'une des plus grandes places médiévales d'Europe, autour de la halle aux draps. Du haut de la basilique Sainte-Marie, un trompettiste joue le hejnał à chaque heure."
         },
         {
-          "name": "Le château du Wawel",
-          "note": "La colline royale et sa cathédrale, qui veillent sur la ville."
+          "name": "La colline du Wawel",
+          "note": "Le château des rois de Pologne, au bord de la Vistule, et la cathédrale où ils étaient couronnés et inhumés. Au pied, la grotte du Dragon."
         },
         {
           "name": "Kazimierz",
-          "note": "Des synagogues, des cafés et une vie nocturne qu'on adore."
+          "note": "La Vieille Synagogue et la synagogue Remah, rue Szeroka, puis des cafés, des bars et des restaurants qui font vibrer le quartier."
+        },
+        {
+          "name": "La mine de sel de Wieliczka",
+          "note": "Inscrite à l'Unesco, aux portes de Cracovie : des chapelles et des statues sculptées dans le sel par les mineurs, à découvrir avec un guide."
         }
       ],
       "hidden": [
         {
-          "name": "La mine de sel de Wieliczka",
-          "note": "Des chapelles entièrement sculptées dans le sel, sous terre, à 30 minutes."
+          "name": "L'usine d'Oskar Schindler",
+          "note": "Dans le quartier de Zabłocie, une exposition poignante sur Cracovie sous l'occupation nazie, dans l'ancienne usine."
         },
         {
-          "name": "L'usine d'Oskar Schindler",
-          "note": "Un musée poignant sur l'occupation de Cracovie."
+          "name": "Nowa Huta",
+          "note": "Une ville nouvelle socialiste bâtie à partir de 1949, avec sa place Centrale monumentale et l'église Arka Pana, en forme d'arche de Noé. Une autre facette de Cracovie."
         }
       ],
-      "eat": "Les pierogi (raviolis) et l'obwarzanek, le pain en anneau qu'on achète dans la rue.",
-      "getAround": "À pied et en tram.",
-      "tip": "Le mémorial et musée d'Auschwitz-Birkenau est à environ 1 h 30. Réserve la visite guidée en ligne, bien à l'avance.",
+      "eat": "Les pierogi, raviolis farcis (pommes de terre et fromage blanc, choucroute ou viande), et l'obwarzanek, pain tressé en anneau vendu dans les charrettes de rue.",
+      "getAround": "À pied dans la vieille ville et à Kazimierz, en tram pour Zabłocie et Nowa Huta.",
+      "tip": "Le mémorial et musée d'Auschwitz-Birkenau est à Oświęcim. Un billet d'entrée est obligatoire : réserve-le en ligne bien à l'avance, surtout pour une visite guidée.",
       "photo": {
         "src": "/images/destinations/pologne/cracovie.jpg",
         "alt": "Le château du Wawel, à Cracovie",

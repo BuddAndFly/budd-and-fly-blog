@@ -133,6 +133,7 @@
   "cities": [
     {
       "slug": "hanoi",
+      "index": true,
       "name": "Hanoï",
       "nights": "3 nuits",
       "for": [
@@ -140,35 +141,39 @@
         "avantgardiste",
         "tous"
       ],
-      "summary": "La capitale du nord, avec son vieux quartier grouillant, ses lacs paisibles, son architecture coloniale et la meilleure cuisine de rue du pays. On s'y régale à chaque coin de rue.",
-      "sleep": "Dans le vieux quartier pour l'ambiance, ou près du lac Hoan Kiem pour un peu plus de calme.",
+      "summary": "La capitale du nord, entre lacs paisibles, vieux quartier grouillant et larges avenues de l'époque coloniale. Pose-toi quelques jours pour la cuisine de rue, avant la baie d'Ha Long ou les montagnes.",
+      "sleep": "Dans le vieux quartier pour l'ambiance, près du lac Hoan Kiem pour un peu plus de calme, ou au sud du lac, dans le quartier français et ses larges avenues.",
       "see": [
         {
           "name": "Le vieux quartier",
-          "note": "Ses 36 rues de corporations, à arpenter tôt le matin ou le soir, quand la ville s'éveille ou s'anime."
+          "note": "Un dédale de rues dont beaucoup portent le nom des marchandises qu'on y vendait, comme Hàng Bạc, la rue de l'argent. Arpente-le tôt le matin ou le soir, jusqu'au marché Đồng Xuân."
         },
         {
           "name": "Le lac Hoan Kiem",
-          "note": "Le temple de Ngoc Son, la tour de la Tortue posée sur l'eau, et la rue piétonne le week-end."
+          "note": "Traverse le pont rouge Thê Húc jusqu'au temple de Ngoc Son, posé sur son îlot, et cherche des yeux la tour de la Tortue au milieu du lac."
         },
         {
           "name": "Le temple de la Littérature",
-          "note": "La première université du pays, avec ses jardins et ses cours paisibles, loin du tumulte des scooters."
+          "note": "Un temple dédié à Confucius, qui abrita la première université du pays. Ses cours paisibles et ses stèles portées par des tortues de pierre font oublier les scooters."
+        },
+        {
+          "name": "Le mausolée de Hô Chi Minh",
+          "note": "Sur la place Ba Đình, le grand lieu de mémoire du pays. Tenue correcte et silence exigés à l'intérieur, et les appareils photo restent dehors."
         }
       ],
       "hidden": [
         {
           "name": "Le musée d'ethnographie",
-          "note": "Le meilleur musée du pays pour comprendre ses 54 ethnies."
+          "note": "À Cầu Giấy, un musée consacré aux nombreuses ethnies du pays, avec un jardin où sont présentées des maisons traditionnelles. Idéal avant de filer vers les montagnes du nord."
         },
         {
           "name": "Ninh Binh",
-          "note": "La « baie d'Ha Long terrestre », entre rizières et pitons calcaires, à 2 h de route."
+          "note": "Le paysage de Tràng An, classé par l'Unesco : des montagnes calcaires, des rivières et des grottes que l'on traverse en barque, près de l'ancienne capitale Hoa Lư."
         }
       ],
-      "eat": "Le phở fumant au petit déjeuner, le bún chả (porc grillé et vermicelles) et le café à l'œuf.",
-      "getAround": "À pied et en VTC à moto ou en voiture via application, au prix affiché.",
-      "tip": "Pour traverser la rue, avance d'un pas lent et régulier : les scooters te contournent. Surtout, ne cours jamais.",
+      "eat": "Le phở, né dans le nord, avec son bouillon clair, le bún chả (porc grillé, vermicelles de riz et herbes à tremper dans la sauce), et le café à l'œuf, la spécialité de Hanoï.",
+      "getAround": "À pied dans le vieux quartier. Pour aller plus loin, VTC à moto ou en voiture via application, au prix affiché.",
+      "tip": "La circulation est dense et le code de la route peu respecté : traverse avec prudence. Et garde ton téléphone bien en main, les vols à l'arraché à moto existent aussi ici.",
       "photo": {
         "src": "/images/destinations/vietnam/hanoi.jpg",
         "alt": "La tour de la Tortue sur le lac Hoan Kiem, à Hanoï",
@@ -310,37 +315,46 @@
     },
     {
       "slug": "ho-chi-minh-ville",
+      "index": true,
       "name": "Hô Chi Minh-Ville et le delta du Mékong",
       "nights": "3 nuits",
       "for": [
         "experimentateur",
         "avantgardiste"
       ],
-      "summary": "L'ancienne Saïgon, moderne et débordante d'énergie, puis le delta du Mékong, ses canaux, ses vergers et ses marchés flottants. Un final plein de vie pour ton voyage.",
-      "sleep": "Dans le district 1 pour tout faire à pied, ou le district 3 pour plus de calme.",
+      "summary": "L'ancienne Saïgon déborde d'énergie, entre bâtiments coloniaux, marchés animés et tours modernes. Puis le delta du Mékong, ses canaux et ses marchés flottants, pour un final plein de vie.",
+      "sleep": "Dans le centre, l'ancien district 1, autour des rues Đồng Khởi et Nguyễn Huệ, pour tout faire à pied. Bùi Viện, le quartier des routards, pour les petits budgets.",
       "see": [
         {
           "name": "Le musée des Vestiges de la guerre",
-          "note": "Dur, mais essentiel pour comprendre l'histoire du pays."
+          "note": "Hélicoptères et chars dans la cour, puis des salles sur les guerres d'Indochine et du Vietnam, l'agent orange et le napalm. Dur, mais essentiel pour comprendre le pays."
         },
         {
           "name": "La poste centrale et la cathédrale Notre-Dame",
-          "note": "L'élégance de l'architecture de l'époque coloniale, au cœur de la ville."
+          "note": "La poste de l'époque coloniale et ses cartes anciennes peintes à l'intérieur, voisine de la cathédrale en briques de Toulouse, longtemps en rénovation : renseigne-toi avant."
+        },
+        {
+          "name": "Le marché Bến Thành",
+          "note": "Un symbole de la ville, avec sa tour de l'horloge. Des étals de tout et des stands de phở, puis le soir des stands de nuit dans les rues voisines, surtout pour manger."
         },
         {
           "name": "Le delta du Mékong",
-          "note": "Une ou deux journées en bateau, au fil des canaux, avec les marchés flottants de Can Tho."
+          "note": "Une ou deux journées en bateau au fil des canaux. Près de Cần Thơ, le marché flottant de Cái Răng s'anime avant l'aube : chaque bateau suspend sa marchandise à une perche."
         }
       ],
       "hidden": [
         {
           "name": "Les tunnels de Cu Chi",
-          "note": "Le réseau souterrain de la guerre, à 1 h 30 de route."
+          "note": "Le réseau souterrain de la guerre. Bến Dược conserve une partie des tunnels d'origine, tandis qu'à Bến Đình, plus proche de la ville, certains passages ont été élargis."
+        },
+        {
+          "name": "Chợ Lớn",
+          "note": "Le vieux quartier chinois, avec le grand marché Bình Tây et le temple de Thiên Hậu. Un autre Saïgon, plein de temples et de salles d'assemblée chinoises."
         }
       ],
-      "eat": "Le cơm tấm (riz brisé et porc grillé), et les marchés de nuit.",
-      "getAround": "VTC par application, à moto ou en voiture. Le nouveau métro dessert une partie de la ville.",
-      "tip": "Garde ton téléphone bien en main et loin de la chaussée : les vols à l'arraché depuis un scooter sont fréquents.",
+      "eat": "Le cơm tấm, riz brisé et porc grillé, emblème de Saïgon, un phở à la mode du sud avec pousses de soja et sauce hoisin, et les stands de nuit autour du marché Bến Thành.",
+      "getAround": "VTC par application, à moto ou en voiture. La première ligne de métro relie le marché Bến Thành à l'est de la ville.",
+      "tip": "Garde ton téléphone bien en main et loin de la chaussée : les vols à l'arraché depuis un scooter visent souvent les touristes, surtout dans les rues du centre.",
       "photo": {
         "src": "/images/destinations/vietnam/ho-chi-minh-ville.jpg",
         "alt": "Le marché flottant du delta du Mékong",

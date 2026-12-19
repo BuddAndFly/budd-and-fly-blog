@@ -124,41 +124,46 @@
   "cities": [
     {
       "slug": "amsterdam",
+      "index": true,
       "name": "Amsterdam",
       "nights": "3 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Des canaux bordés de maisons étroites, un clocher qui pointe au-dessus des toits et quelques-uns des plus grands musées d'Europe. Le cœur du voyage, à vivre à pied ou à vélo.",
-      "sleep": "Dans le Jordaan ou à De Pijp ; pour dépenser moins, loge à Haarlem ou à Utrecht.",
+      "summary": "Des canaux du XVIIe siècle inscrits à l'Unesco, des maisons étroites et le clocher de la Westerkerk au-dessus des toits. Le cœur du voyage, à vivre à pied ou à vélo, entre deux grands musées.",
+      "sleep": "Dans le Jordaan, entre les canaux, ou à De Pijp, juste au sud du centre et desservi par le métro.",
       "see": [
         {
           "name": "Le Rijksmuseum",
-          "note": "Rembrandt et Vermeer, face à face avec leurs chefs-d'œuvre. Mieux vaut réserver."
+          "note": "Rembrandt, Frans Hals et Vermeer, face à face avec leurs chefs-d'œuvre. Réserve ton billet en ligne pour gagner du temps."
         },
         {
           "name": "Le musée Van Gogh",
-          "note": "Pense à réserver ton créneau horaire en ligne avant de venir."
+          "note": "La plus grande collection de tableaux et de dessins de Van Gogh, dont les Mangeurs de pommes de terre, sur le Museumplein. Réserve ton créneau en ligne."
         },
         {
           "name": "La maison d'Anne Frank",
-          "note": "Les billets sont vendus en ligne et partent souvent très vite : anticipe."
+          "note": "L'Annexe où la famille Frank s'est cachée pendant la guerre, au bord du Prinsengracht. Très demandée : réserve en ligne bien à l'avance."
+        },
+        {
+          "name": "Les grands canaux",
+          "note": "Le Singel, le Herengracht, le Keizersgracht et le Prinsengracht, tracés au XVIIe siècle et inscrits à l'Unesco. Suis-les à pied, d'un pont à l'autre."
         }
       ],
       "hidden": [
         {
           "name": "Les Neuf petites rues",
-          "note": "Des boutiques et des cafés nichés entre les canaux, parfaits pour flâner."
+          "note": "Neuf ruelles qui relient les grands canaux, pleines de petites boutiques et de cafés. Parfaites pour flâner."
         },
         {
           "name": "Le quartier NDSM",
-          "note": "Un ancien chantier naval devenu lieu culturel, qu'on rejoint en ferry gratuit. La traversée fait déjà partie du plaisir."
+          "note": "Un ancien chantier naval d'Amsterdam-Noord devenu repaire d'artistes, de galeries et de festivals. On y va en ferry depuis la gare centrale, et la traversée de l'IJ fait partie du plaisir."
         }
       ],
-      "eat": "Le hareng cru, les frites à la mayonnaise et une part de tarte aux pommes.",
-      "getAround": "À pied, en tram ou à vélo, comme les habitants.",
-      "tip": "Ne marche jamais sur les pistes cyclables : les vélos ne freinent pas et, dans les faits, ils ont la priorité.",
+      "eat": "Le hareng mariné (maatjesharing), des frites à la mayonnaise, une part de tarte aux pommes à la cannelle et un stroopwafel, la gaufre fourrée au sirop.",
+      "getAround": "À pied, à vélo ou en tram dans le centre. Le métro file vers De Pijp, et des ferries traversent l'IJ depuis la gare centrale.",
+      "tip": "Les pistes cyclables sont rouges : ne marche jamais dessus. Si tu loues un vélo, attache-le toujours bien, le vol de vélos est très répandu.",
       "photo": {
         "src": "/images/destinations/pays-bas/amsterdam.jpg",
         "alt": "Un canal d'Amsterdam bordé de maisons, avec un clocher en fond",

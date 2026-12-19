@@ -126,6 +126,7 @@
   "cities": [
     {
       "slug": "budapest",
+      "index": true,
       "name": "Budapest",
       "nights": "3 à 4 nuits",
       "for": [
@@ -133,39 +134,39 @@
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "Deux villes face à face sur le Danube : Buda et son château sur la colline, Pest avec ses grands boulevards, ses bains thermaux et ses bars en ruine. Le soir, quand le Parlement s'illumine, on tombe amoureux.",
+      "summary": "Deux villes face à face sur le Danube : Buda et son château sur la colline, Pest avec ses grands boulevards, ses bains thermaux et ses bars en ruine. Des rives inscrites à l'Unesco, à parcourir d'un pont à l'autre.",
       "sleep": "Dans le 5e ou le 7e arrondissement, côté Pest, pour tout faire à pied.",
       "see": [
         {
           "name": "Le Parlement",
-          "note": "L'un des plus beaux d'Europe, majestueux au bord du fleuve. La visite guidée se fait sur réservation."
+          "note": "Un palais immense au bord du Danube, côté Pest. La visite guidée te mène jusqu'à la Sainte Couronne de Hongrie, exposée dans le hall central."
         },
         {
           "name": "Le quartier du château de Buda",
-          "note": "Le bastion des Pêcheurs et l'église Matthias, avec tout Pest qui s'étale en face."
+          "note": "Le bastion des Pêcheurs et ses terrasses, à côté de l'église Matthias, avec le Danube, l'île Marguerite et tout Pest qui s'étalent en face."
         },
         {
-          "name": "Les bains Széchenyi ou Gellért",
-          "note": "Des bassins chauds en plein air, même en plein hiver, dans la vapeur qui monte. Un vrai bonheur."
+          "name": "Les bains Széchenyi",
+          "note": "Des bassins d'eau chaude en plein air, alimentés par des sources thermales, dans un grand bâtiment néobaroque du parc municipal (Városliget)."
         },
         {
-          "name": "Une croisière sur le Danube",
-          "note": "Le soir, glisse sur le fleuve pendant que les ponts et le Parlement s'illuminent. Magique."
+          "name": "L'avenue Andrássy",
+          "note": "Une grande avenue inscrite à l'Unesco, avec l'Opéra, qui file jusqu'au parc municipal. Dessous roule la ligne M1, le premier métro d'Europe continentale."
         }
       ],
       "hidden": [
         {
           "name": "Les bars en ruine (romkocsma)",
-          "note": "Des bars installés dans des immeubles abandonnés du quartier juif, pleins de vie. L'ambiance est unique."
+          "note": "Des bars installés dans des immeubles abandonnés de l'ancien quartier juif, dans le 7e arrondissement. L'ambiance est unique."
         },
         {
           "name": "La colline Gellért",
-          "note": "La citadelle, et la plus belle vue sur la ville quand le soleil se couche."
+          "note": "La citadelle et la statue de la Liberté au sommet, avec une vue panoramique sur la ville et le fleuve."
         }
       ],
-      "eat": "Le goulash, le lángos (beignet salé) et les pâtisseries des grands cafés historiques.",
-      "getAround": "Métro, tram (la ligne 2 longe le Danube) et marche.",
-      "tip": "Pour les bains, glisse tongs et serviette dans ton sac : la location coûte cher sur place.",
+      "eat": "Le goulash, soupe de viande et de légumes au paprika, et le lángos, galette frite nappée de crème aigre et de fromage, souvent frottée à l'ail.",
+      "getAround": "Métro, tram (la ligne 2 longe le Danube côté Pest) et marche.",
+      "tip": "Les bains Gellért sont fermés pour rénovation depuis fin 2025 : vise Széchenyi ou Rudas, et glisse tongs et serviette dans ton sac.",
       "photo": {
         "src": "/images/destinations/hongrie/budapest.jpg",
         "alt": "Le Parlement illuminé au bord du Danube, à Budapest",

@@ -132,41 +132,46 @@
   "cities": [
     {
       "slug": "kuala-lumpur",
+      "index": true,
       "name": "Kuala Lumpur",
       "nights": "3 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Une capitale de tours vertigineuses, de temples et de marchés de nuit où les parfums se mêlent. Et la street-food, alors là, on ne s'en remet pas.",
-      "sleep": "À Bukit Bintang ou près de Chinatown.",
+      "summary": "Une capitale de tours jumelles, de temples hindous et chinois, de mosquées et de marchés où les parfums se mêlent. Et la street-food, alors là, on ne s'en remet pas.",
+      "sleep": "Bukit Bintang pour le shopping, la street-food et le monorail, ou Chinatown, autour de Petaling Street, pour le vieux Kuala Lumpur à pied.",
       "see": [
         {
           "name": "Les tours Petronas",
-          "note": "Passerelle et observatoire, sur réservation, pour prendre de la hauteur."
+          "note": "Les plus hautes tours jumelles du monde. Passerelle et observatoire avec un nombre de billets limité chaque jour : réserve en ligne, puis descends au parc KLCC."
         },
         {
           "name": "Les grottes de Batu",
-          "note": "Un temple hindou perché tout en haut de 272 marches colorées. Ça grimpe, mais quel spectacle."
+          "note": "Un temple hindou dédié à Murugan, niché dans une immense grotte en haut de 272 marches colorées. Ça grimpe, mais quel spectacle."
         },
         {
           "name": "Jalan Alor",
-          "note": "La rue de la street-food, à faire le soir, de stand en stand."
+          "note": "Près de Bukit Bintang, une rue entière dédiée à la street-food, surtout chinoise et thaïe. Va de stand en stand et goûte un peu de tout."
+        },
+        {
+          "name": "La place Merdeka",
+          "note": "C'est ici que le drapeau a été hissé à l'indépendance, face au bâtiment Sultan Abdul Samad. Chinatown et Petaling Street sont tout près."
         }
       ],
       "hidden": [
         {
           "name": "Le parc des oiseaux de KL",
-          "note": "Une immense volière en plein cœur de la ville, pour une bulle de nature."
+          "note": "Une immense volière couverte de filets, à côté des jardins botaniques Perdana, où vivent des oiseaux de nombreuses espèces. Une bulle de nature en pleine ville."
         },
         {
           "name": "Kampung Baru",
-          "note": "Un village malais traditionnel, au pied des tours. Le contraste est saisissant."
+          "note": "Un village malais au cœur de la ville, avec ses maisons traditionnelles et son nasi lemak. La passerelle Saloma te ramène vers les tours Petronas. Le contraste est saisissant."
         }
       ],
-      "eat": "Le nasi lemak (riz au lait de coco) et le satay.",
-      "getAround": "Métro, monorail et VTC par application.",
-      "tip": "Aux grottes de Batu, une tenue couvrante est exigée. Pas de panique, des sarongs sont prêtés sur place.",
+      "eat": "Le nasi lemak (riz au lait de coco, sambal, anchois frits et cacahuètes) au petit déjeuner, le roti canai d'un stand mamak et le satay.",
+      "getAround": "Métro, LRT et monorail avec la carte Touch 'n Go, bus GoKL gratuits dans le centre, train KTM Komuter pour Batu et KLIA Ekspres pour l'aéroport.",
+      "tip": "Aux grottes de Batu, garde sacs et nourriture bien fermés : les macaques comptent sur les visiteurs pour se nourrir et peuvent se servir.",
       "photo": {
         "src": "/images/destinations/malaisie/kuala-lumpur.jpg",
         "alt": "Les tours Petronas sous le ciel bleu, à Kuala Lumpur",

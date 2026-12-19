@@ -126,41 +126,46 @@
   "cities": [
     {
       "slug": "buenos-aires",
+      "index": true,
       "name": "Buenos Aires",
       "nights": "4 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Une capitale aux airs européens, où chaque quartier a son caractère, entre cafés, tango dans la rue et maisons colorées. On s'y sent bien tout de suite.",
-      "sleep": "À Palermo ou à Recoleta.",
+      "summary": "Une capitale aux airs européens, où chaque quartier a son caractère, entre cafés, tango dans la rue et maisons colorées. Compte plusieurs jours pour passer de San Telmo à Recoleta, à pied et en métro.",
+      "sleep": "À Palermo ou à Recoleta, deux quartiers pratiques pour rayonner.",
       "see": [
         {
           "name": "Le cimetière de Recoleta",
-          "note": "Des mausolées spectaculaires, dont celui d'Evita, dans une atmosphère hors du temps."
+          "note": "Une ville de mausolées de marbre, alignés comme des pâtés de maisons. Cherche la tombe d'Eva Perón, dans une atmosphère hors du temps."
         },
         {
           "name": "San Telmo",
-          "note": "Le marché du dimanche, et du tango qui s'improvise en pleine rue."
+          "note": "Des rues pavées, des antiquaires et, chaque dimanche, la foire de la place Dorrego, avec du tango et des orchestres dans la rue."
         },
         {
           "name": "Le Caminito à La Boca",
-          "note": "Les maisons colorées, superbes, mais ne t'éloigne pas du coin."
+          "note": "Les maisons colorées et la ruelle où dansent les couples de tango. Reste dans la zone touristique : le quartier autour est moins sûr."
+        },
+        {
+          "name": "La place de Mai",
+          "note": "Le cœur politique du pays, avec la Casa Rosada, le palais présidentiel tout rose, le Cabildo et la cathédrale métropolitaine."
         }
       ],
       "hidden": [
         {
-          "name": "La librairie El Ateneo",
-          "note": "Une librairie installée dans un ancien théâtre. On y entre par curiosité, on en ressort difficilement."
+          "name": "La librairie El Ateneo Grand Splendid",
+          "note": "Une librairie installée dans un ancien théâtre, avenue Santa Fe, sous des fresques au plafond. On y entre par curiosité, on en ressort difficilement."
         },
         {
           "name": "Le delta du Tigre",
-          "note": "Une balade en bateau sur les canaux, à 1 h de la ville, pour respirer."
+          "note": "Au nord de la ville, en train depuis Retiro, les bras du delta du Paraná, que l'on parcourt à bord des vedettes en bois, comme les habitants."
         }
       ],
-      "eat": "L'asado (grillades), les empanadas et, pour finir, le dulce de leche.",
-      "getAround": "Métro (Subte) et VTC.",
-      "tip": "Ici, on dîne tard : avant 21 h 30, tu risques de manger dans un restaurant vide.",
+      "eat": "L'asado (grillades), les empanadas, et le dulce de leche, dans les alfajores ou en glace.",
+      "getAround": "Le métro (Subte), les bus et les trains, avec la carte SUBE, valable sur les trois. Pour Tigre, train depuis la gare de Retiro.",
+      "tip": "Les vols, parfois violents, sont fréquents dans les zones touristiques. Ne quitte jamais ton verre des yeux et méfie-toi des inconnus qui proposent leur aide.",
       "photo": {
         "src": "/images/destinations/argentine/buenos-aires.jpg",
         "alt": "Les façades colorées du Caminito, dans le quartier de La Boca à Buenos Aires",

@@ -131,41 +131,46 @@
   "cities": [
     {
       "slug": "ubud",
+      "index": true,
       "name": "Ubud (Bali)",
       "nights": "3 à 4 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Le cœur culturel de Bali : rizières en terrasses, temples, danses envoûtantes et ateliers d'artisans. On adore s'y poser quelques jours, le temps de prendre le rythme de l'île.",
-      "sleep": "Dans le centre pour tout faire à pied, ou au milieu des rizières alentour pour le calme.",
+      "summary": "Le cœur culturel de Bali : rizières en terrasses, temples, danses envoûtantes et musées d'art. On adore s'y poser quelques jours, le temps de prendre le rythme de l'île.",
+      "sleep": "Dans le centre, autour du palais et de la forêt des singes, pour tout faire à pied. Ou au milieu des rizières alentour, pour le calme et les matins dans la verdure.",
       "see": [
         {
           "name": "Les rizières de Tegallalang",
-          "note": "Viens tôt le matin, avant la chaleur et les groupes. Tu auras les terrasses vertes presque pour toi."
+          "note": "À une dizaine de kilomètres au nord d'Ubud, des rizières en terrasses qui attirent les visiteurs. Viens tôt le matin, avant la chaleur et les groupes."
         },
         {
           "name": "Le temple de Tirta Empul",
-          "note": "Des bassins d'eau sacrée où les Balinais viennent se purifier. Un moment rare, à vivre avec respect."
+          "note": "Près de Tampaksiring, un temple d'eau bâti sur une source sacrée. Les Balinais viennent s'y purifier sous les jets des bassins : un moment rare, à vivre avec respect."
         },
         {
           "name": "Un spectacle de danse balinaise",
-          "note": "Le soir, au palais d'Ubud, les danseurs entrent en scène. Envoûtant."
+          "note": "Le soir, dans la cour du palais d'Ubud, l'ancienne résidence royale, les danseurs entrent en scène. Envoûtant."
+        },
+        {
+          "name": "La forêt des singes",
+          "note": "Une forêt sacrée avec trois temples hindous et des centaines de macaques. Ils fouillent sacs et poches à la recherche de nourriture : ne garde rien à la main et ne les touche pas."
         }
       ],
       "hidden": [
         {
           "name": "La balade de Campuhan",
-          "note": "Une crête herbeuse entre deux vallées, à parcourir au lever du soleil dans la douceur du matin."
+          "note": "Un chemin sur une crête herbeuse au-dessus de la rencontre de deux rivières. Au bout, une colline d'où l'on regarde le soleil se coucher."
         },
         {
-          "name": "Sidemen",
-          "note": "Une vallée de rizières encore paisible, à l'est de l'île. Le Bali qu'on aime, sans la foule."
+          "name": "Goa Gajah",
+          "note": "La grotte de l'Éléphant, dans une vallée près d'Ubud : des visages menaçants sculptés dans la roche, un bassin aux fontaines et des vestiges hindous et bouddhistes."
         }
       ],
-      "eat": "Le babi guling (cochon de lait rôti) et le nasi campur dans les warung, ces petites cantines locales.",
-      "getAround": "Chauffeur à la journée ou applications de VTC ; le scooter est risqué sans expérience.",
-      "tip": "Dans la forêt des singes, ne garde rien à la main ni sur la tête : lunettes et téléphones disparaissent en un clin d'œil.",
+      "eat": "Le babi guling, cochon de lait farci d'épices et rôti à la broche, servi avec du nasi lawar. Le nasi campur, riz entouré de petits plats, dans les warung, ces petites cantines familiales.",
+      "getAround": "À pied dans le centre. Pour les environs, négocie avec les taxis locaux : les VTC ne peuvent pas prendre de clients à Ubud. Le scooter est très risqué, surtout de nuit.",
+      "tip": "Méfie-toi de l'arak, l'alcool local : France Diplomatie signale que l'alcool frelaté peut rendre aveugle, voire tuer. Ne bois pas un verre offert par un inconnu.",
       "photo": {
         "src": "/images/destinations/indonesie/ubud.jpg",
         "alt": "Les rizières en terrasses de Tegallalang, près d'Ubud",
@@ -457,6 +462,49 @@
       "eat": "La cuisine batak : la carpe arsik, relevée de curcuma et d'andaliman, le « poivre batak », et le saksang, porc mijoté.",
       "getAround": "Vol vers Medan ou l'aéroport de Silangit, puis la route jusqu'à Parapat et le ferry pour Samosir.",
       "tip": "Ne monte jamais sur un bateau surchargé et renonce par gros temps : un naufrage meurtrier, dû à la surcharge et au mauvais temps, a eu lieu sur le lac."
+    },
+    {
+      "slug": "jakarta",
+      "index": true,
+      "name": "Jakarta (Java)",
+      "nights": "1 à 2 nuits",
+      "for": [
+        "experimentateur",
+        "tous"
+      ],
+      "summary": "La capitale géante garde le cœur de la Batavia hollandaise, une grande mosquée et des musées riches. Une étape d'une ou deux nuits à l'arrivée, avant de partir vers Yogyakarta ou Bali.",
+      "sleep": "Dans le centre, autour de la place Merdeka. Ou à Menteng, ancienne cité-jardin de l'époque coloniale, résidentielle et plus calme.",
+      "see": [
+        {
+          "name": "Kota Tua",
+          "note": "La vieille ville de Batavia, autour de la place Fatahillah. L'ancien hôtel de ville abrite le musée d'histoire de Jakarta, et le musée Wayang expose marionnettes de cuir et de bois."
+        },
+        {
+          "name": "Monas et la place Merdeka",
+          "note": "Le Monument national, coiffé d'une flamme dorée, au centre d'un immense parc. Un ascenseur monte à une plateforme panoramique, et un musée d'histoire occupe sa base."
+        },
+        {
+          "name": "La mosquée Istiqlal et la cathédrale",
+          "note": "La plus grande mosquée d'Asie du Sud-Est, face à la cathédrale néogothique. Un tunnel de l'amitié relie les deux, symbole voulu d'harmonie entre religions."
+        },
+        {
+          "name": "Le Musée national",
+          "note": "Sur la place Merdeka, le « musée de l'Éléphant », pour la statue offerte par le roi de Siam. Statues hindoues et bouddhistes, objets ethnographiques : l'archipel en un lieu."
+        }
+      ],
+      "hidden": [
+        {
+          "name": "Glodok",
+          "note": "Le quartier chinois, près de Kota Tua. Ruelles marchandes et temple de Kim Tek Ie, dit le plus ancien de la ville, très animé au Nouvel An chinois."
+        },
+        {
+          "name": "Le port de Sunda Kelapa",
+          "note": "Le vieux port de Batavia, où accostent encore des voiliers de bois à deux mâts. Les anciens entrepôts voisins abritent le musée maritime."
+        }
+      ],
+      "eat": "La cuisine betawi : le kerak telor, galette de riz gluant à l'œuf et à la noix de coco, le soto betawi, soupe de bœuf au lait de coco, et le gado-gado, légumes à la sauce cacahuète.",
+      "getAround": "Le MRT et les bus TransJakarta, sur voies réservées, évitent une partie des bouchons. Un train relie l'aéroport Soekarno-Hatta au centre-ville.",
+      "tip": "De décembre à mars, les pluies sont fortes et les inondations fréquentes. Surveille sacs et téléphones : France Diplomatie signale des vols à l'arraché à Jakarta."
     }
   ],
   "itineraries": [
