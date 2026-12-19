@@ -22,6 +22,31 @@
     }
   },
   "summary": "La Suisse se visite de juin à septembre pour les lacs et la randonnée, et de décembre à mars pour le ski. Une carte d'identité suffit, même périmée depuis moins de 5 ans. Oui, le pays est cher. Mais ses trains ponctuels et panoramiques te permettent de voir beaucoup en peu de temps, et le paysage fait le reste.",
+  "intro": [
+    "La Suisse, ce sont des lacs et des sommets que des trains ponctuels et panoramiques relient en peu de temps. Lucerne et son pont de bois au bord du lac, Interlaken au pied de l'Eiger, du Mönch et de la Jungfrau, Zermatt face au Cervin. Puis la Suisse qui parle français autour du Léman, Zurich et Berne, le Tessin et son air d'Italie, et les Grisons au rythme du Bernina Express.",
+    "Pars de juin à septembre pour les lacs et la randonnée, ou de décembre à mars pour le ski. Côté papiers, la Suisse est dans l'espace Schengen : une carte d'identité ou un passeport valide ou périmé depuis moins de 5 ans suffit. Tout le pays est en vigilance normale, avec un peu de petite délinquance dans les gares, les aéroports et les transports des grandes villes.",
+    "Oui, le pays est cher. Mais en une semaine, tu enchaînes Genève et Lavaux, Interlaken par la ligne panoramique GoldenPass, puis Lucerne, et en dix jours, tu ajoutes Lausanne et Zermatt. Ce guide te donne, pour chaque étape, les lieux à voir, où dormir, quoi goûter et les coins plus tranquilles."
+  ],
+  "whenIntro": "En Suisse, deux saisons fortes se partagent l'année : l'été pour les lacs et la montagne, l'hiver pour le ski. Entre les deux, des intersaisons plus calmes.",
+  "seasons": [
+    {
+      "title": "L'hiver, de décembre à mars",
+      "text": "Décembre ouvre les marchés de Noël et le début du ski. Janvier, c'est la pleine saison de ski, et février continue sur les pistes, avec le carnaval de Bâle certaines années. Mars marque la fin de la saison de ski, avec des villes calmes."
+    },
+    {
+      "title": "Le printemps, avril et mai",
+      "text": "Avril est entre deux saisons, et certaines remontées sont fermées. En mai, le printemps est là en plaine, mais les cols restent encore fermés. Les cols de haute montagne attendent juin pour rouvrir."
+    },
+    {
+      "title": "L'été, de juin à août",
+      "text": "Les cols ouvrent en juin, et les prairies se couvrent de fleurs. Juillet est le meilleur mois pour la haute montagne. Août, c'est la haute saison, avec la fête nationale le 1er août."
+    },
+    {
+      "title": "L'automne, de septembre à novembre",
+      "text": "Septembre est doux et lumineux, avec moins de monde. En octobre, les couleurs d'automne arrivent, et certaines remontées sont en révision. Novembre est la saison morte en montagne."
+    }
+  ],
+  "stepsIntro": "Sept étapes pour parcourir le pays en train : les lacs de Suisse centrale, les grands sommets, le Léman francophone, les villes du nord, puis le Tessin et les Grisons.",
   "essentials": {
     "bestPeriod": "Juin à septembre, et décembre à mars pour la neige",
     "languages": "Allemand, français, italien et romanche selon les régions",
@@ -132,6 +157,10 @@
         "souvenirs"
       ],
       "summary": "Une ville médiévale au bord d'un lac, cerné de montagnes qu'on rejoint en bateau puis en train à crémaillère. Difficile de faire plus suisse : un début de voyage tout en douceur.",
+      "story": [
+        "Une ville médiévale au bord d'un lac, cerné de montagnes qu'on rejoint en bateau puis en train à crémaillère. Difficile de faire plus suisse : Lucerne est un début de voyage tout en douceur. Le pont de la Chapelle, pont couvert en bois du XIVe siècle, enjambe la rivière avec sa tour octogonale.",
+        "L'été, grimpe au mont Pilate par le train à crémaillère le plus raide du monde, le nez collé à la vitre. Le Rigi, la « reine des montagnes », se rejoint en bateau puis en train : un vrai voyage dans le voyage. Pour prendre de la hauteur sans dépenser, les tours des remparts de la Musegg sont accessibles gratuitement, avec les toits de la ville à tes pieds."
+      ],
       "sleep": "Dans la vieille ville ou au bord du lac.",
       "see": [
         {
@@ -175,6 +204,10 @@
         "experimentateur"
       ],
       "summary": "Entre deux lacs, au pied de l'Eiger, du Mönch et de la Jungfrau, des cascades tombent des falaises au-dessus des villages. Bienvenue dans la capitale suisse du plein air : tu vas avoir des fourmis dans les jambes.",
+      "story": [
+        "Entre deux lacs, au pied de l'Eiger, du Mönch et de la Jungfrau, des cascades tombent des falaises au-dessus des villages. Bienvenue dans la capitale suisse du plein air : tu vas avoir des fourmis dans les jambes. La vallée de Lauterbrunnen compte 72 cascades qui dévalent entre des falaises vertigineuses.",
+        "Le Jungfraujoch, la gare la plus haute d'Europe, à 3 454 m, t'ouvre le royaume de la glace, mais le billet est très cher. Plus doux, le lac de Brienz offre une eau turquoise et le village d'Iseltwald, posé au bord du lac. Pour le calme, monte à Mürren, un village sans voitures accroché à la falaise, où l'on n'entend que la montagne."
+      ],
       "sleep": "À Interlaken, ou à Lauterbrunnen et Wengen pour le calme.",
       "see": [
         {
@@ -218,6 +251,10 @@
         "souvenirs"
       ],
       "summary": "Un village sans voitures au pied du Cervin, sa silhouette parfaite qui se reflète dans les lacs. On y randonne l'été et on skie toute l'année sur le glacier.",
+      "story": [
+        "Un village sans voitures au pied du Cervin, dont la silhouette parfaite se reflète dans les lacs : on y randonne l'été et on skie toute l'année sur le glacier. Monte au Gornergrat en train à crémaillère, et te voilà face au Cervin et aux glaciers.",
+        "Sur le sentier des 5 lacs, le Cervin se reflète dans l'eau, d'un lac à l'autre. Magique. Et le Matterhorn Glacier Paradise, téléphérique le plus haut d'Europe, t'emmène toucher les neiges éternelles."
+      ],
       "sleep": "Au village ; réserve tôt.",
       "see": [
         {
@@ -256,6 +293,10 @@
         "tous"
       ],
       "summary": "La Suisse qui parle français : Genève l'internationale, Lausanne tout en pente et les vignobles en terrasses de Lavaux qui plongent dans le lac. Une fin de voyage pleine de douceur, verre à la main.",
+      "story": [
+        "La Suisse qui parle français : Genève l'internationale, Lausanne tout en pente et les vignobles en terrasses de Lavaux qui plongent dans le lac. À Genève, admire le panache du jet d'eau, puis grimpe par les ruelles de la vieille ville jusqu'à la cathédrale Saint-Pierre.",
+        "Les terrasses de Lavaux, des vignes classées à l'Unesco en gradins au-dessus du lac, offrent une balade lumineuse. Près de Montreux, le château de Chillon, posé sur l'eau, semble sorti d'un conte. Le soir, à Lausanne, le quartier du Flon réunit bars et boutiques dans d'anciens entrepôts, pour les soirées animées."
+      ],
       "sleep": "À Lausanne pour rayonner, ou à Genève à l'arrivée.",
       "see": [
         {
@@ -299,6 +340,11 @@
         "tous"
       ],
       "summary": "Une ville au bord de son lac, les Alpes à l'horizon, et une capitale médiévale aux arcades classée par l'UNESCO. Moins d'une heure de train les sépare : un duo parfait pour commencer ou finir le voyage.",
+      "story": [
+        "Une ville au bord de son lac, les Alpes à l'horizon, et une capitale médiévale aux arcades classée par l'Unesco, à moins d'une heure de train l'une de l'autre. À Zurich, la vieille ville s'étend sur les deux rives de la Limmat, autour du Grossmünster où prêchait Zwingli, avant la promenade au bord du lac. Par temps clair, les Alpes se dessinent au fond.",
+        "Le Musée national suisse, à Zurich, est le grand musée d'histoire du pays, pour comprendre son passé avant d'en parcourir les montagnes. À Berne, la vieille ville classée aligne des kilomètres d'arcades, des fontaines Renaissance et la tour de l'horloge Zytglogge avec ses automates.",
+        "Pour prendre du recul, la roseraie de Berne, un jardin de roses sur une colline, offre une vue d'ensemble sur la vieille ville. À Zurich, l'Uetliberg se rejoint en train, et sa tour d'observation donne sur la ville, le lac et les Alpes."
+      ],
       "sleep": "À Zurich, dans la vieille ville ou près de la gare centrale, et à Berne, dans la vieille ville.",
       "see": [
         {
@@ -337,6 +383,11 @@
         "avantgardiste"
       ],
       "summary": "Des lacs, des villages de pierre et un air d'Italie : bienvenue dans la Suisse italophone, au climat doux toute l'année. Une belle étape au sud des Alpes, à moins de deux heures de train de Zurich.",
+      "story": [
+        "Des lacs, des villages de pierre et un air d'Italie : bienvenue dans la Suisse italophone, au climat doux toute l'année, au sud des Alpes. À Bellinzone, trois châteaux, Castelgrande, Montebello et Sasso Corbaro, sont reliés par des remparts qui barraient la vallée, et classés par l'Unesco.",
+        "Au large de Locarno, sur le lac Majeur, les îles de Brissago sont les seules îles suisses au sud des Alpes, couvertes d'un jardin botanique. Tout près, la vallée de la Verzasca aligne ses maisons de pierre grise aux toits de lauzes, fermée par un barrage connu pour son saut à l'élastique.",
+        "Plus à l'écart, le Monte San Giorgio, au-dessus du lac de Lugano, est classé par l'Unesco pour ses fossiles marins du Trias, présentés dans un musée à Meride."
+      ],
       "sleep": "À Lugano, au bord de son lac, ou à Locarno, sur le lac Majeur, pour rayonner vers les vallées.",
       "see": [
         {
@@ -371,6 +422,11 @@
         "souvenirs"
       ],
       "summary": "Des lacs de haute vallée, des villages aux façades décorées et des petits trains qui franchissent les cols. Le seul canton trilingue de Suisse se découvre au rythme du Bernina Express.",
+      "story": [
+        "Des lacs de haute vallée, des villages aux façades décorées et des petits trains qui franchissent les cols : le seul canton trilingue de Suisse se découvre au rythme du Bernina Express. Saint-Moritz, berceau du tourisme d'hiver dans les Alpes, a été deux fois ville olympique, et l'hiver, son lac gelé accueille des courses de chevaux et du polo sur neige.",
+        "Le Bernina Express relie Coire ou Saint-Moritz à Tirano, en Italie, par les lignes de l'Albula et de la Bernina, classées par l'Unesco, et le viaduc hélicoïdal de Brusio. Près de Zernez, le Parc national suisse est le plus ancien parc national des Alpes, et on n'y marche que sur les sentiers balisés.",
+        "Hors des foules, Guarda, village de Basse-Engadine sur une terrasse au-dessus de l'Inn, a été primé pour la sauvegarde de son patrimoine. Ses maisons sont ornées de sgraffites."
+      ],
       "sleep": "À Saint-Moritz ou dans un village de Haute-Engadine, puis à Zernez ou Scuol pour la Basse-Engadine et le parc national.",
       "see": [
         {

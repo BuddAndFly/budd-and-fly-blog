@@ -22,6 +22,31 @@
     }
   },
   "summary": "La Suède se vit de juin à août pour les archipels et le soleil de minuit, ou en hiver en Laponie pour la neige et les aurores boréales. Deux ambiances, deux voyages. Pas de visa, et France Diplomatie conseille de partir avec un passeport ou une carte d'identité électronique récente.",
+  "intro": [
+    "La Suède, c'est Stockholm, capitale bâtie sur quatorze îles, où les façades colorées de la vieille ville se reflètent dans l'eau. C'est Göteborg et les îles de granit de la côte ouest, Gotland et sa ville médiévale fortifiée, la Scanie tournée vers le Danemark. Et tout au nord, la Laponie, ses aurores boréales, son hôtel de glace, la culture sami et le soleil de minuit l'été.",
+    "Deux ambiances, deux voyages : de juin à août pour les archipels et les nuits claires, ou de décembre à mars en Laponie pour la neige et les aurores. Pas de visa, mais France Diplomatie conseille un passeport ou une carte d'identité électronique récente. Tout le pays est en vigilance normale, et les routes du nord sont dangereuses en hiver.",
+    "Cinq jours suffisent pour Stockholm et son archipel, six pour la Laponie en hiver en arrivant par le train de nuit, et dix pour un été entre villes et côtes, de Stockholm à Gotland puis Göteborg. Ce guide te donne, pour chaque étape, quoi voir, où dormir, quoi goûter et les bons plans hors des foules."
+  ],
+  "whenIntro": "En Suède, l'année se joue entre la lumière de l'été et la nuit polaire de l'hiver, avec deux intersaisons plus fraîches entre les deux.",
+  "seasons": [
+    {
+      "title": "L'hiver, de décembre à mars",
+      "text": "Décembre, c'est la Sainte-Lucie, le 13, et les marchés de Noël. En janvier, la nuit polaire règne en Laponie : aurores, chiens de traîneau, hôtel de glace. Février reste l'hiver, bon pour la Laponie, et mars est le meilleur mois là-haut, avec la neige et des journées plus longues."
+    },
+    {
+      "title": "Le printemps, avril et mai",
+      "text": "Avril marque la fin de l'hiver, encore froid. En mai, le printemps arrive, frais mais lumineux. Sur les routes du nord, la prudence reste de mise jusqu'au 30 avril."
+    },
+    {
+      "title": "L'été, de juin à août",
+      "text": "La meilleure période pour le sud et les archipels. Juin, c'est Midsommar, la fête du solstice, et les nuits claires. Juillet est le mois le plus doux, idéal pour les archipels et la baignade dans les lacs. En août, place à la fête de l'écrevisse, et il fait encore beau."
+    },
+    {
+      "title": "L'automne, de septembre à novembre",
+      "text": "Septembre apporte les couleurs d'automne et les premières aurores au nord. Octobre devient frais et plus sombre, et novembre sombre, avec le début de l'hiver en Laponie. Dès le 1er octobre, prudence au volant dans le nord."
+    }
+  ],
+  "stepsIntro": "Cinq étapes, du sud au Grand Nord : la capitale et son archipel, la côte ouest, une île de la Baltique, la Laponie et la Scanie, à deux pas de Copenhague.",
   "essentials": {
     "bestPeriod": "Juin à août (Laponie : décembre à mars)",
     "languages": "Suédois (anglais parlé partout)",
@@ -128,6 +153,11 @@
         "technofluenceur"
       ],
       "summary": "Une capitale bâtie sur quatorze îles, où les façades colorées de la vieille ville se reflètent dans l'eau avec des musées et un archipel de milliers d'îles à explorer. On tombe vite sous le charme.",
+      "story": [
+        "Une capitale bâtie sur quatorze îles, où les façades colorées se reflètent dans l'eau, avec des musées et un archipel de milliers d'îles à explorer : on tombe vite sous le charme. Gamla Stan, la vieille ville, déroule ses ruelles colorées jusqu'au palais royal. On s'y perd avec plaisir.",
+        "Au musée Vasa, un navire de guerre du XVIIe siècle presque intact surgit de la pénombre. Bluffant. Skansen, musée en plein air, te fait remonter le temps dans la Suède traditionnelle.",
+        "L'été, le bon plan, c'est l'archipel de Stockholm : en bateau public, file jusqu'à Vaxholm ou Sandhamn, entre îles et rochers. Et sous terre, les stations du métro sont de vraies galeries d'art, comme à T-Centralen ou Kungsträdgården. Lève les yeux entre deux rames."
+      ],
       "sleep": "Gamla Stan pour le charme, Södermalm pour l'ambiance.",
       "see": [
         {
@@ -175,6 +205,10 @@
         "experimentateur"
       ],
       "summary": "Une ville portuaire décontractée, avec ses maisons anciennes et ses cafés. C'est la porte d'entrée de l'archipel de la côte ouest et de ses îles de granit.",
+      "story": [
+        "Ville portuaire décontractée, avec ses maisons anciennes et ses cafés, Göteborg est la porte d'entrée de l'archipel de la côte ouest et de ses îles de granit. Dans le quartier de Haga, les maisons de bois et les cafés chaleureux sont l'endroit parfait pour une fika.",
+        "L'archipel sud aligne des îles sans voitures, rejointes en ferry public, pour une journée au rythme de la mer. Et le parc Liseberg, grand parc d'attractions de la ville, est là pour retrouver ton âme d'enfant."
+      ],
       "sleep": "Dans le quartier de Haga ou près de l'avenue Avenyn.",
       "see": [
         {
@@ -212,6 +246,10 @@
         "souvenirs"
       ],
       "summary": "Une île de la Baltique et sa ville médiévale fortifiée, entourée de plages et de champs de coquelicots. Un vrai petit bonheur d'été, à savourer à vélo.",
+      "story": [
+        "Une île de la Baltique et sa ville médiévale fortifiée, entourée de plages et de champs de coquelicots : un vrai petit bonheur d'été, à savourer à vélo. Les remparts de Visby, 3,4 km de murailles médiévales, se longent à pied comme on remonte le temps.",
+        "Plus de dix églises en ruines sont dispersées dans la ville, avec une ambiance à part, entre pierre et ciel. Sur l'île voisine de Fårö, les rauks, d'étranges piliers de calcaire, ont été sculptés par la nature."
+      ],
       "sleep": "À l'intérieur des remparts de Visby, entre petites maisons aux tuiles rouges.",
       "see": [
         {
@@ -250,6 +288,10 @@
         "experimentateur"
       ],
       "summary": "Le Grand Nord suédois : aurores boréales qui dansent dans le ciel, hôtel de glace, culture sami et soleil de minuit l'été. Le dépaysement total, au bout du monde.",
+      "story": [
+        "Le Grand Nord suédois, c'est le dépaysement total : aurores boréales qui dansent dans le ciel, hôtel de glace, culture sami et soleil de minuit l'été. À Abisko, un microclimat souvent dégagé fait la réputation des aurores. Lève les yeux et croise les doigts.",
+        "L'hôtel de glace de Jukkasjärvi est reconstruit chaque hiver, comme une sculpture qu'on habite, une œuvre éphémère. Et pour une sortie en traîneau à chiens, un musher local t'emmène à travers la neige, dans le silence du Grand Nord. L'été, le Kungsleden, la « voie royale », est un sentier de randonnée à parcourir au cœur des grands espaces."
+      ],
       "sleep": "À Kiruna, Jukkasjärvi ou Abisko.",
       "see": [
         {
@@ -293,6 +335,11 @@
         "souvenirs"
       ],
       "summary": "Une ville tournée vers le Danemark, une cathédrale romane et une côte de champs, de hameaux de pêcheurs et de pierres levées. La Scanie se combine facilement avec Copenhague, de l'autre côté du pont.",
+      "story": [
+        "Une ville tournée vers le Danemark, une cathédrale romane et une côte de champs, de hameaux de pêcheurs et de pierres levées : la Scanie se combine facilement avec Copenhague. À Malmö, le château de Malmöhus est devenu musée, et Västra hamnen, ancien port industriel reconverti, est dominé par la tour torsadée Turning Torso.",
+        "La cathédrale de Lund est un grand édifice roman du XIIe siècle. Deux fois par jour, son horloge astronomique médiévale s'anime : des chevaliers croisent le fer et les Rois mages défilent. À Kåseberga, au sud-est d'Ystad, la ville du commissaire Wallander, les pierres d'Ale forment un navire de pierre mégalithique de cinquante-neuf gros blocs.",
+        "Plus discret, l'Österlen, le sud-est de la Scanie, mêle hameaux de pêcheurs, petites villes et champs, avec Kivik et son marché aux pommes annuel, et le parc national de Stenshuvud."
+      ],
       "sleep": "À Malmö pour la vie urbaine, à Lund pour le centre historique, ou à Ystad pour la côte sud.",
       "see": [
         {
