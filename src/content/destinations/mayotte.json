@@ -25,7 +25,7 @@
   "intro": [
     "Mayotte, c'est d'abord son lagon, l'un des plus grands du monde. Dauphins et baleines y croisent en saison, et des îlots de sable blanc y sont semés. À N'Gouja, des tortues marines broutent dans l'herbier à quelques brasses de la plage. Sur Grande-Terre, tu grimpes vers le mont Choungui puis tu flânes au marché de Mamoudzou. Sur Petite-Terre, un lac dort au creux d'un cratère.",
     "Viens de mai à octobre, pendant la saison sèche : c'est aussi la période où les baleines sont présentes dans le lagon. Pour les Français, une carte d'identité ou un passeport en cours de validité suffit. Attention en cas de transit par un pays hors Union européenne ou hors Schengen : le passeport devient nécessaire, même en restant en zone internationale, et certaines compagnies peuvent le demander.",
-    "En huit jours, tu commences par Petite-Terre et le lac Dziani, tu passes quatre jours sur Grande-Terre entre plages et randonnées, puis tu termines sur le lagon, entre îlots et baleines. Cinq jours suffisent pour une version centrée sur le sud de Grande-Terre et les excursions en mer. Ce guide te donne, étape par étape, les lieux à voir et un coin hors des sentiers battus."
+    "En huit jours, tu commences par Petite-Terre et le lac Dziani, tu passes quatre jours sur Grande-Terre entre plages et randonnées, puis tu termines sur le lagon, entre îlots et baleines. Cinq jours suffisent pour une version centrée sur le sud de Grande-Terre et les excursions en mer. Ce guide te donne, étape par étape, les lieux à voir et des coins hors des sentiers battus."
   ],
   "whenIntro": "Deux saisons à Mayotte : la saison sèche, de mai à octobre, et la saison des pluies, chaude, qui s'étire de novembre à avril.",
   "seasons": [
@@ -129,6 +129,7 @@
   "cities": [
     {
       "slug": "grande-terre",
+      "index": true,
       "name": "Grande-Terre",
       "nights": "4 nuits",
       "for": [
@@ -137,33 +138,42 @@
       ],
       "summary": "Des plages de sable bordées de forêt, des sommets à gravir et l'animation de Mamoudzou. L'île principale, ton point d'ancrage pour explorer le reste de l'archipel.",
       "story": [
-        "L'île principale mêle des plages de sable bordées de forêt, des sommets à gravir et l'animation de Mamoudzou. C'est ton point d'ancrage pour explorer le reste de l'archipel. Commence par la plage de N'Gouja : des tortues marines broutent paisiblement dans l'herbier, à quelques brasses du sable. Tu n'en croiras pas tes yeux.",
-        "Pour prendre de la hauteur, une randonnée mène au mont Choungui, le sommet emblématique de l'île, et à la récompense d'en haut. Au marché de Mamoudzou, les étals de fruits voisinent avec les épices qui embaument et l'artisanat local. Et le long du littoral, garde l'œil ouvert : les baobabs de la côte, ces géants trapus, se croisent sur plusieurs plages de l'île."
+        "L'île principale mêle plages de sable bordées de forêt, sommets à gravir et animation de Mamoudzou : c'est ton point d'ancrage pour explorer le reste de l'archipel. Au sud-ouest, la plage de N'Gouja aligne son sable blond sous les baobabs. Les tortues vertes y sont nombreuses, et tu les observes en snorkeling en suivant le protocole d'approche de ce site protégé.",
+        "Pour prendre de la hauteur, attaque le mont Choungui, deuxième sommet de l'île et reste d'un ancien volcan. Le sentier est raide, avec des passages d'escalade, mais la vue embrasse toute l'île et le lagon. Retour en ville au marché couvert de Mamoudzou, dans un chef-lieu qui concentre le commerce et l'artisanat : il porte depuis 2014 le nom de Zakia Madi, figure des femmes qui ont revendiqué Mayotte française. À Tsingoni, l'ancienne mosquée royale du sultanat est la plus vieille mosquée en activité de France, avec son mihrab en corail sculpté de 1538.",
+        "Le long du littoral, garde l'œil ouvert : les baobabs de la côte bordent les plages à tortues, de N'Gouja à la pointe de Saziley, et abritent parfois des colonies de roussettes. Certains ont plus de 400 ans. Toujours sur la commune de Tsingoni, au nord-ouest, la cascade de Soulou se dresse au bord de la plage du même nom, une curiosité naturelle."
       ],
-      "sleep": "Dans le sud ou l'ouest de l'île.",
+      "sleep": "À Mamoudzou, le chef-lieu, près de la barge pour Petite-Terre, ou dans le sud, autour de N'Gouja, pour les plages, les tortues et le mont Choungui.",
       "see": [
         {
           "name": "La plage de N'Gouja",
-          "note": "Des tortues marines broutent paisiblement dans l'herbier, à quelques brasses de la plage. Tu n'en croiras pas tes yeux."
+          "note": "Au sud-ouest, une plage de sable blond bordée de baobabs. Les tortues vertes y sont nombreuses : observe-les en snorkeling, en suivant le protocole d'approche de ce site protégé."
         },
         {
           "name": "Le mont Choungui",
-          "note": "Une randonnée vers le sommet emblématique de l'île, pour la récompense d'en haut."
+          "note": "Le deuxième sommet de l'île, reste d'un ancien volcan, avec une vue sur toute l'île et le lagon. Le sentier est raide, avec des passages d'escalade."
         },
         {
-          "name": "Le marché de Mamoudzou",
-          "note": "Des étals de fruits, des épices qui embaument et de l'artisanat local."
+          "name": "Le marché couvert de Mamoudzou",
+          "note": "Au cœur du chef-lieu, qui concentre le commerce et l'artisanat de l'île. Il porte depuis 2014 le nom de Zakia Madi, figure des femmes qui ont revendiqué Mayotte française."
+        },
+        {
+          "name": "La mosquée de Tsingoni",
+          "note": "L'ancienne mosquée royale du sultanat est la plus vieille mosquée en activité de France. Son mihrab en corail sculpté date de 1538."
         }
       ],
       "hidden": [
         {
           "name": "Les baobabs de la côte",
-          "note": "Ces géants trapus, tu les croiseras sur plusieurs plages de l'île."
+          "note": "Ils bordent les plages à tortues, comme à N'Gouja ou à la pointe de Saziley, et abritent parfois des colonies de roussettes, de grandes chauves-souris. Certains ont plus de 400 ans."
+        },
+        {
+          "name": "La cascade de Soulou",
+          "note": "Au nord-ouest, sur la commune de Tsingoni, une cascade au bord de la plage du même nom : une curiosité naturelle à coupler avec la mosquée."
         }
       ],
-      "eat": "Le poulet au coco et le mataba, des feuilles de manioc mijotées.",
-      "getAround": "Location de voiture ; taxis collectifs.",
-      "tip": "Avant de bouger, et surtout de nuit, renseigne-toi sur la situation locale.",
+      "eat": "Le mataba, plat traditionnel de feuilles de manioc pilées cuites au lait de coco, servi avec du riz, et les cornets buck, petits cônes briochés farcis de viande et de patate douce.",
+      "getAround": "Une voiture de location, sur une route qui fait presque le tour de l'île et s'embouteille aux heures de pointe. Les taxis collectifs, en partie informels, restent peu réguliers.",
+      "tip": "Mayotte se reconstruit après le cyclone Chido de décembre 2024 et a connu de longues restrictions d'eau : renseigne-toi sur la situation locale, surtout avant de bouger de nuit.",
       "photo": {
         "src": "/images/destinations/mayotte/grande-terre.jpg",
         "alt": "La plage de sable de Mtsanga Fanou bordée de forêt, en Grande-Terre",
@@ -176,6 +186,7 @@
     },
     {
       "slug": "lagon",
+      "index": true,
       "name": "Le lagon et les îlots",
       "nights": "Journées",
       "for": [
@@ -184,33 +195,42 @@
       ],
       "summary": "Un lagon immense où croisent dauphins et baleines en saison, semé d'îlots de sable blanc. Le vrai trésor de Mayotte, à explorer en bateau, une journée après l'autre.",
       "story": [
-        "Le vrai trésor de Mayotte, c'est ce lagon immense, à explorer en bateau, une journée après l'autre. Au milieu de l'eau, l'îlot de sable blanc ressemble à une île déserte miniature. En saison, l'observation des baleines avec un opérateur promet un face-à-face inoubliable, et les dauphins croisent aussi dans le lagon.",
-        "Sous la surface, la plongée sur la barrière de corail se fait avec un centre agréé, au cœur d'un monde sous-marin. Les plongeurs connaissent aussi la passe en S, un site réputé, à la forme singulière."
+        "Le vrai trésor de Mayotte se découvre en bateau, une journée après l'autre, dans un lagon immense où croisent dauphins et baleines en saison. Cap d'abord sur l'îlot de sable blanc, au large de la pointe de Saziley : fait tout entier de sable et accessible seulement par la mer, c'est une plage panoramique posée au milieu de l'eau.",
+        "Chaque hiver austral, les baleines viennent mettre bas dans les eaux chaudes du lagon, où vivent plus de vingt espèces de mammifères marins, dont de nombreux dauphins. Sous la surface, une double barrière de corail, phénomène rare, enferme le lagon : avec un centre agréé, tu y croises poissons tropicaux, tortues et raies manta de récif, surtout d'avril à juin. À l'est de Grande-Terre, l'îlot Mbouzi, première réserve naturelle nationale de Mayotte, protège une forêt sèche, ses récifs et les makis, les lémuriens de l'île.",
+        "Les plongeurs ont aussi leur rendez-vous : la passe en S, chenal sinueux né d'un ancien lit de rivière, coupe la barrière à l'est. Réserve de pêche intégrale, c'est un site réputé pour la plongée dérivante. Au sud, le parc marin de Saziley interdit lui aussi la pêche, et ses plages isolées de sable blond, orange ou noir sont un haut lieu de ponte des tortues."
       ],
-      "sleep": "Excursions à la journée.",
+      "sleep": "Les sorties partent de Mamoudzou, de Petite-Terre ou de N'Gouja : dors près de ton point de départ. Des associations proposent aussi des bivouacs sur les îlots déserts.",
       "see": [
         {
           "name": "L'îlot de sable blanc",
-          "note": "Un banc de sable blanc posé au milieu du lagon, comme une île déserte miniature."
+          "note": "Au large de la pointe de Saziley, un îlot fait tout entier de sable blanc, accessible seulement en bateau : une plage panoramique au milieu du lagon."
         },
         {
           "name": "L'observation des baleines",
-          "note": "En saison, avec un opérateur, un face-à-face inoubliable."
+          "note": "Chaque hiver austral, des baleines viennent mettre bas dans les eaux chaudes du lagon. Plus de vingt espèces de mammifères marins y vivent, dont de nombreux dauphins."
         },
         {
           "name": "La plongée sur la barrière de corail",
-          "note": "À explorer avec un centre agréé, au cœur d'un monde sous-marin."
+          "note": "Une double barrière, phénomène rare, enferme le lagon. Avec un centre agréé, croise poissons tropicaux, tortues et raies manta de récif, surtout d'avril à juin."
+        },
+        {
+          "name": "L'îlot Mbouzi",
+          "note": "À l'est de Grande-Terre, la première réserve naturelle nationale de Mayotte protège une forêt sèche et ses récifs. On y observe les makis, les lémuriens de l'île."
         }
       ],
       "hidden": [
         {
           "name": "La passe en S",
-          "note": "Un site de plongée réputé, à la forme singulière."
+          "note": "Un chenal sinueux en forme de S, ancien lit de rivière, qui coupe la barrière à l'est. Réserve de pêche intégrale, c'est un site réputé pour la plongée dérivante."
+        },
+        {
+          "name": "Le parc marin de Saziley",
+          "note": "Au sud de Grande-Terre, une aire marine protégée où la pêche est interdite. Ses plages isolées, de sable blond, orange ou noir, sont un haut lieu de ponte des tortues."
         }
       ],
-      "eat": "Pique-nique à bord du bateau.",
-      "getAround": "Bateau avec un opérateur.",
-      "tip": "Choisis un opérateur qui respecte la distance d'approche des animaux. Eux aussi te diront merci.",
+      "eat": "Pique-nique à bord ou sur la plage d'un îlot. Au retour, goûte les brochettes de poisson de la pêche locale, thon ou espadon.",
+      "getAround": "En bateau avec un opérateur ou un club de plongée, au départ de Mamoudzou, de Petite-Terre ou de la plage de N'Gouja.",
+      "tip": "Tortues et mammifères marins sont protégés : choisis un opérateur qui respecte les distances d'approche, et ne touche jamais le corail.",
       "photo": {
         "src": "/images/destinations/mayotte/lagon.jpg",
         "alt": "Le lagon de Mayotte et ses îlots vus depuis Dembéni",
@@ -223,41 +243,51 @@
     },
     {
       "slug": "petite-terre",
+      "index": true,
       "name": "Petite-Terre",
       "nights": "1 à 2 nuits",
       "for": [
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "Un lac au creux d'un cratère, des plages où viennent pondre les tortues et une vue imprenable sur le lagon. La petite île de Dzaoudzi et Pamandzi se rejoint en barge depuis Grande-Terre.",
+      "summary": "Un lac au creux d'un cratère, des plages de sable blond entre les falaises et une vasière peuplée d'oiseaux. La petite île de Dzaoudzi et Pamandzi se rejoint en barge depuis Grande-Terre.",
       "story": [
-        "On rejoint en barge depuis Grande-Terre cette petite île de Dzaoudzi et Pamandzi. Elle garde un lac au creux d'un cratère, le lac Dziani, comme un secret. Dzaoudzi, l'ancienne capitale, est perchée sur son rocher.",
-        "Sur les plages de Moya, les tortues viennent pondre : un moment précieux si tu as la chance d'y assister. Et pour la vue, le sentier des crêtes t'offre une balade en hauteur, avec tout le lagon en contrebas."
+        "Une traversée en barge depuis Grande-Terre, et te voilà sur la petite île de Dzaoudzi et Pamandzi, entre lac de cratère, plages de sable blond et vasière peuplée d'oiseaux. Au nord, le lac Dziani occupe le fond d'un cratère volcanique : son eau est plus salée que la mer et très alcaline, et une randonnée mène à ce site protégé par le Conservatoire du littoral.",
+        "Relié à l'île par le boulevard des Crabes, le rocher de Dzaoudzi a abrité la capitale du sultanat puis de Mayotte, et le musée de Mayotte occupe son ancienne caserne de 1845. Côté baignade, les plages de Moya enchaînent le sable blond entre les falaises, certaines accessibles seulement à marée basse. La plage de Papani, elle, déroule son sable blanc, et les creux de son platier récifal forment des piscines naturelles prisées des baigneurs.",
+        "Loin de l'agitation, la vasière des Badamiers est une lagune bordée de mangrove, classée site Ramsar, où trouvent refuge les sternes et le héron de Humblot, avec un sentier de découverte. Juste en face, l'épave de la Dwyn Wen, goélette de 1906 coulée en 2014, laisse dépasser ses deux mâts : c'est devenu un site de plongée apprécié."
       ],
-      "sleep": "À Dzaoudzi.",
+      "sleep": "À Dzaoudzi ou à Pamandzi, les deux communes de l'île : près de la barge d'un côté, de l'aéroport de l'autre.",
       "see": [
         {
           "name": "Le lac Dziani",
-          "note": "Un lac secret, lové au creux d'un cratère."
+          "note": "Au nord de l'île, un lac au fond d'un cratère volcanique, plus salé que la mer et très alcalin. Une randonnée mène à ce site protégé par le Conservatoire du littoral."
         },
         {
           "name": "Le rocher de Dzaoudzi",
-          "note": "L'ancienne capitale, perchée sur son rocher."
+          "note": "Relié à l'île par le boulevard des Crabes, il a abrité la capitale du sultanat puis de Mayotte. Le musée de Mayotte occupe son ancienne caserne de 1845."
         },
         {
           "name": "Les plages de Moya",
-          "note": "Les tortues viennent y pondre : un moment précieux si tu as la chance d'y assister."
+          "note": "Une suite de plages de sable blond séparées par des falaises, dont certaines ne sont accessibles qu'à marée basse."
+        },
+        {
+          "name": "La plage de Papani",
+          "note": "Une longue plage de sable blanc, où des creux du platier récifal forment des piscines naturelles prisées des baigneurs."
         }
       ],
       "hidden": [
         {
-          "name": "Le sentier des crêtes",
-          "note": "Une balade sur les crêtes, avec tout le lagon en contrebas."
+          "name": "La vasière des Badamiers",
+          "note": "Une lagune bordée de mangrove, classée site Ramsar, refuge des sternes et du héron de Humblot. Un sentier de découverte y a été aménagé."
+        },
+        {
+          "name": "L'épave de la Dwyn Wen",
+          "note": "Face aux Badamiers, cette goélette de 1906 a sombré en 2014 en laissant dépasser ses deux mâts. C'est devenu un site de plongée apprécié."
         }
       ],
-      "eat": "Les brochettes et le poisson grillé.",
-      "getAround": "La barge depuis Mamoudzou.",
-      "tip": "Pense à vérifier les horaires de la barge avant de traverser.",
+      "eat": "Les brochettes de poulet ou de zébu, avec du bata-bata, manioc ou banane verte cuits à l'eau, et le poutou, une sauce pimentée. Au petit déjeuner, les makarara, biscuits au lait de coco.",
+      "getAround": "La barge pour les piétons et l'amphidrome pour les véhicules relient Mamoudzou à Dzaoudzi. L'aéroport de Mayotte est à Pamandzi, sur Petite-Terre.",
+      "tip": "Vérifie les horaires de la barge avant de traverser. À Moya, certaines plages ne sont accessibles qu'à marée basse : regarde les horaires des marées.",
       "photo": {
         "src": "/images/destinations/mayotte/petite-terre.jpg",
         "alt": "Le lac Dziani au creux de son cratère, en Petite-Terre",
@@ -359,7 +389,7 @@
     },
     {
       "q": "Que voir à Mayotte ?",
-      "a": "Les étapes de ce guide : Grande-Terre ; le lagon et les îlots ; Petite-Terre. Chacune a sa fiche avec les lieux à voir, où dormir et un lieu hors des sentiers battus."
+      "a": "Les étapes de ce guide : Grande-Terre ; le lagon et les îlots ; Petite-Terre. Chacune a sa fiche avec les lieux à voir, où dormir et des lieux hors des sentiers battus."
     }
   ],
   "practical": {

@@ -212,6 +212,7 @@
     },
     {
       "slug": "oaxaca",
+      "index": true,
       "name": "Oaxaca",
       "nights": "3 nuits",
       "for": [
@@ -220,34 +221,42 @@
       ],
       "summary": "Une ville coloniale haute en couleur, capitale de la gastronomie et de l'artisanat, entourée de villages et de sites zapotèques. On y mange divinement bien, et chaque marché est une fête.",
       "story": [
-        "Capitale de la gastronomie et de l'artisanat, Oaxaca est une ville coloniale haute en couleur, entourée de villages et de sites zapotèques. On y mange divinement bien, et chaque marché est une fête. Monte Albán, l'ancienne capitale zapotèque, est perchée sur une montagne, avec toute la vallée à ses pieds.",
-        "En ville, l'église Santo Domingo, baroque et dorée, se prolonge par un jardin botanique et un musée. Autre décor, Hierve el Agua aligne des cascades pétrifiées et des piscines naturelles suspendues dans le paysage. Bluffant.",
-        "Hors des foules, pars à la rencontre des villages d'artisans : le tissage à Teotitlán del Valle, la poterie noire à San Bartolo Coyotepec. Des savoir-faire à voir naître sous tes yeux."
+        "Haute en couleur, capitale de la gastronomie et de l'artisanat, la ville coloniale est entourée de villages et de sites zapotèques. Commence par Monte Albán, à 9 km à l'ouest : l'ancienne capitale zapotèque coiffe une colline au-dessus de la vallée, et ses danzantes, figures sculptées dans la pierre, en sont les plus vieux monuments. Puis redescends vers l'église Santo Domingo, chef-d'œuvre du baroque de Nouvelle-Espagne.",
+        "L'ancien couvent de Santo Domingo abrite un musée, avec le trésor de la tombe 7 de Monte Albán, et un jardin ethnobotanique de plantes locales. Dans les marchés du centre, chaque visite est une fête : au marché Benito Juárez, fleurs, fruits, cuir, chapeaux et artisanat, tandis que le marché 20 de Noviembre doit son surnom de marché de la nourriture à ses comptoirs. À une quinzaine de kilomètres au sud, San Bartolo Coyotepec est le village de la poterie noire brillante, avec ses ateliers familiaux qui font des démonstrations et le musée d'État d'art populaire.",
+        "Plus loin dans la vallée, à 23 km de la ville, San Martín Tilcajete sculpte les alebrijes, figurines de bois peintes de couleurs vives : les ateliers sont souvent dans les maisons, et beaucoup d'artisans travaillent sous tes yeux. De retour en ville, le musée Rufino Tamayo expose l'art préhispanique que le peintre a lui-même collectionné."
       ],
       "sleep": "Dans le centre historique, autour de l'église Santo Domingo.",
       "see": [
         {
           "name": "Monte Albán",
-          "note": "L'ancienne capitale zapotèque, perchée sur une montagne, avec toute la vallée à ses pieds."
+          "note": "À 9 km à l'ouest de la ville, l'ancienne capitale zapotèque coiffe une colline au-dessus de la vallée. Ses danzantes, des figures sculptées dans la pierre, en sont les plus vieux monuments."
         },
         {
           "name": "L'église Santo Domingo",
-          "note": "Baroque et dorée, avec un jardin botanique et un musée pour prolonger la visite."
+          "note": "Un chef-d'œuvre du baroque de Nouvelle-Espagne. L'ancien couvent abrite un musée, avec le trésor de la tombe 7 de Monte Albán, et un jardin ethnobotanique de plantes locales."
         },
         {
-          "name": "Hierve el Agua",
-          "note": "Des cascades pétrifiées et des piscines naturelles suspendues dans le paysage. Bluffant."
+          "name": "Les marchés du centre",
+          "note": "Au marché Benito Juárez, fleurs, fruits, cuir, chapeaux et artisanat. Le marché 20 de Noviembre est surnommé le marché de la nourriture, pour ses comptoirs."
+        },
+        {
+          "name": "San Bartolo Coyotepec",
+          "note": "À une quinzaine de kilomètres au sud, le village de la poterie noire brillante. Des ateliers familiaux font des démonstrations, et le musée d'État d'art populaire présente l'artisanat de l'État."
         }
       ],
       "hidden": [
         {
-          "name": "Les villages d'artisans",
-          "note": "Le tissage à Teotitlán del Valle, la poterie noire à San Bartolo Coyotepec : des savoir-faire à voir naître sous tes yeux."
+          "name": "San Martín Tilcajete",
+          "note": "À 23 km de la ville, le village des alebrijes, figurines de bois peintes de couleurs vives. Les ateliers sont souvent dans les maisons, et beaucoup d'artisans sculptent sous tes yeux."
+        },
+        {
+          "name": "Le musée Rufino Tamayo",
+          "note": "En ville, la collection d'art préhispanique que le peintre a lui-même réunie."
         }
       ],
-      "eat": "Les sept moles (sauces), la tlayuda, le chocolat chaud et le mezcal.",
-      "getAround": "À pied dans le centre, colectivos et taxis pour les environs.",
-      "tip": "Si tu vises le jour des Morts, début novembre, réserve des mois à l'avance.",
+      "eat": "Les moles, sauces complexes dont le negro et le colorado, la tlayuda, grande tortilla croustillante garnie, le chocolat à la cannelle et aux amandes, le mezcal, et pour oser, les chapulines, sauterelles grillées au piment.",
+      "getAround": "À pied dans le centre. Pour les villages, préfère un chauffeur local ou une excursion organisée aux colectivos, que France Diplomatie déconseille. L'aéroport est à 7 km au sud.",
+      "tip": "France Diplomatie déconseille la route 190 de Oaxaca vers Tehuantepec, qui mène aussi à Mitla et Hierve el Agua : vérifie la carte avant toute sortie vers l'est.",
       "photo": {
         "src": "/images/destinations/mexique/oaxaca.jpg",
         "alt": "Papel picado coloré au-dessus d'un marché mexicain",
@@ -260,6 +269,7 @@
     },
     {
       "slug": "merida",
+      "index": true,
       "name": "Mérida et le Yucatán",
       "nights": "3 nuits",
       "for": [
@@ -268,32 +278,41 @@
       ],
       "summary": "La capitale du Yucatán, élégante et paisible, entre sa place principale et le Paseo de Montejo. Une base parfaite pour rayonner vers les sites mayas et plonger dans les cenotes.",
       "story": [
-        "Élégante et paisible, la capitale du Yucatán vit entre sa place principale et le Paseo de Montejo. C'est une base parfaite pour rayonner vers les sites mayas. À Chichén Itzá, la pyramide de Kukulcán est majestueuse : arrive à l'ouverture pour éviter la chaleur et la foule.",
-        "Uxmal, site maya plus calme et très bien conservé, loin de la foule, est notre coup de cœur. Entre deux visites, plonge dans les cenotes, ces puits naturels à l'eau limpide où l'on se baigne, comme ceux de Homún. Pour une halte plus confidentielle, file à Izamal, la ville jaune, avec son couvent et une pyramide qui surgit en pleine ville."
+        "Élégante et paisible, la capitale du Yucatán est une base parfaite pour rayonner vers les sites mayas et plonger dans les cenotes. En ville, la Plaza Grande réunit la cathédrale, la plus ancienne du continent américain, et le palais du gouvernement, où les fresques de Fernando Castro Pacheco racontent la conquête. Remonte ensuite le Paseo de Montejo, bordé de demeures du XIXe siècle.",
+        "Côté ruines, Chichén Itzá aligne autour de la pyramide de Kukulcán un site classé à l'UNESCO, que beaucoup visitent en car depuis Cancún : arrive à l'ouverture pour éviter la chaleur et la foule. À 62 km au sud de Mérida, Uxmal déploie le style Puuc autour de la pyramide du Devin, aux contours ovales. Pour te rafraîchir, file vers les cenotes, ces puits naturels où l'on se baigne : la commune de Homún, à une cinquantaine de kilomètres au sud-est, en compte toute une série.",
+        "Hors des grands circuits, Izamal, à 72 km à l'est, est la ville jaune, avec son couvent franciscain et la grande pyramide de Kinich Kak Moo en pleine ville. Et au nord-ouest, Celestún s'ouvre sur une réserve de zones humides où de grandes colonies de flamants passent l'hiver."
       ],
       "sleep": "Dans le centre historique, près de la place principale ou du Paseo de Montejo.",
       "see": [
         {
           "name": "Chichén Itzá",
-          "note": "La pyramide de Kukulcán, majestueuse. Arrive à l'ouverture pour éviter la chaleur et la foule."
+          "note": "La pyramide de Kukulcán domine ce site classé à l'UNESCO, que beaucoup visitent en car depuis Cancún. Arrive à l'ouverture pour éviter la chaleur et la foule."
         },
         {
           "name": "Uxmal",
-          "note": "Un site maya plus calme et très bien conservé, loin de la foule. Notre coup de cœur."
+          "note": "À 62 km au sud de Mérida, une cité maya de style Puuc classée à l'UNESCO, avec la pyramide du Devin aux contours ovales et le quadrilatère des Nonnes."
         },
         {
-          "name": "Les cenotes",
-          "note": "Des puits naturels à l'eau limpide où l'on se baigne, comme ceux de Homún."
+          "name": "Les cenotes de Homún",
+          "note": "Des puits naturels où l'on se baigne. La commune de Homún, à une cinquantaine de kilomètres au sud-est de Mérida, en compte toute une série."
+        },
+        {
+          "name": "Le centre de Mérida",
+          "note": "La Plaza Grande, la cathédrale, la plus ancienne du continent américain, les fresques de Fernando Castro Pacheco au palais du gouvernement, puis le Paseo de Montejo et ses demeures."
         }
       ],
       "hidden": [
         {
           "name": "Izamal",
-          "note": "La ville jaune, avec son couvent et une pyramide qui surgit en pleine ville."
+          "note": "À 72 km à l'est, la ville jaune, avec son couvent franciscain du XVIe siècle et la grande pyramide de Kinich Kak Moo, en pleine ville."
+        },
+        {
+          "name": "Celestún",
+          "note": "Au nord-ouest de l'État, une localité entourée d'une réserve de zones humides où de grandes colonies de flamants passent l'hiver."
         }
       ],
-      "eat": "La cochinita pibil (porc mariné cuit à l'étouffée), fondante à souhait, et les panuchos.",
-      "getAround": "Voiture de location ou bus de première classe entre les villes. Ne roule pas de nuit.",
+      "eat": "La cochinita pibil, porc mariné, le plat le plus réputé du Yucatán, les panuchos et les salbutes, tortillas garnies, la sopa de lima et les papadzules.",
+      "getAround": "Bus de première classe ADO depuis le terminal CAME, train maya depuis la gare de Teya Mérida, à 8 km à l'est, ou voiture de location. Ne roule pas de nuit.",
       "tip": "La région compte parmi les plus tranquilles du pays, mais la route reste le principal danger : redouble de prudence au volant.",
       "photo": {
         "src": "/images/destinations/mexique/merida.jpg",
@@ -307,22 +326,24 @@
     },
     {
       "slug": "riviera-maya",
+      "index": true,
       "name": "La Riviera Maya (Tulum, Playa del Carmen)",
       "nights": "3 à 4 nuits",
       "for": [
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "Une mer des Caraïbes turquoise, des ruines mayas qui dominent la plage et des cenotes cachés dans la jungle. C'est très touristique et plus cher que le reste du pays, mais on comprend pourquoi.",
+      "summary": "Une mer des Caraïbes turquoise, des ruines mayas qui dominent la plage et des cenotes cachés dans la jungle. C'est très touristique, mais on comprend pourquoi.",
       "story": [
-        "Une mer des Caraïbes turquoise, des ruines mayas qui dominent la plage et des cenotes cachés dans la jungle. C'est très touristique et plus cher que le reste du pays, mais on comprend pourquoi. Les ruines de Tulum, site maya posé sur la falaise face au bleu de la mer, offrent un décor inoubliable.",
-        "Autour de Tulum, les cenotes comme Gran Cenote ou Dos Ojos se prêtent à la nage ou à la plongée, dans une eau cristalline, sous la roche. Un peu plus au sud, la lagune de Bacalar, la « lagune aux sept couleurs », t'offre une parenthèse douce. Et pour la nature à l'état brut, rejoins la réserve de Sian Ka'an, au sud de Tulum : mangroves, dauphins et oiseaux."
+        "Une mer des Caraïbes turquoise, des ruines mayas au-dessus de la plage, des cenotes dans la jungle : c'est très touristique, et on comprend pourquoi. Les ruines de Tulum se dressent sur une falaise face à la mer, protégées côté terre par un mur, et la plage en contrebas accueille la ponte des tortues. Les cars y amènent un flot continu de visiteurs.",
+        "Autour de Tulum, les cenotes t'attendent : au Gran Cenote ou dans le système de Dos Ojos, on nage ou on plonge sous la roche. Plus au sud, la lagune de Bacalar, la lagune aux sept couleurs, borde un village où se visite encore un fort du XVIIIe siècle. Et à 47 km au nord-ouest de Tulum, Cobá s'étend autour de deux lagunes, avec Ixmoja, sa grande pyramide, que l'on peut de nouveau gravir par un escalier de bois.",
+        "Pour la nature à l'état brut, la réserve de Sian Ka'an, classée à l'UNESCO, mêle terre ferme, mer et récif : flamants, spatules et crocodiles, et le site maya de Muyil. Entre Playa del Carmen et Tulum, la baie d'Akumal, devenue refuge marin, accueille les tortues vertes qui viennent brouter les herbiers."
       ],
-      "sleep": "Tulum pour l'ambiance bohème, Playa del Carmen pour l'animation, Bacalar pour le calme au bord d'une lagune.",
+      "sleep": "Playa del Carmen autour de sa Quinta Avenida piétonne, Tulum pour les ruines, les cenotes et Sian Ka'an, ou Bacalar, au bord de sa lagune, pour le sud.",
       "see": [
         {
           "name": "Les ruines de Tulum",
-          "note": "Un site maya posé sur la falaise, face au bleu de la mer. Un décor inoubliable."
+          "note": "Une cité maya fortifiée, posée sur une falaise face à la mer des Caraïbes. La plage en contrebas est protégée pour la ponte des tortues."
         },
         {
           "name": "Les cenotes autour de Tulum",
@@ -330,18 +351,26 @@
         },
         {
           "name": "La lagune de Bacalar",
-          "note": "La « lagune aux sept couleurs », un peu plus au sud, pour une parenthèse douce."
+          "note": "La lagune aux sept couleurs, bien plus au sud, au bord d'un village où se visite le fort de San Felipe, achevé en 1729."
+        },
+        {
+          "name": "Cobá",
+          "note": "À 47 km au nord-ouest de Tulum, une cité maya entre deux lagunes. Sa grande pyramide, Ixmoja, se gravit de nouveau grâce à un escalier de bois."
         }
       ],
       "hidden": [
         {
           "name": "La réserve de Sian Ka'an",
-          "note": "Mangroves, dauphins et oiseaux, au sud de Tulum : la nature à l'état brut."
+          "note": "Dans la commune de Tulum, une réserve de biosphère classée à l'UNESCO, entre terre, mer et récif : flamants, spatules, crocodiles et le site maya de Muyil."
+        },
+        {
+          "name": "Akumal",
+          "note": "Entre Playa del Carmen et Tulum, une baie devenue refuge marin, où les tortues vertes viennent brouter les herbiers."
         }
       ],
-      "eat": "Ceviches frais et tacos de poisson.",
-      "getAround": "Bus ADO entre les villes, le nouveau train maya, ou voiture.",
-      "tip": "De mai à septembre, renseigne-toi sur l'arrivée des sargasses (des algues brunes) avant de choisir ta plage.",
+      "eat": "Les spécialités du Yucatán, salbutes et papadzules, et les ceviches de poisson le long de la côte.",
+      "getAround": "Bus ADO entre les villes, le train maya, qui dessert Playa del Carmen, Tulum et Bacalar, ou voiture. Ne roule pas de nuit.",
+      "tip": "Depuis 2015, des sargasses, des algues brunes, s'échouent chaque été sur les plages de la région : renseigne-toi avant de choisir la tienne.",
       "photo": {
         "src": "/images/destinations/mexique/riviera-maya.jpg",
         "alt": "Les ruines de Tulum au-dessus de la plage",
@@ -354,36 +383,51 @@
     },
     {
       "slug": "san-cristobal",
+      "index": true,
       "name": "San Cristóbal de las Casas",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Une ville coloniale de montagne au Chiapas, aux rues colorées, au cœur de cultures mayas bien vivantes. Elle se visite, mais avec une vigilance particulière.",
+      "summary": "Une ville coloniale perchée sur les hauts plateaux du Chiapas, entre églises, musées et artisanat textile. Elle se visite avec une vigilance particulière, sans quitter la ville.",
       "story": [
-        "Dans les montagnes du Chiapas, San Cristóbal de las Casas est une ville coloniale aux rues colorées, au cœur de cultures mayas bien vivantes. Elle se visite, mais avec une vigilance particulière. Flâne dans le centre historique, entre églises colorées et marchés artisanaux.",
-        "Depuis Chiapa de Corzo, près de Tuxtla Gutiérrez, une sortie en bateau t'emmène au fond du canyon du Sumidero. Et pour découvrir les villages tzotzils, San Juan Chamula et Zinacantán, pars avec un guide local, dans le respect des habitants."
+        "Perchée sur les hauts plateaux du Chiapas, la ville coloniale se découvre entre églises, musées et artisanat textile, avec une vigilance particulière et sans en sortir. Tout commence au centre historique, autour de la place principale et de son kiosque : la cathédrale, emblème de la ville, et juste derrière, l'église San Nicolás, la seule de la ville peu remaniée depuis sa construction.",
+        "Un peu plus loin, l'église Santo Domingo, aux retables dorés, compte parmi les plus ornées d'Amérique latine, et son marché en plein air est le grand rendez-vous de l'artisanat. L'ancien couvent de la Merced, qui fut caserne puis prison, abrite aujourd'hui le musée de l'Ambre. Aux abords de la ville, Na Bolom, maison de l'archéologue Frans Blom et de la photographe Gertrude Duby Blom, est devenue musée et centre de recherche, avec sa bibliothèque sur la culture maya et ses jardins.",
+        "Pour la vue, grimpe les 79 marches de la colline de Guadalupe : le parvis de l'église, bâtie en 1834, domine toute la ville. Et pour une visite à part, le musée de la médecine maya présente des techniques de soin indigènes, dont beaucoup sont encore pratiquées."
       ],
-      "sleep": "Dans le centre, autour des rues piétonnes.",
+      "sleep": "Dans le centre historique, autour de la place principale et des rues piétonnes, pour tout faire à pied.",
       "see": [
         {
           "name": "Le centre historique",
-          "note": "Des églises colorées et des marchés artisanaux, à découvrir en flânant."
+          "note": "La place principale et son kiosque, la cathédrale, emblème de la ville, et derrière elle l'église San Nicolás, la seule de la ville peu remaniée depuis sa construction."
         },
         {
-          "name": "Le canyon du Sumidero",
-          "note": "Une sortie en bateau au fond du canyon, depuis Chiapa de Corzo, près de Tuxtla Gutiérrez."
+          "name": "L'église Santo Domingo",
+          "note": "Avec ses retables dorés, l'une des églises les plus ornées d'Amérique latine. Son marché en plein air est le grand rendez-vous de l'artisanat."
         },
         {
-          "name": "Les villages tzotzils",
-          "note": "San Juan Chamula et Zinacantán, à découvrir avec un guide local, dans le respect des habitants."
+          "name": "Le musée de l'Ambre",
+          "note": "Dans l'ancien couvent de la Merced, tour à tour caserne et prison, un musée entièrement consacré à l'ambre."
+        },
+        {
+          "name": "Na Bolom",
+          "note": "Aux abords de la ville, la maison de l'archéologue Frans Blom et de la photographe Gertrude Duby Blom, devenue musée et centre de recherche, avec une bibliothèque sur la culture maya."
         }
       ],
-      "hidden": [],
-      "eat": "Les tamales et le café du Chiapas.",
-      "getAround": "Bus depuis Tuxtla Gutiérrez. Pour Palenque, passe par Villahermosa et l'autoroute 186 avec un transport organisé, pas par la route 199.",
-      "tip": "Au Chiapas, les règles de sécurité changent souvent : vérifie la carte de France Diplomatie juste avant d'y aller.",
+      "hidden": [
+        {
+          "name": "L'église de Guadalupe",
+          "note": "Au sommet de 79 marches, sur la colline de Guadalupe, une église de 1834 dont le parvis offre une vue panoramique sur la ville."
+        },
+        {
+          "name": "Le musée de la médecine maya",
+          "note": "Consacré aux techniques de soin des peuples indigènes, dont beaucoup sont encore pratiquées."
+        }
+      ],
+      "eat": "Les tamales au safran, la sopa de pan, l'asado coleto et, pour boire, le posh, à base de canne à sucre. La ville a aussi une tradition de charcuterie.",
+      "getAround": "Par la route depuis Tuxtla Gutiérrez, à 80 km, l'aérodrome de la ville ayant fermé. Pour Palenque, passe par Villahermosa et l'autoroute 186 avec un transport organisé, jamais par la route 199.",
+      "tip": "Au Chiapas, seules Tuxtla Gutiérrez, San Cristóbal et le site de Palenque ne sont pas déconseillés : ne sors pas de la ville, et revérifie la carte de France Diplomatie avant de partir.",
       "photo": {
         "src": "/images/destinations/mexique/san-cristobal.jpg",
         "alt": "Une rue colorée de San Cristóbal de las Casas",
@@ -396,6 +440,7 @@
     },
     {
       "slug": "cancun",
+      "index": true,
       "name": "Cancún et Isla Mujeres",
       "nights": "3 nuits",
       "for": [
@@ -404,23 +449,27 @@
       ],
       "summary": "De longues plages face à la mer des Caraïbes, des statues englouties sous l'eau et une petite île qu'on parcourt en voiturette. Parfait pour finir un voyage au Yucatán les pieds dans l'eau.",
       "story": [
-        "De longues plages face à la mer des Caraïbes, des statues englouties et une petite île qu'on parcourt en voiturette : de quoi finir un voyage au Yucatán les pieds dans l'eau. Les plages de la zone hôtelière forment une longue bande de sable qui s'avance dans la mer. Entre deux baignades, visite les ruines mayas d'El Rey, au cœur de la zone.",
-        "En ferry depuis Cancún, Isla Mujeres se parcourt en voiturette de golf ou en scooter : lézarde sur Playa Norte, puis file jusqu'à Punta Sur, à la pointe sud de l'île. Sous l'eau, le musée subaquatique MUSA réunit des centaines de sculptures immergées, à découvrir en masque et tuba, en plongée ou en bateau à fond de verre. Elles soulagent les récifs naturels.",
-        "Au nord d'Isla Mujeres, Isla Contoy est un parc national et sanctuaire d'oiseaux, aux visites limitées chaque jour : passe par une excursion autorisée. Et dans la zone hôtelière, le Museo Maya de Cancún rassemble des objets mayas venus de toute la péninsule, avec le site de San Miguelito autour du bâtiment."
+        "Pour finir un voyage au Yucatán les pieds dans l'eau, voici de longues plages face aux Caraïbes, des statues englouties et une petite île qu'on parcourt en voiturette. Dans la zone hôtelière, qui concentre l'essentiel du tourisme, les plages font face à la mer, et entre deux baignades, le site maya d'El Rey se visite sans quitter la zone.",
+        "Un ferry depuis Cancún, et te voilà à Isla Mujeres, à parcourir en voiturette de golf ou en scooter : lézarde sur Playa Norte, puis file à la pointe sud, où se dressent les restes d'un petit temple maya. Sous l'eau, le musée subaquatique MUSA aligne des centaines de sculptures, à découvrir en masque et tuba, en plongée ou en bateau à fond de verre : elles détournent les plongeurs des récifs naturels. Plus au sud, Puerto Morelos, ancien village de pêcheurs devenu tranquille, garde un récif classé parc national marin, à une centaine de mètres du rivage.",
+        "Moins fréquentée, Isla Contoy, parc national et sanctuaire d'oiseaux au nord d'Isla Mujeres, ne s'aborde qu'avec une excursion autorisée, car les visites sont limitées chaque jour. Et dans la zone hôtelière, le Museo Maya de Cancún réunit des objets mayas venus de toute la péninsule, avec le site de San Miguelito autour du bâtiment."
       ],
       "sleep": "Dans la zone hôtelière pour la plage, dans le centre-ville de Cancún pour une ambiance plus locale, ou à Isla Mujeres pour le calme.",
       "see": [
         {
           "name": "Les plages de la zone hôtelière",
-          "note": "Une longue bande de sable qui s'avance dans la mer des Caraïbes. Entre deux baignades, visite les ruines mayas d'El Rey, au cœur de la zone."
+          "note": "La zone hôtelière concentre l'essentiel du tourisme, face à la mer des Caraïbes. Entre deux baignades, visite le site maya d'El Rey, dans la même zone."
         },
         {
           "name": "Isla Mujeres",
-          "note": "En ferry depuis Cancún, puis en voiturette de golf ou en scooter. Lézarde sur Playa Norte, puis file jusqu'à Punta Sur, à la pointe sud de l'île."
+          "note": "En ferry depuis Cancún, puis en voiturette de golf ou en scooter. Lézarde sur Playa Norte, puis file à la pointe sud, où se dressent les restes d'un petit temple maya."
         },
         {
           "name": "Le musée subaquatique MUSA",
           "note": "Des centaines de sculptures immergées, à découvrir en masque et tuba, en plongée ou en bateau à fond de verre. Elles soulagent les récifs naturels."
+        },
+        {
+          "name": "Puerto Morelos",
+          "note": "Entre Cancún et Playa del Carmen, un ancien village de pêcheurs devenu tranquille. Son récif, classé parc national marin en 1998, commence à une centaine de mètres du rivage."
         }
       ],
       "hidden": [
@@ -435,10 +484,11 @@
       ],
       "eat": "La cochinita pibil, porc mariné au rocou et cuit lentement, la sopa de lima, soupe au citron vert, et des ceviches de poisson frais.",
       "getAround": "Les bus urbains longent la zone hôtelière, les bus ADO relient l'aéroport, le centre et toute la région. Pour Isla Mujeres, ferry depuis Puerto Juárez.",
-      "tip": "Reste vigilant le soir et dans les lieux de fête, tiens-toi loin de toute drogue et préfère les taxis de station. Baigne-toi sur les plages surveillées."
+      "tip": "Reste vigilant le soir et dans les lieux de fête, tiens-toi loin de toute drogue et préfère les taxis de station, les « sitio ». En été, renseigne-toi sur les sargasses."
     },
     {
       "slug": "basse-californie-du-sud",
+      "index": true,
       "name": "La Basse-Californie du Sud (Los Cabos, La Paz)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -447,15 +497,15 @@
       ],
       "summary": "Le désert qui plonge dans la mer, une arche de roche au bout de la péninsule et des otaries qui jouent autour des îles. La Basse-Californie du Sud mêle plages, snorkeling et baleines en hiver.",
       "story": [
-        "Ici, le désert plonge dans la mer. Au bout de la péninsule, El Arco de Cabo San Lucas, l'arche de roche, marque le point où le Pacifique devient le golfe de Californie. Approche-la en bateau, près de Lovers Beach, là où se rassemblent les otaries.",
-        "À une courte traversée de La Paz, l'île Espíritu Santo, classée à l'UNESCO, se découvre en kayak de mer. À Los Islotes, tout au nord, on fait du snorkeling avec une colonie d'otaries. Et en hiver, place aux baleines : de janvier à mars environ, elles viennent se reproduire au large de Los Cabos, tandis que plus au nord, les baleines grises mettent bas dans la baie de Magdalena.",
-        "Côté Pacifique, entre La Paz et Cabo San Lucas, Todos Santos est une petite ville connue pour les arts et le surf, née autour d'une mission du XVIIIe siècle. Côté golfe, Cabo Pulmo est un parc national marin du golfe de Californie, inscrit à l'UNESCO. Depuis l'arrêt de la pêche, les poissons sont revenus en masse sur son récif de corail."
+        "Ici, le désert plonge dans la mer, une arche de roche ferme la péninsule et les otaries jouent autour des îles. Au bout de la terre, El Arco de Cabo San Lucas marque le point où le Pacifique devient le golfe de Californie, près de Lovers Beach, et les otaries aiment s'y rassembler. En bateau, garde tes distances quand la mer est forte.",
+        "À une courte traversée de La Paz, l'île Espíritu Santo, classée à l'UNESCO, se découvre en kayak de mer, et à Los Islotes, tout au nord, on fait du snorkeling avec une colonie d'otaries. En hiver, les baleines viennent mettre bas dans les eaux chaudes du golfe, et plus au nord, les baleines grises se donnent rendez-vous dans la baie de Magdalena. À La Paz même, le malecón longe la baie sur 5 km, et le snorkeling avec les requins-baleines est la grande sortie nature de la ville.",
+        "Côté Pacifique, entre La Paz et Cabo San Lucas, Todos Santos, née autour d'une mission du XVIIIe siècle, est connue pour les arts et le surf. Et sur le golfe, Cabo Pulmo, parc national marin inscrit à l'UNESCO, a vu les poissons revenir en masse sur son récif de corail depuis l'arrêt de la pêche."
       ],
       "sleep": "À San José del Cabo, plus tranquille, ou à Cabo San Lucas, plus animée. Puis à La Paz et à Todos Santos.",
       "see": [
         {
           "name": "El Arco de Cabo San Lucas",
-          "note": "L'arche de roche marque le point où le Pacifique devient le golfe de Californie. Approche-la en bateau, près de Lovers Beach, là où se rassemblent les otaries."
+          "note": "L'arche de roche marque le point où le Pacifique devient le golfe de Californie, près de Lovers Beach, là où se rassemblent les otaries. En bateau, garde tes distances quand la mer est forte."
         },
         {
           "name": "L'île Espíritu Santo",
@@ -463,7 +513,11 @@
         },
         {
           "name": "Les baleines",
-          "note": "De janvier à mars environ, les baleines viennent se reproduire au large de Los Cabos. Plus au nord, les baleines grises mettent bas en hiver dans la baie de Magdalena."
+          "note": "En hiver, les baleines viennent mettre bas dans les eaux chaudes du golfe de Californie. Plus au nord, les baleines grises mettent bas dans la baie de Magdalena."
+        },
+        {
+          "name": "Le malecón et la baie de La Paz",
+          "note": "Une promenade de 5 km le long de la baie. Le snorkeling avec les requins-baleines y est la grande sortie nature de la ville."
         }
       ],
       "hidden": [
@@ -477,8 +531,8 @@
         }
       ],
       "eat": "Les tacos de poisson, nés en Basse-Californie, avec un poisson grillé ou frit. Et les palourdes chocolat, servies en ceviche.",
-      "getAround": "Arrivée par l'aéroport international de Los Cabos ou celui de La Paz. Ensuite, une voiture de location sur la route transpéninsulaire pour relier les villes.",
-      "tip": "Côté Pacifique, les plages sont souvent dangereuses et rarement surveillées : courants et lames de fond. Les cyclones menacent de mi-mai à fin novembre."
+      "getAround": "Arrivée par l'aéroport international de Los Cabos ou celui de La Paz, d'où partent aussi des ferrys vers Mazatlán et Topolobampo. Ensuite, une voiture de location pour relier les villes.",
+      "tip": "Côté Pacifique, la mer est plus agitée que dans le golfe : renseigne-toi avant de te baigner. La saison des cyclones va du 15 mai au 30 novembre."
     }
   ],
   "itineraries": [

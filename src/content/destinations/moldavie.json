@@ -23,7 +23,7 @@
   },
   "summary": "La Moldavie, c'est de mai à octobre, et franchement, les vendanges sont le moment rêvé. Pas de visa pour les Français jusqu'à 90 jours, mais ta carte d'identité ou ton passeport doit être valable 6 mois à l'entrée. La Transnistrie est déconseillée sauf raison impérative. Le reste du pays, c'est des caves à vin et des monastères.",
   "intro": [
-    "La Moldavie, c'est une capitale verte, Chișinău, où l'on passe des allées ombragées des parcs à la cathédrale, puis à l'effervescence des marchés. Tout près, les immenses caves souterraines de Cricova et de Mileștii Mici déroulent leurs galeries sans fin. Et à Orheiul Vechi, un monastère creusé dans la falaise domine une boucle de la rivière Răut qui serpente entre les collines.",
+    "La Moldavie, c'est une capitale verte, Chișinău, où l'on passe des allées ombragées des parcs à la cathédrale, puis aux musées. Tout près, les immenses caves souterraines de Cricova et de Mileștii Mici déroulent leurs galeries sans fin. Et à Orheiul Vechi, un monastère creusé dans la falaise domine une boucle de la rivière Răut qui serpente entre les collines.",
     "Pars de mai à octobre, et vise septembre ou octobre pour les vendanges. Pas de visa pour les Français jusqu'à 90 jours, mais ta carte d'identité ou ton passeport doit être valable 6 mois à l'entrée, et les cartes prolongées de 5 ans sont refusées. Le voyage en Transnistrie, région séparatiste à l'est du pays, est déconseillé sauf raison impérative.",
     "En six jours, tu as l'essentiel : deux jours dans la capitale, une journée dans les caves de Cricova ou de Mileștii Mici, puis deux jours à Orheiul Vechi entre monastère et campagne. Ce guide te donne, pour chaque étape, les lieux à voir, où dormir, quoi goûter et une adresse plus intime."
   ],
@@ -146,41 +146,51 @@
   "cities": [
     {
       "slug": "chisinau",
+      "index": true,
       "name": "Chișinău",
       "nights": "2 à 3 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Une capitale verte où l'on passe des allées ombragées des parcs à la cathédrale, puis à l'effervescence des marchés. Le point de départ naturel, à deux pas des grandes caves du pays.",
+      "summary": "Une capitale verte où l'on passe des allées ombragées des parcs à la cathédrale, puis aux musées. Le point de départ naturel, à deux pas des grandes caves du pays.",
       "story": [
-        "Une capitale verte, où l'on passe des allées ombragées des parcs à la cathédrale, puis à l'effervescence des marchés : Chișinău est le point de départ naturel, à deux pas des grandes caves du pays. Commence par le parc de la Cathédrale, avec la cathédrale de la Nativité au milieu des arbres et l'arc de triomphe juste à côté.",
-        "Le marché central, l'un des grands marchés de la ville, bruyant et coloré, vaut le détour pour l'ambiance. Puis passe au musée national d'histoire pour mieux comprendre l'histoire du pays avant de partir l'explorer. Pour souffler un peu, le parc Valea Morilor offre un lac et des promenades au vert."
+        "Une capitale verte, où l'on passe des allées ombragées des parcs à la cathédrale, puis aux musées : Chișinău est le point de départ naturel, à deux pas des grandes caves du pays. Commence par le parc de la Cathédrale. La cathédrale de la Nativité, néoclassique, consacrée en 1836, est la principale église orthodoxe du pays, et l'arc de triomphe se dresse juste à côté, face au siège du gouvernement.",
+        "Tout près, le parc Ștefan cel Mare, tracé en 1818, est le plus vieux parc du pays : la statue d'Étienne le Grand garde l'entrée, et l'allée des Classiques s'étire sous les arbres. Pour comprendre le pays avant de l'explorer, le musée national d'histoire occupe un ancien lycée du centre, avec une copie de la louve capitoline dans la cour. Le musée national d'ethnographie et d'histoire naturelle, le plus ancien du pays, fondé en 1889, expose dans un édifice d'inspiration mauresque la reconstitution grandeur nature d'un squelette de dinothérium.",
+        "Pour souffler, rejoins le parc Valea Morilor : son lac de barrage est entouré d'une allée de 2,5 km, et les habitants y font du canotage et de la voile. Et pour une halte plus recueillie, le monastère de Ciuflea, de style russo-byzantin, consacré en 1858, a servi de cathédrale à l'époque soviétique, quand la Nativité était transformée en salle d'exposition."
       ],
-      "sleep": "Dans le centre.",
+      "sleep": "Dans le centre, autour de la cathédrale et du parc Ștefan cel Mare, pour tout faire à pied.",
       "see": [
         {
           "name": "Le parc de la Cathédrale",
-          "note": "La cathédrale de la Nativité au milieu des arbres, et l'arc de triomphe juste à côté."
+          "note": "La cathédrale de la Nativité, néoclassique, consacrée en 1836, principale église orthodoxe du pays, et l'arc de triomphe juste à côté, face au siège du gouvernement."
         },
         {
-          "name": "Le marché central",
-          "note": "L'un des grands marchés de la ville, bruyant et coloré, pour l'ambiance."
+          "name": "Le parc Ștefan cel Mare",
+          "note": "Le plus vieux parc du pays, tracé en 1818, avec la statue d'Étienne le Grand à l'entrée et l'allée des Classiques."
         },
         {
           "name": "Le musée national d'histoire",
-          "note": "Pour mieux comprendre l'histoire du pays avant de partir l'explorer."
+          "note": "Dans un ancien lycée du centre historique, pour comprendre le pays avant de l'explorer. Une copie de la louve capitoline trône dans la cour."
+        },
+        {
+          "name": "Le musée national d'ethnographie et d'histoire naturelle",
+          "note": "Le plus ancien musée du pays, fondé en 1889, dans un édifice d'inspiration mauresque. On y voit la reconstitution grandeur nature d'un squelette de dinothérium."
         }
       ],
       "hidden": [
         {
           "name": "Le parc Valea Morilor",
-          "note": "Un lac et des promenades au vert, pour souffler un peu."
+          "note": "Un lac de barrage entouré d'une allée de 2,5 km, où les habitants font du canotage et de la voile."
+        },
+        {
+          "name": "Le monastère de Ciuflea",
+          "note": "Une église de style russo-byzantin consacrée en 1858. Elle a servi de cathédrale à l'époque soviétique, quand la Nativité était transformée en salle d'exposition."
         }
       ],
-      "eat": "Les plăcinte, chaussons farcis tout chauds, et la mămăligă, la polenta locale.",
-      "getAround": "À pied, bus et minibus (rutiere).",
-      "tip": "Prévois des espèces en lei : la carte ne passe pas partout.",
+      "eat": "Les plăcinte, pâtisseries aux garnitures variées, et la mămăligă, polenta de maïs servie avec du fromage et de la crème. Pour boire, le compot, une boisson de fruits bouillis.",
+      "getAround": "À pied dans le centre, en trolleybus ou en bus. France Diplomatie déconseille les minibus : préfère les taxis de sociétés reconnues, avec logo, ou réservés par application.",
+      "tip": "Le premier week-end d'octobre, la fête nationale du vin et le festival du vin animent la capitale : vise ces dates pour un voyage aux vendanges.",
       "photo": {
         "src": "/images/destinations/moldavie/chisinau.jpg",
         "alt": "La cathédrale de la Nativité dans le parc de la Cathédrale, à Chișinău",
@@ -193,6 +203,7 @@
     },
     {
       "slug": "caves-a-vin",
+      "index": true,
       "name": "Les caves à vin",
       "nights": "Journées",
       "for": [
@@ -201,36 +212,46 @@
       ],
       "summary": "Les immenses caves souterraines de Cricova et de Mileștii Mici, des galeries sans fin tout près de la capitale. Une étape de choix pour les amateurs de vin, à savourer verre en main.",
       "story": [
-        "Tout près de la capitale, les immenses caves souterraines de Cricova et de Mileștii Mici déroulent des galeries sans fin, à savourer verre en main. À Cricova, elles s'enfoncent sous terre à perte de vue, et se visitent sur réservation. Mileștii Mici est connue pour sa collection de vins très réputée, gardée dans la fraîcheur des profondeurs.",
-        "Au sud du pays, le domaine de Purcari t'attend au milieu des vignes. Et pour des dégustations plus intimes, en compagnie des vignerons, tourne-toi vers les petits domaines familiaux."
+        "Tout près de la capitale, les immenses caves souterraines de Cricova et de Mileștii Mici déroulent des galeries sans fin, à savourer verre en main. À Cricova, à 15 km au nord de Chișinău, une ancienne mine de calcaire est devenue un labyrinthe d'environ 120 km de galeries, dont les rues portent le nom des vins qu'elles gardent. Mileștii Mici, de son côté, est entrée en 2005 au Guinness des records pour la plus grande collection de vins du monde, près de deux millions de bouteilles.",
+        "Au sud-est du pays, près du Dniestr, le domaine de Purcari produit le Negru de Purcari, un rouge sec où se marie la rara neagră, cépage du pays. Et si tu viens en automne, la fête nationale du vin et le festival du vin animent Chișinău le premier week-end d'octobre, pour célébrer les vendanges.",
+        "Pour des dégustations plus intimes, tourne-toi vers les petits domaines familiaux, qui font la réputation du vin moldave selon les sommeliers du pays. À Bulboaca, le château Mimi, bâti vers 1900 par Constantin Mimi, homme d'État devenu vigneron, a rouvert en 2016 après restauration, avec un musée et une galerie d'art."
       ],
-      "sleep": "À Chișinău.",
+      "sleep": "À Chișinău : Cricova n'est qu'à 15 km au nord, et les galeries de Mileștii Mici s'étendent jusqu'aux abords de la ville.",
       "see": [
         {
           "name": "Les caves de Cricova",
-          "note": "Des galeries qui s'enfoncent sous terre à perte de vue, à visiter sur réservation."
+          "note": "À 15 km au nord de Chișinău, une ancienne mine de calcaire devenue un labyrinthe d'environ 120 km de galeries, dont les rues portent le nom des vins qu'elles gardent."
         },
         {
           "name": "Les caves de Mileștii Mici",
-          "note": "Pour sa collection de vins très réputée, gardée dans la fraîcheur des profondeurs."
+          "note": "Inscrites en 2005 au Guinness des records pour la plus grande collection de vins du monde, près de deux millions de bouteilles, dans des galeries interminables."
         },
         {
           "name": "Le domaine de Purcari",
-          "note": "Un domaine viticole au sud du pays, au milieu des vignes."
+          "note": "Au sud-est du pays, près du Dniestr, le domaine du Negru de Purcari, un rouge sec où se marie la rara neagră, cépage du pays."
+        },
+        {
+          "name": "La fête nationale du vin",
+          "note": "Le premier week-end d'octobre, Chișinău célèbre les vendanges et la longue histoire viticole du pays, avec son festival du vin."
         }
       ],
       "hidden": [
         {
           "name": "Les petits domaines familiaux",
-          "note": "Des dégustations plus intimes, en compagnie des vignerons."
+          "note": "Des dégustations plus intimes, en compagnie des vignerons : pour les sommeliers du pays, ce sont eux qui font la réputation du vin moldave."
+        },
+        {
+          "name": "Le château Mimi",
+          "note": "À Bulboaca, un domaine bâti vers 1900 par Constantin Mimi, homme d'État devenu vigneron. Restauré, il a rouvert en 2016 avec un musée et une galerie d'art."
         }
       ],
-      "eat": "Les vins locaux, accompagnés de fromages et de charcuteries.",
-      "getAround": "Excursion organisée ou voiture avec chauffeur.",
-      "tip": "Réserve tes visites de caves à l'avance."
+      "eat": "Les cépages du pays, fetească albă en blanc, rara neagră et fetească neagră en rouge, et le divin, l'eau-de-vie du pays. Ici, le vin accompagne la plupart des repas.",
+      "getAround": "Excursion organisée ou voiture avec chauffeur, comme le conseille France Diplomatie plutôt que les minibus.",
+      "tip": "Tolérance zéro pour l'alcool au volant : après une dégustation, laisse conduire un chauffeur ou passe par une excursion organisée."
     },
     {
       "slug": "orheiul-vechi",
+      "index": true,
       "name": "Orheiul Vechi",
       "nights": "1 nuit",
       "for": [
@@ -239,33 +260,42 @@
       ],
       "summary": "Un monastère creusé dans la falaise, au-dessus d'une boucle de la rivière Răut qui serpente entre les collines. Le décor est saisissant, et une nuit au village prolonge la magie.",
       "story": [
-        "Un monastère creusé dans la falaise, au-dessus d'une boucle de la rivière Răut qui serpente entre les collines : le décor d'Orheiul Vechi est saisissant. Le monastère rupestre, creusé à même la roche, semble suspendu au-dessus de la vallée. Depuis les points de vue, la boucle de la rivière est spectaculaire, à contempler d'en haut.",
-        "En bas, le village de Butuceni séduit par ses maisons traditionnelles et sa vie paisible, et une nuit sur place prolonge la magie. Plus au nord, si tu as le temps, la forteresse de Soroca se dresse au bord du Dniestr."
+        "Un monastère creusé dans la falaise, au-dessus d'une boucle de la rivière Răut qui serpente entre les collines : le décor d'Orheiul Vechi est saisissant. Le monastère rupestre déroule ses grottes et ses tunnels dans la roche, en partie fortifiés. Certaines grottes servent encore de chapelles, et quelques moines entretiennent l'église au sommet. Depuis les points de vue, la boucle étroite du Răut enserre la falaise, spectaculaire à contempler d'en haut.",
+        "Les vestiges de la cité ancienne racontent une longue histoire : restes d'une forteresse géto-dace en terre et en bois, puis d'un fort de la Horde d'or, Shehr al-Jedid, au XIVe siècle. En bas, le village de Butuceni, au bord du Răut, abrite un musée en plein air, et la commune compte quelques pensions : une nuit sur place prolonge la magie.",
+        "Si tu as du temps, deux escapades t'attendent. Dans la forêt d'Orhei, à 14 km au sud-ouest de la ville d'Orhei, le monastère de Curchi réunit cinq églises, dont une cathédrale baroque de 1872. Plus au nord, au bord du Dniestr, la forteresse de Soroca, fondée par Étienne le Grand et rebâtie en pierre sous Petru Rareș, dessine un cercle parfait à cinq bastions."
       ],
-      "sleep": "En maison d'hôtes au village de Butuceni.",
+      "sleep": "En pension dans la commune de Trebujeni, dont fait partie Butuceni, pour rester au pied du monastère.",
       "see": [
         {
           "name": "Le monastère rupestre",
-          "note": "Creusé à même la roche, suspendu au-dessus de la vallée."
+          "note": "Des grottes et des tunnels creusés dans la falaise, en partie fortifiés. Certaines grottes servent encore de chapelles, et quelques moines entretiennent l'église au sommet."
         },
         {
           "name": "Le village de Butuceni",
-          "note": "Pour ses maisons traditionnelles et sa vie paisible."
+          "note": "Au bord du Răut, l'un des trois villages de la commune de Trebujeni, avec son musée en plein air."
         },
         {
           "name": "Les points de vue sur la vallée",
-          "note": "Une boucle de rivière spectaculaire, à contempler d'en haut."
+          "note": "Le site occupe une boucle étroite du Răut, spectaculaire à contempler d'en haut."
+        },
+        {
+          "name": "Les vestiges de la cité ancienne",
+          "note": "Les restes d'une forteresse géto-dace en terre et en bois, puis d'un fort de la Horde d'or, Shehr al-Jedid, au XIVe siècle."
         }
       ],
       "hidden": [
         {
           "name": "La forteresse de Soroca",
-          "note": "Plus au nord, une forteresse au bord du Dniestr."
+          "note": "Plus au nord, au bord du Dniestr, un fort fondé par Étienne le Grand et rebâti en pierre sous Petru Rareș, en cercle parfait à cinq bastions."
+        },
+        {
+          "name": "Le monastère de Curchi",
+          "note": "Dans la forêt d'Orhei, à 14 km au sud-ouest de la ville d'Orhei, un ensemble de cinq églises, dont une cathédrale baroque de 1872."
         }
       ],
-      "eat": "Un repas chez l'habitant, simple et chaleureux.",
-      "getAround": "Voiture ou minibus depuis Chișinău.",
-      "tip": "Pour entrer dans le monastère, prévois une tenue couvrante.",
+      "eat": "Les sarmale, choux farcis de viande hachée, la zeamă, une soupe de poulet, et le brânză, un fromage en saumure.",
+      "getAround": "Voiture avec chauffeur ou excursion depuis Chișinău, à une soixantaine de kilomètres au nord-est. France Diplomatie déconseille les minibus.",
+      "tip": "Les routes sont en mauvais état et mal éclairées, et France Diplomatie recommande de ne pas rouler de nuit : reprends la route avant la tombée du jour.",
       "photo": {
         "src": "/images/destinations/moldavie/orheiul-vechi.jpg",
         "alt": "La rivière Răut serpentant au pied des collines d'Orheiul Vechi",
