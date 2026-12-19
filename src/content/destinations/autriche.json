@@ -177,71 +177,89 @@
     },
     {
       "slug": "salzbourg",
+      "index": true,
       "name": "Salzbourg",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "La ville de Mozart, ses dômes baroques et sa forteresse, blottie entre la rivière et les montagnes. Une vraie carte postale, à parcourir en musique.",
-      "sleep": "Dans la vieille ville ou sur la rive droite.",
+      "summary": "La ville de Mozart, ses dômes baroques et sa forteresse, blottie au bord de la Salzach, entre ses collines. Son centre historique, classé à l'Unesco, se parcourt à pied, en musique.",
+      "sleep": "Dans la vieille ville, ou de l'autre côté de la Salzach, au pied du Kapuzinerberg.",
       "see": [
         {
           "name": "La forteresse de Hohensalzburg",
-          "note": "On y monte en funiculaire, et là-haut, les Alpes s'étalent devant toi."
+          "note": "On y monte en funiculaire, en service depuis 1892, et là-haut, toute la vieille ville s'étale à tes pieds."
         },
         {
           "name": "La Getreidegasse",
-          "note": "La rue des enseignes en fer forgé, avec au passage la maison natale de Mozart. Lève les yeux."
+          "note": "Une rue commerçante étroite, bordée de hautes maisons et d'enseignes en fer forgé. Au numéro 9, la maison natale de Mozart est devenue un musée."
         },
         {
-          "name": "Les jardins Mirabell",
-          "note": "Des jardins soignés, et le palais qui va avec."
+          "name": "Le palais et les jardins Mirabell",
+          "note": "Un palais de plaisance construit en 1606, avec de vastes jardins et une salle de marbre."
+        },
+        {
+          "name": "La cathédrale de Salzbourg",
+          "note": "Une cathédrale baroque du XVIIe siècle, entre la Residenzplatz et la Domplatz. Mozart y a été baptisé, et les fonts baptismaux sont toujours là."
         }
       ],
       "hidden": [
         {
           "name": "Le palais de Hellbrunn",
-          "note": "Et ses jeux d'eau farceurs : prévois de finir un peu mouillé, et de bien rire."
+          "note": "Au sud de la ville, le palais du prince-archevêque Markus Sittikus et ses jeux d'eau farceurs, qui arrosent les visiteurs par surprise. Prévois de finir un peu mouillé."
+        },
+        {
+          "name": "L'abbaye Saint-Pierre et son cimetière",
+          "note": "Une abbaye bénédictine fondée en 696, au pied du Mönchsberg. Son cimetière est connu pour ses « catacombes » creusées dans la roche."
         }
       ],
-      "eat": "Le salzburger nockerl, un soufflé léger, et les mozartkugeln.",
-      "getAround": "À pied, et bus pour les environs.",
-      "tip": "Tu vises le festival de l'été ? Réserve très, très longtemps à l'avance."
+      "eat": "Le salzburger nockerl, un soufflé dont les pics évoquent les collines de la ville, et les mozartkugeln, boules de pistache, massepain et nougat enrobées de chocolat, nées à Salzbourg.",
+      "getAround": "À pied dans le centre. Les trolleybus et les bus de la ville desservent le reste.",
+      "tip": "Le festival de Salzbourg dure cinq semaines, de fin juillet à fin août, autour des opéras de Mozart et de la pièce Jedermann. Pour ces dates, réserve très longtemps à l'avance."
     },
     {
       "slug": "hallstatt",
+      "index": true,
       "name": "Hallstatt et le Salzkammergut",
       "nights": "1 à 2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Un village blotti au bord d'un lac, au pied des montagnes, en plein cœur de la région des lacs. Oui, il est aussi joli qu'en photo.",
-      "sleep": "À Hallstatt pour le calme du soir, ou à Bad Ischl, plus pratique.",
+      "summary": "Un village blotti au bord d'un lac, au pied des montagnes, en plein cœur de la région des lacs du Salzkammergut. Oui, il est aussi joli qu'en photo, au cœur d'un paysage classé à l'Unesco.",
+      "sleep": "À Hallstatt pour le calme du soir, ou à Bad Ischl et à Obertraun, sur la ligne de train.",
       "see": [
         {
           "name": "Le village de Hallstatt",
-          "note": "Classé à l'Unesco, avec son ossuaire, étrange et fascinant."
+          "note": "Classé à l'Unesco. Dans sa chapelle Saint-Michel, un ossuaire rassemble plus de mille crânes, dont beaucoup sont peints de noms et de motifs. Étrange et fascinant."
         },
         {
           "name": "La mine de sel",
-          "note": "La plus ancienne mine de sel du monde, et le belvédère Skywalk pour la vue sur le lac."
+          "note": "Exploitée depuis la préhistoire, elle passe pour la plus ancienne mine de sel encore en activité au monde. À côté, le belvédère Skywalk surplombe le village et le lac."
         },
         {
-          "name": "Le Dachstein",
-          "note": "Des grottes de glace et la plateforme Five Fingers, pour celles et ceux qui n'ont pas le vertige."
+          "name": "Les grottes du Dachstein",
+          "note": "Près d'Obertraun, une grotte de glace et une immense grotte calcaire se visitent en été. Le téléphérique du Dachstein y monte."
+        },
+        {
+          "name": "Bad Ischl",
+          "note": "La ville thermale au bord de la Traun où l'empereur François-Joseph et Sissi passaient leurs étés. Leur Kaiservilla et son parc se visitent en partie."
         }
       ],
       "hidden": [
         {
-          "name": "Le lac Gosau",
-          "note": "Le glacier du Dachstein se reflète dans ses eaux. On reste là, sans rien dire."
+          "name": "Le lac de Gosau",
+          "note": "Au bout de la vallée de Gosau, le Vorderer Gosausee fait face au massif du Dachstein. On reste là, sans rien dire."
+        },
+        {
+          "name": "St. Wolfgang et le Wolfgangsee",
+          "note": "Sur la rive nord du lac, une église de pèlerinage au retable gothique de Michael Pacher, et le train à crémaillère qui grimpe au Schafberg."
         }
       ],
-      "eat": "Les poissons du lac (omble, truite).",
-      "getAround": "Train jusqu'à Hallstatt puis bateau, ou bus depuis Salzbourg.",
-      "tip": "En journée, Hallstatt est saturé. Le bon plan : y dormir, ou venir tôt le matin.",
+      "eat": "Les poissons d'eau douce, la truite en tête, et les knödel, ces boulettes qui tiennent une grande place dans la cuisine de Haute-Autriche.",
+      "getAround": "Train jusqu'à la gare de Hallstatt, sur la rive est du lac, puis bateau pour rejoindre le village. La même ligne dessert Bad Ischl et Obertraun.",
+      "tip": "Hallstatt est devenu le symbole du surtourisme en Autriche. Respecte le calme des habitants et des offices religieux, et pense à y dormir pour le voir hors de la foule de la journée.",
       "photo": {
         "src": "/images/destinations/autriche/hallstatt.jpg",
         "alt": "Le village de Hallstatt au bord de son lac, au pied des montagnes",
@@ -254,37 +272,46 @@
     },
     {
       "slug": "innsbruck",
+      "index": true,
       "name": "Innsbruck et le Tyrol",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "avantgardiste"
       ],
-      "summary": "Une ville alpine aux façades colorées, où 20 minutes de funiculaire suffisent pour passer du centre à la haute montagne. On adore ce grand écart.",
-      "sleep": "Dans la vieille ville.",
+      "summary": "Une ville alpine au bord de l'Inn, où un funiculaire parti du centre te mène au téléphérique de la Nordkette. Entre palais des Habsbourg et sommets, on adore ce grand écart.",
+      "sleep": "Dans la vieille ville ou tout près, au bord de l'Inn.",
       "see": [
         {
           "name": "Le Petit toit d'or",
-          "note": "Le symbole doré de la ville, impossible de le rater."
+          "note": "Le balcon de l'empereur Maximilien Ier, achevé vers 1500 dans la vieille ville, couvert de 2 657 tuiles de cuivre doré. De là, le couple impérial regardait fêtes et tournois."
         },
         {
           "name": "La Nordkette",
-          "note": "Funiculaire puis téléphérique, et te voilà à 2 300 m, les sommets tout autour."
+          "note": "De la station Congrès, le funiculaire de la Hungerburg, aux gares signées Zaha Hadid, rejoint le téléphérique qui monte à la Seegrube puis au Hafelekar. Les sommets tout autour."
         },
         {
           "name": "Le tremplin du Bergisel",
-          "note": "Dessiné par Zaha Hadid, avec une vue plongeante sur la ville."
+          "note": "Dessiné par Zaha Hadid, il accueille chaque année une épreuve de la Tournée des quatre tremplins."
+        },
+        {
+          "name": "La Hofkirche",
+          "note": "L'église de la Cour abrite le cénotaphe de marbre noir de Maximilien Ier, entouré de grandes statues de bronze d'ancêtres et de héros. Andreas Hofer, héros du Tyrol, y est enterré."
         }
       ],
       "hidden": [
         {
           "name": "Le château d'Ambras",
-          "note": "Et sa chambre des merveilles, aussi curieuse que son nom le promet."
+          "note": "Sur les hauteurs d'Innsbruck, le château de l'archiduc Ferdinand II et sa chambre d'art et de merveilles, l'une des rares de la Renaissance encore à sa place d'origine. Et la salle espagnole."
+        },
+        {
+          "name": "Hall in Tirol",
+          "note": "À environ 5 km à l'est, la plus grande vieille ville intacte de l'ouest de l'Autriche. Sa monnaie y frappa en 1486 la première grande pièce d'argent d'Europe, le guldengroschen."
         }
       ],
-      "eat": "Les knödel (boulettes de pain) et un strudel aux pommes.",
-      "getAround": "Tram et bus, avec une carte touristique qui inclut les remontées.",
-      "tip": "L'hiver, tu peux rejoindre plusieurs stations de ski en bus, directement depuis le centre.",
+      "eat": "Les speckknödel, boulettes de pain au lard typiques du Tyrol, et un apfelstrudel, feuilleté aux pommes, cannelle et raisins secs.",
+      "getAround": "Tram et bus en ville. Pour la montagne, le funiculaire de la Hungerburg part du centre et rejoint le téléphérique de la Nordkette.",
+      "tip": "En montagne, vérifie la météo, l'enneigement et le risque d'avalanche avant de partir, et prends une assurance : les secours y sont payants.",
       "photo": {
         "src": "/images/destinations/autriche/innsbruck.jpg",
         "alt": "Les façades colorées au bord de l'Inn devant les sommets enneigés, à Innsbruck",
@@ -297,6 +324,7 @@
     },
     {
       "slug": "wachau",
+      "index": true,
       "name": "La Wachau (Melk, Dürnstein, Krems)",
       "nights": "1 à 2 nuits",
       "for": [
@@ -308,30 +336,34 @@
       "see": [
         {
           "name": "L'abbaye de Melk",
-          "note": "Une abbaye bénédictine fondée au XIe siècle, chef-d'œuvre baroque qui domine le Danube."
+          "note": "Une abbaye bénédictine fondée au XIe siècle, rebâtie en style baroque au XVIIIe, sur un éperon rocheux au-dessus du Danube. Sa bibliothèque garde de rares manuscrits médiévaux."
         },
         {
           "name": "Dürnstein",
-          "note": "La tour bleue de son église abbatiale est l'un des symboles de la région. Au-dessus, les ruines du château où Richard Cœur de Lion fut retenu prisonnier."
+          "note": "La tour bleue de son église abbatiale se voit depuis le fleuve. Au-dessus, les ruines du château où Richard Cœur de Lion fut retenu prisonnier."
         },
         {
           "name": "Une croisière sur le Danube",
-          "note": "Plusieurs compagnies naviguent dans la vallée. Aucun pont ne franchit le fleuve sur ce tronçon : pour changer de rive, on prend le ferry."
+          "note": "Des bateaux naviguent dans la vallée, surtout de mai à septembre. Aucun pont ne franchit le fleuve dans la Wachau : pour changer de rive, on prend le bac."
+        },
+        {
+          "name": "Krems et Stein",
+          "note": "À l'est de la vallée, Krems, longtemps au centre du commerce du vin de la Wachau, et l'ancienne ville de Stein, avec sa porte de 1480, l'un des emblèmes de la ville."
         }
       ],
       "hidden": [
         {
           "name": "Les ruines du château d'Aggstein",
-          "note": "Perchées sur les hauteurs, au-dessus du Danube."
+          "note": "Sur la rive droite, perchées sur une crête rocheuse à quelque 300 mètres au-dessus du Danube."
         },
         {
           "name": "L'abbaye de Göttweig",
-          "note": "Une autre abbaye bénédictine, sur une colline près de Krems."
+          "note": "Une autre abbaye bénédictine, au sommet d'une colline entre bois et vignes, près de Krems. Son escalier impérial est un chef-d'œuvre du baroque autrichien."
         }
       ],
       "eat": "Les abricots de la vallée, aussi en liqueur, et les vins blancs des terrasses : grüner veltliner et riesling.",
-      "getAround": "Train depuis Vienne jusqu'à Melk ou Krems, puis bateau, vélo ou voiture le long du fleuve. En saison, une ligne locale longe la rive gauche.",
-      "tip": "Fais-la à vélo : une piste cyclable longe les deux rives, et les ferries te font passer de l'une à l'autre."
+      "getAround": "Train depuis Vienne jusqu'à Melk, sur la ligne de l'Ouest, ou jusqu'à Krems, puis bateau, vélo ou voiture le long du fleuve.",
+      "tip": "Fais-la à vélo : la piste du Danube longe les deux rives, et les bacs te font passer de l'une à l'autre."
     }
   ],
   "itineraries": [

@@ -177,37 +177,46 @@
     },
     {
       "slug": "melbourne-great-ocean-road",
+      "index": true,
       "name": "Melbourne et la Great Ocean Road",
       "nights": "5 nuits",
       "for": [
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "D'abord la capitale culturelle, ses ruelles couvertes de street art et ses cafés. Ensuite, l'une des plus belles routes côtières du monde, entre falaises ocre et vagues.",
-      "sleep": "À Fitzroy ou dans le CBD, puis à Apollo Bay et Port Campbell, le long de la côte.",
+      "summary": "Des ruelles couvertes de street art, des cafés et de grands musées, puis une route qui longe l'océan jusqu'aux piliers des Douze Apôtres. Deux visages du Victoria à enchaîner : Melbourne d'abord, la Great Ocean Road ensuite.",
+      "sleep": "À Fitzroy ou dans le CBD de Melbourne, puis à Lorne, Apollo Bay et Port Campbell, le long de la côte.",
       "see": [
         {
-          "name": "Les ruelles de Melbourne",
-          "note": "Street art et cafés à chaque coin de ruelle : flâne sans plan."
+          "name": "Les ruelles et Hosier Lane",
+          "note": "Melbourne est connue pour son street art. Hosier Lane, qui s'ouvre face à Federation Square, attire les curieux depuis la fin des années 1990 : flâne sans plan dans les ruelles voisines."
+        },
+        {
+          "name": "La National Gallery of Victoria",
+          "note": "Fondée en 1861, c'est le plus ancien musée d'art d'Australie. Les collections internationales sont sur St Kilda Road, l'art australien au Ian Potter Centre, sur Federation Square."
         },
         {
           "name": "Les Douze Apôtres",
-          "note": "Des piliers calcaires plantés dans l'océan, battus par les vagues. Le genre de vue qui te cloue sur place."
+          "note": "Des piliers de calcaire plantés dans l'océan, près de Port Campbell, sur la portion de côte surnommée la Shipwreck Coast. Le genre de vue qui te cloue sur place."
         },
         {
           "name": "Les koalas de Kennett River",
-          "note": "Ils se cachent dans les eucalyptus, juste au bord de la route. Lève les yeux !"
+          "note": "Ce petit village de la Great Ocean Road passe pour l'un des meilleurs endroits d'Australie où voir des koalas sauvages. Lève les yeux vers les arbres."
         }
       ],
       "hidden": [
         {
           "name": "Phillip Island",
-          "note": "Pour la parade des petits manchots au coucher du soleil, un moment d'une tendresse folle."
+          "note": "À environ 125 km au sud-est de Melbourne. Chaque soir au crépuscule, des centaines de petits manchots sortent de l'océan sous les yeux des visiteurs. Photos interdites pendant la parade."
+        },
+        {
+          "name": "Loch Ard Gorge",
+          "note": "Dans le parc national de Port Campbell, à quelques kilomètres des Douze Apôtres, une gorge qui porte le nom du clipper Loch Ard, naufragé ici en 1878 au bout de son voyage depuis l'Angleterre."
         }
       ],
-      "eat": "Un café de spécialité et une virée dans les marchés, comme le Queen Victoria Market.",
-      "getAround": "Tram gratuit dans le centre de Melbourne, voiture pour la côte.",
-      "tip": "Garde 3 jours pour la Great Ocean Road : la faire dans la journée, c'est passer à côté.",
+      "eat": "Un café dans l'un des nombreux cafés en terrasse de Melbourne, et une virée au Queen Victoria Market, le grand marché historique du centre.",
+      "getAround": "Le tram est gratuit dans le centre (Free Tram Zone, jusqu'aux Docklands et au Queen Victoria Market), sinon carte myki. Pour la Great Ocean Road, voiture de location : la route passe par Lorne, Apollo Bay et Port Campbell.",
+      "tip": "Envie de marcher ? Le Great Ocean Walk relie Apollo Bay aux Douze Apôtres par des sentiers côtiers, sur une centaine de kilomètres.",
       "photo": {
         "src": "/images/destinations/australie/melbourne-great-ocean-road.jpg",
         "alt": "Falaises ocre et vagues sur la côte des Douze Apôtres, le long de la Great Ocean Road",
@@ -220,32 +229,46 @@
     },
     {
       "slug": "uluru",
+      "index": true,
       "name": "Uluru et le Centre rouge",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Le monolithe sacré des Anangu embrasé au soleil couchant, les dômes de Kata Tjuta et le canyon de Kings Canyon. Le cœur rouge du pays, brut et magnétique.",
-      "sleep": "À Yulara (Ayers Rock Resort), le seul hébergement près du parc.",
+      "summary": "Le rocher sacré des Anangu qui rougeoie à l'aube et au coucher du soleil, les dômes de Kata Tjuta et le canyon de Kings Canyon. Le cœur rouge de l'Australie, à rejoindre en avion jusqu'à Yulara ou Alice Springs.",
+      "sleep": "À Yulara, juste à l'extérieur du parc : on ne peut pas dormir à l'intérieur. Alice Springs sert de base pour les West MacDonnell Ranges.",
       "see": [
         {
           "name": "Uluru au coucher du soleil",
-          "note": "On le contemple, on ne le grimpe pas : l'ascension est interdite depuis 2019. Regarde-le s'embraser."
+          "note": "Le rocher semble changer de couleur au fil de la journée et s'embrase à l'aube et au coucher du soleil. On le contemple, on ne le grimpe pas : l'ascension est interdite depuis octobre 2019."
+        },
+        {
+          "name": "La Base Walk d'Uluru",
+          "note": "Une marche tout autour du rocher, l'une des meilleures façons de le découvrir de près. D'autres sentiers plus courts, comme Kuniya et Mala, partent aussi de sa base."
         },
         {
           "name": "La vallée des Vents à Kata Tjuta",
-          "note": "Une randonnée à faire tôt le matin, quand la lumière est douce sur les dômes."
+          "note": "L'une des deux marches qui entrent au cœur des trente-six dômes de Kata Tjuta, à l'ouest d'Uluru. Elle peut fermer pour raison de sécurité, notamment en cas de forte chaleur."
         },
         {
           "name": "Le Kings Canyon Rim Walk",
-          "note": "Une boucle tout autour du canyon, vertigineuse."
+          "note": "Dans le parc de Watarrka, une boucle d'environ six kilomètres qui suit le bord du canyon. En chemin, le Garden of Eden, un point d'eau permanent et sacré : on y passe, on ne s'y baigne pas."
         }
       ],
-      "hidden": [],
-      "eat": "Un dîner sous les étoiles, comme ceux proposés à Yulara.",
-      "getAround": "Vol vers Ayers Rock ou Alice Springs, puis voiture.",
-      "tip": "Mets ton réveil très tôt pour randonner : l'après-midi, la chaleur fait fermer certains sentiers.",
+      "hidden": [
+        {
+          "name": "Le centre culturel d'Uluru-Kata Tjuta",
+          "note": "Sur la route d'Uluru, il présente le Tjukurpa, la loi et le savoir des Anangu, leur art et leur mode de vie. Les explications existent aussi en français."
+        },
+        {
+          "name": "Les West MacDonnell Ranges",
+          "note": "À l'ouest d'Alice Springs, une longue chaîne de montagnes semée de gorges, comme Simpsons Gap et Standley Chasm. Le Larapinta Trail la suit d'est en ouest."
+        }
+      ],
+      "eat": "La viande de kangourou, que l'on trouve partout en Australie, et les saveurs du bush, comme le quandong ou la tomate du bush, des fruits de l'outback.",
+      "getAround": "Vol vers l'aéroport d'Ayers Rock, à côté de Yulara, ou vers Alice Springs, puis voiture. Les distances sont grandes : Kings Canyon est à plus de trois cents kilomètres d'Alice Springs.",
+      "tip": "Randonne tôt et évite les heures les plus chaudes : certains sentiers, comme la vallée des Vents, ferment en cas de forte chaleur. Emporte toujours de l'eau.",
       "photo": {
         "src": "/images/destinations/australie/uluru.jpg",
         "alt": "Uluru embrasé par le soleil couchant",
@@ -258,37 +281,46 @@
     },
     {
       "slug": "queensland",
+      "index": true,
       "name": "Le Queensland (Cairns, Whitsundays)",
       "nights": "5 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "La Grande Barrière de corail, la forêt tropicale de Daintree et le sable blanc des Whitsundays. Oui, tout ça dans la même région.",
-      "sleep": "À Cairns, à Port Douglas et à Airlie Beach.",
+      "summary": "La Grande Barrière de corail, la forêt tropicale de Daintree et le sable blanc des Whitsundays : oui, tout ça dans la même région. Le nord tropical du Queensland se découvre depuis Cairns et Airlie Beach.",
+      "sleep": "À Cairns ou à Port Douglas, plus au nord, et à Airlie Beach pour les îles Whitsunday.",
       "see": [
         {
           "name": "La Grande Barrière de corail",
-          "note": "En snorkeling ou en plongée au départ de Cairns, pour un monde de couleurs sous l'eau."
+          "note": "Classée à l'Unesco depuis 1981, elle se découvre surtout autour de Cairns et des îles Whitsunday. Masque et tuba, ou plongée, pour un monde de couleurs sous l'eau."
         },
         {
           "name": "La forêt de Daintree",
-          "note": "La plus ancienne forêt tropicale du monde, rien que ça. Un vrai bain de verdure."
+          "note": "Une forêt tropicale très ancienne, en grande partie classée à l'Unesco avec les Wet Tropics du Queensland. Rivières, gorges et cascades : un vrai bain de verdure."
         },
         {
           "name": "Whitehaven Beach",
-          "note": "Un sable de silice si blanc et si éclatant qu'il en paraît irréel."
+          "note": "Sur Whitsunday Island, un sable presque pur en silice, d'un blanc éclatant. On y va en bateau, en hydravion ou en hélicoptère depuis Airlie Beach ou Hamilton Island."
+        },
+        {
+          "name": "Kuranda",
+          "note": "Un village entouré de forêt tropicale, au bord de l'Atherton Tableland. On y monte depuis Cairns en train panoramique à travers le parc national de Barron Gorge, retour en téléphérique."
         }
       ],
       "hidden": [
         {
           "name": "Cape Tribulation",
-          "note": "L'endroit magique où la forêt vient rencontrer le récif."
+          "note": "Dans le parc national de Daintree, la forêt tropicale descend jusqu'aux plages de sable blanc, avec des récifs coralliens juste au large. L'endroit où la forêt rencontre le récif."
+        },
+        {
+          "name": "Mossman Gorge",
+          "note": "Sur la terre des Kuku Yalanji, la rivière Mossman a creusé une gorge dans le parc national de Daintree, à quelques dizaines de kilomètres au nord de Cairns."
         }
       ],
-      "eat": "Des fruits tropicaux bien juteux et les crevettes du Queensland.",
-      "getAround": "Vols intérieurs, voiture ou bus.",
-      "tip": "D'octobre à mai, ce sont les méduses qui décident : combinaison de protection obligatoire pour te baigner.",
+      "eat": "Les fruits tropicaux cultivés dans le nord, comme la mangue et la banane, et un lamington, gâteau enrobé de chocolat et de noix de coco né dans le Queensland.",
+      "getAround": "Vols intérieurs vers Cairns ou les Whitsundays, puis voiture ou bus. Pour le récif et Whitehaven, bateau depuis Cairns ou Airlie Beach.",
+      "tip": "Des méduses dangereuses vivent dans les eaux côtières du nord à certaines saisons : baigne-toi sur les plages surveillées, entre les drapeaux, et dans les filets anti-méduses.",
       "photo": {
         "src": "/images/destinations/australie/queensland.jpg",
         "alt": "Le sable blanc de Whitehaven Beach, dans les îles Whitsunday",
@@ -301,44 +333,50 @@
     },
     {
       "slug": "tasmanie",
+      "index": true,
       "name": "La Tasmanie (Hobart, Cradle Mountain, Freycinet)",
       "nights": "5 à 6 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des montagnes sauvages, des baies turquoise et une petite capitale pleine de caractère : la Tasmanie, c'est l'Australie côté nature brute. Garde-lui au moins une semaine, en voiture, au départ de Hobart.",
+      "summary": "Des montagnes sauvages, des baies turquoise et une petite capitale pleine de caractère : la Tasmanie, c'est l'Australie côté nature brute. Fais-en le tour en voiture, au départ de Hobart ou de Launceston.",
       "sleep": "À Hobart pour le sud, à Coles Bay près de Freycinet, et autour de Cradle Mountain pour le centre de l'île.",
       "see": [
         {
           "name": "Hobart et Salamanca Place",
-          "note": "Une rangée d'entrepôts en grès du XIXe siècle, devenus galeries, bars et restaurants. Le samedi, le marché de Salamanca s'installe tout le long."
+          "note": "Une rangée d'entrepôts en grès des années 1830, devenus galeries, bars et restaurants. Le samedi, le marché de Salamanca s'installe tout le long."
         },
         {
           "name": "Freycinet et Wineglass Bay",
-          "note": "Sur la côte est, les pics de granit des Hazards veillent sur la courbe parfaite de Wineglass Bay. Le paysage emblématique de l'île."
+          "note": "Sur la côte est, les pics de granit des Hazards veillent sur la courbe de Wineglass Bay. L'un des paysages les plus connus de l'île."
         },
         {
           "name": "Cradle Mountain",
-          "note": "Au cœur d'une zone de nature sauvage classée par l'Unesco, c'est là que commence l'Overland Track. Ouvre l'œil : les wombats sont chez eux."
+          "note": "Au cœur d'une zone de nature sauvage classée par l'Unesco, près du lac Dove. C'est dans ce parc que commence le plus souvent l'Overland Track. Ouvre l'œil : les wombats sont chez eux."
+        },
+        {
+          "name": "Le mont Wellington (kunanyi)",
+          "note": "Le mont qui domine Hobart, à 1 271 m. Une route monte au sommet, d'où l'on voit la ville et l'estuaire de la Derwent. Il y neige souvent de mai à octobre."
         }
       ],
       "hidden": [
         {
           "name": "Le MONA",
-          "note": "Le musée d'art ancien et moderne de Hobart, devenu en peu de temps l'attraction phare de la Tasmanie. Déroutant, et c'est voulu."
+          "note": "Le musée d'art ancien et moderne de David Walsh, sur la péninsule de Berriedale, est vite devenu le site le plus visité de Tasmanie. La plupart des visiteurs y arrivent en ferry par la Derwent."
         },
         {
           "name": "Port Arthur",
-          "note": "Un ancien bagne inscrit au patrimoine mondial, pour comprendre l'histoire des forçats envoyés en Australie."
+          "note": "Un ancien bagne particulièrement dur, inscrit au patrimoine mondial, pour comprendre l'histoire des forçats envoyés en Australie."
         }
       ],
-      "eat": "Les produits de la mer, saumon et huîtres en tête, les pommes de « l'île aux pommes » et les vins des vignobles de l'île.",
-      "getAround": "En avion jusqu'à Hobart ou Launceston, ou en ferry avec le Spirit of Tasmania depuis le continent. Sur place, la voiture est presque indispensable.",
-      "tip": "Si tu veux traverser avec ta voiture ou ton van, réserve le ferry Spirit of Tasmania bien à l'avance."
+      "eat": "Les pommes de « l'île aux pommes », la tourte aux Saint-Jacques (scallop pie), le miel de leatherwood et les vins de climat frais, pinot noir et bulles en tête.",
+      "getAround": "En avion jusqu'à Hobart ou Launceston, ou en ferry de nuit avec ta voiture, de Geelong à Devonport, à travers le détroit de Bass. Sur place, une voiture permet de relier les parcs.",
+      "tip": "Le ferry qui traverse le détroit de Bass embarque les véhicules : si tu veux venir avec ta voiture ou ton van, réserve bien à l'avance."
     },
     {
       "slug": "brisbane-gold-coast",
+      "index": true,
       "name": "Brisbane et la Gold Coast",
       "nights": "3 à 4 nuits",
       "for": [
@@ -350,33 +388,38 @@
       "see": [
         {
           "name": "South Bank et le fleuve",
-          "note": "Des parcs au bord de la Brisbane River, la Gallery of Modern Art (GOMA) et la vue sur le Story Bridge. Le cœur vivant de la ville."
+          "note": "Sur la rive sud de la Brisbane River, face au centre, des parcs, une plage artificielle en forme de lagon et le Queensland Cultural Centre, avec la Gallery of Modern Art (GOMA)."
         },
         {
           "name": "Les plages de la Gold Coast",
-          "note": "Surfers Paradise et ses voisines sont connues pour le surf. Planche ou serviette, tu choisis."
+          "note": "Surfers Paradise, Burleigh Heads, Coolangatta : la Gold Coast est connue pour ses spots de surf. Planche ou serviette, tu choisis."
         },
         {
           "name": "Les parcs d'attractions",
           "note": "Dreamworld, Sea World, Warner Bros. Movie World, Wet'n'Wild : de quoi occuper toute une famille plusieurs jours."
+        },
+        {
+          "name": "North Stradbroke Island",
+          "note": "Minjerribah pour les Aborigènes, Straddie pour les habitants : une île de la baie de Moreton, accessible seulement en ferry depuis Cleveland. Point Lookout et ses plages de surf côté océan."
         }
       ],
       "hidden": [
         {
           "name": "Le Lone Pine Koala Sanctuary",
-          "note": "Un sanctuaire de koalas fondé dans les années vingt, dans la banlieue de Brisbane. On y croise aussi kangourous et wombats."
+          "note": "Un sanctuaire de koalas fondé en 1927 à Fig Tree Pocket, dans la banlieue de Brisbane. On y croise aussi kangourous en liberté et wombats, et on peut y aller en bateau par le fleuve."
         },
         {
           "name": "Le parc national de Lamington",
-          "note": "Dans l'arrière-pays de la Gold Coast, des montagnes couvertes de forêt tropicale, loin de l'agitation des plages."
+          "note": "Dans l'arrière-pays de la Gold Coast, à la frontière de la Nouvelle-Galles du Sud, une forêt tropicale classée à l'Unesco parmi les forêts humides du Gondwana, et des centaines de cascades."
         }
       ],
       "eat": "Les Moreton Bay bugs, des crustacés qui doivent leur nom à la baie de Brisbane.",
       "getAround": "Le train relie Brisbane, son aéroport et la Gold Coast, avec une correspondance vers le tramway G:link à Helensvale. À Brisbane, les ferries CityCat glissent sur le fleuve.",
-      "tip": "Pour une vue sur toute la ville, monte au belvédère du mont Coot-tha, de préférence en fin de journée."
+      "tip": "Pour une vue sur presque tout Brisbane, monte au belvédère du mont Coot-tha, de préférence en fin de journée. Le jardin botanique est à son pied."
     },
     {
       "slug": "perth-australie-occidentale",
+      "index": true,
       "name": "Perth et l'Australie-Occidentale",
       "nights": "3 à 4 nuits",
       "for": [
@@ -388,33 +431,38 @@
       "see": [
         {
           "name": "Kings Park",
-          "note": "Un immense parc perché au-dessus de la ville, avec vue sur la rivière Swan et les tours du centre. Son jardin botanique rassemble la flore de l'Australie-Occidentale."
+          "note": "Un immense parc perché au-dessus de la ville, avec vue sur la rivière Swan et les tours du centre. Son jardin botanique présente quelque deux mille espèces de la flore d'Australie-Occidentale."
         },
         {
           "name": "Rottnest Island",
-          "note": "Une île interdite aux voitures privées, à rejoindre en ferry depuis Perth ou Fremantle puis à parcourir à vélo. C'est l'un des rares endroits où vivent les quokkas."
+          "note": "Une île interdite aux voitures privées, à rejoindre en ferry depuis Perth, Fremantle ou Hillarys puis à parcourir à vélo. C'est l'un des rares endroits où vivent les quokkas."
         },
         {
           "name": "Fremantle",
-          "note": "Le port de Perth, à l'embouchure de la Swan, avec ses rues victoriennes, ses vieux marchés et sa prison bâtie par des forçats, classée à l'Unesco."
+          "note": "Le port de Perth, à l'embouchure de la Swan, avec ses rues victoriennes, ses marchés ouverts en 1897 et sa prison bâtie par des forçats, classée à l'Unesco."
+        },
+        {
+          "name": "Cottesloe Beach",
+          "note": "Une plage sur l'océan Indien, accessible en train, où les récifs au large rendent la baignade plutôt sûre. Elle accueille aussi l'exposition en plein air Sculpture by the Sea."
         }
       ],
       "hidden": [
         {
           "name": "Les Pinnacles",
-          "note": "Dans le parc national de Nambung, au nord-ouest de Perth, des milliers de colonnes de calcaire dressées dans le sable jaune. Un décor étrange."
+          "note": "Dans le parc national de Nambung, à environ 200 km au nord-ouest de Perth, des milliers de colonnes de calcaire dressées dans le sable. Un décor étrange."
         },
         {
           "name": "Margaret River",
-          "note": "Au sud de Perth, une grande région viticole, des spots de surf réputés et des grottes ouvertes au public."
+          "note": "À près de 280 km au sud de Perth, une grande région viticole, des dizaines de spots de surf et six grottes ouvertes au public, dont Mammoth, Lake et Jewel Cave."
         }
       ],
-      "eat": "Les vins de Margaret River et la langouste de l'Ouest, pêchée le long des côtes de l'Australie-Occidentale.",
-      "getAround": "Trains, bus et ferries Transperth, avec des bus CAT gratuits dans le centre. Le train file jusqu'à Fremantle. Pour les Pinnacles et Margaret River, voiture de location.",
-      "tip": "Hors des villes, les distances sont longues et les stations-service rares : fais le plein souvent et évite de rouler la nuit."
+      "eat": "Les vins de Margaret River et la langouste de l'Ouest, pêchée le long des côtes de l'Australie-Occidentale, de Hamelin Bay au North West Cape.",
+      "getAround": "Trains, bus et ferries Transperth, avec les mêmes billets. Bus et trains sont gratuits dans le centre (Free Transit Zone). Le train file jusqu'à Fremantle. Pour les Pinnacles et Margaret River, voiture de location.",
+      "tip": "Hors des villes, les distances sont longues : évalue-les de façon réaliste et évite de rouler la nuit, à cause des animaux sur la route."
     },
     {
       "slug": "adelaide-kangaroo-island",
+      "index": true,
       "name": "Adélaïde et Kangaroo Island",
       "nights": "3 à 4 nuits",
       "for": [
@@ -426,15 +474,19 @@
       "see": [
         {
           "name": "Le marché central d'Adélaïde",
-          "note": "L'un des plus anciens marchés d'Australie, en plein centre. Fruits, fromages, poissons, pains : c'est là que bat le cœur gourmand de la ville."
+          "note": "L'un des plus anciens marchés d'Australie, ouvert en 1869 en plein centre. Fruits, fromages, poissons, pains : c'est là que bat le cœur gourmand de la ville."
+        },
+        {
+          "name": "North Terrace",
+          "note": "Sur le côté nord de cette grande avenue s'alignent la galerie d'art d'Australie-Méridionale, le musée, la bibliothèque d'État et, tout au bout, le jardin botanique."
         },
         {
           "name": "Seal Bay",
-          "note": "Sur Kangaroo Island, des balades guidées par des rangers au milieu des lions de mer australiens, la grande fierté de l'île."
+          "note": "Sur Kangaroo Island, des balades guidées par des rangers au milieu des lions de mer australiens qui se reposent sur la plage."
         },
         {
           "name": "Le parc national de Flinders Chase",
-          "note": "À l'extrémité ouest de l'île, le parc le plus connu, avec les Remarkable Rocks et l'arche de l'Admiral's Arch, face à la mer."
+          "note": "À l'extrémité ouest de l'île, le parc le plus connu, avec les Remarkable Rocks et l'arche de l'Admirals Arch, face à la mer."
         }
       ],
       "hidden": [
@@ -447,12 +499,13 @@
           "note": "Dans les Adelaide Hills, le plus ancien village allemand encore debout en Australie, fondé par des luthériens venus de Prusse."
         }
       ],
-      "eat": "Les vins de la Barossa, shiraz en tête, les pains et charcuteries de tradition allemande, et le miel de Kangaroo Island, produit par des abeilles de Ligurie.",
-      "getAround": "Ferry depuis Cape Jervis ou vol jusqu'à Kingscote pour Kangaroo Island, une île vaste où la voiture est utile. À Adélaïde, un tramway mène à la plage de Glenelg.",
-      "tip": "En été, renseigne-toi sur le risque de feux de brousse avant de partir : les incendies de 2019-2020 ont brûlé une grande partie de Kangaroo Island."
+      "eat": "Les vins de la Barossa, shiraz en tête, les pains et charcuteries de tradition allemande, et le miel de Kangaroo Island, terre d'une population pure d'abeilles de Ligurie.",
+      "getAround": "Ferry entre Cape Jervis et Penneshaw ou vol jusqu'à Kingscote pour Kangaroo Island, une île vaste où la voiture est utile. À Adélaïde, un tramway mène à la plage de Glenelg.",
+      "tip": "En été, renseigne-toi sur le risque de feux de brousse avant de partir : les incendies de 2019-2020 ont brûlé plus de la moitié de Kangaroo Island."
     },
     {
       "slug": "darwin-kakadu",
+      "index": true,
       "name": "Darwin et Kakadu",
       "nights": "3 à 4 nuits",
       "for": [
@@ -464,7 +517,7 @@
       "see": [
         {
           "name": "L'art rupestre d'Ubirr et de Burrunguy",
-          "note": "Ces sites de Kakadu, classé à l'Unesco, sont reconnus pour leurs peintures aborigènes, dont certaines pourraient remonter à vingt mille ans."
+          "note": "Ces sites de Kakadu, classé à l'Unesco, sont reconnus pour leurs peintures aborigènes, dont certaines ont jusqu'à vingt mille ans."
         },
         {
           "name": "Le billabong de Yellow Water",
@@ -472,7 +525,11 @@
         },
         {
           "name": "Le parc national de Litchfield",
-          "note": "Plus près de Darwin, des cascades comme Florence Falls et Wangi Falls, des bassins de baignade quand l'eau le permet et de curieuses termitières alignées nord-sud."
+          "note": "À une centaine de kilomètres de Darwin, des cascades comme Florence Falls et Wangi Falls, des bassins de baignade quand l'eau le permet et des termitières alignées nord-sud."
+        },
+        {
+          "name": "Le musée et galerie d'art du Territoire du Nord",
+          "note": "À Fannie Bay, il retrace l'histoire de la région, du cyclone Tracy aux bateaux du Pacifique, expose l'art aborigène et Sweetheart, un crocodile célèbre pour attaquer les bateaux."
         }
       ],
       "hidden": [
@@ -482,12 +539,12 @@
         },
         {
           "name": "Jim Jim Falls et Twin Falls",
-          "note": "Les grandes chutes de Kakadu, au bout de pistes réservées aux 4x4."
+          "note": "Les grandes chutes de Kakadu, au bout d'une piste réservée aux 4x4 en saison sèche. En saison des pluies, on ne peut les voir que du ciel."
         }
       ],
       "eat": "Le laksa, une soupe de nouilles d'Asie du Sud-Est devenue le plat chéri de Darwin, reflet d'une ville très métissée.",
       "getAround": "Vol jusqu'à Darwin, ou le train Ghan depuis Adélaïde via Alice Springs. Puis voiture par l'Arnhem Highway jusqu'à Kakadu, et un 4x4 pour Jim Jim et Twin Falls.",
-      "tip": "Ne te baigne que là où c'est autorisé : crocodiles marins dans les rivières, méduses en mer d'octobre à mai. Vise la saison sèche."
+      "tip": "Ne te baigne que là où c'est autorisé : crocodiles marins dans les rivières, méduses dans les eaux côtières du nord à certaines saisons. Vise la saison sèche."
     }
   ],
   "itineraries": [
