@@ -149,46 +149,51 @@
   "cities": [
     {
       "slug": "rajasthan",
+      "index": true,
       "name": "Le Rajasthan (Jaipur, Jodhpur, Udaipur)",
       "nights": "6 à 8 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "La terre des maharajas : forts perchés, palais au bord des lacs, villes rose, bleue et blanche, et le désert du Thar en bonus. Le Rajasthan, c'est l'Inde des contes, à parcourir sans te presser.",
+      "summary": "La terre des maharajas : forts perchés, palais au bord des lacs, villes rose, bleue et blanche, et le désert du Thar autour de Jaisalmer. Le Rajasthan, c'est l'Inde des contes, à parcourir sans te presser.",
       "story": [
-        "Voici la terre des maharajas, l'Inde des contes, à parcourir sans te presser : forts perchés, palais au bord des lacs, villes rose, bleue et blanche, et le désert du Thar en bonus. À Jaipur, le fort d'Amber est spectaculaire, et le palais des Vents complète la découverte de la ville.",
-        "À Jodhpur, le fort de Mehrangarh domine la ville bleue de toute sa hauteur : là-haut, la vue sur les toits est folle. Puis direction Udaipur et le lac Pichola, où le City Palace se reflète dans l'eau au coucher du soleil. Un moment magique.",
-        "Loin des foules, Bundi se découvre en flânant : une petite ville de puits à degrés et de fresques. Et au fort de Kumbhalgarh, une muraille de 36 km serpente à perte de vue dans les collines."
+        "Bienvenue sur la terre des maharajas, l'Inde des contes, à parcourir sans te presser. À une dizaine de km de Jaipur, le fort d'Amber, classé à l'Unesco, domine le lac Maota et cache le Sheesh Mahal, son palais aux mosaïques de miroirs. De retour en ville, le palais des Vents dresse sa façade de grès rose.",
+        "À Jodhpur, le fort de Mehrangarh se dresse sur sa colline au centre de la ville, au-dessus des maisons bleues de la vieille ville. Son musée garde palanquins, howdahs et costumes royaux. Udaipur, la ville des lacs, qu'on surnomme aussi la ville blanche, aligne sur la rive est du lac Pichola le City Palace, une suite de palais bâtis à partir du XVIe siècle. Et en plein désert du Thar, le fort de Jaisalmer, le fort d'or de grès jaune, est encore habité : palais, temples jaïns et havelis s'y serrent derrière les remparts.",
+        "Pour sortir des grands axes, Bundi, la ville des puits à degrés, en compte des dizaines, dont le Raniji ki Baori, et des peintures de style rajput ornent les murs du palais de Taragarh. Sur la chaîne des Aravalli, le fort de Kumbhalgarh, lui aussi classé à l'Unesco, s'entoure d'une muraille continue de 36 km qui serpente dans les collines."
       ],
-      "sleep": "Dans des havelis, ces demeures traditionnelles transformées en hôtels pleins de charme.",
+      "sleep": "Dans les vieilles villes, en haveli, ces demeures traditionnelles dont certaines sont devenues des hôtels. À Udaipur, près du lac Pichola, et à Jaisalmer, dans la vieille ville.",
       "see": [
         {
-          "name": "Le fort d'Amber à Jaipur",
-          "note": "Un fort spectaculaire à Jaipur, avec en prime le palais des Vents à découvrir."
+          "name": "Le fort d'Amber et le palais des Vents, à Jaipur",
+          "note": "Sur sa colline au-dessus du lac Maota, à une dizaine de km de Jaipur, le fort d'Amber, classé à l'Unesco, cache le Sheesh Mahal et ses mosaïques de miroirs. En ville, le palais des Vents et sa façade de grès rose."
         },
         {
           "name": "Le fort de Mehrangarh à Jodhpur",
-          "note": "Il domine la ville bleue de toute sa hauteur. Là-haut, la vue sur les toits est folle."
+          "note": "Il se dresse sur sa colline au centre de Jodhpur, la ville bleue, ainsi nommée pour les maisons de sa vieille ville. Son musée garde palanquins, howdahs et costumes royaux."
         },
         {
           "name": "Le lac Pichola à Udaipur",
-          "note": "Le City Palace qui se reflète dans le lac au coucher du soleil : un moment magique."
+          "note": "Sur sa rive est s'étire le City Palace, une suite de palais bâtis à partir du XVIe siècle. Udaipur, la ville des lacs, est aussi surnommée la ville blanche."
+        },
+        {
+          "name": "Le fort de Jaisalmer",
+          "note": "En plein désert du Thar, ce fort de grès jaune classé à l'Unesco, surnommé le fort d'or, est encore habité. Derrière ses remparts : un palais, des temples jaïns et des havelis."
         }
       ],
       "hidden": [
         {
           "name": "Bundi",
-          "note": "Une petite ville de puits à degrés et de fresques, où l'on flâne loin des foules."
+          "note": "Surnommée la ville des puits à degrés, elle en compte des dizaines, dont le Raniji ki Baori. Des peintures de style rajput ornent les murs du palais de Taragarh."
         },
         {
           "name": "Le fort de Kumbhalgarh",
-          "note": "Une muraille de 36 km qui serpente à perte de vue dans les collines."
+          "note": "Sur la chaîne des Aravalli, ce fort classé à l'Unesco s'entoure d'une muraille continue de 36 km qui serpente dans les collines."
         }
       ],
-      "eat": "Le dal baati churma et le laal maas, un curry d'agneau bien épicé.",
-      "getAround": "Voiture avec chauffeur, ou trains de nuit entre les villes.",
-      "tip": "Négocie le prix du rickshaw avant de monter, ou passe par une application de VTC.",
+      "eat": "Le dal baati churma, lentilles servies avec des boules de pain baati et du churma sucré au ghee. Le laal maas, curry de mouton relevé aux piments rouges de Mathania. Et le ker sangri, baies et haricots du désert séchés.",
+      "getAround": "Voiture avec chauffeur d'une ville à l'autre, ou train : Jaipur, Jodhpur, Udaipur et Jaisalmer ont chacune leur gare. En ville, rickshaws et marche dans les vieux quartiers.",
+      "tip": "Méfie-toi des vendeurs de bijoux et de pierres précieuses : France Diplomatie signale des escroqueries, surtout au Rajasthan. Négocie le prix du rickshaw avant de monter.",
       "photo": {
         "src": "/images/destinations/inde/rajasthan.jpg",
         "alt": "Le City Palace d'Udaipur au bord du lac Pichola",
@@ -201,41 +206,51 @@
     },
     {
       "slug": "agra-delhi",
+      "index": true,
       "name": "Delhi et Agra",
       "nights": "3 nuits",
       "for": [
         "technofluenceur",
         "experimentateur"
       ],
-      "summary": "Une capitale qui fourmille de vie, et le Taj Mahal, le monument le plus célèbre de l'Inde, posé au bout de ses jardins. Deux visages de l'Inde à enchaîner, entre bazars bouillonnants et icône absolue.",
+      "summary": "Une capitale qui fourmille de vie, et le Taj Mahal, classé à l'Unesco, posé au bout de son jardin moghol. Deux visages de l'Inde à enchaîner, entre bazars bouillonnants et grands monuments moghols.",
       "story": [
-        "Une capitale qui fourmille de vie, puis une icône absolue : deux visages de l'Inde à enchaîner. À Delhi, plonge dans la vieille ville, entre la Jama Masjid et le bazar de Chandni Chowk, où ça grouille de vie de tous côtés. Pour souffler ensuite, file au tombeau d'Humayun, le modèle du Taj Mahal, en bien plus calme. Tu l'auras presque pour toi.",
-        "À Agra, le Taj Mahal, le monument le plus célèbre de l'Inde, se dresse au bout de ses jardins. Vois-le s'éveiller au lever du soleil, quand la première lumière le caresse, et note qu'il est fermé le vendredi. Depuis les remparts du fort Rouge d'Agra, tu l'aperçois au loin."
+        "Deux visages de l'Inde s'enchaînent ici : une capitale qui fourmille de vie, puis les grands monuments moghols. À Delhi, plonge dans la vieille ville : la Jama Masjid, bâtie en 1650, et le bazar de Chandni Chowk, l'un des plus anciens marchés de la ville, où ça grouille de vie de tous côtés. Au sud, à Mehrauli, le Qutb Minar, minaret de grès rouge et gris du sultanat de Delhi, se dresse au milieu de ruines classées à l'Unesco, avec la mosquée Quwwat-ul-Islam et son pilier de fer.",
+        "À Agra, le Taj Mahal se dresse au bout de son grand jardin moghol, le charbagh. Vois-le s'éveiller au lever du soleil, et retiens qu'il est fermé le vendredi. À 2,5 km de là, le fort Rouge d'Agra, en grès rouge et classé à l'Unesco, est celui d'Akbar : Shah Jahan, déchu, y fut assigné à résidence avec vue sur le Taj Mahal, qu'on aperçoit encore depuis ses remparts.",
+        "Pour souffler, file au tombeau d'Humayun, à Nizamuddin, au bord de la Yamuna. Classé à l'Unesco, il a inspiré les jardins et le plan du Taj Mahal, et il est bien plus calme. À Agra, sur la rive est de la Yamuna, le tombeau d'Itimad-ud-Daulah, surnommé le « bébé Taj », annonce par ses incrustations de pierres dans le marbre le décor de son illustre voisin."
       ],
-      "sleep": "À Delhi, dans le sud (Hauz Khas), puis une nuit à Agra.",
+      "sleep": "À Delhi, dans le sud, autour de Hauz Khas, desservi par le métro. Puis une nuit à Agra, pour être au Taj Mahal dès le lever du soleil.",
       "see": [
         {
           "name": "Le Taj Mahal",
-          "note": "Vois-le s'éveiller au lever du soleil, quand la première lumière le caresse. Attention, il est fermé le vendredi."
+          "note": "Le mausolée se dresse au bout d'un grand jardin moghol, le charbagh. Vois-le s'éveiller au lever du soleil. Attention, il est fermé le vendredi."
         },
         {
           "name": "Le fort Rouge d'Agra",
-          "note": "Ses remparts offrent une vue sur le Taj Mahal, au loin."
+          "note": "Le fort de grès rouge d'Akbar, classé à l'Unesco, à 2,5 km du Taj Mahal. Shah Jahan, déchu, y fut assigné à résidence avec vue sur le mausolée, qu'on aperçoit encore depuis ses remparts."
         },
         {
           "name": "La vieille Delhi",
-          "note": "La Jama Masjid et le bazar de Chandni Chowk : ça grouille de vie de tous côtés. Plonge dedans."
+          "note": "La Jama Masjid, bâtie en 1650, et le bazar de Chandni Chowk, l'un des plus anciens marchés de Delhi : ça grouille de vie de tous côtés. Plonge dedans."
+        },
+        {
+          "name": "Le Qutb Minar",
+          "note": "À Mehrauli, au sud de Delhi, un minaret de grès rouge et gris du sultanat de Delhi, au milieu de ruines classées à l'Unesco : la mosquée Quwwat-ul-Islam et son pilier de fer."
         }
       ],
       "hidden": [
         {
           "name": "Le tombeau d'Humayun",
-          "note": "Le modèle du Taj Mahal, à Delhi, en bien plus calme. Tu l'auras presque pour toi."
+          "note": "À Nizamuddin, au bord de la Yamuna, ce tombeau classé à l'Unesco a inspiré les jardins et le plan du Taj Mahal. En bien plus calme."
+        },
+        {
+          "name": "Le tombeau d'Itimad-ud-Daulah",
+          "note": "Sur la rive est de la Yamuna, à Agra, ce tombeau de marbre surnommé le « bébé Taj » annonce, par ses incrustations de pierres, le décor du Taj Mahal."
         }
       ],
-      "eat": "Les parathas de Chandni Chowk et le butter chicken de Delhi.",
-      "getAround": "Métro à Delhi ; train express Delhi-Agra (environ 2 h).",
-      "tip": "Achète tes billets du Taj Mahal en ligne pour éviter la file.",
+      "eat": "Les parathas de la Paranthe Wali Gali, une ruelle de Chandni Chowk, et le butter chicken, popularisé à Delhi.",
+      "getAround": "Métro à Delhi. Entre Delhi et Agra, des trains express comme le Gatimaan Express, au départ de la gare Hazrat Nizamuddin.",
+      "tip": "Achète tes billets du Taj Mahal en ligne, sur le site officiel. Dans les trains entre Agra et Delhi, les vols sont fréquents : garde un œil sur tes affaires.",
       "photo": {
         "src": "/images/destinations/inde/agra-delhi.jpg",
         "alt": "Le Taj Mahal et ses jardins, à Agra",
@@ -248,6 +263,7 @@
     },
     {
       "slug": "varanasi",
+      "index": true,
       "name": "Varanasi",
       "nights": "2 nuits",
       "for": [
@@ -256,10 +272,11 @@
       ],
       "summary": "La ville sacrée du Gange, avec ses ghâts, ses crémations et ses cérémonies du soir où les flammes dansent sur l'eau. Intense, bouleversante, inoubliable.",
       "story": [
-        "La ville sacrée du Gange, avec ses ghâts et ses crémations, est intense, bouleversante, inoubliable. Le moment fort, c'est la balade sur le Gange en barque à l'aube : tu glisses en silence le long des ghâts pendant que la ville s'éveille.",
-        "Le soir, rejoins le Dashashwamedh Ghat pour l'aarti, la cérémonie de feu, entre flammes, chants et ferveur. Et quand tu as besoin d'une parenthèse paisible, Sarnath, le lieu du premier sermon de Bouddha, se trouve à 10 km."
+        "Intense, bouleversante, inoubliable : la ville sacrée du Gange vit au rythme de ses ghâts et de ses crémations. Le moment fort, c'est la balade en barque à l'aube : tu glisses en silence le long des ghâts pendant que la ville s'éveille. Dans une ruelle de la vieille ville, le temple de Kashi Vishwanath, dédié à Shiva, est l'un des douze jyotirlingas, et un corridor le relie désormais aux ghâts.",
+        "Chaque soir au crépuscule, rejoins le Dashashwamedh Ghat : les prêtres y balancent leurs lampes au rythme des chants, c'est l'aarti, la cérémonie du feu. Pour une parenthèse paisible, file à Sarnath, à 10 km au nord-est, là où Bouddha donna son premier sermon. Le stupa de Dhamek s'y dresse, et le musée garde le chapiteau aux lions d'Ashoka.",
+        "Pour une autre ambiance, l'Assi Ghat, le plus au sud, marque le confluent de l'Assi et du Gange : chaque matin avant l'aube, le programme Subah-e-Banaras y mêle chants védiques, musique et yoga. En face du Tulsi Ghat, sur la rive est, le fort de Ramnagar, résidence des maharajas de Bénarès, abrite un musée de voitures anciennes, de palanquins, d'armes et une horloge astronomique."
       ],
-      "sleep": "Près des ghâts, pour vivre la ville au rythme du fleuve.",
+      "sleep": "Près des ghâts, pour vivre la ville au rythme du fleuve. Autour de l'Assi Ghat, au sud, l'ambiance est plus étudiante.",
       "see": [
         {
           "name": "Le Gange en barque à l'aube",
@@ -267,17 +284,30 @@
         },
         {
           "name": "L'aarti du soir",
-          "note": "La cérémonie de feu au Dashashwamedh Ghat, entre flammes, chants et ferveur."
+          "note": "Chaque soir au crépuscule, au Dashashwamedh Ghat, les prêtres balancent leurs lampes au rythme des chants : c'est l'aarti, la cérémonie du feu."
         },
         {
           "name": "Sarnath",
-          "note": "Le lieu du premier sermon de Bouddha, à 10 km. Une parenthèse paisible."
+          "note": "À 10 km au nord-est, le lieu du premier sermon de Bouddha, avec le stupa de Dhamek et un musée qui garde le chapiteau aux lions d'Ashoka. Une parenthèse paisible."
+        },
+        {
+          "name": "Le temple de Kashi Vishwanath",
+          "note": "Un temple de Shiva, l'un des douze jyotirlingas, dans une ruelle de la vieille ville. Un corridor le relie désormais aux ghâts du Gange."
         }
       ],
-      "hidden": [],
-      "eat": "Le lassi servi dans un pot en terre.",
-      "getAround": "À pied dans les ruelles, en barque sur le fleuve.",
-      "tip": "Ne photographie pas les crémations du Manikarnika Ghat.",
+      "hidden": [
+        {
+          "name": "L'Assi Ghat",
+          "note": "Le ghât le plus au sud, au confluent de l'Assi et du Gange. Chaque matin avant l'aube, le programme Subah-e-Banaras y réunit chants védiques, musique et yoga."
+        },
+        {
+          "name": "Le fort de Ramnagar",
+          "note": "Sur la rive est du Gange, face au Tulsi Ghat, la résidence des maharajas de Bénarès abrite un musée : voitures anciennes, palanquins, armes et une horloge astronomique."
+        }
+      ],
+      "eat": "Le lassi, servi dans un kulhar, un petit pot en terre cuite non vernie qu'on ne réutilise pas.",
+      "getAround": "À pied dans les ruelles, en barque sur le fleuve. En rickshaw pour rejoindre Sarnath.",
+      "tip": "Les vols sont fréquents dans les trains entre Varanasi et Delhi ou Calcutta, surtout en couchette : garde tes affaires près de toi.",
       "photo": {
         "src": "/images/destinations/inde/varanasi.jpg",
         "alt": "Barques sur le Gange devant les ghats de Varanasi",
@@ -290,6 +320,7 @@
     },
     {
       "slug": "kerala",
+      "index": true,
       "name": "Le Kerala",
       "nights": "5 nuits",
       "for": [
@@ -298,33 +329,42 @@
       ],
       "summary": "Le sud tropical, tout en douceur : backwaters en house-boat, plantations de thé accrochées aux montagnes et plages bordées de cocotiers. La fin de voyage parfaite pour ralentir.",
       "story": [
-        "Le sud tropical se vit tout en douceur : c'est la fin de voyage parfaite pour ralentir. Sur les backwaters d'Alleppey, en house-boat ou en canoë, laisse-toi porter au fil de l'eau, entre les cocotiers. Dans les montagnes de Munnar, les plantations de thé alignent des théiers vert tendre, accrochés à leurs flancs.",
-        "À Fort Kochi, flâne entre les filets de pêche chinois du rivage et le quartier colonial. Et pour finir sur le sable, Varkala déroule sa plage au pied de falaises rouges, face à la mer."
+        "Tout en douceur, le sud tropical est la fin de voyage parfaite pour ralentir. Autour d'Alappuzha, au bord du lac Vembanad, les house-boats, anciennes barges à riz, glissent sur les canaux des backwaters d'Alleppey : une nuit à bord, et tu vis au rythme de l'eau. Dans les Ghâts occidentaux, vers 1 600 m, Munnar est une ancienne colonie de planteurs entourée de jardins de thé, et tout près, le parc d'Eravikulam protège le tahr du Nilgiri.",
+        "Dans les terres, près de Thekkady et de Kumily, le parc de Periyar est une réserve de tigres et d'éléphants autour du lac Periyar, né d'un barrage à la fin du XIXe siècle. Sur la côte, Fort Kochi aligne ses filets de pêche chinois sur le rivage, et ses rues portent la marque des Portugais, des Hollandais et des Britanniques. L'église Saint-François y accueillit un temps la tombe de Vasco de Gama.",
+        "Pour finir au calme, Varkala étend sa plage au pied des falaises qui bordent la mer d'Oman, classées monument géologique national, sous le temple de Janardana Swami, dédié à Vishnou. Et à Kochi, dans le Jew Town de Mattancherry, la synagogue Paradesi, achevée en 1568, pose son sol de carreaux de porcelaine chinoise peints à la main sous des lustres de verre belges."
       ],
-      "sleep": "Une nuit en house-boat, puis Munnar et Fort Kochi.",
+      "sleep": "Une nuit en house-boat sur les backwaters, puis Munnar, Thekkady pour le parc de Periyar, et Fort Kochi.",
       "see": [
         {
           "name": "Les backwaters d'Alleppey",
-          "note": "En house-boat ou en canoë, laisse-toi porter au fil de l'eau, entre les cocotiers."
+          "note": "Autour d'Alappuzha, au bord du lac Vembanad, les house-boats, anciennes barges à riz, glissent sur les canaux. Une nuit à bord, et tu vis au rythme de l'eau."
         },
         {
           "name": "Les plantations de thé de Munnar",
-          "note": "Des théiers vert tendre, accrochés aux flancs des montagnes."
+          "note": "Vers 1 600 m dans les Ghâts occidentaux, une ancienne colonie de planteurs entourée de jardins de thé. Tout près, le parc d'Eravikulam protège le tahr du Nilgiri."
         },
         {
           "name": "Fort Kochi",
-          "note": "Les filets de pêche chinois sur le rivage et le quartier colonial, à parcourir en flânant."
+          "note": "Les filets de pêche chinois sur le rivage, des rues marquées par les Portugais, les Hollandais et les Britanniques, et l'église Saint-François, où Vasco de Gama fut un temps enterré."
+        },
+        {
+          "name": "Le parc de Periyar",
+          "note": "Près de Thekkady et de Kumily, une réserve de tigres et d'éléphants autour du lac Periyar, né d'un barrage à la fin du XIXe siècle."
         }
       ],
       "hidden": [
         {
           "name": "Varkala",
-          "note": "Une plage au pied de falaises rouges, face à la mer."
+          "note": "Une plage au pied des falaises qui bordent la mer d'Oman, classées monument géologique national. Au-dessus, le temple de Janardana Swami, dédié à Vishnou."
+        },
+        {
+          "name": "La synagogue Paradesi",
+          "note": "Dans le Jew Town de Mattancherry, à Kochi, une synagogue achevée en 1568, au sol de carreaux de porcelaine chinoise peints à la main, sous des lustres de verre belges."
         }
       ],
-      "eat": "Le poisson au lait de coco et les repas servis sur feuille de bananier.",
-      "getAround": "Chauffeur ou trains ; bateaux sur les backwaters.",
-      "tip": "Va voir une danse kathakali à Fort Kochi : un spectacle saisissant.",
+      "eat": "Le fish molee, poisson épicé à la noix de coco. L'appam, crêpe de riz fermenté au lait de coco, servie avec un ragoût. Et la sadya, repas végétarien servi sur feuille de bananier, surtout pour la fête d'Onam.",
+      "getAround": "Chauffeur ou trains ; bateaux et house-boats sur les backwaters.",
+      "tip": "La synagogue Paradesi ferme le vendredi, le samedi, le dimanche et les jours de fêtes juives : place ta visite de Mattancherry un autre jour.",
       "photo": {
         "src": "/images/destinations/inde/kerala.jpg",
         "alt": "Les backwaters du Kerala bordés de cocotiers",
@@ -337,6 +377,7 @@
     },
     {
       "slug": "bombay-et-goa",
+      "index": true,
       "name": "Bombay et Goa",
       "nights": "4 à 5 nuits",
       "for": [
@@ -345,15 +386,15 @@
       ],
       "summary": "Bombay vibre jour et nuit entre façades victoriennes, front de mer et cuisine de rue, puis Goa ralentit tout avec ses églises portugaises et ses plages. Un duo ville et mer pour découvrir l'ouest de l'Inde.",
       "story": [
-        "Bombay vibre jour et nuit entre façades victoriennes, front de mer et cuisine de rue, puis Goa ralentit tout. Commence par la porte de l'Inde, la grande arche face à la mer, puis prends le bateau vers l'île d'Elephanta et ses temples creusés dans la roche, dédiés à Shiva et classés à l'Unesco.",
-        "Une balade suffit ensuite pour parcourir toute l'histoire coloniale de Bombay : la gare Chhatrapati Shivaji, victorienne et classée à l'Unesco, puis le quartier de Fort et ses édifices gothiques et Art déco autour de l'Oval Maidan. À Goa, le Vieux-Goa, ancienne capitale de l'Inde portugaise classée à l'Unesco, aligne ses églises. La basilique du Bon Jésus y abrite le tombeau de saint François Xavier.",
+        "Bombay vibre jour et nuit entre façades victoriennes, front de mer et cuisine de rue, puis Goa ralentit tout. Commence par la porte de l'Inde, la grande arche face à la mer, puis prends le bateau vers l'île d'Elephanta et ses temples creusés dans la roche, dédiés à Shiva et classés à l'Unesco. Les grottes ferment le lundi.",
+        "Une balade suffit ensuite pour parcourir l'histoire coloniale de la ville : la gare Chhatrapati Shivaji, victorienne et classée à l'Unesco, puis le quartier de Fort et ses édifices gothiques et Art déco autour de l'Oval Maidan. Côté mer, Marine Drive longe la baie de Nariman Point à la plage de Chowpatty, réputée pour son bhel puri : la nuit, ses lampadaires lui valent le surnom de Collier de la reine. À Goa, le Vieux-Goa, ancienne capitale de l'Inde portugaise classée à l'Unesco, aligne ses églises, et la basilique du Bon Jésus abrite le tombeau de saint François Xavier.",
         "Pour un coin de Bombay hors du temps, monte sur la colline de Malabar Hill voir le bassin de Banganga, un ancien bassin sacré au cœur d'un ensemble de temples. Dans l'est de Goa, les chutes de Dudhsagar tombent sur plusieurs étages, au milieu des forêts des Ghâts occidentaux."
       ],
       "sleep": "À Bombay, dans le sud de la ville, autour de Colaba et du quartier de Fort. À Goa, au nord (Calangute, Baga) pour l'animation, ou au sud vers Palolem pour plus de calme.",
       "see": [
         {
           "name": "La porte de l'Inde et les grottes d'Elephanta",
-          "note": "La grande arche face à la mer, puis le bateau vers l'île d'Elephanta et ses temples creusés dans la roche, dédiés à Shiva et classés à l'Unesco."
+          "note": "La grande arche face à la mer, puis le bateau vers l'île d'Elephanta et ses temples creusés dans la roche, dédiés à Shiva et classés à l'Unesco. Les grottes ferment le lundi."
         },
         {
           "name": "La gare Chhatrapati Shivaji et le quartier de Fort",
@@ -362,6 +403,10 @@
         {
           "name": "Les églises du Vieux-Goa",
           "note": "L'ancienne capitale de l'Inde portugaise, classée à l'Unesco. La basilique du Bon Jésus abrite le tombeau de saint François Xavier."
+        },
+        {
+          "name": "Marine Drive",
+          "note": "Ce boulevard de bord de mer longe la baie de Nariman Point à la plage de Chowpatty, réputée pour son bhel puri. La nuit, ses lampadaires lui valent le surnom de Collier de la reine."
         }
       ],
       "hidden": [
@@ -380,6 +425,7 @@
     },
     {
       "slug": "tamil-nadu",
+      "index": true,
       "name": "Le Tamil Nadu et Pondichéry (Chennai, Mahabalipuram)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -388,11 +434,11 @@
       ],
       "summary": "Des temples sculptés face à la mer, des avenues à la française et des dosas au petit-déjeuner. Un road trip tranquille dans le sud-est de l'Inde, de Chennai à Pondichéry par la route côtière.",
       "story": [
-        "Des temples sculptés face à la mer, des avenues à la française et des dosas au petit-déjeuner : voici un road trip tranquille, de Chennai à Pondichéry par la route côtière. À Chennai, le temple de Kapaleeshwarar, dédié à Shiva, se trouve au cœur du quartier de Mylapore. Marche ensuite sur la plage de Marina, sans t'y baigner : c'est interdit à cause des courants.",
+        "Des temples sculptés face à la mer, des avenues à la française et des dosas au petit-déjeuner : voici un road trip tranquille, de Chennai à Pondichéry par la route côtière. À Chennai, le temple de Kapaleeshwarar, dédié à Shiva, se trouve au cœur du quartier de Mylapore. Marche ensuite sur la plage de Marina, sans t'y baigner : c'est interdit à cause des courants. À 72 km de Chennai, Kanchipuram, ancienne capitale des Pallava, mérite son surnom de ville aux mille temples, dont celui de Kailasanathar, et tisse des saris de soie.",
         "À Mahabalipuram, les monuments des rois Pallava sont classés à l'Unesco : le temple du Rivage face à la mer, les cinq rathas taillés dans la roche et le grand bas-relief de la Descente du Gange. Puis vient Pondichéry et son quartier français, avec ses avenues, ses bâtiments coloniaux et sa promenade en bord de mer. Passe aussi par l'ashram de Sri Aurobindo, rue de la Marine.",
         "Aux portes de Pondichéry, Auroville est une ville expérimentale, avec en son centre le Matrimandir, entouré de jardins. Et si tu as quelques jours de plus, pousse plus au sud jusqu'à Thanjavur et son grand temple de Brihadisvara, bâti par les Chola et classé à l'Unesco."
       ],
-      "sleep": "À Chennai pour l'arrivée, à Mahabalipuram près des monuments, puis à Pondichéry, dans l'ancien quartier français.",
+      "sleep": "À Chennai pour l'arrivée, à Mahabalipuram près des monuments, puis à Pondichéry, dans l'ancien quartier français. Kanchipuram se visite dans la journée depuis Chennai.",
       "see": [
         {
           "name": "Les monuments de Mahabalipuram",
@@ -405,6 +451,10 @@
         {
           "name": "Le temple de Kapaleeshwarar, à Chennai",
           "note": "Un temple dédié à Shiva, au cœur du quartier de Mylapore. Puis marche sur la plage de Marina, où la baignade est interdite à cause des courants."
+        },
+        {
+          "name": "Kanchipuram",
+          "note": "À 72 km de Chennai, l'ancienne capitale des Pallava, surnommée la ville aux mille temples, dont celui de Kailasanathar. Elle est aussi un grand centre de tissage de saris de soie."
         }
       ],
       "hidden": [
@@ -423,6 +473,7 @@
     },
     {
       "slug": "amritsar",
+      "index": true,
       "name": "Amritsar",
       "nights": "2 nuits",
       "for": [
@@ -431,15 +482,15 @@
       ],
       "summary": "Le Temple d'or, le lieu le plus saint des sikhs, qui se reflète dans son bassin sacré. Une étape forte, à rejoindre en train depuis Delhi, pour découvrir le Pendjab.",
       "story": [
-        "Une étape forte, à rejoindre en train depuis Delhi, pour découvrir le Pendjab. Au Temple d'or, Harmandir Sahib, le lieu le plus saint des sikhs, le sanctuaire recouvert de feuilles d'or se dresse au milieu de l'Amrit Sarovar, le bassin sacré, où il se reflète. Fais le tour du bassin sur le chemin de marbre, pieds nus et tête couverte.",
-        "Assieds-toi ensuite par terre avec les pèlerins au langar du temple : la cuisine communautaire sert un repas végétarien gratuit à tous les visiteurs, sans distinction. Tout près, le Jallianwala Bagh est le jardin-mémorial du massacre de 1919, avec un musée. Des travaux de rénovation sont prévus : vérifie qu'il est ouvert.",
-        "Au centre de la ville, le fort de Gobindgarh, longtemps aux mains de l'armée, est devenu un musée de l'histoire du Pendjab. On y découvre le trésor du maharaja Ranjit Singh."
+        "Une étape forte, à rejoindre en train depuis Delhi, pour découvrir le Pendjab. Au Temple d'or, Harmandir Sahib, le lieu le plus saint des sikhs, le sanctuaire recouvert de feuilles d'or se dresse au milieu de l'Amrit Sarovar, le bassin sacré, où il se reflète. Déchausse-toi, couvre-toi la tête, puis fais le tour du bassin sur le chemin de marbre. Assieds-toi ensuite par terre avec les pèlerins au langar : la cuisine communautaire sert un repas végétarien gratuit à tous les visiteurs, sans distinction.",
+        "Tout près, le Jallianwala Bagh est le jardin-mémorial du massacre du 13 avril 1919, avec un musée. Une rénovation est prévue entre 2025 et 2027 : vérifie qu'il est ouvert. Dans l'ancien hôtel de ville, le musée de la Partition raconte 1947 par les témoignages des survivants et les objets emportés par les familles sur la route de l'exil.",
+        "Au cœur de la ville, le fort de Gobindgarh, longtemps aux mains de l'armée, est ouvert au public depuis 2017 : le Toshakhana, où le maharaja Ranjit Singh gardait son trésor, est devenu un musée des monnaies. Autre lieu plus discret, le temple de Durgiana, dédié à Durga, se dresse au milieu d'un bassin sacré, relié par un pont, avec une architecture qui rappelle celle du Temple d'or."
       ],
       "sleep": "Dans la vieille ville, à distance de marche du Temple d'or, pour y aller tôt le matin et y revenir le soir.",
       "see": [
         {
           "name": "Le Temple d'or (Harmandir Sahib)",
-          "note": "Le sanctuaire recouvert de feuilles d'or au milieu de l'Amrit Sarovar, le bassin sacré. Fais le tour du bassin sur le chemin de marbre, pieds nus et tête couverte."
+          "note": "Le sanctuaire recouvert de feuilles d'or au milieu de l'Amrit Sarovar, le bassin sacré. Déchausse-toi, couvre-toi la tête, puis fais le tour du bassin sur le chemin de marbre."
         },
         {
           "name": "Le langar du temple",
@@ -447,21 +498,30 @@
         },
         {
           "name": "Le Jallianwala Bagh",
-          "note": "Le jardin-mémorial du massacre de 1919, tout près du Temple d'or, avec un musée. Des travaux de rénovation sont prévus : vérifie qu'il est ouvert."
+          "note": "Le jardin-mémorial du massacre du 13 avril 1919, tout près du Temple d'or, avec un musée. Une rénovation est prévue entre 2025 et 2027 : vérifie qu'il est ouvert."
+        },
+        {
+          "name": "Le musée de la Partition",
+          "note": "Dans l'ancien hôtel de ville, un musée consacré à la Partition de 1947 : témoignages de survivants et objets emportés par les familles sur la route de l'exil."
         }
       ],
       "hidden": [
         {
           "name": "Le fort de Gobindgarh",
-          "note": "Un fort historique au centre d'Amritsar, longtemps aux mains de l'armée, devenu musée de l'histoire du Pendjab, avec le trésor du maharaja Ranjit Singh."
+          "note": "Au cœur d'Amritsar, ce fort longtemps aux mains de l'armée est ouvert au public depuis 2017. Le Toshakhana, où Ranjit Singh gardait son trésor, est devenu un musée des monnaies."
+        },
+        {
+          "name": "Le temple de Durgiana",
+          "note": "Un temple hindou dédié à Durga, bâti au milieu d'un bassin sacré et relié par un pont. Son architecture rappelle celle du Temple d'or."
         }
       ],
       "eat": "La cuisine du Pendjab : le kulcha, pain levé cuit au four tandoor, souvent servi avec des chole (pois chiches épicés). Et le repas végétarien du langar, au Temple d'or.",
-      "getAround": "Des trains rapides, Shatabdi et Vande Bharat, relient New Delhi à Amritsar. L'aéroport international est à une dizaine de km du centre. En ville, rickshaws et marche.",
+      "getAround": "Des trains Shatabdi relient New Delhi à Amritsar. L'aéroport international est à 11 km au nord-ouest du centre. En ville, rickshaws et marche.",
       "tip": "La cérémonie de la frontière à Wagah-Attari est très prisée, mais France Diplomatie y déconseille formellement l'accès : risque terroriste élevé et échanges de tirs fréquents."
     },
     {
       "slug": "rishikesh-uttarakhand",
+      "index": true,
       "name": "Rishikesh et l'Uttarakhand (Haridwar, Corbett)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -470,15 +530,15 @@
       ],
       "summary": "Le Gange sort de l'Himalaya entre ashrams, ghats et cérémonies du soir. Rishikesh, surnommée capitale mondiale du yoga, est aussi la porte des montagnes du Garhwal.",
       "story": [
-        "Le Gange sort ici de l'Himalaya, entre ashrams, ghats et cérémonies du soir. Rishikesh, surnommée capitale mondiale du yoga, aligne ses ashrams des deux côtés du fleuve. Le soir, assiste à la Ganga aarti au ghat de Triveni, au son des hymnes védiques.",
-        "À Haridwar, chaque soir au coucher du soleil, les prêtres célèbrent l'aarti du Gange sur le ghat sacré de Har Ki Pauri, et la foule chante sur les deux rives. Côté faune, le parc national Jim Corbett est le premier choisi pour lancer Project Tiger, le programme qui protège le tigre en Inde.",
-        "Plus insolite, l'ashram des Beatles, Chaurasi Kutia, est celui du Maharishi, où le groupe a composé une grande partie de l'album blanc. Abandonné puis repris par la jungle, il est ouvert au public. Rishikesh est aussi la porte des montagnes du Garhwal. Pour les marcheurs, la vallée des Fleurs déroule ses prairies alpines au cœur d'un site UNESCO, avec le parc de Nanda Devi : ouverte seulement de juin à octobre, elle se mérite au bout d'une longue marche."
+        "Le Gange sort ici de l'Himalaya, entre ashrams, ghats et cérémonies du soir. Rishikesh, surnommée capitale mondiale du yoga, aligne ses ashrams et ses temples au bord du fleuve. Le soir, au ghat de Triveni, assiste à la Ganga aarti, entre musique et offrandes au feu.",
+        "À Haridwar, chaque soir au coucher du soleil, les prêtres célèbrent l'aarti du Gange sur le ghat sacré de Har Ki Pauri, et la foule chante sur les deux rives. Côté faune, le parc national Jim Corbett, dans le district de Nainital, est le premier choisi pour lancer Project Tiger, le programme qui protège le tigre en Inde. Dans les contreforts du Kumaon, vers 1 900 m, Nainital s'enroule autour d'un lac en forme d'œil, avec à son extrémité le temple de Naina Devi.",
+        "Plus insolite, l'ashram des Beatles, Chaurasi Kutia, est celui du Maharishi, où le groupe a composé une grande partie de l'album blanc. Abandonné puis repris par la jungle, il est ouvert au public. Rishikesh est aussi la porte des montagnes du Garhwal : pour les marcheurs, la vallée des Fleurs déroule ses prairies alpines au cœur d'un site UNESCO, avec le parc de Nanda Devi. Ouverte seulement de juin à octobre, elle se mérite au bout d'une longue marche depuis Govindghat."
       ],
-      "sleep": "À Rishikesh, côté ashrams, autour de Swargashram ou de Tapovan. Une nuit à Haridwar pour l'aarti, et une ou deux en lisière du parc de Corbett.",
+      "sleep": "À Rishikesh, côté ashrams, autour de Swargashram ou de Tapovan. Une nuit à Haridwar pour l'aarti, une ou deux en lisière du parc de Corbett, et Nainital pour le lac.",
       "see": [
         {
           "name": "Rishikesh et le Gange",
-          "note": "Une ville d'ashrams des deux côtés du fleuve. Le soir, assiste à la Ganga aarti au ghat de Triveni, au son des hymnes védiques."
+          "note": "Une ville d'ashrams et de temples au bord du fleuve. Le soir, au ghat de Triveni, assiste à la Ganga aarti, entre musique et offrandes au feu."
         },
         {
           "name": "Har Ki Pauri, à Haridwar",
@@ -486,7 +546,11 @@
         },
         {
           "name": "Le parc national Jim Corbett",
-          "note": "Le premier parc choisi pour lancer le programme Project Tiger, qui protège le tigre en Inde."
+          "note": "Dans le district de Nainital, le premier parc choisi pour lancer le programme Project Tiger, qui protège le tigre en Inde."
+        },
+        {
+          "name": "Nainital et son lac",
+          "note": "Une station de montagne des contreforts du Kumaon, vers 1 900 m, autour d'un lac en forme d'œil. Le temple de Naina Devi se dresse à son extrémité."
         }
       ],
       "hidden": [
@@ -496,15 +560,16 @@
         },
         {
           "name": "La vallée des Fleurs",
-          "note": "Des prairies de fleurs alpines au cœur d'un site UNESCO, avec le parc de Nanda Devi. Ouverte seulement de juin à octobre, au bout d'une longue marche."
+          "note": "Des prairies de fleurs alpines au cœur d'un site UNESCO, avec le parc de Nanda Devi. Ouverte seulement de juin à octobre, au bout d'une longue marche depuis Govindghat."
         }
       ],
       "eat": "Rishikesh est entièrement végétarienne et sans alcool. Dans les collines, goûte la cuisine kumaoni : le jholi, curry au yaourt, des plats de lentilles locales et des pains au millet (madua).",
-      "getAround": "Le train relie Delhi à Haridwar. L'aéroport de Dehradun (Jolly Grant) est entre Rishikesh et Haridwar. Pour la montagne et Corbett, bus, taxi ou voiture avec chauffeur.",
+      "getAround": "Le train relie Delhi à Haridwar. L'aéroport de Dehradun (Jolly Grant) est à une vingtaine de km de Rishikesh. Pour la montagne, Corbett et Nainital, bus, taxi ou voiture avec chauffeur.",
       "tip": "De juin à septembre, la mousson provoque des glissements de terrain en montagne : vérifie l'état des routes. En haute altitude, ne randonne jamais sans guide."
     },
     {
       "slug": "ladakh",
+      "index": true,
       "name": "Le Ladakh (Leh)",
       "nights": "5 à 6 nuits",
       "for": [
@@ -512,7 +577,7 @@
       ],
       "summary": "Un haut désert de montagnes, des monastères bouddhistes perchés et des villages au bord de l'Indus. La région à viser l'été, quand la mousson arrose le reste de l'Inde : prends l'avion jusqu'à Leh.",
       "story": [
-        "Un haut désert de montagnes, des monastères bouddhistes perchés et des villages au bord de l'Indus : c'est la région à viser l'été, quand la mousson arrose le reste de l'Inde. Tu arrives en avion à Leh, que l'ancien palais royal domine sur neuf étages. Son musée garde bijoux, costumes de cérémonie et thangkas.",
+        "Un haut désert de montagnes, des monastères bouddhistes perchés et des villages au bord de l'Indus : c'est la région à viser l'été, quand la mousson arrose le reste de l'Inde. Tu arrives en avion à Leh, que l'ancien palais royal domine sur neuf étages. Son musée garde bijoux, costumes de cérémonie et thangkas. En face, sur une colline de Chanspa, le Shanti Stupa, bâti par des bouddhistes japonais, garde des reliques du Bouddha : on y monte en voiture ou par un long escalier.",
         "Dans la vallée de l'Indus, le monastère de Thiksey, perché sur une colline, rappelle le Potala de Lhassa : c'est le plus grand du Ladakh central. Au bord du fleuve, Hemis est un grand monastère de la lignée Drukpa, dont la fête annuelle en l'honneur de Padmasambhava a lieu au début de l'été.",
         "Hors des sentiers battus, Alchi réunit un ensemble de temples bouddhistes anciens dans un village de la basse vallée de l'Indus. Toujours dans le district de Leh, Lamayuru est un monastère bâti autour de grottes de méditation, dont celle de Naropa."
       ],
@@ -529,6 +594,10 @@
         {
           "name": "Le monastère de Hemis",
           "note": "Un grand monastère de la lignée Drukpa, au bord de l'Indus. Sa fête annuelle en l'honneur de Padmasambhava a lieu au début de l'été."
+        },
+        {
+          "name": "Le Shanti Stupa",
+          "note": "Sur une colline de Chanspa, face au palais de Leh, ce stupa bâti par des bouddhistes japonais garde des reliques du Bouddha. On y monte en voiture ou par un long escalier."
         }
       ],
       "hidden": [
@@ -547,6 +616,7 @@
     },
     {
       "slug": "darjeeling-sikkim",
+      "index": true,
       "name": "Darjeeling et le Sikkim (Gangtok)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -555,7 +625,7 @@
       ],
       "summary": "Des jardins de thé à flanc de colline, un petit train inscrit à l'UNESCO et, par temps clair, le Kangchenjunga en face. Le Sikkim voisin ajoute ses monastères bouddhistes : pense au permis spécial.",
       "story": [
-        "Des jardins de thé à flanc de colline et, par temps clair, le Kangchenjunga en face. Le Darjeeling Himalayan Railway, un train à voie étroite inscrit à l'UNESCO, grimpe depuis la plaine en lacets et en boucles. Des trains touristiques relient Darjeeling à Ghum, la plus haute gare de l'Inde.",
+        "Des jardins de thé à flanc de colline et, par temps clair, le Kangchenjunga en face. Le Darjeeling Himalayan Railway, un train à voie étroite inscrit à l'UNESCO, grimpe depuis la plaine en lacets et en boucles. Des trains touristiques relient Darjeeling à Ghum, la plus haute gare de l'Inde. En ville, le zoo himalayen Padmaja Naidu, vers 2 100 m, élève des animaux de haute montagne : panda roux, léopard des neiges et loup de l'Himalaya.",
         "Monte à Tiger Hill, en jeep ou à pied, pour le lever du soleil : les sommets du Kangchenjunga s'illuminent avant la vallée, et par temps clair, l'Everest pointe au loin. Le Sikkim voisin ajoute ses monastères bouddhistes, et demande un permis spécial. Près de sa capitale, Gangtok, le monastère de Rumtek est le siège en exil du Karmapa, l'une des grandes figures du bouddhisme tibétain.",
         "Près de Gangtok toujours, le lac Tsomgo est un lac glaciaire en altitude, gelé l'hiver et vénéré par les Sikkimais. Zone protégée, il exige un permis spécial. Près de Pelling, le monastère de Pemayangtse, fondé au XVIIe siècle, est l'un des plus anciens du Sikkim."
       ],
@@ -572,6 +642,10 @@
         {
           "name": "Gangtok et le monastère de Rumtek",
           "note": "La capitale du Sikkim, et tout près, Rumtek, siège en exil du Karmapa, l'une des grandes figures du bouddhisme tibétain."
+        },
+        {
+          "name": "Le zoo himalayen Padmaja Naidu",
+          "note": "À Darjeeling, vers 2 100 m, un zoo qui élève des animaux de haute montagne : panda roux, léopard des neiges et loup de l'Himalaya."
         }
       ],
       "hidden": [
@@ -584,12 +658,13 @@
           "note": "Fondé au XVIIe siècle près de Pelling, c'est l'un des plus anciens monastères du Sikkim."
         }
       ],
-      "eat": "Le thé de Darjeeling, bien sûr. Et les momos, raviolis vapeur servis avec une soupe, le thukpa et d'autres plats de nouilles, très présents au Sikkim.",
-      "getAround": "Aéroport de Bagdogra ou gare de New Jalpaiguri, près de Siliguri. Puis la route vers Darjeeling ou Gangtok, en jeep partagée ou en taxi. Le petit train relie aussi New Jalpaiguri à Darjeeling.",
+      "eat": "Le thé de Darjeeling, bien sûr. Et les momos, raviolis à la vapeur, et le thukpa, soupe de nouilles, très populaires à Gangtok.",
+      "getAround": "Aéroport de Bagdogra ou gare de New Jalpaiguri, à Siliguri. Puis la route vers Darjeeling ou Gangtok, en taxi ou en jeep. Le petit train relie aussi New Jalpaiguri à Darjeeling.",
       "tip": "Le Sikkim exige une autorisation spéciale en plus du visa, et certains sites un permis à part. Pendant la mousson, les glissements de terrain coupent parfois les routes."
     },
     {
       "slug": "karnataka",
+      "index": true,
       "name": "Le Karnataka (Hampi, Mysore)",
       "nights": "4 nuits",
       "for": [
@@ -599,10 +674,10 @@
       "summary": "Les ruines d'une capitale royale au milieu des rochers de granit, puis le palais des maharajas de Mysore. Deux visages du Karnataka, reliés par le train Hampi Express.",
       "story": [
         "Deux visages du Karnataka, reliés par le train Hampi Express. D'abord Hampi, ancienne capitale de l'empire de Vijayanagara inscrite à l'UNESCO, entre rochers de granit et rivière Tungabhadra. Les monuments de Hampi gardent un temple toujours en activité, celui de Virupaksha. Au temple de Vitthala, le char de pierre, sanctuaire de Garuda posé dans la cour, est le symbole de Hampi, entouré des ruines d'un grand marché.",
-        "Cap ensuite sur Mysore et son palais, l'ancienne résidence des Wodeyar, achevée au début du XXe siècle. Chaque année, le festival de Dasara s'y achève par une procession d'éléphants.",
+        "Cap ensuite sur Mysore et son palais, l'ancienne résidence des Wodeyar, achevée en 1912. Chaque année, à la fin du Dasara, la procession d'éléphants part de ses portes. Depuis Mysore, file dans le district de Hassan voir les temples hoysala de Belur et Halebidu, classés à l'Unesco en 2023 et couverts de sculptures fines taillées dans la stéatite.",
         "Pour la vue sur toute la ville, grimpe les collines de Chamundi par le vieil escalier de pierre : à mi-chemin, une statue du taureau Nandi, et au sommet, un temple. Sur une île, Srirangapatna fut la capitale de Hyder Ali et Tipu Sultan, et garde le temple de Ranganathaswamy."
       ],
-      "sleep": "À Hampi, près du temple de Virupaksha, ou à Hosapete, la ville voisine. À Mysore, près du palais et du centre.",
+      "sleep": "À Hampi, près du temple de Virupaksha, ou à Hosapete, la ville voisine. À Mysore, près du palais et du centre, base pour Belur et Halebidu.",
       "see": [
         {
           "name": "Les monuments de Hampi",
@@ -614,17 +689,21 @@
         },
         {
           "name": "Le palais de Mysore",
-          "note": "L'ancienne résidence des Wodeyar, achevée au début du XXe siècle. Chaque année, le festival de Dasara s'y achève par une procession d'éléphants."
+          "note": "L'ancienne résidence des Wodeyar, achevée en 1912. Chaque année, à la fin du Dasara, la grande procession d'éléphants part du palais."
+        },
+        {
+          "name": "Les temples de Belur et Halebidu",
+          "note": "Dans le district de Hassan, les temples hoysala de Belur et Halebidu, classés à l'Unesco en 2023, sont couverts de sculptures fines taillées dans la stéatite."
         }
       ],
       "hidden": [
         {
           "name": "Les collines de Chamundi",
-          "note": "Un temple au sommet, un vieil escalier de pierre et, à mi-chemin, une statue du taureau Nandi. Vue sur toute la ville."
+          "note": "Un temple au sommet, un vieil escalier de pierre et, à mi-chemin, une statue du taureau Nandi taillée dans un seul bloc de granit. Vue sur toute la ville."
         },
         {
           "name": "Srirangapatna",
-          "note": "L'ancienne capitale de Hyder Ali et Tipu Sultan, sur une île, avec le temple de Ranganathaswamy."
+          "note": "L'ancienne capitale de Hyder Ali et Tipu Sultan, sur une île de la Kaveri, avec le temple de Ranganathaswamy."
         }
       ],
       "eat": "Le Mysore pak, douceur à la farine de pois chiche, au sucre et au ghee, née dans les cuisines royales. Et le bisi bele bath, riz épicé aux lentilles, lui aussi originaire du palais.",
