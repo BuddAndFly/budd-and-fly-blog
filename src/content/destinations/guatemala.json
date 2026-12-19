@@ -141,6 +141,7 @@
   "cities": [
     {
       "slug": "antigua",
+      "index": true,
       "name": "Antigua",
       "nights": "3 nuits",
       "for": [
@@ -149,33 +150,42 @@
       ],
       "summary": "Des façades colorées, des ruines de couvents et trois volcans en toile de fond : Antigua a tout d'un décor. On tombe sous le charme dès la première rue.",
       "story": [
-        "Des façades colorées, des ruines de couvents et trois volcans en toile de fond : Antigua a tout d'un décor, et on tombe sous le charme dès la première rue. Commence par l'arche de Santa Catalina, avec le volcan Agua qui se dresse derrière. La photo qu'on adore. Puis grimpe jusqu'au belvédère du cerro de la Cruz et regarde la ville s'étaler à tes pieds, entre toits et volcans.",
-        "L'ascension du volcan Acatenango promet une nuit en altitude face au Fuego en éruption. Attention : depuis août 2026, les autorités l'interdisent jusqu'à nouvel ordre. Vérifie qu'elle a rouvert avant de réserver, avec une agence sérieuse. Au fil de tes balades, explore aussi les ruines de couvents, comme celle des Capuchinas, pleines d'atmosphère."
+        "Des façades colorées, des ruines de couvents et trois volcans en toile de fond : Antigua a tout d'un décor, et on tombe sous le charme dès la première rue. Commence par le Parque Central, le cœur de la ville, avec la cathédrale San José sur son côté est et le palais des Capitaines généraux, ancienne résidence du capitaine général pendant la colonie.",
+        "Sur la 5e avenue Nord, l'arche de Santa Catalina a été construite au XVIIe siècle pour que les religieuses cloîtrées passent d'un bâtiment à l'autre sans sortir dans la rue. L'horloge, elle, date des années 1830. Un peu plus loin, l'église de La Merced est née d'un chantier lancé en 1749 par l'architecte Juan de Dios Estrada. Pour la vue, monte au cerro de la Cruz, au nord de la ville : les toits d'Antigua s'étalent à tes pieds, face au volcan Agua.",
+        "Au fil de tes balades, glisse-toi dans les ruines du couvent des Capuchinas, fondé par des religieuses venues de Madrid. Et pour remonter le temps, file juste au sud, à Ciudad Vieja : l'ancienne capitale coloniale, détruite en 1541 par une coulée de boue du volcan Agua."
       ],
-      "sleep": "Dans le centre historique, pour tout faire à pied.",
+      "sleep": "Dans le centre historique, autour du Parque Central, pour tout faire à pied.",
       "see": [
         {
           "name": "L'arche de Santa Catalina",
-          "note": "Avec le volcan Agua qui se dresse derrière. La photo qu'on adore."
+          "note": "Sur la 5e avenue Nord, cette arche du XVIIe siècle permettait aux religieuses cloîtrées de passer d'un bâtiment à l'autre sans sortir dans la rue. L'horloge date des années 1830."
         },
         {
           "name": "Le cerro de la Cruz",
-          "note": "Grimpe jusqu'au belvédère et regarde la ville s'étaler à tes pieds, entre toits et volcans."
+          "note": "Au nord de la ville, une croix de pierre sur la colline et la vue sur les toits d'Antigua, face au volcan Agua. Renseigne-toi auprès de la police touristique avant de monter."
         },
         {
-          "name": "L'ascension du volcan Acatenango",
-          "note": "Une nuit en altitude face au Fuego en éruption. Attention : depuis août 2026, les autorités interdisent l'ascension jusqu'à nouvel ordre. Vérifie qu'elle a rouvert avant de réserver, avec une agence sérieuse."
+          "name": "Le Parque Central",
+          "note": "Le cœur de la ville, avec la cathédrale San José sur son côté est et le palais des Capitaines généraux, ancienne résidence du capitaine général pendant la colonie."
+        },
+        {
+          "name": "L'église de La Merced",
+          "note": "Son chantier est lancé en 1749 sous la direction de l'architecte Juan de Dios Estrada. Une étape de choix dans tes balades."
         }
       ],
       "hidden": [
         {
-          "name": "Les ruines de couvents",
-          "note": "Comme celle du couvent des Capuchinas, pleines d'atmosphère, à explorer au fil de tes balades."
+          "name": "Le couvent des Capuchinas",
+          "note": "Fondé par des religieuses venues de Madrid, ce couvent en ruines se découvre au fil de tes balades."
+        },
+        {
+          "name": "Ciudad Vieja",
+          "note": "Juste au sud d'Antigua, l'ancienne capitale coloniale, Santiago de los Caballeros, détruite en 1541 par une coulée de boue du volcan Agua."
         }
       ],
-      "eat": "Le pepián, ragoût épicé, et le café des plantations voisines.",
-      "getAround": "À pied ; navettes vers les autres villes.",
-      "tip": "Les volcans, oui, mais uniquement avec un guide agréé.",
+      "eat": "Le pepián, ragoût de bœuf ou de poulet épaissi aux graines de courge, considéré comme un plat national, et le café, puisque la région d'Antigua en produit.",
+      "getAround": "À pied dans le centre. Pour les autres étapes, France Diplomatie conseille les cars haut de gamme ou les transports organisés par une agence, et d'éviter les anciens bus scolaires et la route de nuit.",
+      "tip": "L'ascension du Fuego et de l'Acatenango est interdite depuis août 2026. Pour les autres volcans, comme le Pacaya, pars en groupe avec un guide officiel.",
       "photo": {
         "src": "/images/destinations/guatemala/antigua.jpg",
         "alt": "L'arche de Santa Catalina devant le volcan Agua, à Antigua",
@@ -188,6 +198,7 @@
     },
     {
       "slug": "atitlan",
+      "index": true,
       "name": "Le lac Atitlán",
       "nights": "3 nuits",
       "for": [
@@ -196,33 +207,42 @@
       ],
       "summary": "Un lac cerné de volcans et de villages mayas, chacun avec sa propre ambiance. Tu vas avoir envie de tous les faire, au fil de l'eau.",
       "story": [
-        "Un lac cerné de volcans et de villages mayas, chacun avec sa propre ambiance : tu vas avoir envie de tous les faire. Les villages du lac se relient en lancha, le bateau-taxi du lac, le visage dans le vent. À San Juan la Laguna, les coopératives de tissage te laissent voir naître les étoffes sous tes yeux.",
-        "Le jeudi et le dimanche, le marché de Chichicastenango, à 1 h 30, est un tourbillon de couleurs : cale ton planning dessus. Et si tu acceptes de te lever tôt, monte au nez de l'Indien (Indian Nose) avec un guide local pour le lever du soleil sur le lac. Le réveil pique, la vue beaucoup moins."
+        "Un lac cerné de volcans et de villages mayas, chacun avec sa propre ambiance : tu vas avoir envie de tous les faire. Les villages du lac se relient en lancha, au pied des volcans Atitlán, Tolimán et San Pedro, de Panajachel, la plus touristique, à la rive ouest. À San Juan la Laguna, des coopératives menées par des femmes perpétuent le tissage sur métier à ceinture et les teintures à base de plantes et de minéraux.",
+        "Dans une baie entre deux volcans, Santiago Atitlán, la plus grande communauté du lac, fut la capitale des Tz'utujil. On y vénère Maximón, figure qui mêle divinités mayas et saints catholiques. Le jeudi et le dimanche, cap sur le marché de Chichicastenango, entre artisanat, fleurs et poteries, pendant que les prêtres mayas k'iche' brûlent encens et bougies à l'église Santo Tomás.",
+        "Pour prolonger, monte au sanctuaire de Pascual Abaj, près de Chichicastenango, une ancienne pierre sculptée où les prêtres mayas célèbrent leurs rituels. De retour au bord de l'eau, pose-toi à San Marcos La Laguna, où de hautes falaises plongent dans le lac."
       ],
-      "sleep": "À San Marcos, San Juan ou Santa Cruz la Laguna.",
+      "sleep": "À Panajachel, la plus touristique, ou dans un village au bord de l'eau : San Marcos, San Juan ou Santa Cruz la Laguna.",
       "see": [
         {
           "name": "Les villages du lac",
-          "note": "On saute de l'un à l'autre en lancha, le bateau-taxi du lac, le visage dans le vent."
+          "note": "On saute de l'un à l'autre en lancha, au pied des volcans Atitlán, Tolimán et San Pedro, de Panajachel, la plus touristique, aux villages de la rive ouest."
         },
         {
           "name": "San Juan la Laguna",
-          "note": "Ses coopératives de tissage, pour voir naître les étoffes sous tes yeux."
+          "note": "Ses coopératives menées par des femmes perpétuent le tissage sur métier à ceinture et les teintures à base de plantes et de minéraux."
+        },
+        {
+          "name": "Santiago Atitlán",
+          "note": "La plus grande communauté du lac, dans une baie entre deux volcans, ancienne capitale des Tz'utujil. On y vénère Maximón, figure qui mêle divinités mayas et saints catholiques."
         },
         {
           "name": "Le marché de Chichicastenango",
-          "note": "Le jeudi et le dimanche, à 1 h 30. Un tourbillon de couleurs : cale ton planning dessus."
+          "note": "Le jeudi et le dimanche, artisanat, fleurs, poteries et nourriture envahissent la ville. À l'église Santo Tomás, les prêtres mayas k'iche' brûlent encens et bougies."
         }
       ],
       "hidden": [
         {
-          "name": "Le nez de l'Indien (Indian Nose)",
-          "note": "Le lever du soleil sur le lac, avec un guide local. Le réveil pique, la vue beaucoup moins."
+          "name": "Le sanctuaire de Pascual Abaj",
+          "note": "Près de Chichicastenango, une ancienne pierre sculptée, vénérée, où les prêtres mayas célèbrent leurs rituels."
+        },
+        {
+          "name": "San Marcos La Laguna",
+          "note": "Un village de la rive du lac, où de hautes falaises plongent dans l'eau."
         }
       ],
-      "eat": "Les tortillas et les plats des comedores.",
-      "getAround": "Lanchas entre les villages, en journée.",
-      "tip": "Les lanchas s'arrêtent en fin d'après-midi : rentre avant la nuit, sinon tu restes à quai.",
+      "eat": "Les chuchitos, petits tamales typiques du Guatemala, et le jocón, poulet mijoté en sauce verte.",
+      "getAround": "En lancha entre les villages : certains, comme Jaibalito, ne se rejoignent qu'en bateau. Santa Catarina Palopó et San Antonio Palopó sont reliés par la route à Panajachel.",
+      "tip": "Le vent peut lever de fortes vagues sur le lac et des accidents mortels s'y sont produits : exige un gilet de sauvetage, comme le conseille France Diplomatie.",
       "photo": {
         "src": "/images/destinations/guatemala/atitlan.jpg",
         "alt": "Le lac Atitlán et ses volcans vus depuis un sentier en surplomb",
@@ -235,6 +255,7 @@
     },
     {
       "slug": "tikal",
+      "index": true,
       "name": "Tikal et Flores",
       "nights": "2 nuits",
       "for": [
@@ -243,33 +264,42 @@
       ],
       "summary": "La grande cité maya au cœur de la jungle, avec ses temples qui émergent de la canopée. Un de ces endroits qui te laissent sans voix.",
       "story": [
-        "Au cœur de la jungle, la grande cité maya fait émerger ses temples de la canopée. Un de ces endroits qui te laissent sans voix. Sur la Gran Plaza, le Grand Jaguar, le temple I, domine la place de toute sa hauteur : c'est la star du site. Monte ensuite au temple IV, et la jungle s'étend à tes pieds, à perte de vue.",
-        "Tôt le matin, tends l'oreille et lève les yeux : c'est le moment de guetter les singes hurleurs et les toucans. Pour un site plus calme, file à Yaxhá, un autre site maya au bord d'une lagune. On a un faible pour lui."
+        "Au cœur de la jungle, la grande cité maya fait émerger ses temples de la canopée. Un de ces endroits qui te laissent sans voix. Sur la Gran Plaza, le Grand Jaguar, le temple I, est la pyramide funéraire du roi Jasaw Chan K'awil, enterré là en 734. En face, le temple II est dédié à son épouse.",
+        "Pousse ensuite jusqu'au temple IV, le plus haut temple-pyramide de Tikal, puis jusqu'au Mundo Perdido, le Monde perdu, le plus vaste complexe cérémoniel de l'époque préclassique sur le site. Entre deux temples, lève les yeux : le parc national abrite singes hurleurs et singes-araignées, toucans et dindons ocellés.",
+        "Pour un autre site maya, file à Yaxhá, sur la rive nord du lac du même nom, à une trentaine de kilomètres au sud-est : neuf temples-pyramides et, du sommet du temple 216, la vue sur deux lacs. Le soir, retrouve Flores, sur son île du lac Petén Itzá reliée à la terre par une courte chaussée. C'était Nojpetén, la capitale des Itza, que les Espagnols ne prirent qu'en 1697."
       ],
       "sleep": "À Flores, sur une île du lac Petén Itzá, avec l'eau tout autour.",
       "see": [
         {
           "name": "Le Grand Jaguar",
-          "note": "Le temple I de la Gran Plaza, qui domine la place de toute sa hauteur. La star du site."
+          "note": "Le temple I de la Gran Plaza, pyramide funéraire du roi Jasaw Chan K'awil, enterré là en 734. En face, le temple II est dédié à son épouse."
         },
         {
           "name": "Le temple IV",
-          "note": "Monte, et la jungle s'étend à tes pieds, à perte de vue."
+          "note": "Le plus haut temple-pyramide de Tikal, et l'un des plus hauts édifices précolombiens des Amériques."
+        },
+        {
+          "name": "Le Mundo Perdido",
+          "note": "Le Monde perdu, le plus vaste complexe cérémoniel de l'époque préclassique à Tikal."
         },
         {
           "name": "Les singes hurleurs et les toucans",
-          "note": "Tôt le matin, tends l'oreille et lève les yeux : c'est le moment de les guetter."
+          "note": "Le parc national abrite singes hurleurs et singes-araignées, toucans et dindons ocellés. Lève les yeux entre deux temples."
         }
       ],
       "hidden": [
         {
           "name": "Yaxhá",
-          "note": "Un autre site maya, plus calme, au bord d'une lagune. On a un faible pour lui."
+          "note": "Sur la rive nord du lac de Yaxhá, à une trentaine de kilomètres au sud-est de Tikal, un autre site maya avec neuf temples-pyramides. Du sommet du temple 216, la vue embrasse deux lacs."
+        },
+        {
+          "name": "Flores",
+          "note": "Sur une île du lac Petén Itzá reliée à la terre par une courte chaussée, l'ancienne Nojpetén, capitale des Itza, que les Espagnols ne prirent qu'en 1697."
         }
       ],
-      "eat": "Le poisson du lac, à Flores.",
-      "getAround": "Vol intérieur ou bus de nuit jusqu'à Flores.",
-      "tip": "Entre à l'ouverture : plus de faune, plus de fraîcheur.",
+      "eat": "Les tamales, enveloppés de feuilles de maxan, et les tostadas, tortillas de maïs frites garnies de guacamole, de haricots noirs ou de sauce tomate.",
+      "getAround": "Vol jusqu'à l'aéroport international Mundo Maya, à Flores, puis la route jusqu'à Tikal, à un peu plus de 60 km. France Diplomatie déconseille de rouler de nuit.",
+      "tip": "Par mauvais temps, les routes d'accès à Tikal peuvent devenir impraticables : France Diplomatie conseille un 4x4 avec chauffeur local.",
       "photo": {
         "src": "/images/destinations/guatemala/tikal.jpg",
         "alt": "Le temple du Grand Jaguar dominant la Grande Place de Tikal",
@@ -282,6 +312,7 @@
     },
     {
       "slug": "semuc-champey",
+      "index": true,
       "name": "Semuc Champey",
       "nights": "2 nuits",
       "for": [
@@ -290,28 +321,42 @@
       ],
       "summary": "Des vasques turquoise naturelles posées sur un pont de calcaire, au fond de la jungle. Ça se mérite, mais quelle récompense.",
       "story": [
-        "Des vasques turquoise naturelles posées sur un pont de calcaire, au fond de la jungle : ça se mérite, mais quelle récompense. Les vasques de Semuc Champey, c'est simplement le bonheur de se glisser dans l'eau turquoise, entourée de forêt.",
-        "Pour la vue d'ensemble, celle des photos, monte au mirador : les vasques s'étagent en cascade sous tes yeux. Et pour une petite aventure, explore la grotte de Kan'Ba avec un guide, à la lueur d'une bougie."
+        "Des vasques turquoise naturelles posées sur un pont de calcaire, au fond de la jungle : ça se mérite, mais quelle récompense. Les vasques de Semuc Champey s'étagent en escalier sur ce pont naturel, sous lequel s'engouffre la rivière Cahabón. Il ne reste qu'à se glisser dans l'eau turquoise, au milieu de la forêt.",
+        "Pour la vue d'ensemble, celle des photos, monte à pied jusqu'au mirador, le point de vue le plus prisé. Juste avant Semuc Champey, la grotte de Kan'Ba s'explore avec un guide, une bougie à la main, en nageant parfois dans des bassins profonds. Le soir, retrouve Lanquín, le bourg q'eqchi' d'où partent la plupart des excursions.",
+        "Pour compléter, approche-toi d'El Sumidero, le gouffre où la Cahabón disparaît brusquement sous le calcaire pour filer dans un réseau de grottes souterraines. Et près du bourg, les grottes de Lanquín se découvrent au cœur d'un parc national."
       ],
-      "sleep": "Dans un lodge à Lanquín.",
+      "sleep": "À Lanquín, point de départ des excursions, ou dans un lodge entre le bourg et Semuc Champey.",
       "see": [
         {
           "name": "Les vasques de Semuc Champey",
-          "note": "Pour se glisser dans l'eau turquoise, entourée de forêt. Tout simplement."
+          "note": "Des bassins turquoise en escalier, posés sur un pont naturel de calcaire sous lequel s'engouffre la rivière Cahabón. Pour se glisser dans l'eau, au milieu de la forêt."
         },
         {
           "name": "Le mirador",
-          "note": "Pour la vue d'ensemble, celle des photos, avec les vasques en cascade sous tes yeux."
+          "note": "Le point de vue le plus prisé, à rejoindre à pied depuis le parking : la vue d'ensemble, celle des photos, avec les vasques en cascade sous tes yeux."
         },
         {
           "name": "La grotte de Kan'Ba",
-          "note": "À la lueur d'une bougie, avec un guide. Une petite aventure."
+          "note": "Juste avant Semuc Champey, une grotte qu'on explore avec un guide, une bougie à la main, en nageant parfois dans des bassins profonds. Une petite aventure."
+        },
+        {
+          "name": "Lanquín",
+          "note": "Le bourg maya q'eqchi' d'où partent la plupart des excursions vers Semuc Champey."
         }
       ],
-      "hidden": [],
-      "eat": "Les repas des lodges.",
-      "getAround": "Navette depuis Antigua ou Flores, par des routes longues et difficiles.",
-      "tip": "Compte une journée entière de route pour y arriver. Prévois de quoi grignoter.",
+      "hidden": [
+        {
+          "name": "El Sumidero",
+          "note": "Le gouffre où la rivière Cahabón disparaît brusquement sous le pont de calcaire, pour filer dans un réseau de grottes souterraines."
+        },
+        {
+          "name": "Les grottes de Lanquín",
+          "note": "Un ensemble de grottes près du bourg, au cœur d'un parc national."
+        }
+      ],
+      "eat": "Le kak'ik, soupe de dinde pimentée typique des Verapaces, au nom q'eqchi', déclarée patrimoine culturel immatériel du Guatemala.",
+      "getAround": "En transport organisé jusqu'à Lanquín, d'où partent les excursions. Semuc Champey reste difficile d'accès, et France Diplomatie déconseille de rouler de nuit.",
+      "tip": "France Diplomatie signale des vols à main armée à Semuc Champey : garde peu d'objets de valeur sur toi et ne résiste jamais en cas d'agression.",
       "photo": {
         "src": "/images/destinations/guatemala/semuc-champey.jpg",
         "alt": "Les vasques turquoise de Semuc Champey au cœur de la forêt",

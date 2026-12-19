@@ -132,6 +132,7 @@
   "cities": [
     {
       "slug": "bissau",
+      "index": true,
       "name": "Bissau",
       "nights": "2 nuits",
       "for": [
@@ -140,36 +141,46 @@
       ],
       "summary": "Un vieux quartier colonial aux airs portugais, une forteresse face au port et un grand marché animé. Une première étape pour prendre le pouls du pays avant de filer vers les îles.",
       "story": [
-        "Pour prendre le pouls du pays avant de filer vers les îles, rien de tel que la capitale. Commence par Bissau Velho, le vieux quartier portugais, à parcourir à pied au gré des rues. Au bord du port, la forteresse d'Amura se dresse en gardienne de la ville.",
-        "Direction ensuite le marché de Bandim, le grand marché de la ville, pour te plonger dans l'animation du quotidien. Et si ton voyage tombe en février, renseigne-toi sur le carnaval de Bissau, qui a lieu selon les années : la ville entière fait la fête. Si tu tombes dessus, fonce."
+        "Pour prendre le pouls du pays avant de filer vers les îles, rien de tel que la capitale. Commence par Bissau Velho, le vieux quartier colonial, à parcourir à pied entre façades décrépites aux airs portugais. Au bord du port, la forteresse d'Amura, caserne bâtie par les Portugais au XVIIIe siècle, abrite le mausolée d'Amílcar Cabral.",
+        "Le mémorial de Pidjiguiti rend hommage aux dockers tués lors de la grève du 3 août 1959. Direction ensuite le marché de Bandim, le grand marché de la ville : tomates, huîtres, tissus noir et blanc brodés à l'effigie de Cabral, tout y passe.",
+        "Pour prolonger l'histoire, le musée militaire de la lutte de libération nationale expose notamment la voiture d'Amílcar Cabral. Et si ton voyage tombe en février, ne rate pas le carnaval de Bissau : chaque année, la ville entière fait la fête."
       ],
-      "sleep": "Dans le centre.",
+      "sleep": "Dans le centre, près de Bissau Velho et du port, pour rayonner à pied.",
       "see": [
         {
           "name": "Bissau Velho",
-          "note": "Le vieux quartier portugais, à parcourir à pied au gré des rues."
+          "note": "Le vieux quartier colonial, aux façades décrépites et aux airs portugais, à parcourir à pied au gré des rues."
         },
         {
           "name": "La forteresse d'Amura",
-          "note": "Elle se dresse au bord du port, gardienne de la ville."
+          "note": "Une caserne bâtie par les Portugais au XVIIIe siècle, au bord du port. Elle abrite le mausolée d'Amílcar Cabral."
         },
         {
           "name": "Le marché de Bandim",
-          "note": "Le grand marché de la ville, pour te plonger dans l'animation du quotidien."
+          "note": "Le grand marché de la ville : tomates, huîtres, tissus noir et blanc brodés à l'effigie d'Amílcar Cabral, tout y passe."
+        },
+        {
+          "name": "Le mémorial de Pidjiguiti",
+          "note": "Il rend hommage aux dockers tués lors de la grève du 3 août 1959."
         }
       ],
       "hidden": [
         {
           "name": "Le carnaval de Bissau",
-          "note": "En février, selon les années. Si tu tombes dessus, fonce : la ville entière fait la fête."
+          "note": "Chaque année en février. Si ton voyage tombe à ce moment-là, fonce : la ville entière fait la fête."
+        },
+        {
+          "name": "Le musée militaire de la lutte de libération nationale",
+          "note": "Pour prolonger l'histoire du pays. On y voit notamment la voiture d'Amílcar Cabral."
         }
       ],
-      "eat": "Le poisson et le riz au jollof.",
-      "getAround": "Taxi.",
-      "tip": "Prévois des espèces : la carte est rarement acceptée."
+      "eat": "Le caldo de mancarra, ragoût à la sauce d'arachide, le caldo branco, ragoût de poisson servi avec du riz, et le vin de cajou, tiré du jus de cajou fermenté.",
+      "getAround": "En taxi. L'aéroport international Osvaldo Vieira, le seul du pays, dessert la capitale. Évite de rouler de nuit et garde portières verrouillées et vitres fermées.",
+      "tip": "Les vols à l'arraché augmentent en période de fêtes. En cas d'agression, ne résiste pas, comme le conseille France Diplomatie."
     },
     {
       "slug": "bijagos",
+      "index": true,
       "name": "L'archipel des Bijagos",
       "nights": "4 nuits",
       "for": [
@@ -178,34 +189,42 @@
       ],
       "summary": "Des dizaines d'îles classées réserve de biosphère, entre plages, mangroves et faune à perte de vue. Le bout du monde, version sauvage.",
       "story": [
-        "Des dizaines d'îles classées réserve de biosphère, entre plages, mangroves et faune à perte de vue : bienvenue au bout du monde, version sauvage. Les plages de Bubaque sont parfaites pour se poser, et l'île fait un camp de base idéal pour explorer l'archipel.",
-        "Depuis Bubaque, pars vers les autres îles. Sur Orango, les hippopotames vivent en eau salée. Oui, tu as bien lu. À João Vieira, ce sont les tortues qui viennent pondre en saison sur le sable : un moment rare.",
-        "Prends aussi le temps des villages bijagos. Leurs traditions et leurs cérémonies s'approchent avec respect : c'est la condition d'une rencontre authentique avec l'archipel."
+        "Des dizaines d'îles classées réserve de biosphère, entre plages, mangroves et faune : bienvenue au bout du monde, version sauvage. Tout commence à Bubaque, l'île la plus peuplée de l'archipel, avec son bourg, son musée et la plage de Bruce. Son port et son aéroport en font le camp de base idéal.",
+        "De là, pars vers Orango, la plus grande île, au cœur d'un parc national couvert de mangroves, où les hippopotames vivent en eau salée. Oui, tu as bien lu. Au sud-est, le parc national marin de João Vieira et Poilão réunit des îles inhabitées : Poilão, île sacrée, est un site majeur de ponte de la tortue verte. Sur l'île de Bolama, l'architecture coloniale rappelle qu'elle fut la capitale de la Guinée portugaise de 1879 à 1941.",
+        "Prends aussi le temps des villages bijagos, où les femmes jouent un rôle important et où les initiations, le fanado, se déroulent en brousse : des traditions à approcher avec respect. Et lève les yeux : l'archipel accueille de nombreux oiseaux d'eau en hiver, et le parc d'Orango est le principal habitat du perroquet gris."
       ],
-      "sleep": "En lodge sur une île, face à la mer.",
+      "sleep": "À Bubaque, l'île la plus peuplée et le camp de base de l'archipel, ou dans un lodge sur une autre île.",
       "see": [
         {
           "name": "Orango",
-          "note": "Ses hippopotames vivent en eau salée. Oui, tu as bien lu."
+          "note": "La plus grande île de l'archipel, au cœur du parc national d'Orango et de ses mangroves. Ses hippopotames vivent en eau salée. Oui, tu as bien lu."
         },
         {
           "name": "Les plages de Bubaque",
-          "note": "Des plages pour se poser, et le camp de base idéal pour explorer l'archipel."
+          "note": "L'île la plus peuplée de l'archipel, avec son bourg, un musée et la plage de Bruce. Son port et son aéroport en font le camp de base idéal."
         },
         {
-          "name": "Les tortues de João Vieira",
-          "note": "Elles viennent pondre en saison sur le sable. Un moment rare."
+          "name": "Les tortues de João Vieira et Poilão",
+          "note": "Le parc national marin de João Vieira et Poilão réunit des îles inhabitées du sud-est de l'archipel. Poilão, île sacrée, est un site majeur de ponte de la tortue verte."
+        },
+        {
+          "name": "Bolama",
+          "note": "Sur l'île du même nom, la capitale de la Guinée portugaise de 1879 à 1941, avec son architecture coloniale."
         }
       ],
       "hidden": [
         {
           "name": "Les villages bijagos",
-          "note": "Des traditions et des cérémonies à approcher avec respect, pour une rencontre authentique."
+          "note": "Les femmes y jouent un rôle important, et les initiations, le fanado, se déroulent en brousse. Des traditions à approcher avec respect."
+        },
+        {
+          "name": "Les oiseaux de l'archipel",
+          "note": "Zone importante pour les oiseaux, l'archipel accueille de nombreux oiseaux d'eau qui y passent l'hiver. Le parc d'Orango est le principal habitat du perroquet gris."
         }
       ],
-      "eat": "Le poisson et les huîtres de mangrove.",
-      "getAround": "Bateau depuis Bissau.",
-      "tip": "Les traversées dépendent de l'état de la mer : garde toujours de la marge dans ton planning."
+      "eat": "Le poisson et les fruits de mer, au cœur de l'alimentation, et le caldo branco, ragoût de poisson servi avec du riz.",
+      "getAround": "Un ferry hebdomadaire relie Bissau au port de Bubaque, qui a aussi un aéroport. Entre les îles, tout se fait en bateau.",
+      "tip": "Les liaisons avec le continent restent difficiles et le ferry pour Bubaque est hebdomadaire : garde toujours de la marge dans ton planning."
     }
   ],
   "itineraries": [

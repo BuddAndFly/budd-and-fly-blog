@@ -131,6 +131,7 @@
   "cities": [
     {
       "slug": "basse-terre",
+      "index": true,
       "name": "Basse-Terre",
       "nights": "4 nuits",
       "for": [
@@ -139,33 +140,42 @@
       ],
       "summary": "L'aile volcanique et sauvage de l'archipel : la Soufrière, des cascades entourées de fougères géantes et la forêt tropicale du parc national. Le côté nature brute de ton voyage.",
       "story": [
-        "L'aile volcanique et sauvage de l'archipel, c'est le côté nature brute de ton voyage. La Soufrière se grimpe en randonnée, quand le ciel est dégagé : la vue récompense l'effort. Au cœur du parc national, les chutes du Carbet se cachent entre fougères arborescentes et forêt luxuriante.",
-        "Côté mer, la réserve Cousteau se découvre avec masque et tuba autour des îlets Pigeon, pour nager au milieu des poissons. Et pour finir la journée les pieds dans l'eau, file à Deshaies, sur la plage de Grande-Anse, une longue plage dorée."
+        "L'aile volcanique et sauvage de l'archipel, c'est le côté nature brute de ton voyage. La Soufrière se grimpe depuis les Bains Jaunes, à Saint-Claude, au cœur du parc national. Là-haut, le sommet est souvent dans la brume, des gouffres laissent échapper des vapeurs soufrées, et certains secteurs restent interdits.",
+        "À Capesterre-Belle-Eau, les chutes du Carbet s'étagent sur la rivière du Grand Carbet : trois chutes, dont la deuxième se rejoint par un sentier aménagé, entre fougères arborescentes et forêt. À Petit-Bourg, près de la route de la Traversée, une courte balade mène à la cascade aux Écrevisses et à son bassin de baignade en pleine forêt tropicale. Côté mer, la réserve Cousteau entoure les îlets Pigeon, face à la plage de Malendure : poissons tropicaux, langoustes et tortues marines y attendent les plongeurs.",
+        "Pour finir la journée les pieds dans l'eau, file à Deshaies, sur la plage de Grande-Anse, au pied d'un site classé avec le Gros Morne. Et à l'extrémité sud de la ville de Basse-Terre, le fort Delgrès fait face à la mer des Caraïbes : c'est là qu'en 1802, Delgrès et ses hommes tinrent tête aux troupes de Richepance."
       ],
-      "sleep": "À Deshaies ou Bouillante.",
+      "sleep": "À Deshaies ou Bouillante, sur la côte ouest, près de la plage de Grande-Anse et de la réserve Cousteau.",
       "see": [
         {
           "name": "La Soufrière",
-          "note": "Le volcan, à grimper en randonnée quand le ciel est dégagé, pour une vue qui récompense l'effort."
+          "note": "Le volcan du parc national se grimpe depuis les Bains Jaunes, à Saint-Claude. Au sommet, souvent dans la brume, des gouffres laissent échapper des vapeurs soufrées, et certains secteurs restent interdits."
         },
         {
           "name": "Les chutes du Carbet",
-          "note": "Elles se cachent au cœur du parc national, entre fougères arborescentes et forêt luxuriante."
+          "note": "À Capesterre-Belle-Eau, trois chutes sur la rivière du Grand Carbet, au cœur du parc national. La deuxième est la plus accessible, par un sentier aménagé, entre fougères arborescentes et forêt."
         },
         {
           "name": "La réserve Cousteau",
-          "note": "Masque et tuba autour des îlets Pigeon, pour nager au milieu des poissons."
+          "note": "À Bouillante, autour des îlets Pigeon, face à la plage de Malendure. Un site prisé des plongeurs : poissons tropicaux, langoustes, tortues marines, coraux et gorgones."
+        },
+        {
+          "name": "La cascade aux Écrevisses",
+          "note": "À Petit-Bourg, près de la route de la Traversée, une courte balade aménagée le long de la rivière mène à un bassin de baignade en pleine forêt tropicale."
         }
       ],
       "hidden": [
         {
           "name": "La plage de Grande-Anse à Deshaies",
-          "note": "Une longue plage dorée, parfaite pour finir la journée les pieds dans l'eau."
+          "note": "Une grande plage, au pied d'un site classé avec le Gros Morne de Deshaies. Parfaite pour finir la journée les pieds dans l'eau."
+        },
+        {
+          "name": "Le fort Delgrès",
+          "note": "À l'extrémité sud de la ville de Basse-Terre, face à la mer des Caraïbes. En 1802, Delgrès et ses hommes y tinrent tête aux troupes de Richepance. Classé monument historique."
         }
       ],
-      "eat": "Le colombo, les accras croustillants et le jus de canne.",
-      "getAround": "Voiture.",
-      "tip": "Monte à la Soufrière tôt le matin, avant que les nuages ne s'installent.",
+      "eat": "Le colombo, mélange d'épices proche du curry qui parfume poulet, cabri ou poisson, et les acras, petits beignets de morue, légers et croustillants.",
+      "getAround": "En voiture. La route de la Traversée, la départementale 23, coupe à travers la forêt tropicale du parc national.",
+      "tip": "Le sommet de la Soufrière est souvent dans la brume et certains secteurs restent interdits à cause des gaz : reste sur les sentiers autorisés.",
       "photo": {
         "src": "/images/destinations/guadeloupe/basse-terre.jpg",
         "alt": "Fougères arborescentes et forêt tropicale autour des chutes du Carbet, en Basse-Terre",
@@ -178,6 +188,7 @@
     },
     {
       "slug": "grande-terre",
+      "index": true,
       "name": "Grande-Terre",
       "nights": "3 nuits",
       "for": [
@@ -186,33 +197,42 @@
       ],
       "summary": "L'aile calcaire, version carte postale : plages de sable blanc, lagons et vagues qui se brisent sur les rochers de la pointe des Châteaux. Le côté farniente du voyage.",
       "story": [
-        "L'aile calcaire, version carte postale, c'est le côté farniente du voyage. À la pointe des Châteaux, le spectacle commence au lever du soleil, quand la lumière enflamme les rochers et les vagues qui s'y brisent. À Sainte-Anne, la plage de la Caravelle est idéale pour te prélasser au soleil.",
-        "À Pointe-à-Pitre, prends le temps du Mémorial ACTe, le centre consacré à l'histoire de l'esclavage. Une visite qui marque. Puis monte tout au nord de l'île, jusqu'à la Porte d'Enfer, un lagon pour une baignade loin de l'agitation."
+        "L'aile calcaire, version carte postale, c'est le côté farniente du voyage. À Saint-François, la pointe des Châteaux aligne des rochers sculptés par les vagues, derniers restes d'une falaise érodée, sous la Grand-Croix, avec la Désirade au large. À Sainte-Anne, la plage de la Caravelle s'étire à la pointe de l'Accul, bordée de cocotiers, à l'abri d'une barrière de corail.",
+        "À Pointe-à-Pitre, prends le temps du Mémorial ACTe, installé sur le site de l'ancienne usine sucrière Darboussier et dédié à la mémoire de l'esclavage et de la traite. Une visite qui marque. Puis remonte tout au nord, à la pointe de la Grande Vigie : de hautes falaises calcaires et, par temps clair, Antigua, Montserrat et la Désirade à l'horizon.",
+        "Non loin, à Anse-Bertrand, la Porte d'Enfer est un petit bras de mer encerclé de falaises, avec sa plage et une grotte surnommée le trou de Madame Coco. Pour un autre regard sur l'île, le musée Edgar Clerc, au Moule, raconte l'archéologie précolombienne et les cultures amérindiennes de l'archipel, au milieu d'un grand parc."
       ],
-      "sleep": "À Sainte-Anne ou Saint-François.",
+      "sleep": "À Sainte-Anne ou Saint-François, entre les plages du sud et la pointe des Châteaux.",
       "see": [
         {
           "name": "La pointe des Châteaux",
-          "note": "Le spectacle commence au lever du soleil, quand la lumière enflamme les rochers et les vagues."
+          "note": "À Saint-François, des rochers sculptés par les vagues, derniers restes d'une falaise érodée, et la Grand-Croix au sommet. La Désirade se dessine au large. Un site classé."
         },
         {
           "name": "La plage de la Caravelle",
-          "note": "La plage de Sainte-Anne, idéale pour te prélasser au soleil."
+          "note": "À Sainte-Anne, à la pointe de l'Accul, une plage bordée de cocotiers, hors du bourg. Les plages de la commune sont en partie protégées des courants par une barrière de corail."
         },
         {
           "name": "Le Mémorial ACTe",
-          "note": "Le centre consacré à l'histoire de l'esclavage, à Pointe-à-Pitre. Une visite qui marque."
+          "note": "Dans la rade de Pointe-à-Pitre, sur le site de l'ancienne usine sucrière Darboussier, un lieu dédié à la mémoire de l'esclavage et de la traite. Une visite qui marque."
+        },
+        {
+          "name": "La pointe de la Grande Vigie",
+          "note": "L'endroit le plus au nord de Grande-Terre, près d'Anse-Bertrand, avec ses hautes falaises calcaires. Par temps clair, on aperçoit Antigua, Montserrat et la Désirade."
         }
       ],
       "hidden": [
         {
           "name": "La Porte d'Enfer",
-          "note": "Un lagon tout au nord de l'île, pour une baignade loin de l'agitation."
+          "note": "À Anse-Bertrand, un petit bras de mer encerclé de falaises, avec sa plage. Dans la falaise s'ouvre une grotte surnommée le trou de Madame Coco."
+        },
+        {
+          "name": "Le musée Edgar Clerc",
+          "note": "Au Moule, un musée départemental entièrement consacré à l'archéologie précolombienne et aux cultures amérindiennes de l'archipel, dans un grand parc paysager."
         }
       ],
-      "eat": "Le bokit et les poissons grillés.",
-      "getAround": "Voiture.",
-      "tip": "Le marché de Pointe-à-Pitre, c'est le matin qu'il faut y aller.",
+      "eat": "Le bokit, sandwich de pain frit né en Guadeloupe et garni de morue, de poulet ou de crudités, et le colombo, le curry antillais, qui parfume aussi bien le poulet que le poisson.",
+      "getAround": "En voiture, pour relier Pointe-à-Pitre, les plages du sud et les falaises du nord.",
+      "tip": "À Pointe-à-Pitre, passe par la halle du marché aux Épices, rue Frébault, classée monument historique, puis par la place de la Victoire.",
       "photo": {
         "src": "/images/destinations/guadeloupe/grande-terre.jpg",
         "alt": "Vagues et rochers à la pointe des Châteaux, en Grande-Terre",
@@ -225,6 +245,7 @@
     },
     {
       "slug": "les-iles",
+      "index": true,
       "name": "Les Saintes et Marie-Galante",
       "nights": "3 nuits",
       "for": [
@@ -233,33 +254,42 @@
       ],
       "summary": "Des îles hors du temps, entre la baie des Saintes et ses mornes verdoyants et les champs de canne de Marie-Galante. Pour ralentir pour de bon.",
       "story": [
-        "Des îles hors du temps, pour ralentir pour de bon. Aux Saintes, monte jusqu'au fort Napoléon pour la vue sur la baie et ses mornes verdoyants. Superbe. Redescends ensuite vers la plage de Pompierre, pour une baignade en toute tranquillité.",
-        "À Marie-Galante, les distilleries t'attendent au milieu des champs de canne, entre rhum agricole et vieux moulins. Et si tu as envie de grands espaces, la Désirade est l'île la plus sauvage de l'archipel."
+        "Des îles hors du temps, pour ralentir pour de bon. À Terre-de-Haut, aux Saintes, monte au fort Napoléon, au sommet du morne Mire : un petit musée sur l'histoire des Saintes, et un jardin de plantes grasses où se promènent de nombreux iguanes. Le Chameau, point culminant de l'île, porte la batterie Modèle. Redescends ensuite vers la baie de Pompierre, classée espace protégé, pour une baignade.",
+        "À Marie-Galante, surnommée l'île aux cent moulins, les distilleries Bellevue, Bielle et Poisson perpétuent le rhum agricole au milieu des champs de canne. À Grand-Bourg, l'habitation Murat abrite l'écomusée de l'île, avec son moulin à vent classé monument historique.",
+        "Et pour un horizon plus brut, prends la navette depuis Saint-François jusqu'à la Désirade : un vaste plateau dominé par la Grand-Montagne, une réserve naturelle nationale, des cactus et des iguanes des Petites Antilles."
       ],
       "sleep": "À Terre-de-Haut (Saintes) ou à Grand-Bourg (Marie-Galante).",
       "see": [
         {
           "name": "Le fort Napoléon",
-          "note": "Monte jusqu'au fort pour la vue sur la baie des Saintes. Superbe."
+          "note": "Au sommet du morne Mire, à Terre-de-Haut, un fort devenu petit musée sur l'histoire des Saintes, entouré d'un jardin de plantes grasses où se promènent de nombreux iguanes."
         },
         {
           "name": "La plage de Pompierre",
-          "note": "Une plage des Saintes, pour une baignade en toute tranquillité."
+          "note": "Sur Terre-de-Haut, aux Saintes, la baie de Pompierre est classée espace protégé. Le coin idéal pour une baignade."
         },
         {
           "name": "Les distilleries de Marie-Galante",
-          "note": "Rhum agricole et vieux moulins, au milieu des champs de canne."
+          "note": "Bellevue, Bielle et Poisson perpétuent le rhum agricole au milieu des champs de canne, sur une île surnommée l'île aux cent moulins."
+        },
+        {
+          "name": "Le Chameau",
+          "note": "Le point culminant de Terre-de-Haut, coiffé de la batterie Modèle, un ancien ouvrage militaire."
         }
       ],
       "hidden": [
         {
           "name": "La Désirade",
-          "note": "L'île la plus sauvage de l'archipel, pour les amoureux de grands espaces."
+          "note": "Un vaste plateau dominé par la Grand-Montagne, une réserve naturelle nationale, des cactus et des iguanes des Petites Antilles. Des navettes y mènent depuis Saint-François."
+        },
+        {
+          "name": "L'habitation Murat",
+          "note": "À Grand-Bourg, l'ancienne habitation sucrière abrite l'écomusée de Marie-Galante, avec son moulin à vent classé monument historique."
         }
       ],
-      "eat": "Les tourments d'amour, la douce pâtisserie des Saintes.",
-      "getAround": "Ferry, puis scooter, vélo ou à pied.",
-      "tip": "Dors sur place : le soir, quand les excursions repartent, les îles sont à toi.",
+      "eat": "Les tourments d'amour, tartelettes des Saintes garnies de confiture sous une génoise, et à Marie-Galante, le bébélé, plat traditionnel, et le kilibibi, une friandise de l'île.",
+      "getAround": "Ferry vers les Saintes depuis Trois-Rivières ou Basse-Terre, vers Marie-Galante depuis Pointe-à-Pitre. À Terre-de-Haut, on circule surtout en scooter : les voitures sont rares.",
+      "tip": "Si tu loges en Basse-Terre, embarque pour les Saintes à Trois-Rivières ou à Basse-Terre : les liaisons depuis Pointe-à-Pitre sont surtout touristiques.",
       "photo": {
         "src": "/images/destinations/guadeloupe/les-iles.jpg",
         "alt": "La baie de Terre-de-Haut et ses mornes verdoyants, aux Saintes",

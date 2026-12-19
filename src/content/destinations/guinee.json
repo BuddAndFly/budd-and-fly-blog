@@ -132,6 +132,7 @@
   "cities": [
     {
       "slug": "conakry",
+      "index": true,
       "name": "Conakry et les îles de Loos",
       "nights": "2 nuits",
       "for": [
@@ -139,36 +140,46 @@
       ],
       "summary": "Une capitale animée et, à quelques minutes de bateau seulement, des îles bordées de plages. Le combo parfait pour vivre la ville, puis respirer.",
       "story": [
-        "Une capitale animée et, à quelques minutes de bateau seulement, des îles bordées de plages : le combo parfait pour vivre la ville, puis respirer. Les îles de Loos se rejoignent en bateau depuis Conakry, pour une bouffée d'air marin. En ville, plonge dans le marché de Madina, un marché populaire immense où tout se vend, dans un joyeux brouhaha, et passe par la grande mosquée, l'un des monuments de la ville.",
-        "Si le temps est compté, l'île de Kassa est la plus proche de la capitale. Idéale pour une escapade express, elle te permet de goûter aux îles même avec un programme serré, avant de filer vers le Fouta-Djalon."
+        "Une capitale animée et, à quelques minutes de bateau seulement, des îles bordées de plages : le combo parfait pour vivre la ville, puis respirer. En ville, plonge dans le marché de Madina, l'un des plus grands d'Afrique de l'Ouest, où tout se vend, des articles ménagers au tissu indigo. Garde un œil sur tes affaires.",
+        "Passe ensuite par la grande mosquée Fayçal, ouverte en 1982 : dans ses jardins, le mausolée de Camayenne abrite les tombes de Samory Touré, Sékou Touré et Alfa Yaya. À Kaloum, le musée national de Sandervalia réunit des collections archéologiques et ethnographiques, avec la case construite en 1896 par Olivier de Sanderval à droite de l'entrée.",
+        "Pour respirer, embarque vers les îles de Loos, Kassa, Tamara et Roume, en bateau ou en kounki, la longue pirogue en bois : ni route ni voiture là-bas. Si le temps est compté, l'île de Kassa, la plus proche, ancien comptoir surnommé Factory Island, fait une escapade express. De retour à Camayenne, le jardin botanique et ses fromagers offrent une dernière pause verte."
       ],
-      "sleep": "Dans le centre, ou sur une île pour le calme.",
+      "sleep": "Dans le centre, à Kaloum. France Diplomatie déconseille de résider à l'est de Kipé et Taouyah sans précautions de sécurité renforcées.",
       "see": [
         {
           "name": "Les îles de Loos",
-          "note": "Des plages à rejoindre en bateau depuis Conakry, pour une bouffée d'air marin."
+          "note": "Kassa, Tamara et Roume, à quelques kilomètres de Conakry, se rejoignent en bateau ou en kounki, une longue pirogue en bois. Ni route ni voiture sur les îles."
         },
         {
           "name": "Le marché de Madina",
-          "note": "Un marché populaire immense, où tout se vend, dans un joyeux brouhaha."
+          "note": "L'un des plus grands marchés d'Afrique de l'Ouest : tout s'y vend, des articles ménagers au tissu indigo, en passant par les fruits et légumes. Attention aux vols à la tire."
         },
         {
-          "name": "La grande mosquée",
-          "note": "L'un des monuments de la ville, à découvrir lors de ta balade."
+          "name": "La grande mosquée Fayçal",
+          "note": "Ouverte en 1982, voisine du jardin botanique. Dans ses jardins, le mausolée de Camayenne abrite les tombes de Samory Touré, Sékou Touré et Alfa Yaya."
+        },
+        {
+          "name": "Le musée national de Sandervalia",
+          "note": "À Kaloum, des collections archéologiques et ethnographiques. À droite de l'entrée, la case construite en 1896 par Olivier de Sanderval."
         }
       ],
       "hidden": [
         {
           "name": "L'île de Kassa",
-          "note": "La plus proche de la capitale, idéale pour une escapade express."
+          "note": "La plus proche de la capitale, idéale pour une escapade express. Un comptoir de commerce s'y installa en 1755, d'où son ancien surnom de Factory Island."
+        },
+        {
+          "name": "Le jardin botanique de Conakry",
+          "note": "Dans le quartier de Camayenne, entre l'hôpital et la grande mosquée, un jardin réputé pour ses fromagers."
         }
       ],
-      "eat": "Le riz sauce feuille et le poisson grillé.",
-      "getAround": "Taxi et bateau.",
-      "tip": "Organise-toi pour ne pas te déplacer de nuit."
+      "eat": "Le maffé tiga, sauce d'arachide, la sauce kansiyé, au beurre d'arachide, piment et tomate, et le konkoé, ragoût de poisson-chat fumé et de légumes.",
+      "getAround": "En voiture avec chauffeur : France Diplomatie déconseille les taxis-motos et les transports collectifs. Depuis l'aéroport, privilégie l'autoroute. Les îles se rejoignent en bateau.",
+      "tip": "Ne circule pas de nuit et évite les lieux sombres le soir. En cas d'agression, n'oppose aucune résistance, comme le conseille France Diplomatie."
     },
     {
       "slug": "fouta-djalon",
+      "index": true,
       "name": "Le Fouta-Djalon",
       "nights": "4 nuits",
       "for": [
@@ -177,33 +188,42 @@
       ],
       "summary": "Des plateaux, des falaises et des cascades à perte de vue, avec des villages de cases au pied des parois. Le massif est réputé pour la randonnée, et on comprend vite pourquoi.",
       "story": [
-        "Des plateaux, des falaises et des cascades à perte de vue, avec des villages de cases au pied des parois. Le massif est réputé pour la randonnée, et on comprend vite pourquoi. Près de Pita, les chutes de Kambadaga valent chaque pas du chemin. Dalaba, ville d'altitude au climat frais, fait du bien : une pause bienvenue entre deux marches.",
-        "Ici, le voyage se fait surtout à pied. Les randonnées entre villages se font avec un guide local, au rythme de tes pas. Et pour aller plus loin, les villages peuls t'ouvrent leurs portes : un accueil chez l'habitant, toujours avec un guide, pour partager le quotidien des familles."
+        "Des plateaux, des falaises et des cascades à perte de vue, avec des villages de cases au pied des parois. Le massif est réputé pour la randonnée, et on comprend vite pourquoi. À Bourouwal-Tappé, près de Pita, les chutes de Kambadaga enchaînent rapides, bassins et cascades dans une végétation verdoyante. Tout près aussi, les chutes de Kinkon réunissent un lac, un barrage, une chute et une gorge.",
+        "Dalaba, ville d'altitude au micro-climat presque tempéré, fut la station climatique de l'Afrique-Occidentale française. Le jardin Auguste-Chevalier y a été créé en 1906, et une case y fut bâtie pour la chanteuse Miriam Makeba. Plus au nord, Labé, la plus grande ville du Fouta-Djalon, abrite la grande mosquée de Karamoko Alpha et le musée du Fouta Djallon, avec les chutes de Saala et le mont Kolima dans les environs.",
+        "À Dalaba, ne manque pas la case à palabres, bâtie en 1935 pour les rencontres entre les chefs de cantons du Fouta-Djalon et le gouverneur. Et pour les grands espaces, file à Donghol Touma, dans la préfecture de Pita : depuis la crête des falaises de Doucky, la vue file sur la vallée du Kokoulo et les montagnes de Guinée maritime."
       ],
-      "sleep": "À Dalaba ou Pita, en gîte.",
+      "sleep": "À Dalaba, Pita ou Labé, en gîte.",
       "see": [
         {
           "name": "Les chutes de Kambadaga",
-          "note": "Près de Pita, une cascade qui vaut chaque pas du chemin."
+          "note": "À Bourouwal-Tappé, à une quinzaine de kilomètres de Pita, des rapides, des bassins et des cascades dans une végétation verdoyante. Ça vaut chaque pas du chemin."
         },
         {
           "name": "Dalaba",
-          "note": "Une ville d'altitude au climat frais. Ça fait du bien."
+          "note": "Une ville d'altitude au micro-climat presque tempéré, ancienne station climatique de l'Afrique-Occidentale française. On y trouve le jardin Auguste-Chevalier, créé en 1906, et la case de Miriam Makeba."
         },
         {
-          "name": "Les randonnées entre villages",
-          "note": "De village en village, avec un guide local, au rythme de tes pas."
+          "name": "Les chutes de Kinkon",
+          "note": "À Sintaly, près de Pita, un site qui réunit un lac, un barrage, une chute et une gorge."
+        },
+        {
+          "name": "Labé",
+          "note": "La plus grande ville du Fouta-Djalon, avec la grande mosquée de Karamoko Alpha et le musée du Fouta Djallon. Autour, les chutes de Saala et le mont Kolima."
         }
       ],
       "hidden": [
         {
-          "name": "Les villages peuls",
-          "note": "Un accueil chez l'habitant, avec un guide, pour partager le quotidien des familles."
+          "name": "Les falaises de Doucky",
+          "note": "À Donghol Touma, dans la préfecture de Pita, une crête qui offre la vue sur la vallée du Kokoulo et les montagnes de Guinée maritime."
+        },
+        {
+          "name": "La case à palabres de Dalaba",
+          "note": "Bâtie en 1935, elle accueillait les rencontres entre les chefs de cantons du Fouta-Djalon et le gouverneur."
         }
       ],
-      "eat": "Le lait caillé et le fonio.",
-      "getAround": "Voiture avec chauffeur.",
-      "tip": "Pour randonner, pars avec un guide local.",
+      "eat": "Le fonio, céréale essentielle dans les montagnes du Fouta-Djalon, et le fouti, gombo servi avec du riz.",
+      "getAround": "En 4x4 avec chauffeur, que France Diplomatie juge indispensable. Hors des grands axes, mieux vaut rouler en convoi de deux ou trois véhicules, et jamais de nuit.",
+      "tip": "Ne roule pas de nuit : France Diplomatie signale des coupeurs de route la nuit sur les grands axes, notamment autour de Kindia et Mamou.",
       "photo": {
         "src": "/images/destinations/guinee/fouta-djalon.jpg",
         "alt": "Un village de cases au pied d'une falaise et d'une cascade, dans le Fouta-Djalon",

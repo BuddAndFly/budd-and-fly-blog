@@ -23,7 +23,7 @@
   },
   "summary": "La Grenade, « l'île aux épices », c'est de décembre à avril qu'on y va. Passeport obligatoire, valable 6 mois après la sortie, et pas de visa pour moins de 90 jours. Le pays est en vigilance renforcée. Au programme : Saint-George's, la plage de Grand Anse, la forêt de Grand Etang et l'île de Carriacou.",
   "intro": [
-    "On la surnomme « l'île aux épices », et ça se sent dès le marché de Saint-George's, entre muscade, cannelle et cacao. La capitale étage ses maisons colorées autour d'un port en fer à cheval, avec la grande plage de Grand Anse juste à côté, et le programme passe aussi par la forêt de Grand Etang. Au nord, la petite île de Carriacou vit lentement, entre eau turquoise et plages tranquilles.",
+    "On la surnomme « l'île aux épices », et ça se sent dès le marché de Saint-George's, entre muscade, cannelle et clou de girofle. La capitale étage ses maisons colorées autour d'un port en fer à cheval, avec la grande plage de Grand Anse juste à côté, et le programme passe aussi par la forêt de Grand Etang. Au nord, la petite île de Carriacou vit lentement, entre eau turquoise et plages tranquilles.",
     "C'est de décembre à avril qu'on y va, hors saison des ouragans. Le passeport est indispensable, valable au moins 6 mois après la sortie du pays : la carte d'identité ne suffit pas. Pas de visa pour moins de 90 jours. Tout le pays est en vigilance renforcée : laisse tes objets de valeur au coffre, évite les endroits isolés la nuit, et sache que l'ambassade de France compétente est à Sainte-Lucie.",
     "Une semaine suffit pour un premier voyage : quatre jours entre Saint-George's et Grand Anse pour les plages, les épices et la forêt, puis trois jours à Carriacou pour les îlots et le snorkeling. Ce guide te donne, pour chaque étape, les lieux à voir, où dormir et un coin plus discret."
   ],
@@ -135,6 +135,7 @@
   "cities": [
     {
       "slug": "saint-georges",
+      "index": true,
       "name": "Saint-George's et Grand Anse",
       "nights": "4 nuits",
       "for": [
@@ -143,33 +144,42 @@
       ],
       "summary": "Des maisons colorées autour d'un port en fer à cheval où se balancent les voiliers, et la grande plage de Grand Anse juste à côté. L'étape parfaite pour entrer dans la douceur de l'île.",
       "story": [
-        "Pour entrer dans la douceur de l'île, commence par la capitale. Autour du port de Saint-George's, le Carenage, des maisons colorées s'étagent en fer à cheval, et les voiliers se balancent sur l'eau. Juste à côté, la plage de Grand Anse déroule son long ruban de sable blanc : pose-toi face à la mer.",
-        "Sous la surface, le parc de sculptures sous-marines se découvre en snorkeling ou en plongée, au milieu d'œuvres immergées. Fascinant. De retour sur la terre ferme, file au marché aux épices : muscade, cannelle et cacao, ça sent bon à chaque pas. C'est là qu'on comprend le surnom d'« île aux épices »."
+        "Pour entrer dans la douceur de l'île, commence par la capitale. Autour du Carenage, le port en fer à cheval de Saint-George's, des maisons colorées grimpent vers les collines et les voiliers se balancent au mouillage. Sur le promontoire à l'ouest du port, le fort George, bâti par les Français au début du XVIIIe siècle, est encore en grande partie intact et se visite.",
+        "Juste à côté, la plage de Grand Anse déroule son long ruban de sable blanc : c'est là que se concentre le tourisme balnéaire de l'île. Puis cap sur la baie de Molinere, sur la côte ouest, où reposent les statues du parc de sculptures sous-marines de Jason deCaires Taylor. En snorkeling, en plongée ou en bateau à fond de verre, tu croises un cercle d'enfants qui se tiennent la main sous l'eau. Fascinant.",
+        "Pour comprendre le surnom d'île aux épices, file sur Market Square, au pied de Young Street : le marché aligne muscade, cannelle et clou de girofle, et la muscade figure même sur le drapeau. Pour souffler, monte dans les montagnes du centre jusqu'au lac de Grand Etang, un lac de cratère né d'un volcan éteint, au cœur des réserves forestières de Grand Etang et d'Annandale. Les chutes d'Annandale, elles, sont les plus proches de la capitale."
       ],
-      "sleep": "À Grand Anse, près du sable, ou à Saint-George's.",
+      "sleep": "À Grand Anse, sur la plage où se concentre le tourisme balnéaire, ou à Saint-George's, autour du Carenage, pour vivre la capitale à pied.",
       "see": [
         {
           "name": "Le port de Saint-George's (Carenage)",
-          "note": "Des maisons colorées qui s'étagent tout autour du port, où les voiliers se balancent."
+          "note": "Le port en fer à cheval de la capitale, sur la côte sud-ouest, bordé de maisons colorées qui grimpent vers les collines. Les voiliers s'y balancent au mouillage."
         },
         {
           "name": "La plage de Grand Anse",
-          "note": "Une longue plage de sable blanc, pour te poser face à la mer."
+          "note": "Un long ruban de sable blanc tout près de Saint-George's, dans le sud-ouest, là où se concentre le tourisme balnéaire de l'île. Pose-toi face à la mer."
         },
         {
           "name": "Le parc de sculptures sous-marines",
-          "note": "À découvrir en snorkeling ou en plongée, au milieu d'œuvres immergées. Fascinant."
+          "note": "Dans la baie de Molinere, sur la côte ouest, les statues de Jason deCaires Taylor reposent sous l'eau, dont un cercle d'enfants qui se tiennent la main. En snorkeling, en plongée ou en bateau à fond de verre."
+        },
+        {
+          "name": "Le fort George",
+          "note": "Sur le promontoire à l'ouest du port, ce fort bâti par les Français au début du XVIIIe siècle est encore en grande partie intact et ouvert aux visiteurs."
         }
       ],
       "hidden": [
         {
           "name": "Le marché aux épices",
-          "note": "Muscade, cannelle et cacao : ça sent bon à chaque pas."
+          "note": "Sur Market Square, au pied de Young Street, les étals de muscade, de cannelle et de clou de girofle. La muscade figure même sur le drapeau du pays."
+        },
+        {
+          "name": "Le lac de Grand Etang",
+          "note": "Dans les montagnes du centre, un lac de cratère né d'un volcan éteint, au cœur des réserves forestières de Grand Etang et d'Annandale. Les chutes d'Annandale sont les plus proches de la capitale."
         }
       ],
-      "eat": "L'oil down, le plat national, et le chocolat local.",
-      "getAround": "Bus et taxis.",
-      "tip": "Repars avec de la muscade dans ta valise : c'est le symbole du pays.",
+      "eat": "L'oil down, ragoût considéré comme le plat national, le chocolat, puisque le cacao pousse sur l'île depuis le XVIIIe siècle, et la muscade, qui a valu à la Grenade son surnom d'île aux épices.",
+      "getAround": "Les bus, des minibus privés qui affichent leur numéro de zone dans un cercle, desservent toute l'île. Les taxis portent un autocollant Taxi sur le pare-brise, et des bateaux rejoignent le parc de sculptures depuis le port.",
+      "tip": "Laisse tes objets de valeur au coffre et évite les endroits isolés la nuit, comme le conseille France Diplomatie. De juin à fin novembre, suis les alertes ouragans.",
       "photo": {
         "src": "/images/destinations/grenade/saint-georges.jpg",
         "alt": "Voiliers dans le port du Carenage, à Saint-George's",
@@ -182,6 +192,7 @@
     },
     {
       "slug": "carriacou",
+      "index": true,
       "name": "Carriacou",
       "nights": "2 nuits",
       "for": [
@@ -190,33 +201,42 @@
       ],
       "summary": "Une petite île au nord, où l'eau turquoise borde des plages tranquilles. Ici, tout vit lentement, et tu vas vite adopter le rythme.",
       "story": [
-        "Sur cette petite île du nord, tout vit lentement, entre eau turquoise et plages tranquilles, et tu vas vite adopter le rythme. On rejoint en bateau Sandy Island, un îlot de sable, puis on file à Paradise Beach, une plage calme, parfaite pour ne rien faire d'autre que profiter.",
-        "Masque et tuba à la main, les fonds marins se découvrent en snorkeling ou en plongée, dans une eau turquoise. Et pour pousser l'escapade un peu plus loin, cap sur Petite Martinique, une île voisine encore plus petite."
+        "Sur cette petite île du nord, tout vit lentement, entre eau turquoise et plages tranquilles, et tu vas vite adopter le rythme. Tout part de Hillsborough, la capitale et la seule ville de Carriacou. De là, un bateau te dépose à Sandy Island, un îlot de sable posé dans l'aire marine protégée de Sandy Island et Oyster Bed.",
+        "Côté plages, Paradise Beach et Anse La Roche font la réputation de l'île : parfait pour ne rien faire d'autre que profiter. À Tyrrel Bay, les voiliers mouillent devant les bars et les restaurants, et les yachts viennent s'y abriter des ouragans.",
+        "Hors des sentiers battus, monte au nord-est jusqu'à Windward, un village où se perpétue une tradition de construction de bateaux. Et pour pousser l'escapade un peu plus loin, file à Petite Martinique, à quelques kilomètres, une île encore plus petite, avec son bourg de Madame Pierre au nord."
       ],
-      "sleep": "En pension, au calme.",
+      "sleep": "À Hillsborough, la seule ville de l'île, ou autour de Tyrrel Bay, la baie des voiliers, avec ses bars et ses restaurants.",
       "see": [
         {
+          "name": "Hillsborough",
+          "note": "La capitale de Carriacou et la seule ville de l'île, le plus grand bourg des îles sœurs de la Grenade. Le point de départ de ton séjour."
+        },
+        {
           "name": "Sandy Island",
-          "note": "Un îlot de sable qu'on rejoint en bateau."
+          "note": "Un îlot de sable qu'on rejoint en bateau, au sein de l'aire marine protégée de Sandy Island et Oyster Bed, près de Tyrrel Bay."
         },
         {
           "name": "Paradise Beach",
-          "note": "Une plage calme, parfaite pour ne rien faire d'autre que profiter."
+          "note": "Avec Anse La Roche, l'une des plages qui font la réputation de Carriacou. Parfaite pour ne rien faire d'autre que profiter."
         },
         {
-          "name": "Les fonds marins",
-          "note": "Pour le snorkeling et la plongée, dans une eau turquoise."
+          "name": "Tyrrel Bay",
+          "note": "Une baie où mouillent volontiers les voiliers, bordée de bars et de restaurants. Les yachts viennent s'y abriter des ouragans."
         }
       ],
       "hidden": [
         {
+          "name": "Windward",
+          "note": "Au nord-est de l'île, un village où se perpétue une tradition de construction de bateaux."
+        },
+        {
           "name": "Petite Martinique",
-          "note": "Une île voisine, encore plus petite, pour pousser l'escapade un peu plus loin."
+          "note": "À quelques kilomètres de Carriacou, une île encore plus petite, avec son bourg de Madame Pierre au nord. Pour pousser l'escapade un peu plus loin."
         }
       ],
-      "eat": "Le poisson grillé, simple et frais.",
-      "getAround": "Ferry depuis Saint-George's.",
-      "tip": "Vérifie bien les horaires du ferry avant de t'organiser.",
+      "eat": "Lors des maroons, les fêtes de village, on prépare à manger et à boire au son du Big Drum, la danse qui célèbre les ancêtres ouest-africains de l'île.",
+      "getAround": "Ferry depuis la Grenade, ou avion jusqu'à l'aéroport de Lauriston. Sur place, Carriacou a son propre petit réseau de bus, en trois zones.",
+      "tip": "Vise avril pour le festival Carriacou Maroon and String Band Music. Et vérifie bien les horaires du ferry avant de t'organiser.",
       "photo": {
         "src": "/images/destinations/grenade/carriacou.jpg",
         "alt": "Eau turquoise et plage près de Hillsborough, à Carriacou",
