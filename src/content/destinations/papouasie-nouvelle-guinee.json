@@ -23,7 +23,7 @@
   },
   "summary": "La Papouasie-Nouvelle-Guinée, c'est de la plongée, des volcans et des cultures traditionnelles, à découvrir surtout de mai à octobre. Il te faut un e-visa et un passeport valable 6 mois. Soyons claires : l'insécurité est forte dans les villes, les Highlands et le Sepik sont fortement déconseillés sauf raison impérative, et France Diplomatie recommande de passer par des agences spécialisées.",
   "intro": [
-    "La Papouasie-Nouvelle-Guinée, c'est de la plongée, des volcans et des cultures traditionnelles. À Rabaul, en Nouvelle-Bretagne orientale, le Tavurvur crache son panache de cendres au-dessus de la baie, entre sources chaudes et vestiges de guerre. Au large de la pointe est du pays, les îles de Milne Bay t'ouvrent leurs récifs et l'accueil de leurs villages.",
+    "La Papouasie-Nouvelle-Guinée, c'est de la plongée, des volcans et des cultures traditionnelles. À Rabaul, en Nouvelle-Bretagne orientale, le Tavurvur crache son panache de cendres au-dessus de la baie, au-dessus des vestiges de guerre. Au large de la pointe est du pays, les îles de Milne Bay t'ouvrent leurs récifs et leurs traditions.",
     "Le meilleur moment, c'est de mai à octobre. Il te faut un e-visa, à demander en ligne sur le portail officiel, et un passeport valable au moins 6 mois à la fin du séjour. Sois lucide : l'insécurité est forte dans les villes, les Highlands et le Sepik sont fortement déconseillés sauf raison impérative, et France Diplomatie recommande de passer par des agences spécialisées et des guides professionnels. En huit jours, tu enchaînes Rabaul et Kokopo, puis Milne Bay. Ce guide t'aide à préparer ces deux étapes."
   ],
   "whenIntro": "En Papouasie-Nouvelle-Guinée, l'année se partage entre une saison sèche, de mai à octobre, et une saison humide, de novembre à avril.",
@@ -133,41 +133,51 @@
   "cities": [
     {
       "slug": "rabaul",
+      "index": true,
       "name": "Rabaul et Kokopo",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "technofluenceur"
       ],
-      "summary": "Un volcan qui crache son panache de cendres au-dessus de la baie, des sources chaudes et des vestiges de guerre. La Nouvelle-Bretagne orientale, où la terre ne dort jamais tout à fait.",
+      "summary": "Un volcan qui crache ses cendres au bord d'une immense caldeira noyée, et les vestiges d'une grande base japonaise. La Nouvelle-Bretagne orientale, où la terre ne dort jamais tout à fait.",
       "story": [
-        "Ici, la terre ne dort jamais tout à fait. Au bord de la baie, le volcan Tavurvur crache son panache de cendres : un spectacle à approcher selon son activité du moment. Autour, la baie de Simpson déroule des paysages volcaniques bruts, façonnés par le feu, et au pied du volcan, les sources chaudes laissent l'eau chaude jaillir de la terre.",
-        "La Nouvelle-Bretagne orientale garde aussi la mémoire de la Seconde Guerre mondiale : ses vestiges, des tunnels et des épaves, restent des témoins silencieux de l'histoire."
+        "Ici, la terre ne dort jamais tout à fait. Sur le rebord est de la caldeira de Rabaul, le Tavurvur est le volcan le plus actif du secteur : c'est lui qui a en grande partie détruit la ville en 1994. Un spectacle à approcher selon son activité du moment. La baie de Simpson, elle, occupe une partie de cette caldeira noyée, et une soixantaine de navires japonais y ont été coulés pendant la guerre.",
+        "Car Rabaul fut la grande base japonaise du Pacifique Sud. L'armée y a creusé des kilomètres de tunnels pour s'abriter des bombardements, et l'on y voit encore des barges de débarquement. Juste à côté du Tavurvur, le Vulcan, né d'une éruption en 1878, est resté calme depuis 1994.",
+        "Pour prendre de la hauteur, rejoins l'observatoire volcanologique, sur la crête nord de la caldeira, d'où l'on surveille les nombreux volcans actifs du pays. Et du côté de Kokopo, garde un œil sur la mer : des dauphins à long bec vivent autour de la plage."
       ],
-      "sleep": "À Kokopo.",
+      "sleep": "À Kokopo, devenue capitale de la province après l'éruption de 1994.",
       "see": [
         {
           "name": "Le volcan Tavurvur",
-          "note": "Au bord de la baie, un spectacle à approcher selon son activité du moment."
-        },
-        {
-          "name": "Les vestiges de la Seconde Guerre mondiale",
-          "note": "Des tunnels et des épaves, témoins silencieux de l'histoire."
+          "note": "Le volcan le plus actif de la caldeira de Rabaul, qui a en grande partie détruit la ville en 1994. Un spectacle à approcher selon son activité du moment."
         },
         {
           "name": "La baie de Simpson",
-          "note": "Des paysages volcaniques bruts, façonnés par le feu."
+          "note": "Une partie de la caldeira noyée de Rabaul. Grande base navale japonaise pendant la guerre, une soixantaine de navires y ont été coulés."
+        },
+        {
+          "name": "Les tunnels japonais",
+          "note": "L'armée japonaise a creusé des kilomètres de tunnels pour s'abriter des bombardements. Des barges de débarquement y sont encore visibles."
+        },
+        {
+          "name": "Le volcan Vulcan",
+          "note": "Né d'une grande éruption en 1878, juste à côté du Tavurvur. Il est resté calme depuis son éruption de 1994."
         }
       ],
       "hidden": [
         {
-          "name": "Les sources chaudes",
-          "note": "Au pied du volcan, l'eau chaude jaillit de la terre."
+          "name": "L'observatoire volcanologique de Rabaul",
+          "note": "Installé dans les années 1950 sur la crête nord de la caldeira, il surveille les nombreux volcans actifs du pays."
+        },
+        {
+          "name": "La plage de Kokopo",
+          "note": "Des dauphins à long bec vivent autour de la plage de Kokopo."
         }
       ],
-      "eat": "Le mumu (cuisson au four de pierres) et le poisson.",
-      "getAround": "Avec un opérateur local.",
-      "tip": "Organise tous tes déplacements avec ton hébergement.",
+      "eat": "Le mumu, le four de terre rempli de braises ou de pierres chaudes où cuisent porc ou poulet, patate douce, taro et banane plantain. Et le poisson, très présent sur la côte.",
+      "getAround": "L'aéroport de Rabaul, aussi appelé Tokua, est à quelques kilomètres à l'est de Kokopo. Sur place, déplace-toi avec un opérateur local.",
+      "tip": "Grande vigilance en ville : passe par des agences spécialisées et des guides professionnels, et déplace-toi en voiture avec des transports de confiance.",
       "photo": {
         "src": "/images/destinations/papouasie-nouvelle-guinee/rabaul.jpg",
         "alt": "Le volcan Tavurvur crachant un panache de cendres au-dessus de la baie, près de Rabaul",
@@ -186,35 +196,40 @@
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Des îles et des récifs au large de la pointe est du pays, où l'on plonge dans un monde sous-marin foisonnant. Le bout du monde, entre traditions vivantes et accueil des villages.",
+      "summary": "Des îles et des récifs au large de la pointe est du pays, parmi les plus riches en vie marine. Le bout du monde, entre traditions vivantes et îles volcaniques.",
       "story": [
-        "Au large de la pointe est du pays, ces îles et leurs récifs sont le bout du monde. On y vient d'abord pour la plongée, bouteille sur le dos, au milieu d'une faune marine foisonnante. Sur la terre ferme, les villages côtiers réservent un accueil communautaire chaleureux, au rythme du village.",
-        "Les îles Trobriand gardent des cultures traditionnelles bien vivantes, à découvrir avec un opérateur. Et si ton passage tombe pendant une fête locale, tu pourras assister aux danses traditionnelles, quand le village tout entier s'anime."
+        "Au large de la pointe est du pays, ces îles sont le bout du monde. On y vient d'abord pour la plongée : les récifs coralliens de Milne Bay comptent parmi les plus riches en biodiversité du monde, et attirent autant les opérateurs de plongée que les défenseurs de la nature.",
+        "Aux îles Trobriand, la vie tourne autour de l'île de Kiriwina, et la kula, ce grand échange cérémoniel de colliers et de bracelets de coquillages rendu célèbre par Malinowski, relie les îles entre elles. Elles restent très peu aménagées pour le tourisme : passe par un opérateur. Les îles d'Entrecasteaux, elles, sont volcaniques, avec des sources chaudes très actives à Deidei, sur Fergusson. Et Samarai, minuscule île ancienne capitale de district, a été déclarée île du patrimoine historique national.",
+        "Pour aller plus loin, fais escale à Dobu, l'une des petites îles des d'Entrecasteaux, où s'est installée une mission méthodiste en 1891 et où l'on prend part à la kula."
       ],
-      "sleep": "En lodge de plongée.",
+      "sleep": "En lodge de plongée, sur les îles.",
       "see": [
         {
-          "name": "La plongée",
-          "note": "Des récifs et toute une faune marine, à explorer bouteille sur le dos."
+          "name": "La plongée sur les récifs",
+          "note": "Les récifs coralliens de Milne Bay comptent parmi les plus riches en biodiversité du monde, et attirent les opérateurs de plongée."
         },
         {
           "name": "Les îles Trobriand",
-          "note": "Des cultures traditionnelles bien vivantes, à découvrir avec un opérateur."
+          "note": "Autour de l'île de Kiriwina, des îles liées par la kula, l'échange cérémoniel étudié par Malinowski. Très peu aménagées pour le tourisme : passe par un opérateur."
         },
         {
-          "name": "Les villages côtiers",
-          "note": "Un accueil communautaire chaleureux, au rythme du village."
+          "name": "Les îles d'Entrecasteaux",
+          "note": "Goodenough, Fergusson et Normanby, des îles volcaniques. Des sources chaudes très actives jaillissent à Deidei, sur Fergusson."
+        },
+        {
+          "name": "Samarai",
+          "note": "Une minuscule île, ancien siège du district à l'époque coloniale, déclarée île du patrimoine historique national en 2006."
         }
       ],
       "hidden": [
         {
-          "name": "Les danses traditionnelles",
-          "note": "À voir lors des fêtes locales, quand le village tout entier s'anime."
+          "name": "Dobu",
+          "note": "L'une des petites îles des d'Entrecasteaux, où s'est installée une mission méthodiste en 1891. Ses habitants prennent part à la kula."
         }
       ],
-      "eat": "Le poisson et l'igname.",
-      "getAround": "Avion et bateau, avec un opérateur.",
-      "tip": "Ne t'attarde pas en ville à Alotau : file directement à ton lodge."
+      "eat": "Le poisson et les fruits de mer, cuisinés au lait de coco comme partout sur la côte, et le kokoda, du poisson à la sauce citron vert et coco.",
+      "getAround": "Avion jusqu'à l'aéroport de Gurney, à une douzaine de kilomètres d'Alotau, puis bateau, avec un opérateur.",
+      "tip": "Grande vigilance à Alotau, comme dans tous les centres urbains : ne t'y attarde pas et file directement à ton lodge."
     }
   ],
   "itineraries": [

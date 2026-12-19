@@ -23,7 +23,7 @@
   },
   "summary": "Le Paraguay se visite d'avril à octobre, quand la chaleur reste supportable, et sans visa pour les Français jusqu'à 90 jours. Peu touristique, il garde pour toi les ruines des missions jésuites classées à l'Unesco, la capitale Asunción et Encarnación au bord du Paraná. Seul point d'attention : quelques zones du nord sont déconseillées sauf raison impérative.",
   "intro": [
-    "Peu touristique, le Paraguay garde pour toi des trésors qu'on visite sans se presser. Au bord du fleuve Paraguay, Asunción, l'une des plus anciennes villes d'Amérique du Sud, se découvre un tereré à la main. Près d'Encarnación, au bord du Paraná, les ruines de grès rouge des missions jésuites de Trinidad et Jesús, classées à l'Unesco, offrent le grand moment du voyage.",
+    "Peu touristique, le Paraguay garde pour toi des trésors qu'on visite sans se presser. Au bord du fleuve Paraguay, Asunción, l'une des plus anciennes villes d'Amérique du Sud, se découvre un tereré à la main. Près d'Encarnación, au bord du Paraná, les ruines des missions jésuites de Trinidad et Jesús, classées à l'Unesco, offrent le grand moment du voyage.",
     "Pars d'avril à octobre, quand la chaleur reste supportable. Pas de visa pour moins de 90 jours, avec un passeport valable pendant tout le séjour. Si tu entres par la route, par exemple depuis Foz do Iguaçu, arrête-toi à la frontière pour faire tamponner ton passeport, sinon une forte amende t'attend à la sortie. Côté sécurité, quelques zones du nord sont déconseillées sauf raison impérative, et une assurance couvrant l'hospitalisation et l'évacuation est à prévoir.",
     "Une semaine suffit pour un premier voyage : deux jours à Asunción, une journée à Areguá au bord du lac Ypacaraí, puis trois jours à Encarnación pour les missions, avant de rejoindre Asunción ou Iguazú. Ce guide te donne, étape par étape, les lieux à voir et les infos pratiques pour dormir, manger et te déplacer."
   ],
@@ -136,41 +136,51 @@
   "cities": [
     {
       "slug": "asuncion",
+      "index": true,
       "name": "Asunción",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Au bord du fleuve Paraguay, l'une des plus anciennes villes d'Amérique du Sud, où la façade blanche du palais de López veille sur ses jardins. Une capitale qui se découvre sans se presser, un tereré à la main.",
+      "summary": "Au bord du fleuve Paraguay, l'une des plus anciennes villes d'Amérique du Sud, où le palais de López s'illumine chaque soir face à la baie. Une capitale qui se découvre sans se presser, un tereré à la main.",
       "story": [
-        "Au bord du fleuve Paraguay, l'une des plus anciennes villes d'Amérique du Sud se découvre sans se presser, un tereré à la main. Ta balade part naturellement du Panthéon national des héros, en plein cœur du centre historique. Non loin, le palais de López, le palais présidentiel, veille sur ses jardins derrière sa façade blanche.",
-        "Pour respirer, file sur la Costanera, la promenade au bord du fleuve, et regarde l'eau filer. Puis prends le temps d'une escapade à Areguá, un village d'artisans au bord du lac Ypacaraí, où l'on flâne d'un atelier à l'autre."
+        "Une capitale qui se découvre sans se presser, un tereré à la main. Commence par le Panthéon national des héros, en plein centre : commandé en 1863 comme chapelle, resté inachevé plus de soixante-dix ans, il abrite aujourd'hui les héros du pays, et la relève de la garde a lieu plusieurs fois par jour. Non loin, le palais de López, siège du gouvernement de style néoclassique, domine la baie d'Asunción et s'illumine chaque soir.",
+        "Pour respirer, file sur la Costanera, les avenues et promenades au bord du fleuve : le dimanche et les jours fériés, les voies côté baie deviennent piétonnes. Puis entre dans la maison de l'Indépendance, une ancienne demeure devenue musée et bâtiment historique.",
+        "Juste en face du siège du gouvernement, la Manzana de la Rivera réunit neuf maisons restaurées en musée, bibliothèque, théâtre et café, avec un musée de la mémoire de la ville. Et prends le temps d'une escapade à Areguá, au bord du lac Ypacaraí : architecture coloniale, rues pavées, poteries d'artisans et fraises."
       ],
-      "sleep": "Pose-toi dans le centre ou dans le quartier de Villa Morra.",
+      "sleep": "Dans le centre historique ou à Villa Morra, quartier résidentiel et commerçant aisé, plein de restaurants et d'hôtels.",
       "see": [
         {
           "name": "Le Panthéon national des héros",
-          "note": "En plein cœur du centre historique : le point de départ naturel de ta balade."
+          "note": "Commandé en 1863 comme chapelle et resté inachevé plus de soixante-dix ans, c'est le mausolée des héros du pays. La relève de la garde a lieu plusieurs fois par jour."
         },
         {
           "name": "Le palais de López",
-          "note": "Le palais présidentiel, avec sa façade blanche et ses jardins."
+          "note": "Le siège du gouvernement, de style néoclassique, face à la baie d'Asunción. Il s'illumine chaque soir."
         },
         {
           "name": "La Costanera",
-          "note": "La promenade au bord du fleuve, pour respirer et regarder l'eau filer."
+          "note": "Les avenues et promenades au bord du fleuve Paraguay. Le dimanche et les jours fériés, les voies côté baie deviennent piétonnes."
+        },
+        {
+          "name": "La maison de l'Indépendance",
+          "note": "Une ancienne demeure du centre, aujourd'hui musée et bâtiment historique."
         }
       ],
       "hidden": [
         {
-          "name": "Le village d'artisans d'Areguá",
-          "note": "Un village d'artisans au bord du lac Ypacaraí, où flâner d'un atelier à l'autre."
+          "name": "La Manzana de la Rivera",
+          "note": "Face au siège du gouvernement, neuf maisons restaurées réunies en musée, bibliothèque, théâtre et café. On y trouve le musée de la mémoire de la ville."
+        },
+        {
+          "name": "Le village d'Areguá",
+          "note": "Au bord du lac Ypacaraí, une architecture coloniale, des rues pavées, des poteries d'artisans et des fraises, le pilier de l'économie locale."
         }
       ],
-      "eat": "La sopa paraguaya, qui est en fait un pain de maïs, et la chipa.",
+      "eat": "La sopa paraguaya, qui est en fait un pain de maïs moelleux au fromage, et la chipa, petit pain au fromage et à l'amidon de manioc, pour le petit déjeuner ou le goûter.",
       "getAround": "En taxi ou avec les applications de VTC.",
-      "tip": "Goûte au tereré, le maté froid : tu le verras partout, dans toutes les mains.",
+      "tip": "Goûte au tereré, le maté infusé à l'eau glacée, boisson officielle du pays inscrite au patrimoine immatériel de l'Unesco en 2020.",
       "photo": {
         "src": "/images/destinations/paraguay/asuncion.jpg",
         "alt": "La façade blanche du palais de López et ses jardins, à Asunción",
@@ -183,41 +193,51 @@
     },
     {
       "slug": "missions-jesuites",
+      "index": true,
       "name": "Les missions jésuites et Encarnación",
       "nights": "2 à 3 nuits",
       "for": [
         "technofluenceur",
         "souvenirs"
       ],
-      "summary": "Les ruines de grès rouge des missions de Trinidad et Jesús, classées à l'Unesco, près d'Encarnación. Le grand moment du voyage, celui que tu garderas en mémoire.",
+      "summary": "Les ruines des missions jésuites de Trinidad et Jesús, classées à l'Unesco, près d'Encarnación. Le grand moment du voyage, celui que tu garderas en mémoire.",
       "story": [
-        "Voici le grand moment du voyage, celui que tu garderas en mémoire. Près d'Encarnación, la mission de La Santísima Trinidad offre les ruines les plus impressionnantes : des murs de grès rouge où l'on marche en silence. À quelques kilomètres seulement, la mission de Jesús de Tavarangue prolonge la plongée dans les ruines. Les deux sont classées à l'Unesco.",
-        "Pour finir la journée les pieds dans le sable, rejoins la costanera d'Encarnación, une plage au bord du Paraná. Et le soir, selon les jours, les ruines de Trinidad s'animent d'un spectacle son et lumière : renseigne-toi pour ne pas rater ce moment."
+        "Voici le grand moment du voyage, celui que tu garderas en mémoire. Près d'Encarnación, la mission de La Santísima Trinidad garde un autel taillé dans un seul bloc de pierre. Un peu plus loin, la mission de Jesús de Tavarangue montre une église en construction au moment de l'expulsion des jésuites, restée inachevée, avec sa chaire de pierre et ses frises d'anges. Les deux sont classées à l'Unesco depuis 1993.",
+        "À environ 80 km à l'ouest d'Encarnación, San Cosme y Damián prolonge la découverte des missions : au XVIIIe siècle, on y trouvait un observatoire astronomique. De retour en ville, la costanera d'Encarnación t'offre ses plages au bord du Paraná, dont celle de San José, la plus fréquentée.",
+        "En janvier et février, le carnaval d'Encarnación attire les foules. Et pour une échappée plus insolite, rejoins le barrage de Yacyretá, sur le Paraná, à une centaine de kilomètres en aval : un sentier y est parcouru en visite guidée."
       ],
       "sleep": "À Encarnación, la base idéale pour rayonner vers les missions.",
       "see": [
         {
           "name": "La mission de La Santísima Trinidad",
-          "note": "Les ruines les plus impressionnantes : des murs de grès rouge où l'on marche en silence."
+          "note": "Près d'Encarnación, des ruines classées à l'Unesco depuis 1993, avec un autel taillé dans un seul bloc de pierre."
         },
         {
           "name": "La mission de Jesús de Tavarangue",
-          "note": "À quelques kilomètres seulement, pour prolonger la plongée dans les ruines."
+          "note": "Son église était en construction quand les jésuites ont été expulsés. Ne manque pas la chaire de pierre et les frises d'anges."
+        },
+        {
+          "name": "San Cosme y Damián",
+          "note": "À environ 80 km à l'ouest d'Encarnación, une autre mission jésuite, qui abritait un observatoire astronomique au XVIIIe siècle."
         },
         {
           "name": "La costanera d'Encarnación",
-          "note": "Une plage au bord du Paraná, pour finir la journée les pieds dans le sable."
+          "note": "Le front de fleuve et ses plages au bord du Paraná. Celle de San José est la plus fréquentée."
         }
       ],
       "hidden": [
         {
-          "name": "Le spectacle son et lumière de Trinidad",
-          "note": "Le soir, selon les jours, les ruines s'animent de son et de lumière : renseigne-toi pour ne pas rater ce moment."
+          "name": "Le carnaval d'Encarnación",
+          "note": "En janvier et février, la ville fait la fête et attire les foules."
+        },
+        {
+          "name": "Le barrage de Yacyretá",
+          "note": "Sur le Paraná, à une centaine de kilomètres en aval d'Encarnación, près d'Ayolas. Un sentier s'y parcourt en visite guidée."
         }
       ],
-      "eat": "Le pacú, un poisson de rivière.",
-      "getAround": "Bus depuis Asunción, puis taxi pour rejoindre les missions.",
-      "tip": "Profite d'être si près pour enchaîner avec les chutes d'Iguazú, juste de l'autre côté de la frontière.",
+      "eat": "Le pacú, un poisson du bassin du Paraná, à la chair douce.",
+      "getAround": "Encarnación est sur la route 1, à environ 370 km d'Asunción. Pour les missions, prends la route 6 depuis Encarnación.",
+      "tip": "Si tu viens en janvier ou février, pendant le carnaval, réserve ton logement à Encarnación bien à l'avance.",
       "photo": {
         "src": "/images/destinations/paraguay/missions-jesuites.jpg",
         "alt": "Les ruines en grès rouge de la mission jésuite de La Santísima Trinidad",

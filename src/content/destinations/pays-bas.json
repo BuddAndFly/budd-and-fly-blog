@@ -31,7 +31,7 @@
   "seasons": [
     {
       "title": "Le printemps, de mars à mai",
-      "text": "Les premières fleurs apparaissent en mars, et le Keukenhof ouvre en fin de mois. Avril, c'est le pic des champs de tulipes en fleurs, et la Fête du Roi, le 27 avril. En mai, les derniers champs fleuris côtoient les terrasses sur les canaux. Les tulipes se voient de fin mars à mi-mai."
+      "text": "Les premières fleurs apparaissent en mars, et le Keukenhof ouvre vers la mi-mars. Avril, c'est le pic des champs de tulipes en fleurs, et la Fête du Roi, le 27 avril. En mai, les derniers champs fleuris côtoient les terrasses sur les canaux. Les tulipes se voient de fin mars à mi-mai."
     },
     {
       "title": "L'été, de juin à août",
@@ -66,7 +66,7 @@
     },
     {
       "rating": 1,
-      "note": "Premières fleurs, ouverture du Keukenhof en fin de mois."
+      "note": "Premières fleurs, ouverture du Keukenhof vers la mi-mars."
     },
     {
       "rating": 2,
@@ -206,41 +206,51 @@
     },
     {
       "slug": "rotterdam",
+      "index": true,
       "name": "Rotterdam",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "experimentateur"
       ],
-      "summary": "Une ville d'architecture contemporaine reconstruite après la guerre, premier port d'Europe, dont les tours s'illuminent à l'heure bleue. Rien à voir avec Amsterdam, et c'est justement ce qu'on aime.",
+      "summary": "Une ville d'architecture contemporaine reconstruite après la guerre, plus grand port maritime d'Europe. Rien à voir avec Amsterdam, et c'est justement ce qu'on aime.",
       "story": [
-        "Reconstruite après la guerre, Rotterdam est une ville d'architecture contemporaine, premier port d'Europe, dont les tours s'illuminent à l'heure bleue. Rien à voir avec Amsterdam, et c'est justement ce qu'on aime. Au Markthal, marché couvert sous une arche peinte, pense à lever les yeux. Aux maisons cubes, l'une d'elles se visite, pour enfin voir comment on vit dans un cube.",
-        "Le Depot Boijmans, dépôt d'œuvres d'art ouvert au public, est coiffé d'un toit panoramique d'où embrasser la ville. Pour une échappée sur l'eau, rejoins en bateau-bus Kinderdijk et ses 19 moulins classés à l'Unesco : une demi-journée suffit depuis Rotterdam."
+        "Rien à voir avec Amsterdam, et c'est justement ce qu'on aime. Bombardé en 1940, le centre a laissé place à une architecture audacieuse. Le Markthal en est l'emblème : un marché couvert sous une arche en fer à cheval qui abrite des appartements, et dont l'intérieur est couvert d'une immense fresque, la Corne d'abondance. Pense à lever les yeux. Au-dessus de la station de métro Blaak, les maisons cubes de Piet Blom t'attendent.",
+        "L'une d'elles se visite, meublée comme une vraie maison. Le Depot Boijmans, premier dépôt d'art entièrement ouvert au public, signé MVRDV, offre depuis sa terrasse sur le toit une vue sur la ville. Puis traverse la Nouvelle Meuse par le pont Érasme, dessiné par Ben van Berkel et surnommé le Cygne.",
+        "Pour souffler, file à Delfshaven : épargné par les bombardements, ce petit centre ancien a vu partir les Pères pèlerins en 1620. Et à environ 15 km à l'est, Kinderdijk aligne ses 19 moulins du XVIIIe siècle, classés à l'Unesco."
       ],
-      "sleep": "Près de la gare centrale ou du côté du port de Kop van Zuid.",
+      "sleep": "Près de la gare centrale ou à Kop van Zuid, le quartier de la rive sud développé dans les années 1990.",
       "see": [
         {
           "name": "Le Markthal",
-          "note": "Un marché couvert sous une arche peinte : pense à lever les yeux."
+          "note": "Un marché couvert sous une arche en fer à cheval qui abrite des appartements. L'intérieur est couvert d'une immense fresque, la Corne d'abondance : pense à lever les yeux."
         },
         {
           "name": "Les maisons cubes",
-          "note": "L'une d'elles se visite, pour enfin voir comment on vit dans un cube."
+          "note": "Signées Piet Blom, au-dessus de la station de métro Blaak. L'une d'elles se visite, meublée comme une vraie maison."
         },
         {
           "name": "Le Depot Boijmans",
-          "note": "Un dépôt d'œuvres d'art ouvert au public, coiffé d'un toit panoramique d'où embrasser la ville."
+          "note": "Le premier dépôt d'art entièrement ouvert au public, signé MVRDV. Sa terrasse sur le toit offre une vue sur la ville."
+        },
+        {
+          "name": "Le pont Érasme",
+          "note": "Dessiné par Ben van Berkel et surnommé le Cygne, il relie le nord et le sud de la ville au-dessus de la Nouvelle Meuse."
         }
       ],
       "hidden": [
         {
+          "name": "Delfshaven",
+          "note": "Un petit centre ancien épargné par les bombardements de 1940, d'où les Pères pèlerins sont partis en 1620. Petits musées et brasserie."
+        },
+        {
           "name": "Kinderdijk",
-          "note": "Les 19 moulins classés à l'Unesco, qu'on rejoint en bateau-bus : une jolie échappée sur l'eau."
+          "note": "À environ 15 km à l'est de Rotterdam, 19 moulins bâtis vers 1740 pour drainer les polders, classés à l'Unesco."
         }
       ],
-      "eat": "Les street-foods du Markthal, à picorer d'un stand à l'autre.",
-      "getAround": "Métro, tram et bateaux-taxis.",
-      "tip": "Depuis Rotterdam, Kinderdijk se fait facilement en une demi-journée.",
+      "eat": "Les comptoirs et restaurants du Markthal, à picorer d'un stand à l'autre.",
+      "getAround": "Métro, tram et bus. Le réseau Waterbus compte sept lignes de bateaux, vélos acceptés.",
+      "tip": "Depuis la gare centrale de Rotterdam, des trains directs filent vers Bruxelles et Paris : pratique pour finir le voyage.",
       "photo": {
         "src": "/images/destinations/pays-bas/rotterdam.jpg",
         "alt": "Le pont Érasme et les tours illuminées de Rotterdam à l'heure bleue",
@@ -253,40 +263,50 @@
     },
     {
       "slug": "utrecht-haarlem",
+      "index": true,
       "name": "Utrecht, Haarlem et Delft",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Des villes à taille humaine, où l'on s'attable en terrasse au bord des canaux, entre maisons anciennes, sans la foule d'Amsterdam. Parfait pour prolonger le voyage en douceur.",
+      "summary": "Des villes à taille humaine, entre canaux, maisons anciennes et grands musées, sans la foule d'Amsterdam. Parfait pour prolonger le voyage en douceur.",
       "story": [
-        "Des villes à taille humaine, sans la foule d'Amsterdam, où l'on s'attable en terrasse au bord des canaux, entre maisons anciennes. À Utrecht, les quais alignent des terrasses au ras de l'eau, avec la tour du Dom en toile de fond. À Haarlem, il fait bon flâner entre la Grand-Place et le musée Frans Hals.",
-        "Delft, la ville de Vermeer et de la faïence bleue, se découvre au fil des canaux. Et si tu viens entre mars et mai, ne manque pas le Keukenhof, le grand jardin de tulipes, une mer de couleurs. De quoi prolonger le voyage en douceur."
+        "Des villes à taille humaine, sans la foule d'Amsterdam. À Utrecht, l'Oudegracht traverse le centre sur environ 2 km, bordé de quais en contrebas où d'anciens entrepôts sont devenus cafés et restaurants. Au-dessus des toits, la tour du Dom, plus haut clocher d'église du pays, se grimpe en visite guidée : 465 marches, et par temps clair, la vue porte jusqu'à Amsterdam et Rotterdam.",
+        "À Haarlem, flâne autour de la Grand-Place, entre l'église Saint-Bavon, dont Mozart a joué l'orgue, et le musée Frans Hals, riche en maîtres hollandais. Delft, ville natale de Vermeer et de la faïence bleue, se découvre au fil de ses canaux, avec la Nouvelle Église où reposent les membres de la famille royale.",
+        "Au bord de la Spaarne, à Haarlem, le musée Teylers, plus ancien musée du pays, cache sa salle ovale de 1784, ses fossiles et ses instruments scientifiques. Et si tu viens entre mi-mars et mi-mai, rejoins le Keukenhof, à Lisse, le grand jardin de tulipes."
       ],
       "sleep": "À Utrecht ou à Haarlem, toutes deux très bien reliées en train.",
       "see": [
         {
           "name": "Les quais d'Utrecht",
-          "note": "Des terrasses au ras de l'eau, avec la tour du Dom en toile de fond."
+          "note": "Le long de l'Oudegracht, des quais en contrebas où d'anciens entrepôts sont devenus cafés et restaurants, au pied de la tour du Dom."
+        },
+        {
+          "name": "La tour du Dom",
+          "note": "Le plus haut clocher d'église du pays, à Utrecht. On grimpe ses 465 marches en visite guidée, et par temps clair, la vue porte jusqu'à Amsterdam et Rotterdam."
         },
         {
           "name": "Haarlem",
-          "note": "La Grand-Place et le musée Frans Hals, dans une ville où il fait bon flâner."
+          "note": "La Grand-Place, l'église Saint-Bavon, dont Mozart a joué l'orgue, et le musée Frans Hals et ses maîtres hollandais."
         },
         {
           "name": "Delft",
-          "note": "La ville de Vermeer et de la faïence bleue, à découvrir au fil des canaux."
+          "note": "La ville natale de Vermeer et de la faïence bleue, à découvrir au fil des canaux. La Nouvelle Église abrite le caveau de la famille royale."
         }
       ],
       "hidden": [
         {
+          "name": "Le musée Teylers",
+          "note": "Au bord de la Spaarne, à Haarlem, le plus ancien musée du pays : une salle ovale de 1784, des fossiles, des instruments scientifiques et des dessins de Michel-Ange et Rembrandt."
+        },
+        {
           "name": "Le Keukenhof",
-          "note": "Le grand jardin de tulipes, une mer de couleurs ouverte de mars à mai."
+          "note": "À Lisse, le grand jardin de tulipes, ouvert seulement au printemps, environ huit semaines de mi-mars à mi-mai. Bus depuis les gares de Haarlem et de Leyde."
         }
       ],
-      "eat": "Les stroopwafels, des gaufres au caramel, à croquer bien chaudes au marché.",
-      "getAround": "Trains fréquents, et vélo une fois sur place.",
+      "eat": "Le stroopwafel, né à Gouda : deux fines gaufres collées par un sirop, souvent au caramel, vendu sur les marchés.",
+      "getAround": "Trains fréquents entre les villes : Delft est relié à La Haye et Rotterdam toutes les quelques minutes. Vélo une fois sur place.",
       "tip": "Au printemps, loue un vélo et sillonne les champs de fleurs entre Haarlem et Leyde.",
       "photo": {
         "src": "/images/destinations/pays-bas/utrecht-haarlem.jpg",
@@ -300,6 +320,7 @@
     },
     {
       "slug": "la-haye",
+      "index": true,
       "name": "La Haye et Scheveningen",
       "nights": "2 nuits",
       "for": [
@@ -308,36 +329,46 @@
       ],
       "summary": "Les tableaux de Vermeer le matin, la plage et la jetée l'après-midi. Le siège du gouvernement se marie bien avec Delft et Rotterdam, toutes proches.",
       "story": [
-        "Les tableaux de Vermeer le matin, la plage et la jetée l'après-midi : voilà le programme. Le Mauritshuis, musée de peinture du Siècle d'or hollandais au bord du Binnenhof, réunit La Jeune Fille à la perle et la Vue de Delft de Vermeer, Le Chardonneret de Fabritius et des Rembrandt. Juste à côté, le Binnenhof, cœur politique du pays au bord de l'étang du Hofvijver, abrite la Ridderzaal, la salle des Chevaliers.",
-        "À quelques arrêts de tram du centre, la plage de Scheveningen déroule son long ruban de sable, sa promenade, sa jetée et son phare. Plus discret, le palais de la Paix est le siège de la Cour internationale de justice et de la Cour permanente d'arbitrage. Il abrite aussi une grande bibliothèque de droit international."
+        "Vermeer le matin, la plage l'après-midi : voilà le programme. Le Mauritshuis, au bord du Binnenhof et de l'étang du Hofvijver, réunit La Jeune Fille à la perle et la Vue de Delft de Vermeer, Le Chardonneret de Fabritius et La Leçon d'anatomie de Rembrandt. Juste à côté, le Binnenhof abrite le parlement et la Ridderzaal, la salle des Chevaliers, mais il est en pleine rénovation depuis l'automne 2021.",
+        "Au Panorama Mesdag, monte sur la galerie centrale : tout autour, une toile circulaire peinte en 1881 montre les dunes, la mer et le village de Scheveningen. Puis rejoins le vrai en tram : la plage de Scheveningen déroule son long ruban de sable, sa promenade, sa jetée, son phare et le Kurhaus, ouvert en 1886.",
+        "Plus discret, le palais de la Paix, ouvert en 1913, accueille la Cour internationale de justice et la Cour permanente d'arbitrage. Et au bord de la promenade de Scheveningen, Beelden aan Zee, musée entièrement consacré à la sculpture, est creusé sous la dune, avec ses sculptures de contes face à la mer."
       ],
       "sleep": "Dans le centre de La Haye, près du Binnenhof, ou au bord de la mer à Scheveningen.",
       "see": [
         {
           "name": "Le Mauritshuis",
-          "note": "Un musée de peinture du Siècle d'or hollandais, au bord du Binnenhof : La Jeune Fille à la perle et la Vue de Delft de Vermeer, Le Chardonneret de Fabritius, Rembrandt."
+          "note": "Au bord du Binnenhof : La Jeune Fille à la perle et la Vue de Delft de Vermeer, Le Chardonneret de Fabritius et La Leçon d'anatomie de Rembrandt."
         },
         {
           "name": "Le Binnenhof",
-          "note": "Le cœur politique du pays, au bord de l'étang du Hofvijver. On y trouve la Ridderzaal, la salle des Chevaliers."
+          "note": "Le siège du parlement, au bord de l'étang du Hofvijver, avec la Ridderzaal, la salle des Chevaliers. En pleine rénovation depuis l'automne 2021."
         },
         {
           "name": "La plage de Scheveningen",
-          "note": "Une longue plage de sable avec sa promenade, sa jetée et son phare, à quelques arrêts de tram du centre."
+          "note": "Une longue plage de sable avec sa promenade, sa jetée, son phare et le Kurhaus, ouvert en 1886. Le tram y mène depuis le centre."
+        },
+        {
+          "name": "Le Panorama Mesdag",
+          "note": "Une toile circulaire peinte en 1881, à admirer depuis une galerie centrale : les dunes, la mer et le village de Scheveningen d'autrefois."
         }
       ],
       "hidden": [
         {
           "name": "Le palais de la Paix",
-          "note": "Le siège de la Cour internationale de justice et de la Cour permanente d'arbitrage, qui abrite aussi une grande bibliothèque de droit international."
+          "note": "Ouvert en 1913, il accueille la Cour internationale de justice et la Cour permanente d'arbitrage, et abrite une grande bibliothèque de droit international."
+        },
+        {
+          "name": "Beelden aan Zee",
+          "note": "Le seul musée des Pays-Bas consacré uniquement à la sculpture, creusé sous la dune de Scheveningen. Dehors, des sculptures de contes face à la mer."
         }
       ],
       "eat": "Le hareng, roi du port de Scheveningen, qui fête chaque printemps la mise aux enchères du premier hareng de la saison.",
-      "getAround": "Train depuis Amsterdam ou Rotterdam, puis tram : plusieurs lignes relient le centre et les gares à Scheveningen.",
-      "tip": "Viens au printemps pour la fête du premier hareng à Scheveningen, et combine avec Delft, juste à côté, en une seule étape."
+      "getAround": "Train depuis Amsterdam ou Rotterdam, puis tram : la ligne 9 relie la gare centrale à Scheveningen, la ligne 1 file de Scheveningen jusqu'à Delft.",
+      "tip": "Viens au printemps pour la fête du premier hareng à Scheveningen, et combine avec Delft, reliée par le tram."
     },
     {
       "slug": "zaanse-schans-volendam",
+      "index": true,
       "name": "Les villages au nord d'Amsterdam (Zaanse Schans, Volendam, Marken)",
       "nights": "1 nuit",
       "for": [
@@ -346,14 +377,19 @@
       ],
       "summary": "Des moulins à vent, des maisons de bois vertes et un port de pêche aux bateaux anciens. La Hollande des cartes postales, à quelques kilomètres d'Amsterdam.",
       "story": [
-        "Des moulins à vent, des maisons de bois vertes et un port de pêche aux bateaux anciens : la Hollande des cartes postales, à quelques kilomètres d'Amsterdam. À Zaandam, la Zaanse Schans rassemble des moulins historiques et des maisons en bois de la région. Les fromageries et l'atelier de sabots se visitent librement.",
-        "Volendam, ancien port d'Edam, aligne ses ruelles et ses vieux bateaux de pêche, et le costume traditionnel à haute coiffe pointue fait partie du décor. Marken, île jusqu'au milieu du XXe siècle, est aujourd'hui reliée à la terre par une digue-route, et ses maisons de bois typiques valent la balade. Juste à côté de Volendam, la petite ville d'Edam a donné son nom au célèbre fromage rond."
+        "La Hollande des cartes postales, à quelques kilomètres d'Amsterdam. À Zaandam, la Zaanse Schans rassemble des moulins historiques et des maisons en bois venus de toute la région. Les extérieurs sont libres d'accès, tout comme l'atelier de sabots, et une fromagerie t'attend sur place. Juste au sud, le Zaans Museum raconte l'industrie de la région, avec des lignes de production de chocolat et de biscuits qui tournent sous tes yeux.",
+        "Volendam, ancien port d'Edam, aligne ses ruelles et ses vieux bateaux de pêche, et le costume traditionnel à haute coiffe pointue fait partie du décor. Marken, île jusqu'en 1957, est aujourd'hui reliée à la terre par une digue-route, et ses maisons de bois typiques valent la balade.",
+        "Sur place, le musée de Marken raconte l'histoire de l'île. Et juste à côté de Volendam, la petite ville d'Edam a donné son nom au célèbre fromage : en juillet et août, le marché aux fromages y est rejoué chaque mercredi."
       ],
       "sleep": "À Amsterdam, en excursion, ou à Volendam et Edam pour profiter des villages au calme le soir.",
       "see": [
         {
           "name": "La Zaanse Schans",
-          "note": "Un quartier de Zaandam où l'on a rassemblé des moulins historiques et des maisons en bois de la région. Les fromageries et l'atelier de sabots se visitent librement."
+          "note": "Un quartier de Zaandam où l'on a rassemblé des moulins historiques et des maisons en bois de la région. Les extérieurs et l'atelier de sabots sont libres d'accès, et une fromagerie t'attend sur place."
+        },
+        {
+          "name": "Le Zaans Museum",
+          "note": "Le musée de l'industrie de la région, à la Zaanse Schans. Dans l'espace Verkade, des lignes de production de chocolat et de biscuits tournent encore."
         },
         {
           "name": "Volendam",
@@ -361,17 +397,21 @@
         },
         {
           "name": "Marken",
-          "note": "Une île jusqu'au milieu du XXe siècle, reliée aujourd'hui à la terre par une digue-route. Ses maisons de bois typiques valent la balade."
+          "note": "Une île jusqu'en 1957, reliée aujourd'hui à la terre par une digue-route. Ses maisons de bois typiques valent la balade."
         }
       ],
       "hidden": [
         {
           "name": "Edam",
-          "note": "La petite ville voisine de Volendam, qui a donné son nom au célèbre fromage rond."
+          "note": "La petite ville voisine de Volendam, qui a donné son nom au fromage. En juillet et août, le marché aux fromages y est rejoué chaque mercredi."
+        },
+        {
+          "name": "Le musée de Marken",
+          "note": "Ouvert en 1983, il raconte l'histoire de l'île."
         }
       ],
-      "eat": "Les fromages de la région, l'edam en tête, à goûter dans les fromageries de la Zaanse Schans.",
-      "getAround": "En bus ou en train depuis Amsterdam, et à vélo d'un village à l'autre.",
+      "eat": "Les fromages de la région, l'edam en tête, à goûter à la fromagerie de la Zaanse Schans.",
+      "getAround": "Train depuis Amsterdam Centraal jusqu'à la gare de Zaandijk Zaanse Schans. Pour Volendam, Edam et Marken, la route ou le vélo.",
       "tip": "Fais tout en une journée depuis Amsterdam : la Zaanse Schans d'un côté, puis Volendam, Edam et Marken, toutes proches les unes des autres."
     }
   ],

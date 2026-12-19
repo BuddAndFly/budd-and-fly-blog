@@ -23,7 +23,7 @@
   },
   "summary": "Le Panama se visite de décembre à avril, en saison sèche côté Pacifique. Pas de visa pour 90 jours, mais il te faut un billet retour et la preuve d'au moins 500 dollars de ressources. Le Darién et la frontière colombienne sont formellement déconseillés, Colón aussi sauf raison impérative. Le voyage se dessine donc entre Panama City, le canal, les îles San Blas de l'ouest et Bocas del Toro, et c'est déjà beaucoup.",
   "intro": [
-    "Le Panama aime les contrastes. À Panama City, une skyline futuriste et un quartier colonial classé face à la mer se partagent la ville, et aux écluses de Miraflores, les géants des mers passent d'un océan à l'autre. Aux San Blas, les petites îles de sable blanc gérées par le peuple guna invitent à débrancher, Boquete offre la fraîcheur de ses montagnes et de ses plantations de café, et Bocas del Toro déroule son rythme caribéen, entre plages, maisons sur pilotis et dauphins.",
+    "Le Panama aime les contrastes. À Panama City, une skyline futuriste et un quartier colonial classé face à la mer se partagent la ville, et aux écluses de Miraflores, les géants des mers passent d'un océan à l'autre. Aux San Blas, les petites îles gérées par le peuple guna invitent à débrancher, Boquete offre la fraîcheur de ses montagnes et de ses plantations de café, et Bocas del Toro déroule son rythme caribéen, entre plages, récifs et mangroves.",
     "La saison sèche, de décembre à avril côté Pacifique, est la meilleure période. Pas de visa pour moins de 90 jours, mais il te faut un billet retour ou de continuation et la preuve d'un minimum de ressources, ou une carte de crédit ; un passeport valable 6 mois est vivement conseillé. Le Darién et la frontière colombienne sont formellement déconseillés, Colón et l'extrême est de Guna Yala le sont sauf raison impérative, et Panama City est en vigilance renforcée.",
     "Douze jours permettent d'enchaîner Panama City et son canal, les San Blas, Boquete puis Bocas del Toro, avant un vol retour vers la capitale. En six jours, tu peux déjà combiner Panama City et les San Blas. Ce guide te donne, étape par étape, les lieux à voir, ceux à garder pour souffler, et les conseils pour circuler entre bus, vols intérieurs et bateaux."
   ],
@@ -38,7 +38,7 @@
       "text": "Les pluies débutent en mai, puis tombent l'après-midi en juin. Juillet et août restent pluvieux, mais Bocas del Toro y est souvent plus sec. En septembre, c'est même la saison à Bocas, quand il pleut ailleurs, et l'archipel reste souvent plus sec en octobre, pourtant le mois le plus pluvieux. Novembre apporte des pluies abondantes."
     }
   ],
-  "stepsIntro": "Quatre étapes, de la capitale à l'archipel caribéen de Bocas del Toro : la ville et son canal, les îles guna, puis la fraîcheur des montagnes de Boquete, à mi-chemin.",
+  "stepsIntro": "Quatre étapes, de la capitale à l'archipel caribéen de Bocas del Toro : la ville et son canal, les îles guna, puis la fraîcheur des montagnes de Boquete, sur la route.",
   "essentials": {
     "bestPeriod": "Décembre à avril",
     "languages": "Espagnol (anglais compris à Panama City et Bocas)",
@@ -138,45 +138,51 @@
   "cities": [
     {
       "slug": "panama-city",
+      "index": true,
       "name": "Panama City et le canal",
       "nights": "3 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Une skyline futuriste, un quartier colonial classé face à la mer et l'un des grands ouvrages du monde. Panama City aime les contrastes, et nous aussi : le point de départ idéal.",
+      "summary": "Une skyline futuriste, un quartier colonial classé face à la mer et les écluses du canal. Panama City aime les contrastes, et nous aussi : le point de départ idéal.",
       "story": [
-        "Une skyline futuriste, un quartier colonial classé face à la mer et l'un des grands ouvrages du monde : la capitale aime les contrastes, et nous aussi. C'est le point de départ idéal. Aux écluses de Miraflores, regarde les géants des mers passer lentement d'un océan à l'autre. Fascinant.",
-        "Le Casco Viejo, quartier colonial classé à l'Unesco, s'arpente le nez en l'air, puis la Calzada de Amador, une digue avec vue sur la ville et sur le canal, se prête à la balade. Pour respirer, le parc métropolitain abrite une forêt tropicale en pleine ville. Et le Biomuseo est un musée signé Frank Gehry, rien que ça."
+        "La capitale aime les contrastes, et c'est ce qui la rend si attachante. Commence par les écluses de Miraflores, côté Pacifique : depuis le centre des visiteurs, tu vois les navires monter ou descendre en deux paliers. Compte plus d'une demi-heure pour suivre un passage en entier. Fascinant.",
+        "Le Casco Viejo, rebâti après la destruction de la première ville en 1671, mêle églises coloniales, places et bâtiments néoclassiques, et il est classé à l'Unesco. Ses vestiges d'origine, eux, t'attendent à Panamá Viejo, les ruines de la ville fondée en 1519, classées elles aussi. Puis file sur la Calzada de Amador, une digue faite des roches du canal qui relie quatre petites îles, avec une piste pour marcher ou pédaler.",
+        "Pour respirer, le parc métropolitain est le seul refuge de faune sauvage de la ville : des sentiers en forêt sèche tropicale et une vue sur la capitale. Sur la Calzada, le Biomuseo, signé Frank Gehry, raconte comment la formation de l'isthme a changé le monde. Rien que ça."
       ],
-      "sleep": "Dans le Casco Viejo.",
+      "sleep": "Dans le Casco Viejo, le quartier historique, aujourd'hui rempli d'hôtels de charme, de restaurants et de musées.",
       "see": [
         {
           "name": "Les écluses de Miraflores",
-          "note": "Regarde les géants des mers passer lentement d'un océan à l'autre. Fascinant."
+          "note": "Depuis le centre des visiteurs, tu vois les navires monter ou descendre en deux paliers, côté Pacifique. Compte plus d'une demi-heure pour suivre un passage complet. Fascinant."
         },
         {
           "name": "Le Casco Viejo",
-          "note": "Le quartier colonial, classé à l'Unesco, à arpenter le nez en l'air."
+          "note": "Le quartier historique, rebâti après la destruction de la première ville en 1671 et classé à l'Unesco. Églises coloniales, places et bâtiments néoclassiques, à arpenter le nez en l'air."
+        },
+        {
+          "name": "Panamá Viejo",
+          "note": "Les ruines de la ville fondée en 1519 et détruite en 1671 lors de l'attaque du corsaire Henry Morgan. Classées à l'Unesco avec le Casco Viejo."
         },
         {
           "name": "La Calzada de Amador",
-          "note": "Une digue avec vue sur la ville et sur le canal, idéale pour une balade."
+          "note": "Une digue faite des roches extraites lors du creusement du canal, qui relie quatre petites îles à l'entrée Pacifique. Une piste permet de la parcourir à pied ou à vélo."
         }
       ],
       "hidden": [
         {
           "name": "Le parc métropolitain",
-          "note": "Une forêt tropicale en pleine ville, pour respirer."
+          "note": "Le seul refuge de faune sauvage de la ville, couvert surtout de forêt sèche tropicale. Ses sentiers offrent une vue sur la capitale."
         },
         {
           "name": "Le Biomuseo",
-          "note": "Un musée signé Frank Gehry, rien que ça."
+          "note": "Un musée signé Frank Gehry, sur la Calzada de Amador, qui raconte comment la formation de l'isthme a changé le monde. Rien que ça."
         }
       ],
-      "eat": "Le sancocho (soupe de poulet) et le ceviche du marché aux poissons.",
-      "getAround": "Métro, VTC.",
-      "tip": "Pour voir passer les navires aux écluses de Miraflores, vise plutôt le matin.",
+      "eat": "Le sancocho de gallina, plat national : une soupe de poulet à l'igname et au culantro, servie avec du riz blanc.",
+      "getAround": "Le métro (deux lignes) dessert la ville, et une branche rejoint l'aéroport de Tocumen. Le terminus d'Albrook donne sur le terminal national des bus.",
+      "tip": "Aux écluses de Miraflores, prévois du temps : suivre le passage complet d'un navire prend plus d'une demi-heure.",
       "photo": {
         "src": "/images/destinations/panama/panama-city.jpg",
         "alt": "Le Casco Viejo et sa chaussée côtière vus d'en haut, à Panama City",
@@ -195,29 +201,39 @@
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Un archipel de petites îles de sable blanc posées sur une eau turquoise, gérées par le peuple guna. Ici, on débranche vraiment, le temps de quelques jours hors du monde.",
+      "summary": "Un archipel de petites îles posées sur une eau claire, gérées par le peuple guna. Ici, on débranche vraiment, le temps de quelques jours hors du monde.",
       "story": [
-        "Un archipel de petites îles de sable blanc posées sur une eau turquoise, géré par le peuple guna : ici, on débranche vraiment, le temps de quelques jours hors du monde. Cap sur les îles de l'ouest de l'archipel, que l'on rejoint en bateau depuis la côte de Carti.",
-        "Dans l'eau, la piscine naturelle est une étendue peu profonde et transparente, constellée d'étoiles de mer. À terre, prends le temps de regarder les molas, les textiles brodés par les femmes guna, un savoir-faire précieux. Les Guna gèrent leur territoire de façon autonome : respecte leurs règles et demande avant de photographier."
+        "Ici, on débranche vraiment. Ces petites îles sont gérées de façon autonome par le peuple guna, et l'on y vient pour quelques jours hors du monde. Tout commence aux îles de Cartí, la porte d'entrée de l'archipel, reliée au continent par la route Llano-Cartí : c'est là que se trouvent la plupart des petits hébergements d'écotourisme.",
+        "Plus au large, les Cayos Holandeses forment la barrière de récifs la plus exposée à la houle des Caraïbes, réputée pour son eau claire. Les Cayos Limones, eux, sont un couloir de navigation pour les voiliers, avec un mouillage encadré par le Congrès général guna. À terre, prends le temps de regarder les molas, ces textiles cousus à la main par les femmes guna selon une technique d'appliqué inversé, l'activité principale de beaucoup d'entre elles.",
+        "Pour voir la vie des Guna de près, arrête-toi à Cartí Sugtupu, un village insulaire aux maisons serrées les unes contre les autres. Et garde en tête l'essentiel : reste dans l'ouest de l'archipel, l'extrême est de Guna Yala est déconseillé."
       ],
-      "sleep": "En cabane simple sur une île, en forfait.",
+      "sleep": "Dans les petits hébergements d'écotourisme des îles, pour la plupart dans le secteur de Cartí.",
       "see": [
         {
-          "name": "Les îles de l'ouest de l'archipel",
-          "note": "On les rejoint en bateau depuis la côte de Carti, cap sur le sable blanc."
+          "name": "Les îles de Cartí",
+          "note": "La porte d'entrée de l'archipel, reliée au continent par la route Llano-Cartí. C'est là que se trouvent la plupart des petits hébergements d'écotourisme."
         },
         {
-          "name": "La piscine naturelle",
-          "note": "Une étendue d'eau peu profonde et transparente, constellée d'étoiles de mer."
+          "name": "Les Cayos Holandeses",
+          "note": "La barrière de récifs la plus au large, exposée à la houle des Caraïbes, réputée pour son eau claire."
+        },
+        {
+          "name": "Les Cayos Limones",
+          "note": "Un couloir de navigation pour les voiliers, où le mouillage est encadré par le Congrès général guna."
         },
         {
           "name": "Les molas",
-          "note": "Les textiles brodés par les femmes guna, un savoir-faire précieux."
+          "note": "Des textiles cousus à la main par les femmes guna, en appliqué inversé sur plusieurs couches de tissu. Leur fabrication est l'activité principale de beaucoup d'entre elles."
         }
       ],
-      "hidden": [],
-      "eat": "Le poisson et la langouste, pêchés sur place.",
-      "getAround": "4x4 depuis Panama City, puis bateau.",
+      "hidden": [
+        {
+          "name": "Cartí Sugtupu",
+          "note": "Un village guna sur une île, aux maisons serrées les unes contre les autres."
+        }
+      ],
+      "eat": "Le poisson et les produits de la pêche artisanale guna : langouste, crabe, calamar et poulpe.",
+      "getAround": "La route Llano-Cartí jusqu'à la côte depuis Panama City, puis le bateau vers les îles.",
       "tip": "Reste dans l'ouest de l'archipel : l'extrême est de Guna Yala est déconseillé.",
       "photo": {
         "src": "/images/destinations/panama/san-blas.jpg",
@@ -231,41 +247,51 @@
     },
     {
       "slug": "bocas-del-toro",
+      "index": true,
       "name": "Bocas del Toro",
       "nights": "3 nuits",
       "for": [
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "Un archipel caribéen décontracté, entre plages, maisons sur pilotis, dauphins et plongée. On y vient pour deux jours, on y reste une semaine, bercé par le rythme des îles.",
+      "summary": "Un archipel caribéen décontracté, entre récifs de corail, mangroves, plages et petites grenouilles rouges. On y vient pour deux jours, on y reste une semaine, bercé par le rythme des îles.",
       "story": [
-        "Un archipel caribéen décontracté, entre plages, maisons sur pilotis, dauphins et plongée : on y vient pour deux jours, on y reste une semaine. À Starfish Beach, des étoiles de mer parsèment une eau claire, et le parc marin de Bastimentos offre du snorkeling et des plages sauvages, pour jouer les naufragés.",
-        "La baie des Dauphins se rejoint en bateau, l'œil rivé sur l'eau. Et à Red Frog Beach, de petites grenouilles rouges se cachent dans la forêt : à toi de les dénicher, au rythme des îles."
+        "Récifs de corail, mangroves et plages : on y vient pour deux jours, on y reste une semaine. Pose ton sac à Bocas Town, la petite capitale de l'île Colón, d'où partent les bateaux-taxis vers les autres îles. Sur la même île, Starfish Beach compte parmi les plages préférées des visiteurs de l'archipel.",
+        "Le parc marin de l'île Bastimentos protège des récifs riches de près de quatre-vingts espèces de coraux, des forêts et des mangroves où vivent singes, paresseux et caïmans. Les Cayos Zapatilla en sont le coin le plus visité. Sur Bastimentos même, Red Frog Beach doit son nom aux petites grenouilles rouges, les dendrobates fraise, qui vivent dans la forêt toute proche. À toi de les dénicher.",
+        "Pour souffler, file à Bluff Beach, sur l'île Colón, une plage protégée par une réserve municipale. Ou rejoins Old Bank, le village de Bastimentos, relié par un réseau de sentiers au secteur de Red Frog Beach : une belle façon de traverser l'île à pied."
       ],
-      "sleep": "Sur l'île Colón ou à Bastimentos.",
+      "sleep": "À Bocas Town, sur l'île Colón, ou sur l'île Bastimentos, du côté d'Old Bank ou de Red Frog Beach.",
       "see": [
         {
+          "name": "Bocas Town",
+          "note": "La capitale de l'archipel, sur l'île Colón. C'est d'ici que partent les bateaux-taxis vers les autres îles."
+        },
+        {
           "name": "Starfish Beach",
-          "note": "Des étoiles de mer qui parsèment une eau claire."
+          "note": "Sur l'île Colón, l'une des plages préférées des visiteurs de l'archipel."
         },
         {
           "name": "Le parc marin de Bastimentos",
-          "note": "Du snorkeling et des plages sauvages, pour jouer les naufragés."
+          "note": "Près de quatre-vingts espèces de coraux, des forêts et des mangroves avec singes, paresseux et caïmans. Les Cayos Zapatilla en sont le coin le plus visité."
         },
         {
-          "name": "La baie des Dauphins",
-          "note": "À rejoindre en bateau, l'œil rivé sur l'eau."
+          "name": "Red Frog Beach",
+          "note": "La plage la plus accessible de l'île Bastimentos. Elle doit son nom aux petites grenouilles rouges, les dendrobates fraise, qui vivent dans la forêt voisine."
         }
       ],
       "hidden": [
         {
-          "name": "Red Frog Beach",
-          "note": "De petites grenouilles rouges cachées dans la forêt, à dénicher."
+          "name": "Bluff Beach",
+          "note": "Une plage de l'île Colón, protégée par une réserve municipale."
+        },
+        {
+          "name": "Old Bank",
+          "note": "Le village de l'île Bastimentos, relié au secteur de Red Frog Beach par un réseau de sentiers."
         }
       ],
-      "eat": "Le rondón, un ragoût caribéen au lait de coco.",
-      "getAround": "Bateaux-taxis entre les îles.",
-      "tip": "Garde un peu de liquide sur toi : hors de l'île Colón, les distributeurs se font rares.",
+      "eat": "Le rondón (run down), un ragoût afro-caribéen au lait de coco, avec du poisson ou des fruits de mer, de la banane plantain et de l'igname.",
+      "getAround": "Avion depuis Panama City jusqu'à l'île Colón, ou ferry et bateau-taxi depuis Almirante. Entre les îles, bateau-taxi ou bateau privé.",
+      "tip": "Vise la saison sèche de l'archipel : de janvier à avril, puis de fin août à octobre.",
       "photo": {
         "src": "/images/destinations/panama/bocas-del-toro.jpg",
         "alt": "L'île Colón et la ville de Bocas del Toro vues d'en haut",
@@ -284,30 +310,36 @@
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "La fraîcheur des montagnes, une vallée verdoyante couverte de plantations de café et le volcan Barú. Une vraie bouffée d'air après la chaleur de la côte, à mi-chemin du voyage.",
+      "summary": "La fraîcheur des montagnes, une vallée couverte de plantations de café et le volcan Barú, point culminant du pays. Une vraie bouffée d'air après la chaleur de la côte.",
       "story": [
-        "Après la chaleur de la côte, voici la fraîcheur des montagnes : une vallée verdoyante couverte de plantations de café, et le volcan Barú. Visite une plantation de café geisha, un café parmi les plus chers du monde, à découvrir à la source.",
-        "Sur le sentier du Quetzal, ouvre grand les yeux pour tenter d'apercevoir l'oiseau. Et pour le grand final, grimpe au volcan Barú : par temps clair, le lever du soleil s'offre sur les deux océans. Le réveil pique, mais quel spectacle."
+        "Après la chaleur de la côte, voici la fraîcheur des montagnes, et un village qui vit encore surtout du café. Visite une plantation de café geisha : la variété, cultivée dans la région depuis les années 1960, compte parmi les cafés les plus chers du monde.",
+        "Sur le sentier des Quetzals, tu fais le tour du flanc du volcan jusqu'à Cerro Punta, une randonnée d'environ six heures. Et pour le grand final, le volcan Barú, point culminant du Panama : par temps clair, le Pacifique et la mer des Caraïbes se voient depuis le sommet. C'est rare, les nuages masquent souvent la vue, mais quel spectacle quand ça arrive.",
+        "Si ton séjour tombe au bon moment, ne manque pas la fête des fleurs et du café que Boquete organise chaque année, avec des animations pour les petits comme pour les grands."
       ],
-      "sleep": "Au village.",
+      "sleep": "Au village de Boquete, plus frais que les basses terres.",
       "see": [
         {
           "name": "Une plantation de café geisha",
-          "note": "Un café parmi les plus chers du monde, à découvrir à la source."
+          "note": "Cultivée dans la région depuis les années 1960, la variété geisha compte parmi les cafés les plus chers du monde. À découvrir à la source."
         },
         {
-          "name": "Le sentier du Quetzal",
-          "note": "Pour tenter d'apercevoir le quetzal, en ouvrant grand les yeux."
+          "name": "Le sentier des Quetzals",
+          "note": "Le sentier le plus fréquenté du parc national du volcan Barú. Il relie Boquete à Cerro Punta par le flanc du volcan, en six heures environ."
         },
         {
           "name": "Le volcan Barú",
-          "note": "Par temps clair, le lever du soleil sur les deux océans. Le réveil pique, mais quel spectacle."
+          "note": "Le point culminant du Panama. Par temps clair, le Pacifique et la mer des Caraïbes se voient du sommet, un spectacle rare car les nuages masquent souvent la vue."
         }
       ],
-      "hidden": [],
-      "eat": "Le café local, à savourer sur place.",
-      "getAround": "Bus ou vol vers David, puis minibus.",
-      "tip": "Boquete est à mi-chemin entre Panama City et Bocas del Toro : l'étape tombe à pic.",
+      "hidden": [
+        {
+          "name": "La fête des fleurs et du café",
+          "note": "Chaque année, Boquete célèbre ses fleurs et son café, avec des animations pour les petits comme pour les grands."
+        }
+      ],
+      "eat": "Le café local, à savourer sur place, et le sancocho chiricano, la version de la province de Chiriquí, avec de la courge.",
+      "getAround": "Vol depuis Panama City jusqu'à l'aéroport de David, puis la route jusqu'à Boquete.",
+      "tip": "Pour le sommet du Barú, le sentier est long, raide et exigeant. Des excursions en 4x4 montent aussi jusqu'en haut.",
       "photo": {
         "src": "/images/destinations/panama/boquete.jpg",
         "alt": "Vue aérienne de Boquete et de sa vallée verdoyante",
