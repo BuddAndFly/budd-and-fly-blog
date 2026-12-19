@@ -128,41 +128,46 @@
   "cities": [
     {
       "slug": "tallinn",
+      "index": true,
       "name": "Tallinn",
       "nights": "3 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Des remparts hanséatiques, des tours qui s'allument à l'heure bleue, et tout autour une capitale ultra-numérique. Ce contraste savoureux fait de Tallinn une première étape parfaite.",
-      "sleep": "Dans la vieille ville, pour avoir les remparts au pied de ta porte, ou à Kalamaja, entre ses maisons en bois.",
+      "summary": "Une vieille ville médiévale classée par l'UNESCO, la colline de Toompea et ses belvédères, des quartiers de maisons en bois au bord de la baie. Tallinn se découvre à pied et lance idéalement ton voyage.",
+      "sleep": "Dans la vieille ville, pour avoir les remparts au pied de ta porte, ou à Kalamaja, ancien quartier de pêcheurs aux maisons en bois, juste au nord-ouest.",
       "see": [
         {
           "name": "La vieille ville",
-          "note": "Classée à l'Unesco, elle se découvre en flânant entre remparts et tours, comme dans un décor de conte."
+          "note": "Classée à l'UNESCO, c'est l'une des villes médiévales les mieux préservées d'Europe. Flâne entre remparts et tours jusqu'à la Grosse Marguerite, une tour qui abrite le musée maritime."
         },
         {
           "name": "La colline de Toompea",
-          "note": "Grimpe jusqu'aux belvédères et laisse ton regard courir sur les toits rouges. La photo qu'on attend tous."
+          "note": "La ville haute, avec le château où siège le Parlement, la cathédrale orthodoxe Alexandre-Nevski et la cathédrale luthérienne. Plusieurs belvédères donnent sur les toits."
+        },
+        {
+          "name": "L'hôtel de ville",
+          "note": "Le dernier hôtel de ville gothique d'Europe du Nord, coiffé depuis 1530 de sa girouette, le Vieux Thomas. Monte dans sa tour pour voir la vieille ville d'en haut."
         },
         {
           "name": "Telliskivi",
-          "note": "D'anciennes usines devenues terrain de jeu créatif, où l'on vient traîner entre ateliers et cafés."
+          "note": "Sur le site d'une ancienne usine ferroviaire, une cité créative pleine d'ateliers, de boutiques, de restaurants, de théâtres et de galeries, dont un centre d'art photographique."
         }
       ],
       "hidden": [
         {
           "name": "Le musée maritime de Lennusadam",
-          "note": "Des hangars d'hydravions transformés en musée, avec un vrai sous-marin à l'intérieur. Bluffant."
+          "note": "Un ancien hangar à hydravions devenu musée. Tu y verras le sous-marin Lembit, commandé au Royaume-Uni en 1936, et le brise-glace Suur Tõll."
         },
         {
           "name": "Le parc de Kadriorg",
-          "note": "Un palais baroque au milieu des allées, et le musée d'art KUMU pour prolonger la promenade."
+          "note": "Un palais baroque construit par Pierre le Grand, qui expose l'art étranger du musée d'art d'Estonie. Dans le même parc, le KUMU présente l'art estonien."
         }
       ],
-      "eat": "Le pain noir, le hareng, et les assiettes inventives de la nouvelle cuisine nordique.",
-      "getAround": "À pied, en tram et en bus.",
-      "tip": "Helsinki n'est qu'à 2 h de ferry : de quoi caser une jolie escapade de l'autre côté de l'eau.",
+      "eat": "Le pain noir de seigle, servi avec presque tout, le hareng de la Baltique, poisson national, et la tartine aux sprats, le kiluvõileib.",
+      "getAround": "À pied dans la vieille ville, puis en tram, bus et trolleybus. Des ferries rejoignent Helsinki toute l'année, en 2 h à 3 h 30.",
+      "tip": "Dans les bars de nuit de la vieille ville, gare aux additions gonflées et aux fraudes à la carte : évite d'y payer par carte, et surveille tes poches.",
       "photo": {
         "src": "/images/destinations/estonie/tallinn.jpg",
         "alt": "Les tours de la porte de Viru à l'heure bleue, dans la vieille ville de Tallinn",
@@ -175,32 +180,46 @@
     },
     {
       "slug": "lahemaa",
+      "index": true,
       "name": "Le parc national de Lahemaa",
       "nights": "1 à 2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Forêts, tourbières, blocs erratiques et manoirs baltes, à une heure seulement de Tallinn. La grande bouffée d'air frais du voyage, entre pins et étangs.",
-      "sleep": "Dans une guesthouse d'un village côtier, ou dans un manoir restauré pour une nuit pleine de charme.",
+      "summary": "Forêts, tourbières, côtes semées de blocs erratiques et manoirs baltes, à environ 70 km à l'est de Tallinn. Créé en 1971, c'est le premier parc national de l'ex-URSS, et la grande bouffée d'air du voyage.",
+      "sleep": "Dans un des villages du parc pour profiter du calme, ou à Tallinn si tu viens pour la journée en voiture.",
       "see": [
         {
           "name": "Le sentier de la tourbière de Viru",
-          "note": "Tu avances sur des planches de bois, entre étangs et pins, jusqu'à une tour d'observation qui domine la tourbière."
+          "note": "Un sentier sur planches d'environ 3,5 km traverse la tourbière, entre étangs et pins, jusqu'à une tour d'observation en bois."
         },
         {
           "name": "Le manoir de Palmse",
-          "note": "Un domaine baltique-allemand restauré, pour un retour élégant dans le passé."
+          "note": "Le domaine de la famille balte allemande von der Pahlen de 1676 à 1919. Les intérieurs ont été remeublés dans le style du XIXe siècle, et le parc garde ses pavillons romantiques."
         },
         {
-          "name": "Les villages de pêcheurs d'Altja et Käsmu",
-          "note": "Des maisons en bois posées au bord de la mer, où l'on se balade au rythme des vagues."
+          "name": "Altja",
+          "note": "Un village de pêcheurs au bord du golfe de Finlande, avec ses cabanes de pêcheurs posées face à la mer et sa taverne."
+        },
+        {
+          "name": "Käsmu",
+          "note": "Un village au bord de la mer qui a accueilli une école de navigation de 1884 à 1931. Son petit musée maritime occupe un ancien bâtiment de garde-frontières."
         }
       ],
-      "hidden": [],
-      "eat": "Les poissons fumés des villages côtiers, avec le parfum de la mer tout près.",
-      "getAround": "La voiture est recommandée ; les bus sont limités.",
-      "tip": "Le sentier de Viru est magique au lever du soleil, quand la brume flotte encore sur la tourbière.",
+      "hidden": [
+        {
+          "name": "Le manoir de Sagadi",
+          "note": "Un manoir rococo du XVIIIe siècle, aux plafonds peints et à l'escalier de bois sculpté restaurés. C'est le manoir le plus visité d'Estonie."
+        },
+        {
+          "name": "La péninsule de Pärispea",
+          "note": "Ici, la côte est parsemée de gros blocs erratiques, abandonnés par les glaciers. Une balade au bord de l'eau, au milieu des rochers."
+        }
+      ],
+      "eat": "Le hareng de la Baltique et les sprats, poissons phares de la cuisine estonienne, avec le pain noir de seigle.",
+      "getAround": "La voiture est le plus simple : le parc s'étend au nord de la route Tallinn-Narva, d'où le parking du sentier de Viru est indiqué.",
+      "tip": "Sur le sentier de Viru, reste sur les planches et laisse le vélo au parking, il y est interdit. Malgré toute cette eau, la tourbière s'enflamme facilement.",
       "photo": {
         "src": "/images/destinations/estonie/lahemaa.jpg",
         "alt": "Les étangs et les pins de la tourbière de Viru, dans le parc national de Lahemaa",
@@ -213,37 +232,46 @@
     },
     {
       "slug": "saaremaa",
+      "index": true,
       "name": "Saaremaa",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "La plus grande île du pays, entre moulins à vent, genévriers et falaises. Ici, le temps semble s'arrêter : l'étape idéale pour ralentir.",
-      "sleep": "À Kuressaare, au pied du château, ou dans une ferme de l'île pour vivre au rythme de la campagne.",
+      "summary": "La plus grande île d'Estonie, avec ses moulins à vent, ses genévriers, son château épiscopal et ses cratères de météorite. L'étape pour ralentir, à rejoindre en ferry puis par une digue.",
+      "sleep": "À Kuressaare, au pied du château, une station balnéaire depuis l'ouverture de son premier établissement thermal en 1840.",
       "see": [
         {
           "name": "Le château de Kuressaare",
-          "note": "Une forteresse épiscopale restée intacte, qui te fait remonter le temps."
+          "note": "Le château des évêques d'Ösel-Wieck, l'une des fortifications médiévales les mieux conservées d'Estonie. Il abrite aujourd'hui le musée de Saaremaa."
         },
         {
           "name": "Les moulins d'Angla",
-          "note": "Toute une rangée de moulins à vent alignés dans la campagne. Très photogénique."
+          "note": "La seule colline aux moulins de l'île à avoir gardé son aspect d'origine : quatre moulins sur chevalet, typiques de Saaremaa, et un moulin hollandais. On peut entrer à l'intérieur."
         },
         {
           "name": "Le cratère de Kaali",
-          "note": "Un lac rond né de l'impact d'une météorite. Rien que ça."
+          "note": "Un groupe de neuf cratères nés de la chute d'une météorite. Le plus grand, d'environ 110 m de large, abrite un petit lac."
+        },
+        {
+          "name": "Le parc national de Vilsandi",
+          "note": "À l'ouest de Saaremaa, un parc d'îlots né d'une réserve d'oiseaux créée en 1910. Les oiseaux migrateurs y font escale, et l'eider y est le nicheur le plus commun."
         }
       ],
       "hidden": [
         {
           "name": "Les falaises de Panga",
-          "note": "Les plus hautes falaises de l'île, à admirer quand le soleil se couche sur la mer."
+          "note": "Sur la côte nord, une falaise d'environ 20 m, la plus haute de Saaremaa et de Muhu, face à la mer."
+        },
+        {
+          "name": "Koguva",
+          "note": "Sur l'île de Muhu, que tu traverses en arrivant, un village aux bâtiments centenaires toujours utilisés. L'écrivain Juhan Smuul y est né, et sa maison est devenue le musée de Muhu."
         }
       ],
-      "eat": "La bière artisanale de l'île et le pain local, simples et réconfortants.",
-      "getAround": "Ferry depuis Virtsu, puis voiture.",
-      "tip": "En été, réserve le ferry à l'avance : les créneaux partent vite.",
+      "eat": "Le koduõlu, bière de ferme des îles de l'ouest parfumée au genièvre, et le pain noir de seigle, servi avec presque tout.",
+      "getAround": "Ferry de Virtsu, sur le continent, à Kuivastu, sur l'île de Muhu, reliée à Saaremaa par une digue. Sur place, prends une voiture.",
+      "tip": "Les sites sont éparpillés : Angla et Panga sur la côte nord, Vilsandi à l'ouest, Kuressaare au sud. Organise tes journées par secteur.",
       "photo": {
         "src": "/images/destinations/estonie/saaremaa.jpg",
         "alt": "Le château épiscopal de Kuressaare, sur l'île de Saaremaa",
@@ -256,32 +284,46 @@
     },
     {
       "slug": "tartu",
+      "index": true,
       "name": "Tartu",
       "nights": "1 à 2 nuits",
       "for": [
         "experimentateur",
         "technofluenceur"
       ],
-      "summary": "Une ville universitaire jeune et pétillante, où l'on passe d'un excellent musée à une terrasse animée. Parfaite pour sentir le pouls intellectuel du pays.",
-      "sleep": "Dans le centre, près de l'hôtel de ville, pour tout faire à pied.",
+      "summary": "Une ville universitaire au bord de l'Emajõgi, la « rivière mère », capitale européenne de la culture en 2024. Entre musée national, colline de Toome et maisons en bois, Tartu montre l'Estonie côté savoir.",
+      "sleep": "Dans le centre, près de la place de l'hôtel de ville, pour tout faire à pied.",
       "see": [
         {
           "name": "Le musée national estonien",
-          "note": "Un bâtiment spectaculaire, posé sur une ancienne piste militaire. L'architecture vaut à elle seule le détour."
+          "note": "Ouvert en 2016, son bâtiment prolonge une ancienne piste de l'aérodrome militaire de Raadi. Costumes populaires de toutes les régions, artisanat et premier drapeau estonien."
         },
         {
           "name": "La colline de Toome",
-          "note": "Des ruines de cathédrale et des parcs ombragés, pour flâner sans but."
+          "note": "La colline où Tartu est née, avec les ruines de la cathédrale du XIIIe siècle, le pont des Anges et le pont du Diable. De quoi flâner sous les arbres."
         },
         {
           "name": "Le quartier de Supilinn",
-          "note": "Les maisons en bois du quartier « de la soupe ». Rien que pour le nom, on y va !"
+          "note": "La « ville de la soupe », un quartier pauvre du XIXe siècle aux maisons en bois, au bord de l'Emajõgi. L'un des rares de ce genre encore debout en Europe."
+        },
+        {
+          "name": "La place de l'hôtel de ville",
+          "note": "La statue des Étudiants qui s'embrassent y est l'une des plus connues de la ville. Tout près, le bâtiment principal à colonnes de l'université."
         }
       ],
-      "hidden": [],
-      "eat": "Les cafés étudiants du centre, vivants et sans chichis.",
-      "getAround": "À pied ; train ou bus depuis Tallinn (environ 2 h).",
-      "tip": "En été, le marché couvert et les terrasses au bord de l'Emajõgi débordent de vie.",
+      "hidden": [
+        {
+          "name": "L'ancien observatoire",
+          "note": "Sur la colline de Toome, le premier point de l'arc géodésique de Struve, classé par l'UNESCO. Il est devenu un musée de l'université."
+        },
+        {
+          "name": "Le centre des sciences AHHAA",
+          "note": "Dans le centre-ville, des expositions interactives pour comprendre les sciences en manipulant, et un planétarium sphérique."
+        }
+      ],
+      "eat": "Le mulgipuder, plat de pommes de terre, de gruau et de porc venu du sud de l'Estonie et inscrit à l'UNESCO, et le kama, farines grillées mêlées à du lait fermenté.",
+      "getAround": "Le centre se fait à pied. Des trains Elron relient Tartu à Tallinn tous les jours.",
+      "tip": "Regroupe Toome, l'ancien observatoire et les ruines de la cathédrale en une seule balade : tout est sur la même colline.",
       "photo": {
         "src": "/images/destinations/estonie/tartu.jpg",
         "alt": "Le bâtiment principal à colonnes de l'université de Tartu",

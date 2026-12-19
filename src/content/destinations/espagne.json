@@ -282,37 +282,46 @@
     },
     {
       "slug": "grenade",
+      "index": true,
       "name": "Grenade",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "L'Alhambra à l'aube, le plus beau palais du monde arabe, avec la Sierra Nevada en toile de fond. Ajoute les ruelles blanches de l'Albaicín, et tu tombes sous le charme.",
-      "sleep": "Dans l'Albaicín pour la vue sur l'Alhambra, ou au centre pour le pratique.",
+      "summary": "L'Alhambra et ses palais nasrides, posés sur un contrefort de la Sierra Nevada, face aux ruelles blanches de l'Albaicín. Deux jours pour l'Andalousie arabe, avec une tapa offerte à chaque verre.",
+      "sleep": "Dans l'Albaicín pour la vue sur l'Alhambra, ou dans le centre, près de la cathédrale, pour tout faire à pied.",
       "see": [
         {
           "name": "L'Alhambra",
-          "note": "Les billets sont nominatifs, avec un créneau pour les palais nasrides. Réserve plusieurs semaines à l'avance."
+          "note": "Palais nasrides, Alcazaba et jardins du Generalife, classés par l'UNESCO. Les billets sont nominatifs, avec une heure fixe pour les palais nasrides : réserve tôt et garde ta pièce d'identité."
         },
         {
           "name": "Le mirador San Nicolás",
-          "note": "Pour voir l'Alhambra s'embraser au coucher du soleil."
+          "note": "Au sommet de l'Albaicín, la place San Nicolás offre une vue célèbre sur l'Alhambra, avec les sommets de la Sierra Nevada en arrière-plan."
         },
         {
           "name": "L'Albaicín",
-          "note": "L'ancien quartier arabe, ses ruelles blanches et ses jardins, à parcourir en flânant."
+          "note": "L'ancien quartier arabe, classé avec l'Alhambra par l'UNESCO. Ses cármenes, maisons blanches à jardin clos, bordent des ruelles en pente. Monte depuis la Carrera del Darro, au bord de la rivière."
+        },
+        {
+          "name": "La cathédrale et la Chapelle royale",
+          "note": "En plein centre, la cathédrale s'élève à l'emplacement de l'ancienne grande mosquée. Juste à côté, la Chapelle royale abrite les tombeaux d'Isabelle la Catholique et de Ferdinand d'Aragon."
         }
       ],
       "hidden": [
         {
           "name": "Le Sacromonte",
-          "note": "Les maisons troglodytes, et l'histoire du flamenco gitan. Un quartier à part."
+          "note": "Des maisons troglodytes blanchies, creusées dans la colline. C'est l'ancien quartier des Gitans de Grenade, réputé pour le flamenco et la zambra, sa danse."
+        },
+        {
+          "name": "El Bañuelo",
+          "note": "D'anciens bains arabes au bord du Darro, au pied de l'Albaicín. C'est le seul hammam de la ville, en dehors de l'Alhambra, à avoir été restauré et ouvert au public."
         }
       ],
-      "eat": "Dans beaucoup de bars, une tapa t'est offerte avec chaque boisson. Le paradis.",
-      "getAround": "À pied et en minibus pour les quartiers en pente.",
-      "tip": "Sans billet réservé pour l'Alhambra, tu risques de rester à la porte des palais. Ce serait dommage.",
+      "eat": "Contrairement au reste de l'Andalousie, la tapa est en général offerte avec chaque boisson. La cuisine de Grenade garde un fort héritage arabe et juif.",
+      "getAround": "À pied dans le centre. De petites lignes de bus urbain montent à l'Alhambra, dans l'Albaicín et au Sacromonte, bien pratiques dans les côtes.",
+      "tip": "Achète ton billet pour l'Alhambra sur le site officiel et garde ta pièce d'identité : il est nominatif, et l'heure d'entrée aux palais nasrides est stricte.",
       "photo": {
         "src": "/images/destinations/espagne/grenade.jpg",
         "alt": "L'Alhambra à l'aube, à Grenade",
@@ -325,37 +334,46 @@
     },
     {
       "slug": "valence",
+      "index": true,
       "name": "Valence",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Une ville à taille humaine, entre architecture futuriste, vieille ville et plages, qui se parcourt à vélo. Et c'est le berceau de la paella, rien que ça.",
-      "sleep": "Dans la vieille ville (Ciutat Vella), ou à Ruzafa pour les bars et les restaurants.",
+      "summary": "La Cité des arts et des sciences au bout d'un ancien lit de fleuve devenu jardin, une vieille ville gothique et des plages en tram. Et c'est le pays de la paella, née autour de l'Albufera.",
+      "sleep": "Dans la vieille ville (Ciutat Vella), autour des ruelles du Barrio del Carmen, ou dans le quartier de Ruzafa.",
       "see": [
         {
           "name": "La Cité des arts et des sciences",
-          "note": "L'architecture de Calatrava, superbe au coucher du soleil, et l'aquarium."
+          "note": "L'ensemble de Santiago Calatrava et Félix Candela, au bout des jardins du Turia : un musée des sciences en squelette de baleine, l'Hemisfèric en forme d'œil et l'Oceanogràfic, l'aquarium."
         },
         {
           "name": "Les jardins du Turia",
-          "note": "Un ancien lit de rivière devenu un parc de 9 km, à parcourir à vélo. Un régal."
+          "note": "Après la crue de 1957, le fleuve a été détourné et son ancien lit est devenu un parc d'environ 8,5 km qui traverse la ville. Parfait pour une longue balade."
         },
         {
           "name": "Le marché central",
-          "note": "L'un des plus beaux marchés couverts d'Europe. Viens le ventre vide."
+          "note": "Un immense marché couvert de style Art nouveau valencien, achevé en 1928. On y vend surtout des produits frais : viens le ventre vide."
+        },
+        {
+          "name": "La Lonja de la Seda",
+          "note": "L'ancienne bourse de la soie, chef-d'œuvre du gothique tardif classé par l'UNESCO. Dans la salle des colonnes, les marchands signaient leurs contrats sous des colonnes torsadées."
         }
       ],
       "hidden": [
         {
           "name": "L'Albufera",
-          "note": "Le lac et les rizières au sud de la ville, à voir au coucher du soleil, quand l'eau s'embrase."
+          "note": "À une dizaine de kilomètres au sud, une lagune bordée de rizières, protégée en parc naturel. C'est dans cette campagne qu'est née la paella, au XIXe siècle."
+        },
+        {
+          "name": "El Cabanyal",
+          "note": "L'ancien village de pêcheurs, près de la plage de la Malva-rosa. Ses maisons aux façades carrelées font partie d'un ensemble protégé."
         }
       ],
-      "eat": "La vraie paella valencienne (poulet, lapin, haricots), plutôt le midi.",
-      "getAround": "Vélo, métro et tram jusqu'à la plage.",
-      "tip": "La paella, c'est le midi. Le soir, c'est souvent un plat pour touristes.",
+      "eat": "La paella valencienne (poulet, lapin, haricots plats et gros haricots blancs), à l'origine un repas de midi des paysans. Et l'orxata, boisson fraîche au souchet, avec des fartons.",
+      "getAround": "Le tram de Metrovalencia dessert les plages des Arenes et de la Malva-rosa, le métro va jusqu'à l'aéroport. Valenbisi, le vélo en libre-service, est ouvert aux visiteurs.",
+      "tip": "Du 15 au 19 mars, les Fallas mettent la ville en fête jusqu'à la nuit du 19, où l'on brûle les monuments. Réserve ton logement très tôt pour ces dates.",
       "photo": {
         "src": "/images/destinations/espagne/valence.jpg",
         "alt": "La Cité des arts et des sciences au coucher du soleil, à Valence",
@@ -368,6 +386,7 @@
     },
     {
       "slug": "baleares",
+      "index": true,
       "name": "Les Baléares (Majorque, Ibiza, Minorque)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -388,6 +407,10 @@
         {
           "name": "Ibiza",
           "note": "Ses remparts Renaissance et ses herbiers de posidonie sont inscrits à l'UNESCO. Le soir, l'île est aussi célèbre pour ses clubs de musique électronique."
+        },
+        {
+          "name": "Le château de Bellver",
+          "note": "Sur une colline à l'ouest du centre de Palma, un château gothique du XIVe siècle au plan circulaire, unique à Majorque. Il abrite le musée d'histoire de la ville."
         }
       ],
       "hidden": [
@@ -397,7 +420,7 @@
         },
         {
           "name": "Les grottes du Drach",
-          "note": "Près de Porto Cristo, à l'est de Majorque, des grottes aux lacs souterrains qui se visitent."
+          "note": "Près de Porto Cristo, à l'est de Majorque, des grottes qui renferment un lac souterrain, le lac Martel. La visite se termine en général par un concert de musique classique."
         }
       ],
       "eat": "L'ensaïmada, brioche en spirale de Majorque, la sobrassada, le fromage de Mahón à Minorque et la caldereta de langouste de Fornells.",
@@ -406,6 +429,7 @@
     },
     {
       "slug": "canaries",
+      "index": true,
       "name": "Les Canaries (Tenerife, Grande Canarie, Lanzarote)",
       "nights": "5 à 7 nuits",
       "for": [
@@ -427,6 +451,10 @@
         {
           "name": "Le parc national de Timanfaya",
           "note": "À Lanzarote, un paysage façonné par les éruptions du XVIIIe siècle. On le découvre en car, sur une route fermée au public, et l'eau versée dans le sol ressort en vapeur."
+        },
+        {
+          "name": "Les Jameos del Agua",
+          "note": "Au nord de Lanzarote, des grottes nées d'un tunnel de lave, aménagées par l'artiste César Manrique, avec un auditorium. Dans le lac vit un minuscule crustacé blanc et aveugle."
         }
       ],
       "hidden": [
@@ -445,6 +473,7 @@
     },
     {
       "slug": "pays-basque",
+      "index": true,
       "name": "Le Pays basque espagnol (Bilbao, Saint-Sébastien)",
       "nights": "3 nuits",
       "for": [
@@ -465,6 +494,10 @@
         {
           "name": "San Juan de Gaztelugatxe",
           "note": "Un îlot près de Bermeo, relié à la côte par une passerelle puis un long escalier, avec un ermitage au sommet. Les fans de Game of Thrones y reconnaîtront Peyredragon."
+        },
+        {
+          "name": "Les Sept Rues de Bilbao",
+          "note": "Le Casco Viejo, cœur historique de Bilbao, avec sa cathédrale et ses églises. Au bord de la Nervión, le marché de la Ribera, inauguré en 1929, regorge de produits frais."
         }
       ],
       "hidden": [
@@ -483,6 +516,7 @@
     },
     {
       "slug": "malaga-costa-del-sol",
+      "index": true,
       "name": "Malaga et la Costa del Sol",
       "nights": "3 nuits",
       "for": [
@@ -503,6 +537,10 @@
         {
           "name": "Nerja",
           "note": "À l'est de Malaga, une petite ville de la Costa del Sol avec son Balcón de Europa, un belvédère sur la mer, et des grottes ornées de peintures préhistoriques."
+        },
+        {
+          "name": "La cathédrale de Malaga",
+          "note": "Pensée à la Renaissance et achevée dans le style baroque, faute d'argent. Sa tour sud n'a jamais été terminée, d'où son surnom : la Manquita, la manchote."
         }
       ],
       "hidden": [
@@ -521,6 +559,7 @@
     },
     {
       "slug": "cordoue",
+      "index": true,
       "name": "Cordoue",
       "nights": "1 à 2 nuits",
       "for": [
@@ -541,20 +580,29 @@
         {
           "name": "L'Alcázar des Rois chrétiens et le pont romain",
           "note": "Le palais, ancien siège de l'Inquisition, et ses jardins. Juste à côté, le pont romain sur le Guadalquivir, longtemps le seul pont de la ville."
+        },
+        {
+          "name": "Le palais de Viana",
+          "note": "Dans le quartier de Santa Marina, au nord du centre, un palais-musée aux douze patios et à son jardin. De quoi découvrir les cours cordouanes en dehors de la fête de mai."
         }
       ],
       "hidden": [
         {
           "name": "Medina Azahara",
           "note": "Aux portes de la ville, les ruines de la cité-palais bâtie au Xe siècle par le calife Abd al-Rahman III. Le site est classé par l'UNESCO et un musée l'accompagne."
+        },
+        {
+          "name": "Les écuries royales",
+          "note": "À côté de l'Alcázar des Rois chrétiens, les Caballerizas Reales, où l'on élève des chevaux de race andalouse."
         }
       ],
       "eat": "Le salmorejo, une crème froide de tomate et de pain garnie de jambon et d'œuf dur, et le flamenquín, un rouleau de jambon enveloppé de porc, pané puis frit.",
       "getAround": "Le train à grande vitesse s'arrête à Cordoue, sur la ligne Madrid-Séville. Le centre se visite à pied. Prévois un véhicule pour Medina Azahara, hors de la ville.",
-      "tip": "Viens au printemps : début mai, la fête des Patios ouvre gratuitement des cours fleuries. L'été, la vallée du Guadalquivir est une fournaise."
+      "tip": "Viens au printemps : mi-mai, la fête des Patios, inscrite à l'UNESCO, ouvre gratuitement des cours fleuries. L'été, la vallée du Guadalquivir est une fournaise."
     },
     {
       "slug": "galice",
+      "index": true,
       "name": "La Galice (Saint-Jacques-de-Compostelle)",
       "nights": "3 nuits",
       "for": [
@@ -575,12 +623,20 @@
         {
           "name": "Le cap Finisterre",
           "note": "Le « bout de la terre » des Romains, avec son phare face à l'océan, sur la Costa da Morte. Beaucoup de pèlerins prolongent leur chemin jusqu'ici."
+        },
+        {
+          "name": "La plage des Cathédrales",
+          "note": "Près de Ribadeo, des arches et des grottes naturelles qu'on ne voit qu'à marée basse. À Pâques et de juillet à septembre, l'accès se fait sur autorisation, à demander en ligne."
         }
       ],
       "hidden": [
         {
           "name": "La tour d'Hercule à La Corogne",
           "note": "Un phare romain toujours utilisé pour la navigation, classé par l'UNESCO. Il veille sur l'Atlantique à l'entrée de La Corogne."
+        },
+        {
+          "name": "Les remparts romains de Lugo",
+          "note": "Classés par l'UNESCO, ils sont restés en grande partie intacts. Un chemin de ronde permet d'en faire tout le tour à pied."
         }
       ],
       "eat": "Le poulpe à la galicienne (polbo á feira), l'empanada, les pimientos de Padrón, le fromage tetilla et la tarta de Santiago, avec un verre d'albariño des Rías Baixas.",

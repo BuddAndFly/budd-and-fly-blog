@@ -117,37 +117,46 @@
   "cities": [
     {
       "slug": "ezulwini",
+      "index": true,
       "name": "La vallée d'Ezulwini et Mlilwane",
       "nights": "2 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Une vallée verte de prairies et de collines, où l'on se promène parmi les zèbres avant de chiner sur les marchés d'artisanat. L'entrée en douceur idéale dans le pays.",
-      "sleep": "En lodge ou en camp dans la réserve, pour t'endormir au cœur de la nature.",
+      "summary": "La vallée d'Ezulwini, surnommée la « vallée du Paradis », où l'on marche parmi les zèbres avant de plonger dans l'histoire swazie à Lobamba. Une entrée en douceur dans le pays.",
+      "sleep": "Dans la réserve de Mlilwane, dans une hutte traditionnelle en forme de ruche ou un lodge, pour t'endormir au cœur de la nature.",
       "see": [
         {
           "name": "La réserve de Mlilwane",
-          "note": "Tu te balades à pied ou à vélo au milieu des zèbres et des antilopes. On adore cette liberté."
+          "note": "La plus ancienne aire protégée du pays. Randonnée, VTT ou cheval parmi les zèbres et les impalas, et près du camp, une zone humide avec hippopotames et crocodiles."
         },
         {
-          "name": "Le marché d'artisanat d'Ezulwini",
-          "note": "Bougies, vannerie, tissus colorés : prévois un peu de place dans ta valise."
+          "name": "Lobamba",
+          "note": "La capitale législative du pays, dans la vallée. Le musée national, voisin du Parlement, t'aide à comprendre l'histoire et la culture swazies."
+        },
+        {
+          "name": "La cascade et le village culturel de Mantenga",
+          "note": "Dans la vallée, une cascade et un village culturel swazi, gérés par l'organisme national du patrimoine. Deux haltes appréciées des amateurs de culture swazie."
         },
         {
           "name": "Le rocher de Sibebe",
-          "note": "Un immense dôme de granit à gravir en randonnée, pour le plaisir de la vue."
+          "note": "À une dizaine de kilomètres de Mbabane, un énorme monolithe de granit. Chaque année, une marche caritative rassemble des milliers de grimpeurs jusqu'au sommet."
         }
       ],
       "hidden": [
         {
-          "name": "Le musée national de Lobamba",
-          "note": "Pour plonger dans l'histoire et la culture swazies, et mieux comprendre le pays que tu traverses."
+          "name": "Le mémorial du roi Sobhuza II",
+          "note": "À Lobamba, un parc commémoratif rend hommage au roi Sobhuza II. Une halte facile à combiner avec le musée national."
+        },
+        {
+          "name": "La réserve de Malolotja",
+          "note": "Plus au nord-ouest, à la frontière sud-africaine, une réserve de montagne à explorer à pied, en VTT ou en 4x4. Ses chutes de 89 m sont les plus hautes du pays."
         }
       ],
-      "eat": "Le pap (bouillie de maïs) et la viande grillée, simples et généreux.",
-      "getAround": "Voiture de location.",
-      "tip": "Pense-y en prenant le volant : ici, on roule à gauche.",
+      "eat": "Le sishwala, une épaisse bouillie servie avec de la viande ou des légumes, l'emasi, lait caillé mêlé à du maïs ou du sorgho moulu, et l'umncweba, une viande séchée.",
+      "getAround": "En voiture de location, en roulant à gauche. Évite de conduire de nuit, comme le recommande France Diplomatie.",
+      "tip": "Fin août ou début septembre, Lobamba accueille l'Umhlanga, la danse des roseaux, l'événement culturel le plus connu du pays. Vérifie les dates avant de partir.",
       "photo": {
         "src": "/images/destinations/eswatini/ezulwini.jpg",
         "alt": "Les prairies et les collines de la réserve de Mlilwane, dans la vallée d'Ezulwini",
@@ -166,31 +175,35 @@
         "avantgardiste",
         "technofluenceur"
       ],
-      "summary": "Les réserves de l'est, royaume des rhinocéros et des grands animaux, où l'on guette la faune au bord des points d'eau. Le grand moment safari du voyage.",
-      "sleep": "En camp dans la réserve, aux premières loges pour les animaux.",
+      "summary": "Les réserves de l'est, dans les plaines du bushveld : lions, éléphants, girafes et rhinocéros noirs et blancs. Le grand moment safari du voyage.",
+      "sleep": "Dans les camps de Hlane, Ndlovu près de l'entrée ou Bhubesi au nord, ou à Mlawula, au pied des monts Lubombo.",
       "see": [
         {
           "name": "Le parc royal de Hlane",
-          "note": "Éléphants, rhinocéros, lions : le trio de choc, à observer en pleine nature."
+          "note": "La plus grande aire protégée du pays, ancien territoire de chasse royal. Lions, éléphants, girafes et rhinocéros blancs, sur un réseau de pistes en terrain plat."
         },
         {
           "name": "La réserve de Mkhaya",
-          "note": "Des safaris guidés avec rhinocéros noirs et blancs au programme. Des rencontres inoubliables."
+          "note": "Dans les basses terres du sud-est, rhinocéros noirs et blancs, buffles, éléphants, hippopotames et antilopes rouannes. Tous les déplacements y sont guidés, sur réservation."
         },
         {
-          "name": "Les points d'eau",
-          "note": "Poste-toi au lever du jour, dans le silence, et attends que les animaux viennent boire."
+          "name": "La réserve de Mlawula",
+          "note": "Au nord-est, une savane au pied des monts Lubombo, avec gnous bleus et impalas. Plus de 350 espèces d'oiseaux y ont été observées."
+        },
+        {
+          "name": "La réserve de Mbuluzi",
+          "note": "Une réserve privée voisine, avec girafes, zèbres, koudous et nyalas, et un camping au-dessus des rapides de la Mbuluzi."
         }
       ],
       "hidden": [
         {
-          "name": "Les safaris à pied",
-          "note": "Avec un ranger, au ras du sol, chaque bruit compte. Une tout autre façon de vivre le safari."
+          "name": "Les vautours de Hlane",
+          "note": "Lève les yeux : le parc abrite la plus forte densité de vautours africains nicheurs d'Afrique."
         }
       ],
-      "eat": "Les repas du camp, partagés après une journée de pistes.",
-      "getAround": "Voiture ; transferts depuis le camp à Mkhaya.",
-      "tip": "L'est du pays est en zone de paludisme : protège-toi bien des moustiques.",
+      "eat": "Goûte l'incwancwa, une bouillie aigre de maïs fermenté, ou le sitfubi, du lait frais cuit avec de la farine de maïs.",
+      "getAround": "En voiture jusqu'à Hlane, où l'on circule sur les pistes. À Mkhaya, tout se fait avec un guide, sur réservation. Roule prudemment : les animaux traversent souvent, surtout à Hlane.",
+      "tip": "Le paludisme est présent dans tout le pays, toute l'année : vois un médecin avant de partir. Dans les parcs, ne quitte pas ton véhicule sans autorisation.",
       "photo": {
         "src": "/images/destinations/eswatini/hlane-mkhaya.jpg",
         "alt": "Deux rhinocéros près d'un point d'eau dans le parc royal de Hlane",
