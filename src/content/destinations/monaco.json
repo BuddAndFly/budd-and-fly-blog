@@ -22,6 +22,31 @@
     }
   },
   "summary": "Monaco se visite en une journée ou le temps d'un week-end, à n'importe quelle saison. Pas besoin de visa quand on est Français. Le Rocher, le palais princier, le Musée océanographique, Monte-Carlo : tout se fait à pied, avec beaucoup d'escaliers et d'ascenseurs publics. Tes mollets s'en souviendront.",
+  "intro": [
+    "Monaco se parcourt à pied, avec beaucoup d'escaliers et d'ascenseurs publics : tes mollets s'en souviendront. Sur le Rocher, la vieille ville perchée aligne canons, remparts et vue plongeante sur la côte, autour du palais princier, de la cathédrale et du Musée océanographique. Monte-Carlo joue la version paillettes, avec son casino illuminé et les yachts du port Hercule, tandis que le Jardin exotique et Fontvieille montrent un Monaco plus calme.",
+    "On peut y aller à n'importe quelle saison, mais la meilleure période va d'avril à juin, puis de septembre à octobre. Aucun visa n'est demandé aux Français pour moins de trois mois, mais garde toujours une pièce d'identité sur toi : les contrôles routiers sont nombreux aux accès de la principauté. Le pays est en vigilance normale et la délinquance très faible. Vérifie juste le calendrier : les grands événements, comme le Grand Prix de Formule 1, font flamber les prix.",
+    "Une journée suffit pour l'essentiel, un week-end pour en profiter sans courir : le Rocher le premier jour, Monte-Carlo et Fontvieille le second. Avec quatre jours, ajoute Èze, Menton ou Nice, sur la Côte d'Azur. Ce guide te raconte chaque quartier, puis te donne toutes les infos pratiques."
+  ],
+  "whenIntro": "Monaco se visite toute l'année : l'hiver est doux, le printemps agréable, l'été chaud et très fréquenté. En septembre, il fait encore chaud, avec moins de monde.",
+  "seasons": [
+    {
+      "title": "L'hiver, de décembre à février",
+      "text": "Décembre apporte les illuminations de fin d'année. En janvier, c'est doux et calme, et février reste doux : une période tranquille pour découvrir la principauté à pied, entre le Rocher et Monte-Carlo."
+    },
+    {
+      "title": "Le printemps, de mars à mai",
+      "text": "Le printemps s'installe en mars. Avril est agréable et ouvre la meilleure période. Mai l'est aussi, mais les grands événements y attirent la foule et font monter les prix : vérifie le calendrier avant de réserver."
+    },
+    {
+      "title": "L'été, de juin à août",
+      "text": "Juin est chaud, avec une mer agréable, et clôt la première belle période. En juillet et en août, il fait chaud et la principauté est très fréquentée. Protège-toi de la chaleur et du soleil, et monte tôt sur le Rocher, pris d'assaut en milieu de journée."
+    },
+    {
+      "title": "L'automne, de septembre à novembre",
+      "text": "Septembre est encore chaud, avec moins de monde qu'en été : c'est le début de la deuxième belle période, qui court jusqu'en octobre, un mois doux. En novembre, des pluies sont possibles."
+    }
+  ],
+  "stepsIntro": "Trois étapes, toutes à pied ou en bus : le Rocher historique, Monte-Carlo et ses paillettes, puis le Jardin exotique et Fontvieille, le Monaco plus calme.",
   "essentials": {
     "bestPeriod": "Avril à juin, septembre-octobre",
     "languages": "Français (officiel), monégasque",
@@ -130,6 +155,10 @@
         "technofluenceur"
       ],
       "summary": "La vieille ville perchée sur son rocher, entre canons, remparts et vue plongeante sur la côte, avec le palais princier, la cathédrale et le Musée océanographique. Le cœur historique de la principauté, à découvrir de bon matin.",
+      "story": [
+        "Le cœur historique de la principauté se découvre de bon matin. Perchée sur son rocher, la vieille ville aligne canons, remparts et vue plongeante sur la côte. Sur sa place bordée de canons se dresse le palais princier, résidence des princes ; chaque jour en fin de matinée, les carabiniers du prince y assurent la relève de la garde, en accès libre.",
+        "Au cœur de la vieille ville, la cathédrale de Monaco est le lieu où reposent les princes. Entre ensuite au Musée océanographique : des aquariums fascinants et toute l'histoire de l'exploration des mers. On adore. Pour souffler, les jardins Saint-Martin offrent une promenade à l'ombre, suspendue au-dessus de la mer, le petit coin de calme du Rocher."
+      ],
       "sleep": "À Monaco ou dans une ville voisine de la Côte d'Azur.",
       "see": [
         {
@@ -173,6 +202,10 @@
         "experimentateur"
       ],
       "summary": "Le casino illuminé la nuit, les grands hôtels et les yachts du port Hercule : Monaco version paillettes. Le quartier où l'on vient flâner et se laisser éblouir.",
+      "story": [
+        "Ici, c'est Monaco version paillettes : grands hôtels, yachts et casino illuminé, dans un quartier où l'on vient flâner et se laisser éblouir. Le casino de Monte-Carlo vaut pour son architecture et sa place, surtout le soir, quand tout s'illumine. Côté mer, longe les quais du port Hercule, entre les yachts.",
+        "Pour ralentir le pas, le jardin japonais offre un coin paisible tout près du Larvotto. Et quand vient l'envie de te baigner, la plage du Larvotto, plage publique de la principauté, est équipée de filets anti-méduses."
+      ],
       "sleep": "À Monte-Carlo ou dans une ville voisine.",
       "see": [
         {
@@ -216,6 +249,10 @@
         "tous"
       ],
       "summary": "Un jardin de plantes succulentes accroché à la falaise, avec la principauté à tes pieds, et en contrebas un quartier gagné sur la mer. Le Monaco plus calme, loin des paillettes.",
+      "story": [
+        "Loin des paillettes, voici le Monaco plus calme. Le Jardin exotique accroche ses plantes succulentes et ses cactus à flanc de falaise, avec toute la principauté à tes pieds.",
+        "En contrebas, Fontvieille est un quartier gagné sur la mer, plus calme, avec son port au pied du Rocher. Dans le parc de Fontvieille, la roseraie Princesse-Grace offre une parenthèse fleurie. Et les passionnés y trouveront un régal : la collection de voitures du prince."
+      ],
       "sleep": "À Monaco.",
       "see": [
         {
