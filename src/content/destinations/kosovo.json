@@ -23,7 +23,7 @@
   },
   "summary": "Le Kosovo se visite de mai à octobre. Une carte d'identité ou un passeport valides suffisent, mais attention : tu dois déclarer ton lieu de résidence dans les 3 jours. La situation est globalement bonne, avec une vigilance renforcée dans le nord du pays. Les étapes phares ? Prizren, Pristina et les montagnes autour de Peja.",
   "intro": [
-    "Le Kosovo se découvre en trois temps. Prizren d'abord, avec son vieux pont de pierre, ses mosquées et sa forteresse perchée au-dessus des toits : on tombe sous le charme en quelques minutes. Pristina ensuite, capitale jeune et animée, où les cafés débordent de monde à toute heure. Et les montagnes autour de Peja, porte d'entrée des gorges de Rugova, où l'on sort les chaussures de marche.",
+    "Le Kosovo se découvre en trois temps. Prizren d'abord, avec son vieux pont de pierre, ses mosquées et sa forteresse perchée au-dessus des toits : on tombe sous le charme en quelques minutes. Pristina ensuite, capitale jeune et animée, où les cafés sont partout. Et les montagnes autour de Peja, porte d'entrée des gorges de Rugova, où l'on sort les chaussures de marche.",
     "Pars de mai à octobre. Pas de visa pour 90 jours sur six mois : une carte d'identité ou un passeport en cours de validité suffisent, mais la carte d'identité n'est valable que jusqu'à la date indiquée dessus. Depuis le 15 mars 2026, tu dois aussi déclarer ton lieu de résidence dans les 3 jours suivant l'entrée. La situation est globalement bonne, avec une vigilance renforcée dans les quatre communes du nord.",
     "Compte une semaine pour l'essentiel : Pristina et Gračanica, Peja et Rugova, puis Prizren et sa ville ottomane. Avec quatre jours, la formule express réunit Prizren et Pristina. Ce guide t'accompagne dans ces trois étapes, avec les saisons et les démarches à ne pas oublier."
   ],
@@ -149,41 +149,51 @@
   "cities": [
     {
       "slug": "prizren",
+      "index": true,
       "name": "Prizren",
       "nights": "2 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "La plus belle ville du pays, avec son vieux pont de pierre, ses mosquées et sa forteresse perchée au-dessus des toits. On tombe sous le charme en quelques minutes.",
+      "summary": "Au pied des monts Šar, une vieille ville ottomane avec son pont de pierre, ses mosquées et sa forteresse perchée au-dessus des toits. On tombe sous le charme en quelques minutes.",
       "story": [
-        "On tombe sous le charme en quelques minutes. Au cœur du centre historique, le vieux pont de pierre enjambe la rivière avec élégance, et la mosquée Sinan Pacha veille sur la place principale. Puis grimpe à la forteresse de Prizren, perchée au-dessus de la ville : de là-haut, tout s'étale sous tes yeux, entre minarets et toits.",
-        "Hors des foules, l'église Notre-Dame de Ljeviš est une église médiévale classée à l'Unesco, discrète et chargée d'histoire. Après la ville ottomane, elle te fait remonter plus loin encore, jusqu'au Moyen Âge."
+        "On tombe sous le charme en quelques minutes. Au pied des monts Šar, la vieille ville ottomane se blottit sous sa forteresse. Le vieux pont de pierre, bâti au XVIe siècle, relie la place du Shadërvan à l'autre rive de la Bistrica, et la mosquée Sinan Pacha, achevée en 1615, domine la rue principale. Puis grimpe à la forteresse de Prizren, occupée depuis l'âge du bronze : de là-haut, toute la ville s'étale sous tes yeux.",
+        "La ville a aussi un passé serbe médiéval. Le monastère des Saints-Archanges a été fondé au XIVe siècle par l'empereur Stefan Dušan, qui y fut inhumé. Détruit après l'arrivée des Ottomans, il est redevenu un monastère actif en 1998.",
+        "Hors des foules, l'église Notre-Dame de Ljeviš, du XIVe siècle, garde ses fresques byzantines et son classement à l'Unesco. Tour à tour église, mosquée puis musée, elle est discrète et chargée d'histoire. Et si tu viens début août, le festival DokuFest fait vivre la ville pendant huit jours au rythme des documentaires et des courts métrages."
       ],
       "sleep": "Dans le centre historique, pour tout vivre à pied.",
       "see": [
         {
           "name": "La forteresse de Prizren",
-          "note": "De là-haut, toute la ville s'étale sous tes yeux, entre minarets et toits."
+          "note": "Sur une colline à l'est de la ville, un site occupé depuis l'âge du bronze, largement reconstruit au XVIIIe siècle. De là-haut, toute la ville s'étale sous tes yeux."
         },
         {
           "name": "Le vieux pont de pierre",
-          "note": "En plein cœur du centre historique, il enjambe la rivière avec élégance."
+          "note": "Bâti au XVIe siècle au centre de la vieille ville, ce pont piéton relie la place du Shadërvan à l'autre rive de la Bistrica."
         },
         {
           "name": "La mosquée Sinan Pacha",
-          "note": "Elle veille sur la place principale, au cœur de la vieille ville."
+          "note": "Achevée en 1615, elle domine la rue principale et marque la silhouette de la vieille ville."
+        },
+        {
+          "name": "Le monastère des Saints-Archanges",
+          "note": "Fondé au XIVe siècle par l'empereur serbe Stefan Dušan, qui y fut inhumé, puis détruit après l'arrivée des Ottomans. Il est redevenu un monastère actif en 1998."
         }
       ],
       "hidden": [
         {
           "name": "L'église Notre-Dame de Ljeviš",
-          "note": "Une église médiévale classée à l'Unesco, discrète et chargée d'histoire."
+          "note": "Une église du XIVe siècle aux fresques byzantines, classée à l'Unesco. Tour à tour église, mosquée puis musée : discrète et chargée d'histoire."
+        },
+        {
+          "name": "Le festival DokuFest",
+          "note": "Chaque année début août, ce festival de documentaires et de courts métrages fait vivre la ville pendant huit jours."
         }
       ],
       "eat": "Les qebapa (petites saucisses grillées) et le flija, une crêpe feuilletée.",
-      "getAround": "À pied ; bus vers Pristina.",
-      "tip": "Grimpe à la forteresse en fin de journée, pour la lumière dorée sur la ville.",
+      "getAround": "À pied dans la vieille ville ; bus vers Pristina.",
+      "tip": "Pour DokuFest, début août, réserve tôt ton hébergement : le festival attire des milliers de visiteurs.",
       "photo": {
         "src": "/images/destinations/kosovo/prizren.jpg",
         "alt": "Le vieux pont de pierre et la mosquée Sinan Pacha, à Prizren",
@@ -196,41 +206,51 @@
     },
     {
       "slug": "pristina",
+      "index": true,
       "name": "Pristina",
       "nights": "1 à 2 nuits",
       "for": [
         "technofluenceur",
         "experimentateur"
       ],
-      "summary": "Une capitale jeune et animée, où les cafés débordent de monde à toute heure et où le monument Newborn s'illumine le soir. Parfaite pour sentir l'énergie du pays.",
+      "summary": "Une capitale jeune et animée, où les cafés sont partout et où le monument Newborn change de couleurs chaque année. Parfaite pour sentir l'énergie du pays.",
       "story": [
-        "Une capitale jeune et animée, où les cafés débordent de monde à toute heure : parfaite pour sentir l'énergie du pays. Le boulevard Mère-Teresa, la grande rue piétonne, se parcourt d'un café à l'autre. Passe aussi par le monument Newborn, symbole de l'indépendance et passage obligé pour la photo, surtout le soir, quand il s'illumine.",
-        "Côté architecture, la Bibliothèque nationale ne laisse pas de place à la demi-mesure : tu vas l'adorer ou la détester. Pour souffler, rejoins le monastère de Gračanica, monastère orthodoxe classé à l'Unesco tout près de la ville. Un lieu de recueillement."
+        "Une capitale jeune et animée, où les cafés sont partout : parfaite pour sentir l'énergie du pays. Passe par le monument Newborn, dévoilé le 17 février 2008, jour de l'indépendance, devant le Palais de la jeunesse et des sports. Il est repeint à chaque anniversaire, et c'est le passage obligé pour la photo.",
+        "Côté architecture, la Bibliothèque nationale, signée Andrija Mutnjaković, ne laisse pas de place à la demi-mesure : tu vas l'adorer ou la détester. La cathédrale Sainte-Mère-Teresa, consacrée en 2017, compte parmi les plus hauts bâtiments de la ville. Et pour comprendre le pays, entre au musée du Kosovo, le plus grand du pays, installé dans un bâtiment austro-hongrois de 1889.",
+        "Pour souffler, rejoins le monastère de Gračanica, bâti en 1321 par le roi serbe Milutin, à environ 5 km de la ville. Classé à l'Unesco, c'est un lieu de recueillement. Ou file au nord-est, dans le parc de Germia, pour une balade au vert sans quitter Pristina."
       ],
-      "sleep": "Dans le centre.",
+      "sleep": "Dans le centre, pour tout faire à pied, du monument Newborn au musée du Kosovo.",
       "see": [
         {
           "name": "Le monument Newborn",
-          "note": "Le symbole de l'indépendance, et un passage obligé pour la photo, surtout illuminé la nuit."
+          "note": "Dévoilé le 17 février 2008, jour de l'indépendance, devant le Palais de la jeunesse et des sports. Il est repeint à chaque anniversaire : passage obligé pour la photo."
         },
         {
           "name": "La Bibliothèque nationale",
-          "note": "Une architecture déroutante : tu vas adorer ou détester, mais pas rester indifférente."
+          "note": "Une architecture déroutante, signée Andrija Mutnjaković, qui fait débat depuis longtemps : tu vas adorer ou détester."
         },
         {
-          "name": "Le boulevard Mère-Teresa",
-          "note": "La grande rue piétonne, pour flâner d'un café à l'autre."
+          "name": "La cathédrale Sainte-Mère-Teresa",
+          "note": "Dédiée à Mère Teresa et consacrée en 2017, c'est l'un des plus hauts bâtiments de Pristina."
+        },
+        {
+          "name": "Le musée du Kosovo",
+          "note": "Le plus grand musée du pays, dans un bâtiment de style austro-hongrois de 1889 : archéologie, ethnographie et sciences naturelles."
         }
       ],
       "hidden": [
         {
           "name": "Le monastère de Gračanica",
-          "note": "Un monastère orthodoxe classé à l'Unesco, tout près de la ville. Un lieu de recueillement."
+          "note": "Bâti en 1321 par le roi serbe Milutin, à environ 5 km de Pristina, ce monastère orthodoxe est classé à l'Unesco. Un lieu de recueillement."
+        },
+        {
+          "name": "Le parc de Germia",
+          "note": "Au nord-est de la ville, un parc régional de collines riche de quelque 600 espèces de plantes. Pour une balade au vert sans quitter Pristina."
         }
       ],
-      "eat": "Le macchiato, une véritable institution dans les cafés.",
-      "getAround": "À pied et en taxi.",
-      "tip": "Tiens-toi à l'écart des rassemblements et des manifestations.",
+      "eat": "Le café, grande tradition du pays : espresso, café turc ou macchiato, servi partout. Et des qebapa ou un burek pour caler une faim.",
+      "getAround": "Le centre se parcourt à pied. Taxi pour Gračanica ou le parc de Germia, et bus vers Prizren et Peja.",
+      "tip": "Tiens-toi à l'écart des rassemblements et des manifestations, surtout à Pristina, et reste prudent la nuit, conseille France Diplomatie.",
       "photo": {
         "src": "/images/destinations/kosovo/pristina.jpg",
         "alt": "Le monument Newborn illuminé de nuit, à Pristina",
@@ -243,6 +263,7 @@
     },
     {
       "slug": "peja-rugova",
+      "index": true,
       "name": "Peja et les gorges de Rugova",
       "nights": "2 nuits",
       "for": [
@@ -251,33 +272,42 @@
       ],
       "summary": "Une ville au pied des montagnes, porte d'entrée des gorges de Rugova et de leurs parois vertigineuses. Ici, on sort les chaussures de marche.",
       "story": [
-        "Ici, on sort les chaussures de marche. Peja s'étend au pied des montagnes, porte d'entrée des gorges de Rugova et de leurs parois vertigineuses. Entre parois rocheuses et forêt, les gorges se prêtent à la randonnée et à la via ferrata, de quoi se dégourdir les jambes.",
-        "Côté patrimoine, deux monastères classés à l'Unesco : le patriarcat de Peć, empreint de sérénité, et le monastère de Visoki Dečani, près de Peja, un lieu saisissant de calme. En été, monte aussi vers les villages de montagne de Rugova, entre bergeries et alpages, pour un aperçu de la vie en montagne."
+        "Ici, on sort les chaussures de marche. Peja s'étend au pied des montagnes, porte d'entrée des gorges de Rugova, creusées par la rivière Lumbardh dans le calcaire. On y randonne, et une via ferrata démarre à environ 4 km de la ville. En ville, la mosquée Bajrakli, au cœur du bazar, garde sa coupole unique bâtie au XVe siècle sous Mehmed II.",
+        "Côté patrimoine, deux monastères classés à l'Unesco. Le patriarcat de Peć, bâti au XIIIe siècle et ancien siège des patriarches serbes, réunit quatre églises dans un lieu empreint de sérénité. Près de Deçan, le monastère de Visoki Dečani abrite la plus grande église médiévale des Balkans, couverte de fresques.",
+        "Pour prendre de la hauteur, monte vers les villages de montagne de Rugova, treize hameaux dispersés entre forêts et alpages, avec au sud le lac glaciaire de Kuqishta. Ou file près de Radac voir la cascade du Drin blanc, haute de 25 m, protégée avec la grotte et la source de la rivière."
       ],
       "sleep": "À Peja ou en maison d'hôtes dans la vallée.",
       "see": [
         {
           "name": "Les gorges de Rugova",
-          "note": "Randonnée et via ferrata entre parois rocheuses et forêt, pour se dégourdir les jambes."
+          "note": "Creusées par la rivière Lumbardh dans le calcaire, elles se prêtent à la randonnée. Une via ferrata démarre à environ 4 km de Peja."
         },
         {
           "name": "Le patriarcat de Peć",
-          "note": "Un monastère classé à l'Unesco, empreint de sérénité."
+          "note": "Bâti au XIIIe siècle près de Peja, ancien siège des patriarches serbes, il réunit quatre églises. Classé à l'Unesco, empreint de sérénité."
         },
         {
           "name": "Le monastère de Visoki Dečani",
-          "note": "Classé à l'Unesco lui aussi, près de Peja. Un lieu saisissant de calme."
+          "note": "Près de Deçan, une église du XIVe siècle, la plus grande église médiévale des Balkans, couverte de fresques. Classée à l'Unesco."
+        },
+        {
+          "name": "La mosquée Bajrakli",
+          "note": "Au cœur du bazar de Peja, une mosquée ottomane à coupole unique, bâtie au XVe siècle sous le sultan Mehmed II."
         }
       ],
       "hidden": [
         {
           "name": "Les villages de montagne de Rugova",
-          "note": "En été, bergeries et alpages, pour un aperçu de la vie en montagne."
+          "note": "Treize villages dispersés dans la montagne, entre forêts et alpages. Au sud, le lac glaciaire de Kuqishta."
+        },
+        {
+          "name": "La cascade du Drin blanc",
+          "note": "Près du village de Radac, à environ 11 km de Peja, une cascade de 25 m au milieu des montagnes, protégée avec la grotte et la source du Drin blanc."
         }
       ],
-      "eat": "Le fromage de montagne et la viande grillée.",
+      "eat": "Les qebapa grillés, la flija en fines couches, et les pite, tartes feuilletées garnies de viande, de fromage ou d'épinards.",
       "getAround": "Voiture ou taxi ; à pied dans les gorges.",
-      "tip": "Pour les monastères orthodoxes, prévois une tenue couvrante et ta pièce d'identité.",
+      "tip": "En montagne, reste sur les sentiers principaux ou pars avec un guide : des engins non explosés peuvent subsister dans des endroits isolés, prévient France Diplomatie.",
       "photo": {
         "src": "/images/destinations/kosovo/peja-rugova.jpg",
         "alt": "Les parois rocheuses et la forêt des gorges de Rugova",

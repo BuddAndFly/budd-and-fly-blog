@@ -152,6 +152,7 @@
   "cities": [
     {
       "slug": "masai-mara",
+      "index": true,
       "name": "La réserve du Masai Mara",
       "nights": "3 nuits",
       "for": [
@@ -160,33 +161,42 @@
       ],
       "summary": "La savane mythique, ses lions et, de juillet à octobre, la migration des gnous à perte de vue. Le safari tel que tu l'as toujours imaginé.",
       "story": [
-        "La savane mythique, ses lions et, de juillet à octobre, la migration des gnous à perte de vue : le safari tel que tu l'as toujours imaginé. Sors à l'aube, pour la plus belle lumière sur la savane et les prédateurs en pleine chasse. Le cœur bat plus vite.",
-        "D'août à septembre, les traversées de la rivière Mara offrent un spectacle saisissant, à condition de savoir attendre. Pour une rencontre respectueuse, visite un village massaï avec un guide qui reverse les bénéfices à la communauté. Et si tu veux la savane pour toi, ou presque, file dans les conservancies, des zones privées voisines où circulent moins de véhicules."
+        "Ici, la savane s'étend en plaines d'herbe semées d'acacias, et de juillet à octobre la migration des gnous la couvre à perte de vue. Pars en safari à l'aube : lions, léopards, guépards et hyènes tachetées vivent dans la réserve, et ton guide sait où les chercher. Le Mara est aussi le pays des Big Five, du lion au rhinocéros noir, et de plus de 500 espèces d'oiseaux, dont le rollier à longs brins, l'oiseau national.",
+        "Pendant la migration, le grand moment se joue au bord de la rivière Mara. Les gnous se massent sur la rive avant de se jeter dans le courant, guettés par les crocodiles et les lions. Il faut de la patience. La réserve porte le nom des Massaïs, qui y font toujours paître leurs troupeaux : pour entrer dans un village massaï, choisis une visite dont les bénéfices reviennent à la communauté.",
+        "Pour souffler, cap sur les conservancies, ces zones de conservation sur les terres de propriétaires massaïs, où le tourisme finance les couloirs empruntés par la faune. Ou sur le Mara Triangle, au sud-ouest, entre la rivière et l'escarpement d'Oloololo : moins visité, il reste riche en faune toute l'année."
       ],
-      "sleep": "En camp de toile dans la réserve, ou dans une conservancy voisine.",
+      "sleep": "En camp de toile dans la réserve, ou dans une conservancy voisine. Au passage de la migration, des camps mobiles s'installent aussi côté Mara Triangle.",
       "see": [
         {
           "name": "Le safari à l'aube",
-          "note": "La plus belle lumière sur la savane, et les prédateurs en pleine chasse. Le cœur bat plus vite."
+          "note": "Lions, léopards, guépards et hyènes tachetées peuplent ces plaines d'herbe semées d'acacias. Sors tôt avec ton guide pour partir à leur recherche."
         },
         {
           "name": "Les traversées de la rivière Mara",
-          "note": "D'août à septembre, un spectacle saisissant. Il faut de la patience."
+          "note": "Pendant la migration, les gnous se massent sur la rive avant de se jeter dans le courant, guettés par les crocodiles et les lions. Il faut de la patience."
         },
         {
           "name": "Un village massaï",
-          "note": "Avec un guide qui reverse les bénéfices à la communauté, pour une rencontre respectueuse."
+          "note": "Les Massaïs, qui ont donné leur nom à la réserve, y font toujours paître leurs troupeaux. Choisis une visite dont les bénéfices reviennent à la communauté."
+        },
+        {
+          "name": "Les Big Five",
+          "note": "Lion, léopard, éléphant, buffle et rhinocéros noir : les cinq vivent ici, avec plus de 500 espèces d'oiseaux, dont le rollier à longs brins, oiseau national."
         }
       ],
       "hidden": [
         {
           "name": "Les conservancies",
-          "note": "Des zones privées voisines, avec moins de véhicules : la savane pour toi, ou presque."
+          "note": "Autour de la réserve, des zones de conservation sur les terres de propriétaires massaïs : le tourisme y finance la protection des couloirs empruntés par la faune."
+        },
+        {
+          "name": "Le Mara Triangle",
+          "note": "Le sud-ouest de la réserve, entre la rivière Mara et l'escarpement d'Oloololo. Moins visité, il reste riche en faune toute l'année, Big Five compris."
         }
       ],
       "eat": "Les repas du camp.",
-      "getAround": "Vol depuis Nairobi, ou véhicule de safari (5 à 6 h de route).",
-      "tip": "Prends un vol intérieur : tu t'épargnes une route longue et cahoteuse.",
+      "getAround": "Vol depuis Nairobi vers l'une des pistes d'atterrissage de la réserve, ou longue route en partie en mauvais état. Sur place, safaris en véhicule avec un guide.",
+      "tip": "Dans les réserves, il est interdit de marcher hors des zones prévues et de circuler la nuit, rappelle France Diplomatie. Suis toujours les consignes des gardes.",
       "photo": {
         "src": "/images/destinations/kenya/masai-mara.jpg",
         "alt": "Des gnous broutant dans l'herbe verte du Masai Mara",
@@ -199,6 +209,7 @@
     },
     {
       "slug": "amboseli",
+      "index": true,
       "name": "Le parc d'Amboseli",
       "nights": "2 nuits",
       "for": [
@@ -207,28 +218,42 @@
       ],
       "summary": "Des troupeaux d'éléphants qui avancent dans la plaine, avec le Kilimandjaro enneigé en toile de fond. La carte postale, en vrai.",
       "story": [
-        "Des troupeaux d'éléphants qui avancent dans la plaine, avec le Kilimandjaro enneigé en toile de fond : la carte postale, en vrai. Les éléphants d'Amboseli comptent parmi les plus étudiés d'Afrique, et c'est un vrai bonheur de les observer.",
-        "Lève-toi tôt pour le Kilimandjaro au lever du soleil : avant que les nuages ne le cachent, il se dévoile dans la lumière du matin. Puis direction les marais d'Enkongo Narok, où hippopotames et oiseaux vivent dans un décor d'eau et de verdure."
+        "Ici, tout tient en une image : des troupeaux d'éléphants qui avancent dans la plaine, avec le Kilimandjaro enneigé en toile de fond. Les éléphants d'Amboseli sont suivis depuis 1972 par Cynthia Moss, dans la plus longue étude de leur comportement à l'état sauvage. Le sommet, côté Tanzanie, domine la savane : c'est cette vue qui a fait la célébrité du parc, et elle a inspiré Hemingway.",
+        "Le paysage joue sur les contrastes. Le lac Amboseli couvre plus du quart du parc, mais reste à sec la plupart du temps, hors saison des pluies. Tout près, les marais du parc, deux des cinq grands marais de la région, font pousser palmiers nains, papyrus et roseaux, et attirent les hippopotames.",
+        "Pour un autre regard, observe les babouins jaunes, suivis presque chaque jour depuis 1971 par des chercheurs. Et garde tes jumelles à portée de main : les oiseaux du parc comptent quelque 400 espèces, des pélicans aux martins-pêcheurs en passant par les ombrettes, avec 47 espèces de rapaces."
       ],
-      "sleep": "En lodge près du parc.",
+      "sleep": "En lodge près du parc, ou dans les huttes du parc, d'où l'on aperçoit le Kilimandjaro.",
       "see": [
         {
           "name": "Les éléphants d'Amboseli",
-          "note": "Parmi les plus étudiés d'Afrique, et un vrai bonheur à observer."
+          "note": "Suivis depuis 1972 par Cynthia Moss, ils sont au cœur de la plus longue étude du comportement des éléphants à l'état sauvage. Un vrai bonheur à observer."
         },
         {
-          "name": "Le Kilimandjaro au lever du soleil",
-          "note": "Avant que les nuages ne le cachent, il se dévoile dans la lumière du matin."
+          "name": "Le Kilimandjaro en toile de fond",
+          "note": "Le sommet, côté Tanzanie, domine la savane du parc. C'est cette vue qui a fait la célébrité d'Amboseli, et elle a inspiré Hemingway."
         },
         {
-          "name": "Les marais d'Enkongo Narok",
-          "note": "Hippopotames et oiseaux, dans un décor d'eau et de verdure."
+          "name": "Les marais du parc",
+          "note": "Le parc protège deux des cinq grands marais de la région. Autour de l'eau poussent palmiers nains, papyrus et roseaux, et les hippopotames s'y plaisent."
+        },
+        {
+          "name": "Le lac Amboseli",
+          "note": "Il couvre plus du quart du parc, mais reste à sec la plupart du temps, hors saison des pluies. Le contraste avec les marais saute aux yeux."
         }
       ],
-      "hidden": [],
+      "hidden": [
+        {
+          "name": "Les babouins d'Amboseli",
+          "note": "Des babouins jaunes suivis presque chaque jour depuis 1971 par un projet de recherche, l'une des plus longues études d'un primate sauvage."
+        },
+        {
+          "name": "Les oiseaux du parc",
+          "note": "Quelque 400 espèces, dont des pélicans, des martins-pêcheurs et des ombrettes, et 47 espèces de rapaces. Garde tes jumelles à portée de main."
+        }
+      ],
       "eat": "Les repas du lodge.",
-      "getAround": "Route depuis Nairobi (4 h environ) ou vol.",
-      "tip": "Le sommet du Kilimandjaro se montre surtout tôt le matin : mets ton réveil.",
+      "getAround": "Route depuis Nairobi, ou vol vers la piste d'Amboseli, dans le parc, desservie par des vols réguliers. Sur place, safaris en véhicule.",
+      "tip": "Dans le parc, ne marche pas hors des zones prévues et ne circule pas la nuit : France Diplomatie le rappelle pour toutes les réserves. Suis les consignes des gardes.",
       "photo": {
         "src": "/images/destinations/kenya/amboseli.jpg",
         "alt": "Des éléphants dans la plaine d'Amboseli, devant le Kilimandjaro",
@@ -241,40 +266,50 @@
     },
     {
       "slug": "nairobi",
+      "index": true,
       "name": "Nairobi",
       "nights": "1 à 2 nuits",
       "for": [
         "technofluenceur"
       ],
-      "summary": "Une capitale avec un parc national à ses portes, où les girafes posent devant les tours, et des éléphanteaux orphelins à adopter. Qui dit mieux ?",
+      "summary": "Une capitale qui garde un parc national et ses rhinocéros à quelques kilomètres du centre, et des éléphanteaux orphelins à parrainer. Qui dit mieux ?",
       "story": [
-        "Nairobi, c'est une capitale avec un parc national à ses portes, où les girafes posent devant les tours. Dans le parc national de Nairobi, les rhinocéros vivent dans la savane, avec les gratte-ciel au loin. Surréaliste.",
-        "Au Sheldrick Wildlife Trust, l'orphelinat des éléphants, on vient sur réservation voir des éléphanteaux orphelins, que tu peux même adopter. Craquant. Au Giraffe Centre, place aux girafes de Rothschild, un régal à observer. Et pour une parenthèse littéraire, le musée Karen Blixen ouvre la maison de l'auteure de « La Ferme africaine », pleine de souvenirs."
+        "Peu de capitales gardent un parc national à quelques kilomètres de leur centre. Celui de Nairobi, le premier du Kenya, ouvert en 1946, est l'un des refuges de rhinocéros les plus réussis du pays. Surréaliste. Dans son enceinte, le Sheldrick Wildlife Trust recueille les éléphanteaux orphelins : l'orphelinat ouvre au public une heure par jour, et tu peux même parrainer un petit à distance. Craquant.",
+        "Direction Lang'ata ensuite, au Giraffe Centre, créé pour protéger la girafe de Rothschild : on les nourrit depuis une plateforme surélevée, pendant que les phacochères se promènent. Pour comprendre le pays, monte sur Museum Hill, entre le centre et Westlands. Le musée national de Nairobi mêle histoire naturelle et cultures du Kenya, avec un parc aux serpents et un jardin botanique.",
+        "Pour une parenthèse littéraire, le musée Karen Blixen ouvre, au pied des collines de Ngong, la maison où l'auteure de « La Ferme africaine » a vécu et cultivé le café jusqu'en 1931. Et pour respirer, file dans la forêt de Karura, au nord du centre : plus de 50 km de sentiers à pied ou à vélo, une cascade, une bambouseraie et des grottes liées aux Mau Mau."
       ],
-      "sleep": "À Karen ou à Westlands.",
+      "sleep": "À Karen, banlieue née du découpage de la ferme de Karen Blixen, ou à Westlands, au nord-ouest du centre.",
       "see": [
         {
           "name": "Le parc national de Nairobi",
-          "note": "Des rhinocéros dans la savane, avec les gratte-ciel au loin. Surréaliste."
+          "note": "Le premier parc national du Kenya, ouvert en 1946 à environ 7 km du centre, et l'un des refuges de rhinocéros les plus réussis du pays. Surréaliste."
         },
         {
           "name": "Le Sheldrick Wildlife Trust",
-          "note": "L'orphelinat des éléphants, sur réservation. Craquant."
+          "note": "L'orphelinat des éléphants, installé dans le parc national, ouvre au public une heure par jour. Tu peux aussi parrainer un éléphanteau à distance. Craquant."
         },
         {
           "name": "Le Giraffe Centre",
-          "note": "Des girafes de Rothschild, un régal à observer."
+          "note": "À Lang'ata, un centre créé pour protéger la girafe de Rothschild. On les nourrit depuis une plateforme surélevée, pendant que les phacochères se promènent."
+        },
+        {
+          "name": "Le musée national de Nairobi",
+          "note": "Sur Museum Hill, entre le centre et Westlands : histoire naturelle et cultures du Kenya, avec un parc aux serpents et un jardin botanique dans son enceinte."
         }
       ],
       "hidden": [
         {
           "name": "Le musée Karen Blixen",
-          "note": "La maison de l'auteure de « La Ferme africaine », pleine de souvenirs."
+          "note": "Au pied des collines de Ngong, la maison où l'auteure de « La Ferme africaine » a vécu et cultivé le café jusqu'en 1931. Un musée depuis 1986."
+        },
+        {
+          "name": "La forêt de Karura",
+          "note": "Une forêt urbaine au nord du centre, avec plus de 50 km de sentiers à pied ou à vélo, une cascade, une bambouseraie et des grottes liées aux Mau Mau."
         }
       ],
-      "eat": "La nyama choma (viande grillée) et l'ugali.",
-      "getAround": "VTC ; évite de marcher la nuit.",
-      "tip": "Organise tes transferts avec ton hébergement ou ton agence : c'est bien plus simple.",
+      "eat": "La nyama choma, viande grillée souvent de chèvre, avec l'ugali et le kachumbari, salade de tomates et d'oignons. En ville, le chapati, venu d'Inde, accompagne les ragoûts.",
+      "getAround": "VTC ou taxi : France Diplomatie conseille d'éviter de marcher en ville, surtout après le coucher du soleil, et de fuir les boda-boda, les taxis-motos.",
+      "tip": "Évite les quartiers d'Eastleigh, Pangani, Kibera et Mathare, déconseillés par France Diplomatie, ainsi que le parc Uhuru, jugé dangereux. En voiture, vitres fermées.",
       "photo": {
         "src": "/images/destinations/kenya/nairobi.jpg",
         "alt": "Une girafe dans le parc national de Nairobi, devant les tours de la ville",
@@ -287,41 +322,51 @@
     },
     {
       "slug": "diani-watamu",
+      "index": true,
       "name": "La côte (Diani, Watamu)",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Des plages de sable blanc bordées de palmiers sur l'océan Indien, des pirogues échouées et la culture swahilie. Le repos bien mérité après les safaris.",
+      "summary": "Des plages de sable blanc bordées de palmiers sur l'océan Indien, des récifs de corail et la culture swahilie. Le repos bien mérité après les safaris.",
       "story": [
-        "Après les safaris, voici le repos bien mérité : des plages de sable blanc bordées de palmiers sur l'océan Indien, des pirogues échouées et la culture swahilie. La plage de Diani compte parmi les plus belles d'Afrique de l'Est, avec du sable blanc à perte de vue.",
-        "Au parc marin de Watamu, c'est snorkeling et tortues, dans une eau à couper le souffle. À Mombasa, Fort Jesus, un fort portugais classé à l'Unesco, est chargé d'histoire. Et pour une sortie en mer, embarque vers Wasini et Kisite à bord d'un boutre qui glisse sur l'eau : dauphins et snorkeling au programme."
+        "Après les safaris, l'océan Indien t'offre le repos bien mérité : sable blanc, palmiers, récifs de corail et culture swahilie. La plage de Diani déroule environ 17 km de sable bordé de palmiers, au sud de Mombasa. À marée basse, l'eau peu profonde laisse voir le fond sableux jusqu'au récif.",
+        "Plus au nord, le parc marin de Watamu, l'un des premiers du Kenya, cache des jardins de corail à 300 m du rivage, des centaines d'espèces de poissons et une plage où pondent les tortues. À Mombasa, Fort Jesus, fort portugais de la fin du XVIe siècle classé à l'Unesco, a la forme d'un homme vu du ciel. Autour, la vieille ville de Mombasa, Mji wa Kale, mêle maisons swahilies, traces portugaises et architecture islamique.",
+        "Hors des sentiers battus, file à Shimoni pour rejoindre Wasini, une île sans voitures, puis le parc marin de Kisite-Mpunguti, ses coraux, ses tortues et ses dauphins. Près de Watamu, les ruines de Gedi, ancienne cité swahilie classée à l'Unesco en 2024, se cachent dans la forêt d'Arabuko-Sokoke."
       ],
-      "sleep": "À Diani Beach ou à Watamu.",
+      "sleep": "À Diani Beach, au sud de Mombasa, ou à Watamu, plus au nord, sur un petit cap entre la Blue Lagoon et la baie de Watamu.",
       "see": [
         {
           "name": "La plage de Diani",
-          "note": "L'une des plus belles d'Afrique de l'Est : du sable blanc à perte de vue."
+          "note": "Environ 17 km de sable bordé de palmiers, au sud de Mombasa. À marée basse, l'eau peu profonde laisse voir le fond sableux jusqu'au récif."
         },
         {
           "name": "Le parc marin de Watamu",
-          "note": "Snorkeling et tortues, dans une eau à couper le souffle."
+          "note": "L'un des premiers parcs marins du Kenya : des jardins de corail à 300 m du rivage, des centaines d'espèces de poissons et une plage où pondent les tortues."
         },
         {
           "name": "Fort Jesus à Mombasa",
-          "note": "Un fort portugais classé à l'Unesco, chargé d'histoire."
+          "note": "Un fort portugais de la fin du XVIe siècle, classé à l'Unesco en 2011. Vu du ciel, il a la forme d'un homme."
+        },
+        {
+          "name": "La vieille ville de Mombasa",
+          "note": "Mji wa Kale, au sud-est de l'île : maisons swahilies, traces portugaises et architecture islamique, à explorer à pied autour de Fort Jesus."
         }
       ],
       "hidden": [
         {
           "name": "Wasini et Kisite",
-          "note": "Dauphins et snorkeling, à bord d'un boutre qui glisse sur l'eau."
+          "note": "Depuis Shimoni, cap sur l'île de Wasini, sans voitures, puis sur le parc marin de Kisite-Mpunguti, ses coraux, ses tortues et ses dauphins."
+        },
+        {
+          "name": "Les ruines de Gedi",
+          "note": "Une ancienne cité swahilie classée à l'Unesco en 2024, au cœur de la forêt d'Arabuko-Sokoke, près de Watamu."
         }
       ],
-      "eat": "Le biryani swahili et le poisson au coco.",
-      "getAround": "Train Madaraka Express Nairobi-Mombasa, ou vol.",
-      "tip": "À Mombasa, garde l'œil ouvert dans les lieux très fréquentés.",
+      "eat": "Sur la côte, le pilau, riz aux épices servi avec viande ou poisson, et les mandazi, beignets swahilis, appelés mahamri quand la pâte est au lait de coco.",
+      "getAround": "Train Nairobi-Mombasa ou vol. Pour Diani, ferry de Likoni ou route de contournement sud, et petit aéroport d'Ukunda. Watamu est au nord de Mombasa.",
+      "tip": "La côte est à majorité musulmane : adopte une tenue adaptée. La nuit, évite les plages, sauf les plages privées et surveillées des hôtels (France Diplomatie).",
       "photo": {
         "src": "/images/destinations/kenya/diani-watamu.jpg",
         "alt": "Une pirogue de pêche échouée sur le sable blanc de la plage de Diani",
@@ -334,6 +379,7 @@
     },
     {
       "slug": "vallee-du-rift",
+      "index": true,
       "name": "La vallée du Rift (Naivasha, Nakuru)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -342,8 +388,9 @@
       ],
       "summary": "Des lacs posés au fond du grand Rift, des flamants roses, des rhinocéros et des falaises rouges à parcourir à vélo. Une étape facile à rejoindre depuis Nairobi, pour varier les safaris.",
       "story": [
-        "Des lacs posés au fond du grand Rift, des flamants roses, des rhinocéros et des falaises rouges : la vallée du Rift se rejoint facilement depuis Nairobi, pour varier les safaris. Au parc national du lac Nakuru, les flamants roses occupent les rives, et un sanctuaire abrite rhinocéros noirs et blancs. Monte à Baboon Cliff pour la vue sur le lac.",
-        "Le lac Naivasha, lac d'eau douce du Rift, accueille une belle population d'hippopotames et des centaines d'espèces d'oiseaux. Au parc de Hell's Gate, la gorge aux falaises rouges se parcourt à pied ou à vélo : c'est l'un des deux parcs nationaux du Kenya où c'est possible, et le décor du Roi lion s'en inspire largement. Pour finir à pied, le mont Longonot, un volcan au sud-est du lac Naivasha, se gravit par un sentier jusqu'au bord du cratère, dont il fait ensuite le tour."
+        "Au fond du grand Rift, des lacs, des flamants roses, des rhinocéros et des falaises rouges t'attendent, faciles à rejoindre depuis Nairobi pour varier les safaris. Au parc national du lac Nakuru, les flamants roses occupent les rives, et un sanctuaire abrite rhinocéros noirs et blancs. Monte à Baboon Cliff pour la vue sur le lac.",
+        "Le lac Naivasha, lac d'eau douce, accueille une belle population d'hippopotames et des centaines d'espèces d'oiseaux. Tout près, le parc de Hell's Gate déroule sa gorge aux falaises rouges, l'un des deux parcs nationaux du Kenya où l'on peut marcher et pédaler, dont le décor du Roi lion s'inspire largement. Entre les deux grands lacs, le lac Elmenteita, lac de soude inscrit à l'Unesco avec Nakuru et Bogoria, attire flamants et pélicans, avec des sources chaudes au sud.",
+        "Pour finir à pied, le mont Longonot, un volcan au sud-est du lac Naivasha, se gravit par un sentier jusqu'au bord du cratère, dont il fait ensuite le tour. Et si la préhistoire te parle, fais halte au site de Kariandusi, près du lac Elmenteita : Louis Leakey y a découvert en 1928 des bifaces et des hachereaux de pierre, et un petit musée y est installé."
       ],
       "sleep": "Au bord du lac Naivasha, ou à Nakuru, aux portes du parc national du lac Nakuru.",
       "see": [
@@ -358,12 +405,20 @@
         {
           "name": "Le parc de Hell's Gate",
           "note": "Une gorge aux falaises rouges, l'un des deux parcs nationaux du Kenya où l'on peut marcher et pédaler. Le décor du Roi lion s'en inspire largement."
+        },
+        {
+          "name": "Le lac Elmenteita",
+          "note": "Un lac de soude entre Naivasha et Nakuru, inscrit à l'Unesco avec les lacs Nakuru et Bogoria. Flamants et pélicans, et des sources chaudes au sud."
         }
       ],
       "hidden": [
         {
           "name": "Le mont Longonot",
           "note": "Un volcan au sud-est du lac Naivasha : un sentier grimpe jusqu'au bord du cratère, puis en fait le tour."
+        },
+        {
+          "name": "Le site préhistorique de Kariandusi",
+          "note": "Près du lac Elmenteita, le site où Louis Leakey a découvert en 1928 des bifaces et des hachereaux de pierre. Un petit musée y est installé."
         }
       ],
       "eat": "Le nyama choma, la viande grillée qui fait figure de plat national, avec l'ugali et le sukuma wiki, des légumes verts proches du chou kale.",

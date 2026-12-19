@@ -23,7 +23,7 @@
   },
   "summary": "Le Kirghizistan, c'est la destination nomade par excellence : nuits en yourte, chevaux et lacs de montagne. On y va de juin à septembre, quand les alpages et les lacs d'altitude sont accessibles. Pas de visa pour 30 jours (ensuite, 30 jours d'attente avant de revenir). Le pays est en vigilance renforcée mais les risques sont limités, et l'ambassade n'a pas de service consulaire.",
   "intro": [
-    "Le Kirghizistan, c'est la destination nomade par excellence : nuits en yourte, chevaux et lacs de montagne. Autour du lac Song-Kul, à 3 000 m, les familles nomades montent leurs yourtes l'été. Près de Karakol, un trek de 3 jours mène au lac turquoise d'Ala-Kul. Et dans le sud, Och, la plus vieille ville du pays, garde en son cœur une montagne sacrée depuis des millénaires.",
+    "Le Kirghizistan, c'est la destination nomade par excellence : nuits en yourte, chevaux et lacs de montagne. Autour du lac Song-Kul, à 3 000 m, les familles nomades montent leurs yourtes l'été. Près de Karakol, un trek mène au lac turquoise d'Ala-Kul. Et dans le sud, Och, la plus vieille ville du pays, garde en son cœur une montagne sacrée depuis des millénaires.",
     "On y va de juin à septembre, quand les alpages et les lacs d'altitude sont accessibles. Pas de visa pour un séjour touristique de 30 jours maximum, puis 30 jours d'attente avant de revenir sans visa : quitte le pays un jour avant la fin, par précaution. Le pays est en vigilance renforcée, mais les risques sont limités et ne compromettent pas le tourisme. Le principal danger, ce sont les routes.",
     "Avec douze jours, tu enchaînes Bichkek et Ala-Archa, Song-Kul par Kochkor, le trek d'Ala-Kul depuis Karakol, puis la rive sud de l'Issyk-Koul. En une semaine, tu gardes Bichkek, une nuit en yourte à Song-Kul et Karakol. Ce guide te donne les lieux à voir, les coins plus secrets et le pratique pour t'organiser sur place."
   ],
@@ -149,41 +149,51 @@
   "cities": [
     {
       "slug": "bichkek",
+      "index": true,
       "name": "Bichkek",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "tous"
       ],
-      "summary": "Une capitale verte aux avenues soviétiques, avec les sommets enneigés et les forêts d'Ala-Archa à ses portes. Ta porte d'entrée idéale vers les montagnes.",
+      "summary": "Une capitale aux larges boulevards hérités de l'époque soviétique, ombragés d'arbres, avec les sommets d'Ala-Archa à ses portes. Ta porte d'entrée idéale vers les montagnes.",
       "story": [
-        "Une capitale verte aux avenues soviétiques, avec les sommets enneigés à ses portes : c'est ta porte d'entrée vers les montagnes. Mets-toi dans l'ambiance au bazar Osh, le grand marché de la ville, foisonnant et coloré. Puis passe par la place Ala-Too, au cœur de la ville, pour assister à la relève de la garde.",
-        "La montagne est à portée de main. Le parc national d'Ala-Archa, avec ses glaciers et ses sentiers, n'est qu'à 40 km de la ville : de quoi te dégourdir les jambes dès les premiers jours. Pour un saut dans le passé, file jusqu'à la tour de Burana, un minaret du XIe siècle entouré de stèles anciennes."
+        "Larges boulevards hérités de l'époque soviétique, rues ombragées d'arbres, sommets enneigés à l'horizon : la capitale est ta porte d'entrée vers les montagnes. Mets-toi dans l'ambiance au bazar Osh, l'un des plus grands de la ville, entre produits frais, instruments de musique et coffres sculptés. Puis rejoins la place Ala-Too et la statue de Manas : au pied du mât du drapeau, la garde d'honneur est relevée toutes les heures.",
+        "Sur la place, le grand cube du musée national d'histoire raconte le pays, des objets de l'âge du bronze à une yourte de feutre, avec des fresques en céramique soviétiques au dernier étage. La montagne, elle, n'est pas loin : le parc national d'Ala-Archa, à environ 35 km au sud, aligne une vingtaine de glaciers et quelque 50 sommets, de quoi te dégourdir les jambes dès les premiers jours.",
+        "Pour un saut dans le passé, file à la tour de Burana, près de Tokmok : ce minaret du XIe siècle, entouré de stèles funéraires, est le dernier vestige de la cité de Balasagun, et l'on peut grimper au sommet. Plus près, derrière le musée, la statue de Lénine retirée de la place en 2003 veille désormais sur la Vieille Place."
       ],
-      "sleep": "Dans le centre, près de la place Ala-Too.",
+      "sleep": "Dans le centre, près de la place Ala-Too, pour tout faire à pied.",
       "see": [
         {
           "name": "Le bazar Osh",
-          "note": "Le grand marché de la ville, foisonnant et coloré, pour te mettre dans l'ambiance."
+          "note": "L'un des plus grands bazars de la ville, côté ouest : produits frais, vêtements, instruments de musique et un rayon d'artisanat kirghize, coffres sculptés et berceaux."
         },
         {
           "name": "Le parc national d'Ala-Archa",
-          "note": "Des glaciers et des sentiers à seulement 40 km : la montagne à portée de main."
+          "note": "À environ 35 km au sud, un parc alpin aux 20 glaciers et quelque 50 sommets. Randonnée, cheval ou alpinisme : la montagne à portée de main."
         },
         {
           "name": "La place Ala-Too",
-          "note": "Pour assister à la relève de la garde, au cœur de la ville."
+          "note": "La grande place centrale, avec la statue de Manas. Au pied du mât du drapeau, la garde d'honneur est relevée toutes les heures."
+        },
+        {
+          "name": "Le musée national d'histoire",
+          "note": "Le grand cube qui borde la place Ala-Too : objets de l'âge du bronze, bijoux, costumes, une yourte de feutre et, au dernier étage, des fresques en céramique soviétiques."
         }
       ],
       "hidden": [
         {
           "name": "La tour de Burana",
-          "note": "Un minaret du XIe siècle, entouré de stèles anciennes : un vrai saut dans le passé."
+          "note": "À environ 80 km à l'est, près de Tokmok, un minaret du XIe siècle entouré de stèles funéraires, dernier vestige de la cité de Balasagun. On peut grimper au sommet."
+        },
+        {
+          "name": "La statue de Lénine",
+          "note": "Retirée de la place Ala-Too en 2003, elle se dresse désormais derrière le musée d'histoire, sur la Vieille Place. Un clin d'œil à l'époque soviétique."
         }
       ],
-      "eat": "Le beshbarmak (pâtes et viande) et le lagman (nouilles).",
-      "getAround": "Taxis par application et marchroutkas.",
-      "tip": "Organise chauffeurs et camps de yourtes depuis Bichkek, en passant par les agences et les associations de tourisme communautaire.",
+      "eat": "Le beshbarmak, plat national de viande bouillie servie sur des pâtes maison, le lagman, nouilles tirées d'origine doungane ou ouïghoure, et les samsas des bazars.",
+      "getAround": "Taxis et marchroutkas en ville. Pour rejoindre l'Issyk-Koul, le train Bichkek-Balykchy est une alternative à la route.",
+      "tip": "Organise chauffeurs et camps de yourtes depuis Bichkek. Hors de la capitale, France Diplomatie conseille de voyager avec un ou plusieurs accompagnateurs locaux.",
       "photo": {
         "src": "/images/destinations/kirghizistan/bichkek.jpg",
         "alt": "Sommets enneigés et forêt de conifères dans le parc national d'Ala-Archa, près de Bichkek",
@@ -196,41 +206,51 @@
     },
     {
       "slug": "issyk-koul-karakol",
+      "index": true,
       "name": "L'Issyk-Koul et Karakol",
       "nights": "4 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Un immense lac d'altitude qui ne gèle jamais, bordé de reliefs d'argile rouge, et Karakol, camp de base pour les randonnées de la région.",
+      "summary": "Un immense lac d'altitude qui ne gèle presque jamais, bordé de falaises rouges, et Karakol, camp de base pour les randonnées de la région.",
       "story": [
-        "Un immense lac d'altitude qui ne gèle jamais, bordé de reliefs d'argile rouge, et Karakol, camp de base des plus belles randonnées du coin. Ici, on vient pour marcher. Le grand défi, c'est le trek d'Ala-Kul : un lac turquoise à 3 500 m, au bout de 3 jours de marche. Chaque pas en vaut la peine.",
-        "Sur la rive sud, le canyon de Skazka aligne des formations rouges sculptées par l'érosion, dignes d'un conte de fées. Dans la vallée de Jeti-Oguz, ce sont les falaises des Sept Taureaux qui retiennent le regard. Après l'effort, rejoins Altyn-Arashan et ses sources chaudes, au creux d'une vallée alpine. Le bonheur absolu après la marche."
+        "Un immense lac d'altitude qui ne gèle presque jamais, des falaises rouges et, au bout, Karakol, camp de base des randonnées du coin. Ici, on vient pour marcher. Le grand défi, c'est le trek d'Ala-Kul : un lac à plus de 3 500 m, retenu par un barrage de roche dans une gorge de la vallée de Karakol et alimenté par un glacier. Chaque pas en vaut la peine.",
+        "Sur la rive sud, le canyon de Skazka, le « canyon du conte de fées », aligne des formes sculptées par des milliers d'années d'érosion. Dans la vallée de Jeti-Oguz, les falaises de conglomérat rouge doivent leur nom, « sept taureaux », à leur silhouette, et une formation voisine s'appelle le « cœur brisé ». De retour en ville, entre dans la mosquée doungane de Karakol, bâtie sans un seul clou par un architecte de Pékin.",
+        "Après l'effort, rejoins Altyn-Arashan et ses sources chaudes sulfureuses, au creux d'une vallée alpine. Le bonheur après la marche. Et si tu es à Karakol un dimanche, lève-toi tôt pour le marché aux bestiaux, au nord du centre, l'un des plus grands du pays."
       ],
       "sleep": "À Karakol, puis en refuge ou en yourte en montagne.",
       "see": [
         {
           "name": "Le trek d'Ala-Kul",
-          "note": "Un lac turquoise à 3 500 m, au bout de 3 jours de marche. Chaque pas en vaut la peine."
+          "note": "Un lac à plus de 3 500 m, retenu par un barrage de roche dans une gorge de la vallée de Karakol et alimenté par un glacier. Chaque pas en vaut la peine."
         },
         {
           "name": "Le canyon de Skazka",
-          "note": "Des formations rouges sculptées par l'érosion, dignes d'un conte de fées."
+          "note": "Sur la rive sud du lac, le « canyon du conte de fées » : des formes sculptées par des milliers d'années d'érosion, par la glace, l'eau et le vent."
         },
         {
           "name": "La vallée de Jeti-Oguz",
-          "note": "Pour admirer les falaises des Sept Taureaux, au cœur de la vallée."
+          "note": "Ses falaises de conglomérat rouge doivent leur nom, « sept taureaux », à leur silhouette. Une autre formation voisine s'appelle le « cœur brisé »."
+        },
+        {
+          "name": "La mosquée doungane de Karakol",
+          "note": "Bâtie de 1904 à 1910 par un architecte de Pékin, sans un seul clou, pour la communauté doungane. Elle est ouverte aux visiteurs."
         }
       ],
       "hidden": [
         {
           "name": "Altyn-Arashan",
-          "note": "Des sources chaudes au creux d'une vallée alpine. Le bonheur absolu après la marche."
+          "note": "Des sources chaudes sulfureuses au creux d'une vallée alpine, au sud-est de Karakol. Le bonheur après la marche."
+        },
+        {
+          "name": "Le marché aux bestiaux de Karakol",
+          "note": "Le dimanche tôt le matin, au nord du centre, l'un des plus grands marchés aux bestiaux du pays. On y charge parfois les bêtes dans des berlines."
         }
       ],
-      "eat": "L'ashlyamfu de Karakol, une soupe froide dounganne.",
-      "getAround": "Marchroutka ou chauffeur depuis Bichkek, à pied ou à cheval en montagne.",
-      "tip": "Le trek d'Ala-Kul demande une bonne condition physique : pars avec un guide ou une agence locale.",
+      "eat": "L'ashlyamfu, plat froid de nouilles dans un bouillon de viande et de légumes, et la cuisine doungane, celle d'une communauté très présente à Karakol.",
+      "getAround": "Marchroutka ou chauffeur depuis Bichkek, ou train jusqu'à Balykchy, à l'ouest du lac. En montagne, à pied ou à cheval.",
+      "tip": "Les sentiers de montagne sont rarement balisés : pars avec un guide et communique ton itinéraire au ministère des situations d'urgence (112), conseille France Diplomatie.",
       "photo": {
         "src": "/images/destinations/kirghizistan/issyk-koul-karakol.jpg",
         "alt": "Les reliefs d'argile rouge sculptés par l'érosion au bord du lac Issyk-Koul",
@@ -243,42 +263,51 @@
     },
     {
       "slug": "song-kul",
+      "index": true,
       "name": "Le lac Song-Kul",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Un lac à 3 000 m, entouré d'alpages où les familles nomades montent leurs yourtes l'été et où paissent les chevaux. Le genre d'endroit qui te reconnecte à l'essentiel.",
+      "summary": "Un lac à plus de 3 000 m, entouré d'alpages où les bergers montent leurs yourtes l'été, au milieu des chevaux et des troupeaux. Le genre d'endroit qui te reconnecte à l'essentiel.",
       "story": [
-        "Un lac à 3 000 m, entouré d'alpages où les familles nomades montent leurs yourtes l'été. Le genre d'endroit qui te reconnecte à l'essentiel. Dans les alpages de Song-Kul, les troupeaux et les chevaux s'étendent à perte de vue, sous un ciel immense.",
-        "Pour en profiter, pars en randonnée à cheval, au départ de Kochkor ou de Kyzart, au rythme des sabots. Et la nuit venue, le ciel étoilé prend le relais : pas la moindre lumière autour, lève les yeux et laisse-toi éblouir.",
-        "Pour un détour par l'histoire, le caravansérail de Tash Rabat est une ancienne étape de la Route de la soie, où l'on imagine les caravanes d'autrefois."
+        "Un lac à plus de 3 000 m, entouré d'alpages où les bergers montent leurs yourtes l'été : le genre d'endroit qui te reconnecte à l'essentiel. Dans les alpages de Song-Kul, plus de 3 000 chevaux, autant de bovins et des dizaines de milliers de moutons paissent sur les rives, autour d'environ 300 yourtes. Au nord-ouest, à Batay Aral, les nomades de la région de Kochkor plantent les leurs sur une bande de terre entre le lac et un petit lac voisin.",
+        "Pour en profiter, pars en randonnée à cheval avec un guide : Kochkor, gros village sur la route de Bichkek, sert de base aux excursions vers les hauts plateaux. Garde aussi l'œil sur les oiseaux du lac. Site Ramsar depuis 2011, il accueille quelque 190 espèces, dont la grue demoiselle et l'oie à tête barrée.",
+        "Les pierres racontent une histoire bien plus ancienne. À l'est du lac, les pétroglyphes de Song-Kul côtoient des cercles de pierres et des tumulus funéraires, traces d'une vie nomade très ancienne. Plus au sud, dans le district d'At-Bachy, le caravansérail de Tash Rabat dresse ses 31 pièces coiffées de coupoles à 3 200 m, et son origine fait encore débat."
       ],
-      "sleep": "En yourte, chez des familles nomades.",
+      "sleep": "En yourte, chez les bergers : autour du lac, il n'y a pas d'autre hébergement.",
       "see": [
         {
           "name": "Les alpages de Song-Kul",
-          "note": "Des troupeaux et des chevaux à perte de vue, sous un ciel immense."
+          "note": "L'été, plus de 3 000 chevaux, autant de bovins et des dizaines de milliers de moutons paissent sur ses rives, autour d'environ 300 yourtes."
         },
         {
           "name": "Une randonnée à cheval",
-          "note": "Au départ de Kochkor ou de Kyzart, au rythme des sabots."
+          "note": "Kochkor, gros village sur la route de Bichkek, sert de base aux excursions vers les hauts plateaux. Pars à cheval, avec un guide."
         },
         {
-          "name": "Le ciel étoilé",
-          "note": "Pas la moindre lumière autour : lève les yeux et laisse-toi éblouir."
+          "name": "Les oiseaux du lac",
+          "note": "Site Ramsar depuis 2011, le lac accueille quelque 190 espèces d'oiseaux, dont la grue demoiselle et l'oie à tête barrée."
+        },
+        {
+          "name": "Batay Aral",
+          "note": "Au nord-ouest du lac, l'estive où les nomades de la région de Kochkor plantent leurs yourtes, sur une bande de terre entre le lac et un petit lac voisin."
         }
       ],
       "hidden": [
         {
           "name": "Le caravansérail de Tash Rabat",
-          "note": "Une ancienne étape de la Route de la soie, où l'on imagine les caravanes d'autrefois."
+          "note": "Plus au sud, dans le district d'At-Bachy, un caravansérail de pierre à 3 200 m, aux 31 pièces coiffées de coupoles. Son origine fait encore débat."
+        },
+        {
+          "name": "Les pétroglyphes de Song-Kul",
+          "note": "À l'est du lac, des pétroglyphes anciens, des cercles de pierres et des tumulus funéraires : les traces d'une vie nomade très ancienne."
         }
       ],
-      "eat": "Le kumis (lait de jument fermenté) et le pain cuit sur place.",
-      "getAround": "4x4 depuis Kochkor, ou à cheval.",
-      "tip": "C'est ouvert de juin à septembre seulement, et même en été, les nuits sont froides. Prévois de quoi te couvrir.",
+      "eat": "Le kymyz, ou koumis, lait de jument fermenté, et les produits laitiers de l'élevage d'été.",
+      "getAround": "Le lac n'est accessible que par des cols à plus de 3 100 m, ouverts de juin à septembre : 4x4 depuis Kochkor, ou à cheval.",
+      "tip": "Avant de monter en selle, vérifie l'état du cheval (sabots, dos, sangle) et traverse les rivières avec un guide expérimenté, conseille France Diplomatie.",
       "photo": {
         "src": "/images/destinations/kirghizistan/song-kul.jpg",
         "alt": "Chevaux dans de vastes alpages sous un ciel nuageux, au Kirghizistan",
@@ -291,6 +320,7 @@
     },
     {
       "slug": "och-sud",
+      "index": true,
       "name": "Och et le sud (Ouzgen, Arslanbob)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -299,15 +329,15 @@
       ],
       "summary": "Une montagne sacrée au milieu de la ville, des mausolées anciens et une forêt de noyers à perte de vue : le sud kirghize a un tout autre visage, plus ouzbek, plus ancien. Och est la plus vieille ville du pays.",
       "story": [
-        "Le sud kirghize a un tout autre visage, plus ouzbek, plus ancien. Och, la plus vieille ville du pays, est dominée par le mont Soulaïman-Too, une montagne sacrée depuis des millénaires, en plein cœur de la ville. C'est le seul site du pays inscrit au patrimoine mondial de l'Unesco.",
-        "Pendant l'ascension, fais une halte au musée creusé dans la montagne : le musée historique et archéologique de Soulaïman est installé dans la roche même du mont. Une visite étonnante. À une cinquantaine de kilomètres d'Och, Ouzgen conserve une tour minaret et trois mausolées karakhanides bien conservés, dont un du XIIe siècle.",
-        "Pour changer d'air, monte à Arslanbob, un village de montagne entouré d'une immense noyeraie, une forêt de noyers à perte de vue. Ses deux cascades se rejoignent à pied, pour finir ton voyage dans le sud au grand air."
+        "Le sud kirghize a un tout autre visage, plus ouzbek, plus ancien. Och, la plus vieille ville du pays, est dominée par le mont Soulaïman-Too, une montagne sacrée depuis des millénaires, en plein cœur de la ville, et le seul site Unesco entièrement situé dans le pays. Au sommet, une petite mosquée a été bâtie par Babur.",
+        "Pendant l'ascension, fais une halte au musée creusé dans la montagne : le musée historique et archéologique de Soulaïman est installé dans la roche même du mont. Une visite étonnante. En ville, la mosquée Rabat Abdul Khan date du XVIe siècle. Puis prends la route d'Ouzgen, ancienne capitale karakhanide, qui garde une tour minaret du XIe siècle et trois mausolées bien conservés.",
+        "Pour changer d'air, monte à Arslanbob, un village de montagne entouré d'une immense noyeraie, avec deux cascades à rejoindre à pied. Au centre du village, le mazar d'Arslanbob-Ata, tombeau du XVIe siècle, ouvre par une porte en noyer ornée de cornes de bélier."
       ],
       "sleep": "À Och, dans le centre, près du mont Soulaïman-Too. Ouzgen et Arslanbob se rejoignent ensuite par la route.",
       "see": [
         {
           "name": "Le mont Soulaïman-Too",
-          "note": "Une montagne sacrée depuis des millénaires, en plein cœur d'Och, et le seul site du pays inscrit au patrimoine mondial de l'Unesco."
+          "note": "Une montagne sacrée depuis des millénaires, en plein cœur d'Och, et le seul site Unesco entièrement situé dans le pays. Au sommet, une petite mosquée bâtie par Babur."
         },
         {
           "name": "Le musée creusé dans la montagne",
@@ -315,17 +345,25 @@
         },
         {
           "name": "Le minaret et les mausolées d'Ouzgen",
-          "note": "À une cinquantaine de kilomètres d'Och, une tour minaret et trois mausolées karakhanides bien conservés, dont un du XIIe siècle."
+          "note": "Ancienne capitale karakhanide, Ouzgen garde une tour minaret du XIe siècle et trois mausolées bien conservés."
+        },
+        {
+          "name": "La mosquée Rabat Abdul Khan",
+          "note": "Une mosquée du XVIe siècle, en ville, dans la plus vieille cité du pays, que l'Unesco estime vieille de plus de 3 000 ans."
         }
       ],
       "hidden": [
         {
           "name": "Arslanbob et sa forêt de noyers",
           "note": "Un village de montagne entouré d'une immense noyeraie, avec deux cascades à rejoindre à pied."
+        },
+        {
+          "name": "Le mazar d'Arslanbob-Ata",
+          "note": "Au centre du village d'Arslanbob, un tombeau du XVIe siècle dont la porte en noyer est ornée de cornes de bélier. Une mosquée au beau plafond le jouxte."
         }
       ],
       "eat": "Le paloo, la version kirghize du plov, à goûter avec le riz d'Ouzgen, les samsas fourrés au mouton et le pain nan cuit au four tandoor.",
-      "getAround": "Des vols quotidiens relient Och à Bichkek. Pour Ouzgen et Arslanbob, voiture avec chauffeur ou taxi partagé.",
+      "getAround": "Des vols relient Och à Bichkek. Pour Ouzgen et Arslanbob, voiture avec chauffeur ou taxi partagé.",
       "tip": "France Diplomatie juge les grands axes, dont la route Bichkek-Och, particulièrement à risque. L'avion est une bonne alternative pour le trajet."
     }
   ],
