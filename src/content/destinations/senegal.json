@@ -141,46 +141,51 @@
   "cities": [
     {
       "slug": "dakar-goree",
+      "index": true,
       "name": "Dakar et l'île de Gorée",
       "nights": "3 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Une capitale vibrante posée sur une presqu'île, portée par sa scène musicale. Et juste en face, l'île mémorielle de Gorée, à rejoindre par la mer : le point de départ idéal.",
+      "summary": "Une capitale vibrante posée sur une presqu'île, portée par sa scène musicale. Et juste en face, l'île de Gorée, lieu de mémoire de la traite, à rejoindre par la mer : le point de départ idéal.",
       "story": [
-        "Une capitale vibrante, posée sur une presqu'île et portée par sa scène musicale : le point de départ idéal. Juste en face, on rejoint par la mer l'île de Gorée, pour la maison des Esclaves, classée à l'Unesco. Une visite qui bouleverse.",
-        "De retour sur le continent, le monument de la Renaissance africaine te permet d'embrasser la ville du regard. Puis vient le lac Rose, dont la couleur change selon la saison et la lumière : chaque visite est différente.",
-        "Pour souffler, l'île de Ngor offre des petites plages et du surf, à deux pas de la ville. Et pour l'ambiance, le marché Kermel, un marché couvert de style colonial, est plein de vie."
+        "Sur sa presqu'île, la capitale vibre au son de sa scène musicale : le point de départ idéal. Juste en face, rejoins par la mer l'île de Gorée, inscrite au patrimoine mondial de l'Unesco comme lieu de mémoire de la traite négrière. Sans voitures, avec ses façades aux tons pastel, elle se parcourt à pied. La maison des Esclaves, plus symbolique qu'historique selon les historiens, reste l'étape de presque toutes les premières visites. Une visite qui bouleverse.",
+        "De retour sur le continent, monte vers les Mamelles, à Ouakam : le monument de la Renaissance africaine y dresse un couple et son enfant tournés vers le ciel. Au Plateau, le musée des Civilisations noires, né d'une idée de Senghor, montre l'apport de l'Afrique au patrimoine culturel et scientifique du monde. Plus loin, au nord-est de Dakar, le lac Rose doit sa couleur à une algue microscopique, plus visible en saison sèche, et tu y verras récolter le sel à la main.",
+        "Pour souffler, une pirogue depuis la plage de Ngor te dépose sur l'île de Ngor : pas de voitures, des petites plages et du surf, à deux pas de la ville. Et pour remonter le temps, le musée Théodore-Monod de l'IFAN, dans son bâtiment de style néo-soudanais, présente les arts et traditions de l'Afrique de l'Ouest."
       ],
-      "sleep": "Aux Almadies, au Plateau ou à Ngor.",
+      "sleep": "Aux Almadies ou à Ngor, côté océan, ou au Plateau, le quartier du musée des Civilisations noires.",
       "see": [
         {
           "name": "L'île de Gorée",
-          "note": "Pour la maison des Esclaves, classée à l'Unesco. Une visite qui bouleverse."
+          "note": "Classée à l'Unesco comme lieu de mémoire de la traite, sans voitures. La maison des Esclaves, plus symbolique qu'historique selon les historiens, reste l'étape des premières visites. Une visite qui bouleverse."
         },
         {
           "name": "Le monument de la Renaissance africaine",
-          "note": "Pour embrasser la ville du regard."
+          "note": "Sur l'une des deux collines des Mamelles, à Ouakam, un couple et son enfant tournés vers le ciel, inauguré pour les cinquante ans de l'indépendance."
+        },
+        {
+          "name": "Le musée des Civilisations noires",
+          "note": "Au Plateau, un musée né d'une idée de Senghor, qui montre l'apport de l'Afrique au patrimoine culturel et scientifique du monde."
         },
         {
           "name": "Le lac Rose",
-          "note": "Sa couleur change selon la saison et la lumière : chaque visite est différente."
+          "note": "Au nord-est de Dakar, une lagune très salée, teintée de rose par une algue microscopique, surtout en saison sèche. Le sel y est récolté à la main."
         }
       ],
       "hidden": [
         {
           "name": "L'île de Ngor",
-          "note": "Des petites plages et du surf, à deux pas de la ville."
+          "note": "Une pirogue depuis la plage de Ngor, et te voilà sur une petite île sans voitures : des petites plages et du surf, à deux pas de la ville."
         },
         {
-          "name": "Le marché Kermel",
-          "note": "Un marché couvert de style colonial, plein de vie."
+          "name": "Le musée Théodore-Monod de l'IFAN",
+          "note": "Dans un bâtiment de style néo-soudanais, il présente les arts et traditions de l'Afrique de l'Ouest."
         }
       ],
       "eat": "Le thiéboudiène (riz au poisson), le yassa et le jus de bissap.",
-      "getAround": "Taxis (prix à négocier) et VTC.",
-      "tip": "Le week-end, va écouter un concert de mbalax. Ça ne se raconte pas, ça se vit.",
+      "getAround": "Taxis (prix à négocier) et VTC. Le TER, train express régional, relie le centre à la banlieue, et le BRT, bus électrique en site propre, traverse la ville.",
+      "tip": "Le soir, évite de marcher sur la route de la Corniche : France Diplomatie y signale des agressions de piétons à partir de la tombée de la nuit.",
       "photo": {
         "src": "/images/destinations/senegal/dakar-goree.jpg",
         "alt": "Les maisons de l'île de Gorée vues depuis la mer",
@@ -193,42 +198,51 @@
     },
     {
       "slug": "saint-louis",
+      "index": true,
       "name": "Saint-Louis",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "L'ancienne capitale coloniale, posée sur une île du fleuve Sénégal, avec ses maisons dans la lumière dorée et ses parcs à oiseaux tout autour. Pour remonter le temps, au rythme des calèches.",
+      "summary": "L'ancienne capitale de l'Afrique-Occidentale française, posée sur une île du fleuve Sénégal et classée à l'Unesco, avec ses parcs à oiseaux tout autour. Pour remonter le temps, au rythme des calèches.",
       "story": [
-        "Remonte le temps au rythme des calèches. L'ancienne capitale coloniale est posée sur une île du fleuve Sénégal, avec ses maisons dans la lumière dorée. L'île de Saint-Louis, classée à l'Unesco avec son pont Faidherbe, se parcourt lentement, en calèche.",
-        "Dans le quartier des pêcheurs de Guet Ndar, les pirogues colorées sont un régal pour l'œil. Autour de la ville, les parcs à oiseaux t'attendent, dont le parc du Djoudj, l'un des plus grands sanctuaires d'oiseaux au monde, à voir de novembre à avril.",
-        "En chemin depuis Dakar, fais étape au désert de Lompoul : des dunes orange, et une nuit sous tente au cœur du silence. De quoi changer de décor entre la capitale et l'ancienne capitale coloniale."
+        "Remonte le temps au rythme des calèches. Posée sur une île du fleuve Sénégal, Saint-Louis fut la capitale de l'Afrique-Occidentale française jusqu'au début du XXe siècle. L'île de Saint-Louis, classée à l'Unesco, est reliée aux quartiers de Sor par le pont Faidherbe, un pont métallique à sept arches. Parcours-la lentement, en calèche ou à pied.",
+        "Sur une étroite langue de sable, Guet Ndar est le quartier des pêcheurs, et la pêche reste la grande activité de la ville : les pirogues y sont partout. Au sud, le parc national de la Langue de Barbarie, réserve ornithologique, accueille flamants roses, pélicans, cormorans et hérons, et une de ses plages reçoit la ponte des tortues marines. Au nord, le parc du Djoudj, classé à l'Unesco, accueille des millions d'oiseaux migrateurs, flamants roses et pélicans blancs en tête. Il ouvre de début novembre à fin avril, et se visite surtout en pirogue.",
+        "Hors des foules, la réserve de Guembeul, au sud de la ville, sert de centre de réintroduction pour des gazelles, avec aussi l'oryx algazelle et la tortue sillonnée. Et en chemin depuis Dakar, à mi-chemin, fais étape au désert de Lompoul : des dunes orange, et une nuit sous la tente."
       ],
       "sleep": "Sur l'île, dans une maison coloniale restaurée, pour vivre son charme de l'intérieur.",
       "see": [
         {
           "name": "L'île de Saint-Louis",
-          "note": "Classée à l'Unesco, avec son pont Faidherbe. À parcourir lentement, en calèche."
+          "note": "Classée à l'Unesco, reliée aux quartiers de Sor par le pont Faidherbe, un pont métallique à sept arches. À parcourir lentement, en calèche ou à pied."
         },
         {
           "name": "Le quartier des pêcheurs de Guet Ndar",
-          "note": "Pour ses pirogues colorées, un régal pour l'œil."
+          "note": "Sur une étroite langue de sable, le quartier des pêcheurs, et la pêche reste la grande activité de la ville. Les pirogues y sont partout."
         },
         {
           "name": "Le parc du Djoudj",
-          "note": "L'un des plus grands sanctuaires d'oiseaux au monde, à voir de novembre à avril."
+          "note": "Classé à l'Unesco, il accueille des millions d'oiseaux migrateurs, dont flamants roses et pélicans blancs. Ouvert de début novembre à fin avril, il se visite surtout en pirogue."
+        },
+        {
+          "name": "Le parc national de la Langue de Barbarie",
+          "note": "Au sud de la ville, vers l'embouchure du fleuve, une réserve ornithologique : flamants roses, pélicans, cormorans, hérons. Une de ses plages accueille la ponte des tortues marines."
         }
       ],
       "hidden": [
         {
           "name": "Le désert de Lompoul",
-          "note": "Des dunes orange, et une nuit sous tente au cœur du silence."
+          "note": "À mi-chemin entre Dakar et Saint-Louis, des dunes orange et des campements de tentes pour y passer la nuit. Une partie de la zone est touchée par l'extraction minière."
+        },
+        {
+          "name": "La réserve de Guembeul",
+          "note": "Au sud de Saint-Louis, un centre de réintroduction de gazelles, où vivent aussi l'oryx algazelle et la tortue sillonnée, parmi de nombreux oiseaux."
         }
       ],
-      "eat": "Le poisson grillé et le thé à la menthe en trois services (attaya), à siroter sans te presser.",
-      "getAround": "Calèches et à pied sur l'île.",
-      "tip": "Le festival de jazz de Saint-Louis a lieu au printemps. Cale ton voyage dessus si tu peux.",
+      "eat": "Le poisson, ressource de toute la ville, grillé ou en thiéboudiène, et le thé à la menthe en trois étapes (attaya), à siroter sans te presser.",
+      "getAround": "Calèches et à pied sur l'île. Depuis Dakar, la route nationale N2, ou bus et taxis-brousse.",
+      "tip": "Saint-Louis accueille chaque année un festival international de jazz : vérifie ses dates et cale ton voyage dessus si tu peux.",
       "photo": {
         "src": "/images/destinations/senegal/saint-louis.jpg",
         "alt": "Le front de fleuve de Saint-Louis et ses maisons dans la lumière dorée",
@@ -241,35 +255,50 @@
     },
     {
       "slug": "sine-saloum",
+      "index": true,
       "name": "Le delta du Sine Saloum",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Un labyrinthe de bolongs (des bras de mer), de mangroves et d'îles de coquillages, à explorer en pirogue. Pour finir le voyage au rythme lent de l'eau.",
+      "summary": "Un labyrinthe de bolongs (des bras de mer), de mangroves et de plus de deux cents îles, classé à l'Unesco, à explorer en pirogue. Pour finir le voyage au rythme lent de l'eau.",
       "story": [
-        "Un labyrinthe de bolongs, ces bras de mer, de mangroves et d'îles de coquillages : le delta se vit au rythme lent de l'eau. Une sortie en pirogue te fait glisser sur l'eau et te faufiler dans les mangroves et les bolongs.",
-        "À Joal-Fadiouth, l'île est faite de coquillages et garde son cimetière mixte. Et au coucher du soleil, dans la lumière dorée, les oiseaux du delta se laissent observer."
+        "Bolongs, ces bras de mer, mangroves et plus de deux cents îles et îlots : le delta se vit au rythme lent de l'eau. Une sortie en pirogue te fait glisser sur l'eau et te faufiler dans les mangroves et les bolongs. Au fil de l'eau, les amas coquilliers et les tumulus funéraires racontent l'histoire des peuples du delta : c'est pour eux que l'Unesco l'a inscrit au patrimoine mondial.",
+        "À la pointe sud de la Petite-Côte, Joal-Fadiouth réunit deux villages : Joal, où est né Senghor, et Fadiouth, une île faite de coquillages reliée au continent par un pont de bois, avec son cimetière mixte, chrétien et musulman. Ouvre l'œil pour les oiseaux du delta : sternes royales, flamants et spatules viennent s'y reproduire ou y passer l'hiver.",
+        "Hors des foules, Palmarin, au début de la pointe de Sangomar, est un village de pêcheurs aux palmiers, avec une réserve naturelle connue pour ses mangroves et ses oiseaux. Dans la forêt de Fathala, au cœur du parc national, une réserve abrite des élans de Derby, une grande antilope menacée."
       ],
       "sleep": "En écolodge ou campement dans le delta, pour t'endormir au calme.",
       "see": [
         {
           "name": "Une sortie en pirogue",
-          "note": "Glisse sur l'eau et faufile-toi dans les mangroves et les bolongs."
+          "note": "Glisse sur l'eau et faufile-toi dans les mangroves et les bolongs, ces bras de mer qui dessinent le delta."
         },
         {
           "name": "Joal-Fadiouth",
-          "note": "Une île faite de coquillages, avec son cimetière mixte."
+          "note": "Joal, ville natale de Senghor, et Fadiouth, une île faite de coquillages reliée au continent par un pont de bois, avec son cimetière mixte, chrétien et musulman."
         },
         {
           "name": "Les oiseaux du delta",
-          "note": "À observer au coucher du soleil, dans la lumière dorée."
+          "note": "Le delta est un lieu de reproduction et d'hivernage pour la sterne royale, les flamants et la spatule blanche. Garde tes jumelles à portée de main."
+        },
+        {
+          "name": "Les amas coquilliers",
+          "note": "Des amas de coquillages accumulés par les habitants au fil des siècles et des tumulus funéraires : c'est pour eux que l'Unesco a classé le delta."
         }
       ],
-      "hidden": [],
-      "eat": "Les huîtres de mangrove grillées.",
-      "getAround": "Route depuis Dakar (3 h environ), puis pirogue.",
+      "hidden": [
+        {
+          "name": "Palmarin",
+          "note": "Un village de pêcheurs au début de la pointe de Sangomar, réputé pour sa plage, ses palmiers et son vin de palme, avec une réserve naturelle de mangroves et d'oiseaux."
+        },
+        {
+          "name": "La réserve de Fathala",
+          "note": "Dans la forêt de Fathala, au sein du parc national, une réserve qui abrite des élans de Derby, une grande antilope menacée."
+        }
+      ],
+      "eat": "Les huîtres de palétuvier, récoltées dans la mangrove et cuites sur la braise, et le poisson du delta.",
+      "getAround": "Route depuis Dakar, puis pirogue pour circuler entre les îles et les bolongs.",
       "tip": "Associe le delta à la Petite Côte (Saly, Mbour).",
       "photo": {
         "src": "/images/destinations/senegal/sine-saloum.jpg",
@@ -283,6 +312,7 @@
     },
     {
       "slug": "petite-cote",
+      "index": true,
       "name": "La Petite Côte (Saly, Somone, Mbour)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -291,14 +321,15 @@
       ],
       "summary": "Des plages de sable bordées de cocotiers, une mer calme et des villages de pêcheurs. La grande côte balnéaire du pays, tout près de l'aéroport : parfaite pour un début ou une fin de voyage.",
       "story": [
-        "Des plages de sable bordées de cocotiers, une mer calme et des villages de pêcheurs : la Petite Côte est la grande côte balnéaire du pays, tout près de l'aéroport. Parfaite pour un début ou une fin de voyage. À Saly, les plages sont abritées par la baie, et la mer y reste calme.",
-        "La lagune de la Somone est une réserve naturelle connue pour ses oiseaux, au bord d'une petite station balnéaire où l'on élève aussi des huîtres. Sur la route de Mbour, la réserve de Bandia se visite en voiture : girafes, rhinocéros, zèbres, buffles et baobabs géants. À l'écart, Popenguine est un village au pied des falaises, lieu de pèlerinage catholique, entouré d'une réserve naturelle."
+        "Des plages de sable bordées de cocotiers, une mer calme et des villages de pêcheurs : la Petite Côte est la grande côte balnéaire du pays, tout près de l'aéroport. Parfaite pour un début ou une fin de voyage. À Saly, la grande station, les plages sont abritées par la baie, et la mer y reste calme. Juste à côté, le port de Mbour vit au rythme de la pêche, sa grande activité : arrivée des pirogues, construction des bateaux, poisson qui sèche.",
+        "La lagune de la Somone est une réserve naturelle connue pour ses oiseaux, au bord d'une petite station balnéaire où l'on élève aussi des huîtres. Sur la route de Mbour, la réserve de Bandia se visite en voiture : girafes, rhinocéros, zèbres, buffles, mais aussi des tumulus sérères et un baobab géant où l'on enterrait des griots.",
+        "À l'écart, Popenguine est un village au pied des falaises du cap de Naze, grand lieu de pèlerinage catholique, entouré d'une réserve naturelle. Un peu plus au nord, Toubab Dialaw, village de pêcheurs adossé à la falaise, abrite l'École des Sables, un centre de danse fondé par Germaine Acogny."
       ],
       "sleep": "À Saly, la grande station balnéaire, ou à la Somone, plus petite et plus calme.",
       "see": [
         {
           "name": "Les plages de Saly",
-          "note": "Des plages de sable bordées de cocotiers, abritées par la baie : la mer y reste calme."
+          "note": "Des plages de sable doré bordées de cocotiers, abritées par la baie : la mer y reste calme."
         },
         {
           "name": "La lagune de la Somone",
@@ -306,13 +337,21 @@
         },
         {
           "name": "La réserve de Bandia",
-          "note": "Sur la route de Mbour, on la visite en voiture : girafes, rhinocéros, zèbres, buffles et baobabs géants."
+          "note": "Sur la route de Mbour, on la visite en voiture : girafes, rhinocéros, zèbres, buffles, et aussi des tumulus sérères et un baobab géant où l'on enterrait des griots."
+        },
+        {
+          "name": "Le port de Mbour",
+          "note": "La pêche fait vivre la ville voisine de Saly : arrivée des pirogues, construction des bateaux et poisson mis à sécher."
         }
       ],
       "hidden": [
         {
           "name": "Popenguine",
-          "note": "Un village au pied des falaises, lieu de pèlerinage catholique, entouré d'une réserve naturelle."
+          "note": "Un village au pied des falaises du cap de Naze, grand lieu de pèlerinage catholique, entouré d'une réserve naturelle."
+        },
+        {
+          "name": "Toubab Dialaw",
+          "note": "Un village de pêcheurs adossé à la falaise, apprécié pour la baignade et les balades. Il abrite l'École des Sables, centre de danse fondé par Germaine Acogny."
         }
       ],
       "eat": "Le poisson frais débarqué au port de Mbour, grillé ou cuisiné en thiéboudiène.",
@@ -321,6 +360,7 @@
     },
     {
       "slug": "casamance",
+      "index": true,
       "name": "La Casamance (Cap Skirring, Ziguinchor)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -329,34 +369,42 @@
       ],
       "summary": "Des rizières, des bolongs bordés de mangrove et des plages abritées par les rochers. Le sud du Sénégal a une culture et des paysages bien à lui, à découvrir en prenant ton temps.",
       "story": [
-        "Le sud du Sénégal a une culture et des paysages bien à lui : rizières, bolongs bordés de mangrove et plages abritées par les rochers. Prends ton temps. Les plages de Cap Skirring forment des criques abritées des courants de l'Atlantique par les avancées rocheuses. La saison touristique y court de l'automne au printemps.",
-        "À l'embouchure du fleuve, l'île de Carabane, faite de sable, de cocotiers et de mangrove, fut le premier comptoir français de Casamance : on y va en pirogue depuis Elinkine. Près de Ziguinchor, les cases à impluvium d'Enampore montrent l'architecture traditionnelle diola, dans un village de riziculteurs. Une case réputée se visite avec ses habitants.",
-        "Ziguinchor elle-même, la grande ville de la région, s'étend au bord du fleuve Casamance, avec ses bâtiments coloniaux et sa gare maritime reliée à Dakar."
+        "Le sud du Sénégal a une culture et des paysages bien à lui : rizières, bolongs bordés de mangrove et plages abritées par les rochers. Prends ton temps. À Cap Skirring, d'anciens rochers volcaniques dessinent des anses à l'abri des courants de l'Atlantique. La saison touristique y suit la saison sèche, quand la plupart des hôtels ouvrent.",
+        "À l'embouchure du fleuve, l'île de Carabane, faite de sable, de cocotiers et de mangrove, fut le premier comptoir français de Basse-Casamance : on y va en pirogue depuis Elinkine. Près de Ziguinchor, les cases à impluvium d'Enampore montrent l'architecture traditionnelle diola, dans un village de riziculteurs, et deux d'entre elles accueillent les visiteurs. Au carrefour des routes du sud, Oussouye est le cœur du royaume diola d'Oussouye, avec ses rizières et ses campements.",
+        "Pour souffler, Mlomp aligne ses grands fromagers et ses cases à étages, classées monuments historiques. Et Ziguinchor, la grande ville de la région, fondée par les Portugais au bord du fleuve Casamance, est reliée à Dakar par bateau. Un mémorial y rend hommage aux victimes du naufrage du Joola."
       ],
       "sleep": "À Cap Skirring pour la plage, à Ziguinchor pour rayonner, ou dans un campement villageois.",
       "see": [
         {
           "name": "Les plages de Cap Skirring",
-          "note": "Des criques abritées des courants de l'Atlantique par les avancées rocheuses. La saison touristique court de l'automne au printemps."
+          "note": "Des anses abritées des courants de l'Atlantique par d'anciens rochers volcaniques. La saison touristique suit la saison sèche, d'automne en hiver."
         },
         {
           "name": "L'île de Carabane",
-          "note": "À l'embouchure du fleuve, une île de sable, de cocotiers et de mangrove, premier comptoir français de Casamance. On y va en pirogue depuis Elinkine."
+          "note": "À l'embouchure du fleuve, une île de sable, de cocotiers et de mangrove, premier comptoir français de Basse-Casamance. On y va en pirogue depuis Elinkine."
         },
         {
           "name": "Les cases à impluvium d'Enampore",
-          "note": "L'architecture traditionnelle diola, dans un village de riziculteurs près de Ziguinchor. Une case réputée se visite avec ses habitants."
+          "note": "L'architecture traditionnelle diola, dans un village de riziculteurs près de Ziguinchor. Deux de ces grandes cases accueillent les visiteurs."
+        },
+        {
+          "name": "Oussouye",
+          "note": "Le cœur du royaume diola d'Oussouye, au carrefour des routes de Mlomp, Elinkine et Cap Skirring. Campements, balades à pied, à vélo ou en kayak."
         }
       ],
       "hidden": [
         {
           "name": "Ziguinchor",
-          "note": "La grande ville de la région, au bord du fleuve Casamance, avec ses bâtiments coloniaux et sa gare maritime reliée à Dakar."
+          "note": "La grande ville de la région, fondée par les Portugais au bord du fleuve Casamance et reliée à Dakar par bateau. Un mémorial rend hommage aux victimes du naufrage du Joola."
+        },
+        {
+          "name": "Mlomp",
+          "note": "Un village diola connu pour ses grands fromagers et ses cases à étages, classées monuments historiques."
         }
       ],
-      "eat": "Le riz, cultivé dans toutes les vallées, servi avec du poisson, et les huîtres récoltées dans la mangrove.",
+      "eat": "Le riz, cultivé dans les vallées, servi avec du poisson, le yassa, né en Casamance, et les huîtres récoltées dans la mangrove.",
       "getAround": "Bateau entre Dakar et Ziguinchor. En saison, l'aéroport de Cap Skirring reçoit aussi quelques vols. Sur place, reste sur les routes goudronnées et les axes principaux.",
-      "tip": "Les zones frontalières, hors grands axes, et les forêts sont déconseillées, et ne voyage pas seul. La zone hôtelière de Cap Skirring ne présente pas de danger particulier."
+      "tip": "France Diplomatie conseille les grands axes, sans circuler en solo. Forêts et frontières hors axes sont déconseillées. La zone hôtelière de Cap Skirring est sans danger particulier."
     }
   ],
   "itineraries": [

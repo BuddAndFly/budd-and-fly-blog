@@ -25,7 +25,7 @@
   "intro": [
     "La Serbie mérite qu'on lui donne sa chance. Belgrade, au confluent du Danube et de la Save, vit entre forteresse, cafés et nuits sans fin. Novi Sad, élégante et décontractée, regarde le Danube depuis sa forteresse de Petrovaradin, avec les monastères de la Fruška Gora tout autour. À l'ouest, le parc de Tara déroule ses forêts et le canyon de la Drina, et au sud, Niš garde une forteresse ottomane en plein centre.",
     "Viens d'avril à juin ou en septembre-octobre ; l'été est chaud mais animé, avec ses festivals. Pour moins de 90 jours, pas de visa : un passeport ou une carte d'identité valable pendant tout le séjour suffit, à condition de ne jamais avoir été déclaré perdu ou volé, sinon l'entrée est refusée. Le pays est en vigilance normale et la délinquance visible est faible : prudence sur la route, et attention aux pickpockets à Belgrade.",
-    "En cinq jours, Belgrade et Novi Sad s'enchaînent facilement, le train rapide les reliant en 35 minutes. Avec neuf jours, ajoute la Fruška Gora, puis Tara et Zlatibor, le canyon de la Drina et le train de Šargan, avant de revenir par Studenica. Ce guide te donne, pour chaque étape, les lieux à voir, un coin hors des foules, où dormir et quoi goûter, pour un voyage très abordable."
+    "En cinq jours, Belgrade et Novi Sad s'enchaînent facilement, le train rapide les reliant en moins d'une heure. Avec neuf jours, ajoute la Fruška Gora, puis Tara et Zlatibor, le canyon de la Drina et le train de Šargan, avant de revenir par Studenica. Ce guide te donne, pour chaque étape, les lieux à voir, un coin hors des foules, où dormir et quoi goûter, pour un voyage très abordable."
   ],
   "whenIntro": "La Serbie se visite d'avril à octobre : un printemps doux et vert, un été chaud et festif, puis un automne de vendanges et de couleurs. L'hiver, froid et parfois neigeux, a l'ambiance des fêtes.",
   "seasons": [
@@ -151,6 +151,7 @@
   "cities": [
     {
       "slug": "belgrade",
+      "index": true,
       "name": "Belgrade",
       "nights": "3 nuits",
       "for": [
@@ -159,38 +160,42 @@
       ],
       "summary": "Une capitale vibrante au confluent du Danube et de la Save, entre forteresse, cafés et nuits sans fin. Ici, on ne dort pas beaucoup : commence le voyage sur ce rythme.",
       "story": [
-        "Au confluent du Danube et de la Save, Belgrade vibre entre forteresse, cafés et nuits sans fin. Ici, on ne dort pas beaucoup : commence le voyage sur ce rythme. La forteresse de Kalemegdan surplombe le confluent. Viens au coucher du soleil, quand les remparts se teintent d'or.",
-        "Le temple de Saint-Sava, l'une des plus grandes églises orthodoxes du monde, s'impose dès le premier regard. Le soir, descends à Skadarlija, la rue bohème des tavernes et des musiciens, pour une soirée en musique.",
-        "Pour souffler, gagne Zemun, un ancien bourg austro-hongrois au bord du Danube, tout en douceur. Côté culture, passe au musée Nikola Tesla : petit, mais passionnant."
+        "Ici, on ne dort pas beaucoup : commence le voyage sur ce rythme, entre forteresse, cafés et nuits sans fin. Sur sa falaise, la forteresse de Kalemegdan surplombe le confluent de la Save et du Danube, au cœur du parc du même nom. Entre ville haute et ville basse, tu croises le monument du Vainqueur d'Ivan Meštrović, le musée militaire et le zoo.",
+        "Pour la rejoindre, emprunte la rue Knez Mihailova, la grande rue piétonne, bordée de bâtiments du XIXe et du début du XXe siècle, dont plusieurs sont protégés. Le temple de Saint-Sava, sur le Vračar, compte parmi les plus grandes églises orthodoxes du monde : lève les yeux vers la mosaïque du Christ dans sa coupole. Le soir, descends à Skadarlija, le quartier bohème des tavernes, où l'on mange de la viande grillée au son de la musique tzigane.",
+        "Pour souffler, gagne Zemun, ancienne ville frontière de l'Empire d'Autriche au bord du Danube : ruelles pavées de la colline de Gardoš, tour du Millénaire et quai le long du fleuve. Côté culture, passe au musée Nikola Tesla, qui conserve ses archives, l'urne de ses cendres et des maquettes interactives de ses inventions."
       ],
       "sleep": "Autour de Dorćol ou de Savamala.",
       "see": [
         {
           "name": "La forteresse de Kalemegdan",
-          "note": "Elle surplombe le confluent. Viens au coucher du soleil, quand les remparts se teintent d'or."
+          "note": "Sur sa falaise, elle surplombe le confluent de la Save et du Danube, dans le parc du même nom. Monument du Vainqueur, musée militaire et zoo entre ville haute et ville basse."
         },
         {
           "name": "Le temple de Saint-Sava",
-          "note": "L'une des plus grandes églises orthodoxes du monde, imposante dès le premier regard."
+          "note": "L'une des plus grandes églises orthodoxes du monde, sur le Vračar. Lève les yeux vers la mosaïque du Christ qui orne sa coupole, et descends voir la crypte."
         },
         {
           "name": "Skadarlija",
-          "note": "La rue bohème des tavernes et des musiciens, pour des soirées en musique."
+          "note": "Le quartier bohème de Belgrade, ses tavernes, ses plats de viande grillée et la musique tzigane, pour des soirées en musique."
+        },
+        {
+          "name": "La rue Knez Mihailova",
+          "note": "La grande rue piétonne de la ville, bordée de bâtiments du XIXe et du début du XXe siècle, dont plusieurs sont protégés. Le chemin le plus direct vers Kalemegdan."
         }
       ],
       "hidden": [
         {
           "name": "Zemun",
-          "note": "Un ancien bourg austro-hongrois au bord du Danube, tout en douceur."
+          "note": "Une ancienne ville frontière de l'Empire d'Autriche au bord du Danube : ruelles pavées de la colline de Gardoš, tour du Millénaire et quai le long du fleuve."
         },
         {
           "name": "Le musée Nikola Tesla",
-          "note": "Petit, mais passionnant."
+          "note": "Ses archives, ses objets personnels, l'urne de ses cendres, et des maquettes interactives de ses inventions électriques."
         }
       ],
       "eat": "Les ćevapi (petites saucisses grillées), la pljeskavica et le kajmak (crème fraîche épaisse).",
-      "getAround": "À pied, bus et taxis par application.",
-      "tip": "En été, la fête se passe sur les splavovi, ces barges amarrées sur les fleuves.",
+      "getAround": "À pied dans le centre, bus et taxis par application.",
+      "tip": "En été, la fête se passe sur les splavovi, ces barges amarrées sur la Save et le Danube. Gare aux pickpockets dans le centre, les gares et les sites touristiques.",
       "photo": {
         "src": "/images/destinations/serbie/belgrade.jpg",
         "alt": "Les remparts et les ruines de la forteresse de Kalemegdan, à Belgrade",
@@ -203,41 +208,51 @@
     },
     {
       "slug": "novi-sad",
+      "index": true,
       "name": "Novi Sad",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une ville élégante et décontractée, avec sa forteresse de Petrovaradin qui domine le Danube et les monastères de la Fruška Gora tout autour. Une escapade facile depuis Belgrade.",
+      "summary": "Une ville élégante et décontractée, avec sa forteresse de Petrovaradin qui domine le Danube et les monastères de la Fruška Gora tout autour. Une escapade facile depuis Belgrade, en train rapide.",
       "story": [
-        "Élégante et décontractée, Novi Sad est une escapade facile depuis Belgrade. Monte à la forteresse de Petrovaradin, qui domine le Danube, et amuse-toi à lire l'heure sur son horloge aux aiguilles inversées, avant d'admirer le fleuve et ses ponts.",
-        "Redescends flâner dans le centre-ville, entre façades austro-hongroises et rue Zmaj Jovina. À 20 minutes, Sremski Karlovci, petite ville baroque, t'ouvre ses caves à vin. Tout autour, dans les collines de la Fruška Gora, une quinzaine de monastères dispersés t'attendent, dans un calme absolu."
+        "Élégante et décontractée, Novi Sad est une escapade facile depuis Belgrade. Monte à la forteresse baroque de Petrovaradin, sur la rive droite du Danube : sur la tour de l'horloge, la grande aiguille marque les heures, pour que les pêcheurs les lisent de loin. Sous tes pieds courent des kilomètres de galeries souterraines.",
+        "Redescends flâner dans le centre-ville, autour de la place de la Liberté et de son hôtel de ville, entre bâtiments du XIXe siècle et façades de style Sécession hongroise, comme le palais Menrath. Tout près, Sremski Karlovci, petite ville baroque, garde sa cathédrale Saint-Nicolas, sa fontaine des Quatre Lions et la chapelle de la Paix, là où fut négocié le traité de Karlowitz. Sur les pentes de la Fruška Gora, plus ancien parc national de Serbie, seize monastères orthodoxes sont toujours en activité, sur une terre de vignobles.",
+        "Pour souffler, l'été, file au Štrand, la plage de la ville sur le Danube, sous le pont de la Liberté. Et pour une autre facette, traîne au Distrikt, l'ancienne zone industrielle devenue quartier d'artistes quand Novi Sad était capitale européenne de la culture."
       ],
       "sleep": "Dans le centre piéton, pour tout faire à pied.",
       "see": [
         {
           "name": "La forteresse de Petrovaradin",
-          "note": "Avec son horloge aux aiguilles inversées. Amuse-toi à lire l'heure, puis admire le Danube et ses ponts."
+          "note": "Une forteresse baroque sur la rive droite du Danube. Sur sa tour de l'horloge, la grande aiguille marque les heures, pour que les pêcheurs les lisent de loin."
         },
         {
           "name": "Le centre-ville",
-          "note": "Façades austro-hongroises et rue Zmaj Jovina, pour une flânerie élégante."
+          "note": "La place de la Liberté et son hôtel de ville, des bâtiments du XIXe siècle et des façades de style Sécession hongroise, comme le palais Menrath."
         },
         {
           "name": "Sremski Karlovci",
-          "note": "Une petite ville baroque et ses caves à vin, à 20 minutes."
+          "note": "Une petite ville baroque au bord du Danube : cathédrale Saint-Nicolas, fontaine des Quatre Lions, et la chapelle de la Paix, là où fut négocié le traité de Karlowitz."
+        },
+        {
+          "name": "Les monastères de la Fruška Gora",
+          "note": "Seize monastères orthodoxes toujours en activité, dispersés dans les collines du plus ancien parc national de Serbie, terre de vignobles."
         }
       ],
       "hidden": [
         {
-          "name": "Les monastères de la Fruška Gora",
-          "note": "Une quinzaine de monastères dispersés dans les collines, dans un calme absolu."
+          "name": "Le Štrand",
+          "note": "La plage de la ville sur le Danube, sous le pont de la Liberté. Les habitants s'y baignent l'été."
+        },
+        {
+          "name": "Le Distrikt",
+          "note": "Une ancienne zone industrielle du quartier de Liman, devenue quartier d'artistes quand Novi Sad était capitale européenne de la culture."
         }
       ],
-      "eat": "Le bermet, vin doux de Sremski Karlovci.",
-      "getAround": "Train rapide depuis Belgrade (environ 35 minutes).",
-      "tip": "Grâce au train rapide depuis Belgrade, l'excursion se fait les doigts dans le nez.",
+      "eat": "Le bermet, vin doux de Sremski Karlovci, et les vins des pentes de la Fruška Gora.",
+      "getAround": "Train rapide Soko depuis Belgrade, en moins d'une heure. Sur place, à pied dans le centre.",
+      "tip": "Grâce au train rapide, l'excursion depuis Belgrade se fait les doigts dans le nez. Garde une journée pour Sremski Karlovci et la Fruška Gora.",
       "photo": {
         "src": "/images/destinations/serbie/novi-sad.jpg",
         "alt": "Le Danube et ses ponts vus depuis la forteresse de Petrovaradin, à Novi Sad",
@@ -250,6 +265,7 @@
     },
     {
       "slug": "tara-zlatibor",
+      "index": true,
       "name": "Le parc de Tara et l'ouest",
       "nights": "2 à 3 nuits",
       "for": [
@@ -258,33 +274,42 @@
       ],
       "summary": "Des forêts, le canyon de la Drina, de petits villages et le train de montagne de Šargan. La Serbie côté nature, pour respirer à pleins poumons.",
       "story": [
-        "Forêts, petits villages, canyon de la Drina : à l'ouest, la Serbie se montre côté nature, pour respirer à pleins poumons. Au belvédère de Banjska stena, la vue plonge sur le canyon boisé de la Drina. Vertigineux. Sur la rivière elle-même, la maison sur le rocher est une cabane perchée au milieu de la Drina. Oui, au milieu.",
-        "Le train de Šargan, la « huit de Šargan », est une ligne touristique de montagne qui serpente dans les paysages. Ne manque pas non plus Drvengrad, le village de bois construit par le cinéaste Emir Kusturica."
+        "Forêts, petits villages, canyon de la Drina : à l'ouest, la Serbie se montre côté nature, pour respirer à pleins poumons. Le parc national de Tara, qu'on surnomme les poumons de la Serbie, déroule ses forêts denses, ses prairies d'altitude et ses falaises. C'est là que pousse l'épicéa de Serbie et que vit la plupart des ours bruns du pays. Au belvédère de Banjska stena, le plus fréquenté du parc, la vue plonge sur le canyon boisé de la Drina. Vertigineux.",
+        "Sur la rivière, près de Bajina Bašta, la maison sur le rocher est une cabane perchée au milieu de la Drina. Oui, au milieu. Emportée plusieurs fois par les crues, elle a toujours été reconstruite. Plus au sud, à Mokra Gora, le train de Šargan, la « huit de Šargan », est une ligne touristique à voie étroite qui dessine un huit dans la montagne, entre tunnels et ponts.",
+        "Tout près, Drvengrad est le village de bois construit par le cinéaste Emir Kusturica pour un de ses films, avec ses rues aux noms de ses héros. Sur le Zlatibor, Sirogojno garde son musée en plein air : un village de maisons de bois du XIXe siècle, et un musée du tricot consacré aux femmes de la région."
       ],
       "sleep": "À Bajina Bašta, Mokra Gora ou Zlatibor.",
       "see": [
         {
           "name": "Le belvédère de Banjska stena",
-          "note": "La vue plonge sur le canyon boisé de la Drina. Vertigineux."
+          "note": "Le belvédère le plus fréquenté du parc de Tara. La vue plonge sur le canyon boisé de la Drina. Vertigineux."
         },
         {
           "name": "La maison sur le rocher",
-          "note": "Une cabane perchée au milieu de la Drina. Oui, au milieu."
+          "note": "Près de Bajina Bašta, une cabane perchée sur un rocher au milieu de la Drina. Oui, au milieu. Emportée plusieurs fois par les crues, elle a toujours été reconstruite."
         },
         {
           "name": "Le train de Šargan",
-          "note": "La « huit de Šargan », une ligne touristique de montagne qui serpente dans les paysages."
+          "note": "La « huit de Šargan », une ligne touristique à voie étroite qui part de Mokra Gora et dessine un huit dans la montagne, entre tunnels et ponts."
+        },
+        {
+          "name": "Le parc national de Tara",
+          "note": "Forêts denses, prairies d'altitude et falaises, qu'on surnomme les poumons de la Serbie. L'épicéa de Serbie y pousse, et la plupart des ours bruns du pays y vivent."
         }
       ],
       "hidden": [
         {
           "name": "Drvengrad",
-          "note": "Le village de bois construit par le cinéaste Emir Kusturica."
+          "note": "Près de Mokra Gora, le village de bois construit par le cinéaste Emir Kusturica pour un de ses films. Ses rues portent les noms de ses héros."
+        },
+        {
+          "name": "Sirogojno",
+          "note": "Sur le Zlatibor, un musée en plein air de maisons de bois du XIXe siècle, et un musée du tricot consacré aux femmes de la région."
         }
       ],
-      "eat": "Le jambon fumé de Zlatibor et la rakija.",
-      "getAround": "Voiture recommandée.",
-      "tip": "Sur la route du retour, fais un crochet par le monastère de Studenica, classé à l'Unesco.",
+      "eat": "Le jambon fumé de Zlatibor (pršuta) et la rakija, eau-de-vie de fruits.",
+      "getAround": "Voiture recommandée, avec prudence au volant : les accidents de la route sont fréquents.",
+      "tip": "Sur la route du retour, fais un crochet par le monastère de Studenica, au sud-ouest de Kraljevo, classé à l'Unesco.",
       "photo": {
         "src": "/images/destinations/serbie/tara-zlatibor.jpg",
         "alt": "Un pin au-dessus des gorges boisées et de la rivière, vus depuis un belvédère du parc national de Tara",
@@ -297,23 +322,24 @@
     },
     {
       "slug": "nis",
+      "index": true,
       "name": "Niš",
       "nights": "1 à 2 nuits",
       "for": [
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "Une forteresse ottomane en plein centre, une tour de crânes et la terre natale de Constantin le Grand. Niš est la grande ville du sud de la Serbie, à placer sur la route vers le sud.",
+      "summary": "Une forteresse ottomane au bord de la Nišava, une tour de crânes et la terre natale de Constantin le Grand. Niš est la grande ville du sud de la Serbie, à placer sur la route vers le sud.",
       "story": [
-        "Grande ville du sud de la Serbie, Niš est à placer sur la route vers le sud. En plein centre-ville se dresse sa forteresse, bâtie par les Ottomans au début du XVIIIe siècle sur des fortifications plus anciennes. Mediana, une villa impériale romaine, rappelle que l'empereur Constantin le Grand est né tout près.",
-        "La tour des Crânes raconte une page plus sombre : après la bataille de Čegar, en 1809, les Ottomans ont bâti une tour avec les crânes des insurgés serbes. Une chapelle l'abrite aujourd'hui. Autre lieu de mémoire, le camp de la Croix-Rouge est l'un des rares camps de concentration nazis conservés en Europe.",
-        "Pour souffler, retrouve le centre et la ruelle des Chaudronniers, Kazandžijsko sokače, une ruelle du XVIIIe siècle aujourd'hui bordée de cafés et de restaurants. Une pause bienvenue après ces visites chargées d'histoire."
+        "Grande ville du sud de la Serbie, Niš est à placer sur la route vers le sud. Au bord de la Nišava se dresse sa forteresse, bâtie par les Ottomans au début du XVIIIe siècle sur des fortifications romaines, byzantines et médiévales : franchis la porte d'Istanbul, puis passe devant le hammam et la mosquée de Bali-bey. Dans la banlieue est, Mediana, une luxueuse villa impériale romaine aux mosaïques bien conservées, rappelle que l'empereur Constantin le Grand est né ici.",
+        "La tour des Crânes raconte une page plus sombre : après la bataille de Čegar, en 1809, les Ottomans ont bâti une tour avec les crânes des insurgés serbes. Une chapelle l'abrite aujourd'hui. Pour te détendre ensuite, Niška Banja, station thermale au pied de la Suva Planina, est connue pour ses eaux chaudes riches en radon, ses promenades et ses parcs.",
+        "Pour souffler, retrouve la ruelle des Chaudronniers, Kazandžijsko sokače, une ruelle d'artisans du XVIIIe siècle aujourd'hui bordée de cafés et de restaurants. Autre lieu de mémoire, le camp de la Croix-Rouge est l'un des rares camps de concentration nazis d'Europe aux bâtiments conservés, devenu musée mémorial."
       ],
-      "sleep": "Dans le centre de Niš, près de la forteresse, pour tout faire à pied.",
+      "sleep": "Dans le centre de Niš, pour tout faire à pied, ou à Niška Banja, la station thermale.",
       "see": [
         {
           "name": "La forteresse de Niš",
-          "note": "Bâtie par les Ottomans au début du XVIIIe siècle sur des fortifications plus anciennes. Elle se dresse en plein centre-ville."
+          "note": "Au bord de la Nišava, bâtie par les Ottomans au début du XVIIIe siècle sur des fortifications plus anciennes. Franchis la porte d'Istanbul, puis passe devant le hammam et la mosquée."
         },
         {
           "name": "La tour des Crânes",
@@ -321,22 +347,26 @@
         },
         {
           "name": "Mediana",
-          "note": "Une villa impériale romaine, près du lieu de naissance de l'empereur Constantin le Grand."
+          "note": "Une luxueuse villa impériale romaine aux mosaïques bien conservées, dans la banlieue est, sur la terre natale de l'empereur Constantin le Grand."
+        },
+        {
+          "name": "Niška Banja",
+          "note": "Une station thermale au pied de la Suva Planina, connue pour ses eaux chaudes riches en radon, ses promenades et ses parcs."
         }
       ],
       "hidden": [
         {
           "name": "La ruelle des Chaudronniers",
-          "note": "Kazandžijsko sokače, une ruelle du XVIIIe siècle du centre, aujourd'hui bordée de cafés et de restaurants."
+          "note": "Kazandžijsko sokače, une ruelle d'artisans du XVIIIe siècle, protégée, aujourd'hui bordée de cafés et de restaurants."
         },
         {
           "name": "Le camp de la Croix-Rouge",
-          "note": "L'un des rares camps de concentration nazis conservés en Europe, devenu lieu de mémoire."
+          "note": "L'un des rares camps de concentration nazis d'Europe dont les bâtiments sont conservés, devenu musée mémorial."
         }
       ],
       "eat": "La pljeskavica de Leskovac, galette de viande grillée du sud de la Serbie, épicée et aux oignons.",
       "getAround": "Train ou bus depuis Belgrade, ou l'autoroute A1. Niš a aussi son aéroport, Constantin le Grand.",
-      "tip": "Viens à la mi-août pour le Nisville, festival de jazz international organisé chaque été."
+      "tip": "Viens en août pour le Nišville, festival de jazz international organisé chaque été sur les scènes de la forteresse."
     }
   ],
   "itineraries": [
@@ -394,7 +424,7 @@
   "transport": [
     {
       "title": "Le train rapide",
-      "text": "Belgrade-Novi Sad en 35 minutes. Le reste du réseau, lui, est lent."
+      "text": "Belgrade-Novi Sad en moins d'une heure. Le reste du réseau, lui, est lent."
     },
     {
       "title": "Les bus",

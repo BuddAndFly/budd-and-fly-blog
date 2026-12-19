@@ -23,7 +23,7 @@
   },
   "summary": "Sao Tomé-et-Principe, c'est de juin à septembre, pendant la saison sèche qu'on appelle ici la gravana. Pas de visa pour moins de 15 jours, juste un passeport valable 6 mois après le retour. L'archipel est en vigilance renforcée et les secours y sont très limités, mais avec ses anciennes plantations de cacao, ses forêts et ses plages désertes, c'est une destination lente et préservée comme on en trouve peu.",
   "intro": [
-    "Sao Tomé-et-Principe, c'est une destination lente et préservée comme on en trouve peu. Sur l'île de Sao Tomé, les anciennes plantations de cacao, les roças, côtoient la forêt d'où jaillit l'aiguille volcanique du pic Cão Grande. Principe, encore plus sauvage, est classée réserve de biosphère par l'Unesco, entre plages désertes et forêt.",
+    "Sao Tomé-et-Principe, c'est une destination lente et préservée comme on en trouve peu. Sur l'île de Sao Tomé, les anciennes plantations de cacao, les roças, côtoient la forêt d'où jaillit l'aiguille volcanique du pic Cão Grande. Principe, encore plus sauvage, est classée réserve de biosphère par l'Unesco, entre forêt et îlots.",
     "La meilleure période va de juin à septembre, pendant la saison sèche qu'on appelle ici la gravana. Pas de visa pour un séjour de moins de 15 jours, juste un passeport valable 6 mois après le retour ; en transit par le Gabon, prévois un visa gabonais à plusieurs entrées. Tout l'archipel est en vigilance renforcée et les secours y sont très limités : une assurance couvrant l'évacuation sanitaire est indispensable.",
     "Compte huit jours : quatre sur Sao Tomé pour les roças et le sud de l'île, puis quatre sur Principe pour les plages et la forêt. Ce guide te donne, île par île, les lieux à voir et les conseils pour en profiter."
   ],
@@ -135,41 +135,51 @@
   "cities": [
     {
       "slug": "sao-tome",
+      "index": true,
       "name": "L'île de Sao Tomé",
       "nights": "4 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Une île de roças et de forêt, d'où jaillit l'aiguille volcanique du pic Cão Grande. C'est ici que l'histoire du cacao se raconte : le cœur de ton voyage.",
+      "summary": "Une île de roças et de forêt, d'où jaillit l'aiguille volcanique du pic Cão Grande. C'est ici que l'histoire du cacao et du café se raconte : le cœur de ton voyage.",
       "story": [
-        "C'est sur cette île de roças et de forêt que l'histoire du cacao se raconte : le cœur de ton voyage. Les roças, les anciennes plantations de cacao, t'attendent à Monte Café et à Agostinho Neto, au pays du cacao. Au-dessus de la forêt se dresse le pic Cão Grande, un piton volcanique en forme d'aiguille. Saisissant.",
-        "Au sud, les plages offrent sable doré et cocotiers, la totale. Et pour une drôle d'expérience, file vers l'îlot das Rolas, traversé par l'équateur : un pied dans chaque hémisphère, ça se fait."
+        "Ici, l'histoire du cacao et du café se raconte au milieu de la forêt : c'est le cœur de ton voyage. Commence par les roças, ces anciennes plantations. À Agostinho Neto, l'ancienne roça Rio do Ouro forme l'un des ensembles agricoles les plus impressionnants du pays, avec un musée dans l'ancienne demeure. Sur les hauteurs, Monte Café compte parmi les plus anciennes plantations de l'île, et Água Izé garde ses bâtiments du début du XXe siècle.",
+        "Au nord-est, la ville de Sao Tomé s'ouvre sur la baie d'Ana Chaves. Le fort São Sebastião, bâti par les Portugais au XVIe siècle pour défendre le port, abrite le musée national : art religieux et objets de l'époque coloniale. Le parc naturel Obô protège ensuite les forêts des hauteurs, jusqu'au pic de Sao Tomé, le point culminant de l'île, avec des oiseaux qu'on ne voit nulle part ailleurs. Au sud, dans ce même parc, se dresse le pic Cão Grande : une aiguille volcanique, ancienne cheminée de lave solidifiée, plantée au-dessus de la forêt. Saisissant.",
+        "Plus au sud encore, un bateau part de Ponta Baleia vers l'îlot das Rolas, traversé par l'équateur : un monument marque la ligne, et tu peux poser un pied dans chaque hémisphère. Au nord, la Lagoa Azul est une petite baie protégée au sein du parc Obô, appréciée des plongeurs."
       ],
-      "sleep": "En roça restaurée, pour dormir au milieu des plantations, ou en ville.",
+      "sleep": "Dans une roça restaurée, certaines accueillant aujourd'hui des voyageurs, pour dormir au milieu des anciennes plantations, ou en ville, à Sao Tomé.",
       "see": [
         {
-          "name": "Les roças (plantations de cacao)",
-          "note": "Monte Café et Agostinho Neto, au pays du cacao."
+          "name": "Les roças (plantations de cacao et de café)",
+          "note": "À Agostinho Neto, la roça Rio do Ouro, l'un des ensembles agricoles les plus impressionnants du pays, avec un musée. Monte Café, sur les hauteurs, et Água Izé racontent aussi l'histoire des plantations."
         },
         {
           "name": "Le pic Cão Grande",
-          "note": "Un piton volcanique en forme d'aiguille, dressé au-dessus de la forêt. Saisissant."
+          "note": "Une aiguille volcanique, ancienne cheminée de lave solidifiée, dressée au-dessus de la forêt du sud de l'île, dans le parc naturel Obô. Saisissant."
         },
         {
-          "name": "Les plages du sud",
-          "note": "Sable doré et cocotiers, la totale."
+          "name": "La ville de Sao Tomé",
+          "note": "La capitale, au bord de la baie d'Ana Chaves. Le fort São Sebastião, bâti au XVIe siècle pour défendre le port, abrite le musée national : art religieux et objets de l'époque coloniale."
+        },
+        {
+          "name": "Le parc naturel Obô",
+          "note": "Il protège les forêts des hauteurs de l'île, jusqu'au pic de Sao Tomé, son point culminant. Ouvre l'œil : l'île compte de nombreux oiseaux endémiques."
         }
       ],
       "hidden": [
         {
           "name": "L'îlot das Rolas",
-          "note": "Un îlot traversé par l'équateur. Un pied dans chaque hémisphère, ça se fait."
+          "note": "Au large de la pointe sud, on y va en bateau depuis Ponta Baleia. L'équateur le traverse, marqué par un monument : un pied dans chaque hémisphère, ça se fait."
+        },
+        {
+          "name": "La Lagoa Azul",
+          "note": "Une petite baie sur la côte nord, protégée au sein du parc naturel Obô. Un spot apprécié des plongeurs."
         }
       ],
-      "eat": "Le calulu (ragoût de poisson et légumes) et le chocolat local, à savourer sur place.",
-      "getAround": "Voiture avec chauffeur.",
-      "tip": "Goûte le cacao et le café des roças, directement là où ils sont produits.",
+      "eat": "Le calulu, ragoût de poisson ou de poisson fumé aux légumes et aux épices, la barriga de peixe, poisson grillé servi avec du fruit à pain, et le chocolat local, à savourer sur place.",
+      "getAround": "Voiture avec chauffeur pour faire le tour de l'île. Pour l'îlot das Rolas, bateau depuis Ponta Baleia, à la pointe sud.",
+      "tip": "Goûte le cacao et le café là où ils sont produits, dans les roças. Et prévois une assurance couvrant l'évacuation sanitaire : les secours sont très limités sur l'archipel.",
       "photo": {
         "src": "/images/destinations/sao-tome-et-principe/sao-tome.jpg",
         "alt": "Le pic Cão Grande, aiguille volcanique dressée au-dessus de la forêt de São Tomé",
@@ -188,35 +198,40 @@
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Une île encore plus sauvage, classée réserve de biosphère par l'Unesco, entre plages désertes et forêt. Le bout du monde, en mieux : garde-la pour la fin du voyage.",
+      "summary": "Une île encore plus sauvage, entièrement classée réserve de biosphère par l'Unesco, entre forêt et îlots. Le bout du monde, en mieux : garde-la pour la fin du voyage.",
       "story": [
-        "Encore plus sauvage, Principe est classée réserve de biosphère par l'Unesco. Le bout du monde, en mieux : garde-la pour la fin du voyage. Ses plages, désertes et bordées de forêt, offrent le calme absolu. Dans la forêt du parc naturel, tends l'oreille : ses oiseaux sont endémiques.",
-        "Santo António, la plus petite capitale du pays, vit au rythme de l'île. Et si tu viens en saison, pars avec un guide à la rencontre des tortues marines. Un moment rare."
+        "Le bout du monde, en mieux : garde Principe pour la fin du voyage. Toute l'île est classée réserve de biosphère par l'Unesco, avec ses îlots. Tu arrives à Santo António, la seule ville de l'île, fondée au début du XVIe siècle et ancienne capitale de la colonie, connue pour ses bâtiments coloniaux et pour l'Auto das Floripes, une pièce jouée par ses habitants.",
+        "Tout le sud, montagneux et couvert d'une forêt dense, forme le parc naturel Obô de Principe, sans habitants, dominé par le pic de Principe. Tends l'oreille : l'île a ses propres oiseaux endémiques. À la roça Sundy, une ancienne plantation, l'équipe d'Eddington a observé l'éclipse totale de 1919, et ses photos ont appuyé la prédiction d'Einstein sur la déviation de la lumière. Au nord, l'îlot Bom Bom, presque entièrement boisé, se rejoint à pied par une passerelle.",
+        "Hors des sentiers, garde un œil sur la mer : les eaux et les plages de la réserve comptent pour la reproduction des tortues marines. Si tu veux les voir, renseigne-toi sur place pour partir avec un guide."
       ],
       "sleep": "En écolodge, au plus près de la nature.",
       "see": [
         {
-          "name": "Les plages de Principe",
-          "note": "Désertes et bordées de forêt. Le calme absolu."
-        },
-        {
-          "name": "La forêt du parc naturel",
-          "note": "Tends l'oreille : ses oiseaux sont endémiques."
-        },
-        {
           "name": "Santo António",
-          "note": "La plus petite capitale du pays, au rythme de l'île."
+          "note": "La seule ville de l'île, fondée au début du XVIe siècle, ancienne capitale de la colonie. On la connaît pour ses bâtiments coloniaux et l'Auto das Floripes, une pièce jouée par ses habitants."
+        },
+        {
+          "name": "Le parc naturel Obô de Principe",
+          "note": "Tout le sud de l'île, montagneux, couvert de forêt dense et sans habitants, jusqu'au pic de Principe. Tends l'oreille : ses oiseaux sont endémiques."
+        },
+        {
+          "name": "La roça Sundy",
+          "note": "Une ancienne plantation où l'équipe d'Eddington a observé l'éclipse totale de 1919. Ses photos ont appuyé la prédiction d'Einstein sur la déviation de la lumière."
+        },
+        {
+          "name": "L'îlot Bom Bom",
+          "note": "Au large de la côte nord, un îlot presque entièrement boisé, relié à l'île par une passerelle pour piétons."
         }
       ],
       "hidden": [
         {
           "name": "Les tortues marines",
-          "note": "En saison, avec un guide. Un moment rare."
+          "note": "Les eaux et les plages de la réserve de biosphère comptent pour leur reproduction. Renseigne-toi sur place pour partir les observer avec un guide."
         }
       ],
-      "eat": "Le poisson grillé.",
-      "getAround": "Petit avion depuis Sao Tomé.",
-      "tip": "Les vols sont rares : réserve le plus tôt possible."
+      "eat": "Le poisson grillé, et le bobofrito, spécialité de Principe : des bananes frites dans l'huile de coco.",
+      "getAround": "Petit avion : les seuls vols commerciaux relient l'aéroport international de Sao Tomé à celui de Principe, au nord de Santo António.",
+      "tip": "Les vols commerciaux ne relient que Sao Tomé : réserve le plus tôt possible."
     }
   ],
   "itineraries": [
