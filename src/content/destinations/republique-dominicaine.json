@@ -23,15 +23,15 @@
   },
   "summary": "La République dominicaine se visite de décembre à avril, en saison sèche, et de janvier à mars si tu veux voir les baleines de Samaná. Le formulaire e-ticket (un QR code gratuit) est obligatoire à l'entrée comme à la sortie. Tout le pays est en vigilance renforcée. Mais sors un peu des complexes hôteliers : la péninsule de Samaná et le Saint-Domingue colonial valent vraiment le détour.",
   "intro": [
-    "La République dominicaine ne se résume pas à ses complexes hôteliers. À Saint-Domingue, première ville coloniale des Amériques, la cathédrale, les rues pavées et les façades d'époque racontent l'histoire. La péninsule de Samaná aligne ses plages sauvages bordées de cocotiers, avec les baleines à bosse au large. À l'est, les grandes plages de sable blanc de Punta Cana, et au nord, une côte plus sportive, entre plongée et kitesurf.",
-    "Vise la saison sèche, de décembre à avril, et de mi-janvier à mars si tu veux voir les baleines de Samaná. Côté papiers, il te faut un passeport valide et l'e-ticket, un formulaire en ligne gratuit qui génère un QR code, obligatoire à l'entrée comme à la sortie. Tout le pays est en vigilance renforcée : évite de circuler la nuit et méfie-toi des arnaques qui visent les étrangers.",
+    "La République dominicaine ne se résume pas à ses complexes hôteliers. À Saint-Domingue, dont la ville coloniale est classée à l'Unesco, la cathédrale, les rues pavées et les façades d'époque racontent l'histoire. La péninsule de Samaná aligne ses plages sauvages bordées de cocotiers, avec les baleines à bosse au large. À l'est, les grandes plages bordées de cocotiers de Punta Cana, et au nord, une côte plus sportive, entre plongée et kitesurf.",
+    "Vise la saison sèche, de décembre à avril, et de janvier à mars si tu veux voir les baleines de Samaná. Côté papiers, il te faut un passeport valide et l'e-ticket, un formulaire en ligne gratuit qui génère un QR code, obligatoire à l'entrée comme à la sortie. Tout le pays est en vigilance renforcée : évite de circuler la nuit et méfie-toi des arnaques qui visent les étrangers.",
     "Dix jours permettent d'enchaîner Saint-Domingue, Samaná pour les baleines et les plages, puis Bayahibe et l'île de Saona avant le retour depuis Punta Cana. Avec une semaine, concentre-toi sur Samaná et Los Haitises. Ce guide te raconte chaque étape, puis te donne toutes les infos pratiques pour préparer ton voyage."
   ],
   "whenIntro": "Ici, deux saisons se partagent l'année : la saison sèche, la plus agréable, puis une longue saison de pluies et de cyclones.",
   "seasons": [
     {
       "title": "La saison sèche, de décembre à avril",
-      "text": "Le sec revient en décembre, et janvier est le grand moment : temps sec et baleines à Samaná. Février ajoute le carnaval aux baleines, et mars marque la fin de leur saison. Avril reste sec et chaud. Pour les observer, compte de mi-janvier à mars, avec un opérateur agréé."
+      "text": "Le sec revient en décembre, et janvier est le grand moment : temps sec et baleines à Samaná. Février ajoute le carnaval aux baleines, et mars marque la fin de leur saison. Avril reste sec et chaud. Pour les observer, compte de janvier à mars, depuis Santa Bárbara de Samaná."
     },
     {
       "title": "Les pluies et les cyclones, de mai à novembre",
@@ -140,41 +140,51 @@
   "cities": [
     {
       "slug": "saint-domingue",
+      "index": true,
       "name": "Saint-Domingue",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "tous"
       ],
-      "summary": "La première ville coloniale des Amériques, avec sa cathédrale, ses rues pavées et ses façades d'époque. L'histoire t'attend à chaque coin de rue.",
+      "summary": "Une Zona Colonial classée à l'Unesco, la plus ancienne cathédrale des Amériques encore debout et une forteresse au bord de l'Ozama. L'histoire t'attend à chaque coin de rue, à parcourir à pied.",
       "story": [
-        "Première ville coloniale des Amériques, Saint-Domingue garde sa cathédrale, ses rues pavées et ses façades d'époque. L'histoire t'attend à chaque coin de rue. La Zona Colonial, classée à l'Unesco, se parcourt à pied, le nez en l'air.",
-        "Entre dans la cathédrale Santa María la Menor, la plus ancienne des Amériques, rien que ça. Puis visite l'Alcázar de Colón, le palais du fils de Christophe Colomb. Pour souffler, descends à Los Tres Ojos, des lacs souterrains cachés dans des grottes, à la fraîcheur bienvenue."
+        "Ici, l'histoire t'attend à chaque coin de rue. La Zona Colonial, classée à l'Unesco depuis 1990, se parcourt à pied, le nez en l'air, de la calle Las Damas au parc Colón. Juste à côté de ce parc se dresse la cathédrale Santa María la Menor, la plus ancienne cathédrale des Amériques encore debout : gothique, elle a été consacrée en 1541.",
+        "Pousse ensuite jusqu'à l'Alcázar de Colón, le palais que Diego Colomb, fils aîné de Christophe Colomb, a fait bâtir au début du XVIe siècle. Restauré dans les années 1950, il abrite aujourd'hui un musée. Au bout de la calle Las Damas, la forteresse Ozama domine le fleuve depuis la même époque : grimpe à la tour de l'Hommage et longe ses remparts.",
+        "Pour sortir du centre, traverse l'Ozama vers Santo Domingo Este. Dans le parc Mirador del Este, Los Tres Ojos cachent leurs lacs au fond d'une grotte calcaire à ciel ouvert, née de l'effondrement de cavernes, et un bac tiré à la corde mène au dernier lagon. Non loin, le phare à Colomb est un immense monument en forme de croix, mausolée et musée inauguré en 1992 : les autorités dominicaines affirment qu'il abrite les restes du navigateur."
       ],
-      "sleep": "Dans la Zona Colonial, au cœur de l'histoire.",
+      "sleep": "Dans la Zona Colonial, au cœur de l'histoire, pour tout faire à pied.",
       "see": [
         {
           "name": "La Zona Colonial",
-          "note": "Classée à l'Unesco, à parcourir à pied, le nez en l'air."
+          "note": "Classée à l'Unesco depuis 1990, elle se parcourt à pied, le nez en l'air, de la calle Las Damas au parc Colón."
         },
         {
           "name": "La cathédrale Santa María la Menor",
-          "note": "La plus ancienne des Amériques, rien que ça."
+          "note": "La plus ancienne cathédrale des Amériques encore debout, de style gothique, consacrée en 1541, juste à côté du parc Colón."
         },
         {
           "name": "L'Alcázar de Colón",
-          "note": "Le palais du fils de Christophe Colomb."
+          "note": "Le palais de Diego Colomb, fils aîné de Christophe Colomb, bâti au début du XVIe siècle. Restauré dans les années 1950, il abrite aujourd'hui un musée."
+        },
+        {
+          "name": "La forteresse Ozama",
+          "note": "Au bout de la calle Las Damas, elle domine le fleuve Ozama depuis le début du XVIe siècle. Monte voir la tour de l'Hommage et ses remparts."
         }
       ],
       "hidden": [
         {
           "name": "Los Tres Ojos",
-          "note": "Des lacs souterrains cachés dans des grottes, à la fraîcheur bienvenue."
+          "note": "Dans le parc Mirador del Este, des lacs au fond d'une grotte calcaire à ciel ouvert, nés de l'effondrement de cavernes. Un bac tiré à la corde mène au dernier lagon."
+        },
+        {
+          "name": "Le phare à Colomb",
+          "note": "À Santo Domingo Este, un immense monument en forme de croix, mausolée et musée inauguré en 1992. Les autorités dominicaines affirment qu'il abrite les restes de Christophe Colomb."
         }
       ],
-      "eat": "La bandera dominicana (riz, haricots, viande) et le mangú.",
-      "getAround": "À pied dans la Zona Colonial, en VTC ailleurs.",
-      "tip": "Le soir, en dehors de la Zona Colonial, prends plutôt un VTC que de marcher.",
+      "eat": "La bandera, le déjeuner typique : riz, haricots rouges ou pois d'angole, viande, banane plantain et salade. Au petit-déjeuner, le mangú, purée de plantain aux oignons frits, servi avec des œufs.",
+      "getAround": "À pied dans la Zona Colonial. Le métro et son téléphérique desservent la ville, et les bus Caribe Tours et Metro Tours relient les autres régions.",
+      "tip": "France Diplomatie demande la plus grande prudence dans la Zone coloniale : ne te déplace pas en solo la nuit dans les endroits isolés et laisse tes originaux au coffre.",
       "photo": {
         "src": "/images/destinations/republique-dominicaine/saint-domingue.jpg",
         "alt": "La calle Las Damas et ses façades coloniales, à Saint-Domingue",
@@ -187,42 +197,51 @@
     },
     {
       "slug": "samana",
+      "index": true,
       "name": "La péninsule de Samaná",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Des plages sauvages bordées de cocotiers et, de janvier à mars, le ballet des baleines à bosse au large. Une étape nature, pour ralentir et ouvrir grand les yeux.",
+      "summary": "Des plages sauvages bordées de cocotiers et, de janvier à mars, des milliers de baleines à bosse au large. Une étape nature, pour ralentir et ouvrir grand les yeux.",
       "story": [
-        "Une étape nature, pour ralentir et ouvrir grand les yeux. De mi-janvier à mars, les baleines à bosse croisent au large, et leur observation se fait avec un opérateur agréé. Voir surgir une baleine, ça ne s'oublie pas.",
-        "À terre, rejoins la cascade El Limón à pied ou à cheval, à travers la verdure. Puis pose-toi sur la plage Rincón, l'une des plus belles du pays, sauvage comme toute la péninsule : on ne s'en lasse pas.",
-        "Pour aller plus loin, embarque vers le parc Los Haitises. Ses mangroves et ses îlots se découvrent en bateau, au fil de l'eau : une autre facette de la péninsule."
+        "Ralentis, et ouvre grand les yeux. De janvier à mars, des milliers de baleines à bosse viennent se reproduire au large de la péninsule, et Santa Bárbara de Samaná est le grand point de départ des sorties en mer pour leur observation. Voir surgir une baleine, ça ne s'oublie pas. Dans les terres, la cascade El Limón attire de nombreux visiteurs : le tourisme nature fait vivre ce district.",
+        "Côté sable, file à la plage Rincón, au fond de la baie du même nom, à la pointe nord-est de la péninsule, près de Las Galeras. Une route goudronnée y mène désormais. Dans la baie de Samaná, la petite île de Cayo Levantado porte un surnom amusant : l'île Bacardi, depuis qu'elle a servi de décor aux publicités du rhum.",
+        "Pour une autre facette, embarque vers le parc Los Haitises, qu'on rejoint surtout par la mer depuis Samaná, Sánchez ou Sabana de la Mar : mangroves, collines calcaires, îlots et grottes ornées de pictogrammes. De retour en ville, la Chorcha, ancien temple wesleyen, rappelle les Afro-Américains venus des États-Unis à partir de 1824, dont les descendants vivent toujours sur la péninsule."
       ],
-      "sleep": "À Las Terrenas ou à Las Galeras.",
+      "sleep": "À Las Terrenas, ancien village de pêcheurs où le français est la deuxième langue, à Las Galeras, sur la baie de Rincón, ou à Santa Bárbara de Samaná.",
       "see": [
         {
           "name": "L'observation des baleines",
-          "note": "De mi-janvier à mars, avec un opérateur agréé. Voir surgir une baleine, ça ne s'oublie pas."
+          "note": "De janvier à mars, des milliers de baleines à bosse viennent se reproduire au large. Santa Bárbara de Samaná est le grand point de départ des sorties en mer."
         },
         {
           "name": "La cascade El Limón",
-          "note": "On y va à pied ou à cheval, à travers la verdure."
+          "note": "Dans le district d'El Limón, la cascade attire de nombreux visiteurs : le tourisme nature fait vivre ce coin de la péninsule."
         },
         {
           "name": "La plage Rincón",
-          "note": "L'une des plus belles du pays, et on ne s'en lasse pas."
+          "note": "Au fond de la baie de Rincón, à la pointe nord-est de la péninsule, près de Las Galeras. Une route goudronnée y mène désormais."
+        },
+        {
+          "name": "Cayo Levantado",
+          "note": "Une petite île de la baie de Samaná, surnommée l'île Bacardi depuis qu'elle a servi de décor aux publicités du rhum."
         }
       ],
       "hidden": [
         {
           "name": "Le parc Los Haitises",
-          "note": "Mangroves et îlots, à découvrir en bateau au fil de l'eau."
+          "note": "Mangroves, collines calcaires, îlots et grottes ornées de pictogrammes. On y arrive surtout par la mer, depuis Samaná, Sánchez ou Sabana de la Mar."
+        },
+        {
+          "name": "La Chorcha, à Santa Bárbara de Samaná",
+          "note": "Cet ancien temple wesleyen rappelle les Afro-Américains venus des États-Unis à partir de 1824, dont les descendants vivent toujours sur la péninsule."
         }
       ],
-      "eat": "Le poisson à la noix de coco (pescado con coco).",
-      "getAround": "Bus depuis Saint-Domingue, puis motos-taxis ou voiture.",
-      "tip": "Las Galeras est plus calme que Las Terrenas : à toi de choisir ton ambiance.",
+      "eat": "Le moro de guandules con coco, riz aux pois d'angole et à la noix de coco, un plat né dans la province, qui reste le premier producteur de noix de coco du pays. Et le poisson des villages côtiers.",
+      "getAround": "Bus ou route depuis Saint-Domingue, par l'autoroute ouverte en 2012, ou avion jusqu'à l'aéroport international de Samaná El Catey. Voiture sur place.",
+      "tip": "France Diplomatie demande la plus grande prudence sur la péninsule, notamment à Las Terrenas. Évite la route de nuit et ne te promène pas en solo le soir sur les plages.",
       "photo": {
         "src": "/images/destinations/republique-dominicaine/samana.jpg",
         "alt": "La plage Playa Bonita bordée de palmiers, à Las Terrenas sur la péninsule de Samaná",
@@ -235,36 +254,51 @@
     },
     {
       "slug": "punta-cana",
+      "index": true,
       "name": "Punta Cana et l'est",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Les grandes plages de sable blanc bordées de palmiers, et l'île de Saona et son lagon turquoise en bonus. Le final farniente de ton voyage.",
+      "summary": "Les plages bordées de cocotiers de l'est, l'île de Saona et un village méditerranéen reconstitué au-dessus du río Chavón. Le final farniente de ton voyage.",
       "story": [
-        "Voici le final farniente de ton voyage, sur les grandes plages de sable blanc bordées de palmiers. La plage de Bávaro donne le ton : une immense plage de sable blanc, à perte de vue, où il n'y a plus qu'à poser ta serviette.",
-        "Garde une journée pour l'île de Saona, en excursion au départ de Bayahibe, entre sable blanc et lagon turquoise. Et pour changer des plages, va voir Altos de Chavón, une réplique de village méditerranéen, assez étonnante."
+        "Place au final farniente de ton voyage. À Bávaro, la plage s'étire sur la « côte des cocotiers », une longue bande de rivage bordée de palmiers, à l'abri d'un récif corallien. Garde une journée pour l'île de Saona, qu'on rejoint en bateau depuis Bayahibe : ses plages sont au sud et à l'ouest, Mano Juan est son seul village, et c'est un site majeur de ponte des tortues marines.",
+        "Saona fait partie du parc national Cotubanamá, qui protège aussi la côte autour de Bayahibe : des centaines de grottes et de dolines, des pictogrammes taïnos et des centaines d'espèces d'oiseaux, dont le perroquet d'Hispaniola. Pour changer des plages, monte à Altos de Chavón, près de La Romana, un village méditerranéen reconstitué à partir de 1976 au-dessus du río Chavón, avec son église Saint-Stanislas et un amphithéâtre de style romain.",
+        "Hors des foules, la Cueva de las Maravillas, entre San Pedro de Macorís et La Romana, est une grotte classée parc national, avec des centaines de peintures et de gravures taïnos en noir et rouge. Et au large, l'île Catalina, faite de pierre corallienne et entourée de récifs et de mangroves, garde près de sa côte l'épave du navire du pirate William Kidd, abandonné en 1699."
       ],
-      "sleep": "À Bávaro, ou à Bayahibe, plus authentique.",
+      "sleep": "À Bávaro, près de l'aéroport, ou à Bayahibe, ancien village de pêcheurs fondé en 1874, d'où partent les bateaux pour Saona.",
       "see": [
         {
           "name": "L'île de Saona",
-          "note": "En excursion au départ de Bayahibe, pour une journée entre sable blanc et lagon turquoise."
+          "note": "Dans le parc national Cotubanamá, avec ses plages au sud et à l'ouest et Mano Juan, son seul village. Un site majeur de ponte des tortues marines, rejoint en bateau depuis Bayahibe."
         },
         {
           "name": "La plage de Bávaro",
-          "note": "Une immense plage de sable blanc, à perte de vue."
+          "note": "Sur la « côte des cocotiers », une longue bande de rivage bordée de palmiers, la plage est abritée par un récif corallien."
         },
         {
           "name": "Altos de Chavón",
-          "note": "Une réplique de village méditerranéen, assez étonnante."
+          "note": "Près de La Romana, un village méditerranéen reconstitué à partir de 1976 au-dessus du río Chavón, avec son église Saint-Stanislas et un amphithéâtre de style romain."
+        },
+        {
+          "name": "Le parc national Cotubanamá",
+          "note": "Autour de Bayahibe, des centaines de grottes et de dolines, des pictogrammes taïnos et des centaines d'espèces d'oiseaux, dont le perroquet d'Hispaniola."
         }
       ],
-      "hidden": [],
-      "eat": "Les fruits de mer des petits restaurants de Bayahibe.",
-      "getAround": "Navettes et taxis.",
-      "tip": "Pour une base plus authentique que les grands complexes, choisis Bayahibe.",
+      "hidden": [
+        {
+          "name": "La Cueva de las Maravillas",
+          "note": "Entre San Pedro de Macorís et La Romana, une grotte classée parc national, avec des centaines de peintures et de gravures taïnos en noir et rouge."
+        },
+        {
+          "name": "L'île Catalina",
+          "note": "Une île de pierre corallienne, entourée de récifs et de mangroves. Près de sa côte gît l'épave du navire du pirate William Kidd, abandonné en 1699."
+        }
+      ],
+      "eat": "Les fruits de mer, surtout les crevettes, comme dans tous les villages de pêcheurs de la côte, et la bandera à midi.",
+      "getAround": "Arrivée par l'aéroport international de Punta Cana, à quelques minutes de Bávaro. Bateaux depuis Bayahibe pour Saona, voiture ou taxi pour le reste, en évitant la route de nuit.",
+      "tip": "France Diplomatie demande la plus grande prudence à Bávaro et Punta Cana, notamment autour des hôtels tout-inclus. Ne te promène pas en solo la nuit sur les plages.",
       "photo": {
         "src": "/images/destinations/republique-dominicaine/punta-cana.jpg",
         "alt": "Plage de sable blanc, palmiers et lagon turquoise sur l'île de Saona",
@@ -277,6 +311,7 @@
     },
     {
       "slug": "puerto-plata",
+      "index": true,
       "name": "Puerto Plata et la côte nord (Sosúa, Cabarete)",
       "nights": "3 nuits",
       "for": [
@@ -285,8 +320,8 @@
       ],
       "summary": "Une ville aux maisons victoriennes, un téléphérique vers une montagne verte et des baies où l'on plonge et fait du kitesurf. La côte nord, pour une République dominicaine plus sportive.",
       "story": [
-        "Sur la côte nord, la République dominicaine se fait plus sportive. Puerto Plata a ses maisons victoriennes et un téléphérique qui grimpe au sommet du mont Isabel de Torres, une montagne verte où t'attendent un jardin botanique et une réplique du Christ rédempteur.",
-        "En bas, la forteresse San Felipe, achevée au XVIe siècle et classée monument national, garde le port. Plus loin sur la côte, à Cabarete, la baie accueille des compétitions de kitesurf et de planche à voile. Un peu plus à l'ouest, Playa Encuentro attire les surfeurs.",
+        "Sur la côte nord, la République dominicaine se fait plus sportive. Puerto Plata a ses maisons victoriennes et un téléphérique qui grimpe au sommet du mont Isabel de Torres, une montagne verte où t'attendent un jardin botanique et une réplique du Christ rédempteur. En bas, la forteresse San Felipe, achevée au XVIe siècle et classée monument national, garde le port.",
+        "À une quarantaine de kilomètres à l'ouest, le parc historique de La Isabela occupe le site de la première ville espagnole stable des Amériques, fondée par Colomb en 1493 ou 1494 : on y voit les fondations de sa maison, un cimetière et un musée. Vers l'est, à Cabarete, la baie accueille des compétitions de kitesurf et de planche à voile, et un peu plus à l'ouest, Playa Encuentro attire les surfeurs.",
         "Pour la plongée et le snorkeling, file à Sosúa, une baie en croissant protégée par le corail. La ville a été fondée par des réfugiés juifs arrivés à partir de 1940. Et pour souffler, les lagunes de Cabarete et Goleta forment un monument naturel de roche calcaire, avec grottes et lagunes, entre les contreforts de la cordillère et l'Atlantique."
       ],
       "sleep": "À Puerto Plata pour la ville, à Sosúa pour la plage et la plongée, ou à Cabarete pour le kitesurf.",
@@ -302,6 +337,10 @@
         {
           "name": "Cabarete",
           "note": "Sa baie accueille des compétitions de kitesurf et de planche à voile. Un peu plus à l'ouest, Playa Encuentro attire les surfeurs."
+        },
+        {
+          "name": "Le parc historique de La Isabela",
+          "note": "À une quarantaine de kilomètres à l'ouest de Puerto Plata, le site de la première ville espagnole stable des Amériques, fondée par Colomb en 1493 ou 1494 : fondations de sa maison, cimetière et musée."
         }
       ],
       "hidden": [
@@ -418,7 +457,7 @@
     },
     {
       "q": "Quand voir les baleines à Samaná ?",
-      "a": "De mi-janvier à mars, avec un opérateur agréé."
+      "a": "De janvier à mars, quand des milliers de baleines à bosse viennent se reproduire au large de la péninsule."
     }
   ],
   "practical": {

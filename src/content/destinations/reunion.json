@@ -35,7 +35,7 @@
     },
     {
       "title": "L'hiver austral, de juin à septembre",
-      "text": "En juin, il fait frais en altitude, et les baleines arrivent à partir de juin-juillet. Juillet et août, au cœur de l'hiver austral, mêlent baleines à bosse et randonnée. Septembre est le meilleur mois de l'année. Pour voir les baleines, passe par un opérateur qui respecte la charte d'approche."
+      "text": "En juin, il fait frais en altitude, et les baleines arrivent à partir de juin-juillet. Juillet et août, au cœur de l'hiver austral, mêlent baleines à bosse et randonnée. Septembre est le meilleur mois de l'année. Pour voir les baleines, passe par un opérateur qui respecte les règles d'approche fixées par la préfecture."
     },
     {
       "title": "Octobre et novembre",
@@ -134,41 +134,51 @@
   "cities": [
     {
       "slug": "piton-fournaise",
+      "index": true,
       "name": "Le piton de la Fournaise",
       "nights": "1 à 2 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "L'un des volcans les plus actifs du monde, un paysage lunaire et un cratère qui émerge d'une mer de nuages. Tu te demanderas sur quelle planète tu as atterri.",
+      "summary": "L'un des volcans les plus actifs de la planète, un paysage lunaire et un immense cratère sommital. Tu te demanderas sur quelle planète tu as atterri.",
       "story": [
-        "Un paysage lunaire et un cratère qui émerge d'une mer de nuages : sur l'un des volcans les plus actifs du monde, tu te demanderas sur quelle planète tu as atterri. Si l'accès est ouvert, une randonnée te mène du pas de Bellecombe jusqu'au cratère Dolomieu. Pour une première approche, le Formica Léo, petit cratère au pied de l'enclos, est parfait.",
-        "Autre décor, la plaine des Sables déroule un paysage minéral tout en rouge et noir, comme sur une autre planète. Dans le sud sauvage, la route des laves te fait découvrir les coulées récentes qui filent jusqu'à l'océan : la terre en train de naître."
+        "Sur l'un des volcans les plus actifs de la planète, tu te demanderas vite sur quelle planète tu as atterri. La route forestière du Volcan traverse d'abord la plaine des Sables, complètement nue, couverte de scories, à l'aspect lunaire. Au bout, le pas de Bellecombe-Jacob domine l'enclos Fouqué : quand l'accès est ouvert, le sentier descend vers le cratère Dolomieu, le grand cratère sommital, effondré en 2007.",
+        "À quelques dizaines de mètres au pied de l'escalier, le Formica Léo est un petit cône de scories rougeâtres aux teintes changeantes, la première halte au fond de l'enclos. Avant ou après la marche, la Cité du Volcan, à Bourg-Murat dans la plaine des Cafres, te raconte les volcans du monde, et surtout celui-ci.",
+        "Dans le sud sauvage, la route des Laves, le tronçon de la RN2 entre Sainte-Rose et Saint-Philippe, traverse le Grand Brûlé : des coulées l'ont coupée plusieurs fois depuis 1977, et certaines ont atteint la mer. La terre en train de naître. À Piton Sainte-Rose, c'est au niveau de l'église Notre-Dame-des-Laves que la coulée d'avril 1977 a coupé la route, après avoir dévasté le quartier."
       ],
-      "sleep": "À la Plaine-des-Cafres ou au gîte du volcan, pour être sur place aux premières heures.",
+      "sleep": "À la Plaine-des-Cafres, ou au gîte du volcan, près du pas de Bellecombe-Jacob, pour être sur place aux premières heures.",
       "see": [
         {
           "name": "Le cratère Dolomieu",
-          "note": "Une randonnée depuis le pas de Bellecombe jusqu'au cratère, si l'accès est ouvert."
+          "note": "Le grand cratère sommital, effondré en 2007. Le sentier part du pas de Bellecombe-Jacob, au bout de la route forestière, quand l'accès à l'enclos est ouvert."
         },
         {
           "name": "La plaine des Sables",
-          "note": "Un paysage minéral tout en rouge et noir, comme sur une autre planète."
+          "note": "Une plaine complètement nue, couverte de scories, à l'aspect lunaire, que traverse la route forestière du Volcan."
         },
         {
           "name": "Le Formica Léo",
-          "note": "Un petit cratère au pied de l'enclos, parfait pour une première approche."
+          "note": "Un petit cône de scories rougeâtres aux teintes changeantes, au fond de l'enclos Fouqué, à quelques dizaines de mètres de l'escalier du pas de Bellecombe-Jacob."
+        },
+        {
+          "name": "La Cité du Volcan",
+          "note": "À Bourg-Murat, dans la plaine des Cafres, un musée consacré aux volcans du monde, et surtout au piton de la Fournaise."
         }
       ],
       "hidden": [
         {
-          "name": "La route des laves",
-          "note": "Les coulées récentes qui filent jusqu'à l'océan, dans le sud sauvage. La terre en train de naître."
+          "name": "La route des Laves",
+          "note": "La RN2 entre Sainte-Rose et Saint-Philippe traverse le Grand Brûlé. Des coulées l'ont coupée plusieurs fois depuis 1977, et certaines ont atteint la mer. La terre en train de naître."
+        },
+        {
+          "name": "L'église Notre-Dame-des-Laves",
+          "note": "À Piton Sainte-Rose, c'est à son niveau que la coulée d'avril 1977 a coupé la route, après avoir dévasté le quartier."
         }
       ],
-      "eat": "Le cari et le rougail saucisse, qui réchauffent après la marche.",
-      "getAround": "En voiture.",
-      "tip": "Pars très tôt : les nuages montent souvent en fin de matinée et cachent le paysage.",
+      "eat": "Le cari, au safran péi, servi avec du riz, et le rougail saucisse, saucisses mijotées aux tomates, aux oignons et au piment. De quoi se réchauffer après la marche.",
+      "getAround": "En voiture, par la route forestière du Volcan, depuis la plaine des Cafres jusqu'au pas de Bellecombe-Jacob. La RN2 longe le sud sauvage.",
+      "tip": "Pendant les éruptions, l'accès à l'enclos est réglementé par arrêté préfectoral et un portail le ferme : vérifie qu'il est ouvert avant de partir.",
       "photo": {
         "src": "/images/destinations/reunion/piton-fournaise.jpg",
         "alt": "Le cratère du piton de la Fournaise au-dessus d'une mer de nuages, à La Réunion",
@@ -181,41 +191,51 @@
     },
     {
       "slug": "cirques",
+      "index": true,
       "name": "Les cirques (Mafate, Cilaos, Salazie)",
       "nights": "4 à 5 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Trois immenses cirques volcaniques aux remparts verdoyants, dont Mafate, qu'on ne rejoint qu'à pied ou en hélicoptère. Le cœur de l'île, et notre coup de cœur.",
+      "summary": "Trois immenses cirques volcaniques classés à l'Unesco, dont Mafate, qu'aucune route ne dessert. Le cœur de l'île, et notre coup de cœur.",
       "story": [
-        "Trois immenses cirques volcaniques aux remparts verdoyants forment le cœur de l'île, et notre coup de cœur. Mafate ne se rejoint qu'à pied ou en hélicoptère : compte plusieurs jours de randonnée, d'îlet en îlet, loin de tout. Côté Cilaos, le piton des Neiges, plus haut sommet de l'océan Indien, se gravit pour le lever du soleil.",
-        "À Salazie, Hell-Bourg est un village créole aux cases colorées, où flâner sans but. Et pour voir les remparts sortir de l'ombre, monte au lever du jour au Maïdo, un belvédère au-dessus de Mafate."
+        "Au cœur de l'île, et de nos coups de cœur, trois immenses cirques volcaniques classés à l'Unesco. Aucune route n'entre dans Mafate : on y va à pied ou en hélicoptère, pour plusieurs jours de randonnée d'îlet en îlet, de Marla à La Nouvelle, chez quelques centaines d'habitants. Côté Cilaos, le piton des Neiges, point culminant de La Réunion, se gravit par la forêt du Grand Matarum : nuit au refuge de la caverne Dufour, départ avant l'aube pour le lever du soleil.",
+        "À Salazie, Hell-Bourg, au pied du piton d'Anchaing, est un ancien village thermal membre des Plus Beaux Villages de France, avec ses maisons créoles des XIXe et XXe siècles, dont la villa Folio. Dans le même cirque, les cascades du Voile de la Mariée s'approchent par une passerelle suspendue, puis à travers les cultures de cresson et de chouchou.",
+        "Pour la vue, monte au Maïdo, un belvédère aménagé, accessible par la route, qui surplombe Mafate et l'îlet de Roche Plate, environ 1 100 m plus bas. Et à Cilaos, à quelques kilomètres de l'église, la Roche Merveilleuse t'emmène en forêt primaire, sur un sentier botanique."
       ],
-      "sleep": "En gîte à Cilaos, à Hell-Bourg (Salazie) et dans les îlets de Mafate.",
+      "sleep": "En gîte à Cilaos, à Hell-Bourg (Salazie) et dans les îlets de Mafate, qui en comptent près d'une cinquantaine.",
       "see": [
         {
           "name": "Le piton des Neiges",
-          "note": "Le plus haut sommet de l'océan Indien, à gravir pour le lever du soleil."
+          "note": "Le point culminant de La Réunion. On monte depuis Cilaos par la forêt du Grand Matarum, on dort au refuge de la caverne Dufour et on repart avant l'aube pour le lever du soleil."
         },
         {
           "name": "Mafate",
-          "note": "Plusieurs jours de randonnée, d'îlet en îlet, loin de tout."
+          "note": "Aucune route : on y entre à pied ou en hélicoptère. Plusieurs jours de randonnée, d'îlet en îlet, de Marla à La Nouvelle, chez quelques centaines d'habitants."
         },
         {
           "name": "Hell-Bourg",
-          "note": "Un village créole aux cases colorées, où flâner sans but."
+          "note": "À Salazie, au pied du piton d'Anchaing, un ancien village thermal membre des Plus Beaux Villages de France, avec ses maisons créoles, dont la villa Folio."
+        },
+        {
+          "name": "Le Voile de la Mariée",
+          "note": "À Salazie, des cascades qu'on approche par une passerelle suspendue, puis à travers les cultures de cresson et de chouchou."
         }
       ],
       "hidden": [
         {
           "name": "Le Maïdo",
-          "note": "Un belvédère au-dessus de Mafate, à découvrir au lever du jour, quand les remparts sortent de l'ombre."
+          "note": "Un belvédère aménagé, accessible par la route, qui surplombe Mafate et l'îlet de Roche Plate, environ 1 100 m plus bas."
+        },
+        {
+          "name": "La Roche Merveilleuse",
+          "note": "À quelques kilomètres de l'église de Cilaos, un site en forêt primaire, avec un sentier botanique."
         }
       ],
-      "eat": "Les lentilles de Cilaos et le vin de Cilaos.",
-      "getAround": "En voiture jusqu'aux cirques, puis à pied.",
-      "tip": "Pense à réserver les gîtes de Mafate à l'avance.",
+      "eat": "Les lentilles de Cilaos, cultivées surtout à Îlet à Cordes et fêtées chaque octobre, le vin de Cilaos et le chouchou de Salazie, en gratin.",
+      "getAround": "En voiture jusqu'à Cilaos, par la route qui monte depuis Saint-Louis, et jusqu'à Salazie. Mafate, sans route, se rejoint à pied.",
+      "tip": "Réserve à l'avance les gîtes de Mafate et le refuge de la caverne Dufour, seul gîte du piton des Neiges.",
       "photo": {
         "src": "/images/destinations/reunion/cirques.jpg",
         "alt": "Les remparts verdoyants du cirque de Mafate et la rivière des Galets",
@@ -228,6 +248,7 @@
     },
     {
       "slug": "ouest",
+      "index": true,
       "name": "La côte ouest et le lagon",
       "nights": "3 nuits",
       "for": [
@@ -236,33 +257,42 @@
       ],
       "summary": "Le lagon de l'Ermitage, les couchers de soleil sur l'océan et le souffle des baleines au large. Le côté farniente de l'île, pour finir en douceur.",
       "story": [
-        "Le côté farniente de l'île, pour finir en douceur. Au lagon de l'Ermitage, le snorkeling se pratique dans la zone protégée, dans l'eau calme du lagon. De juin à octobre, pars à la rencontre des baleines à bosse, avec un opérateur qui respecte la charte d'approche : un spectacle inoubliable.",
-        "Le vendredi et le samedi matin, le marché de Saint-Paul t'attend pour remplir ton panier de couleurs et de parfums. Et pour te rafraîchir, file au bassin des Aigrettes, une baignade en eau douce au creux d'une ravine."
+        "Le côté farniente de l'île, pour finir en douceur. Le lagon de l'Ermitage est protégé, avec la barrière corallienne, par la réserve naturelle marine créée en 2007 : snorkeling en eau calme, sans rien prélever, ni coquillages, ni corail, ni sable. Au large, les baleines à bosse viennent se reproduire et mettre bas pendant l'hiver austral. Un arrêté préfectoral encadre l'approche en bateau et la mise à l'eau. Un spectacle inoubliable.",
+        "À Saint-Paul, l'ancienne capitale, le marché forain remplit les paniers, ananas Victoria compris. Plus au sud, à Saint-Leu, Kélonia, l'observatoire des tortues marines, réunit en bord de mer un aquarium, un musée et un centre de soins, d'où les tortues soignées repartent en mer quand c'est possible.",
+        "Pour te rafraîchir, file au bassin des Aigrettes, un bassin d'eau douce alimenté par des cascades, dans la ravine Saint-Gilles, entre le bassin Malheur en amont et le bassin Cormoran en aval. Et pour une halte paisible, le cimetière marin de Saint-Paul, construit en 1788 au bord de la baie, au-dessus d'une plage de sable noir : Leconte de Lisle y repose, et la tradition y place la tombe du pirate La Buse."
       ],
       "sleep": "À Saint-Gilles ou à Saint-Leu.",
       "see": [
         {
           "name": "Le lagon de l'Ermitage",
-          "note": "Du snorkeling dans la zone protégée, dans l'eau calme du lagon."
+          "note": "Protégé avec la barrière corallienne par la réserve naturelle marine, créée en 2007. Snorkeling en eau calme, sans rien prélever : coquillages, corail et sable restent là."
         },
         {
           "name": "Les baleines à bosse",
-          "note": "De juin à octobre, avec un opérateur qui respecte la charte d'approche. Un spectacle inoubliable."
+          "note": "Pendant l'hiver austral, elles viennent se reproduire et mettre bas au large. Un arrêté préfectoral encadre l'approche en bateau et la mise à l'eau. Un spectacle inoubliable."
         },
         {
           "name": "Le marché de Saint-Paul",
-          "note": "Le vendredi et le samedi matin, pour remplir ton panier de couleurs et de parfums."
+          "note": "Le marché forain de l'ancienne capitale de l'île, où l'on trouve notamment l'ananas Victoria. De quoi remplir ton panier."
+        },
+        {
+          "name": "Kélonia",
+          "note": "À Saint-Leu, en bord de mer, l'observatoire des tortues marines : aquarium, musée et centre de soins, d'où les tortues repartent en mer quand c'est possible."
         }
       ],
       "hidden": [
         {
           "name": "Le bassin des Aigrettes",
-          "note": "Une baignade en eau douce, au creux d'une ravine. Rafraîchissant."
+          "note": "Un bassin d'eau douce alimenté par des cascades, dans la ravine Saint-Gilles, entre le bassin Malheur en amont et le bassin Cormoran en aval. Rafraîchissant."
+        },
+        {
+          "name": "Le cimetière marin de Saint-Paul",
+          "note": "Construit en 1788 au bord de la baie, au-dessus d'une plage de sable noir. Leconte de Lisle y repose, et la tradition y place la tombe du pirate La Buse."
         }
       ],
-      "eat": "Les samoussas et les bouchons.",
-      "getAround": "En voiture ou en bus.",
-      "tip": "Baigne-toi uniquement dans les zones autorisées et surveillées."
+      "eat": "Les samoussas et les bouchons, bouchées cuites à la vapeur et arrosées de sauce soja, servis à l'apéritif.",
+      "getAround": "En voiture ou en bus, le long de la côte entre Saint-Paul, Saint-Gilles et Saint-Leu.",
+      "tip": "Risque requin : depuis 2013, la préfecture interdit par arrêté la baignade hors des zones sécurisées. Baigne-toi dans le lagon ou les zones autorisées."
     }
   ],
   "itineraries": [

@@ -35,7 +35,7 @@
     },
     {
       "title": "L'été, juillet et août",
-      "text": "Il fait chaud, et Prague est très fréquentée. C'est en revanche la saison de la descente de la Vltava en canoë ou en raft à Český Krumlov, et du grand jardin à bière du parc de Letná. Si ton voyage tombe pendant le festival du film de Karlovy Vary, réserve tôt."
+      "text": "Il fait chaud, et Prague est très fréquentée. C'est en revanche la saison de la descente de la Vltava à Český Krumlov, et du grand jardin à bière du parc de Letná. Si ton voyage tombe pendant le festival du film de Karlovy Vary, réserve tôt."
     },
     {
       "title": "L'automne, septembre et octobre",
@@ -205,41 +205,51 @@
     },
     {
       "slug": "cesky-krumlov",
+      "index": true,
       "name": "Český Krumlov",
       "nights": "1 à 2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une petite ville Renaissance lovée dans un méandre de la Vltava, sous un immense château à la tour peinte. Elle a tout d'un décor de film, surtout le soir.",
+      "summary": "Un centre historique classé à l'Unesco, lové dans un méandre en fer à cheval de la Vltava, sous un immense château à la tour peinte. Elle a tout d'un décor de film, surtout le soir.",
       "story": [
-        "Une petite ville Renaissance lovée dans un méandre de la Vltava, sous un immense château à la tour peinte. Elle a tout d'un décor de film, surtout le soir. Le château et sa tour peinte se visitent, avec son théâtre baroque en bonus, et le jardin du château t'offre la vue sur les toits et la rivière.",
-        "L'été, la descente de la Vltava se fait en canoë ou en raft, au fil de l'eau. Rafraîchissant. Et à quelques kilomètres, le monastère de Zlatá Koruna peut même se rejoindre en canoë, pour une sortie plus tranquille."
+        "Un méandre en fer à cheval de la Vltava, un centre historique classé à l'Unesco et, au-dessus, un immense château : tout est réuni pour un décor de film. Le château et sa tour peinte se visitent en premier. La tour du Hrádek, sa partie la plus ancienne, porte des peintures de 1580, et le théâtre baroque de 1767 est remarquablement conservé dans son état d'origine.",
+        "Franchis le pont-manteau, cinq étages au-dessus d'un fossé, pour gagner le jardin du château, jardin baroque avec sa fontaine en cascade et son théâtre tournant en plein air. En contrebas, l'église Saint-Guy, de la fin du gothique, a été bâtie de 1407 à 1439. Et la descente de la Vltava t'attend sur l'eau : de Vyšší Brod à Boršov nad Vltavou, la rivière est très prisée pour le tourisme nautique.",
+        "Pour souffler, le monastère cistercien de Zlatá Koruna, fondé en 1263 dans un autre méandre de la rivière, se trouve à environ 6 km au nord-est et se visite avec un guide. En ville, l'Egon Schiele Art Centrum rend hommage au peintre autrichien, qui a vécu ici : ses œuvres y sont exposées en permanence, à côté d'expositions d'art du XXe siècle."
       ],
-      "sleep": "Dans la vieille ville, pour la voir le soir, une fois les excursions reparties.",
+      "sleep": "Dans la vieille ville, autour de la place Svornosti, pour tout faire à pied et la voir le soir.",
       "see": [
         {
           "name": "Le château et sa tour peinte",
-          "note": "Avec son théâtre baroque en bonus."
+          "note": "La tour du Hrádek, partie la plus ancienne, porte des peintures de 1580. Le théâtre baroque de 1767 est remarquablement conservé dans son état d'origine."
         },
         {
           "name": "Le jardin du château",
-          "note": "Pour la vue sur les toits et la rivière."
+          "note": "Un jardin baroque, relié au château par le pont-manteau, avec sa fontaine en cascade et son théâtre tournant en plein air."
         },
         {
           "name": "La descente de la Vltava",
-          "note": "En canoë ou en raft, l'été, au fil de l'eau. Rafraîchissant."
+          "note": "De Vyšší Brod à Boršov nad Vltavou, en passant par Český Krumlov, la rivière est très prisée pour le tourisme nautique. Rafraîchissant."
+        },
+        {
+          "name": "L'église Saint-Guy",
+          "note": "Une église de la fin du gothique, bâtie de 1407 à 1439 et protégée comme monument culturel national."
         }
       ],
       "hidden": [
         {
           "name": "Le monastère de Zlatá Koruna",
-          "note": "À quelques kilomètres, et on peut y arriver en canoë."
+          "note": "À environ 6 km au nord-est, un monastère cistercien fondé en 1263 dans un méandre de la Vltava, ouvert au public avec des visites guidées."
+        },
+        {
+          "name": "L'Egon Schiele Art Centrum",
+          "note": "Un centre d'art dédié au peintre autrichien, qui a vécu en ville : ses œuvres y sont exposées en permanence, avec des expositions d'art du XXe siècle."
         }
       ],
-      "eat": "La truite grillée des restaurants au bord de l'eau.",
-      "getAround": "Bus ou train depuis Prague (environ 3 h), puis à pied.",
-      "tip": "Dors sur place : le soir, la ville retrouve son calme, et c'est là qu'elle est la plus belle.",
+      "eat": "La kulajda, soupe épaisse de Bohême du Sud à l'aneth, aux champignons, à l'œuf et aux pommes de terre.",
+      "getAround": "Train via České Budějovice, sur la ligne qui dessert Český Krumlov, puis tout à pied dans le centre historique.",
+      "tip": "Le week-end du solstice d'été, la fête de la Rose à cinq pétales anime la ville : réserve tôt si tu viens à ce moment-là.",
       "photo": {
         "src": "/images/destinations/republique-tcheque/cesky-krumlov.jpg",
         "alt": "La tour peinte du château de Český Krumlov au-dessus des toits et de la Vltava",
@@ -252,36 +262,51 @@
     },
     {
       "slug": "kutna-hora",
+      "index": true,
       "name": "Kutná Hora",
       "nights": "Excursion à la journée",
       "for": [
         "technofluenceur",
         "avantgardiste"
       ],
-      "summary": "Une ancienne ville d'argent, avec sa cathédrale gothique dressée au-dessus de la verdure et un ossuaire aussi étonnant que fascinant. L'excursion idéale depuis Prague.",
+      "summary": "Une ancienne ville d'argent classée à l'Unesco, avec sa cathédrale gothique Sainte-Barbe et un ossuaire aussi étonnant que fascinant. L'excursion idéale depuis Prague.",
       "story": [
-        "Une ancienne ville d'argent, avec sa cathédrale gothique dressée au-dessus de la verdure : l'excursion idéale depuis Prague. Commence par l'étonnant ossuaire de Sedlec, décoré avec les ossements de dizaines de milliers de personnes. Oui, vraiment. Aussi étonnant que fascinant.",
-        "La cathédrale Sainte-Barbe est classée à l'Unesco, et dès le premier regard, on comprend pourquoi. Pour finir, la Cour italienne, l'ancien hôtel des monnaies de la ville d'argent, clôt la visite."
+        "L'argent a fait la fortune de cette ville, et l'Unesco l'a classée : c'est l'excursion idéale depuis Prague. Commence par Sedlec, le faubourg où se trouve l'ossuaire. Sous l'église du cimetière, les ossements de 40 000 à 70 000 personnes ont été disposés en 1870 par František Rint, jusqu'à former un lustre et les armoiries des Schwarzenberg. Oui, vraiment. Aussi étonnant que fascinant.",
+        "Tout près, Notre-Dame-de-l'Assomption est l'église de l'abbaye de Sedlec, premier monastère cistercien de Bohême, fondé en 1142, reprise au début du XVIIIe siècle dans un style gothique baroque. Rejoins ensuite le centre : la cathédrale Sainte-Barbe, chef-d'œuvre du gothique européen, se dresse à côté de l'ancien collège des Jésuites. La Cour italienne, ensemble gothique considéré comme le plus ancien monument de la ville, a abrité l'atelier royal des monnaies de 1300 à 1727.",
+        "Pour prolonger, le Hrádek, ancienne forteresse en bois de 1312 devenue palais, abrite depuis 1947 le musée tchèque de l'argent. Et juste à côté de la Cour italienne, l'église Saint-Jacques, gothique, a été bâtie de 1300 à 1370."
       ],
       "sleep": "En excursion depuis Prague.",
       "see": [
         {
           "name": "L'ossuaire de Sedlec",
-          "note": "Décoré avec les ossements de dizaines de milliers de personnes. Oui, vraiment."
+          "note": "Sous l'église du cimetière de Sedlec, les ossements de 40 000 à 70 000 personnes, disposés en 1870 par František Rint, dont un lustre et les armoiries des Schwarzenberg. Oui, vraiment."
         },
         {
           "name": "La cathédrale Sainte-Barbe",
-          "note": "Classée à l'Unesco, et dès le premier regard on comprend pourquoi."
+          "note": "Un chef-d'œuvre du gothique européen, classé à l'Unesco, juste à côté de l'ancien collège des Jésuites."
         },
         {
           "name": "La Cour italienne",
-          "note": "L'ancien hôtel des monnaies de la ville d'argent."
+          "note": "Un ensemble gothique, considéré comme le plus ancien monument de la ville, qui a abrité l'atelier royal des monnaies de 1300 à 1727."
+        },
+        {
+          "name": "Notre-Dame-de-l'Assomption de Sedlec",
+          "note": "L'église de l'abbaye de Sedlec, premier monastère cistercien de Bohême, fondé en 1142. Reprise au début du XVIIIe siècle en gothique baroque, elle est classée à l'Unesco."
         }
       ],
-      "hidden": [],
-      "eat": "Une pause dans un café du centre historique.",
-      "getAround": "Train depuis Prague (environ 1 h).",
-      "tip": "Prends un billet combiné pour l'ossuaire et la cathédrale.",
+      "hidden": [
+        {
+          "name": "Le Hrádek, musée tchèque de l'argent",
+          "note": "Une ancienne forteresse en bois de 1312, devenue palais, qui abrite depuis 1947 le musée de l'argent de la ville."
+        },
+        {
+          "name": "L'église Saint-Jacques",
+          "note": "Une église gothique bâtie de 1300 à 1370, juste à côté de la Cour italienne."
+        }
+      ],
+      "eat": "Les classiques tchèques : le guláš, ragoût de bœuf ou de porc servi avec des knedlíky, ou le smažený sýr, fromage pané frit, avec sauce tartare et pommes de terre.",
+      "getAround": "Train depuis Prague, sur la ligne de Prague à Brno, à une cinquantaine de kilomètres à l'est. Deux des gares de la ville servent la visite : Kutná Hora hlavní nádraží et Kutná Hora-Sedlec.",
+      "tip": "L'ossuaire et Notre-Dame-de-l'Assomption sont à Sedlec, un faubourg à l'écart du centre : organise ta journée en deux temps.",
       "photo": {
         "src": "/images/destinations/republique-tcheque/kutna-hora.jpg",
         "alt": "La cathédrale Sainte-Barbe et le collège des Jésuites au-dessus de la verdure, à Kutná Hora",
@@ -294,41 +319,51 @@
     },
     {
       "slug": "moravie",
+      "index": true,
       "name": "La Moravie (Brno, Lednice)",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "La région du vin et des châteaux, avec Brno, une ville étudiante animée et peu touristique. Notre petit secret tchèque, à savourer entre les vignes.",
+      "summary": "La région du vin et des châteaux, avec Brno, deuxième ville du pays et grande ville étudiante. Notre petit secret tchèque, à savourer entre les vignes.",
       "story": [
-        "La région du vin et des châteaux, notre petit secret tchèque, à savourer entre les vignes. Brno est une ville étudiante animée et peu touristique. On y visite la villa Tugendhat, un chef-d'œuvre moderniste, sur réservation indispensable.",
-        "Hors de la ville, Lednice-Valtice réunit des châteaux et des parcs classés à l'Unesco, avec leurs parterres soignés. Mikulov, petite ville au milieu des vignes, est toute en charme. Et pour goûter la région, pousse la porte des caves de Moravie du Sud, pour des dégustations directement chez les vignerons. Santé."
+        "Notre petit secret tchèque se savoure entre les vignes, dans la région du vin et des châteaux. Brno, deuxième ville du pays, vit au rythme de ses étudiants. Sur sa colline, le château de Špilberk veille sur elle depuis le XIIIe siècle : prison redoutée de l'Empire d'Autriche, il abrite aujourd'hui le musée de la ville. En ville aussi, la villa Tugendhat, œuvre fonctionnaliste de Mies van der Rohe et Lilly Reich bâtie de 1928 à 1930, classée à l'Unesco, se visite comme un musée, avec son mur d'onyx.",
+        "Au sud, Lednice-Valtice déroule un paysage façonné par les princes de Liechtenstein et classé à l'Unesco : deux châteaux, un grand parc à l'anglaise, un minaret et des fabriques comme les fausses ruines du château de Jan. Mikulov, au cœur de sa région viticole, a son château devenu musée régional, sa colline sainte de pèlerinage et un vieux cimetière juif.",
+        "Pour goûter la région autrement, enfourche un vélo sur les sentiers du vin de Moravie, un réseau de pistes cyclables créé en 1999, qui relie près de 300 villes et villages viticoles. Santé. Au nord de Brno, le karst morave change complètement de décor : le gouffre de Macocha, né de l'effondrement d'une grotte, et cinq réseaux de grottes ouverts à la visite, dont celui de la Punkva."
       ],
-      "sleep": "À Brno, ou dans une cave-pension de Mikulov.",
+      "sleep": "À Brno, pour la ville et les trains, ou à Mikulov, au milieu des vignes.",
       "see": [
         {
           "name": "La villa Tugendhat",
-          "note": "Un chef-d'œuvre moderniste à Brno. Réservation indispensable."
+          "note": "À Brno, une villa fonctionnaliste de Mies van der Rohe et Lilly Reich, bâtie de 1928 à 1930 et classée à l'Unesco, avec son mur d'onyx. Elle se visite comme un musée."
         },
         {
           "name": "Lednice-Valtice",
-          "note": "Des châteaux et des parcs classés à l'Unesco, avec leurs parterres soignés."
+          "note": "Un paysage façonné par les princes de Liechtenstein, classé à l'Unesco : deux châteaux, un grand parc à l'anglaise, un minaret et de fausses ruines."
         },
         {
           "name": "Mikulov",
-          "note": "Une petite ville au milieu des vignes, toute en charme."
+          "note": "Au cœur de sa région viticole, une petite ville avec son château devenu musée régional, sa colline sainte de pèlerinage et un vieux cimetière juif."
+        },
+        {
+          "name": "Le château de Špilberk",
+          "note": "Sur sa colline, il veille sur Brno depuis le XIIIe siècle. Prison redoutée de l'Empire d'Autriche, il abrite aujourd'hui le musée de la ville."
         }
       ],
       "hidden": [
         {
-          "name": "Les caves de Moravie du Sud",
-          "note": "Des dégustations directement chez les vignerons. Santé !"
+          "name": "Les sentiers du vin de Moravie",
+          "note": "Un réseau de pistes cyclables créé en 1999, qui relie près de 300 villes et villages viticoles. Santé."
+        },
+        {
+          "name": "Le karst morave",
+          "note": "Au nord de Brno, un paysage protégé, avec le gouffre de Macocha, né de l'effondrement d'une grotte, et cinq réseaux de grottes ouverts à la visite, dont celui de la Punkva."
         }
       ],
-      "eat": "Les vins blancs moraves et les kolache, des brioches fourrées.",
-      "getAround": "Train jusqu'à Brno, puis voiture ou vélo dans les vignes.",
-      "tip": "La Moravie se parcourt très bien à vélo, sur les pistes cyclables qui serpentent dans les vignes.",
+      "eat": "Les vins de Moravie, où se fait l'essentiel du vin tchèque, et les koláče, brioches fourrées aux fruits, à la pâte de pavot ou au fromage blanc.",
+      "getAround": "Train jusqu'à Brno, sur la ligne qui vient de Prague, puis voiture ou vélo dans les vignes.",
+      "tip": "Vise septembre : c'est la saison des fêtes des vendanges, à Brno, à Mikulov ou à Znojmo.",
       "photo": {
         "src": "/images/destinations/republique-tcheque/moravie.jpg",
         "alt": "La façade néogothique du château de Lednice et ses parterres, en Moravie",
@@ -341,6 +376,7 @@
     },
     {
       "slug": "villes-thermales",
+      "index": true,
       "name": "Les villes thermales (Karlovy Vary, Mariánské Lázně)",
       "nights": "2 nuits",
       "for": [
@@ -349,7 +385,8 @@
       ],
       "summary": "Des colonnades élégantes, des sources chaudes et un geyser qui jaillit en pleine ville. Les villes d'eaux de Bohême de l'Ouest font une belle escapade à l'ouest de Prague.",
       "story": [
-        "Des colonnades élégantes, des sources chaudes et un geyser qui jaillit en pleine ville : les villes d'eaux de Bohême de l'Ouest font une belle escapade à l'ouest de Prague. À Karlovy Vary, la colonnade du Moulin, de style néo-Renaissance, est la plus grande de la ville et abrite cinq sources minérales. Sous sa propre colonnade, le Vřídlo, la source la plus chaude, jaillit en geyser à plusieurs mètres de haut. Au sud-ouest de Karlovy Vary, Mariánské Lázně est née d'une vallée transformée en parc, avec ses colonnades, ses pavillons et sa fontaine chantante.",
+        "Des colonnades élégantes, des sources chaudes et un geyser qui jaillit en pleine ville : les villes d'eaux de Bohême de l'Ouest font une belle escapade à l'ouest de Prague. À Karlovy Vary, la colonnade du Moulin, de style néo-Renaissance, est la plus grande de la ville et abrite cinq sources minérales. Sous sa propre colonnade, le Vřídlo, la source la plus chaude, jaillit en geyser à plusieurs mètres de haut.",
+        "Au sud-ouest, Mariánské Lázně est née d'une vallée transformée en parc, avec ses colonnades, ses pavillons et sa fontaine chantante. Sur la ligne de train qui y mène, à environ 16 km au sud de Karlovy Vary, le château de Bečov, monument culturel national, expose en visite guidée le reliquaire de saint Maur.",
         "À quelques kilomètres de Karlovy Vary, Loket est une petite ville enserrée par une boucle de l'Ohře, dominée par son château royal. Et pour compléter le trio, Františkovy Lázně, la troisième ville thermale, est classée avec les deux autres par l'UNESCO parmi les grandes villes d'eaux d'Europe."
       ],
       "sleep": "À Karlovy Vary, près des colonnades, ou à Mariánské Lázně pour un séjour au milieu des parcs.",
@@ -365,6 +402,10 @@
         {
           "name": "Mariánské Lázně",
           "note": "Au sud-ouest de Karlovy Vary, une ville thermale née d'une vallée transformée en parc, avec ses colonnades, ses pavillons et sa fontaine chantante."
+        },
+        {
+          "name": "Le château de Bečov",
+          "note": "À environ 16 km au sud de Karlovy Vary, sur la ligne de train vers Mariánské Lázně, un ensemble de château fort et de château, monument culturel national, qui expose le reliquaire de saint Maur."
         }
       ],
       "hidden": [
@@ -419,7 +460,7 @@
         {
           "days": "Jours 5 et 6",
           "place": "Český Krumlov",
-          "note": "Canoë sur la Vltava."
+          "note": "Descente de la Vltava."
         },
         {
           "days": "Jours 7 à 9",
