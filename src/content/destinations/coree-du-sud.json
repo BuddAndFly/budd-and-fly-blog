@@ -171,37 +171,46 @@
     },
     {
       "slug": "gyeongju",
+      "index": true,
       "name": "Gyeongju",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "L'ancienne capitale du royaume de Silla, si parsemée de tumulus, de temples et de pagodes qu'on la surnomme le « musée sans murs ». Une étape pour remonter le temps, à vélo.",
-      "sleep": "Dans un hanok, près du centre historique.",
+      "summary": "L'ancienne capitale du royaume de Silla, si parsemée de tumulus, de temples et de pagodes qu'on la surnomme le « musée sans murs ». Une étape pour remonter le temps, de Bulguksa au village de Yangdong, tous deux classés à l'Unesco.",
+      "sleep": "Près du centre historique, entre le parc des tumulus, le village de Gyochon et la rue Hwangnidan-gil, pour rester au plus près des sites de Silla.",
       "see": [
         {
           "name": "Le temple Bulguksa",
-          "note": "Classé à l'Unesco, avec sa cour et sa lanterne de pierre."
+          "note": "Classé à l'Unesco, sur les pentes du mont Toham. Monte l'escalier-pont des Nuages bleus et blancs jusqu'à la cour où se font face deux pagodes de pierre, Dabotap et Seokgatap."
         },
         {
           "name": "La grotte de Seokguram",
-          "note": "Un bouddha de granit qui veille, serein, au sommet d'une colline."
+          "note": "Sur le mont Toham, un bouddha de granit assis sur un lotus, entouré de bas-reliefs. La grotte regarde la mer de l'Est, et le lever du soleil y est très prisé."
         },
         {
           "name": "Le parc des tumulus",
-          "note": "Les tombes royales, puis l'étang Donggung qui s'illumine le soir. Une soirée magique."
+          "note": "Les grandes tombes en tertre des rois, reines et nobles de Silla, en plein centre-ville. Dans le même secteur, l'observatoire de Cheomseongdae et l'étang Wolji de l'ancien palais Donggung."
+        },
+        {
+          "name": "Le musée national de Gyeongju",
+          "note": "Les trésors de Silla : couronnes d'or, objets tirés de l'étang Wolji et la grande cloche dite d'Emille. Beaucoup de pièces sont exposées en plein air."
         }
       ],
       "hidden": [
         {
           "name": "Le village de Yangdong",
-          "note": "Un village traditionnel classé, plus tranquille, où flâner loin de la foule."
+          "note": "Au nord-est de la ville, au bord de la rivière Hyeongsan, un village de l'aristocratie yangban de l'époque Joseon, classé à l'Unesco. Maisons à toits de tuiles ou de chaume dans la forêt."
+        },
+        {
+          "name": "Le village de Gyochon",
+          "note": "Près de l'ancien palais de Wolseong, un village traditionnel avec la maison de la famille Choe. On y brasse le gyodong beopju, un alcool de riz classé patrimoine immatériel."
         }
       ],
-      "eat": "Le pain de Gyeongju (hwangnam-ppang), à grignoter entre deux visites.",
-      "getAround": "Vélo et bus ; train rapide depuis Séoul (environ 2 h).",
-      "tip": "Loue un vélo pour aller d'un site à l'autre : c'est le plus agréable.",
+      "eat": "Le pain de Gyeongju (hwangnam-ppang), un petit gâteau fourré à la pâte de haricots rouges. Le ssambap, riz et petits plats à envelopper dans des feuilles, autour du parc des tumulus, et le haejangguk local.",
+      "getAround": "Le KTX ne dessert pas le centre : il s'arrête à la gare de Gyeongju, à l'ouest de la ville. Des bus directs relient aussi la plupart des grandes villes du pays.",
+      "tip": "En octobre, le festival culturel de Silla célèbre le royaume : jeux traditionnels, musique, danse et cérémonies bouddhistes.",
       "photo": {
         "src": "/images/destinations/coree-du-sud/gyeongju.jpg",
         "alt": "Une cour du temple Bulguksa et sa lanterne de pierre, à Gyeongju",
@@ -214,37 +223,46 @@
     },
     {
       "slug": "busan",
+      "index": true,
       "name": "Busan",
       "nights": "2 à 3 nuits",
       "for": [
         "experimentateur",
         "tous"
       ],
-      "summary": "Le grand port du sud, entre plages, marché aux poissons et village coloré accroché à flanc de colline. Ici, même les temples se posent sur les rochers, face à la mer.",
-      "sleep": "À Haeundae ou Seomyeon.",
+      "summary": "Le grand port du sud, entre plages, marché aux poissons et villages colorés accrochés aux collines. Ici, même un temple se pose sur les rochers, face à la mer.",
+      "sleep": "À Haeundae, près de la plage et de l'île de Dongbaek, ou à Seomyeon, le grand quartier commerçant, au croisement des lignes 1 et 2 du métro.",
       "see": [
         {
           "name": "Le village culturel de Gamcheon",
-          "note": "Des maisons colorées en escaliers, très photogéniques. Perds-toi dans ses marches."
+          "note": "À flanc de colline, des ruelles en labyrinthe et des maisons peintes de couleurs vives, rénovées avec des artistes depuis 2009. On le surnomme le « Machu Picchu de Busan »."
         },
         {
           "name": "Le marché aux poissons de Jagalchi",
-          "note": "Tu choisis ton poisson, et on te le cuisine à l'étage. Difficile de faire plus frais."
+          "note": "Au bord du port de Nampo, le grand marché aux poissons, tenu en partie par les célèbres vendeuses, les « Jagalchi ajumma ». Le marché de Gukje est tout près."
         },
         {
           "name": "Le temple Haedong Yonggungsa",
-          "note": "Un temple posé sur les rochers au bord de la mer, face aux vagues."
+          "note": "L'un des rares temples coréens posés au bord de la mer, à Gijang, à l'est de la ville. Pour l'anniversaire de Bouddha, il se pare de lanternes en papier."
+        },
+        {
+          "name": "Haeundae et l'île de Dongbaek",
+          "note": "La plage la plus célèbre de Busan, bordée d'une promenade. À son extrémité sud, l'île de Dongbaek et son sentier entre camélias et pins."
         }
       ],
       "hidden": [
         {
-          "name": "Le Blueline Park",
-          "note": "Un petit train côtier panoramique, parfait pour en prendre plein les yeux le long de la mer."
+          "name": "Le village culturel de Huinnyeoul",
+          "note": "Sur l'île de Yeongdo, un ancien village de pêcheurs perché sur une falaise, où s'étaient réfugiés de nombreux déplacés de la guerre de Corée. Fresques et maisons rénovées face à la mer."
+        },
+        {
+          "name": "Le temple Beomeosa",
+          "note": "Sur les pentes du mont Geumjeong, au nord de la ville, l'un des grands temples de l'ordre Jogye. On peut y faire un séjour au temple et partager les repas des moines."
         }
       ],
-      "eat": "Un dwaeji gukbap (soupe de porc) bien chaud, et des fruits de mer.",
-      "getAround": "Métro ; train rapide KTX depuis Séoul (environ 2 h 30).",
-      "tip": "Dans les quartiers de sortie, garde toujours un œil sur ton verre.",
+      "eat": "Un dwaeji gukbap (soupe de porc et riz) bien chaud, né pendant la guerre de Corée, et un milmyeon, des nouilles de blé froides en bouillon ou en sauce pimentée. Et des fruits de mer à Jagalchi.",
+      "getAround": "Métro à plusieurs lignes et nombreux bus, dont ceux de l'aéroport de Gimhae. Le KTX relie Séoul à la gare de Busan par la ligne Gyeongbu, et des ferries partent pour le Japon.",
+      "tip": "Le soir dans les quartiers de sortie, surveille ton verre et sors accompagné : France Diplomatie signale des cas de GHB en hausse à Busan.",
       "photo": {
         "src": "/images/destinations/coree-du-sud/busan.jpg",
         "alt": "Le temple Haedong Yonggungsa sur les rochers au bord de la mer, à Busan",
@@ -257,37 +275,46 @@
     },
     {
       "slug": "jeju",
+      "index": true,
       "name": "Jeju",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Une île volcanique pleine de surprises : cratères, tunnels de lave, plages et plongeuses traditionnelles haenyeo. Prévois une voiture pour en faire le tour à ton rythme.",
-      "sleep": "Sur la côte est ou sud ; une voiture est nécessaire.",
+      "summary": "Une île volcanique pleine de surprises : cratères, tunnels de lave, plages et plongeuses traditionnelles, les haenyeo. Prévois une voiture pour en faire le tour à ton rythme.",
+      "sleep": "À Jeju-si, au nord, près de l'aéroport, ou à Seogwipo, sur la côte sud, plus douce en hiver. Une voiture aide à rayonner sur l'île.",
       "see": [
         {
           "name": "Seongsan Ilchulbong",
-          "note": "Un cratère face à la mer, à voir au lever du soleil."
+          "note": "À la pointe est de l'île, un cône volcanique né de la mer, avec un cratère au sommet. Le « pic du Lever du soleil » est le lieu rêvé pour l'aube, surtout au premier jour de l'an."
         },
         {
           "name": "Le mont Hallasan",
-          "note": "Le plus haut sommet du pays. Certains sentiers se réservent, alors anticipe."
+          "note": "Le volcan au centre de l'île, protégé par un parc national. En montant, la végétation passe des plantes subtropicales aux plantes alpines."
         },
         {
           "name": "Le tunnel de lave de Manjanggul",
-          "note": "Classé à l'Unesco, il te plonge dans les entrailles du volcan."
+          "note": "Un long tunnel de lave classé à l'Unesco, sur la côte nord-est. On n'en visite qu'une partie, entre colonnes et stalactites de lave."
+        },
+        {
+          "name": "L'île d'Udo",
+          "note": "L'« île de la vache », à une courte traversée en ferry, avec ses plages, ses falaises et ses grottes marines. On y loue vélos et vélos électriques pour en faire le tour."
         }
       ],
       "hidden": [
         {
           "name": "Les sentiers Olle",
-          "note": "Une randonnée côtière découpée en étapes, à faire à ton rythme, la mer pour horizon."
+          "note": "Une randonnée côtière découpée en étapes, inspirée du chemin de Compostelle. En chemin, les bouées orange des haenyeo flottent sur la mer."
+        },
+        {
+          "name": "Le temple Gwaneumsa",
+          "note": "Un temple bouddhiste fondé à l'époque Goryeo, sur les pentes du Hallasan. À côté, un mémorial rend hommage aux victimes du soulèvement de Jeju de 1948 à 1950."
         }
       ],
-      "eat": "Le porc noir de Jeju et les mandarines de l'île.",
-      "getAround": "Vol depuis Séoul ou Busan, puis voiture (permis international) ou bus.",
-      "tip": "Pense au permis de conduire international si tu veux louer une voiture.",
+      "eat": "Le porc noir de Jeju, à la chair ferme, et le gamgyul, la mandarine de l'île. La viande de cheval est aussi une spécialité locale.",
+      "getAround": "Vol depuis Séoul (Gimpo) ou de nombreuses villes du pays vers l'aéroport international de Jeju, puis voiture de location, le moyen le plus courant sur l'île.",
+      "tip": "Pour louer une voiture, il faut un permis international : le permis français seul n'est pas accepté. De juillet à septembre, surveille la météo, c'est la saison des typhons.",
       "photo": {
         "src": "/images/destinations/coree-du-sud/jeju.jpg",
         "alt": "Le cône volcanique de Seongsan Ilchulbong au bord de la mer, sur l'île de Jeju",
@@ -300,26 +327,31 @@
     },
     {
       "slug": "gangwon",
+      "index": true,
       "name": "Le Gangwon (Seoraksan, Sokcho, Gangneung)",
       "nights": "2 à 3 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Des montagnes rocheuses qui tombent presque dans la mer de l'Est, des plages et des ports où sèche le calmar. En moins de deux heures de KTX depuis Séoul, la côte est offre une vraie respiration.",
+      "summary": "Des montagnes de granit qui tombent presque dans la mer de l'Est, des plages et des villages de pêcheurs. Le KTX file de Séoul à Gangneung : la côte est offre une vraie respiration.",
       "sleep": "À Sokcho, entre la mer et l'entrée du parc du Seoraksan, ou à Gangneung, près des plages et du lac de Gyeongpo.",
       "see": [
         {
           "name": "Le parc national du Seoraksan",
-          "note": "Une réserve de biosphère de l'UNESCO, au-dessus de Sokcho. Près de l'entrée principale, le grand Bouddha de bronze du temple Sinheungsa accueille les marcheurs."
+          "note": "Une réserve de biosphère de l'UNESCO, au-dessus de Sokcho. Sur ses pentes, le temple Sinheungsa et son grand Bouddha de bronze doré voient passer les marcheurs en route vers Ulsanbawi."
         },
         {
           "name": "Ulsanbawi",
-          "note": "Une formation rocheuse aux formes étonnantes, au cœur du Seoraksan. On y grimpe par un escalier de plus de huit cents marches."
+          "note": "Un massif de granit à six pics aux falaises presque verticales, l'une des grandes attractions du Seoraksan, au-dessus du temple Sinheungsa."
         },
         {
           "name": "Gangneung",
           "note": "Le lac de Gyeongpo et sa plage, le pavillon Gyeongpodae et Ojukheon, la maison natale de Shin Saimdang et de Yi I. Sans oublier la rue du café d'Anmok, au bord de la mer."
+        },
+        {
+          "name": "Le temple Naksansa",
+          "note": "Fondé par le moine Uisang en 671, à Yangyang, entre Sokcho et Gangneung. À l'ermitage Hongnyeonam, on voit les vagues à travers le plancher, et une grande statue de Gwaneum veille sur la mer."
         }
       ],
       "hidden": [
@@ -333,11 +365,12 @@
         }
       ],
       "eat": "L'abai sundae de Sokcho, du calmar farci de nouilles, de tofu et de légumes, et le tofu de Chodang, à Gangneung, caillé à l'eau de mer.",
-      "getAround": "Train rapide KTX depuis Séoul jusqu'à Gangneung, puis bus ou voiture le long de la côte jusqu'à Sokcho et l'entrée du Seoraksan.",
-      "tip": "Pour Ulsanbawi, prévois de bonnes chaussures et de l'eau : la fin du sentier compte des centaines de marches."
+      "getAround": "Train rapide KTX depuis Séoul jusqu'à Gangneung par la ligne Gyeonggang, puis bus ou voiture le long de la côte jusqu'à Sokcho et l'entrée du Seoraksan.",
+      "tip": "En montagne, surveille la météo : France Diplomatie rappelle que les fortes pluies causent crues subites et chutes de pierres, surtout pendant la saison des typhons."
     },
     {
       "slug": "jeonju",
+      "index": true,
       "name": "Jeonju",
       "nights": "1 à 2 nuits",
       "for": [
@@ -357,18 +390,26 @@
         },
         {
           "name": "La cathédrale de Jeondong",
-          "note": "Une église de style occidental achevée au début du XXe siècle, tout près du village hanok."
+          "note": "Une église de style romano-byzantin achevée en 1914, tout près du village hanok, à l'endroit où mourut le premier martyr catholique coréen."
+        },
+        {
+          "name": "La porte Pungnammun",
+          "note": "L'ancienne porte sud de l'enceinte de Jeonju, la seule qui subsiste. Elle est classée trésor national."
         }
       ],
       "hidden": [
         {
           "name": "Omokdae",
           "note": "Une butte à l'est du village, où Yi Seong-gye, le futur roi Taejo, donna un banquet. Belle vue sur les toits de tuiles."
+        },
+        {
+          "name": "Le Jeonju Hyanggyo",
+          "note": "Une ancienne école confucéenne fondée sous Goryeo, au XIVe siècle, avec son sanctuaire et sa salle d'étude, dans le village hanok."
         }
       ],
       "eat": "Le bibimbap de Jeonju, au riz cuit dans un bouillon de bœuf, garni de pousses de soja et de bœuf cru assaisonné. Et le kongnamul gukbap, une soupe de riz aux pousses de soja.",
-      "getAround": "Train rapide KTX depuis Séoul (gare de Yongsan) par la ligne Jeolla. Sur place, le village hanok se visite à pied.",
-      "tip": "Le village attire des millions de visiteurs chaque année : promène-toi tôt le matin ou le soir pour en profiter au calme."
+      "getAround": "Train rapide KTX depuis Séoul (gare de Yongsan) par la ligne Jeolla. Sur place, les sites sont proches les uns des autres : le village hanok se visite à pied.",
+      "tip": "Fin avril ou début mai, le festival international du film de Jeonju anime la ville pendant une semaine : réserve ton logement tôt."
     }
   ],
   "itineraries": [

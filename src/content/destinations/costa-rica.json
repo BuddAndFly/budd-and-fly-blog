@@ -128,37 +128,46 @@
   "cities": [
     {
       "slug": "la-fortuna",
+      "index": true,
       "name": "La Fortuna et le volcan Arenal",
       "nights": "2 à 3 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Un volcan parfaitement conique, des sources chaudes, des cascades et des ponts suspendus dans la forêt. Le Costa Rica en version concentrée, pour commencer en beauté.",
-      "sleep": "À La Fortuna, ou dans un lodge avec vue sur le volcan.",
+      "summary": "Un volcan conique, des sources chaudes, des cascades et des ponts suspendus dans la forêt. Le Costa Rica en version concentrée, pour commencer en beauté.",
+      "sleep": "À La Fortuna, à l'est du volcan, ou dans un lodge autour du parc national : certains ont leurs propres sources chaudes.",
       "see": [
         {
           "name": "Le parc national du volcan Arenal",
-          "note": "Des sentiers tracés sur les anciennes coulées de lave, le volcan en toile de fond."
+          "note": "Le volcan, en éruption de 1968 à 2010 et endormi depuis, trône au centre du parc. Les amateurs d'oiseaux y viennent nombreux, et le quetzal resplendissant y vit."
         },
         {
           "name": "La cascade de La Fortuna",
-          "note": "Une chute de 70 m en pleine jungle, et oui, tu peux t'y baigner."
+          "note": "Une haute chute d'eau en pleine forêt, née d'une éruption du Cerro Chato, le voisin endormi de l'Arenal."
         },
         {
           "name": "Les ponts suspendus",
-          "note": "Une balade au niveau de la canopée. Garde les jumelles à portée de main : les oiseaux sont là."
+          "note": "Parmi les sorties autour de La Fortuna, des ponts suspendus traversent la forêt. Garde les jumelles à portée de main : les oiseaux sont là."
+        },
+        {
+          "name": "Les sources chaudes",
+          "note": "Chauffées par le volcan, de nombreuses sources jaillissent autour de La Fortuna, souvent aménagées en bassins dans des complexes ou des hôtels."
         }
       ],
       "hidden": [
         {
           "name": "Le río Celeste",
-          "note": "Une rivière d'un bleu irréel, dans le parc du volcan Tenorio. On jurerait un filtre photo."
+          "note": "Dans le parc du volcan Tenorio, une rivière d'un bleu irréel : la couleur naît là où deux cours d'eau volcaniques se mêlent. Sources thermales et cascades jalonnent le parc."
+        },
+        {
+          "name": "Le lac Arenal",
+          "note": "Au pied du volcan, un lac agrandi par un barrage. De novembre à avril, ses vents réguliers attirent planchistes et kitesurfeurs à l'ouest ; kayak et paddle à l'est."
         }
       ],
-      "eat": "Le casado (riz, haricots, viande, banane plantain), à commander dans les sodas.",
-      "getAround": "Voiture ou navettes touristiques entre les régions.",
-      "tip": "Il existe des sources chaudes publiques gratuites, mais franchement, les bassins payants sont plus sûrs et mieux entretenus.",
+      "eat": "Le casado au déjeuner : riz et haricots côte à côte, viande ou poisson, salade et banane plantain. Dans les sodas, petites échoppes, des empanadas.",
+      "getAround": "Voiture de location, ou transport assuré par la plupart des agences d'excursions. Un petit aéroport, l'aéroport d'Arenal, est à l'est de la ville.",
+      "tip": "Ne laisse rien dans ta voiture de location, même sur les parkings des sites : France Diplomatie signale des vols fréquents, y compris dans les parcs nationaux.",
       "photo": {
         "src": "/images/destinations/costa-rica/la-fortuna.jpg",
         "alt": "Le volcan Arenal, près de La Fortuna",
@@ -171,37 +180,46 @@
     },
     {
       "slug": "monteverde",
+      "index": true,
       "name": "Monteverde",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Une forêt de nuages brumeuse, pleine d'orchidées, que tu traverses sur des ponts suspendus. Avec un peu de chance, tu y apercevras le quetzal resplendissant.",
-      "sleep": "À Santa Elena, le village au pied des réserves.",
+      "summary": "Une forêt de nuages brumeuse, pleine d'orchidées, que tu traverses sur des ponts suspendus. Avec un peu de chance, tu y apercevras le quetzal resplendissant, présent selon la saison.",
+      "sleep": "À Santa Elena, le village principal, ou à Cerro Plano et Monteverde, d'où partent les excursions vers les réserves.",
       "see": [
         {
-          "name": "La réserve de la forêt de nuages",
-          "note": "Pars tôt le matin avec un guide naturaliste, quand la brume flotte encore : c'est comme ça qu'on voit les animaux."
+          "name": "La réserve de la forêt de nuages de Monteverde",
+          "note": "Créée en 1972, elle protège une forêt de nuages en grande partie vierge, riche en orchidées. Des sentiers bien entretenus partent de l'entrée, et le quetzal y vit une partie de l'année."
         },
         {
-          "name": "Une visite nocturne",
-          "note": "Grenouilles, paresseux et tarentules, à la lampe frontale. Frissons garantis."
+          "name": "Les ponts suspendus et les tyroliennes",
+          "note": "Dans la réserve et autour, ponts suspendus et tyroliennes te font passer à hauteur de canopée. Accroche-toi et profite de la vue."
         },
         {
-          "name": "La tyrolienne",
-          "note": "L'une des plus longues du pays, au-dessus de la canopée. Accroche-toi et profite de la vue."
+          "name": "La Forêt éternelle des enfants",
+          "note": "À l'est de Monteverde, une réserve privée née d'une collecte d'écoliers suédois. Quetzals, paresseux et les six espèces de félins du pays y vivent."
+        },
+        {
+          "name": "L'histoire quaker de Monteverde",
+          "note": "Des quakers américains, pacifistes, fondent Monteverde en 1951 pour l'élevage laitier. Leur fromagerie date de 1952, et une partie de leurs terres est devenue réserve."
         }
       ],
       "hidden": [
         {
           "name": "La réserve de Santa Elena",
-          "note": "Moins fréquentée que Monteverde, et tout aussi belle. On a un faible pour elle."
+          "note": "Plus au nord, une forêt de nuages moins fréquentée que celle de Monteverde, avec une vue sur le volcan Arenal."
+        },
+        {
+          "name": "La réserve de Curi Cancha",
+          "note": "Juste avant l'entrée de la réserve de Monteverde, une réserve privée connue pour faciliter l'observation du quetzal, des toucans, des motmots et des paresseux."
         }
       ],
-      "eat": "Le café de la région et les fromages locaux.",
-      "getAround": "Route de montagne en partie non goudronnée : 4x4 recommandé. Navettes depuis La Fortuna.",
-      "tip": "Il fait frais et humide, même en saison sèche : glisse une veste imperméable dans ton sac.",
+      "eat": "Le fromage, héritage des fermes laitières des quakers, et le café cultivé dans la région.",
+      "getAround": "Les routes ne sont qu'en partie goudronnées et l'accès reste difficile. Sur place, un bus relie plusieurs fois par jour Santa Elena et Monteverde à la réserve.",
+      "tip": "Il fait frais et humide : la forêt baigne dans une ceinture de nuages presque permanente. Glisse une veste imperméable dans ton sac.",
       "photo": {
         "src": "/images/destinations/costa-rica/monteverde.jpg",
         "alt": "Un pont suspendu dans la forêt de nuages de Monteverde",
@@ -214,37 +232,46 @@
     },
     {
       "slug": "manuel-antonio",
+      "index": true,
       "name": "Manuel Antonio",
       "nights": "2 à 3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Un petit parc national où la jungle descend jusqu'aux plages et aux eaux calmes. Singes, paresseux et iguanes viennent te tenir compagnie.",
-      "sleep": "Sur la colline, entre Quepos et le parc.",
+      "summary": "Un petit parc national où la jungle descend jusqu'aux plages. Paresseux, singes et iguanes viennent te tenir compagnie.",
+      "sleep": "À Quepos, la porte d'entrée du parc, avec ses bars et restaurants, ou au village de Manuel Antonio.",
       "see": [
         {
           "name": "Le parc national Manuel Antonio",
-          "note": "Réservation en ligne obligatoire, et fermeture le mardi selon les règles en vigueur. Vérifie avant d'y aller."
+          "note": "Billets uniquement en ligne, avec une pièce d'identité, et fermeture le mardi. Ses sentiers, adaptés aux fauteuils roulants, mènent à des belvédères sur la mer."
         },
         {
           "name": "Les plages du parc",
-          "note": "Playa Manuel Antonio et Espadilla Sur, aux eaux calmes, au pied de la jungle. Parfait pour une baignade tranquille."
+          "note": "Playa Manuel Antonio et Espadilla Sur, reliées par un tombolo, une langue de sable, avec des bassins rocheux pour le snorkeling. Il y a des courants d'arrachement : sois prudent."
         },
         {
-          "name": "Une sortie en kayak dans la mangrove",
-          "note": "Au départ de Quepos, tu glisses en kayak entre les palétuviers."
+          "name": "Les singes et les paresseux",
+          "note": "Deux espèces de paresseux et trois des quatre espèces de singes du pays, dont le singe-écureuil, menacé. Iguanes, basilics et coatis complètent la troupe."
+        },
+        {
+          "name": "La Punta Catedral",
+          "note": "Depuis la plage d'Espadilla Sur, une randonnée mène au sommet de ce promontoire, face au Pacifique."
         }
       ],
       "hidden": [
         {
-          "name": "Uvita et la Queue de baleine",
-          "note": "Plus au sud, un banc de sable en forme de queue de baleine, et de vraies baleines à observer. Un joli clin d'œil."
+          "name": "L'île Damas",
+          "note": "Près de Quepos, des estuaires bordés de mangroves à parcourir en bateau ou en kayak : capucins, paresseux, caïmans et hérons."
+        },
+        {
+          "name": "Uvita",
+          "note": "Plus au sud, sur la baie Ballena, le point de départ des sorties d'observation des baleines à bosse, qui viennent du nord ou de l'Antarctique selon la saison."
         }
       ],
-      "eat": "Poissons et fruits de mer, à Quepos.",
-      "getAround": "Bus locaux entre Quepos et le parc ; voiture pour la côte.",
-      "tip": "Ne nourris pas les singes et garde un œil sur ton sac à la plage : ils sont aussi habiles que des pickpockets.",
+      "eat": "Le ceviche, du poisson cru mariné au citron avec coriandre et oignon, et le casado du midi, riz et haricots côte à côte.",
+      "getAround": "Depuis Quepos, la route 618 mène à l'entrée du parc. Une voiture permet de longer la côte vers Uvita.",
+      "tip": "Sur la plage, ne quitte pas tes affaires des yeux : France Diplomatie signale des vols fréquents, y compris dans les parcs nationaux.",
       "photo": {
         "src": "/images/destinations/costa-rica/manuel-antonio.jpg",
         "alt": "Une plage de Manuel Antonio",
@@ -257,37 +284,46 @@
     },
     {
       "slug": "tortuguero",
+      "index": true,
       "name": "Tortuguero",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Un village de la côte caraïbe qu'on rejoint seulement en bateau, entre canaux et forêt. Il est célèbre pour la ponte des tortues, un moment rare.",
+      "summary": "Un village de la côte caraïbe qu'on rejoint seulement en bateau ou en avion, entre canaux et forêt. Quatre espèces de tortues marines viennent pondre sur ses plages.",
       "sleep": "Dans le village, ou dans un lodge le long des canaux.",
       "see": [
         {
-          "name": "Les canaux en bateau ou en canoë",
-          "note": "Au lever du jour, en bateau ou en canoë, tu glisses au milieu des singes, des caïmans et des oiseaux."
+          "name": "Les canaux en bateau",
+          "note": "Surnommés « l'Amazonie du Costa Rica », les canaux traversent la forêt. En bateau, tu glisses au milieu des caïmans, des singes et des hérons."
         },
         {
           "name": "La ponte des tortues",
-          "note": "Surtout de juillet à octobre, la nuit, et uniquement avec un guide agréé. Un moment rare."
+          "note": "Tortues vertes, luths, imbriquées et caouannes pondent sur la plage. L'observation se fait avec un guide, sans lumière blanche ni flash."
         },
         {
-          "name": "Le sentier du parc national",
-          "note": "Un sentier entre la plage et la forêt, au son des vagues."
+          "name": "Les sentiers du parc national",
+          "note": "Depuis l'entrée de Cuatro Esquinas, au village, le sentier Gavilán file entre forêt et plage. Le parc a aussi trois sentiers aquatiques, à parcourir sur l'eau."
+        },
+        {
+          "name": "Le village de Tortuguero",
+          "note": "Sur une île de sable entre la rivière et la mer, un village qui vit de l'écotourisme. Plusieurs stations biologiques y étudient les tortues."
         }
       ],
       "hidden": [
         {
           "name": "Puerto Viejo et Cahuita",
-          "note": "Plus au sud, la culture afro-caribéenne et des plages bordées de jungle. Une autre ambiance, qu'on adore."
+          "note": "Plus au sud, la culture afro-caribéenne, les récifs coralliens du parc national de Cahuita à explorer au masque, et les plages entre Puerto Viejo et Manzanillo."
+        },
+        {
+          "name": "Le refuge de Gandoca-Manzanillo",
+          "note": "Au bout de la route côtière, après Manzanillo, des mangroves, une forêt inondée et des récifs. Lamantins et trois espèces de dauphins y vivent."
         }
       ],
-      "eat": "Le rice and beans au lait de coco, la spécialité caribéenne.",
-      "getAround": "Bus et bateau depuis La Pavona, ou transfert organisé depuis San José.",
-      "tip": "Pas de voiture ni de distributeur fiable sur place : arrive avec des espèces.",
+      "eat": "Le rice and beans, riz et haricots cuits au lait de coco, servi avec du poisson et de la banane plantain frite. En dessert, la noix de coco règne.",
+      "getAround": "Pas de route : bateau depuis La Pavona au nord ou Moín au sud, ou petit avion jusqu'à la piste du village.",
+      "tip": "La mer est dangereuse ici, avec une forte houle et des courants puissants : évite de t'y baigner. Et pendant la ponte, ni lampe blanche ni flash.",
       "photo": {
         "src": "/images/destinations/costa-rica/tortuguero.jpg",
         "alt": "Un martin-pêcheur vert-et-roux, à Tortuguero",
@@ -300,31 +336,45 @@
     },
     {
       "slug": "osa",
+      "index": true,
       "name": "La péninsule d'Osa (Corcovado)",
       "nights": "3 nuits",
       "for": [
         "avantgardiste"
       ],
-      "summary": "L'un des endroits les plus riches en biodiversité de la planète, où vivent tapirs, aras rouges et quatre espèces de singes. Le bout du monde version nature, sauvage et préservé.",
-      "sleep": "À Puerto Jiménez ou Bahía Drake, dans des lodges en bord de jungle.",
+      "summary": "Une péninsule sauvage, où le parc du Corcovado abrite tapirs, aras rouges, jaguars et les quatre espèces de singes du pays. Le bout du monde version nature, sauvage et préservé.",
+      "sleep": "À Puerto Jiménez, au bord du Golfo Dulce, ou à Bahía Drake, où la plupart des écolodges bordent la plage. Dans le parc, on dort dans les stations de gardes.",
       "see": [
         {
           "name": "Le parc national du Corcovado",
-          "note": "Un guide agréé est obligatoire pour toute visite, et c'est tant mieux : il t'aide à repérer la faune."
+          "note": "Un guide certifié est obligatoire pour toute visite. Une piste longe la côte, une autre file vers l'intérieur, avec la station Sirena au croisement. Certaines zones ferment en saison humide."
         },
         {
           "name": "L'île du Caño",
-          "note": "Plongée et snorkeling au départ de Bahía Drake, pour explorer les fonds."
+          "note": "Une réserve biologique au large, pour le snorkeling et la plongée au départ de Bahía Drake : coraux, raies manta, dauphins et tortues. On y a trouvé des sphères de pierre précolombiennes."
         },
         {
-          "name": "Les plages sauvages",
-          "note": "Désertes et superbes, mais souvent dangereuses pour la baignade. On les admire depuis le sable."
+          "name": "La côte du Corcovado",
+          "note": "C'est le long du littoral qu'on voit le plus d'animaux : aras rouges, singes-araignées, coatis, pélicans. Quatre espèces de tortues marines pondent sur les plages."
+        },
+        {
+          "name": "Le Golfo Dulce",
+          "note": "Le golfe qui sépare la péninsule du continent, comparé à un fjord tropical. Baleines à bosse, dauphins et jeunes requins-marteaux y trouvent refuge."
         }
       ],
-      "hidden": [],
-      "eat": "Les lodges proposent généralement la pension complète.",
-      "getAround": "Petit avion depuis San José, ou longue route puis bateau.",
-      "tip": "La région est isolée : réserve tout à l'avance et garde une marge en cas de mauvaise météo.",
+      "hidden": [
+        {
+          "name": "Bahía Drake",
+          "note": "Une petite baie au nord de la péninsule, autour du village d'Agujitas, longtemps accessible seulement par la mer. Des criques et des rochers jusqu'à la limite du parc."
+        },
+        {
+          "name": "Le parc national Piedras Blancas",
+          "note": "Au nord-est du Golfo Dulce, une ancienne extension du Corcovado, reliée à lui par un corridor forestier. Il protège une forêt tropicale humide de plaine, un milieu très menacé."
+        }
+      ],
+      "eat": "Le casado, riz et haricots côte à côte avec viande ou poisson, et le ceviche, du poisson cru mariné au citron.",
+      "getAround": "Petit avion jusqu'aux aéroports de Puerto Jiménez ou de Bahía Drake. Pour Bahía Drake, la route, non goudronnée et coupée de rivières à gué, est déconseillée : viens en avion ou en bateau.",
+      "tip": "Dans le Corcovado, les rivières se traversent à gué : évite la marée haute, quand requins-bouledogues et crocodiles fréquentent l'embouchure du río Sirena.",
       "photo": {
         "src": "/images/destinations/costa-rica/osa.jpg",
         "alt": "La forêt tropicale du parc national de Corcovado",
@@ -337,6 +387,7 @@
     },
     {
       "slug": "guanacaste",
+      "index": true,
       "name": "Le Guanacaste (Tamarindo, Rincón de la Vieja)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -344,30 +395,38 @@
         "tous"
       ],
       "summary": "Des plages de surf baignées de soleil, une forêt sèche et un volcan qui fume au loin : le nord-ouest du pays a un tout autre visage. Parfait pour finir le voyage les pieds dans le sable, à deux pas de l'aéroport de Liberia.",
-      "sleep": "À Tamarindo ou à Playas del Coco pour la mer, et près de Liberia pour le volcan Rincón de la Vieja.",
+      "sleep": "À Tamarindo ou à Playas del Coco pour la mer, près de Liberia pour le volcan. Évite les locations isolées : France Diplomatie signale cambriolages et violences autour de Tamarindo.",
       "see": [
         {
           "name": "Tamarindo",
-          "note": "Le grand village de surf de la côte pacifique, sur la péninsule de Nicoya. Ses vagues conviennent aux débutants comme aux surfeurs confirmés."
+          "note": "La plus grande station balnéaire du Guanacaste, sur la péninsule de Nicoya. Un ancien village de pêcheurs devenu haut lieu du surf depuis le film The Endless Summer II."
         },
         {
           "name": "Le parc national Rincón de la Vieja",
-          "note": "Un volcan actif, des fumerolles, des mares de boue bouillonnante et des cascades. Le parc fait partie de l'aire de conservation du Guanacaste, classée par l'UNESCO."
+          "note": "Des volcans, des fumerolles et des geysers, dans l'aire de conservation du Guanacaste, classée par l'UNESCO. Le volcan entre souvent en éruption : renseigne-toi sur les zones ouvertes."
         },
         {
-          "name": "Playa Grande et les tortues luth",
-          "note": "Juste au nord de Tamarindo, de l'autre côté de l'estuaire, le parc marin Las Baulas protège une grande plage de ponte de la tortue luth, une espèce menacée."
+          "name": "Playa Grande et les tortues luths",
+          "note": "Juste au nord de Tamarindo, de l'autre côté de l'estuaire, le parc marin Las Baulas protège une grande plage de ponte de la tortue luth. Les femelles y viennent surtout d'octobre à mai."
+        },
+        {
+          "name": "Le parc national Palo Verde",
+          "note": "Dans la vallée du Tempisque, marais et forêt tropicale sèche. En saison sèche, les oiseaux y affluent : spatules rosées, jabirus, ibis blancs et aras rouges."
         }
       ],
       "hidden": [
         {
           "name": "Le parc national Santa Rosa",
-          "note": "Une forêt tropicale sèche, des savanes et des mangroves. C'est aussi un haut lieu de l'histoire du pays : la bataille de Santa Rosa s'y est jouée en 1856, autour de La Casona."
+          "note": "Une forêt tropicale sèche classée à l'UNESCO, au nord de Liberia. C'est aussi un haut lieu de l'histoire du pays : en 1856, on y a battu les flibustiers de William Walker, autour de La Casona."
+        },
+        {
+          "name": "Le parc national Barra Honda",
+          "note": "Des grottes calcaires sous le pic de Barra Honda, près du fleuve Tempisque, avec stalactites et colonnes. Des restes précolombiens ont été trouvés dans la grotte Nicoa."
         }
       ],
       "eat": "Le gallo pinto, le plat national, au petit-déjeuner avec des œufs. Au Guanacaste, le maïs règne aussi sur les desserts et parfume l'horchata, à la cannelle.",
       "getAround": "Vol vers l'aéroport international de Liberia, puis voiture : les plages et le parc Rincón de la Vieja sont à portée de route.",
-      "tip": "La saison sèche, pendant notre hiver, attire beaucoup de monde sur ces plages : réserve ton hébergement tôt."
+      "tip": "Peu de plages sont surveillées et les courants sont dangereux sur toute la côte : renseigne-toi avant de te baigner, et ne laisse rien sans surveillance sur le sable."
     }
   ],
   "itineraries": [

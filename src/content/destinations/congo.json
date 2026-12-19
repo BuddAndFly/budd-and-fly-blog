@@ -119,70 +119,88 @@
   "cities": [
     {
       "slug": "brazzaville",
+      "index": true,
       "name": "Brazzaville",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "La capitale, posée au bord du fleuve Congo, avec Kinshasa juste en face sur l'autre rive. Viens-y pour le fleuve, ses rapides et les ateliers de peinture de Poto-Poto.",
-      "sleep": "Dans le centre.",
+      "summary": "La capitale, posée au bord du fleuve Congo, avec Kinshasa juste en face sur l'autre rive. Viens-y pour la basilique aux tuiles vertes, les rapides du fleuve et les peintres de Poto-Poto.",
+      "sleep": "Dans les quartiers du centre, où logent la plupart des voyageurs étrangers et où l'insécurité est faible selon France Diplomatie. Évite les quartiers excentrés la nuit.",
       "see": [
         {
-          "name": "La basilique Sainte-Anne",
-          "note": "Tu la repères de loin, à son toit de tuiles vertes."
+          "name": "La basilique Sainte-Anne-du-Congo",
+          "note": "Entre la Plaine et Poto-Poto, l'œuvre de l'architecte Roger Erell, consacrée en 1949. Repère son toit de tuiles vertes en céramique et ses arcs en ogive très pointus, inspirés des fers de lance."
+        },
+        {
+          "name": "La cathédrale du Sacré-Cœur",
+          "note": "Consacrée en 1894 sur la butte de l'Aiglon, au cœur de la ville. Autour, l'ancienne mission garde un bel ensemble colonial, dont le palais épiscopal."
         },
         {
           "name": "Le mémorial Pierre-Savorgnan-de-Brazza",
-          "note": "Au bord du fleuve, pour une halte face à l'eau."
+          "note": "Un mausolée de marbre inauguré en 2006, avec une grande statue de l'explorateur et un musée. Brazza et sa famille reposent dans la crypte. Le monument reste contesté, à cause du passé colonial."
         },
         {
-          "name": "Les rapides du Congo",
-          "note": "Au sud de la ville, là où le fleuve s'emballe."
+          "name": "L'école de peinture de Poto-Poto",
+          "note": "Fondée en 1951 par Pierre Lods, elle a fait naître le style Miké, ses petits personnages élancés. Les peintres y travaillent en coopérative et signent toujours PPP."
         }
       ],
       "hidden": [
         {
-          "name": "Les ateliers de peinture de Poto-Poto",
-          "note": "Une école de peinture réputée, où pousser la porte des ateliers et voir naître les toiles."
+          "name": "Les rapides du Congo",
+          "note": "À l'ouest de la ville, là où la rivière Djoué rejoint le fleuve, commencent les chutes Livingstone. Le site est une zone humide protégée. Admire-les depuis la rive, sans jamais t'y baigner."
+        },
+        {
+          "name": "Le marché du Plateau",
+          "note": "Sous sa halle de l'avenue De Gaulle depuis 1938, un marché très animé, entouré d'anciens édifices coloniaux. Pour prendre le pouls du centre-ville."
         }
       ],
-      "eat": "Du poisson braisé et du saka-saka, à base de feuilles de manioc.",
-      "getAround": "Taxi.",
-      "tip": "Range ton appareil devant les bâtiments officiels : pas de photo."
+      "eat": "Le saka-saka, le plat national : des feuilles de manioc pilées avec du poisson fumé, de la pâte d'arachide et de l'huile de palme, servi avec du foufou ou des bananes plantains. Et la chikwangue, le pain de manioc.",
+      "getAround": "Des taxis partout en ville, verts avec le toit blanc, et des taxis collectifs sur certains trajets. Entre les villes, roule de jour et évite les transports en commun, comme le conseille France Diplomatie.",
+      "tip": "Les photos des ports, ponts, points de contrôle et bâtiments officiels sont interdites. Et ne te baigne jamais dans les rapides du fleuve, très dangereux."
     },
     {
       "slug": "pointe-noire",
+      "index": true,
       "name": "Pointe-Noire",
       "nights": "2 nuits",
       "for": [
         "souvenirs"
       ],
-      "summary": "La ville côtière, entre plages et océan, avec pas loin les gorges de Diosso et leur canyon de terre rouge. L'étape pour prendre l'air au bord de la mer.",
-      "sleep": "En bord de mer.",
+      "summary": "La capitale économique du pays, au bord de l'Atlantique, au bout du chemin de fer Congo-Océan. Juste au nord, les gorges de Diosso et la baie de Loango racontent l'ancien royaume de Loango et la mémoire de la traite.",
+      "sleep": "Dans le centre-ville, où la criminalité est limitée selon France Diplomatie. Reste vigilant sur le front de mer et dans les quartiers périphériques.",
       "see": [
         {
-          "name": "Les plages de la côte",
-          "note": "Pour la baignade, tout dépend des courants. Pour flâner sur le sable, aucune limite."
+          "name": "La gare de Pointe-Noire",
+          "note": "Au bout de l'avenue Charles-de-Gaulle, la grande artère de la ville, le terminus du chemin de fer Congo-Océan, inauguré en 1934. Un bâtiment remarquable, repère du centre."
         },
         {
           "name": "Les gorges de Diosso",
-          "note": "Un canyon de terre rouge aux couleurs saisissantes."
+          "note": "Dans le Kouilou, au nord de la ville, de grands cirques creusés par les pluies dans la latérite rouge. On les compare parfois, toutes proportions gardées, au Grand Canyon."
         },
         {
-          "name": "Le marché Tié-Tié",
-          "note": "Pour prendre le pouls de la vie locale, au milieu de l'animation."
+          "name": "Le musée Mâ Loango de Diosso",
+          "note": "Dans l'ancien palais royal de Diosso, au nord de la ville, un musée national consacré au royaume de Loango : masques, statuettes, bijoux, outils et instruments de musique."
+        },
+        {
+          "name": "Le marché de Fond Tié-Tié",
+          "note": "Aussi appelé marché de la Liberté, l'un des plus grands de la ville, le long de la voie ferrée entre les arrondissements de Tié-Tié et de Ngoyo."
         }
       ],
       "hidden": [
         {
-          "name": "Le musée de Loango",
-          "note": "Un lieu de mémoire de la traite, fort et nécessaire."
+          "name": "L'ancien port d'embarquement des esclaves de Loango",
+          "note": "Près de Diosso, une double rangée de manguiers marque le dernier chemin des captifs vers la baie. Un lieu de mémoire de la traite, sur la liste indicative de l'Unesco."
+        },
+        {
+          "name": "Le parc national de Conkouati-Douli",
+          "note": "Au nord, vers le Gabon, un parc côtier de forêts, de lagunes et de mangroves, où pondent les tortues luths. Son cœur ne se visite qu'en visite guidée."
         }
       ],
-      "eat": "Des fruits de mer.",
-      "getAround": "Taxi ; vol depuis Brazzaville.",
-      "tip": "Avant de te baigner, renseigne-toi sur les courants.",
+      "eat": "Le moukalou, un bouillon de poisson au jus de coco et à la pâte d'arachide, ou le moboke, un ragoût de poisson aux légumes verts, avec du foufou de manioc.",
+      "getAround": "Taxis, bus et taxis collectifs en ville. Depuis Brazzaville, l'avion jusqu'à l'aéroport Agostinho-Neto : France Diplomatie déconseille les transports en commun entre les villes et la route de nuit.",
+      "tip": "Ne marche jamais sur la plage au-delà de l'ancien wharf, vers le sud, à toute heure. Ailleurs, la baignade peut être dangereuse et il n'y a pas de secours.",
       "photo": {
         "src": "/images/destinations/congo/pointe-noire.jpg",
         "alt": "L'église Notre-Dame-de-l'Assomption, à Pointe-Noire",
@@ -200,31 +218,31 @@
       "for": [
         "avantgardiste"
       ],
-      "summary": "Une forêt du bassin du Congo, réputée pour ses gorilles des plaines et ses clairières où passent les éléphants. Le genre d'endroit qui te reste en tête longtemps.",
-      "sleep": "En lodge dans le parc, au cœur de la forêt.",
+      "summary": "Une forêt du bassin du Congo, classée à l'Unesco, réputée pour ses gorilles des plaines et ses clairières où passent les éléphants. Le genre d'endroit qui te reste en tête longtemps.",
+      "sleep": "Dans l'un des lodges du parc, au cœur de la forêt.",
       "see": [
         {
-          "name": "Le pistage des gorilles",
-          "note": "Avec les guides du parc, sur les traces des gorilles."
-        },
-        {
           "name": "Les clairières (bais)",
-          "note": "Des éléphants de forêt et des buffles, à observer en silence."
+          "note": "Elles jouent un rôle clé pour la faune : éléphants de forêt, buffles, bongos, sitatungas et gorilles y viennent. À observer en silence."
         },
         {
-          "name": "Les rivières",
-          "note": "À parcourir en pirogue, au fil de l'eau."
+          "name": "Les gorilles et les autres primates",
+          "note": "Le parc abrite gorilles des plaines de l'Ouest, chimpanzés et de nombreux singes, comme le cercopithèque de Brazza et le colobe guéréza."
+        },
+        {
+          "name": "Les oiseaux",
+          "note": "Plusieurs centaines d'espèces recensées, du perroquet gris au martin-pêcheur géant en passant par les calaos. Le parc est une zone importante pour la conservation des oiseaux."
         }
       ],
       "hidden": [
         {
-          "name": "Les nuits en forêt",
-          "note": "Pour t'endormir avec, pour seule berceuse, les sons de la forêt tropicale."
+          "name": "Les savanes",
+          "note": "Entre les forêts, des savanes où vivent hyènes tachetées, léopards et servals."
         }
       ],
       "eat": "Les repas du lodge.",
-      "getAround": "Vol charter ou longue route, avec l'opérateur du parc.",
-      "tip": "Réserve longtemps à l'avance auprès de l'opérateur."
+      "getAround": "Le parc est au nord-ouest du pays, près de Mbomo. Organise l'accès avec les lodges ; par la route, roule de jour, en convoi d'au moins deux véhicules, comme le demande France Diplomatie.",
+      "tip": "En randonnée, ne t'éloigne jamais du groupe, surtout en forêt : France Diplomatie le rappelle. Et réserve les lodges longtemps à l'avance."
     }
   ],
   "itineraries": [
