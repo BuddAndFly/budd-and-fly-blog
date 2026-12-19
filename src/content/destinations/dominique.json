@@ -119,37 +119,46 @@
   "cities": [
     {
       "slug": "roseau",
+      "index": true,
       "name": "Roseau et le parc de Morne Trois Pitons",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "La capitale, et surtout un parc national classé à l'Unesco, avec ses lacs volcaniques, ses cascades jumelles et sa forêt luxuriante. Prépare tes chaussures de marche.",
-      "sleep": "À Roseau ou dans la vallée.",
+      "summary": "Une capitale aux styles coloniaux français et anglais, et surtout un parc national classé à l'Unesco, avec son lac qui bouillonne, ses cascades et sa forêt tropicale. Prépare tes chaussures de marche.",
+      "sleep": "À Roseau, sur la côte ouest, pour les services, ou dans la vallée de Roseau, près de Trafalgar et de Wotten Waven, au pied du parc national.",
       "see": [
         {
           "name": "Le Boiling Lake",
-          "note": "Une rando exigeante, et au bout, un lac qui bouillonne. Rien que ça."
+          "note": "Une fumerolle inondée, le deuxième plus grand lac bouillant du monde. Le sentier part de Laudat, près de Titou Gorge, et traverse la vallée de la Désolation : une longue rando exigeante."
         },
         {
           "name": "Les chutes de Trafalgar",
-          "note": "Deux cascades jumelles, côte à côte, au cœur de la forêt."
+          "note": "Deux cascades côte à côte, dans le parc national de Morne Trois Pitons, au-dessus du village de Trafalgar, au nord-est de Roseau."
+        },
+        {
+          "name": "Emerald Pool",
+          "note": "L'une des cascades les plus célèbres du parc : une chute d'une douzaine de mètres qui plonge dans un bassin, au milieu de la forêt."
         },
         {
           "name": "Champagne Reef",
-          "note": "Du snorkeling au milieu des bulles volcaniques. Comme nager dans une coupe de champagne."
+          "note": "Au nord de la réserve marine de Soufrière-Scotts Head, des bulles volcaniques montent du fond de la mer. Comme nager dans une coupe de champagne."
         }
       ],
       "hidden": [
         {
           "name": "Les sources chaudes de Wotten Waven",
-          "note": "Des bassins d'eau chaude pour détendre tes jambes après la rando. Le bonheur."
+          "note": "Dans la vallée de Roseau, un village connu pour ses sources chaudes sulfureuses et ses bains de boue. De quoi détendre tes jambes après la rando."
+        },
+        {
+          "name": "Scotts Head",
+          "note": "Au sud-ouest, un village de pêcheurs au pied d'une presqu'île où se rejoignent l'Atlantique et la mer des Caraïbes. Au sommet, un petit phare et les ruines du fort Cachacrou."
         }
       ],
-      "eat": "Des accras et un callaloo.",
-      "getAround": "Voiture avec chauffeur ou location ; minibus.",
-      "tip": "Pour le Boiling Lake, prends un guide : ce n'est pas une balade du dimanche.",
+      "eat": "Le callaloo, soupe de feuilles vertes au lait de coco devenue plat national, le bake and saltfish, beignet et morue salée, au petit déjeuner, et un fish broth, bouillon de poisson aux légumes.",
+      "getAround": "Voiture avec chauffeur ou location, de préférence un 4x4 comme le conseille France Diplomatie, ou minibus. Roseau a l'aéroport de Canefield, et un ferry la relie à la Guadeloupe et à la Martinique.",
+      "tip": "Pour le Boiling Lake, prends un guide professionnel et ne randonne jamais seul, comme le recommande France Diplomatie. De juin à fin novembre, garde un œil sur les ouragans.",
       "photo": {
         "src": "/images/destinations/dominique/roseau.jpg",
         "alt": "Les chutes jumelles de Trafalgar dans la forêt de la Dominique",
@@ -162,37 +171,46 @@
     },
     {
       "slug": "portsmouth",
+      "index": true,
       "name": "Portsmouth et le nord",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Le nord de l'île, avec l'Indian River bordée de végétation tropicale et le parc de Cabrits. Plus calme, et pas moins beau.",
-      "sleep": "À Portsmouth.",
+      "summary": "Le nord de l'île, avec l'Indian River, la rivière la plus large du pays, la presqu'île volcanique des Cabrits et le plus haut sommet de la Dominique. Plus calme, et pas moins beau.",
+      "sleep": "À Portsmouth, sur la baie de Prince Rupert, ou près du parc national des Cabrits, juste au nord de la ville.",
       "see": [
         {
           "name": "L'Indian River",
-          "note": "En barque, avec un guide, au fil de l'eau et sous la végétation tropicale."
+          "note": "La rivière la plus large de la Dominique, entre Portsmouth et Glanvillia, à remonter en barque. Des scènes de Pirates des Caraïbes y ont été tournées."
         },
         {
           "name": "Le fort Shirley (Cabrits)",
-          "note": "Un fort posé sur une presqu'île, face à la mer."
+          "note": "Sur une presqu'île au nord de Portsmouth, un ancien volcan aux deux sommets. Un sentier mène au fort, garnison britannique du XVIIIe siècle restaurée à partir de 1982, puis aux deux pitons."
         },
         {
-          "name": "Les plages du nord",
-          "note": "Plus calmes, pour souffler entre deux randos."
+          "name": "Le morne Diablotins",
+          "note": "Le plus haut sommet de l'île, à une dizaine de kilomètres au sud-est de Portsmouth. Son ascension se fait au cœur du parc national qui porte son nom."
+        },
+        {
+          "name": "La baie de Prince Rupert",
+          "note": "La grande baie de Portsmouth. Entre elle et la baie de Toucari, la zone marine protégée des Cabrits abrite des récifs de corail, à explorer en plongée."
         }
       ],
       "hidden": [
         {
           "name": "Le sentier Waitukubuli",
-          "note": "Le grand sentier de rando de l'île, à parcourir par étapes."
+          "note": "Le grand sentier de l'île, découpé en quatorze tronçons, de Scotts Head au sud jusqu'aux Cabrits, où il se termine. À parcourir par étapes."
+        },
+        {
+          "name": "Le sentier Syndicate",
+          "note": "Une courte boucle en forêt dans le parc national du Morne Diablotins, créé pour protéger l'habitat du sisserou, l'oiseau national menacé, et du jaco, deux perroquets."
         }
       ],
-      "eat": "Du poisson grillé.",
-      "getAround": "Voiture ou minibus.",
-      "tip": "Les routes tournent beaucoup : prévois large pour chaque trajet.",
+      "eat": "Un fish broth, bouillon de poisson et de légumes, ou un green fig and saltfish, bananes vertes et morue salée. Et un jus de fruit de la passion ou de goyave pour accompagner.",
+      "getAround": "Voiture, de préférence un 4x4 comme le conseille France Diplomatie, ou minibus. L'aéroport Douglas-Charles se trouve dans le nord de l'île.",
+      "tip": "Méfie-toi des courants, forts surtout sur la côte est : toutes les plages n'ont pas de surveillance. Évite les plages désertes et les zones isolées la nuit.",
       "photo": {
         "src": "/images/destinations/dominique/portsmouth.jpg",
         "alt": "L'Indian River bordée de végétation tropicale, près de Portsmouth",

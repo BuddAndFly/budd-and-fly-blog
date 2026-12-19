@@ -118,37 +118,46 @@
   "cities": [
     {
       "slug": "djibouti-ville",
+      "index": true,
       "name": "Djibouti-ville",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "tous"
       ],
-      "summary": "Des arcades coloniales sur la place Menelik, des marchés qui sentent les épices et un port ouvert sur la mer. Le bon point de départ pour prendre le pouls du pays.",
-      "sleep": "Dans le centre.",
+      "summary": "Des arcades d'inspiration mauresque au centre-ville, une mosquée centenaire et des îles coralliennes au large, dans le golfe de Tadjourah. Le bon point de départ pour prendre le pouls du pays.",
+      "sleep": "Dans le centre-ville, autour de la place du 27-Juin, pour rejoindre à pied les arcades, le marché et la mosquée Hamoudi.",
       "see": [
         {
-          "name": "Le quartier historique",
-          "note": "La place Menelik et ses arcades, puis les marchés, pour t'imprégner de la ville."
+          "name": "La place du 27-Juin",
+          "note": "La grande place du centre-ville, bordée d'arcades d'inspiration mauresque. Le point de départ idéal pour flâner dans le cœur de la capitale."
         },
         {
           "name": "Le marché central",
-          "note": "Des épices et des tissus partout, un régal pour les yeux et le nez."
+          "note": "Au cœur de la ville, le grand marché de la capitale, pour voir Djibouti au quotidien."
+        },
+        {
+          "name": "La mosquée Hamoudi",
+          "note": "Bâtie au début du XXe siècle, c'est l'une des plus anciennes mosquées encore debout de la capitale. Son minaret domine la gare routière centrale."
         },
         {
           "name": "Les îles Moucha et Maskali",
-          "note": "Tu y vas en bateau, pour le snorkeling, masque sur le nez."
+          "note": "Dans le golfe de Tadjourah, à une heure de bateau environ, des îles bordées de mangroves et de jardins de corail, où croisent mérous et barracudas. Masque sur le nez."
         }
       ],
       "hidden": [
         {
           "name": "La plage de la Siesta",
-          "note": "Elle se savoure en fin de journée, quand la lumière s'adoucit."
+          "note": "Une plage de la ville, appréciée au lever du soleil."
+        },
+        {
+          "name": "Le théâtre des Salines",
+          "note": "Une arène en plein air ouverte en 1965, qui accueille pièces de théâtre et concerts. Jette un œil au programme."
         }
       ],
-      "eat": "Un skoudehkaris (riz épicé à l'agneau) et du poisson yéménite.",
-      "getAround": "Taxi.",
-      "tip": "Négocie toujours le prix du taxi avant de monter.",
+      "eat": "Le fah-fah, soupe de bœuf épicée surnommée soupe djiboutienne, le poisson à la yéménite, ouvert et cuit au four, le skoudehkaris, riz épicé à la viande, et des sambusas.",
+      "getAround": "En taxi, les taxis verts et blancs, ou en minibus. Le train vers Addis-Abeba part de la gare de Nagad, et des ferrys rejoignent Tadjourah et Obock.",
+      "tip": "Évite de circuler la nuit, et reste vigilant dans les lieux fréquentés : centre historique, abords du port, restaurants. Plus au sud, la route de Loyada est formellement déconseillée.",
       "photo": {
         "src": "/images/destinations/djibouti/djibouti-ville.jpg",
         "alt": "Un immeuble colonial à arcades sur la place Menelik, à Djibouti",
@@ -167,31 +176,35 @@
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Une banquise de sel sous le niveau de la mer et un golfe qui fourmille de vie marine. Deux paysages qui ne ressemblent à rien d'autre.",
-      "sleep": "En campement, ou à Tadjourah.",
+      "summary": "Un lac de sel à 155 mètres sous le niveau de la mer, le point le plus bas d'Afrique, et un golfe où passent les requins-baleines. Deux paysages qui ne ressemblent à rien d'autre.",
+      "sleep": "À Tadjourah, ou dans les campements officiels : ne bivouaque pas ailleurs, comme le recommande France Diplomatie.",
       "see": [
         {
           "name": "Le lac Assal",
-          "note": "Une banquise de sel blanc, sous le niveau de la mer, qui crisse sous tes pas. Oui, tu as bien lu."
+          "note": "À l'extrémité ouest du golfe, à environ 155 mètres sous le niveau de la mer, c'est le point le plus bas d'Afrique. Une plaine de sel blanc borde ses rives."
         },
         {
           "name": "Les requins-baleines",
-          "note": "Ils passent dans le golfe de novembre à février environ. Tu les approches avec un opérateur, un moment inoubliable."
+          "note": "Ils se rassemblent dans le golfe de Tadjourah, notamment dans la baie du Ghoubbet, d'octobre à février, avec un pic en novembre. Approche-les avec un opérateur reconnu."
         },
         {
           "name": "Tadjourah",
-          "note": "La ville blanche au bord du golfe, éclatante sous le soleil."
+          "note": "L'une des plus vieilles villes du pays, ancien siège des sultans afars, connue pour ses maisons blanchies à la chaux, ses mosquées et ses plages. Un ferry la relie à la capitale."
+        },
+        {
+          "name": "Le Ghoubbet al-Kharab",
+          "note": "Une baie profonde cernée de falaises, séparée du lac Assal par le volcan Ardoukôba. Au large de sa rive ouest, deux îlots volcaniques : les îles du Diable."
         }
       ],
       "hidden": [
         {
           "name": "La forêt du Day",
-          "note": "Une forêt d'altitude, chose rare dans le pays. Un air de fraîcheur inattendu."
+          "note": "Dans les monts Goda, près de Tadjourah, la plus grande forêt du pays, avec ses genévriers. C'est la région la plus arrosée de Djibouti."
         }
       ],
-      "eat": "Du poisson grillé.",
-      "getAround": "4x4 avec chauffeur ; bateau.",
-      "tip": "Emporte beaucoup d'eau, vraiment : autour du lac, la chaleur est extrême.",
+      "eat": "Du poisson grillé, et au petit déjeuner le lahoh, une galette fine et souple, avec un ragoût ou une soupe.",
+      "getAround": "En 4x4 avec chauffeur, à deux véhicules au minimum, comme le conseille France Diplomatie. Ferry de Djibouti-ville vers Tadjourah et Obock, bateau pour les requins-baleines.",
+      "tip": "Emporte au moins huit litres d'eau par jour et par personne hors des villes, ne roule jamais de nuit, et ne t'approche pas de la frontière érythréenne, formellement déconseillée.",
       "photo": {
         "src": "/images/destinations/djibouti/assal-tadjourah.jpg",
         "alt": "Randonneurs sur la croûte de sel blanc au bord du lac Assal",

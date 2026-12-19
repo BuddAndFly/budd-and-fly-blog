@@ -178,31 +178,45 @@
     },
     {
       "slug": "aarhus",
+      "index": true,
       "name": "Aarhus",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "Jeune et créative, la deuxième ville du pays abrite l'un des plus beaux musées d'art de Scandinavie, coiffé d'une passerelle arc-en-ciel. Une étape pleine d'idées.",
-      "sleep": "Dans le Latin Quarter, le vieux centre.",
+      "summary": "Jeune et créative, la deuxième ville du pays coiffe son musée d'art d'une passerelle arc-en-ciel et transforme ses anciens docks en quartier d'architecture contemporaine. Une étape pleine d'idées, au cœur du Jutland.",
+      "sleep": "Dans le Latin Quarter ou le centre (Midtbyen) pour tout faire à pied, ou à Aarhus Ø, sur les anciens docks, face à la baie.",
       "see": [
         {
           "name": "Le musée ARoS",
-          "note": "Monte sur le toit et fais le tour de sa passerelle circulaire : la ville en arc-en-ciel."
+          "note": "Sur son toit, Your rainbow panorama, l'œuvre d'Olafur Eliasson, est une passerelle circulaire aux vitres arc-en-ciel : la ville change de couleur à chaque pas."
         },
         {
           "name": "Den Gamle By",
-          "note": "Un musée en plein air fait de maisons anciennes, pour remonter le temps."
+          "note": "Un musée en plein air dans le Jardin botanique : des dizaines de maisons anciennes, surtout à colombages, venues de villes de tout le Danemark. Des figurants en costume d'époque l'animent."
         },
         {
-          "name": "Le front de mer d'Aarhus Ø",
-          "note": "De l'architecture contemporaine et un bain public dans le port. Tu oses le plongeon ?"
+          "name": "Le musée de Moesgaard",
+          "note": "Archéologie et ethnographie au sud de la ville, au milieu de la forêt de Marselisborg. Tu y croises l'homme de Grauballe, l'un des corps de tourbière les mieux conservés au monde."
+        },
+        {
+          "name": "Aarhus Ø et le bain du port",
+          "note": "Sur l'ancien port à conteneurs, des immeubles contemporains comme l'Iceberg (Isbjerget). Au bord de l'eau, le bain du port signé BIG, avec bassins et saunas. Tu oses le plongeon ?"
         }
       ],
-      "hidden": [],
-      "eat": "Aux halles gourmandes Aarhus Street Food.",
-      "getAround": "À pied et en tram ; train depuis Copenhague (3 h environ).",
+      "hidden": [
+        {
+          "name": "Le Latin Quarter (Latinerkvarteret)",
+          "note": "Le plus vieux quartier de la ville, autour de la place Pustervig Torv : ruelles anciennes, cafés, petites salles de concert, ateliers et galeries."
+        },
+        {
+          "name": "Le parc aux cerfs de Marselisborg",
+          "note": "Un enclos boisé au nord de la forêt de Marselisborg, où se promènent cerfs sika et chevreuils. Tu peux leur tendre une carotte ou une pomme, jamais de pain."
+        }
+      ],
+      "eat": "Des smørrebrød, tartines de pain de seigle au hareng mariné ou au pâté de foie, puis les cafés et restaurants du Latin Quarter pour la soirée.",
+      "getAround": "Le train relie Copenhague à Aarhus. Sur place, le centre se fait à pied, et le tramway léger (Letbane), le premier du pays, dessert la ville et file jusqu'à Odder et Grenå.",
       "tip": "Si tu voyages en famille, ajoute une journée à Legoland, à Billund.",
       "photo": {
         "src": "/images/destinations/danemark/aarhus.jpg",
@@ -216,30 +230,44 @@
     },
     {
       "slug": "odense",
+      "index": true,
       "name": "Odense",
       "nights": "1 nuit",
       "for": [
         "souvenirs"
       ],
-      "summary": "La ville natale de Hans Christian Andersen, sur l'île de Fionie, avec ses maisons basses et ses pavés. Un petit air de conte, forcément.",
-      "sleep": "Dans le centre historique.",
+      "summary": "La ville natale de Hans Christian Andersen, sur l'île de Fionie, où les maisons du conteur côtoient la cathédrale du saint patron du Danemark. Sur la ligne de train entre Copenhague et le Jutland, c'est l'escale parfaite.",
+      "sleep": "Dans le centre historique, près de la maison d'Andersen et de la cathédrale, ou près de la gare pour les trains vers Copenhague et Aarhus.",
       "see": [
         {
           "name": "La maison H. C. Andersen",
-          "note": "Un musée moderne et poétique, à l'image de ses contes."
+          "note": "Le musée dessiné par l'architecte japonais Kengo Kuma, ouvert en 2021. Il englobe la maison natale du conteur et une salle à coupole ornée de fresques."
         },
         {
-          "name": "Le vieux quartier",
-          "note": "Des maisons basses et des pavés, comme dans un livre d'images."
+          "name": "La maison d'enfance d'Andersen",
+          "note": "Une petite maison à colombages de la rue Munkemøllestræde, près de la cathédrale, où il a vécu de deux à quatorze ans. Un musée depuis 1930."
+        },
+        {
+          "name": "La cathédrale Saint-Canut",
+          "note": "Sous l'autel repose Knud (Canut), le saint patron du Danemark. Prends le temps d'admirer le grand triptyque sculpté par Claus Berg."
         },
         {
           "name": "Le château d'Egeskov",
-          "note": "Un château Renaissance posé sur l'eau, qui se reflète dans ses douves, à 30 minutes."
+          "note": "Un château Renaissance achevé en 1554, bâti sur pilotis dans un petit lac, près de Kværndrup, dans le sud de la Fionie. Autour : jardins, labyrinthes de haies et musées."
         }
       ],
-      "hidden": [],
-      "eat": "Des pâtisseries danoises (wienerbrød).",
-      "getAround": "Train entre Copenhague et Aarhus.",
+      "hidden": [
+        {
+          "name": "Den Fynske Landsby",
+          "note": "Un village-musée en plein air dans le quartier de Fruens Bøge : fermes à colombages, moulins, école, auberge et animaux de races danoises, comme du temps d'Andersen."
+        },
+        {
+          "name": "Le musée Carl Nielsen",
+          "note": "Consacré au compositeur et à sa femme, la sculptrice Anne Marie Carl-Nielsen. Tu y vois ses violons et son piano à queue."
+        }
+      ],
+      "eat": "Des wienerbrød, les viennoiseries danoises, et des frikadeller, boulettes de viande poêlées servies chaudes ou froides, souvent avec du chou blanc.",
+      "getAround": "Odense est sur la ligne de train entre Copenhague et le Jutland. En ville, le tramway léger (Letbane) relie la gare, l'université et l'hôpital.",
       "tip": "C'est l'étape parfaite pour couper la route entre Copenhague et Aarhus.",
       "photo": {
         "src": "/images/destinations/danemark/odense.jpg",
@@ -253,31 +281,45 @@
     },
     {
       "slug": "skagen",
+      "index": true,
       "name": "Skagen",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "La pointe nord du Danemark, là où les vagues de deux mers se rencontrent. Sa lumière a attiré des générations de peintres, et on comprend pourquoi.",
-      "sleep": "Dans les maisons jaunes du village.",
+      "summary": "La pointe nord du Danemark, là où le Skagerrak rencontre le Kattegat, entre dunes mouvantes et maisons jaunes aux toits rouges. Sa lumière a attiré les peintres de Skagen, et on comprend pourquoi.",
+      "sleep": "Dans le centre, parmi les maisons jaunes, ou à Gammel Skagen, le plus vieux quartier, à l'ouest, près de la plage de Nordstrand.",
       "see": [
         {
           "name": "Grenen",
-          "note": "La pointe où les vagues de deux mers viennent se heurter. Un spectacle fascinant."
+          "note": "Une longue langue de sable au nord-est de la ville, où les vagues du Skagerrak et du Kattegat se heurtent. Le banc de sable grandit encore."
         },
         {
           "name": "La dune mouvante de Råbjerg Mile",
-          "note": "Une dune qui avance de plusieurs mètres chaque année. Un paysage étonnant."
+          "note": "Entre Skagen et Frederikshavn, une immense dune de sable que le vent pousse vers le nord-est, jusqu'à 18 mètres par an."
         },
         {
           "name": "Le musée de Skagen",
-          "note": "Les peintres de la lumière du Nord, pour voir Skagen à travers leurs yeux."
+          "note": "Né en 1908 dans la salle à manger d'un hôtel du village, il réunit les toiles des peintres de Skagen, qui peignaient en plein air à la fin du XIXe siècle."
+        },
+        {
+          "name": "L'église ensablée (Den Tilsandede Kirke)",
+          "note": "Une église du XIVe siècle engloutie par le sable venu de Råbjerg Mile. Fermée en 1795, il n'en dépasse plus que la tour."
         }
       ],
-      "hidden": [],
-      "eat": "Des crevettes fraîches, tout droit du port.",
-      "getAround": "Train depuis Aarhus via Frederikshavn, puis vélo.",
+      "hidden": [
+        {
+          "name": "La maison des Ancher (Anchers Hus)",
+          "note": "La maison des peintres Anna et Michael Ancher, devenue musée en 1967. Elle garde une grande partie de son mobilier d'origine."
+        },
+        {
+          "name": "Le centre nature de Skagen Odde",
+          "note": "Dessiné par Jørn Utzon, l'architecte de l'opéra de Sydney, ce centre explore le sable, l'eau, le vent et la lumière, tout au bout de la presqu'île."
+        }
+      ],
+      "eat": "Du poisson frais, débarqué au port de pêche, où la criée se tient à l'aube. Et des smørrebrød aux crevettes, une garniture classique de la tartine danoise.",
+      "getAround": "En train jusqu'à Frederikshavn via Aalborg, puis la petite ligne de Skagen. Sur place, le vélo est très populaire : location et itinéraires balisés.",
       "tip": "Même si l'envie est là, ne te baigne pas à la pointe de Grenen : les courants y sont très dangereux.",
       "photo": {
         "src": "/images/destinations/danemark/skagen.jpg",
@@ -291,6 +333,7 @@
     },
     {
       "slug": "seeland-du-nord",
+      "index": true,
       "name": "Le Seeland du Nord (Helsingør, Hillerød, Roskilde)",
       "nights": "2 nuits",
       "for": [
@@ -302,7 +345,7 @@
       "see": [
         {
           "name": "Le château de Kronborg à Helsingør",
-          "note": "Classé par l'Unesco, il garde le point le plus étroit de l'Øresund. C'est l'Elseneur où Shakespeare a placé Hamlet."
+          "note": "Classé par l'Unesco, il garde le point le plus étroit de l'Øresund. C'est l'Elseneur où Shakespeare a placé Hamlet. Dans ses casemates dort la statue de Holger Danske."
         },
         {
           "name": "Le château de Frederiksborg à Hillerød",
@@ -310,17 +353,25 @@
         },
         {
           "name": "Roskilde, sa cathédrale et ses navires vikings",
-          "note": "La cathédrale, inscrite à l'Unesco, accueille les tombeaux des rois du Danemark. Au musée des Navires vikings, cinq bateaux du XIe siècle remarquablement conservés."
+          "note": "La cathédrale, inscrite à l'Unesco, accueille les tombeaux des rois du Danemark. Au musée des Navires vikings, cinq bateaux coulés vers 1070 dans le fjord pour barrer le passage."
+        },
+        {
+          "name": "Le palais de Fredensborg",
+          "note": "Le palais baroque de la famille royale, sur la rive du lac d'Esrum, où elle séjourne au printemps et à l'automne. Son parc est l'un des grands jardins historiques du pays."
         }
       ],
       "hidden": [
         {
           "name": "Le musée maritime du Danemark",
           "note": "Un musée creusé sous terre autour d'une ancienne cale sèche, tout près de Kronborg, pour ne pas gâcher la vue sur le château."
+        },
+        {
+          "name": "La vallée des Norvégiens (Nordmandsdalen)",
+          "note": "Dans le parc de Fredensborg, ouvert toute l'année, quelque soixante-dix statues de paysans et de pêcheurs norvégiens et féroïens."
         }
       ],
-      "eat": "Le smørrebrød, la tartine ouverte sur pain de seigle, garnie de hareng mariné ou de pâté de foie.",
-      "getAround": "En train depuis Copenhague vers Helsingør, Hillerød et Roskilde. Depuis Helsingør, le ferry traverse l'Øresund jusqu'à Helsingborg, en Suède.",
+      "eat": "Le smørrebrød, la tartine ouverte sur pain de seigle, garnie de hareng mariné ou de pâté de foie. Et pour le dessert, une rødgrød med fløde, compote de fruits rouges à la crème.",
+      "getAround": "En train depuis Copenhague vers Helsingør, Hillerød et Roskilde. Le petit train Lille Nord relie Hillerød, Fredensborg et Helsingør. Depuis Helsingør, un ferry traverse l'Øresund jusqu'à Helsingborg, en Suède.",
       "tip": "Tu peux tout faire en excursions d'une journée depuis Copenhague. Vérifie juste les dates du Roskilde Festival : des dizaines de milliers de festivaliers envahissent alors la ville."
     }
   ],
