@@ -23,7 +23,7 @@
   },
   "summary": "Le Laos se visite de novembre à mars, quand c'est sec et un peu plus frais. Le visa est obligatoire (en ligne, à l'arrivée ou à l'ambassade) et ton passeport doit être valable 6 mois après la sortie. Le pays est paisible mais en vigilance renforcée, car des munitions non explosées subsistent dans les campagnes. Luang Prabang, le Mékong et les 4 000 îles t'apprendront vite à ralentir.",
   "intro": [
-    "Le Laos t'apprend vite à ralentir. À Luang Prabang, l'ancienne capitale royale, les temples dorés aux toits superposés côtoient les maisons coloniales au confluent du Mékong. À Vang Vieng, les pitons karstiques se reflètent dans l'eau, et dans les 4 000 îles, le rythme devient très, très lent, entre hamacs, chutes grondantes et rares dauphins d'eau douce. « Bo pen nyang », pas de souci : la philosophie locale résume bien le voyage.",
+    "Le Laos t'apprend vite à ralentir. À Luang Prabang, l'ancienne capitale royale, les temples dorés aux toits superposés côtoient les maisons coloniales au confluent du Mékong. À Vang Vieng, les pitons karstiques se reflètent dans l'eau, et dans les 4 000 îles, le rythme devient très, très lent, entre hamacs et chutes grondantes. « Bo pen nyang », pas de souci : la philosophie locale résume bien le voyage.",
     "Pars de novembre à février, quand c'est sec et un peu plus frais ; mars et avril sont très chauds, et enfumés dans le nord. Le visa est obligatoire, en ligne, à l'ambassade ou à l'arrivée dans certains postes-frontières, et ton passeport doit être valable 6 mois après la sortie. Vérifie que ta date d'entrée est bien tamponnée. Le pays est en vigilance renforcée mais globalement sûr : évite la frontière birmane, et ne quitte pas les routes en campagne sans guide local, à cause des munitions non explosées.",
     "En dix jours, le Laos du nord enchaîne Vientiane, Vang Vieng en train rapide et Luang Prabang, avec ses temples, Kuang Si et Pak Ou. En quinze jours, tu descends jusqu'au plateau des Bolovens et aux 4 000 îles, via Paksé. Ce guide te donne, pour chaque étape, les lieux à voir, un coin plus secret, où dormir et quoi manger."
   ],
@@ -147,6 +147,7 @@
   "cities": [
     {
       "slug": "luang-prabang",
+      "index": true,
       "name": "Luang Prabang",
       "nights": "4 nuits",
       "for": [
@@ -155,32 +156,41 @@
       ],
       "summary": "L'ancienne capitale royale, avec ses temples dorés aux toits superposés et ses maisons coloniales au confluent du Mékong. On a bien du mal à en repartir.",
       "story": [
-        "Ancienne capitale royale, Luang Prabang aligne ses temples dorés aux toits superposés et ses maisons coloniales au confluent du Mékong. On a bien du mal à en repartir. Commence par le Vat Xieng Thong, le plus beau temple de la ville, avec ses toits superposés. Tout simplement. Puis monte au mont Phousi au coucher du soleil, et regarde le Mékong s'embraser à tes pieds.",
-        "À 30 km, les cascades de Kuang Si cachent des bassins turquoise, pour une baignade de rêve : prends ton maillot. Pour une autre sortie, glisse en bateau sur le Mékong jusqu'aux grottes de Pak Ou, où t'attendent des milliers de statues de Bouddha."
+        "Ancienne capitale royale posée entre le Mékong et la Nam Khan, la ville aligne temples dorés et maisons coloniales, au point qu'on a bien du mal à en repartir. Commence par le Vat Xieng Thong, bâti au XVIe siècle sous le roi Setthathirath : c'est l'un des monastères les plus importants du Laos, avec ses toits superposés qui descendent très bas et une mosaïque de verre en forme d'arbre de vie.",
+        "Le palais royal, construit pour le roi Sisavang Vong au début du XXe siècle, est devenu musée national après 1975 : on y voit le Phra Bang, statue de Bouddha d'or, d'argent et de bronze. En fin de journée, grimpe au mont Phousi, colline coiffée du stupa doré du Vat Chom Si, pour la vue sur la ville et les deux rivières. Et garde une journée pour les cascades de Kuang Si, à une trentaine de kilomètres au sud, où l'eau tombe sur le calcaire blanc dans des bassins turquoise.",
+        "Pour sortir des sentiers battus, remonte le Mékong pendant environ deux heures jusqu'aux grottes de Pak Ou, face à l'embouchure de la Nam Ou : des centaines de petites statues de Bouddha en bois y sont alignées sur les parois. Plus près, à 18 km au sud-est, les cascades de Tat Sae coulent sur des formations calcaires, entre les arbres, le long d'un affluent de la Nam Khan."
       ],
-      "sleep": "Sur la presqu'île historique.",
+      "sleep": "Sur la presqu'île historique, entre le Mékong et la Nam Khan, au cœur de la ville classée à l'Unesco : tout se fait à pied ou à vélo.",
       "see": [
         {
           "name": "Le Vat Xieng Thong",
-          "note": "Le plus beau temple de la ville, avec ses toits superposés. Tout simplement."
+          "note": "Bâti au XVIe siècle sous le roi Setthathirath, c'est l'un des monastères les plus importants du Laos. Ses toits superposés descendent très bas, et une mosaïque de verre y figure l'arbre de vie."
         },
         {
           "name": "Le mont Phousi",
-          "note": "Monte au coucher du soleil et regarde le Mékong s'embraser à tes pieds."
+          "note": "Une colline au cœur de la vieille ville, entre le Mékong et la Nam Khan, coiffée du stupa doré du Vat Chom Si. Monte en fin de journée pour la vue sur la ville et les rivières."
         },
         {
           "name": "Les cascades de Kuang Si",
-          "note": "Des bassins turquoise à 30 km, pour une baignade de rêve. Prends ton maillot."
+          "note": "À une trentaine de kilomètres au sud, l'eau tombe sur le calcaire blanc dans des bassins turquoise, au milieu des arbres. La sortie favorite des visiteurs."
+        },
+        {
+          "name": "Le palais royal (Haw Kham)",
+          "note": "Construit pour le roi Sisavang Vong au début du XXe siècle, il est devenu musée national après 1975. On y voit le Phra Bang, statue de Bouddha d'or, d'argent et de bronze."
         }
       ],
       "hidden": [
         {
           "name": "Les grottes de Pak Ou",
-          "note": "Des milliers de statues de Bouddha, qu'on rejoint en glissant en bateau sur le Mékong."
+          "note": "Deux grottes au bord du Mékong, à environ deux heures de remontée du fleuve, face à l'embouchure de la Nam Ou. Des centaines de petites statues de Bouddha en bois y sont alignées sur les parois."
+        },
+        {
+          "name": "Les cascades de Tat Sae",
+          "note": "À 18 km au sud-est de la ville, sur un affluent de la Nam Khan, elles coulent sur des formations calcaires, entre les arbres."
         }
       ],
-      "eat": "Le laap (salade de viande hachée), le riz gluant et les marchés de nuit.",
-      "getAround": "À pied ou à vélo ; train rapide depuis Vientiane.",
+      "eat": "Le laap (salade de viande hachée), le riz gluant et la salade de papaye verte, le trio du pays. Goûte aussi l'or lam, ragoût de légumes verts à la mode de Luang Prabang, et le kaipen, feuilles d'algues du Mékong séchées.",
+      "getAround": "À pied ou à vélo dans la vieille ville. La gare du train rapide, qui relie la ville à Vang Vieng et Vientiane, est à une quinzaine de kilomètres du centre, et l'aéroport à environ 4 km.",
       "tip": "La procession des moines à l'aube (tak bat) est un moment religieux : reste discret, à distance, et sans flash.",
       "photo": {
         "src": "/images/destinations/laos/luang-prabang.jpg",
@@ -194,6 +204,7 @@
     },
     {
       "slug": "vang-vieng",
+      "index": true,
       "name": "Vang Vieng",
       "nights": "2 nuits",
       "for": [
@@ -202,28 +213,42 @@
       ],
       "summary": "Des pitons karstiques qui se reflètent dans l'eau, des lagons bleus et des activités de plein air à la pelle. Le grand terrain de jeu du pays.",
       "story": [
-        "Des pitons karstiques qui se reflètent dans l'eau, des lagons bleus et des activités de plein air à la pelle : Vang Vieng est le grand terrain de jeu du pays. Commence par les lagons bleus, des bassins d'un bleu éclatant pour se baigner et se rafraîchir.",
-        "Prends ensuite un kayak sur la Nam Song : tu pagaies tranquillement au milieu des pains de sucre. On adore. Pour la vue, attaque la montée vers le point de vue de Nam Xay. Elle est raide, mais là-haut, le panorama sur les pitons est spectaculaire."
+        "Ici, les pitons karstiques se reflètent dans l'eau, les lagons sont bleus et le plein air se décline à la pelle : c'est le grand terrain de jeu du pays. Direction d'abord les lagons bleus, pour se baigner et plonger dans une eau d'un bleu éclatant, au pied de la grotte de Tham Phu Kham, qu'on rejoint en tuk-tuk.",
+        "Sur la Nam Song, kayak et descente en bouée sont les grandes activités, au milieu des pains de sucre ; à la saison des pluies, la rivière peut se changer en série de rapides. On adore. De l'autre côté d'un pont sur la rivière, au sud-ouest de la ville, la grotte de Tham Jang servit de refuge au début du XIXe siècle, et une source jaillit à l'intérieur. Pour la vue, grimpe jusqu'au point de vue du mont Nam Xay : la ville et ses pitons s'étalent à tes pieds.",
+        "Pour souffler, marche sur les passerelles de bois et de bambou qui enjambent les rizières, sur fond de reliefs karstiques. Et entre le centre et la route 13, jette un œil à l'ancienne piste d'aviation de la guerre du Vietnam, devenue un espace de loisirs."
       ],
-      "sleep": "Au bord de la rivière Nam Song.",
+      "sleep": "Au bord de la Nam Song, dans le centre, face aux pitons karstiques. La gare du train rapide dessert la ville.",
       "see": [
         {
           "name": "Les lagons bleus",
-          "note": "Des bassins d'un bleu éclatant pour se baigner et se rafraîchir."
+          "note": "Une eau d'un bleu éclatant pour se baigner et plonger, au pied de la grotte de Tham Phu Kham, qu'on rejoint en tuk-tuk."
         },
         {
           "name": "Le kayak sur la Nam Song",
-          "note": "Tu pagaies tranquillement au milieu des pains de sucre. On adore."
+          "note": "Kayak et descente en bouée (tubing) sont les grandes activités de la rivière, au milieu des pains de sucre. À la saison des pluies, elle peut se changer en série de rapides."
         },
         {
           "name": "Le point de vue de Nam Xay",
-          "note": "Une montée raide, mais là-haut, la vue sur les pitons est spectaculaire."
+          "note": "Du sommet du mont Nam Xay, la vue embrasse la ville et le paysage karstique qui l'entoure, au lever comme au coucher du soleil."
+        },
+        {
+          "name": "La grotte de Tham Jang",
+          "note": "Au sud-ouest de la ville, de l'autre côté d'un pont sur la Nam Song. Elle servit de refuge au début du XIXe siècle, et une source jaillit à l'intérieur."
         }
       ],
-      "hidden": [],
-      "eat": "Les restaurants au bord de la rivière.",
-      "getAround": "Train rapide, puis scooter ou vélo.",
-      "tip": "Pour les activités, choisis des prestataires sérieux : les accidents y sont fréquents.",
+      "hidden": [
+        {
+          "name": "Les rizières de Vang Vieng",
+          "note": "Des passerelles de bois et de bambou enjambent les rizières et les lagons, sur fond de pitons karstiques."
+        },
+        {
+          "name": "L'ancienne piste d'aviation",
+          "note": "Entre le centre et la route 13, la piste de la guerre du Vietnam sert aujourd'hui d'espace de loisirs."
+        }
+      ],
+      "eat": "Le riz gluant, le laap et la salade de papaye verte, à savourer au bord de la Nam Song.",
+      "getAround": "Train rapide sur la ligne Vientiane-Boten, puis à pied, à vélo ou en tuk-tuk. France Diplomatie déconseille fortement de louer un scooter ou une moto.",
+      "tip": "Des accidents graves sont régulièrement rapportés lors des activités (tyroliennes, tubing) : choisis des prestataires sérieux et vérifie leurs normes de sécurité.",
       "photo": {
         "src": "/images/destinations/laos/vang-vieng.jpg",
         "alt": "Les montagnes karstiques se reflétant dans l'eau, près de Vang Vieng",
@@ -236,41 +261,51 @@
     },
     {
       "slug": "4000-iles",
+      "index": true,
       "name": "Les 4 000 îles (Si Phan Don)",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Un archipel sur le Mékong, avec ses hamacs, ses chutes grondantes et ses rares dauphins d'eau douce. Le rythme ? Très, très lent, et c'est tout le charme.",
+      "summary": "Un archipel sur le Mékong, contre la frontière cambodgienne, entre chutes grondantes et vestiges du premier chemin de fer du pays. Le rythme ? Très, très lent, et c'est tout le charme.",
       "story": [
-        "Un archipel sur le Mékong, des hamacs, des chutes grondantes et de rares dauphins d'eau douce : dans les 4 000 îles, le rythme est très, très lent, et c'est tout le charme. Les chutes de Khone Phapheng, les plus larges d'Asie du Sud-Est, déroulent leurs rapides entre les rochers. Ça impressionne. Sur Don Khon, rejoins à vélo, au fil des chemins, les chutes de Li Phi.",
-        "Près de Champassak, le Vat Phou, temple khmer classé à l'Unesco, t'offre un voyage dans le temps. Et pour une belle parenthèse tout en verdure, monte sur le plateau des Bolovens, entre cascades et plantations de café."
+        "Sur le Mékong, contre la frontière cambodgienne, cet archipel vit à un rythme très, très lent, et c'est tout le charme. Le fleuve s'y brise sur les chutes de Khone Phapheng, une succession de rapides infranchissables : les plus grandes chutes d'Asie du Sud-Est. Ça impressionne. Sur Don Khon, rejoins à vélo les rapides de Tat Somphamit, qu'on appelle aussi chutes de Li Phi.",
+        "Les îles gardent la trace de la première voie ferrée du Laos, posée par les Français en 1893 pour contourner les chutes. Les rails ont disparu, mais tu suis l'ancien tracé à pied ou à vélo, jusqu'au viaduc et à la vieille locomotive de Ban Khon. Près de Champassak, le Vat Phou, ruine d'un temple khmer et hindou classé à l'Unesco, au pied du mont Phou Kao, t'offre un voyage dans le temps.",
+        "Pour changer d'air, pose-toi sur Don Khong, la plus grande île de l'archipel, entre villages de paysans et de pêcheurs comme Muang Khong et Muang Saen. Ou monte sur le plateau des Bolovens, où les Français ont introduit le café, cultivé autour de Paksong, et où t'attendent des cascades comme Tad Fane et Tad Lo."
       ],
-      "sleep": "Sur Don Det ou Don Khon.",
+      "sleep": "Sur Don Det ou Don Khon, deux îles reliées par un pont, ou sur Don Khong, la plus grande de l'archipel.",
       "see": [
         {
           "name": "Les chutes de Khone Phapheng",
-          "note": "Les chutes les plus larges d'Asie du Sud-Est, entre rapides et rochers. Ça impressionne."
+          "note": "Une succession de rapides infranchissables sur de multiples bras du Mékong : les plus grandes chutes d'Asie du Sud-Est. Ça impressionne."
         },
         {
           "name": "Les chutes de Li Phi",
-          "note": "Sur Don Khon, à rejoindre à vélo au fil des chemins."
+          "note": "Sur Don Khon, les rapides de Tat Somphamit, qu'on appelle aussi chutes de Li Phi. À rejoindre à vélo au fil des chemins."
         },
         {
           "name": "Le Vat Phou",
-          "note": "Un temple khmer classé à l'Unesco, près de Champassak. Un voyage dans le temps."
+          "note": "La ruine d'un temple khmer et hindou classé à l'Unesco, près de Champassak, au pied du mont Phou Kao. Un voyage dans le temps."
+        },
+        {
+          "name": "L'ancienne voie ferrée de Don Det et Don Khon",
+          "note": "Posée par les Français en 1893 pour contourner les chutes, c'était la première du Laos. Les rails ont disparu, mais on suit le tracé à pied ou à vélo jusqu'au viaduc et à la locomotive de Ban Khon."
         }
       ],
       "hidden": [
         {
           "name": "Le plateau des Bolovens",
-          "note": "Des cascades et des plantations de café, pour une belle parenthèse tout en verdure."
+          "note": "Les Français y ont introduit le café, cultivé autour de Paksong. Des cascades comme Tad Fane et Tad Lo en font une belle parenthèse tout en verdure."
+        },
+        {
+          "name": "Don Khong",
+          "note": "La plus grande île de l'archipel, avec ses villages de paysans et de pêcheurs, comme Muang Khong et Muang Saen."
         }
       ],
-      "eat": "Le poisson du Mékong grillé.",
-      "getAround": "Vol vers Paksé, puis bus et bateau.",
-      "tip": "Un vélo suffit pour faire le tour de Don Det et de Don Khon.",
+      "eat": "Le poisson du Mékong, grillé (ping pa) ou cuit à la vapeur dans une feuille de bananier (mok pa), et le café du plateau des Bolovens.",
+      "getAround": "Vol vers Paksé, la grande ville la plus proche, puis bus et bateau. Sur Don Det et Don Khon, à pied ou à vélo par l'ancien tracé du chemin de fer.",
+      "tip": "Un vélo suffit pour faire le tour de Don Det et de Don Khon, en suivant l'ancienne voie ferrée.",
       "photo": {
         "src": "/images/destinations/laos/4000-iles.jpg",
         "alt": "Les rapides et les rochers des chutes de Khone Phapheng, dans les 4 000 îles",
@@ -283,6 +318,7 @@
     },
     {
       "slug": "vientiane",
+      "index": true,
       "name": "Vientiane",
       "nights": "2 nuits",
       "for": [
@@ -291,71 +327,89 @@
       ],
       "summary": "Un stupa doré, des temples tranquilles et le Mékong qui file vers la Thaïlande. Une capitale à taille humaine, au bord du fleuve, idéale pour commencer ou finir ton voyage au Laos.",
       "story": [
-        "Un stupa doré, des temples tranquilles et le Mékong qui file vers la Thaïlande : Vientiane est une capitale à taille humaine, idéale pour commencer ou finir ton voyage. Le Pha That Luang, grand stupa doré de la ville, contiendrait une relique du Bouddha : c'est l'un des symboles du pays.",
-        "Deux temples voisins t'attendent ensuite : le Vat Si Saket, et le Ho Phra Keo, qui abritait autrefois le Bouddha d'émeraude et qui est devenu un musée. Au bout de l'avenue Lane Xang, le Patuxai, monument commémoratif bâti dans les années soixante, se grimpe jusqu'au sommet pour la vue sur la ville.",
-        "Au sud de la ville, le parc des Bouddhas réunit des statues bouddhistes et hindoues dans un jardin un peu étrange et très photogénique. Un détour qui change des temples du centre."
+        "Un stupa doré, des temples tranquilles et le Mékong qui file vers la Thaïlande : voilà une capitale à taille humaine, idéale pour commencer ou finir ton voyage. Le Pha That Luang, grand stupa couvert d'or, abriterait une relique du Bouddha, et c'est l'un des symboles nationaux du Laos.",
+        "Le Vat Si Saket, bâti en 1818, aligne plus de deux mille petits bouddhas dans son cloître ; juste à côté, le Ho Phra Keo, qui abrita le Bouddha d'émeraude, est devenu un musée d'art religieux. Le Vat Si Muang, élevé au XVIe siècle au temps du royaume de Lane Xang, garde devant lui la statue du roi Sisavang Vong. Au bout de l'avenue Lane Xang, grimpe enfin les escaliers du Patuxai, monument aux combattants de l'indépendance, pour la vue sur la ville.",
+        "Pour un détour hors du centre, file à environ 25 km au sud-est, au bord du Mékong : le parc des Bouddhas réunit plus de deux cents statues bouddhistes et hindoues, et une énorme citrouille où l'on entre par une bouche de démon pour grimper jusqu'au sommet. En ville, cherche aussi le That Dam, le « stupa noir », au milieu d'un rond-point, bâti aux premiers temps du royaume de Lane Xang."
       ],
       "sleep": "Dans le centre, près des berges du Mékong, pour faire les temples à pied ou à vélo.",
       "see": [
         {
           "name": "Le Pha That Luang",
-          "note": "Le grand stupa doré de la ville, qui contiendrait une relique du Bouddha. C'est l'un des symboles du pays."
+          "note": "Le grand stupa couvert d'or de la ville, qui abriterait une relique du Bouddha. C'est l'un des symboles nationaux du Laos."
         },
         {
           "name": "Le Vat Si Saket et le Ho Phra Keo",
-          "note": "Deux temples voisins : le Vat Si Saket, et le Ho Phra Keo, qui abritait autrefois le Bouddha d'émeraude et qui est devenu un musée."
+          "note": "Le Vat Si Saket, bâti en 1818, aligne plus de deux mille petits bouddhas dans son cloître. Juste à côté, le Ho Phra Keo, qui abrita le Bouddha d'émeraude, est devenu un musée d'art religieux."
         },
         {
           "name": "Le Patuxai",
-          "note": "Un monument commémoratif bâti dans les années soixante, au bout de l'avenue Lane Xang. Monte au sommet pour la vue sur la ville."
+          "note": "Un monument dédié aux combattants de l'indépendance, achevé en 1968 sur l'avenue Lane Xang. Des escaliers mènent au sommet, pour la vue sur la ville."
+        },
+        {
+          "name": "Le Vat Si Muang",
+          "note": "Un temple élevé au XVIe siècle, au temps du royaume de Lane Xang, avec devant lui la statue du roi Sisavang Vong."
         }
       ],
       "hidden": [
         {
           "name": "Le parc des Bouddhas",
-          "note": "Au sud de la ville, un jardin peuplé de statues bouddhistes et hindoues, un peu étrange et très photogénique."
+          "note": "À environ 25 km au sud-est, au bord du Mékong, plus de deux cents statues bouddhistes et hindoues. On entre dans une énorme citrouille par une bouche de démon pour grimper au sommet."
+        },
+        {
+          "name": "Le That Dam",
+          "note": "Le « stupa noir », au milieu d'un rond-point du centre, bâti aux premiers temps du royaume de Lane Xang."
         }
       ],
-      "eat": "Le laap, le riz gluant et le poisson du Mékong, à goûter sur les marchés.",
-      "getAround": "Vélo ou tuk-tuk en ville. Le train rapide relie Vientiane à Vang Vieng et Luang Prabang.",
+      "eat": "Le laap, le riz gluant et le poisson du Mékong. Goûte aussi le khao jee, la baguette vendue dans la rue, héritage français de la capitale.",
+      "getAround": "Vélo ou tuk-tuk en ville. L'aéroport de Wattay reçoit vols intérieurs et internationaux, et le train rapide relie Vientiane à Vang Vieng et Luang Prabang.",
       "tip": "Les vols de sac à l'arraché par des motards visant les étrangers ont fortement augmenté. Garde ton sac côté trottoir, surtout le soir."
     },
     {
       "slug": "plaine-des-jarres",
+      "index": true,
       "name": "La plaine des Jarres (Phonsavan)",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des centaines de jarres de pierre géantes, éparpillées sur le plateau du Xieng Khouang. Un site classé par l'UNESCO, au cœur d'une région marquée par la guerre.",
+      "summary": "Plus de deux mille jarres de pierre géantes, éparpillées sur le plateau du Xieng Khouang. Un site classé par l'UNESCO, au cœur d'une région marquée par la guerre.",
       "story": [
-        "Sur le plateau du Xieng Khouang, des centaines de jarres de pierre géantes sont éparpillées dans un site classé par l'UNESCO, au cœur d'une région marquée par la guerre. Le site 1, tout près de Phonsavan, est le plus visité : les jarres y reposent au milieu des collines. Les sites 2 et 3, eux aussi déminés et ouverts au public, permettent de les voir loin de la foule.",
-        "Impossible de comprendre la région sans l'histoire de la guerre secrète. Le plateau a été lourdement bombardé dans les années soixante, et des millions de sous-munitions n'ont jamais explosé : la région en garde la trace. À Muang Khoun, l'ancienne capitale de la province, détruite par les bombardements puis en partie reconstruite, subsistent les ruines d'anciens temples."
+        "Sur le plateau du Xieng Khouang, plus de deux mille jarres de pierre se dispersent sur des dizaines de sites classés par l'UNESCO, au cœur d'une région marquée par la guerre. Le site 1, tout près de Phonsavan, est le plus étudié et le plus visité : une grotte calcaire percée de deux trous à son sommet y aurait servi de crématoire.",
+        "Les sites 2 et 3, déminés au milieu des années 2000, sont eux aussi ouverts aux visiteurs. Tout près, dans les carrières de jarres, des pièces à demi taillées restent prises dans la roche. Pour comprendre la région, il faut connaître l'histoire de la guerre secrète : de 1964 à 1969, le plateau a été lourdement bombardé, et des dizaines de millions de sous-munitions n'ont jamais explosé.",
+        "Hors des sentiers battus, Muang Khoun fut au XIVe siècle la capitale de la principauté de Muang Phuan, avant d'être détruite par les bombardements. Au Vat Phia Vat, la statue du Bouddha a survécu, abîmée, à l'effondrement du temple. Au bord de la route, à la sortie de Phonsavan, le stupa de That Foun se dresse depuis environ quatre siècles et demi."
       ],
       "sleep": "À Phonsavan, la petite ville la plus proche, d'où partent toutes les visites.",
       "see": [
         {
           "name": "Le site 1",
-          "note": "Le plus visité, tout près de Phonsavan. Les jarres de pierre reposent au milieu des collines."
+          "note": "Le plus étudié et le plus visité, tout près de Phonsavan. Une grotte calcaire percée de deux trous à son sommet y aurait servi de crématoire."
         },
         {
           "name": "Les sites 2 et 3",
-          "note": "Deux autres sites déminés et ouverts au public, pour voir les jarres loin de la foule du site 1."
+          "note": "Deux autres sites, déminés au milieu des années 2000 et ouverts aux visiteurs."
         },
         {
           "name": "L'histoire de la guerre secrète",
-          "note": "Le plateau a été lourdement bombardé dans les années soixante. Des millions de sous-munitions n'ont jamais explosé : la région en garde la trace."
+          "note": "De 1964 à 1969, le plateau a été lourdement bombardé. Des dizaines de millions de sous-munitions n'ont jamais explosé : la région en garde la trace."
+        },
+        {
+          "name": "Les carrières de jarres",
+          "note": "Près des sites 2 et 3, des jarres à demi taillées restent prises dans la roche, là où on les a extraites."
         }
       ],
       "hidden": [
         {
           "name": "Muang Khoun",
-          "note": "L'ancienne capitale de la province, détruite par les bombardements puis en partie reconstruite, avec les ruines d'anciens temples."
+          "note": "Capitale de la principauté de Muang Phuan au XIVe siècle, détruite par les bombardements. Au Vat Phia Vat, la statue du Bouddha a survécu, abîmée, à l'effondrement du temple."
+        },
+        {
+          "name": "Le stupa de That Foun",
+          "note": "Un stupa vieux d'environ quatre siècles et demi, visible au bord de la route, à la sortie de Phonsavan."
         }
       ],
       "eat": "Le laap et le riz gluant, comme partout au Laos, dans les petites cantines de Phonsavan.",
-      "getAround": "Vol depuis Vientiane jusqu'à l'aéroport de Phonsavan. Sur place, les sites se visitent avec un guide ou un chauffeur.",
+      "getAround": "Vol depuis Vientiane jusqu'à l'aéroport de Xieng Khouang, à Phonsavan. Sur place, les sites se visitent avec un guide ou un chauffeur.",
       "tip": "Des engins non explosés restent dans les zones rurales : ne quitte jamais les chemins balisés des sites, et ne sors pas des routes sans guide local."
     }
   ],

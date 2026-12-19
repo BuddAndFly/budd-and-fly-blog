@@ -150,45 +150,51 @@
   "cities": [
     {
       "slug": "riga",
+      "index": true,
       "name": "Riga",
       "nights": "3 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Une vieille ville hanséatique et l'un des plus beaux ensembles Art nouveau d'Europe, où les façades rivalisent de détails. Tu lèveras la tête à chaque coin de rue.",
+      "summary": "Une vieille ville hanséatique classée à l'Unesco, et un centre où environ un immeuble sur trois est Art nouveau. Tu lèveras la tête à chaque coin de rue.",
       "story": [
-        "Une vieille ville hanséatique côtoie ici l'un des plus beaux ensembles Art nouveau d'Europe, où les façades rivalisent de détails. Dans le quartier Art nouveau, la rue Alberta se parcourt le nez en l'air : un festival d'ornements. Autre passage obligé, la maison des Têtes noires trône fièrement sur la place de l'Hôtel-de-Ville, impossible à manquer. Passe aussi par le marché central, installé dans d'anciens hangars à zeppelins : un lieu hors norme, à découvrir en journée.",
-        "Pour une ambiance plus bohème, file au quartier de Spīķeri, où d'anciens entrepôts sont devenus des lieux culturels. Et pour voir la ville d'en haut, monte à l'Académie des sciences : ce gratte-ciel soviétique cache une terrasse panoramique tout en haut."
+        "Une vieille ville hanséatique classée à l'Unesco, et tout autour un centre où environ un immeuble sur trois est Art nouveau : tu lèveras la tête à chaque coin de rue. Rue Alberta, la rangée d'immeubles signés en grande partie par Mikhaïl Eisenstein se parcourt le nez en l'air, et le musée de l'Art nouveau t'ouvre l'ancienne maison de l'architecte Pēkšēns.",
+        "Dans la vieille ville, la maison des Têtes noires trône sur la place de l'Hôtel-de-Ville. Bâtie au XIVe siècle pour les marchands, elle a été rasée après la guerre puis reconstruite d'après les archives. L'église Saint-Pierre, citée dès 1209, cache un ascenseur qui te hisse dans sa tour, pour voir Riga d'environ 72 m de haut. Passe aussi en journée au marché central, dont les pavillons réutilisent des charpentes de hangars à zeppelins de la Première Guerre mondiale.",
+        "Pour une ambiance plus bohème, file à Spīķeri, au bord de la Daugava : ses anciens entrepôts de briques rouges sont devenus un quartier créatif, avec galeries, salle de concert et musée. Et pour voir la ville d'en haut, monte à l'Académie des sciences, premier gratte-ciel de Lettonie, de style stalinien : son balcon du 17e étage est ouvert au public."
       ],
-      "sleep": "Dans la vieille ville ou dans le quartier Art nouveau.",
+      "sleep": "Dans la vieille ville ou dans le quartier Art nouveau, pour tout faire à pied.",
       "see": [
         {
           "name": "Le quartier Art nouveau",
-          "note": "Les façades de la rue Alberta, à admirer le nez en l'air. Un festival d'ornements."
+          "note": "Rue Alberta, une rangée d'immeubles signés en grande partie par Mikhaïl Eisenstein, à admirer le nez en l'air. Le musée de l'Art nouveau occupe l'ancienne maison de l'architecte Pēkšēns."
         },
         {
           "name": "La maison des Têtes noires",
-          "note": "Elle trône fièrement sur la place de l'Hôtel-de-Ville, impossible à manquer."
+          "note": "Bâtie au XIVe siècle pour les marchands, rasée après la guerre puis reconstruite d'après les archives. Elle trône sur la place de l'Hôtel-de-Ville."
         },
         {
           "name": "Le marché central",
-          "note": "Installé dans d'anciens hangars à zeppelins, un lieu hors norme. Passe en journée."
+          "note": "Ses pavillons réutilisent les charpentes de hangars à zeppelins de la Première Guerre mondiale. Il est inscrit à l'Unesco avec la vieille ville. Passe en journée."
+        },
+        {
+          "name": "L'église Saint-Pierre",
+          "note": "Une église luthérienne citée dès 1209. Un ascenseur monte dans sa tour, pour voir Riga d'environ 72 m de haut."
         }
       ],
       "hidden": [
         {
           "name": "Le quartier de Spīķeri",
-          "note": "D'anciens entrepôts devenus lieux culturels, à l'ambiance bohème."
+          "note": "D'anciens entrepôts de briques rouges du XIXe siècle, au bord de la Daugava, à côté du marché central, devenus quartier créatif : galeries, salle de concert, musée."
         },
         {
           "name": "L'Académie des sciences",
-          "note": "Un gratte-ciel soviétique, avec une terrasse panoramique tout en haut pour admirer la ville."
+          "note": "Le premier gratte-ciel de Lettonie, de style stalinien, achevé en 1961. Son balcon du 17e étage, ouvert au public, offre la vue sur la ville."
         }
       ],
-      "eat": "Le pain de seigle noir, le baume noir de Riga et les cafés de la vieille ville.",
-      "getAround": "À pied, en tram et en bus.",
-      "tip": "Le soir, rentre par les grandes rues plutôt qu'en coupant par les parcs.",
+      "eat": "Le pain de seigle au carvi, les pois gris au lard, le kvas, et le baume noir de Riga, la liqueur nationale aux herbes, servie en petit verre.",
+      "getAround": "À pied dans la vieille ville, en tram et en bus au-delà. Le train de la côte relie Riga à Jurmala.",
+      "tip": "Le soir, évite les abords de la gare et du marché central, les parcs et les rues mal éclairées. Dans les établissements de nuit, évite de payer par carte.",
       "photo": {
         "src": "/images/destinations/lettonie/riga.jpg",
         "alt": "La maison des Têtes noires sur la place de l'hôtel de ville, à Riga",
@@ -201,40 +207,50 @@
     },
     {
       "slug": "gauja",
+      "index": true,
       "name": "Le parc national de la Gauja (Sigulda, Cēsis)",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "On l'appelle la « Suisse lettone » : une vallée boisée, des grottes de grès et des châteaux médiévaux qui dominent la forêt. Une échappée nature à un saut de train de Riga.",
+      "summary": "Une vallée boisée, des falaises et des grottes de grès, et des châteaux médiévaux au-dessus de la forêt. Le plus grand parc national de Lettonie, entre Sigulda et Cēsis.",
       "story": [
-        "On l'appelle la « Suisse lettone » : une vallée boisée, des grottes de grès et des châteaux médiévaux qui dominent la forêt, le tout à un saut de train de Riga. Le château de Turaida domine fièrement la vallée de sa tour de briques rouges. À Cēsis, le château se visite dans ses ruines médiévales, à la lueur d'une lanterne. Ambiance garantie.",
-        "La vallée de la Gauja, elle, se découvre en canoë sur la rivière ou en téléphérique au-dessus : à toi de choisir ton point de vue. Et pour une curiosité discrète, la grotte de Gutmanis, creusée dans le grès, est la plus grande des pays baltes."
+        "Une vallée boisée, des falaises et des grottes de grès, des châteaux médiévaux au-dessus de la forêt : bienvenue dans le plus grand parc national de Lettonie, entre Sigulda et Cēsis. Sur la rive opposée à Sigulda, le château de Turaida, commencé en 1214, domine la vallée de sa brique rouge.",
+        "À Cēsis, dans les ruines de l'ancien siège des maîtres de l'ordre livonien, chaque visiteur reçoit une lanterne à bougie pour explorer la tour ouest, plongée dans la pénombre. Ambiance garantie. Le long de la vallée de la Gauja, des falaises de grès comme celles d'Ērgļu bordent la rivière, et le téléphérique de Sigulda la franchit jusqu'à Krimulda et ses ruines. Côté Sigulda, le château médiéval accueille chaque été un festival d'opéra en plein air dans ses ruines.",
+        "Pour une curiosité discrète, la grotte de Gutmanis, la plus large et la plus haute des pays baltes, se creuse dans le grès à mi-chemin entre les châteaux de Sigulda et de Turaida. Près de Cēsis, la forteresse lacustre d'Āraiši, bâtie par les Latgaliens aux IXe et Xe siècles, a été en partie reconstruite : on y voit des maisons de bois rebâties d'après les fouilles."
       ],
       "sleep": "À Sigulda ou à Cēsis.",
       "see": [
         {
           "name": "Le château de Turaida",
-          "note": "Sa tour de briques rouges domine fièrement la vallée boisée."
+          "note": "Commencé en 1214, sur la rive opposée à Sigulda, il domine la vallée boisée de sa brique rouge."
         },
         {
           "name": "Le château de Cēsis",
-          "note": "On visite ses ruines médiévales à la lueur d'une lanterne. Ambiance garantie."
+          "note": "Les ruines de l'ancien siège des maîtres de l'ordre livonien. Chaque visiteur reçoit une lanterne à bougie pour explorer la tour ouest, plongée dans la pénombre."
         },
         {
           "name": "La vallée de la Gauja",
-          "note": "En canoë sur la rivière ou en téléphérique au-dessus : à toi de choisir ton point de vue."
+          "note": "Des falaises de grès, comme celles d'Ērgļu, bordent la rivière. Le téléphérique de Sigulda franchit la vallée jusqu'à Krimulda et les ruines de son château."
+        },
+        {
+          "name": "Le château médiéval de Sigulda",
+          "note": "Ses ruines accueillent chaque été un festival d'opéra en plein air."
         }
       ],
       "hidden": [
         {
           "name": "La grotte de Gutmanis",
-          "note": "La plus grande grotte des pays baltes, creusée dans le grès."
+          "note": "La plus large et la plus haute grotte des pays baltes, creusée dans le grès, à mi-chemin entre les châteaux de Sigulda et de Turaida."
+        },
+        {
+          "name": "La forteresse lacustre d'Āraiši",
+          "note": "Près de Cēsis, une forteresse des Latgaliens des IXe et Xe siècles, en partie reconstruite : des maisons de bois rebâties d'après les fouilles."
         }
       ],
-      "eat": "Les auberges de campagne et les crêpes aux baies.",
-      "getAround": "Train depuis Riga (environ 1 h), puis à pied ou à vélo.",
+      "eat": "La cuisine lettone de campagne : pain de seigle au carvi, viandes et poissons fumés, et kvas, la boisson de pain de seigle fermenté.",
+      "getAround": "Train depuis Riga : Sigulda est à une cinquantaine de kilomètres, Cēsis sur la ligne Riga-Valga. Puis à pied, à vélo, ou en téléphérique pour passer d'une rive à l'autre.",
       "tip": "En automne, prends le téléphérique de Sigulda : la vue sur les forêts colorées est spectaculaire.",
       "photo": {
         "src": "/images/destinations/lettonie/gauja.jpg",
@@ -248,41 +264,51 @@
     },
     {
       "slug": "jurmala-kuldiga",
+      "index": true,
       "name": "Jurmala et Kuldīga",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "D'un côté, une station balnéaire aux villas en bois. De l'autre, une petite ville de briques et la cascade la plus large d'Europe. Deux ambiances pour clore le voyage en douceur.",
+      "summary": "D'un côté, une station balnéaire aux villas en bois ; de l'autre, Kuldīga, classée à l'Unesco, et la cascade la plus large d'Europe. Deux ambiances pour clore le voyage en douceur.",
       "story": [
-        "Deux ambiances pour clore le voyage en douceur : une station balnéaire aux villas en bois d'un côté, une petite ville de briques de l'autre. La plage de Jurmala, à un simple trajet de train de Riga, déroule 33 km de sable fin, l'air marin à portée de main. Ses villas en bois se découvrent en flânant le long de la rue Jomas, d'une façade ouvragée à l'autre.",
-        "À Kuldīga, la cascade de Ventas Rumba est la plus large d'Europe : un spectacle tout en largeur. Et au sud de Riga, le palais de Rundāle joue les petits « Versailles » baroques, tout en splendeur."
+        "Deux ambiances pour clore le voyage en douceur. À un trajet de train de Riga, la plage de Jurmala déroule environ 33 km de sable de quartz blanc, avec une eau peu profonde qui convient aux enfants. Derrière, les villas en bois du XIXe et du début du XXe siècle, souvent Art nouveau, se découvrent en flânant rue Jomas, l'une des plus anciennes de la ville, en grande partie piétonne.",
+        "Kuldīga, elle, a vu sa vieille ville classée à l'Unesco en 2023 : maisons de bois des XVIIe et XVIIIe siècles, ruelles, et la petite Alekšupīte qui coule au pied des murs. En ville, la cascade de Ventas Rumba est la plus large d'Europe, environ 249 m d'une rive à l'autre pour à peine deux mètres de haut, et un pont de briques de 1874 enjambe la Venta un peu plus loin.",
+        "Pour souffler, marche dans le parc national de Ķemeri, à Jurmala : des passerelles de bois traversent le grand marais jusqu'à une plateforme d'observation. Et près de Bauska, au sud de Riga, le palais de Rundāle, palais baroque bâti par Rastrelli pour le duc de Courlande, se visite aujourd'hui comme un musée, avec ses jardins."
       ],
-      "sleep": "À Jurmala en été, ou à Kuldīga.",
+      "sleep": "À Jurmala en été, près de la plage, ou dans la vieille ville de Kuldīga.",
       "see": [
         {
           "name": "La plage de Jurmala",
-          "note": "33 km de sable fin, à un simple trajet de train de Riga. L'air marin à portée de main."
+          "note": "Environ 33 km de sable de quartz blanc, à un trajet de train de Riga. L'eau peu profonde convient aux enfants."
         },
         {
           "name": "Les villas en bois de Jurmala",
-          "note": "À découvrir en flânant le long de la rue Jomas, d'une façade ouvragée à l'autre."
+          "note": "Des maisons en bois du XIXe et du début du XXe siècle, souvent Art nouveau. Flâne aussi rue Jomas, l'une des plus anciennes de la ville, en grande partie piétonne."
         },
         {
           "name": "La cascade de Ventas Rumba",
-          "note": "À Kuldīga, la plus large d'Europe : un spectacle tout en largeur."
+          "note": "À Kuldīga, la plus large d'Europe : environ 249 m d'une rive à l'autre pour à peine deux mètres de haut. Un pont de briques de 1874 enjambe la Venta un peu plus loin."
+        },
+        {
+          "name": "La vieille ville de Kuldīga",
+          "note": "Classée à l'Unesco en 2023 : des maisons de bois des XVIIe et XVIIIe siècles le long des ruelles, et la petite Alekšupīte qui coule au pied des murs."
         }
       ],
       "hidden": [
         {
           "name": "Le palais de Rundāle",
-          "note": "Un petit « Versailles » baroque au sud de Riga, tout en splendeur."
+          "note": "Près de Bauska, au sud de Riga, un palais baroque bâti par Rastrelli pour le duc de Courlande. Le palais et ses jardins sont aujourd'hui un musée."
+        },
+        {
+          "name": "Le grand marais de Ķemeri",
+          "note": "Dans le parc national de Ķemeri, à Jurmala, des passerelles de bois traversent le marais jusqu'à une plateforme d'observation."
         }
       ],
-      "eat": "Le poisson fumé de la côte.",
-      "getAround": "Train pour Jurmala, bus ou voiture pour Kuldīga.",
-      "tip": "Bon à savoir : Kuldīga est classée à l'Unesco depuis 2023.",
+      "eat": "Le poisson fumé de la côte, et en Courlande, autour de Kuldīga, le sklandrausis, tarte de seigle garnie de purée de pommes de terre et de carottes au carvi.",
+      "getAround": "Train de Riga pour Jurmala, avec une dizaine de gares à deux pas de la plage. Bus ou voiture pour Kuldīga et Rundāle.",
+      "tip": "France Diplomatie conseille d'éviter de te baigner dans la Baltique par temps de tempête.",
       "photo": {
         "src": "/images/destinations/lettonie/jurmala-kuldiga.jpg",
         "alt": "La cascade de Ventas Rumba sur la Venta, à Kuldīga",
