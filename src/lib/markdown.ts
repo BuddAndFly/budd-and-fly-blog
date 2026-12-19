@@ -12,8 +12,9 @@ export function guideMarkdown(d: Destination): string {
   const url = `${SITE.url}/destinations/${d.id}/`;
   const L: string[] = [];
   L.push(`# Guide de voyage ${g.name}`, '');
-  L.push(`Source : ${url} · Guide gratuit Budd&Fly, mis à jour le ${frDate(g.updatedAt)} · PDF : ${SITE.url}/pdf/${d.id}.pdf`, '');
+  L.push(`Source : ${url} · Guide gratuit Budd&Fly · PDF : ${SITE.url}/pdf/${d.id}.pdf`, '');
   L.push(g.summary, '');
+  for (const p of g.intro) L.push(p, '');
   if (g.advisory) L.push(`> Avis de France Diplomatie : ${g.advisory.text}`, '');
 
   L.push('## L\'essentiel', '');
@@ -37,6 +38,7 @@ export function guideMarkdown(d: Destination): string {
   L.push('## Les étapes', '');
   for (const c of g.cities) {
     L.push(`### ${c.name}`, '', `Durée conseillée : ${c.nights}. Page : ${url}${c.slug}/`, '', c.summary, '');
+    for (const p of c.story) L.push(p, '');
     L.push('À voir :', ...c.see.map((s) => `- ${s.name} : ${s.note}`));
     if (c.hidden.length) L.push('', 'Moins connu :', ...c.hidden.map((s) => `- ${s.name} : ${s.note}`));
     L.push('', `Où dormir : ${c.sleep}`, `Où manger : ${c.eat}`, `Se déplacer : ${c.getAround}`);

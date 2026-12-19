@@ -36,9 +36,9 @@ const description = (baseDesc.length <= 140 ? `${baseDesc} Guide PDF gratuit.` :
 const url = new URL(`/destinations/${d.id}/${c.slug}/`, SITE.url).href;
 const jsonLd = [
   {
-    '@context': 'https://schema.org', '@type': 'Article', headline: title, description, inLanguage: 'fr', isAccessibleForFree: true, dateModified: g.updatedAt, mainEntityOfPage: url,
+    '@context': 'https://schema.org', '@type': 'Article', headline: title, description, inLanguage: 'fr', isAccessibleForFree: true, mainEntityOfPage: url,
     image: c.photo ? new URL(c.photo.src, SITE.url).href : undefined,
-    author: g.author ? { '@type': 'Person', name: g.author.name } : { '@id': `${SITE.url}/#organisation` },
+    author: { '@id': `${SITE.url}/#organisation` },
     publisher: { '@id': `${SITE.url}/#organisation` },
     about: { '@type': 'City', name: c.name, containedInPlace: { '@type': 'Country', name: g.name } },
   },
@@ -57,13 +57,14 @@ const jsonLd = [
     <div class="hero__inner">
       <nav aria-label="Fil d'Ariane" class="crumbs"><a href="/destinations/">Guides gratuits</a> / <a href={`/destinations/${d.id}/`}>{g.name}</a> / {c.name}</nav>
       <h1>Que faire {at}</h1>
-      <p class="hero__date">{c.nights} · mis à jour le {frDate(g.updatedAt)}</p>
+      <p class="hero__date">Durée conseillée : {c.nights}</p>
     </div>
     {c.photo && <Credit credit={c.photo.credit} />}
   </section>
 
   <div class="narrow body">
     <p class="lead">{c.summary}</p>
+    {c.story.length > 0 && <div class="story">{c.story.map((t) => <p>{t}</p>)}</div>}
 
     <section>
       <h2>À voir</h2>
@@ -121,6 +122,8 @@ const jsonLd = [
   .crumbs { font-size: 13px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; }
   .crumbs a { color: inherit; text-decoration: none; }
   .body { display: flex; flex-direction: column; gap: 48px; padding-top: 56px; }
+  .story { display: flex; flex-direction: column; gap: 16px; margin-top: -16px; }
+  .story p { font-size: 18px; line-height: 1.7; }
   .lead { font-family: var(--serif); font-size: 24px; line-height: 1.45; }
   h2 { font-size: clamp(28px, 3.2vw, 36px); margin-bottom: 16px; }
   .item { padding: 16px 0; border-bottom: 1px solid var(--line); }

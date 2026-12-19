@@ -22,7 +22,6 @@ const { d } = Astro.props as { d: Destination };
 const g = d.data;
 const draft = isDraft(d);
 const url = new URL(`/destinations/${d.id}/`, SITE.url).href;
-const updated = frDate(g.updatedAt);
 const budgetChecked = g.budget ? frDate(g.budget.checkedAt) : null;
 const missing = missingChecks(d);
 // Titre SEO : l'expression « guide de voyage … gratuit » en tête, sous ~60 caractères avec « | Budd&Fly ».
@@ -61,11 +60,9 @@ const jsonLd = [
     description: seoDescription,
     isAccessibleForFree: true,
     inLanguage: 'fr',
-    dateModified: g.updatedAt,
     mainEntityOfPage: url,
     image: g.hero ? new URL(g.hero.src, SITE.url).href : undefined,
-    author: g.author ? { '@type': 'Person', name: g.author.name } : { '@id': `${SITE.url}/#kelly-assouline` },
-    editor: { '@id': `${SITE.url}/#kelly-assouline` },
+    author: { '@id': `${SITE.url}/#organisation` },
     publisher: { '@id': `${SITE.url}/#organisation` },
     citation: [g.entry.source.url, g.health.source.url, ...(g.safety ? [g.safety.source.url] : [])].filter((u, i, a) => a.indexOf(u) === i),
     about: { '@type': 'TouristDestination', name: g.name, containedInPlace: { '@type': 'Place', name: g.continent } },
@@ -117,7 +114,7 @@ const essentials = [
   ...(g.essentials.emergency ? [['Urgences', g.essentials.emergency]] : []),
 ] as [string, string][];
 ---
-<Base title={seoTitle} description={seoDescription} image={g.hero ? `/og/${d.id}.jpg` : undefined} imageAlt={g.hero?.alt} modified={g.updatedAt} draft={draft} jsonLd={jsonLd} type="article">
+<Base title={seoTitle} description={seoDescription} image={g.hero ? `/og/${d.id}.jpg` : undefined} imageAlt={g.hero?.alt} draft={draft} jsonLd={jsonLd} type="article">
   <link slot="head" rel="alternate" type="text/markdown" title={`Guide ${g.name} en texte`} href={`/destinations/${d.id}.md`} />
   <section class:list={['hero', { 'hero--plain': !g.hero }]}>
     {g.hero && <picture>{webpSet(g.hero.src) && <source type="image/webp" srcset={webpSet(g.hero.src)} sizes="100vw" />}<img src={g.hero.src} alt={g.hero.alt} width="1600" height="1067" fetchpriority="high" /></picture>}
@@ -125,7 +122,6 @@ const essentials = [
       <nav aria-label="Fil d'Ariane" class="crumbs"><a href="/destinations/">Guides gratuits</a> / <a href={continentUrl}>{g.continent}</a> / {g.name}</nav>
       <span class="free-badge">100 % gratuit · PDF sans inscription</span>
       <h1>Guide de voyage {g.name} gratuit</h1>
-      <p class="hero__date">Mis à jour le {updated}</p>
     </div>
     {g.hero && <Credit credit={g.hero.credit} />}
   </section>
@@ -147,11 +143,9 @@ const essentials = [
         </aside>
       )}
       <div class="intro">
-        <p class="byline">
-          {g.author ? <>Par <strong>{g.author.name}</strong>, {g.author.role}</> : <>Par <a href="/a-propos/#kelly"><strong>Kelly</strong></a>, fondatrice de Budd&amp;Fly · sources officielles citées et datées</>}
-          {g.reviewer && <> · Relu par {g.reviewer.name} le {frDate(g.reviewer.date)}</>}
-        </p>
-        <p class="lead">{g.summary}</p>
+        {g.intro.length > 0
+          ? <div class="story story--intro">{g.intro.map((t, i) => <p class={i === 0 ? 'lead' : ''}>{t}</p>)}</div>
+          : <p class="lead">{g.summary}</p>}
         <Share url={url} text={`Guide de voyage ${g.name} gratuit en PDF`} pin={g.hero ? new URL(`/og/${d.id}-pin.jpg`, SITE.url).href : undefined} />
       </div>
 
@@ -164,6 +158,9 @@ const essentials = [
 
       <section id="quand-partir" class="block">
         <h2>Quand partir {g.prep} ?</h2>
+        {g.whenIntro && <p class="story__p">{g.whenIntro}</p>}
+        {g.seasons.length > 0 && <div class="seasons">{g.seasons.map((x) => <div class="season"><h3>{x.title}</h3><p>{x.text}</p></div>)}</div>}
+        {g.seasons.length > 0 && <h3 class="sub">Mois par mois</h3>}
         <MonthPicker months={g.months} name={g.name} prep={g.prep} />
       </section>
 
@@ -205,49 +202,46 @@ const essentials = [
 
       <section id="villes" class="block">
         <h2>Les étapes à ne pas manquer</h2>
-        <div class="cities">
-          {g.cities.map((c) => (
-            <a class="city" href={`/destinations/${d.id}/${c.slug}/`}>
-              {c.photo ? <picture>{webpSet(c.photo.src) && <source type="image/webp" srcset={webpSet(c.photo.src)} sizes="(max-width: 700px) 100vw, 400px" />}<img src={c.photo.src} alt={c.photo.alt} loading="lazy" width="1600" height="1067" /></picture> : <span class="city__empty">{c.name}</span>}
-              <span class="city__body">
-                <span class="city__name">{c.name}</span>
-                <span class="row__meta">{c.summary}</span>
-                <span class="city__meta"><span class="row__meta">{c.nights}</span></span>
-              </span>
-            </a>
+        {g.stepsIntro && <p class="story__p">{g.stepsIntro}</p>}
+        <div class="steps">
+          {g.cities.map((c, ci) => (
+            <article class="step" id={`etape-${c.slug}`}>
+              {c.photo && (
+                <figure class="step__fig">
+                  <picture>{webpSet(c.photo.src) && <source type="image/webp" srcset={webpSet(c.photo.src)} sizes="(max-width: 760px) 100vw, 760px" />}<img src={c.photo.src} alt={c.photo.alt} loading="lazy" width="1600" height="1067" /></picture>
+                  <figcaption>{c.photo.alt}{c.photo.credit && <>. Photo {c.photo.credit.author}, {c.photo.credit.license}</>}</figcaption>
+                </figure>
+              )}
+              <p class="step__label">Étape {ci + 1} · {c.nights}</p>
+              <h3 class="step__name"><a href={`/destinations/${d.id}/${c.slug}/`}>{c.name}</a></h3>
+              {c.story.length > 0
+                ? <div class="story">{c.story.map((t) => <p>{t}</p>)}</div>
+                : <>
+                    <p class="story__p">{c.summary}</p>
+                    <p class="step__k">À voir</p>
+                    <ul class="bullets">{c.see.map((x) => <li><strong>{x.name}</strong> : {x.note}</li>)}</ul>
+                    {c.hidden.length > 0 && <><p class="step__k">Moins connu</p><ul class="bullets">{c.hidden.map((x) => <li><strong>{x.name}</strong> : {x.note}</li>)}</ul></>}
+                  </>}
+              <dl class="step__box">
+                <div><dt>Où dormir</dt><dd>{c.sleep}</dd></div>
+                <div><dt>Quoi manger</dt><dd>{c.eat}</dd></div>
+                <div><dt>Se déplacer</dt><dd>{c.getAround}</dd></div>
+                {c.tip && <div><dt>Bon à savoir</dt><dd>{c.tip}</dd></div>}
+              </dl>
+              <a class="small-link" href={`/destinations/${d.id}/${c.slug}/`}>Tout sur l'étape {c.name} →</a>
+            </article>
           ))}
         </div>
-              <h3 class="steps__h">Le détail des étapes</h3>
-        {g.cities.map((c, ci) => (
-          <details class="step" id={`etape-${c.slug}`} open={ci === 0}>
-            <summary><span class="serif step__name">{c.name}</span> <span class="row__meta">{c.nights}</span></summary>
-            <p>{c.summary}</p>
-            <div class="step__cols">
-              <div>
-                <p class="step__label">À voir</p>
-                <ul class="bullets">{c.see.map((x) => <li><strong>{x.name}</strong> : {x.note}</li>)}</ul>
-                {c.hidden.length > 0 && <><p class="step__label">Moins connu</p><ul class="bullets">{c.hidden.map((x) => <li><strong>{x.name}</strong> : {x.note}</li>)}</ul></>}
-              </div>
-              <div>
-                <p class="step__label">Où dormir</p><p>{c.sleep}</p>
-                <p class="step__label">Où manger</p><p>{c.eat}</p>
-                <p class="step__label">Se déplacer</p><p>{c.getAround}</p>
-                {c.tip && <p class="step__tip">{c.tip}</p>}
-              </div>
-            </div>
-            <a class="small-link" href={`/destinations/${d.id}/${c.slug}/`}>Page {c.name} →</a>
-          </details>
-        ))}
       </section>
 
       {g.itineraries.length > 0 && (
         <section id="itineraires" class="block">
           <h2>Itinéraires</h2>
           {g.itineraries.map((it) => (
-            <details class="itin" open={it.days === 10}>
-              <summary><span class="serif">{it.days} jours</span> · {it.title}</summary>
+            <div class="itin">
+              <h3><span class="serif">{it.days} jours</span> · {it.title}</h3>
               <ol>{it.steps.map((s) => <li><span class="itin__days">{s.days}</span><strong>{s.place}</strong><span>{s.note}</span></li>)}</ol>
-            </details>
+            </div>
           ))}
         </section>
       )}
@@ -479,8 +473,8 @@ const essentials = [
   .city__meta { display: flex; gap: 14px; flex-wrap: wrap; align-items: baseline; }
   .itin { border-top: 1px solid var(--line); padding: 16px 0; }
   .itin:last-of-type { border-bottom: 1px solid var(--line); }
-  .itin summary { cursor: pointer; font-weight: 600; display: flex; gap: 12px; flex-wrap: wrap; align-items: baseline; }
-  .itin summary .serif { font-size: 24px; font-weight: 500; }
+  .itin h3 { font-family: var(--sans); font-size: 17px; font-weight: 600; display: flex; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+  .itin h3 .serif { font-size: 24px; font-weight: 500; }
   .itin ol { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-direction: column; gap: 12px; }
   .itin li { display: grid; grid-template-columns: 120px 1fr; gap: 4px 16px; }
   .itin li span:last-child { grid-column: 2; color: var(--ink-soft); }
@@ -550,12 +544,24 @@ const essentials = [
   .sublabel { font-weight: 700; margin: 14px 0 4px; }
   @media (max-width: 600px) { .docs th { min-width: 0; } .progt .pp { min-width: 0; } }
 
-  .steps__h { font-family: var(--sans); font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin: 28px 0 8px; }
-  .step { border-top: 1px solid var(--line); padding: 12px 0; }
-  .step summary { cursor: pointer; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-  .step__name { font-size: 22px; }
-  .step__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 28px; margin: 8px 0; }
-  .step__label { font-weight: 700; margin: 10px 0 4px; }
-  .step__tip { border-left: 2px solid var(--accent); padding-left: 10px; font-style: italic; }
-  @media (max-width: 700px) { .step__cols { grid-template-columns: 1fr; } }
+  .story { display: flex; flex-direction: column; gap: 16px; }
+  .story p, .story__p { font-size: 18px; line-height: 1.7; color: var(--ink); }
+  .story--intro .lead { font-size: 23px; line-height: 1.5; }
+  .seasons { display: flex; flex-direction: column; gap: 22px; margin-top: 24px; }
+  .season h3, .sub { font-size: 23px; margin-bottom: 6px; }
+  .season p { font-size: 18px; line-height: 1.7; }
+  .sub { margin: 32px 0 12px; }
+  .steps { display: flex; flex-direction: column; gap: 64px; margin-top: 32px; }
+  .step__fig { margin: 0 0 18px; }
+  .step__fig img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+  .step__fig figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .step__label { font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .step__name { font-size: clamp(28px, 3vw, 34px); margin: 4px 0 16px; }
+  .step__name a { color: inherit; text-decoration: none; }
+  .step__name a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+  .step__k { font-weight: 700; margin: 14px 0 4px; }
+  .step__box { margin: 22px 0 14px; padding: 18px 22px; background: var(--sand); border-left: 4px solid var(--accent); }
+  .step__box div + div { margin-top: 14px; }
+  .step__box dt { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  .step__box dd { margin: 3px 0 0; }
 </style>

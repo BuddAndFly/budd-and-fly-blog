@@ -35,6 +35,8 @@ const city = z.object({
   eat: z.string(),
   getAround: z.string(),
   tip: z.string().optional(),
+  /** Récit de l'étape (format livret) : 2 ou 3 paragraphes qui reprennent les lieux de see et hidden. */
+  story: z.array(z.string()).default([]),
   // Page ville indexée par les moteurs : seulement une fois enrichie (sinon contenu jugé trop mince).
   index: z.boolean().default(false),
 });
@@ -56,6 +58,11 @@ const destinations = defineCollection({
     hero: photo.nullable().default(null),
     /** La réponse directe, en haut de page : 2 ou 3 phrases. */
     summary: z.string(),
+    /** Format guide validé : ouverture en 2 ou 3 paragraphes, puis les saisons racontées. */
+    intro: z.array(z.string()).default([]),
+    whenIntro: z.string().optional(),
+    seasons: z.array(z.object({ title: z.string(), text: z.string() })).default([]),
+    stepsIntro: z.string().optional(),
     essentials: z.object({
       bestPeriod: z.string(),
       languages: z.string(),
