@@ -117,37 +117,46 @@
   "cities": [
     {
       "slug": "grande-comore",
+      "index": true,
       "name": "Grande Comore",
       "nights": "3 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Des plages bordées de cocotiers, la médina de Moroni et le volcan Karthala pour l'aventure. L'île principale, idéale pour entrer dans l'archipel.",
-      "sleep": "À Moroni, ou au bord d'une plage, les pieds dans le sable.",
+      "summary": "Des plages de sable blanc, la médina de Moroni et le volcan Karthala pour l'aventure. L'île de l'aéroport international, idéale pour entrer dans l'archipel.",
+      "sleep": "À Moroni, pour la médina et le port, ou au nord, près des plages de Mitsamiouli.",
       "see": [
         {
           "name": "Le vieux Moroni",
-          "note": "La médina et la mosquée du Vendredi, à découvrir en flânant dans les ruelles."
+          "note": "La médina, dans les quartiers de Badjanani et Mtsangani, classée à l'Unesco, et l'ancienne mosquée du Vendredi, qui remonterait au XVe siècle. À découvrir en flânant dans les ruelles."
         },
         {
           "name": "Le volcan Karthala",
-          "note": "Une ascension longue et exigeante, à faire avec un guide."
+          "note": "Un volcan actif coiffé d'une vaste caldeira, aux pentes couvertes de forêt humide. L'ascension est longue et exigeante : pars avec un guide expérimenté et du vrai matériel de randonnée."
         },
         {
           "name": "Les plages du nord",
-          "note": "Du sable noir ou du sable blanc, à l'ombre des cocotiers : tu n'as qu'à choisir."
+          "note": "Du sable blanc et fin au nord de l'île, à Chomoni, Maloudja ou au Trou du Prophète, près de Mitsamiouli."
+        },
+        {
+          "name": "Iconi",
+          "note": "Ancienne capitale du sultanat de Bambao, au pied du mont Djabal, près de Moroni. Sa médina est classée à l'Unesco, et son palais restauré abrite le tombeau du prince Saïd Ibrahim."
         }
       ],
       "hidden": [
         {
           "name": "Le lac salé",
-          "note": "Un cratère tout près de la côte nord, étonnant à découvrir."
+          "note": "Un ancien cratère volcanique rempli d'eau de mer, près de Mitsamiouli, dans le nord de l'île. Étonnant à découvrir."
+        },
+        {
+          "name": "Itsandra",
+          "note": "Aux portes nord de Moroni, l'ancien siège d'un sultanat, dont la médina fait partie des six classées à l'Unesco dans l'archipel."
         }
       ],
-      "eat": "Du poisson au coco et le mataba.",
-      "getAround": "Taxi-brousse ou voiture avec chauffeur.",
-      "tip": "Le Karthala ne se fait pas en touriste : pars avec un guide et emporte de l'eau.",
+      "eat": "Le m'tsolola, du poisson cuit au lait de coco avec de la banane verte et du matava, des feuilles de manioc. Et le pilaou, un riz parfumé.",
+      "getAround": "Aéroport international à Hahaya, au nord de Moroni. Les routes, surtout côtières, sont très dégradées : France Diplomatie conseille la plus grande prudence, en particulier de nuit.",
+      "tip": "Avant le Karthala, vérifie auprès de l'ambassade qu'aucune alerte n'est en cours, et ne campe jamais dans la caldeira : France Diplomatie le déconseille fortement.",
       "photo": {
         "src": "/images/destinations/comores/grande-comore.jpg",
         "alt": "Une plage bordée de cocotiers près de Moroni, sur la Grande Comore",
@@ -160,75 +169,89 @@
     },
     {
       "slug": "moheli",
+      "index": true,
       "name": "Mohéli",
       "nights": "2 à 3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "La plus petite et la plus sauvage des îles, avec son parc marin, ses tortues et ses villages de pêcheurs. Ici, tout va plus doucement.",
-      "sleep": "En écolodge, au cœur de la nature.",
+      "summary": "Une île en grande partie devenue parc national, où les tortues vertes viennent pondre sur les plages. Réserve de biosphère de l'Unesco, c'est l'étape nature de l'archipel.",
+      "sleep": "À Fomboni, la capitale, près de l'aéroport, ou à Nioumachoua, au sud, au bord du parc marin.",
       "see": [
         {
-          "name": "Le parc marin de Mohéli",
-          "note": "Tortues, coraux, et même des baleines en saison. Un monde sous-marin à explorer."
+          "name": "Le parc national de Mohéli",
+          "note": "La première aire protégée des Comores, gérée avec les villages. Ses eaux abritent tortues vertes, dauphins, baleines à bosse et même quelques dugongs."
         },
         {
           "name": "La plage d'Itsamia",
-          "note": "C'est ici que les tortues marines viennent pondre. Un spectacle émouvant."
+          "note": "Sur la côte est, des plages où les tortues vertes viennent pondre, protégées de longue date par les habitants du village."
         },
         {
-          "name": "Les îlots de Nioumachoua",
-          "note": "À rejoindre en bateau, pour une escapade au large."
+          "name": "Le lac Dziani Boundouni",
+          "note": "Un lac de cratère d'eau douce dans le sud de l'île, classé zone humide d'importance internationale, où vivent de nombreux oiseaux."
+        },
+        {
+          "name": "Nioumachoua",
+          "note": "Le village du sud où se trouve le parc marin, avec sa mangrove. Au large, des îlots, dont celui de Mchaco, où nichent des oiseaux marins."
         }
       ],
       "hidden": [
         {
-          "name": "Les villages de pêcheurs",
-          "note": "Pour vivre au rythme de l'île, au plus près de ses habitants."
+          "name": "La roussette de Livingstone",
+          "note": "Une grande chauve-souris qu'on ne trouve qu'à Mohéli et à Anjouan, dans les forêts d'altitude. Elle est menacée d'extinction."
+        },
+        {
+          "name": "Fomboni",
+          "note": "La capitale et la plus grande ville de l'île, avec son vieux marché et sa jetée."
         }
       ],
-      "eat": "Du poisson grillé.",
-      "getAround": "Avion ou bateau depuis Grande Comore.",
-      "tip": "Pour voir les tortues, sors de nuit avec les guides du village, et laisse ta lampe éteinte."
+      "eat": "Le pilaou, un riz parfumé, le poisson au lait de coco et, pour finir, le mkatra siniya, un gâteau aux épices. À boire : jus de jacquier ou de goyave.",
+      "getAround": "Avion depuis Grande Comore jusqu'à l'aéroport de Bandar Es Eslam, près de Fomboni, en vérifiant que la compagnie respecte les normes internationales. Jamais de kwassa-kwassa.",
+      "tip": "France Diplomatie indique que la prise en charge médicale est inexistante à Mohéli : vérifie ton assurance avant de partir, et emporte des liquidités."
     },
     {
       "slug": "anjouan",
+      "index": true,
       "name": "Anjouan (Mutsamudu)",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Des montagnes abruptes couvertes de forêt, des plages de sable noir et l'odeur de l'ylang-ylang. Anjouan, c'est la médina de Mutsamudu et la dernière île de ton tour de l'archipel.",
-      "sleep": "À Mutsamudu, la capitale de l'île, pour la médina, ou au calme près de la plage de Moya.",
+      "summary": "Des montagnes volcaniques, des plages de sable noir et des plantations de plantes à parfum comme l'ylang-ylang. Anjouan, c'est aussi deux médinas classées à l'Unesco, Mutsamudu et Domoni.",
+      "sleep": "À Mutsamudu, la capitale de l'île, pour la médina, ou près de la plage de Moya.",
       "see": [
         {
           "name": "La médina de Mutsamudu",
-          "note": "Des ruelles étroites, parfois couvertes, et des mosquées à chaque détour. Au cœur, le palais d'Ujumbé, l'ancienne résidence des sultans, restauré."
+          "note": "Des ruelles étroites, parfois couvertes, autour de dix-sept mosquées, classées à l'Unesco. Au cœur, le palais d'Ujumbé, l'ancienne résidence des sultans, restauré."
         },
         {
           "name": "La citadelle de Mutsamudu",
-          "note": "Érigée par le sultan Abdallah Ier à la fin du XVIIIe siècle. Il en reste les ruines et une tour carrée qui domine la ville."
+          "note": "Érigée par le sultan Abdallah Ier à la fin du XVIIIe siècle contre les pirates malgaches. Il en reste les ruines et une tour carrée qui domine la ville."
         },
         {
           "name": "Le lac Dzialandzé et le mont Ntringui",
-          "note": "Au centre de l'île, un parc qui réunit le plus haut sommet d'Anjouan et son plus grand lac. En altitude, l'air est plus frais."
+          "note": "Au centre de l'île, le parc du mont Ntringui réunit le point culminant d'Anjouan et le lac Dzialandzé."
+        },
+        {
+          "name": "Domoni",
+          "note": "Sur la côte est, l'ancienne capitale de l'île et sa médina classée à l'Unesco. On y voit la mosquée de Chiraz, aux deux mihrabs, et le mausolée du président Ahmed Abdallah."
         }
       ],
       "hidden": [
         {
           "name": "La plage de Moya",
-          "note": "Une plage de l'île, avec un col où les enfants dévalent la pente sur des caisses à savon."
+          "note": "Une plage et un col du même nom, où les enfants dévalent la pente sur des caisses à savon."
         },
         {
-          "name": "Domoni",
-          "note": "La ville la plus peuplée de l'île, sur la côte est, où se trouve le mausolée du président Ahmed Abdallah."
+          "name": "Les chutes de Tratringa",
+          "note": "Une cascade et la rivière du même nom, près du village de Bambao Mtrouni."
         }
       ],
-      "eat": "Du poisson au coco et le mataba, comme dans tout l'archipel. Et partout, le parfum de l'ylang-ylang, dont l'île est le grand exportateur.",
-      "getAround": "Avion depuis Grande Comore jusqu'à l'aéroport de Ouani, puis taxi-brousse ou voiture avec chauffeur sur l'île.",
-      "tip": "France Diplomatie déconseille les kwassa-kwassa, ces petites barques à moteur, pour passer d'une île à l'autre. Les soins sont inexistants à Anjouan : assure-toi bien."
+      "eat": "Du poisson au lait de coco et du matava, comme dans tout l'archipel. Et partout, le parfum de l'ylang-ylang, récolté surtout sur cette île.",
+      "getAround": "Liaison maritime autorisée depuis Moroni, ou avion jusqu'à l'aérodrome de Ouani. Sur place, routes dégradées : prudence, surtout de nuit.",
+      "tip": "Ne monte jamais dans un kwassa-kwassa entre les îles : c'est interdit, sous peine de prison. Et la prise en charge médicale est inexistante sur l'île, selon France Diplomatie."
     }
   ],
   "itineraries": [

@@ -125,37 +125,46 @@
   "cities": [
     {
       "slug": "carthagene",
+      "index": true,
       "name": "Carthagène des Indes",
       "nights": "3 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Une ville coloniale fortifiée au bord des Caraïbes, avec ses balcons fleuris, ses places colorées et ses remparts au coucher du soleil. Difficile de ne pas tomber sous le charme.",
-      "sleep": "Dans la ville fortifiée ou à Getsemaní.",
+      "summary": "Une ville coloniale fortifiée au bord des Caraïbes, avec ses remparts, ses portes et ses églises classés à l'Unesco. Le point de départ rêvé pour la côte caraïbe et les îles du Rosaire.",
+      "sleep": "Dans la ville fortifiée, à Getsemaní ou à Bocagrande pour la plage. France Diplomatie y juge la sécurité satisfaisante, mais reste prudent la nuit dans les ruelles désertes.",
       "see": [
         {
           "name": "La ville fortifiée",
-          "note": "Classée à l'Unesco, et plus belle encore au coucher du soleil, vue depuis les remparts."
+          "note": "Ses remparts, ses forts et ses monuments sont classés à l'Unesco. Entre par la Puerta del Reloj, l'ancienne porte principale de la ville, de style baroque."
         },
         {
           "name": "Getsemaní",
-          "note": "Du street art et des places animées : c'est le quartier qu'on préfère."
+          "note": "Longtemps mal famé, c'est devenu le quartier tendance de la ville, où les vieilles maisons ont été transformées en petits hôtels."
         },
         {
           "name": "Le château San Felipe",
-          "note": "La plus grande forteresse espagnole des Amériques, rien que ça."
+          "note": "Une immense forteresse espagnole sur la colline de San Lázaro, qui surveillait les accès à la ville par terre et par mer. Ne rate pas son dédale de tunnels."
+        },
+        {
+          "name": "L'église San Pedro Claver",
+          "note": "Une église coloniale de la vieille ville, où repose le corps du saint, sous le maître-autel."
         }
       ],
       "hidden": [
         {
           "name": "Les îles du Rosaire",
-          "note": "Des plages et du snorkeling, à rejoindre en bateau pour une journée les pieds dans l'eau."
+          "note": "Un archipel au large de Carthagène, protégé par un parc national pour ses récifs coralliens. On y vient en excursion pour nager et faire du snorkeling."
+        },
+        {
+          "name": "Las Bóvedas",
+          "note": "D'anciennes voûtes adossées aux remparts, près du fort Santa Catalina. Monte sur le toit : la mer des Caraïbes s'étend devant toi."
         }
       ],
-      "eat": "Du poisson frit, des arepas de huevo et des jus de fruits tropicaux bien frais.",
-      "getAround": "À pied ; en VTC le soir.",
-      "tip": "Dis non aux propositions insistantes dans la rue, et garde ton téléphone rangé.",
+      "eat": "L'arepa con huevo au petit-déjeuner, une galette de maïs fourrée d'un œuf puis frite, le riz à la noix de coco et des jus de fruits frais.",
+      "getAround": "À pied dans la vieille ville. Pour le reste, taxi commandé par application, jamais hélé dans la rue, comme le conseille France Diplomatie.",
+      "tip": "Ne réponds pas aux sollicitations dans la rue et garde ton téléphone rangé : France Diplomatie signale des vols à l'arraché très fréquents en Colombie.",
       "photo": {
         "src": "/images/destinations/colombie/carthagene.jpg",
         "alt": "Les remparts de la ville fortifiée de Carthagène face aux tours de Bocagrande",
@@ -168,37 +177,46 @@
     },
     {
       "slug": "medellin",
+      "index": true,
       "name": "Medellín et Guatapé",
       "nights": "3 nuits",
       "for": [
         "experimentateur",
         "tous"
       ],
-      "summary": "Une ville qui s'est réinventée, avec ses téléphériques qui survolent les quartiers et ses fresques. Et pas loin, un rocher géant qui domine un lac parsemé d'îlots.",
-      "sleep": "À El Poblado ou Laureles.",
+      "summary": "Une ville de vallée au climat printanier toute l'année, avec ses téléphériques qui grimpent vers les collines et les sculptures de Botero en pleine rue. Et pas loin, un rocher géant qui domine un grand lac.",
+      "sleep": "À El Poblado ou à Laureles, réputés sûrs, en restant prudent la nuit en dehors des rues fréquentées.",
       "see": [
         {
-          "name": "La Comuna 13",
-          "note": "Des escalators et des graffitis qui racontent le quartier, à découvrir avec un guide local."
+          "name": "La place Botero et le musée d'Antioquia",
+          "note": "Une place couverte de sculptures monumentales de Fernando Botero, devant le musée d'Antioquia, qui expose de nombreuses œuvres de l'artiste. Vas-y en journée."
         },
         {
           "name": "Le Metrocable",
-          "note": "Des téléphériques qui survolent les quartiers, la ville entière sous tes pieds."
+          "note": "Des téléphériques reliés au métro, qui survolent les quartiers des collines. À Santo Domingo et San Javier, France Diplomatie conseille de rester près des stations et de la bibliothèque."
         },
         {
           "name": "Le rocher de Guatapé",
-          "note": "740 marches à grimper, et en récompense, la vue sur le lac et ses îlots."
+          "note": "Un énorme rocher de granite au bord d'un lac de barrage, qu'on gravit par un escalier de plusieurs centaines de marches. En bas, le village de Guatapé et ses façades peintes, les zócalos."
+        },
+        {
+          "name": "Le parc Arví",
+          "note": "Au bout de la ligne L du Metrocable, une réserve naturelle avec ses sentiers en forêt et un ancien chemin préhispanique pavé de pierre."
         }
       ],
       "hidden": [
         {
-          "name": "Le parc Arví",
-          "note": "Une forêt qui t'attend au bout du téléphérique, pour un grand bol d'air."
+          "name": "Le Parque Explora",
+          "note": "Un musée interactif de sciences et techniques, avec un grand aquarium d'eau douce peuplé de poissons d'Amazonie et de l'Orénoque."
+        },
+        {
+          "name": "Le musée d'Art moderne de Medellín",
+          "note": "Le MAMM, consacré à l'art contemporain, conserve la quasi-totalité de l'œuvre de la peintre Débora Arango."
         }
       ],
-      "eat": "La bandeja paisa, une assiette locale bien copieuse.",
-      "getAround": "Métro et téléphériques ; VTC.",
-      "tip": "Dans les bars, ne laisse jamais ton verre sans surveillance.",
+      "eat": "La bandeja paisa, une assiette copieuse : haricots, riz, viande, chorizo, œuf frit, arepa et chicharrón, avec de l'avocat.",
+      "getAround": "Le métro, relié aux Metrocables, dessert toute la vallée. Pour le reste, taxi commandé par application.",
+      "tip": "Les attaques à la scopolamine sont en forte hausse : ne quitte jamais ton verre des yeux et méfie-toi des rencontres faites sur les applis.",
       "photo": {
         "src": "/images/destinations/colombie/medellin.jpg",
         "alt": "Vue aérienne du lac de barrage aux mille îlots de Guatapé",
@@ -211,37 +229,46 @@
     },
     {
       "slug": "zone-cafe",
+      "index": true,
       "name": "La zone du café (Salento)",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Des collines couvertes de caféiers et la vallée de Cocora, avec ses palmiers à cire géants. Ici, on respire et on ralentit, une tasse de café local à la main.",
-      "sleep": "À Salento ou dans une finca de café.",
+      "summary": "Un paysage de fermes à café classé à l'Unesco et la vallée de Cocora, où se dressent les palmiers à cire, arbre national du pays. Ici, on ralentit, une tasse de café local à la main.",
+      "sleep": "À Salento, au plus près de la vallée de Cocora, ou à Filandia, dans le nord du Quindío.",
       "see": [
         {
           "name": "La vallée de Cocora",
-          "note": "Les plus hauts palmiers du monde, tout simplement. Lève la tête."
+          "note": "Le royaume du palmier à cire du Quindío, l'arbre national de la Colombie, qui pousse ici en altitude. On la parcourt à pied ou à cheval, le long de nombreux sentiers."
         },
         {
-          "name": "Une finca de café",
-          "note": "Pour suivre le café de la cerise à la tasse, et le goûter sur place."
+          "name": "Une ferme de café",
+          "note": "Autour de Salento, les fermes produisent café, fleurs et lait. Tu es au cœur du paysage culturel du café, classé à l'Unesco."
         },
         {
           "name": "Le village de Salento",
-          "note": "Des maisons colorées à chaque coin de rue, parfaites pour flâner."
+          "note": "Un village qui a gardé son architecture traditionnelle en bahareque. Remonte la Calle Real, puis grimpe au belvédère de l'Alto de la Cruz, face à la vallée de Cocora."
+        },
+        {
+          "name": "Le parc du Café",
+          "note": "À Montenegro, un parc consacré au café, avec un musée sur sa transformation et une télécabine panoramique."
         }
       ],
       "hidden": [
         {
           "name": "Filandia",
-          "note": "Un village plus calme, avec un belvédère pour embrasser le paysage."
+          "note": "Dans le nord du Quindío, un village dont le centre historique fait partie du site Unesco. Son belvédère embrasse la vallée du Cauca et les sommets des Nevados."
+        },
+        {
+          "name": "Santa Rosa de Cabal",
+          "note": "Dans le Risaralda voisin, une ville connue pour ses bains thermaux."
         }
       ],
-      "eat": "La truite de Salento et le café local.",
-      "getAround": "Vol vers Pereira ou Armenia, puis jeeps (Willys).",
-      "tip": "Va à Cocora tôt le matin, avant que les nuages ne s'installent.",
+      "eat": "La truite d'élevage servie sur un patacón, de la banane plantain frite, sur la place de Salento. Et le tinto, un café noir servi avec du sucre ou de la panela.",
+      "getAround": "Vol vers Pereira ou Armenia, puis route. À Salento, des jeeps partent de la place vers la vallée de Cocora.",
+      "tip": "Il pleut presque tous les jours à Cocora : prends un imperméable. Et reste sur les sentiers balisés, comme le recommande France Diplomatie dans les zones rurales.",
       "photo": {
         "src": "/images/destinations/colombie/zone-cafe.jpg",
         "alt": "Les palmiers à cire de la vallée de Cocora, près de Salento",
@@ -254,37 +281,46 @@
     },
     {
       "slug": "bogota",
+      "index": true,
       "name": "Bogotá",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "tous"
       ],
-      "summary": "Une capitale d'altitude qui s'étale à perte de vue, avec le centre colonial de la Candelaria et son musée de l'Or. Viens-y pour l'histoire, les musées et la vue depuis Monserrate.",
-      "sleep": "À Chapinero ou Usaquén ; la Candelaria, garde-la pour la journée.",
+      "summary": "Une capitale d'altitude qui s'étale à perte de vue, avec le centre colonial de la Candelaria et le musée de l'Or. Viens-y pour l'histoire, les musées et la vue depuis Monserrate.",
+      "sleep": "Au nord, à Chapinero ou Usaquén, ou près de la Candelaria. Partout, France Diplomatie signale des vols : dès la nuit tombée, rentre en taxi commandé par application.",
       "see": [
         {
           "name": "Le musée de l'Or",
-          "note": "Plus de 30 000 pièces précolombiennes. Ça brille, littéralement."
+          "note": "Des dizaines de milliers de pièces d'orfèvrerie précolombienne, dont le radeau muisca, lié au mythe de l'Eldorado. Ça brille, littéralement."
         },
         {
           "name": "Le mont Monserrate",
-          "note": "Tu y montes en téléphérique, et la ville entière s'offre à toi."
+          "note": "On y monte en téléphérique ou en funiculaire jusqu'au sanctuaire du Señor Caído. Au sommet, la ville s'étale sous tes yeux, surtout belle au coucher du soleil."
         },
         {
           "name": "Le musée Botero",
-          "note": "Une belle visite, et en plus, il est gratuit."
+          "note": "Dans la Candelaria, les œuvres de Fernando Botero et sa collection d'artistes internationaux, dont Picasso et Monet."
+        },
+        {
+          "name": "La place de Bolívar",
+          "note": "Le cœur de la ville, entre la cathédrale primatiale, le Capitole national et le palais de justice."
         }
       ],
       "hidden": [
         {
           "name": "La cathédrale de sel de Zipaquirá",
-          "note": "Une cathédrale creusée dans une mine de sel, à 1 h de la ville. Saisissant."
+          "note": "Au nord de Bogotá, une église souterraine creusée dans les galeries d'une mine de sel, avec un chemin de croix taillé dans la roche."
+        },
+        {
+          "name": "Usaquén",
+          "note": "Un ancien village colonial du nord de la ville. Le dimanche, son marché aux puces s'installe sur la place et dans les rues voisines."
         }
       ],
-      "eat": "Un ajiaco, la soupe de poulet aux trois pommes de terre.",
-      "getAround": "VTC ; évite les bus bondés.",
-      "tip": "La Candelaria, c'est de jour. Le soir, rentre en VTC.",
+      "eat": "Un ajiaco, la soupe de poulet aux trois pommes de terre et aux guascas, avec câpres, avocat et crème. Le matin, un chocolat chaud servi avec du fromage.",
+      "getAround": "Le TransMilenio, réseau de bus rapides, traverse la ville. En taxi, commande toujours via une application : France Diplomatie déconseille de héler un taxi dans la rue.",
+      "tip": "Évite de marcher dès la nuit tombée, même sur de courts trajets, et reste vigilant à la Candelaria et à Monserrate, où les vols sont fréquents.",
       "photo": {
         "src": "/images/destinations/colombie/bogota.jpg",
         "alt": "Vue panoramique sur Bogotá depuis les hauteurs",
@@ -317,16 +353,32 @@
         {
           "name": "Le centre historique de Santa Marta",
           "note": "Fondée en 1525, c'est la plus ancienne ville de Colombie encore debout, avec sa cathédrale du XVIIIe siècle."
+        },
+        {
+          "name": "La Sierra Nevada de Santa Marta",
+          "note": "Un massif qui grimpe jusqu'aux neiges éternelles tout près de la mer, terre des Kogis et des Arhuacos. Ses contreforts se visitent en excursion, obligatoirement avec un guide."
+        },
+        {
+          "name": "La Sierra Nevada de Santa Marta",
+          "note": "Un massif qui grimpe jusqu'aux neiges éternelles tout près de la mer, terre des Kogis et des Arhuacos. Ses contreforts se visitent en excursion, obligatoirement avec un guide."
         }
       ],
       "hidden": [
         {
           "name": "La Quinta de San Pedro Alejandrino",
           "note": "La propriété, juste à la sortie du centre, où Simón Bolívar est mort en 1830."
+        },
+        {
+          "name": "Aracataca",
+          "note": "Au sud de Santa Marta, la ville natale de Gabriel García Márquez, qui a inspiré son Macondo. Sa maison d'enfance est devenue un musée."
+        },
+        {
+          "name": "Aracataca",
+          "note": "Au sud de Santa Marta, la ville natale de Gabriel García Márquez, qui a inspiré son Macondo. Sa maison d'enfance est devenue un musée."
         }
       ],
       "eat": "Le poisson et le riz à la noix de coco, un classique des villes de la côte, et des jus de fruits tropicaux.",
-      "getAround": "Vol jusqu'à Santa Marta, ou route depuis Carthagène par Barranquilla. En ville, taxi ou VTC.",
+      "getAround": "Vol jusqu'à l'aéroport de Santa Marta. En ville et vers le parc, taxi commandé par application ou excursion avec une agence reconnue.",
       "tip": "À Taganga et à Palomino, France Diplomatie signale des agressions : redouble de vigilance. Pour les randonnées, passe par une structure reconnue."
     }
   ],

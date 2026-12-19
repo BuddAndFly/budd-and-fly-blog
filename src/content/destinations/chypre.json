@@ -128,6 +128,7 @@
   "cities": [
     {
       "slug": "paphos",
+      "index": true,
       "name": "Paphos",
       "nights": "3 nuits",
       "for": [
@@ -135,30 +136,38 @@
         "souvenirs"
       ],
       "summary": "Des mosaïques romaines classées à l'Unesco, un château sur le port et la porte d'entrée vers la péninsule sauvage d'Akamas. Histoire le matin, criques l'après-midi.",
-      "sleep": "Près du port de Kato Paphos.",
+      "sleep": "À Kato Paphos, le quartier du bord de mer bâti autour du port médiéval, ou à Ktima, la ville haute, plus résidentielle.",
       "see": [
         {
           "name": "Le parc archéologique de Paphos",
-          "note": "Des mosaïques romaines parmi les plus belles de Méditerranée. On reste scotché devant chaque détail."
+          "note": "Les sols en mosaïque de quatre villas romaines, dont les maisons de Dionysos et de Thésée, racontent la mythologie grecque. Le site de l'antique Nea Paphos est classé à l'Unesco."
         },
         {
           "name": "Les tombeaux des Rois",
-          "note": "Des tombes creusées dans la roche, juste au bord de la mer. Une atmosphère étonnante."
+          "note": "Des tombes souterraines creusées dans la roche, certaines ornées de colonnes doriques, au nord du port. Malgré leur nom, on y enterrait des notables, pas des rois."
         },
         {
           "name": "Le rocher d'Aphrodite",
-          "note": "Le lieu de naissance mythique de la déesse. Vas-y au coucher du soleil, quand la mer se teinte d'or."
+          "note": "Le lieu de naissance de la déesse selon la légende, au bord de la route de Limassol. Admire-le depuis la plage : on ne l'escalade pas, et la baignade y est dangereuse."
+        },
+        {
+          "name": "Le château de Paphos",
+          "note": "Un fort médiéval posé au bout du port, reconstruit par les Ottomans, puis dépôt de sel sous les Britanniques. Il accueille parfois des expositions."
         }
       ],
       "hidden": [
         {
-          "name": "La péninsule d'Akamas et le lagon bleu",
-          "note": "Des criques sauvages et des sentiers, à rejoindre en bateau ou en 4x4, pour une baignade loin de tout."
+          "name": "La péninsule d'Akamas",
+          "note": "Une péninsule sauvage, presque sans routes, en partie protégée. Au programme : les gorges d'Avakas, les bains d'Aphrodite près de Polis et la baie de Lara, où les œufs de tortues sont protégés."
+        },
+        {
+          "name": "Le monastère Saint-Néophyte",
+          "note": "Au nord de Paphos, un monastère fondé au XIIe siècle par l'ermite Néophyte, qui creusa lui-même sa retraite dans la montagne. Des fresques byzantines y sont conservées."
         }
       ],
-      "eat": "Du halloumi grillé et un meze de poisson à partager.",
-      "getAround": "Bus locaux et voiture pour Akamas.",
-      "tip": "Akamas est protégée : reste sur les pistes autorisées et n'oublie pas ton eau.",
+      "eat": "Du halloumi grillé, un meze de poisson à partager et, à Yeroskipou tout près, les loukoumia, ces délices de Chypre.",
+      "getAround": "Bus locaux depuis la gare de Karavella et le port de Kato Paphos, bus interurbains vers les villes du sud. Pour Akamas, voiture ou 4x4 : beaucoup de pistes n'y sont pas goudronnées.",
+      "tip": "Prudence si tu loues un quad ou un tout-terrain pour Akamas : France Diplomatie signale de nombreux accidents, et des loueurs souvent mal assurés qui font payer les réparations.",
       "photo": {
         "src": "/images/destinations/chypre/paphos.jpg",
         "alt": "Le château du port de Paphos",
@@ -171,6 +180,7 @@
     },
     {
       "slug": "nicosie",
+      "index": true,
       "name": "Nicosie",
       "nights": "2 nuits",
       "for": [
@@ -178,30 +188,38 @@
         "avantgardiste"
       ],
       "summary": "Une capitale entourée de remparts vénitiens, la dernière divisée d'Europe. Tu passes du sud au nord à pied, et c'est assez troublant.",
-      "sleep": "Dans la vieille ville, côté sud.",
+      "sleep": "Dans la vieille ville, côté sud, à l'intérieur des remparts, pour tout faire à pied.",
       "see": [
         {
           "name": "La rue Ledra et le point de passage",
-          "note": "Tu passes à pied du sud au nord, pièce d'identité en main. Un moment étrange et fascinant."
+          "note": "Longtemps coupée par des barricades, la rue commerçante de la vieille ville est redevenue un passage réservé aux piétons. Tu traverses à pied du sud au nord, pièce d'identité en main."
         },
         {
           "name": "Le musée de Chypre",
-          "note": "Le plus important musée archéologique de l'île, pour remonter le fil de son histoire."
+          "note": "Le plus ancien et le plus grand musée archéologique de l'île, consacré aux seuls objets trouvés à Chypre, du néolithique à l'époque romaine."
         },
         {
           "name": "Le Büyük Han, au nord",
-          "note": "Un caravansérail ottoman restauré, où il fait bon s'attarder à l'ombre."
+          "note": "Un caravansérail ottoman du XVIe siècle, avec une petite mosquée au milieu de sa cour. Ses galeries abritent aujourd'hui des ateliers d'artisans et des cafés."
+        },
+        {
+          "name": "Les remparts vénitiens et la porte de Famagouste",
+          "note": "Une enceinte en étoile à onze bastions entoure la vieille ville. À l'est, la porte de Famagouste accueille aujourd'hui expositions et concerts."
         }
       ],
       "hidden": [
         {
           "name": "La cathédrale Sainte-Sophie devenue mosquée Selimiye",
-          "note": "Côté nord, une cathédrale gothique française du XIIIe siècle devenue mosquée. Un mélange saisissant."
+          "note": "Côté nord, une cathédrale gothique latine commencée au XIIIe siècle, devenue mosquée après la conquête ottomane, avec deux minarets ajoutés. Un mélange saisissant."
+        },
+        {
+          "name": "La cathédrale Saint-Jean et le palais de l'archevêque",
+          "note": "Une cathédrale du XVIIe siècle réputée pour ses fresques. Le palais de l'archevêque abrite un musée byzantin riche d'une grande collection d'icônes."
         }
       ],
-      "eat": "Un souvlaki et des pâtisseries chypriotes.",
-      "getAround": "À pied dans la vieille ville.",
-      "tip": "L'été, c'est la ville la plus chaude de l'île : fais tes visites tôt le matin.",
+      "eat": "Un souvlaki grillé au charbon de bois, des sheftalia, petites saucisses enveloppées de crépine, et en dessert des loukoumades, beignets au sirop.",
+      "getAround": "À pied dans la vieille ville. Pour le reste de l'île, les bus interurbains relient toutes les grandes villes.",
+      "tip": "Pour passer au nord, prends une pièce d'identité en cours de validité, pas une carte périmée. Côté nord, ne photographie jamais les zones militaires signalées.",
       "photo": {
         "src": "/images/destinations/chypre/nicosie.jpg",
         "alt": "Le palais de l'archevêché, à Nicosie",
@@ -214,32 +232,46 @@
     },
     {
       "slug": "troodos",
+      "index": true,
       "name": "Les montagnes du Troodos",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Des forêts de pins, des villages de pierre et des églises peintes classées à l'Unesco. Et surtout, une fraîcheur bienvenue, même en été.",
-      "sleep": "Dans un village de pierre comme Kakopetria ou Omodos.",
+      "summary": "Des villages de montagne, des églises peintes classées à l'Unesco et le point culminant de l'île, où l'on skie l'hiver. Une respiration en altitude, au cœur de Chypre, entre deux étapes balnéaires.",
+      "sleep": "À Kakopetria, dans la vallée de Solea, à Platrès, sur le versant sud, ou à Omodos, côté Limassol.",
       "see": [
         {
           "name": "Les églises peintes",
-          "note": "Dix églises byzantines aux fresques exceptionnelles, cachées dans la montagne."
+          "note": "Dix églises et monastères byzantins classés à l'Unesco, reconnaissables à leurs toits de bois très pentus. Commence par Saint-Nicolas-du-Toit, près de Kakopetria, ou l'église d'Asinou."
         },
         {
           "name": "Le monastère de Kykkos",
-          "note": "Le plus riche de l'île, niché dans la montagne."
+          "note": "Fondé à la fin du XIe siècle, il garde une icône de la Vierge que la tradition attribue à saint Luc, toujours voilée. La tombe de l'archevêque Makarios est tout près, à Throni."
         },
         {
-          "name": "Les sentiers du mont Olympe",
-          "note": "Pour grimper jusqu'au point culminant de l'île, à travers les pins."
+          "name": "Le mont Olympe",
+          "note": "Le point culminant de l'île, au cœur du massif. L'hiver, ses pentes accueillent une station de ski avec quelques remontées."
+        },
+        {
+          "name": "Platrès et ses cascades",
+          "note": "Un village viticole sur le versant sud du Troodos. Des sentiers de nature en partent vers les chutes de Kalidonia et de Millomeris."
         }
       ],
-      "hidden": [],
-      "eat": "Les vins de la région et la truite des montagnes.",
-      "getAround": "Voiture indispensable.",
-      "tip": "En hiver, il peut neiger : vérifie l'état des routes avant de partir.",
+      "hidden": [
+        {
+          "name": "Kakopetria",
+          "note": "Le village le plus haut de la vallée de Solea, bâti au bord de deux rivières qui s'y rejoignent. Dans la vieille partie, presque toutes les maisons ont un balcon en bois."
+        },
+        {
+          "name": "Omodos",
+          "note": "Un village du Troodos, dans le district de Limassol, avec son monastère de la Sainte-Croix et un ancien pressoir à vin traditionnel."
+        }
+      ],
+      "eat": "Les vins des villages viticoles comme Platrès, la zivania, une eau-de-vie de raisin, et la lountza, du filet de porc mariné au vin puis fumé.",
+      "getAround": "Pas de train à Chypre : la voiture est le plus simple pour relier les villages. France Diplomatie prévient que certains villages de montagne ne s'atteignent qu'en 4x4.",
+      "tip": "L'été, les feux de forêt sont fréquents et imprévisibles : sois prudent en zone boisée, et pas de barbecue hors des aires aménagées.",
       "photo": {
         "src": "/images/destinations/chypre/troodos.jpg",
         "alt": "Collines boisées sur le versant est du massif du Troodos",
@@ -252,37 +284,46 @@
     },
     {
       "slug": "larnaca",
+      "index": true,
       "name": "Larnaca et le cap Greco",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "Une ville de bord de mer décontractée, et à l'est, les falaises, les grottes marines et l'eau cristalline du cap Greco. L'étape douceur du voyage.",
-      "sleep": "Sur le front de mer de Larnaca, ou près d'Ayia Napa pour la fête.",
+      "summary": "Une promenade bordée de palmiers, une église byzantine et un lac salé où les flamants roses passent l'hiver. À l'est, les falaises du cap Greco complètent une étape facile, tout près du principal aéroport de l'île.",
+      "sleep": "Au centre de Larnaca, près de la promenade des Finikoudes, ou à Ayia Napa et Protaras, de part et d'autre du cap Greco.",
       "see": [
         {
           "name": "L'église Saint-Lazare",
-          "note": "Une église byzantine en plein cœur de la ville, au détour d'une balade."
+          "note": "Bâtie à la fin du IXe siècle sur la tombe attribuée à Lazare, elle mêle styles byzantin, gothique et baroque. Ne rate pas son iconostase en bois sculpté et doré."
         },
         {
           "name": "Le lac salé et la mosquée Hala Sultan Tekke",
-          "note": "En hiver, des flamants roses viennent s'y poser. Une vision de carte postale."
+          "note": "Sur la rive ouest du lac, un sanctuaire musulman bâti autour du tombeau d'Umm Haram. De novembre à fin mars, des flamants roses se posent sur le lac."
         },
         {
           "name": "Le cap Greco",
-          "note": "Des falaises, des grottes marines et une eau cristalline, idéale pour piquer une tête."
+          "note": "Entre Ayia Napa et Protaras, un parc forestier national aux falaises calcaires creusées de grottes marines."
+        },
+        {
+          "name": "La promenade des Finikoudes",
+          "note": "Le front de mer de Larnaca, bordé de palmiers des deux côtés, pour flâner face à la mer."
         }
       ],
       "hidden": [
         {
           "name": "L'épave du Zenobia",
-          "note": "L'une des plus belles plongées sur épave de Méditerranée. Pour les plongeurs, c'est le graal."
+          "note": "Un ferry coulé dans la baie de Larnaca, non loin du rivage, devenu une plongée sur épave de renommée mondiale. Il y a des parcours du plongeur tout juste breveté au plus expérimenté."
+        },
+        {
+          "name": "Le site de Choirokoitia",
+          "note": "Un village néolithique classé à l'Unesco, sur une colline du district de Larnaca, un peu à l'intérieur des terres. Des maisons rondes y ont été reconstituées."
         }
       ],
-      "eat": "Dans les tavernes de poisson du front de mer.",
-      "getAround": "Bus vers Ayia Napa et Nicosie ; voiture pour le cap Greco.",
-      "tip": "L'été, Ayia Napa fait la fête non-stop. Si tu cherches le calme, pose-toi plutôt à Larnaca ou à Protaras.",
+      "eat": "Un meze de poisson, avec ses petites croquettes, et les loukoumia de Lefkara, un village du district.",
+      "getAround": "Bus en ville et bus interurbains entre toutes les grandes villes. L'autoroute file de l'aéroport de Larnaca à Ayia Napa ; une voiture reste plus pratique pour le cap Greco.",
+      "tip": "Les flamants roses ne sont là que de novembre à fin mars, quand le lac salé se remplit. Viens à cette période, et pense aux jumelles.",
       "photo": {
         "src": "/images/destinations/chypre/larnaca.jpg",
         "alt": "Les eaux cristallines et les rochers du cap Greco",
@@ -295,6 +336,7 @@
     },
     {
       "slug": "limassol-kourion",
+      "index": true,
       "name": "Limassol et Kourion",
       "nights": "2 nuits",
       "for": [
@@ -306,29 +348,33 @@
       "see": [
         {
           "name": "Le château de Limassol et la vieille ville",
-          "note": "Un château byzantin, longtemps prison, devenu musée médiéval. Autour, le cœur historique de la ville et son vieux port, transformé en marina."
+          "note": "Bâti par les Lusignan puis intégré à un fort ottoman, il a servi de prison jusqu'au milieu du XXe siècle et abrite le musée médiéval de Chypre. Autour, la vieille ville et le vieux port."
         },
         {
           "name": "Le site antique de Kourion",
-          "note": "Une ancienne cité-royaume sur un promontoire au-dessus de la baie d'Episkopi. Son théâtre gréco-romain fait face à la mer, et des mosaïques de poissons et d'oiseaux ornent la maison d'Eustolios."
+          "note": "Une ancienne cité-royaume sur un promontoire au-dessus de la baie d'Episkopi. Son théâtre, agrandi à l'époque romaine, fait face à la mer, et des mosaïques de poissons et d'oiseaux ornent la maison d'Eustolios."
         },
         {
           "name": "Le château de Kolossi",
-          "note": "Une forteresse bâtie au XIIIe siècle par les chevaliers Hospitaliers, à l'ouest de Limassol. Son nom reste lié au vin de commandaria."
+          "note": "Une forteresse des chevaliers Hospitaliers, achevée au XVe siècle, à l'ouest de Limassol. On y produisait du sucre, et son nom reste lié au vin de commandaria."
+        },
+        {
+          "name": "La promenade de Molos",
+          "note": "Un grand parc de bord de mer aménagé sur des terres gagnées sur la mer. Très prisé, il invite à marcher face à la Méditerranée."
         }
       ],
       "hidden": [
         {
           "name": "Le site antique d'Amathonte",
-          "note": "Une autre ancienne cité-royaume, à une dizaine de kilomètres à l'est de Limassol. À combiner avec Kourion pour une journée d'archéologie."
+          "note": "Une autre ancienne cité-royaume, à l'est de Limassol. À combiner avec Kourion pour une journée d'archéologie."
         },
         {
           "name": "Le sanctuaire d'Apollon Hylatès",
-          "note": "Tout près de Kourion, les vestiges d'un grand sanctuaire de l'Antiquité, vénéré dans toute l'île."
+          "note": "Tout près de Kourion, les vestiges de l'un des grands sanctuaires de toute l'île dans l'Antiquité, dédié à Apollon."
         }
       ],
-      "eat": "Le commandaria, un vin doux couleur ambre, fait de raisins séchés au soleil sur les pentes du Troodos.",
-      "getAround": "Pas de train à Chypre : on circule en voiture, à gauche, ou en bus interurbain. L'autoroute relie Limassol à Paphos et à Nicosie.",
+      "eat": "Le commandaria, un vin doux couleur ambre issu de raisins séchés au soleil, produit dans des villages des pentes du Troodos. Et le brandy chypriote, distillé à Limassol.",
+      "getAround": "Pas de train à Chypre : on circule en voiture, à gauche, ou en bus interurbain depuis le terminal du port. L'autoroute relie Limassol à Paphos et à Nicosie.",
       "tip": "Début octobre, le festival du vin de Chypre se tient dans les jardins publics de Limassol. Une bonne occasion de goûter les vins de l'île."
     }
   ],
