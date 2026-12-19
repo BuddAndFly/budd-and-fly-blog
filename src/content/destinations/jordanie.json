@@ -152,6 +152,7 @@
   "cities": [
     {
       "slug": "amman",
+      "index": true,
       "name": "Amman",
       "nights": "2 nuits",
       "for": [
@@ -160,34 +161,42 @@
       ],
       "summary": "Une capitale étagée sur des collines, où les colonnes du temple d'Hercule veillent sur la ville, entre théâtre romain et cafés du centre. Une entrée en matière bien plus surprenante qu'on ne le croit.",
       "story": [
-        "Étagée sur des collines, la capitale réserve une entrée en matière bien plus surprenante qu'on ne le croit. Monte d'abord à la citadelle : les colonnes du temple d'Hercule veillent sur Amman, et toute la ville s'étale à tes pieds.",
-        "Redescends ensuite vers le théâtre romain, en plein cœur du centre-ville, au beau milieu de l'animation. Le soir, la rue Rainbow, à Jabal Amman, aligne cafés et restaurants pour une soirée tranquille.",
-        "À une heure au nord, Jerash vaut l'excursion : c'est l'une des cités romaines les mieux conservées au monde. Prends le temps d'y flâner entre les colonnes, à ton rythme, avant de rentrer à Amman."
+        "Étagée sur des collines, la capitale réserve une entrée en matière bien plus surprenante qu'on ne le croit. Monte d'abord à la citadelle : sur sa colline au-dessus du centre-ville, les colonnes du grand temple dit d'Hercule côtoient une église byzantine et le palais omeyyade, et toute la ville s'étale autour.",
+        "Redescends vers le théâtre romain, un théâtre du IIe siècle adossé à une colline, face à la citadelle. Ses salles latérales abritent le musée des Traditions populaires et le musée du Folklore. Plus loin, la coupole de mosaïque bleue de la mosquée du roi Abdallah Ier domine le quartier d'Abdali : on y entre en tenue couvrante, avec une robe à capuche prêtée à l'entrée. Le soir, à Jabal Amman, la rue Rainbow aligne cafés et restaurants sur les toits, entre des demeures liées à l'histoire du pays, dont la maison du roi Talal.",
+        "Garde du temps pour le musée de Jordanie, à Ras al-Ein : il conserve des manuscrits de la mer Morte, dont le rouleau de cuivre, et les statues d'Ain Ghazal, parmi les plus anciennes statues humaines connues. Puis file à Jerash, à 48 km au nord, l'une des cités gréco-romaines les mieux conservées, qu'on surnomme la Pompéi du Moyen-Orient. On y flâne entre l'arc d'Hadrien, le forum ovale et les colonnades."
       ],
-      "sleep": "Dans le centre (Downtown), ou dans le quartier plus calme de Jabal Amman.",
+      "sleep": "Dans le centre (Downtown), au pied de la citadelle et du théâtre romain, ou à Jabal Amman, autour de la rue Rainbow.",
       "see": [
         {
           "name": "La citadelle",
-          "note": "Le temple d'Hercule, et toute la ville étalée à tes pieds sur ses collines."
+          "note": "Sur sa colline au-dessus du centre-ville, les colonnes du grand temple dit d'Hercule, une église byzantine et le palais omeyyade. Toute la ville s'étale autour."
         },
         {
           "name": "Le théâtre romain",
-          "note": "En plein cœur du centre-ville, au beau milieu de l'animation."
+          "note": "Un théâtre du IIe siècle adossé à une colline, face à la citadelle, en plein centre. Ses salles latérales abritent le musée des Traditions populaires et le musée du Folklore."
         },
         {
           "name": "La rue Rainbow",
-          "note": "Des cafés et des restaurants à Jabal Amman, pour une soirée tranquille."
+          "note": "À Jabal Amman, près du centre, une rue de cafés et de restaurants sur les toits, bordée de demeures liées à l'histoire de la Jordanie moderne, dont la maison du roi Talal."
+        },
+        {
+          "name": "La mosquée du roi Abdallah Ier",
+          "note": "Sa coupole de mosaïque bleue domine le quartier d'Abdali. Les visiteurs y sont admis en tenue couvrante, et une robe à capuche est prêtée à l'entrée."
         }
       ],
       "hidden": [
         {
           "name": "Jerash",
-          "note": "L'une des cités romaines les mieux conservées au monde, à 1 h au nord. On y flâne entre les colonnes."
+          "note": "À 48 km au nord, l'une des cités gréco-romaines les mieux conservées, surnommée la Pompéi du Moyen-Orient. On y flâne entre l'arc d'Hadrien, le forum ovale et les colonnades."
+        },
+        {
+          "name": "Le musée de Jordanie",
+          "note": "À Ras al-Ein, près du centre : des manuscrits de la mer Morte, dont le rouleau de cuivre, et les statues d'Ain Ghazal, parmi les plus anciennes statues humaines connues."
         }
       ],
-      "eat": "Le falafel et le houmous de Hashem, et le mansaf, plat national d'agneau au yaourt.",
-      "getAround": "Taxis et VTC par application.",
-      "tip": "Bonne nouvelle : Jerash et le château d'Ajloun se font en une seule journée depuis Amman.",
+      "eat": "Le houmous et le falafel, en-cas de tous les jours, le mansaf, plat national d'agneau au yaourt séché, et en dessert le knafeh, pâtisserie au fromage imbibée de sirop.",
+      "getAround": "Taxis et VTC par application en ville. Pour sortir d'Amman, préfère les taxis interurbains ou les compagnies de bus privées aux bus locaux, et évite de conduire de nuit.",
+      "tip": "Tenue sobre en public : épaules couvertes, ni short ni jupe. Aux abords des mosquées, surtout à la prière du vendredi, reste discret.",
       "photo": {
         "src": "/images/destinations/jordanie/amman.jpg",
         "alt": "Les colonnes du temple d'Hercule sur la citadelle d'Amman",
@@ -200,6 +209,7 @@
     },
     {
       "slug": "petra",
+      "index": true,
       "name": "Petra",
       "nights": "2 nuits",
       "for": [
@@ -207,34 +217,42 @@
       ],
       "summary": "La cité nabatéenne taillée dans la roche rose, l'une des merveilles du monde, avec ses façades monumentales surgies de la pierre. Oui, c'est aussi beau qu'en photo, et même plus.",
       "story": [
-        "La cité nabatéenne, l'une des merveilles du monde, est taillée dans la roche rose. Oui, c'est aussi beau qu'en photo, et même plus. Tout commence par le Siq, un défilé étroit qui débouche soudain sur la façade du Trésor. Arrive à l'ouverture pour l'avoir presque pour toi.",
-        "Garde des forces pour le Monastère, Ad Deir : environ 800 marches à gravir, mais la récompense est immense. Certains soirs, Petra by night éclaire le Siq et le Trésor à la bougie. Un moment hors du temps.",
-        "Pour souffler, file à la Petite Petra, Siq al-Barid, à 15 minutes. Elle est gratuite et souvent déserte : un vrai contrepoint au grand site. On adore."
+        "La cité nabatéenne, l'une des merveilles du monde, est taillée dans la roche rose. Oui, c'est aussi beau qu'en photo, et même plus. Tout commence par le Siq, une gorge étroite, par endroits large de 3 à 4 m seulement, qui débouche sur Al-Khazneh, le Trésor, façade hellénistique sculptée dans le grès au Ier siècle.",
+        "Plus loin, les tombeaux royaux alignent leurs façades dans la falaise : le tombeau du Palais, le corinthien, celui de la Soie et le tombeau à l'Urne, devenu église en 446. Garde des forces pour les marches. Près du théâtre, un sentier d'environ 800 marches grimpe au haut lieu du sacrifice, au sommet du Jabal al-Madbah, où l'on pratiquait libations et sacrifices. Et le Monastère, Ad Deir, le plus grand monument de Petra, se gagne lui aussi au bout de près de 800 marches depuis le bassin, avec la vue sur les vallées du Wadi Araba.",
+        "Pour souffler, file au nord de Wadi Musa, à environ 8 km, vers la Petite Petra, Siq al-Barid. Elle s'ouvre sans billet, attire en général moins de monde, et sa salle peinte garde des fresques de vignes, d'oiseaux et de petits amours. Juste à côté, Beidha, l'un des premiers villages néolithiques, aux maisons rondes, était habité au VIIe millénaire avant notre ère."
       ],
       "sleep": "À Wadi Musa, le village à l'entrée du site.",
       "see": [
         {
           "name": "Le Siq et le Trésor",
-          "note": "Le défilé étroit qui débouche soudain sur la façade du Trésor. Arrive à l'ouverture pour l'avoir presque pour toi."
+          "note": "Une gorge étroite, par endroits large de 3 à 4 m seulement, qui débouche sur Al-Khazneh, le Trésor, façade hellénistique taillée dans le grès au Ier siècle."
         },
         {
           "name": "Le Monastère (Ad Deir)",
-          "note": "Environ 800 marches à gravir, mais la récompense est immense."
+          "note": "Le plus grand monument de Petra se mérite : près de 800 marches depuis le bassin. Là-haut, la vue file vers les vallées du Wadi Araba."
         },
         {
-          "name": "Petra by night",
-          "note": "Certains soirs, le Siq et le Trésor éclairés à la bougie. Un moment hors du temps."
+          "name": "Les tombeaux royaux",
+          "note": "Le tombeau du Palais, le tombeau corinthien, celui de la Soie et le tombeau à l'Urne, devenu église en 446 : une rangée de façades taillées dans la falaise."
+        },
+        {
+          "name": "Le haut lieu du sacrifice",
+          "note": "Au sommet du Jabal al-Madbah, un lieu de culte où l'on pratiquait libations et sacrifices. Le sentier, environ 800 marches, part près du théâtre."
         }
       ],
       "hidden": [
         {
           "name": "La Petite Petra (Siq al-Barid)",
-          "note": "Gratuite et souvent déserte, à 15 minutes. On adore."
+          "note": "À environ 8 km au nord de Wadi Musa, elle s'ouvre sans billet et attire en général moins de monde. Sa salle peinte garde des fresques de vignes, d'oiseaux et de petits amours."
+        },
+        {
+          "name": "Beidha",
+          "note": "Tout près de la Petite Petra, l'un des premiers villages néolithiques, aux maisons rondes, habité au VIIe millénaire avant notre ère. Il fait partie du site Unesco de Petra."
         }
       ],
-      "eat": "Le zarb, viande cuite dans le sable, dans les restaurants de Wadi Musa.",
-      "getAround": "À pied dans le site : compte 15 à 20 km de marche par jour.",
-      "tip": "Prévois deux jours : en un seul, tu ne verras pas à la fois le Monastère et les tombeaux royaux.",
+      "eat": "Le zarb, viande et légumes cuits dans un four enterré, le taboon, servi avec du riz et des mezze. Un plat bédouin très répandu autour de Petra.",
+      "getAround": "À pied dans le site, depuis le centre des visiteurs de Wadi Musa et le Siq. Une autre entrée, par le Wadi Turkmaniyeh, part du village d'Umm Sayhoun.",
+      "tip": "De la fin de l'automne au début du printemps, de fortes pluies peuvent provoquer des crues subites, y compris à Petra. Par temps couvert ou pluvieux, évite les canyons.",
       "photo": {
         "src": "/images/destinations/jordanie/petra.jpg",
         "alt": "La façade monumentale du Monastère (Ad Deir), à Petra",
@@ -247,35 +265,50 @@
     },
     {
       "slug": "wadi-rum",
+      "index": true,
       "name": "Le Wadi Rum",
       "nights": "1 à 2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Un désert de sable rouge et de montagnes de grès, où l'on s'endort dans un camp bédouin sous un ciel criblé d'étoiles. Magique, tout simplement.",
+      "summary": "Un désert de sable rouge et de montagnes de grès, inscrit à l'Unesco, où l'on s'endort dans un camp bédouin sous un ciel criblé d'étoiles. Magique, tout simplement.",
       "story": [
-        "Sable rouge, montagnes de grès et nuit dans un camp bédouin : le Wadi Rum, c'est magique, tout simplement. Le jour, pars en circuit en 4x4 au fil des pistes, entre arches naturelles, dunes et gravures rupestres. Avant d'y aller, vérifie la carte de France Diplomatie : le désert est proche d'Aqaba et les recommandations évoluent avec la menace.",
-        "En fin de journée, installe-toi sur une dune ou un rocher pour le coucher du soleil, au calme, quand le désert prend feu. Puis vient la nuit étoilée : loin de toute lumière, le ciel s'allume. Lève la tête."
+        "Sable rouge, montagnes de grès et nuit dans un camp bédouin : le Wadi Rum, inscrit à l'Unesco, c'est magique, tout simplement. Avant d'y aller, vérifie la carte de France Diplomatie, car le désert est proche d'Aqaba. Puis pars en circuit en 4x4 avec les Bédouins, au fil des pistes, entre ponts naturels, dunes et gravures rupestres laissées par les peuples anciens.",
+        "Le désert garde aussi la mémoire de T. E. Lawrence, qui le traversa pendant la révolte arabe. Une formation rocheuse autrefois appelée Jabal al-Mazmar porte depuis les années 1980 le nom de son livre : les Sept Piliers de la Sagesse. Dans le canyon de Khazali, les parois montrent des pétroglyphes thamoudéens, des hommes et des antilopes. Et près de la Rest House du village de Rum, le temple nabatéen, découvert en 1933, a été fouillé par une équipe française jusqu'en 1997.",
+        "Hors des pistes les plus courues, cherche la source d'Ain Shalaaleh, que Lawrence a décrite : l'eau jaillit d'une fissure, sous des inscriptions nabatéennes gravées dans la roche. Plus au sud, à 30 km du village, le Jabal Umm ad Dami est le point culminant du pays. Par temps clair, on voit de là-haut la mer Rouge et la frontière saoudienne."
       ],
-      "sleep": "Dans un camp bédouin, du plus simple au plus confortable.",
+      "sleep": "Dans un camp bédouin : les Bédouins du Wadi Rum accueillent les visiteurs pour la nuit dans leurs camps traditionnels, repas compris.",
       "see": [
         {
           "name": "Le circuit en 4x4",
-          "note": "Des arches naturelles, des dunes et des gravures rupestres, au fil des pistes."
+          "note": "Avec les Bédouins, au fil des pistes : ponts naturels, dunes, et gravures rupestres laissées par les peuples anciens."
         },
         {
-          "name": "Le coucher du soleil",
-          "note": "Depuis une dune ou un rocher, au calme, quand le désert prend feu."
+          "name": "Les Sept Piliers de la Sagesse",
+          "note": "Une formation rocheuse autrefois appelée Jabal al-Mazmar, rebaptisée dans les années 1980 d'après le livre de T. E. Lawrence, qui traversa le Wadi Rum pendant la révolte arabe."
         },
         {
-          "name": "La nuit étoilée",
-          "note": "Loin de toute lumière, le ciel s'allume. Lève la tête."
+          "name": "Le canyon de Khazali",
+          "note": "Ses parois portent des pétroglyphes de l'époque thamoudéenne, qui représentent des hommes et des antilopes."
+        },
+        {
+          "name": "Le temple nabatéen",
+          "note": "Près de la Rest House du village de Rum, un temple découvert en 1933. Une équipe d'archéologues français en a achevé les fouilles en 1997."
         }
       ],
-      "hidden": [],
-      "eat": "Le repas cuit sous le sable, au camp.",
-      "getAround": "Excursion avec un guide bédouin agréé depuis le village de Rum.",
+      "hidden": [
+        {
+          "name": "La source d'Ain Shalaaleh",
+          "note": "Lawrence a décrit cette source qui jaillit d'une fissure de la roche, sous des inscriptions nabatéennes gravées dans la paroi."
+        },
+        {
+          "name": "Le Jabal Umm ad Dami",
+          "note": "Le point culminant de la Jordanie, à 30 km au sud du village de Rum. Par temps clair, on voit depuis le sommet la mer Rouge et la frontière saoudienne."
+        }
+      ],
+      "eat": "Le zarb, viande et légumes cuits dans un four enterré, souvent servi aux visiteurs dans le désert, le pain shrak cuit sur le saj, et le café arabe à la cardamome.",
+      "getAround": "Depuis le village de Rum, les Bédouins proposent circuits en 4x4, balades à dos de chameau, randonnées et nuits au camp.",
       "tip": "Le Wadi Rum est proche d'Aqaba, déconseillée sauf raison impérative depuis juillet 2026. Vérifie bien la situation avant de réserver.",
       "photo": {
         "src": "/images/destinations/jordanie/wadi-rum.jpg",
@@ -289,6 +322,7 @@
     },
     {
       "slug": "mer-morte",
+      "index": true,
       "name": "La mer Morte",
       "nights": "1 nuit",
       "for": [
@@ -297,28 +331,42 @@
       ],
       "summary": "Le point le plus bas de la Terre, où l'on flotte sans le moindre effort dans une eau turquoise saturée de sel. Une expérience aussi drôle qu'étrange, pour finir le voyage tout en légèreté.",
       "story": [
-        "Au point le plus bas de la Terre, tu flottes sans le moindre effort dans une eau turquoise saturée de sel. Une expérience aussi drôle qu'étrange, pour finir le voyage tout en légèreté. La baignade commence par une flottaison étonnante, puis vient la boue noire à étaler sur la peau. Fous rires garantis.",
-        "Change de registre au site du baptême de Jésus, à Béthanie, au bord du Jourdain : un lieu chargé de spiritualité, classé à l'Unesco. En saison, le wadi Mujib t'attend pour remonter la rivière d'un canyon, les pieds dans l'eau."
+        "Au point le plus bas de la Terre, tu flottes sans le moindre effort dans une eau turquoise saturée de sel. Une expérience aussi drôle qu'étrange, pour finir le voyage tout en légèreté. La baignade surprend d'emblée : l'eau est près de dix fois plus salée que l'océan, et si dense qu'elle te porte.",
+        "Change ensuite de décor. Le wadi Mujib, réserve de biosphère de l'Unesco, se parcourt à pied ou en canyoning, en remontant une rivière qui se jette dans la mer Morte, à éviter par temps couvert ou pluvieux. Sur sa colline face à l'eau, Machéronte, près du village de Mukawir, est la forteresse rebâtie par Hérode où, selon Flavius Josèphe et le Nouveau Testament, Jean-Baptiste fut décapité. Au sud-est, le monastère de Saint-Lot, byzantin, s'ouvre à l'entrée d'une grotte où Lot se serait réfugié avec ses filles, et domine la ville de Safi.",
+        "Pour les curieux d'archéologie, Bab edh-Dhra garde les ruines d'une ville de l'âge du bronze ancien, au bord du wadi de Karak. Certains biblistes y voient Sodome, d'autres archéologues en doutent. Juste au sud, la plaine de Ghor es-Safi figure sous le nom de Zoara sur la carte de Madaba, et reste connue pour ses anciennes sucreries de canne à sucre."
       ],
-      "sleep": "Dans un hôtel en bord de mer avec accès à la plage, ou en excursion depuis Amman.",
+      "sleep": "Dans les hôtels de la rive est, groupés près du centre de congrès du roi Hussein, ou en excursion depuis Amman.",
       "see": [
         {
           "name": "La baignade",
-          "note": "Une flottaison étonnante, puis la boue noire à étaler sur la peau. Fous rires garantis."
-        },
-        {
-          "name": "Le site du baptême de Jésus (Béthanie)",
-          "note": "Au bord du Jourdain, un site chargé de spiritualité, classé à l'Unesco."
+          "note": "Une eau près de dix fois plus salée que l'océan, si dense qu'on y flotte sans effort. Ses rives sont les terres émergées les plus basses du globe."
         },
         {
           "name": "Le wadi Mujib",
-          "note": "Un canyon où l'on remonte la rivière les pieds dans l'eau, en saison."
+          "note": "Une réserve de biosphère de l'Unesco, où l'on randonne et remonte en canyoning une rivière qui se jette dans la mer Morte. Par temps couvert ou pluvieux, n'y va pas."
+        },
+        {
+          "name": "Machéronte (Mukawir)",
+          "note": "Sur sa colline face à la mer Morte, la forteresse rebâtie par Hérode. Selon Flavius Josèphe et le Nouveau Testament, Jean-Baptiste y fut décapité."
+        },
+        {
+          "name": "Le monastère de Saint-Lot",
+          "note": "Un monastère byzantin à l'entrée d'une grotte, où Lot se serait réfugié avec ses filles selon la tradition. Il domine le sud-est de la mer Morte et la ville de Safi."
         }
       ],
-      "hidden": [],
-      "eat": "Les buffets des hôtels.",
-      "getAround": "Voiture ou taxi depuis Amman (1 h).",
-      "tip": "Ne mets jamais la tête sous l'eau, et ne te rase pas avant : le sel brûle.",
+      "hidden": [
+        {
+          "name": "Bab edh-Dhra",
+          "note": "Les ruines d'une ville de l'âge du bronze ancien, près de la mer Morte, au bord du wadi de Karak. Certains biblistes y voient Sodome, d'autres archéologues en doutent."
+        },
+        {
+          "name": "Ghor es-Safi",
+          "note": "Une plaine au sud de la mer Morte, figurée sous le nom de Zoara sur la carte de Madaba, et connue pour ses anciennes sucreries de canne à sucre."
+        }
+      ],
+      "eat": "Les mezze, servis avant le plat : houmous, labneh, baba ghanoush, taboulé, olives. Et pour finir, une baklava avec un thé à la menthe ou à la sauge.",
+      "getAround": "En voiture ou en taxi depuis Amman. La réserve du wadi Mujib est à environ 90 km au sud de la capitale, en bordure de la mer Morte.",
+      "tip": "Évite de conduire de nuit, surtout sur la route de la mer Morte. Au nord, la vallée du Jourdain, frontalière, est déconseillée sauf raison impérative.",
       "photo": {
         "src": "/images/destinations/jordanie/mer-morte.jpg",
         "alt": "Un baigneur flottant sur les eaux turquoise de la mer Morte",
@@ -331,6 +379,7 @@
     },
     {
       "slug": "madaba-mont-nebo",
+      "index": true,
       "name": "Madaba et le mont Nébo",
       "nights": "1 à 2 nuits",
       "for": [
@@ -339,9 +388,9 @@
       ],
       "summary": "Une ville de mosaïques byzantines, puis un belvédère d'où l'on embrasse la vallée du Jourdain. Madaba est à une trentaine de kilomètres d'Amman : une étape douce avant de descendre vers le sud.",
       "story": [
-        "À une trentaine de kilomètres d'Amman, Madaba offre une étape douce avant de descendre vers le sud. Dans l'église grecque orthodoxe Saint-Georges, la carte de Madaba, une mosaïque du VIe siècle, dessine la Terre sainte avec ses villes, ses collines et le delta du Nil.",
-        "Au parc archéologique de Madaba, des mosaïques couvrent les sols d'anciennes maisons et églises : c'est pour elles qu'on surnomme Madaba la cité des mosaïques. Monte ensuite au mont Nébo, où, selon la Bible, Moïse vit la Terre promise. Au sommet, une église byzantine aux mosaïques, et la vue sur la vallée du Jourdain et Jéricho.",
-        "Plus à l'écart, au sud-est de Madaba, le site d'Umm ar-Rasas est inscrit à l'Unesco. L'église Saint-Étienne y garde un sol de mosaïques avec des scènes de chasse et de pêche, et une haute tour de stylite se dresse non loin."
+        "À une trentaine de kilomètres d'Amman, Madaba offre une étape douce avant de descendre vers le sud. Dans l'église grecque orthodoxe Saint-Georges, la carte de Madaba, une mosaïque du VIe siècle, dessine la Terre sainte avec ses villes, ses collines et le delta du Nil. Au parc archéologique de Madaba, d'autres mosaïques byzantines couvrent les sols d'anciennes maisons et églises : la grande attraction de la ville.",
+        "À l'entrée sud, près de la route des Rois, l'église des Apôtres date de 578. Sa mosaïque de la Personnification de la mer montre une femme sortant des flots. Monte ensuite au mont Nébo, où, selon la Bible, Moïse vit la Terre promise. Au sommet, une église byzantine aux mosaïques, et la vue sur la vallée du Jourdain et Jéricho.",
+        "Plus à l'écart, au sud-est, le site d'Umm ar-Rasas est inscrit à l'Unesco. L'église Saint-Étienne y garde un sol de mosaïques avec des scènes de chasse et de pêche, et une haute tour de stylite se dresse non loin. Pour te détendre, descends à Hammamat Ma'in, entre Madaba et la mer Morte, où sources chaudes et cascades jaillissent à 264 m sous le niveau de la mer."
       ],
       "sleep": "Dans le centre de Madaba, près de l'église Saint-Georges et du parc archéologique, tout se fait à pied.",
       "see": [
@@ -351,21 +400,29 @@
         },
         {
           "name": "Le parc archéologique de Madaba",
-          "note": "Des mosaïques couvrent les sols d'anciennes maisons et églises. C'est pour elles qu'on surnomme Madaba la cité des mosaïques."
+          "note": "Des mosaïques byzantines couvrent les sols d'anciennes maisons et églises. Elles sont la grande attraction de Madaba, surtout depuis la création du parc."
         },
         {
           "name": "Le mont Nébo",
           "note": "Selon la Bible, Moïse y vit la Terre promise. Au sommet, une église byzantine aux mosaïques, et la vue sur la vallée du Jourdain et Jéricho."
+        },
+        {
+          "name": "L'église des Apôtres",
+          "note": "À l'entrée sud de la ville, près de la route des Rois, une église byzantine de 578. Sa mosaïque de la Personnification de la mer montre une femme sortant des flots."
         }
       ],
       "hidden": [
         {
           "name": "Umm ar-Rasas",
           "note": "Un site inscrit à l'UNESCO au sud-est de Madaba. L'église Saint-Étienne y garde un sol de mosaïques avec des scènes de chasse et de pêche, et une haute tour de stylite se dresse non loin."
+        },
+        {
+          "name": "Hammamat Ma'in",
+          "note": "Entre Madaba et la mer Morte, une série de sources chaudes et de cascades, à 264 m sous le niveau de la mer. On y vient pour se baigner dans l'eau minérale."
         }
       ],
-      "eat": "Le mansaf, plat national d'agneau cuit dans un bouillon de jameed, yaourt séché, servi sur du riz et du pain.",
-      "getAround": "Par la route depuis Amman, en voiture ou en taxi. Dans Madaba, tout se fait à pied. Le mont Nébo et Umm ar-Rasas se rejoignent en voiture.",
+      "eat": "Le mansaf, plat national d'agneau cuit dans une sauce de jameed, yaourt séché, servi avec du riz ou du boulgour.",
+      "getAround": "Par la route depuis Amman, en voiture ou en taxi. Dans Madaba, tout se fait à pied. Le mont Nébo, Umm ar-Rasas et Hammamat Ma'in se rejoignent en voiture.",
       "tip": "Monte au mont Nébo par temps clair : Jérusalem n'y est visible que les jours bien dégagés."
     }
   ],
@@ -386,7 +443,7 @@
         {
           "days": "Jour 3",
           "place": "Mer Morte",
-          "note": "Baignade et Béthanie."
+          "note": "Baignade dans la mer Morte."
         },
         {
           "days": "Jours 4 et 5",

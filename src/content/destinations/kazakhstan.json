@@ -147,6 +147,7 @@
   "cities": [
     {
       "slug": "almaty",
+      "index": true,
       "name": "Almaty",
       "nights": "3 nuits",
       "for": [
@@ -155,38 +156,42 @@
       ],
       "summary": "L'ancienne capitale, verte et animée, posée au pied des sommets enneigés du Tian Shan, avec des lacs turquoise à portée de route. Difficile de rêver plus beau décor pour commencer.",
       "story": [
-        "L'ancienne capitale, verte et animée, se pose au pied des sommets enneigés du Tian Shan. Difficile de rêver plus beau décor pour commencer. Au cœur des allées vertes du parc Panfilov, la cathédrale Zenkov est tout en bois. Pour embrasser la ville du regard, monte en téléphérique au Kok Tobe.",
-        "Les lacs turquoise sont à portée de route : le Grand lac d'Almaty, un lac de montagne entre les sommets, n'est qu'à une heure. Avant de partir, passe par le bazar vert, entre fruits secs, viandes et épices, couleurs et parfums. Va-y le ventre vide.",
-        "Pour prendre de la hauteur, rejoins Medeu et Shymbulak, la patinoire d'altitude et la station de montagne. L'hiver, c'est là que l'on skie, près d'Almaty."
+        "L'ancienne capitale, verte et animée, se pose au pied des sommets enneigés du Tian Shan. Difficile de rêver plus beau décor pour commencer. Au cœur des allées du parc Panfilov, la cathédrale Zenkov, achevée en 1907, est tout en bois, bâtie sans un clou. Pour embrasser la ville du regard, monte en téléphérique au Kok Tobe, colline emblématique à 1 100 m d'altitude.",
+        "Le musée central d'État, l'un des grands musées d'Asie centrale, raconte l'histoire, l'archéologie et la culture kazakhes dans un bâtiment ouvert en 1985. Puis les lacs turquoise sont à portée de route : le Grand lac d'Almaty, à 2 511 m d'altitude et à 15 km au sud du centre, s'étend dans le parc national Ile-Alatau, sous trois sommets de plus de 3 900 m.",
+        "Avant de partir, passe par le bazar vert, ouvert en 1875 : épices, plats préparés, fruits et légumes. Va-y le ventre vide. Pour prendre de la hauteur, rejoins la patinoire de Medeu, à 1 691 m aux portes de la ville, d'où un téléphérique monte à la station de ski de Shymbulak."
       ],
-      "sleep": "Dans le centre, près de la rue Panfilov.",
+      "sleep": "Dans le centre, autour du parc Panfilov et du bazar vert, pour tout faire à pied ou en métro.",
       "see": [
         {
           "name": "La cathédrale Zenkov",
-          "note": "Une cathédrale tout en bois, au cœur des allées vertes du parc Panfilov."
+          "note": "Une cathédrale en bois, bâtie sans un clou et achevée en 1907, au cœur des allées vertes du parc Panfilov."
         },
         {
           "name": "Le Kok Tobe",
-          "note": "On y monte en téléphérique pour embrasser la ville du regard."
+          "note": "Une colline emblématique de la ville, à 1 100 m d'altitude. On y monte en téléphérique pour ses belvédères, qui embrassent la ville du regard."
         },
         {
           "name": "Le Grand lac d'Almaty",
-          "note": "Un lac de montagne turquoise, entre les sommets, à 1 h seulement."
+          "note": "Un lac de montagne turquoise à 2 511 m d'altitude, à 15 km au sud du centre, dans le parc national Ile-Alatau, sous trois sommets de plus de 3 900 m."
+        },
+        {
+          "name": "Le musée central d'État",
+          "note": "L'un des grands musées d'Asie centrale : histoire, archéologie et culture kazakhes, dans un bâtiment moderne ouvert en 1985."
         }
       ],
       "hidden": [
         {
           "name": "Le bazar vert",
-          "note": "Fruits secs, viandes et épices, entre couleurs et parfums. Va-y le ventre vide."
+          "note": "Un marché ouvert en 1875, rebâti après le séisme de 1887 : épices, plats préparés, fruits et légumes. Va-y le ventre vide."
         },
         {
           "name": "Medeu et Shymbulak",
-          "note": "La patinoire d'altitude et la station de montagne, pour prendre de la hauteur."
+          "note": "La patinoire de Medeu, à 1 691 m d'altitude aux portes de la ville, puis le téléphérique qui monte à la station de ski de Shymbulak."
         }
       ],
-      "eat": "Le beshbarmak, le plov et les pommes, symbole de la ville.",
-      "getAround": "Métro, bus et VTC.",
-      "tip": "Pour les lacs et la montagne, pars tôt : le week-end, la route est souvent encombrée.",
+      "eat": "Le beshbarmak, viande bouillie de cheval ou de mouton, plat national, le plov, et les pommes : la région serait le berceau de la pomme cultivée.",
+      "getAround": "Métro, bus et taxis officiels. Évite les taxis sauvages, de jour comme de nuit.",
+      "tip": "Le Grand lac, Medeu et Shymbulak sont en zone frontalière mais ouverts sans autorisation. Si un policier veut te verbaliser, refuse de payer.",
       "photo": {
         "src": "/images/destinations/kazakhstan/almaty.jpg",
         "alt": "Le Grand lac d'Almaty, d'un bleu turquoise, entre les montagnes du Tian Shan",
@@ -199,6 +204,7 @@
     },
     {
       "slug": "charyn-kolsai",
+      "index": true,
       "name": "Le canyon de Charyn et les lacs de Kolsai",
       "nights": "2 à 3 nuits",
       "for": [
@@ -207,33 +213,42 @@
       ],
       "summary": "Un canyon rouge qu'on compare au Grand Canyon, puis des lacs alpins et un lac d'où surgissent des troncs immergés. Le road trip dont on rêve, loin de tout.",
       "story": [
-        "Le road trip dont on rêve, loin de tout. Il commence par un canyon rouge qu'on compare au Grand Canyon : dans la vallée des Châteaux de Charyn, tu marches au fond du canyon, entre des falaises rouges sculptées.",
-        "Place ensuite aux lacs alpins. Les lacs de Kolsai se découvrent en randonnée, trois lacs étagés à rejoindre d'un palier à l'autre. Au lac Kaindy, des troncs d'épicéas surgissent de l'eau comme des fantômes. Un peu irréel. Pour un dernier détour, le parc d'Altyn-Emel offre une dune qui chante et des montagnes colorées. Un décor d'une autre planète."
+        "Le road trip dont on rêve, loin de tout. Il commence par un canyon rouge qu'on compare au Grand Canyon : dans la vallée des Châteaux de Charyn, sa partie la plus visitée, tu marches au fond du canyon, entre des falaises de grès rouge sculptées par l'eau et le vent. À une vingtaine de kilomètres, la forêt relique de frênes de Sogdiane, héritée de l'ère glaciaire, est protégée depuis 1964.",
+        "Place ensuite aux lacs alpins. Les lacs de Kolsai se découvrent en randonnée, trois lacs étagés : le lac inférieur, au bord de la route, puis celui du milieu, 5 km plus haut, et enfin le lac supérieur. Au lac Kaindy, né d'un glissement de terrain lors du séisme de 1911, des troncs d'épicéas surgissent de l'eau comme des fantômes. Un peu irréel.",
+        "Pour un dernier détour, le parc d'Altyn-Emel offre une dune qui chante et les montagnes colorées de l'Aktau. Un décor d'une autre planète. Le parc garde aussi les kourganes de Besshatyr, tertres funéraires saces de l'âge du fer, où l'on a trouvé des parures en or, des armes et des armures."
       ],
-      "sleep": "En guesthouse à Saty.",
+      "sleep": "En maison d'hôtes ou en camping au bord du lac inférieur de Kolsai, accessible par la route.",
       "see": [
         {
           "name": "La vallée des Châteaux de Charyn",
-          "note": "Une marche au fond du canyon, entre des falaises rouges sculptées."
+          "note": "La partie la plus visitée du canyon : une marche au fond du canyon, entre des falaises de grès rouge sculptées par l'eau et le vent."
         },
         {
           "name": "Les lacs de Kolsai",
-          "note": "Une randonnée entre trois lacs étagés, d'un palier à l'autre."
+          "note": "Une randonnée entre trois lacs étagés, d'un palier à l'autre : le lac inférieur, au bord de la route, puis le lac du milieu, 5 km plus haut, et le lac supérieur."
         },
         {
           "name": "Le lac Kaindy",
-          "note": "Des troncs d'épicéas qui sortent de l'eau comme des fantômes. Un peu irréel."
+          "note": "Né d'un glissement de terrain lors du séisme de 1911, il laisse sortir de l'eau des troncs d'épicéas, comme des fantômes. Un peu irréel."
+        },
+        {
+          "name": "La forêt relique de frênes de Sogdiane",
+          "note": "À une vingtaine de kilomètres du canyon, un bois de frênes hérité de l'ère glaciaire, protégé depuis 1964 et rattaché au parc national de Charyn."
         }
       ],
       "hidden": [
         {
           "name": "Le parc d'Altyn-Emel",
-          "note": "Une dune qui chante et des montagnes colorées. Un décor d'une autre planète."
+          "note": "Une dune qui chante et des montagnes colorées, les Aktau. Un décor d'une autre planète."
+        },
+        {
+          "name": "Les kourganes de Besshatyr",
+          "note": "Dans le parc d'Altyn-Emel, des tertres funéraires saces de l'âge du fer, où l'on a trouvé des parures en or, des armes et des armures."
         }
       ],
-      "eat": "Les repas des familles d'accueil à Saty, simples et chaleureux.",
-      "getAround": "Chauffeur ou excursion de 2 jours depuis Almaty.",
-      "tip": "Compte 2 jours minimum : les distances sont longues.",
+      "eat": "Les bawyrsaq, boules de pâte frites, le qymyz, lait de jument fermenté, et le shubat, lait de chamelle.",
+      "getAround": "En voiture avec chauffeur ou en excursion depuis Almaty : le canyon est à environ 200 km à l'est, le parc de Kolsai à quelque 120 km au sud-est.",
+      "tip": "Ces sites sont en zone frontalière mais ouverts sans autorisation par leurs routes d'accès. Par un itinéraire détourné, un permis de la police de l'immigration est exigé.",
       "photo": {
         "src": "/images/destinations/kazakhstan/charyn-kolsai.jpg",
         "alt": "Les falaises rouges sculptées du canyon de Charyn",
@@ -246,6 +261,7 @@
     },
     {
       "slug": "astana",
+      "index": true,
       "name": "Astana",
       "nights": "2 nuits",
       "for": [
@@ -254,28 +270,42 @@
       ],
       "summary": "Une capitale futuriste sortie de la steppe, où chaque bâtiment semble vouloir te surprendre. Un contraste saisissant avec les grands espaces du reste du voyage.",
       "story": [
-        "Changement total d'ambiance : sortie de la steppe, la capitale futuriste semble vouloir te surprendre à chaque bâtiment, en contraste saisissant avec les grands espaces du reste du voyage. Commence par la tour Baïterek, le symbole de la ville, pour une vue panoramique sur les gratte-ciel.",
-        "Le Khan Shatyr, une tente géante signée Norman Foster, est aussi étonnant qu'on l'imagine. Termine par la mosquée Hazret Sultan, l'une des plus grandes d'Asie centrale. Imposante."
+        "Changement total d'ambiance : sortie de la steppe, la capitale futuriste semble vouloir te surprendre à chaque bâtiment, en contraste saisissant avec les grands espaces du reste du voyage. Commence par la tour Baïterek, le symbole de la ville : de sa plateforme, à 97 m, la vue porte à 360 degrés sur Astana et la steppe.",
+        "Norman Foster a signé deux des monuments phares. Le Khan Shatyr, tente transparente géante, abrite un parc urbain, des rues pavées, une rivière et même une plage intérieure. Le palais de la Paix et de la Réconciliation, pyramide de 62 m coiffée d'un vitrail de Brian Clarke, accueille le congrès des chefs des religions du monde. Juste à côté, la mosquée Hazret Sultan, ornée de motifs kazakhs, porte le plus grand dôme du pays et quatre minarets. Imposante.",
+        "Pour comprendre le pays, entre au Musée national, de verre bleu et de marbre blanc, qui raconte le Kazakhstan de la préhistoire à nos jours. Puis prends la route du sud-ouest jusqu'à Malinovka : le mémorial ALZhIR occupe l'ancien camp du goulag où furent internées les épouses des « traîtres à la patrie »."
       ],
-      "sleep": "Sur la rive gauche, près des monuments.",
+      "sleep": "Dans le centre, entre la voie ferrée et la rivière Ichim, ou près du boulevard Nurjol, où se dresse Baiterek.",
       "see": [
         {
           "name": "La tour Baïterek",
-          "note": "Le symbole de la ville, avec une vue panoramique sur les gratte-ciel."
+          "note": "Le symbole de la ville, haute de 105 m. Sa plateforme, à 97 m, offre une vue à 360 degrés sur Astana et la steppe."
         },
         {
           "name": "Le Khan Shatyr",
-          "note": "Une tente géante signée Norman Foster, aussi étonnante qu'on l'imagine."
+          "note": "Une tente transparente géante signée Norman Foster, qui abrite un parc urbain, des rues pavées, une rivière et même une plage intérieure."
         },
         {
           "name": "La mosquée Hazret Sultan",
-          "note": "L'une des plus grandes d'Asie centrale. Imposante."
+          "note": "Une mosquée du vendredi aux ornements kazakhs, coiffée du plus grand dôme du pays et de quatre minarets. Imposante."
+        },
+        {
+          "name": "Le palais de la Paix et de la Réconciliation",
+          "note": "Une pyramide de 62 m signée Norman Foster, coiffée d'un vitrail de Brian Clarke, bâtie pour le congrès des chefs des religions du monde."
         }
       ],
-      "hidden": [],
-      "eat": "Le kazy, une saucisse de cheval.",
-      "getAround": "Bus et VTC ; train ou vol depuis Almaty.",
-      "tip": "Son hiver est l'un des plus froids parmi les capitales du monde. Viens plutôt l'été.",
+      "hidden": [
+        {
+          "name": "Le Musée national",
+          "note": "Un bâtiment de verre bleu et de marbre blanc, ouvert en 2014. Ses salles racontent le Kazakhstan, de la préhistoire à nos jours, avec une salle de l'Or."
+        },
+        {
+          "name": "Le mémorial ALZhIR",
+          "note": "Au sud-ouest d'Astana, à Malinovka, l'ancien camp du goulag où furent internées les épouses des « traîtres à la patrie ». Un musée-mémorial y a ouvert en 2007."
+        }
+      ],
+      "eat": "Le kazy, saucisse de viande de cheval, et le sür et, viande de cheval salée et fumée.",
+      "getAround": "Bus et taxis officiels, jamais de taxis sauvages. Depuis Almaty, un train express quotidien, ou un vol jusqu'à l'aéroport, à 17 km du centre.",
+      "tip": "Astana est la deuxième capitale la plus froide du monde, après Oulan-Bator. Viens plutôt l'été.",
       "photo": {
         "src": "/images/destinations/kazakhstan/astana.jpg",
         "alt": "La tour Baïterek au milieu des gratte-ciel d'Astana",
@@ -288,6 +318,7 @@
     },
     {
       "slug": "sud-turkestan",
+      "index": true,
       "name": "Le Sud (Turkestan, Shymkent)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -296,8 +327,9 @@
       ],
       "summary": "Une immense coupole élevée sous Tamerlan, des ruines de cités de la route de la soie au bord de la steppe. Le sud, c'est le Kazakhstan historique : un vrai contraste avec Almaty et Astana.",
       "story": [
-        "Le sud, c'est le Kazakhstan historique, un vrai contraste avec Almaty et Astana. À Turkestan, le mausolée de Khoja Ahmed Yasawi, commandé par Tamerlan et resté inachevé à sa mort, est classé par l'UNESCO. Sous sa coupole de briques géante, les pèlerins se pressent toujours. Dans la même ville, le Keruen-Saray, un grand complexe touristique ouvert récemment, réunit un bazar, des hôtels et un spa. Shymkent, la troisième ville du pays, est une bonne base au carrefour des routes du sud, avec ses parcs ombragés de vieux chênes.",
-        "Au bord de la steppe, les ruines racontent la route de la soie. Celles d'Otrar, à une cinquantaine de kilomètres de Turkestan, sont celles d'une cité assiégée puis détruite par les troupes de Gengis Khan. Au nord-ouest de Turkestan, près du Syr-Daria, Sauran garde les ruines d'une cité médiévale et une partie de ses remparts."
+        "Le sud, c'est le Kazakhstan historique, un vrai contraste avec Almaty et Astana. À Turkestan, le mausolée de Khoja Ahmed Yasawi, commandé par Tamerlan et resté inachevé à sa mort, est classé par l'UNESCO. Sous sa coupole de briques géante, les pèlerins se pressent toujours. Dans la même ville, le Keruen-Saray, ouvert en 2021, réunit artisans, bazar, amphithéâtre pour des spectacles équestres, hôtels et spa.",
+        "Shymkent, la troisième ville du pays, est une bonne base au carrefour des routes du sud, avec ses parcs ombragés de vieux chênes. Près d'Otrar, le mausolée d'Arystan Bab est lui aussi un lieu de pèlerinage. Selon la légende, Tamerlan dut le bâtir avant de réussir celui de Yasawi. L'édifice actuel date surtout du début du XXe siècle.",
+        "Au bord de la steppe, les ruines racontent la route de la soie. Celles d'Otrar, à une cinquantaine de kilomètres de Turkestan, sont celles d'une cité assiégée puis détruite par les troupes de Gengis Khan. À 43 km au nord-ouest de Turkestan, près du Syr-Daria, Sauran était, disait-on, ceinte de sept murailles, et c'est elle qui fournit briques et tuiles au mausolée de Yasawi."
       ],
       "sleep": "À Turkestan, près du mausolée et du complexe Keruen-Saray, ou à Shymkent, grande ville bien reliée par le train et l'avion.",
       "see": [
@@ -307,11 +339,15 @@
         },
         {
           "name": "Le Keruen-Saray",
-          "note": "Un grand complexe touristique ouvert récemment à Turkestan, avec un bazar, des hôtels et un spa."
+          "note": "Un grand complexe touristique ouvert en 2021 à Turkestan, avec artisans, bazar, amphithéâtre pour des spectacles équestres, hôtels et spa."
         },
         {
           "name": "Shymkent",
           "note": "La troisième ville du pays, avec ses parcs ombragés de vieux chênes. Une bonne base, au carrefour des routes du sud."
+        },
+        {
+          "name": "Le mausolée d'Arystan Bab",
+          "note": "Près d'Otrar, un lieu de pèlerinage. Selon la légende, Tamerlan dut le bâtir avant de réussir celui de Yasawi. L'édifice actuel date surtout du début du XXe siècle."
         }
       ],
       "hidden": [
@@ -321,12 +357,12 @@
         },
         {
           "name": "Sauran",
-          "note": "Au nord-ouest de Turkestan, près du Syr-Daria, les ruines d'une cité médiévale dont il reste une partie des remparts."
+          "note": "À 43 km au nord-ouest de Turkestan, près du Syr-Daria, une cité médiévale que l'on disait ceinte de sept murailles. Elle a fourni briques et tuiles au mausolée de Yasawi."
         }
       ],
-      "eat": "Le plov, riz cuit avec de la viande, des carottes et des oignons, souvent servi avec du thé, et les samsas, chaussons fourrés à la viande.",
+      "eat": "Le plov, riz cuit sur de la viande revenue avec des carottes et des oignons, et les samsas, chaussons fourrés à la viande.",
       "getAround": "Train depuis Almaty vers Shymkent et Turkestan, ou vol jusqu'à Shymkent ou à l'aéroport de Turkestan. Compte environ deux heures de route entre les deux villes.",
-      "tip": "Le mausolée est un lieu de pèlerinage : tenue couvrante et discrète. Près des frontières, une autorisation peut être exigée, vérifie ton itinéraire."
+      "tip": "Garde toujours sur toi l'original de ton passeport : les contrôles de police sont fréquents. Près des frontières, une autorisation peut être exigée."
     }
   ],
   "itineraries": [
