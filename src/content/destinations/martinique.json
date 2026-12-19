@@ -22,6 +22,23 @@
     }
   },
   "summary": "La Martinique se visite de décembre à avril, pendant la saison sèche ; de juin à novembre, place à la saison des pluies et des cyclones. Une carte d'identité suffit pour un vol direct. Plages au sud, forêt et montagne Pelée au nord, distilleries et culture créole partout : l'île est variée, facile à parcourir, et on ne s'y ennuie jamais.",
+  "intro": [
+    "La Martinique joue sur deux tableaux. Au sud, des cocotiers penchés sur le sable, des villages de pêcheurs et le rocher du Diamant posé sur la mer : la carte postale, avec les plus belles plages de l'île. Au nord, la montagne Pelée, le volcan qui a détruit Saint-Pierre en 1902, la forêt tropicale et les distilleries au parfum de canne. Entre les deux, sur la côte atlantique, la presqu'île de la Caravelle et ses mangroves.",
+    "La bonne période, c'est de décembre à avril, pendant la saison sèche. De juin à novembre, place à la saison des pluies et des cyclones. Pour un majeur français en vol direct, une carte nationale d'identité ou un passeport en cours de validité suffit. Un passeport devient nécessaire en cas de transit hors Union européenne ou hors Schengen, et certaines compagnies peuvent l'exiger : renseigne-toi auprès du transporteur.",
+    "En dix jours, tu fais le tour du sud au nord : quatre jours de plages et d'Anses-d'Arlet, deux jours à la Caravelle, puis la montagne Pelée et Saint-Pierre. Une semaine suffit déjà pour le sud, le volcan et les distilleries. L'île est variée et facile à parcourir, et ce guide te donne les étapes, les lieux phares et les coins plus sauvages."
+  ],
+  "whenIntro": "Deux grandes saisons rythment l'île : le sec, appelé carême, de décembre à avril, et la saison des pluies et des cyclones, de juin à novembre, avec mai en transition.",
+  "seasons": [
+    {
+      "title": "La saison sèche, de décembre à avril",
+      "text": "Le sec revient en décembre. Janvier, c'est le carême, la saison sèche. Février est idéal, avec le carnaval. Mars est sec et ensoleillé, et avril encore sec. C'est la période recommandée pour profiter des plages du sud comme des randonnées du nord."
+    },
+    {
+      "title": "La saison des pluies, de mai à novembre",
+      "text": "Mai fait la transition. Juin marque le début de la saison cyclonique, et juillet est chaud et humide, avec le Tour des yoles rondes certaines années. D'août à octobre, les cyclones sont possibles, avec un pic en septembre. Novembre signe la fin de la saison des pluies."
+    }
+  ],
+  "stepsIntro": "Trois étapes pour découvrir l'île : le sud et ses plages, le nord plus sauvage autour de la montagne Pelée, et la presqu'île de la Caravelle côté Atlantique.",
   "essentials": {
     "bestPeriod": "Décembre à avril",
     "languages": "Français et créole martiniquais",
@@ -117,6 +134,11 @@
         "tous"
       ],
       "summary": "Des cocotiers penchés sur le sable, des villages de pêcheurs et le rocher du Diamant posé sur la mer : le sud, c'est la carte postale. Les plus belles plages de l'île sont ici, de quoi y poser tes valises.",
+      "story": [
+        "Des cocotiers penchés sur le sable, des villages de pêcheurs et le rocher du Diamant posé sur la mer : le sud, c'est la carte postale. Les plus belles plages de l'île sont ici, de quoi y poser tes valises. À commencer par la plage des Salines, la plus célèbre de l'île, et ce n'est pas pour rien : cocotiers et eau turquoise.",
+        "Aux Anses-d'Arlet, une église a les pieds dans l'eau, et les tortues s'observent avec masque et tuba. Le rocher du Diamant, lui, s'admire depuis la route, ou de beaucoup plus près, en plongée.",
+        "Loin de l'agitation, la trace des Caps est un sentier côtier qui relie des anses sauvages. Parfait pour marcher d'une crique à l'autre et voir le sud sous un autre jour, plus tranquille."
+      ],
       "sleep": "À Sainte-Anne, aux Anses-d'Arlet ou aux Trois-Îlets.",
       "see": [
         {
@@ -160,6 +182,11 @@
         "technofluenceur"
       ],
       "summary": "Le volcan qui a détruit Saint-Pierre en 1902, une forêt tropicale luxuriante et des distilleries au parfum de canne. Le nord, plus sauvage, raconte une autre Martinique.",
+      "story": [
+        "Le nord, plus sauvage, raconte une autre Martinique : un volcan, une forêt tropicale luxuriante et des distilleries au parfum de canne. La montagne Pelée, sur un site classé à l'Unesco, se gravit par l'Aileron, sur les pentes du volcan. C'est elle qui a détruit Saint-Pierre en 1902.",
+        "À Saint-Pierre, les ruines de la ville sont les vestiges de l'ancien « Petit Paris des Antilles ». Émouvant. Pour changer d'ambiance, la route de la Trace s'enfonce dans la forêt tropicale jusqu'au jardin de Balata.",
+        "Pour une sortie différente, les gorges de la Falaise se parcourent en randonnée aquatique encadrée, les pieds dans l'eau, au fond des gorges. Une autre façon de découvrir le nord, loin des routes."
+      ],
       "sleep": "Au Carbet ou à Saint-Pierre.",
       "see": [
         {
@@ -203,6 +230,10 @@
         "souvenirs"
       ],
       "summary": "Une réserve naturelle sur la côte atlantique, entre mangroves, falaises et ruines d'habitation. Parfait pour une journée nature, conclue en beauté par un bain dans l'eau turquoise.",
+      "story": [
+        "Sur la côte atlantique, la Caravelle est une réserve naturelle entre mangroves, falaises et ruines d'habitation. Parfait pour une journée nature. Le château Dubuc, ancienne habitation sucrière en ruines, est chargé d'histoire. Le sentier de la Caravelle part ensuite serpenter entre mangrove et falaises.",
+        "Et pour conclure en beauté, embarque vers les fonds blancs du François. On y part en bateau pour se baigner dans une eau turquoise, au milieu de nulle part. Le moment qu'on préfère."
+      ],
       "sleep": "À Tartane ou au François.",
       "see": [
         {
