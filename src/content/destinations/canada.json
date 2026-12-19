@@ -179,37 +179,46 @@
     },
     {
       "slug": "charlevoix-tadoussac",
+      "index": true,
       "name": "Charlevoix et Tadoussac",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Le Saint-Laurent version sauvage : des villages au bord de l'eau, le fjord du Saguenay et des baleines qui passent tout près du zodiac. On en redemande.",
-      "sleep": "À Baie-Saint-Paul et à Tadoussac.",
+      "summary": "Le Saint-Laurent version sauvage : des villages au bord du fleuve, le fjord du Saguenay et des baleines au large de Tadoussac. Une échappée nature au nord-est de Québec, à faire en voiture par la route 138.",
+      "sleep": "À Baie-Saint-Paul, face à l'île aux Coudres, ou à La Malbaie, puis à Tadoussac, à l'embouchure du Saguenay, pour partir en mer voir les baleines.",
       "see": [
         {
           "name": "L'observation des baleines à Tadoussac",
-          "note": "De juin à octobre, place aux rorquals et aux bélugas. Un spectacle qui laisse sans voix."
+          "note": "Dans le parc marin, là où le Saguenay rejoint le Saint-Laurent, le béluga et le phoque commun vivent à l'année, et l'été amène rorquals et baleines à bosse. Les sorties en mer respectent des distances d'approche."
         },
         {
           "name": "Le fjord du Saguenay",
-          "note": "En kayak, au ras de l'eau, ou depuis les sentiers qui le dominent."
+          "note": "Des falaises qui plongent dans l'eau, protégées par le parc national du Fjord-du-Saguenay. Pagaie en kayak le long des parois, ou grimpe le sentier de la Statue jusqu'à Notre-Dame-du-Saguenay, sur le cap Trinité."
         },
         {
           "name": "Baie-Saint-Paul",
-          "note": "Un village d'artistes, à découvrir en flânant."
+          "note": "Depuis le début du XXe siècle, les paysages de Charlevoix attirent les peintres. Remonte la rue Saint-Jean-Baptiste et ses galeries d'art : c'est aussi ici que le Cirque du Soleil a fait ses débuts."
+        },
+        {
+          "name": "Le parc national des Hautes-Gorges-de-la-Rivière-Malbaie",
+          "note": "Une vallée profonde où coule la rivière Malbaie, entre des parois escarpées et des cascades. Grimpe à l'Acropole des Draveurs, longe la rivière à vélo ou embarque pour une croisière."
         }
       ],
       "hidden": [
         {
-          "name": "Le parc des Hautes-Gorges",
-          "note": "Des falaises à donner le vertige. Lève les yeux."
+          "name": "L'île aux Coudres",
+          "note": "Un traversier la relie à Saint-Joseph-de-la-Rive. Jacques Cartier y jeta l'ancre en 1535 : fais-en le tour à vélo et passe voir ses moulins, à vent et à eau."
+        },
+        {
+          "name": "Les dunes et la chapelle de Tadoussac",
+          "note": "À quelques kilomètres du village, une étendue de dunes de sable. Au village, la petite chapelle des Indiens, en bois, date du milieu du XVIIIe siècle."
         }
       ],
-      "eat": "La tourtière et les produits de la Route des saveurs.",
-      "getAround": "Voiture indispensable.",
-      "tip": "Le zodiac te rapproche des baleines, mais couvre-toi bien : tu me remercieras.",
+      "eat": "La tourtière, tourte à la viande de la tradition québécoise, et les produits de la Route des saveurs, un circuit agrotouristique qui mène chez les artisans et producteurs de Charlevoix.",
+      "getAround": "Voiture indispensable. La route 138 relie Québec à Baie-Saint-Paul et La Malbaie, la route 362 longe le fleuve par Les Éboulements. Pour Tadoussac, un traversier franchit le Saguenay depuis Baie-Sainte-Catherine.",
+      "tip": "Le béluga du Saint-Laurent est une espèce fragile : en bateau comme en kayak, garde tes distances, fixées par le règlement du parc marin. En été, réserve ta sortie en mer.",
       "photo": {
         "src": "/images/destinations/canada/charlevoix-tadoussac.jpg",
         "alt": "Le fjord du Saguenay dans le parc marin du Saguenay–Saint-Laurent",
@@ -222,37 +231,46 @@
     },
     {
       "slug": "rocheuses",
+      "index": true,
       "name": "Les Rocheuses (Banff, Jasper)",
       "nights": "5 à 6 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Des lacs turquoise, des glaciers et des sommets, sur l'une des plus belles routes du monde. Prépare ta carte mémoire : chaque virage ressemble à une carte postale.",
-      "sleep": "À Banff, Lake Louise et Jasper ; pour l'été, réserve très tôt.",
+      "summary": "Des lacs turquoise, des glaciers et des sommets, dans les parcs de Banff, Jasper et Yoho, inscrits à l'Unesco. Prépare ta carte mémoire : la promenade des Glaciers file de Lake Louise à Jasper au milieu des glaciers.",
+      "sleep": "À Banff ou à Canmore, à Lake Louise, puis à Jasper. En été, les places partent vite : réserve très tôt.",
       "see": [
         {
           "name": "Le lac Moraine et le lac Louise",
-          "note": "Des eaux turquoise au pied des montagnes. L'accès est réglementé : réserve ta navette."
+          "note": "Des eaux turquoise, teintées par la farine de roche des glaciers. Depuis 2023, la route du lac Moraine est fermée aux voitures particulières : prends la navette de Parcs Canada."
         },
         {
           "name": "La promenade des Glaciers",
-          "note": "230 km entre Lake Louise et Jasper, à savourer virage après virage."
+          "note": "La route qui relie Lake Louise à Jasper, le long de la ligne de partage des eaux. Arrête-toi face au champ de glace Columbia et au glacier Athabasca, au bord de la route."
         },
         {
-          "name": "Le canyon Maligne",
-          "note": "Tout près de Jasper, pour une belle balade."
+          "name": "Le lac Maligne",
+          "note": "Au sud de Jasper, un lac aux eaux azur entouré de sommets et de glaciers. Du printemps à l'automne, des bateaux t'emmènent jusqu'à Spirit Island, l'îlot qui a fait sa renommée."
+        },
+        {
+          "name": "Banff",
+          "note": "La ville du parc, au pied du mont Rundle et au-dessus des chutes de la Bow. Monte en télécabine sur le mont Sulphur, puis visite Cave and Basin, les sources chaudes à l'origine du premier parc national du Canada."
         }
       ],
       "hidden": [
         {
-          "name": "Le parc de Yoho",
-          "note": "Le lac Emerald et les chutes Takakkaw, un duo à couper le souffle."
+          "name": "Le parc national Yoho",
+          "note": "Côté Colombie-Britannique, le lac Emerald et les chutes Takakkaw. Près de Field, la rivière Kicking Horse a creusé un pont naturel dans la roche, sur la route du lac Emerald."
+        },
+        {
+          "name": "Le parc provincial du Mont-Robson",
+          "note": "À l'ouest de Jasper, sur la route Yellowhead, le parc entoure le mont Robson, point culminant des Rocheuses canadiennes. Il fait partie du site Unesco des parcs des Rocheuses."
         }
       ],
-      "eat": "Le bœuf de l'Alberta, après une journée au grand air.",
-      "getAround": "Voiture depuis Calgary.",
-      "tip": "Pour les randos, prends du bear spray (spray anti-ours) et apprends à t'en servir avant d'en avoir besoin.",
+      "eat": "Le bœuf de l'Alberta, réputé pour sa viande persillée, nourrie aux prairies et à l'orge de la province. À savourer après une journée au grand air.",
+      "getAround": "Une voiture depuis l'aéroport de Calgary, par la Transcanadienne jusqu'à Banff et Lake Louise, puis la promenade des Glaciers jusqu'à Jasper. Les bus Roam relient Banff, Canmore et Lake Louise. Un permis des parcs nationaux est exigé.",
+      "tip": "Ours et cougars vivent dans ces parcs : garde un spray anti-ours à portée de main en rando. D'avril à septembre, des feux de forêt touchent Banff et Jasper : suis les consignes locales.",
       "photo": {
         "src": "/images/destinations/canada/rocheuses.jpg",
         "alt": "Le lac Louise turquoise et ses montagnes, dans le parc national de Banff",
@@ -360,6 +378,7 @@
     },
     {
       "slug": "maritimes",
+      "index": true,
       "name": "Les Maritimes (Nouvelle-Écosse, Île-du-Prince-Édouard)",
       "nights": "5 à 6 nuits",
       "for": [
@@ -371,29 +390,38 @@
       "see": [
         {
           "name": "La piste Cabot",
-          "note": "Sur l'île du Cap-Breton, cette route panoramique longe la mer et traverse le parc national des Hautes-Terres-du-Cap-Breton. Arrête-toi à Chéticamp, village acadien."
+          "note": "Sur l'île du Cap-Breton, cette route panoramique longe la mer et traverse le parc national des Hautes-Terres-du-Cap-Breton. Arrête-toi à Chéticamp, village de pêcheurs acadien."
         },
         {
           "name": "Halifax et Peggys Cove",
-          "note": "À Halifax, flâne sur la promenade du port et monte à la citadelle. Puis file au village de pêcheurs de Peggys Cove, avec son phare et ses gros blocs de granit."
+          "note": "À Halifax, flâne sur la promenade en bois du port et monte à la citadelle. Puis file au village de pêcheurs de Peggys Cove, avec son phare et ses gros blocs de granit."
         },
         {
           "name": "L'Île-du-Prince-Édouard",
-          "note": "Le parc national protège les plages et les dunes de la côte nord, autour de Cavendish. Tout près, la ferme de Green Gables a servi de décor aux romans de Lucy Maud Montgomery."
+          "note": "Le parc national protège les plages et les dunes de la côte nord. À Cavendish, la ferme de Green Gables a inspiré à Lucy Maud Montgomery son roman Anne... la maison aux pignons verts."
+        },
+        {
+          "name": "La forteresse de Louisbourg",
+          "note": "Sur l'île du Cap-Breton, une partie de la place forte française du XVIIIe siècle a été reconstruite. Parcs Canada en a fait un musée vivant, avec visites guidées et démonstrations d'armes d'époque."
         }
       ],
       "hidden": [
         {
           "name": "Lunenburg",
-          "note": "Sa vieille ville, inscrite à l'UNESCO, garde son architecture de bois. Le musée des Pêches de l'Atlantique y raconte la vie des marins."
+          "note": "Sa vieille ville, inscrite à l'Unesco, garde son plan d'origine et son architecture de bois. Le musée des Pêches de l'Atlantique y raconte la vie des marins."
+        },
+        {
+          "name": "Grand-Pré",
+          "note": "Au bord du bassin des Mines, ce paysage de digues et de prés, classé à l'Unesco, rappelle les Acadiens et leur déportation en 1755. Le lieu historique national en raconte l'histoire."
         }
       ],
-      "eat": "Le homard, les huîtres de Malpèque, les pétoncles de Digby et le donair d'Halifax, avec sa sauce sucrée.",
+      "eat": "Le homard, les huîtres de Malpèque, les pétoncles de Digby, le donair d'Halifax, avec sa sauce sucrée, et le blueberry grunt, des bleuets mijotés sous des boulettes de pâte, typique du Cap-Breton.",
       "getAround": "Une voiture. Le pont de la Confédération relie l'Île-du-Prince-Édouard au Nouveau-Brunswick, et un ferry la relie à la Nouvelle-Écosse, entre Wood Islands et Caribou. Le péage du pont se paie en quittant l'île.",
       "tip": "La façade atlantique, dont le Cap-Breton, peut être touchée par des queues d'ouragan : suis la météo. À Peggys Cove, préfère la plateforme aménagée aux rochers."
     },
     {
       "slug": "yukon",
+      "index": true,
       "name": "Le Yukon (Whitehorse, Dawson City, Kluane)",
       "nights": "5 à 7 nuits",
       "for": [
@@ -404,15 +432,19 @@
       "see": [
         {
           "name": "Whitehorse",
-          "note": "La capitale du Yukon, au bord du fleuve Yukon. Monte à bord du SS Klondike, un ancien bateau à roue arrière, puis marche le long du canyon Miles."
+          "note": "La capitale du Yukon, au bord du fleuve Yukon. Monte à bord du SS Klondike, un ancien bateau à roue arrière, puis traverse le pont suspendu du canyon Miles, au sud de la ville."
         },
         {
           "name": "Dawson City",
-          "note": "La ville de la ruée vers l'or du Klondike a gardé ses façades d'allure XIXe et compte plusieurs lieux historiques nationaux. En saison, une salle de jeu y propose des spectacles de vaudeville."
+          "note": "La ville de la ruée vers l'or du Klondike a gardé son allure d'époque et compte huit lieux historiques nationaux. Le soir, une ancienne salle de jeu y propose un spectacle de vaudeville."
         },
         {
           "name": "Le parc national Kluane",
-          "note": "Montagnes et glaciers couvrent l'essentiel du parc, qui abrite le mont Logan, point culminant du Canada. Près de Haines Junction, le lac Kathleen invite à pique-niquer."
+          "note": "Montagnes et glaciers couvrent l'essentiel du parc et de la réserve, où se dresse le mont Logan, point culminant du Canada. Près de Haines Junction, le lac Kathleen a ses sentiers de rando."
+        },
+        {
+          "name": "Le parc territorial Tombstone",
+          "note": "Sur la route Dempster, non loin de Dawson, des sommets déchiquetés et des terres de pergélisol. Un centre d'interprétation, ouvert l'été, et des sentiers partent de la route."
         }
       ],
       "hidden": [
@@ -425,7 +457,7 @@
           "note": "En été, le train historique du White Pass & Yukon Route relie Carcross à Skagway, en Alaska."
         }
       ],
-      "eat": "Le gibier, comme l'orignal ou le caribou, et la bannique, un pain apprécié des Premières Nations.",
+      "eat": "La bannique, un pain plat des Premières Nations et des Métis que l'on retrouve dans tout le Nord canadien.",
       "getAround": "Vols vers Whitehorse depuis Vancouver, Calgary ou Edmonton, puis voiture sur la route de l'Alaska et la route du Klondike. À Dawson, un bac traverse le fleuve Yukon vers la Top of the World Highway.",
       "tip": "Les stations-service peuvent être très éloignées : fais le plein dès que possible et vérifie la météo. En hiver, emporte de quoi te protéger du froid en cas de panne."
     }

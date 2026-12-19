@@ -127,32 +127,46 @@
   "cities": [
     {
       "slug": "santo-antao",
+      "index": true,
       "name": "Santo Antão",
       "nights": "3 à 4 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Des vallées vertes, des crêtes vertigineuses et des villages perchés au-dessus de l'océan : bienvenue sur l'île des randonneurs. Si tu aimes marcher, c'est ici que ça se passe.",
-      "sleep": "Dans une pension de Ponta do Sol, Paul ou Ribeira Grande.",
+      "summary": "Des vallées vertes cultivées en terrasses, des crêtes et des cratères au-dessus de l'océan : bienvenue sur l'île des randonneurs. Une heure de ferry depuis Mindelo, et te voilà au pays du grogue.",
+      "sleep": "Sur la côte nord, à Ponta do Sol ou à Ribeira Grande, ou dans la vallée de Paul, le versant le plus vert de l'île.",
       "see": [
         {
           "name": "La vallée de Paul",
-          "note": "Des cultures en terrasses, des champs de canne à sucre et des cascades, dans un vert éclatant."
-        },
-        {
-          "name": "Le sentier de Ponta do Sol à Fontainhas",
-          "note": "Il te mène jusqu'à un village accroché à la falaise, l'océan en contrebas."
+          "note": "Des cultures en terrasses et des champs de canne à sucre sur le versant nord, exposé aux alizés. Dans la vallée, des moulins distillent encore le grogue."
         },
         {
           "name": "Le cratère de Cova",
-          "note": "Un ancien volcan cultivé, d'où partent de belles descentes à pied."
+          "note": "Un ancien cratère volcanique, entre forêt et cultures, au cœur du parc naturel de Cova-Paul-Ribeira da Torre. Il domine les vallées de Paul et de la Torre."
+        },
+        {
+          "name": "La route de Corda",
+          "note": "Construite dans les années 1960, cette route pavée en lacets relie Porto Novo à Ribeira Grande par la ligne de crête, entre les vallées de Ribeira Grande et de la Torre."
+        },
+        {
+          "name": "Ponta do Sol",
+          "note": "La ville la plus au nord du Cap-Vert, ancien village de pêcheurs près de la pointe du même nom. Son église Nossa Senhora do Livramento date de 1894, et elle garde un cimetière juif."
         }
       ],
-      "hidden": [],
-      "eat": "Un verre de grogue, l'eau-de-vie de canne, et des fromages de chèvre.",
-      "getAround": "Ferry depuis Mindelo (São Vicente), puis aluguers (minibus partagés).",
-      "tip": "Les sentiers sont raides et glissants : mets de bonnes chaussures et pars tôt le matin.",
+      "hidden": [
+        {
+          "name": "La forêt du Pico da Cruz",
+          "note": "Sur les hauteurs de l'est de l'île, une forêt de pins des Canaries et d'eucalyptus, plantée au XIXe siècle pour reboiser l'île."
+        },
+        {
+          "name": "Tarrafal de Monte Trigo",
+          "note": "Un petit port de pêche sur la côte sud-ouest, là où la Ribeira do Tarrafal, née au pied du Tope de Coroa, rejoint l'océan. Une route l'a désenclavé en 2021."
+        }
+      ],
+      "eat": "Un verre de grogue, l'eau-de-vie de canne distillée dans la vallée de Paul, et les conservas de l'île, des ragoûts de crevettes ou de porc à la mode de Santo Antão.",
+      "getAround": "Ferry depuis Mindelo (São Vicente) jusqu'à Porto Novo, plusieurs fois par jour, puis aluguers, les minibus partagés. L'île n'a plus d'aéroport en service.",
+      "tip": "Il n'y a pas d'hélicoptère de secours au Cap-Vert : en rando, ne surestime pas tes forces. D'août à octobre, de fortes pluies peuvent provoquer des glissements de terrain.",
       "photo": {
         "src": "/images/destinations/cap-vert/santo-antao.jpg",
         "alt": "Collines verdoyantes et rhumerie dans la vallée de Paul, à Santo Antão",
@@ -165,37 +179,46 @@
     },
     {
       "slug": "mindelo",
+      "index": true,
       "name": "Mindelo (São Vicente)",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "tous"
       ],
-      "summary": "Capitale culturelle de l'archipel, Mindelo est la ville de Cesária Évora, de la morna et du carnaval. Ici, tout finit en musique, jusque tard dans les bars.",
-      "sleep": "Dans le centre, près du port et de la rue de Lisbonne.",
+      "summary": "Capitale culturelle de l'archipel, Mindelo est la ville de Cesária Évora, de la morna et du carnaval. Pose-toi au bord de sa grande baie avant de prendre le ferry pour Santo Antão.",
+      "sleep": "Dans le centre, entre l'avenue Marginal, sur le front de mer, et l'ancienne rue de Lisbonne, devenue rua Libertadores de África.",
       "see": [
         {
           "name": "Le centre colonial",
-          "note": "Des maisons colorées et le marché municipal, pour une flânerie en couleurs."
+          "note": "Des bâtiments du XIXe et du début du XXe siècle : l'hôtel de ville, le palais du Peuple, le marché municipal de 1878 et, sur le front de mer, la Torre de Belém, réplique de celle de Lisbonne."
         },
         {
-          "name": "La musique live",
-          "note": "Le soir, la morna et la coladeira résonnent dans les bars. Laisse-toi porter."
+          "name": "La morna",
+          "note": "Inscrite au patrimoine immatériel de l'Unesco, cette musique nostalgique a fait le tour du monde avec Cesária Évora, née à Mindelo, qui la chantait jeune dans les bars de la ville."
         },
         {
           "name": "Le Monte Verde",
-          "note": "Le point culminant de l'île, avec une vue superbe sur la baie."
+          "note": "À l'est de la ville, le point culminant de l'île, protégé en parc naturel. Moins aride que le reste de São Vicente, il concentre la flore endémique de l'île."
+        },
+        {
+          "name": "Le carnaval",
+          "note": "Le grand rendez-vous de Mindelo, coloré et animé, aux racines portugaises puis influencé par le Brésil."
         }
       ],
       "hidden": [
         {
-          "name": "La plage de São Pedro",
-          "note": "Le spot de windsurf, près de l'aéroport, pour voir les voiles filer sur l'eau."
+          "name": "Baía das Gatas",
+          "note": "Un village et sa baie sur la côte est. Chaque année en août, un week-end de pleine lune, un festival de musique s'y tient sur la plage."
+        },
+        {
+          "name": "São Pedro",
+          "note": "Un village de la côte sud-ouest, près de l'aéroport Cesária-Évora. À l'ouest, le phare de Dona Amélia se dresse sur la pointe Machado."
         }
       ],
-      "eat": "La cachupa, ragoût de maïs et de haricots, le plat national.",
-      "getAround": "À pied et en taxi.",
-      "tip": "Mindelo est ta base pour attraper le ferry vers Santo Antão.",
+      "eat": "La cachupa, ragoût de maïs et de haricots, le plat national, et les spécialités de São Vicente : le riz aux fruits de mer et le ragoût de pouce-pieds, les percebes.",
+      "getAround": "À pied et en taxi. L'aéroport Cesária-Évora est au sud-ouest de la ville, près de São Pedro, et les ferries pour Santo Antão partent du port.",
+      "tip": "Mindelo est ta base pour le ferry vers Santo Antão. France Diplomatie conseille le taxi la nuit et de ne pas marcher seul hors des quartiers fréquentés du centre.",
       "photo": {
         "src": "/images/destinations/cap-vert/mindelo.jpg",
         "alt": "La baie de Mindelo, sur l'île de São Vicente",
@@ -208,37 +231,46 @@
     },
     {
       "slug": "sal",
+      "index": true,
       "name": "Sal",
       "nights": "3 à 4 nuits",
       "for": [
         "souvenirs",
         "experimentateur"
       ],
-      "summary": "Une île plate et désertique, d'accord, mais bordée de plages immenses, d'une eau turquoise et d'un spot de kitesurf réputé. Parfaite pour te reposer, à combiner avec une autre île.",
-      "sleep": "À Santa Maria, au sud de l'île.",
+      "summary": "Une île plate et désertique, d'accord, mais bordée de plages de sable blanc, gorgée de soleil et balayée par l'alizé. Parfaite pour le kitesurf et le farniente, à combiner avec une île plus montagneuse.",
+      "sleep": "À Santa Maria, au sud, où se concentrent les hôtels, ou à Espargos, la capitale, au centre de l'île, près de l'aéroport.",
       "see": [
         {
           "name": "La plage de Santa Maria",
-          "note": "Du sable blanc et une eau turquoise où se balancent les barques de pêche."
+          "note": "Une grande plage de sable blanc au pied de l'ancien village des salines, devenu le cœur touristique de l'île. Au bout, la pointe de Vera Cruz et son phare."
         },
         {
           "name": "Les salines de Pedra de Lume",
-          "note": "Tu flottes sans effort dans un ancien cratère rempli de sel. Une expérience assez folle."
+          "note": "Dans le cratère d'un volcan éteint, sur la côte est, des salines exploitées depuis la fin du XVIIIe siècle. Le site est un paysage protégé."
         },
         {
           "name": "Le kitesurf",
-          "note": "Direction Kite Beach, de novembre à mai, pour voir les voiles colorer le ciel."
+          "note": "Deux spots majeurs près de Santa Maria : Kite Beach, sur la côte est, et Ponta Preta, au nord-ouest, connue pour sa vague."
+        },
+        {
+          "name": "Buracona",
+          "note": "Au nord-ouest, à quelques kilomètres de Palmeira, une grande cavité où les vagues se brisent sur les récifs volcaniques. Un paysage protégé."
         }
       ],
       "hidden": [
         {
-          "name": "Buracona et l'œil bleu",
-          "note": "Une piscine naturelle, et une grotte qui s'illumine de bleu vers midi."
+          "name": "Les salines de Santa Maria",
+          "note": "Juste au nord de Santa Maria, des marais salants exploités dès 1830 et jusqu'en 1984, qui ont fait naître la ville. Ils sont aujourd'hui un paysage protégé."
+        },
+        {
+          "name": "Palmeira",
+          "note": "Un petit village de pêcheurs sur la côte ouest, qui abrite aussi le port principal de l'île."
         }
       ],
-      "eat": "Du poisson grillé et du thon frais.",
-      "getAround": "Taxis et aluguers.",
-      "tip": "Sal est parfaite pour te reposer, beaucoup moins pour découvrir le Cap-Vert. Combine-la avec une autre île.",
+      "eat": "Du poisson, comme le thon, grillé ou en caldo de peixe, un bouillon de poisson aux légumes servi avec du riz, et la cachupa, le plat national.",
+      "getAround": "L'aéroport international Amílcar-Cabral, le plus actif du pays, est à Espargos. Une voie rapide relie Espargos à Santa Maria. Pour le reste, taxis et aluguers, les minibus partagés.",
+      "tip": "Sur les plages, la baignade n'est pas surveillée et il n'y a pas de secours en mer : méfie-toi des courants et des vagues, en kitesurf comme à la nage.",
       "photo": {
         "src": "/images/destinations/cap-vert/sal.jpg",
         "alt": "Barques de pêche sur l'eau turquoise de Santa Maria, à Sal",
@@ -251,31 +283,45 @@
     },
     {
       "slug": "boa-vista",
+      "index": true,
       "name": "Boa Vista",
       "nights": "3 nuits",
       "for": [
         "souvenirs"
       ],
-      "summary": "Des dunes de sable, des plages sauvages et, l'été, des tortues qui viennent pondre. Une île de grands espaces, à explorer avec un guide.",
-      "sleep": "À Sal Rei, la petite capitale, ou dans les clubs de la côte.",
+      "summary": "Des dunes de sable, des plages immenses et des tortues caouannes qui viennent pondre sur les plages protégées. Une île plate de grands espaces, à explorer avec un guide.",
+      "sleep": "À Sal Rei, la petite capitale, ou dans les hôtels de la côte, du côté de Rabil et de la plage de Chaves ou de la plage de Santa Mónica.",
       "see": [
         {
-          "name": "La plage de Santa Monica",
-          "note": "Des kilomètres de sable désert, rien que pour toi et le bruit des vagues."
+          "name": "La plage de Santa Mónica",
+          "note": "Sur la côte sud, une immense plage de sable parmi les plus connues de l'île. La baignade n'y est pas surveillée : prudence avec les courants."
         },
         {
           "name": "Le désert de Viana",
-          "note": "Des dunes dorées en plein cœur de l'île."
+          "note": "Des dunes en plein cœur de l'île, l'un des paysages emblématiques de Boa Vista. Vas-y accompagné d'un guide capverdien, comme le recommande France Diplomatie."
         },
         {
-          "name": "La ponte des tortues",
-          "note": "De juillet à octobre, et uniquement avec un guide agréé. Un moment rare et émouvant."
+          "name": "Les tortues caouannes",
+          "note": "Les plages protégées de l'île sont d'importants sites de ponte. Au Cap-Vert, les éclosions ont lieu de juillet à septembre : observe-les avec un guide."
+        },
+        {
+          "name": "Sal Rei",
+          "note": "La petite capitale, née au temps du sel. Face au port, sur l'îlot de Sal Rei, le fort Duque de Bragança a été bâti après les attaques de pirates du début du XIXe siècle."
         }
       ],
-      "hidden": [],
-      "eat": "Dans les petits restaurants de Sal Rei.",
-      "getAround": "4x4 avec guide pour l'intérieur de l'île.",
-      "tip": "France Diplomatie signale des agressions hors des zones urbaines : pour explorer l'île, passe par un guide.",
+      "hidden": [
+        {
+          "name": "L'épave du Cabo Santa Maria",
+          "note": "Un cargo espagnol échoué en 1968 sur la côte nord, près du rivage. Son épave a donné son nom à la plage et elle est devenue un symbole de l'île."
+        },
+        {
+          "name": "Rabil",
+          "note": "L'ancienne capitale de l'île, au bord de la Ribeira do Rabil. Les zones humides de son embouchure sont reconnues pour les oiseaux."
+        }
+      ],
+      "eat": "Du poisson et des fruits de mer, comme la langouste ou le búzio cabra, un gros coquillage, et le fromage de chèvre servi avec de la confiture de papaye.",
+      "getAround": "Aéroport international près de Rabil, au sud-est de Sal Rei, et ferries depuis Sal Rei vers Sal, Santiago et Maio. Pour l'intérieur de l'île, 4x4 avec un guide.",
+      "tip": "France Diplomatie signale des agressions hors des zones urbaines de Boa Vista : pour les dunes et l'intérieur de l'île, pars avec un guide capverdien, même de jour.",
       "photo": {
         "src": "/images/destinations/cap-vert/boa-vista.jpg",
         "alt": "L'épave du Cabo de Santa Maria, à Boa Vista",
@@ -288,31 +334,45 @@
     },
     {
       "slug": "fogo",
+      "index": true,
       "name": "Fogo",
       "nights": "2 nuits",
       "for": [
         "avantgardiste"
       ],
-      "summary": "Une île-volcan où tu dors dans la caldeira, au pied du Pico do Fogo, un verre de vin cultivé sur la lave à la main. Difficile de faire plus dépaysant.",
-      "sleep": "À Chã das Caldeiras, dans le cratère, ou à São Filipe.",
+      "summary": "Une île-volcan où tu dors dans la caldeira, au pied du Pico do Fogo, un verre de vin de Chã à la main. Le point culminant du Cap-Vert est un volcan actif, entré en éruption pour la dernière fois en 2014.",
+      "sleep": "À Chã das Caldeiras, dans la caldeira, où l'accueil des voyageurs a repris depuis 2017, ou à São Filipe, sur la côte ouest.",
       "see": [
         {
           "name": "L'ascension du Pico do Fogo",
-          "note": "Environ 2 830 m à gravir avec un guide, au lever du jour. La récompense t'attend au sommet."
+          "note": "Le sommet du Cap-Vert se gravit avec un guide. L'ascension demande une très bonne condition physique et ne convient pas aux enfants."
         },
         {
           "name": "Chã das Caldeiras",
-          "note": "Un village reconstruit dans la caldeira après l'éruption de 2014, au pied du volcan."
+          "note": "Une immense caldeira ceinturée par la Bordeira, un rempart de montagnes. La lave de 2014 a recouvert une partie des hameaux, depuis en partie reconstruits, au milieu des vignes et des arbres fruitiers."
         },
         {
           "name": "São Filipe",
-          "note": "Une ville coloniale aux maisons colorées, à parcourir sans te presser."
+          "note": "Son centre colonial, Bila Baxo, aligne façades colorées et balcons de bois. Depuis la place Serpa Pinto, la vue file sur la plage de sable noir et l'île de Brava."
+        },
+        {
+          "name": "Mosteiros",
+          "note": "Sur le flanc nord-est de l'île, les caféiers poussent en altitude sur des sols volcaniques. Le café a été introduit à Fogo au XVIIIe siècle."
         }
       ],
-      "hidden": [],
-      "eat": "Le vin et le café de Fogo, cultivés dans la cendre volcanique.",
-      "getAround": "Vol ou ferry depuis Praia, puis aluguers.",
-      "tip": "Ne pars pas randonner seul : France Diplomatie signale des agressions hors des villes.",
+      "hidden": [
+        {
+          "name": "La Casa da Memória",
+          "note": "À São Filipe, un musée installé dans une maison de marchand de 1820, sur la place du 12-Septembre. À côté, le musée municipal et son jardin de plantes endémiques."
+        },
+        {
+          "name": "Les vins de Chã",
+          "note": "Dans la caldeira, une coopérative produit des vins blancs, rouges et passito, et les familles font le manecom, un vin maison, souvent rouge et doux."
+        }
+      ],
+      "eat": "Le vin et le café de Fogo, cultivés sur sol volcanique, le fromage de chèvre de Chã, et le poulet grillé aux tomates, populaire sur l'île.",
+      "getAround": "Ferry quotidien Praia-Fogo-Brava jusqu'au port de Vale de Cavaleiros, au nord de São Filipe, et un aérodrome à São Filipe. Une route pavée monte à Chã das Caldeiras. Sinon, aluguers.",
+      "tip": "Il n'y a pas d'hélicoptère au Cap-Vert : en cas de chute sur le volcan, l'évacuation peut être très longue. France Diplomatie signale aussi des agressions hors des villes de Fogo.",
       "photo": {
         "src": "/images/destinations/cap-vert/fogo.jpg",
         "alt": "Le Pico do Fogo, sur l'île de Fogo",
@@ -325,6 +385,7 @@
     },
     {
       "slug": "santiago",
+      "index": true,
       "name": "Santiago (Praia, Cidade Velha)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -336,7 +397,7 @@
       "see": [
         {
           "name": "Cidade Velha",
-          "note": "L'ancienne Ribeira Grande, première ville coloniale européenne sous les tropiques, classée par l'UNESCO. Le pilori sur la place, la rue Banana, les ruines de la cathédrale et le fort Real de São Filipe."
+          "note": "L'ancienne Ribeira Grande, première ville coloniale européenne sous les tropiques, classée par l'Unesco. Le pilori sur la place, la rue Banana, les ruines de la cathédrale et le fort Real de São Filipe."
         },
         {
           "name": "Le Plateau de Praia",
@@ -344,7 +405,11 @@
         },
         {
           "name": "Tarrafal",
-          "note": "Un port de pêche au nord-ouest de l'île, avec sa plage au creux d'une baie dominée par le Monte Graciosa."
+          "note": "Un port de pêche au nord-ouest de l'île, avec sa plage de sable blanc au creux d'une baie dominée par le Monte Graciosa."
+        },
+        {
+          "name": "Assomada",
+          "note": "Au centre de l'île, sur un plateau entouré de montagnes, la deuxième ville de Santiago. Son marché, fondé en 1931, déborde de produits agricoles et d'artisanat."
         }
       ],
       "hidden": [
@@ -354,11 +419,11 @@
         },
         {
           "name": "Le parc naturel de Serra Malagueta",
-          "note": "Entre Assomada et Tarrafal, un massif protégé, l'un des deux parcs naturels de l'île, avec des vues sur la côte nord."
+          "note": "Dans le nord de l'île, sur la route entre Assomada et Tarrafal, un massif volcanique protégé, refuge de plantes et d'oiseaux endémiques. Vas-y avec un guide capverdien."
         }
       ],
       "eat": "La cachupa, ragoût de maïs et de haricots, le plat national, et un verre de grogue, l'eau-de-vie de canne.",
-      "getAround": "Vol jusqu'à l'aéroport international de Praia. Pour le reste de l'île, aluguers (minibus partagés) depuis le terminal de Sucupira. Ferries vers Fogo, Maio et São Vicente.",
+      "getAround": "Vol jusqu'à l'aéroport international de Praia. Pour le reste de l'île, aluguers (minibus partagés) depuis le terminal de Sucupira. Ferries depuis Praia vers Fogo, Brava, Maio et Boa Vista.",
       "tip": "France Diplomatie signale des agressions à Praia, de jour comme de nuit : taxi le soir, peu d'objets de valeur sur toi, et randonnée avec un guide capverdien."
     }
   ],
