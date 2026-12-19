@@ -178,18 +178,19 @@
     },
     {
       "slug": "iguazu",
+      "index": true,
       "name": "Iguazú (côté argentin)",
       "nights": "2 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Ici, tu approches les chutes au plus près, par des passerelles qui mènent jusqu'à la Gorge du Diable. Le grondement de l'eau, les embruns : spectacle garanti.",
-      "sleep": "À Puerto Iguazú.",
+      "summary": "Côté argentin, tu approches les chutes au plus près, par des passerelles qui mènent jusqu'au-dessus de la Gorge du Diable. La plupart des chutes sont de ce côté de la frontière, dans un parc national inscrit à l'Unesco.",
+      "sleep": "À Puerto Iguazú, la ville argentine voisine des chutes, d'où part un bus municipal vers le parc.",
       "see": [
         {
           "name": "La Gorge du Diable",
-          "note": "La chute la plus impressionnante de toutes, un tourbillon d'eau et de bruit."
+          "note": "Une passerelle d'un kilomètre file au-dessus du fleuve jusqu'à l'aplomb de la Gorge du Diable, la cascade en forme de U, la plus impressionnante du côté argentin."
         },
         {
           "name": "Le circuit supérieur",
@@ -197,13 +198,26 @@
         },
         {
           "name": "Le circuit inférieur",
-          "note": "Pour voir les cascades d'en bas, au pied de l'eau, et sentir les embruns."
+          "note": "Un parcours plus bas, à travers la forêt, pour voir les cascades d'en bas."
+        },
+        {
+          "name": "Le train écologique de la jungle",
+          "note": "Un petit train traverse la forêt et dépose les visiteurs aux départs des circuits, dont celui de la Gorge du Diable."
         }
       ],
-      "hidden": [],
-      "eat": "Le chipa, petit pain au fromage.",
-      "getAround": "Vol depuis Buenos Aires, puis bus jusqu'au parc.",
-      "tip": "Garde une journée pour chaque côté de la frontière : les deux points de vue valent le coup.",
+      "hidden": [
+        {
+          "name": "Les bateaux au pied des chutes",
+          "note": "Des bateaux pneumatiques emmènent les visiteurs tout près des chutes. D'autres passerelles mènent aux bateaux qui rejoignent l'île San Martín."
+        },
+        {
+          "name": "Le point des Trois Frontières",
+          "note": "À Puerto Iguazú, l'endroit où se rejoignent les frontières de l'Argentine, du Brésil et du Paraguay. Un bus municipal le relie au parc national."
+        }
+      ],
+      "eat": "Le chipá, petit pain au fromage à base de manioc, typique de la province de Misiones, souvent mangé au petit déjeuner avec le maté.",
+      "getAround": "Vols directs depuis Buenos Aires jusqu'à l'aéroport de Puerto Iguazú, puis bus municipal jusqu'au parc. Dans le parc, le train et les passerelles.",
+      "tip": "Côté brésilien, la vue est panoramique mais les vols sont fréquents. Ne passe pas la frontière de nuit en taxi ou en remise locale : France Diplomatie le déconseille.",
       "photo": {
         "src": "/images/destinations/argentine/iguazu.jpg",
         "alt": "La Gorge du Diable, cœur des chutes d'Iguazú",
@@ -216,37 +230,46 @@
     },
     {
       "slug": "salta",
+      "index": true,
       "name": "Salta et le nord-ouest",
       "nights": "4 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Des montagnes aux sept couleurs, des salines, des canyons rouges et des vignobles d'altitude. Le nord-ouest, c'est l'Argentine qu'on n'attend pas.",
-      "sleep": "À Salta, Purmamarca et Cafayate.",
+      "summary": "Des montagnes aux sept couleurs, des salines, des canyons rouges et des vignobles d'altitude. Le nord-ouest, entre Salta et Jujuy, c'est l'Argentine qu'on n'attend pas.",
+      "sleep": "À Salta pour la ville, à Purmamarca au pied de la colline aux sept couleurs, et à Cafayate au milieu des vignes.",
       "see": [
         {
           "name": "La colline aux sept couleurs",
-          "note": "Au-dessus du village de Purmamarca, et elle porte bien son nom."
+          "note": "Elle domine le village de Purmamarca, dans la province de Jujuy, et porte bien son nom. Le village est tout près de la Quebrada de Humahuaca."
+        },
+        {
+          "name": "La Quebrada de Humahuaca",
+          "note": "Une étroite vallée de montagne de la province de Jujuy, inscrite à l'Unesco, avec Tilcara et son pucará, un village fortifié, et la petite ville d'Humahuaca."
         },
         {
           "name": "Les Salinas Grandes",
-          "note": "Une étendue de sel perchée à plus de 3 400 m, d'un blanc éblouissant."
+          "note": "Une immense étendue de sel blanc entre les provinces de Jujuy et de Salta, à plus de 3 400 m d'altitude."
         },
         {
           "name": "La Quebrada de las Conchas",
-          "note": "Des canyons rouges qui bordent la route de Cafayate, un vrai spectacle."
+          "note": "Sur la route 68 entre Salta et Cafayate, un canyon aux roches rouges sculptées : la Garganta del Diablo, l'Amphithéâtre, Los Castillos."
         }
       ],
       "hidden": [
         {
           "name": "Le Hornocal",
-          "note": "Près d'Humahuaca, une montagne à quatorze couleurs. Oui, quatorze."
+          "note": "À 25 km d'Humahuaca, une chaîne de montagnes aux pentes colorées, qui culmine au-dessus de 4 700 m."
+        },
+        {
+          "name": "Le musée d'archéologie de haute montagne",
+          "note": "Dans le centre historique de Salta, il conserve les enfants du Llullaillaco, des momies incas découvertes au sommet d'un volcan."
         }
       ],
-      "eat": "Les empanadas salteñas et un verre de torrontés, le vin blanc local.",
-      "getAround": "En voiture de location.",
-      "tip": "Monte en douceur : certains cols dépassent les 4 000 m et ton corps a besoin de temps pour suivre.",
+      "eat": "Les empanadas salteñas, petites et juteuses, et un verre de torrontés, le vin blanc emblématique de Cafayate.",
+      "getAround": "En voiture de location. La route 68, goudronnée, relie Salta à Cafayate. La route 40 vers Cachi ne l'est pas : évite-la en saison des pluies, et ne roule pas de nuit.",
+      "tip": "L'altitude grimpe vite, les Salinas Grandes dépassent les 3 400 m : monte en douceur pour laisser ton corps s'acclimater, comme le recommande France Diplomatie.",
       "photo": {
         "src": "/images/destinations/argentine/salta.jpg",
         "alt": "La colline aux sept couleurs au-dessus du village de Purmamarca",
@@ -259,37 +282,46 @@
     },
     {
       "slug": "patagonie",
+      "index": true,
       "name": "La Patagonie (El Calafate, El Chaltén)",
       "nights": "5 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Le glacier Perito Moreno et son front de glace d'un côté, les randonnées au pied du Fitz Roy de l'autre. Le grand frisson du voyage.",
-      "sleep": "À El Calafate et à El Chaltén.",
+      "summary": "Le glacier Perito Moreno et son front de glace d'un côté, les randonnées au pied du Fitz Roy de l'autre, dans un parc national inscrit à l'Unesco. Le grand frisson du voyage.",
+      "sleep": "À El Calafate, au bord du lac Argentino, pour les glaciers, puis à El Chaltén, la capitale argentine du trekking, pour les randonnées.",
       "see": [
         {
           "name": "Le glacier Perito Moreno",
-          "note": "Des passerelles face au front de glace. Tu vas rester là un long moment, à le contempler."
+          "note": "À environ 80 km d'El Calafate, un circuit de passerelles fait face au front du glacier. Tu guettes le moment où un bloc de glace se détache et s'effondre dans le lac."
         },
         {
           "name": "La laguna de los Tres",
-          "note": "La randonnée au pied du Fitz Roy, qui récompense l'effort."
+          "note": "Depuis El Chaltén, la randonnée vers ce lac posé au pied du Fitz Roy, qui récompense l'effort."
         },
         {
           "name": "La laguna Torre",
-          "note": "Face au Cerro Torre, saisissant."
+          "note": "L'autre grande randonnée au départ d'El Chaltén, face au Cerro Torre. Saisissant."
+        },
+        {
+          "name": "Les glaciers Upsala et Spegazzini",
+          "note": "On les rejoint en bateau sur le lac Argentino, au départ d'El Calafate, dans le parc national Los Glaciares."
         }
       ],
       "hidden": [
         {
-          "name": "Ushuaia et le canal Beagle",
-          "note": "La ville du bout du monde, à rejoindre en avion pour prolonger l'aventure."
+          "name": "La réserve de la laguna Nimez",
+          "note": "Une réserve naturelle à El Calafate, pour observer les oiseaux. Des flamants du Chili se rassemblent aussi sur les rives du lac Argentino."
+        },
+        {
+          "name": "Le Glaciarium",
+          "note": "À El Calafate, un musée consacré à la glace et aux glaciers, pour comprendre ce que tu vas voir sur le terrain."
         }
       ],
-      "eat": "L'agneau de Patagonie, grillé.",
-      "getAround": "Vol vers El Calafate, puis bus pour El Chaltén.",
-      "tip": "Le vent souffle fort, même en été : le coupe-vent n'est pas une option.",
+      "eat": "L'agneau, qu'on mange en Patagonie plus souvent que le bœuf, grillé à l'argentine.",
+      "getAround": "Vol vers l'aéroport d'El Calafate, puis la route goudronnée jusqu'à El Chaltén. Bateaux sur le lac Argentino pour les glaciers.",
+      "tip": "En montagne, la météo change vite. Ne randonne pas seul, reste sur les sentiers balisés et préviens quelqu'un de ton itinéraire, comme le conseille France Diplomatie.",
       "photo": {
         "src": "/images/destinations/argentine/patagonie.jpg",
         "alt": "Le front du glacier Perito Moreno, en Patagonie argentine",
@@ -302,18 +334,19 @@
     },
     {
       "slug": "bariloche-lacs",
+      "index": true,
       "name": "Bariloche et la région des lacs",
       "nights": "3 à 4 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Des lacs bleu profond au pied des Andes, des forêts et des bâtiments de pierre et de bois. Bariloche, au bord du lac Nahuel Huapi, est la base idéale pour la Patagonie des lacs, entre Buenos Aires et le grand Sud.",
+      "summary": "Des lacs bleu profond au pied des Andes, des forêts et de hauts sommets. Bariloche, au bord du lac Nahuel Huapi, est la base idéale pour la Patagonie des lacs, entre Buenos Aires et le grand Sud.",
       "sleep": "À Bariloche, près du centre civique et du lac, ou à Villa La Angostura et San Martín de los Andes, aux deux bouts de la route des Sept Lacs.",
       "see": [
         {
           "name": "Le parc national Nahuel Huapi",
-          "note": "Bariloche est posée au bord du lac du même nom, au cœur du parc national. Un lac d'origine glaciaire en forme de trident, entouré de montagnes et de forêts."
+          "note": "Bariloche est posée sur la rive sud du lac du même nom, au cœur du plus ancien parc national d'Argentine. Un lac d'origine glaciaire, aux multiples bras, presqu'îles et îles."
         },
         {
           "name": "La route des Sept Lacs",
@@ -322,24 +355,29 @@
         {
           "name": "Le Cerro Catedral",
           "note": "La grande station de ski de Bariloche, bâtie sur les pentes du Cerro Catedral. On y skie pendant l'hiver austral."
+        },
+        {
+          "name": "Le Cerro Tronador",
+          "note": "Un volcan endormi sur la frontière chilienne, le plus haut sommet du parc national Nahuel Huapi."
         }
       ],
       "hidden": [
         {
           "name": "Le bois d'arrayanes",
-          "note": "Sur la presqu'île de Quetrihué, près de Villa La Angostura, un petit parc national protège une forêt d'arrayanes, des arbres rares. Un chemin pour piétons et cyclistes y mène depuis le village."
+          "note": "Sur la presqu'île de Quetrihué, près de Villa La Angostura, un petit parc national protège une forêt d'arrayanes, des arbres rares. Un chemin y mène depuis le village, ou le bateau."
         },
         {
           "name": "Le centre civique",
-          "note": "Le cœur de Bariloche, bâti en pierre et en bois dans un style inspiré des stations de montagne d'Europe centrale. Il est classé monument historique national."
+          "note": "Le cœur de Bariloche, déclaré monument historique national. Il réunit la mairie et sa tour de l'horloge, un musée, une bibliothèque et un théâtre."
         }
       ],
-      "eat": "Le chocolat, la grande spécialité de Bariloche, et la truite des lacs et des rivières de la région.",
-      "getAround": "Vol depuis Buenos Aires jusqu'à l'aéroport de Bariloche. Bus urbains en ville, puis voiture de location pour la route des Sept Lacs et les villages au bord de l'eau.",
-      "tip": "Pour skier au Cerro Catedral, viens pendant l'hiver austral, de juin à septembre. Pour la route des Sept Lacs et la randonnée, vise plutôt l'été austral."
+      "eat": "Le chocolat, la grande spécialité de Bariloche, et la truite des rivières de la région.",
+      "getAround": "Vol depuis Buenos Aires jusqu'à l'aéroport de Bariloche, ou bus longue distance. Puis voiture de location pour la route des Sept Lacs, qu'on parcourt dans un sens ou dans l'autre.",
+      "tip": "À Bariloche, les voitures de location sont souvent forcées : n'y laisse rien de valeur. Pour skier, viens de juin à septembre, et pour la randonnée, en été."
     },
     {
       "slug": "mendoza",
+      "index": true,
       "name": "Mendoza et l'Aconcagua",
       "nights": "3 nuits",
       "for": [
@@ -359,25 +397,30 @@
         },
         {
           "name": "Le parc General San Martín",
-          "note": "Le grand parc de la ville, avec le Cerro de la Gloria et son monument à l'armée des Andes. Son théâtre grec en plein air accueille la soirée phare de la fête des vendanges."
+          "note": "Le grand parc de la ville, dominé par le Cerro de la Gloria et son monument à l'armée des Andes. Le soir, reste sur les allées éclairées."
+        },
+        {
+          "name": "La vallée de Uco",
+          "note": "Plus au sud, un terroir en plein essor au pied des Andes. Ses vignes d'altitude donnent du malbec et des vins blancs réputés, comme le chardonnay."
         }
       ],
       "hidden": [
         {
           "name": "Le Puente del Inca",
-          "note": "Une arche naturelle au-dessus du río de las Cuevas, sur la route de l'Aconcagua. À côté, des sources chaudes et un ancien établissement thermal abandonné."
+          "note": "Une arche naturelle au-dessus du río de las Cuevas, sur la route de l'Aconcagua. À côté, des sources chaudes, un ancien établissement thermal abandonné et un musée de l'alpinisme."
         },
         {
-          "name": "La vallée de Uco",
-          "note": "Plus au sud, un terroir en plein essor au pied des Andes, réputé pour ses vins blancs comme le chardonnay."
+          "name": "Le Christ Rédempteur des Andes",
+          "note": "Une statue dressée au col de La Cumbre, sur la frontière chilienne, à plus de 3 800 m, symbole de paix entre les deux pays. La route n'y est ouverte qu'en été."
         }
       ],
       "eat": "Le malbec, le cépage phare de la région, à goûter avec un asado, les grillades argentines.",
-      "getAround": "Vol depuis Buenos Aires jusqu'à l'aéroport El Plumerillo. En ville, bus et trolleybus. Pour les vignes et l'Aconcagua, voiture de location ou excursion organisée.",
-      "tip": "Ne prends pas le volant après les dégustations : passe par une excursion ou un chauffeur. Vers l'Aconcagua, l'altitude grimpe vite, prends ton temps."
+      "getAround": "Vol depuis Buenos Aires jusqu'à l'aéroport de Mendoza. En ville, bus, trolleybus et tramway. Pour les vignes et l'Aconcagua, voiture de location ou excursion organisée.",
+      "tip": "À vélo sur la route des vins de Maipú, ne roule pas isolé : des touristes y ont été agressés. À la gare routière, surveille tes affaires. Vers l'Aconcagua, monte sans te presser."
     },
     {
       "slug": "peninsule-valdes",
+      "index": true,
       "name": "La péninsule Valdés (Puerto Madryn)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -385,19 +428,23 @@
         "souvenirs"
       ],
       "summary": "Des baleines franches qui viennent mettre bas dans les golfes, des éléphants de mer sur les plages et des manchots par milliers. La grande escale nature de la côte atlantique de Patagonie, inscrite à l'Unesco.",
-      "sleep": "À Puerto Madryn, la grande ville la plus proche, ou à Puerto Pirámides, le seul village de la péninsule.",
+      "sleep": "À Puerto Madryn, au bord du golfe Nuevo, ou à Puerto Pirámides, le seul village de la péninsule.",
       "see": [
         {
           "name": "Les baleines franches australes",
-          "note": "De mai à décembre, elles gagnent les eaux de la péninsule pour s'accoupler et mettre bas. Puerto Pirámides est le point de départ historique des sorties d'observation."
+          "note": "De mai à décembre, elles gagnent les golfes Nuevo et San José pour s'accoupler et mettre bas. Puerto Pirámides est devenu un haut lieu de leur observation."
         },
         {
           "name": "Les éléphants et les lions de mer",
-          "note": "Ils peuplent les côtes de la péninsule, avec les otaries. Tu les observes depuis la terre, en gardant tes distances."
+          "note": "Ils peuplent les côtes de la péninsule, avec les otaries. Observe-les en gardant tes distances."
         },
         {
           "name": "Les orques",
-          "note": "Au large, certaines orques s'échouent volontairement sur la plage pour attraper lions de mer et éléphants de mer. Un spectacle rare, qui demande de la patience."
+          "note": "Au large, certaines orques s'échouent volontairement sur la plage pour attraper lions de mer et éléphants de mer."
+        },
+        {
+          "name": "Les guanacos et les nandous",
+          "note": "À l'intérieur des terres, une steppe aride parsemée de lacs salés, où vivent guanacos, nandous et maras."
         }
       ],
       "hidden": [

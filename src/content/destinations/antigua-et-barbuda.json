@@ -120,37 +120,46 @@
   "cities": [
     {
       "slug": "english-harbour",
+      "index": true,
       "name": "English Harbour",
       "nights": "3 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Le port historique du sud de l'île, son arsenal naval classé à l'Unesco et ses baies vues d'en haut. On y vient pour l'histoire, on reste pour les plages.",
-      "sleep": "À English Harbour ou à Falmouth.",
+      "summary": "Un port naturel à l'extrême sud de l'île, son arsenal naval de l'époque géorgienne inscrit à l'Unesco et ses forts perchés au-dessus des baies. On y vient pour l'histoire, on reste pour les bateaux et la vue.",
+      "sleep": "À English Harbour, autour du chantier naval, ou du côté de Falmouth Harbour, le port voisin.",
       "see": [
         {
           "name": "Nelson's Dockyard",
-          "note": "L'ancien chantier naval britannique, à arpenter tranquillement, le nez en l'air."
+          "note": "Un chantier naval de l'époque géorgienne toujours en activité, où Nelson a vécu. Ses bâtiments restaurés abritent un musée, des boutiques et une grande marina."
         },
         {
           "name": "Shirley Heights",
-          "note": "Le point de vue d'où tu embrasses les deux baies d'un seul regard."
+          "note": "Un ancien complexe militaire perché au-dessus d'English Harbour, bâti pour protéger l'arsenal. L'ancien poste de guet accueille chaque dimanche une soirée en musique."
         },
         {
-          "name": "Les plages du sud",
-          "note": "Pour te baigner et sortir le masque et le tuba."
+          "name": "Fort Berkeley",
+          "note": "Construit sur une presqu'île à l'entrée d'English Harbour pour protéger les baies intérieures. Il en reste des murs défensifs, une poudrière et un corps de garde."
+        },
+        {
+          "name": "Clarence House",
+          "note": "Une demeure coloniale qui montre comment l'architecture géorgienne s'est adaptée au climat tropical des Caraïbes. Elle fait partie du site classé."
         }
       ],
       "hidden": [
         {
           "name": "Les sentiers du parc national",
-          "note": "Des chemins qui filent entre English Harbour et les falaises, la mer en contrebas."
+          "note": "Des sentiers de randonnée partent du chantier naval et rayonnent dans le parc national de Nelson's Dockyard."
+        },
+        {
+          "name": "Betty's Hope",
+          "note": "Une ancienne plantation de canne à sucre au sud de Pares, devenue musée en plein air. Un de ses moulins à vent a été restauré, ailes comprises."
         }
       ],
-      "eat": "Le fungee et le poisson, le plat national.",
-      "getAround": "Taxi ou voiture de location.",
-      "tip": "Petit rappel avant de prendre le volant : ici, on roule à gauche.",
+      "eat": "Le fungee, une sorte de polenta de maïs, servi avec le pepperpot : c'est le plat national. Goûte aussi la ducana et l'ananas noir d'Antigua, petit et sucré.",
+      "getAround": "Taxi licencié ou voiture de location, de préférence de jour. Petit rappel avant de prendre le volant : ici, on roule à gauche.",
+      "tip": "Les courants peuvent être forts et toutes les plages ne sont pas surveillées : respecte la signalisation et évite les plages désertes.",
       "photo": {
         "src": "/images/destinations/antigua-et-barbuda/english-harbour.jpg",
         "alt": "Vue sur English Harbour depuis Shirley Heights, à Antigua",
@@ -163,37 +172,46 @@
     },
     {
       "slug": "barbuda",
+      "index": true,
       "name": "Barbuda",
       "nights": "1 à 2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "L'île sœur, plate et sauvage, ses longues plages et son immense lagune. Ici, c'est la nature qui mène la danse.",
-      "sleep": "Dans une petite pension.",
+      "summary": "L'île sœur, basse et sauvage, avec sa grande lagune, ses grottes et ses plages. Codrington, son unique localité, se rejoint en ferry ou en avion depuis Antigua.",
+      "sleep": "À Codrington, l'unique localité de l'île, au bord de la lagune. Ou à la journée, depuis Antigua.",
       "see": [
         {
           "name": "La lagune de Codrington",
-          "note": "Elle abrite une colonie de frégates, un spectacle à part."
+          "note": "Sur la côte ouest, une grande lagune protégée en parc national. Au nord, sur l'île Man of War, niche une immense colonie de frégates superbes."
         },
         {
-          "name": "Les plages de sable rose",
-          "note": "Longues, désertes, et rien que pour toi. Le bonheur pieds nus."
+          "name": "Pink Sand Beach",
+          "note": "La plage au sable rose, l'une des attractions de l'île. Baignade et snorkeling sont au programme, mais méfie-toi des courants."
         },
         {
-          "name": "Les grottes",
-          "note": "Elles t'attendent sur la côte est, à explorer."
+          "name": "Indian Cave",
+          "note": "Une grotte où les premiers habitants de l'île ont gravé deux pétroglyphes dans la roche."
+        },
+        {
+          "name": "Darby's Cave",
+          "note": "Un gouffre au fond duquel pousse une végétation de forêt tropicale. Un décor inattendu."
         }
       ],
       "hidden": [
         {
-          "name": "Une excursion d'une journée",
-          "note": "Depuis Antigua, en bateau ou en petit avion, pour une journée hors du temps."
+          "name": "La tour Martello",
+          "note": "Sur la côte sud, une ancienne tour de défense qui protégeait le mouillage. Avec ses 17 mètres, c'est le bâtiment le plus haut de l'île."
+        },
+        {
+          "name": "Highland House",
+          "note": "Les ruines de la maison de la famille Codrington, qui date du XVIIIe siècle. Sur place, on l'appelle Willybob."
         }
       ],
-      "eat": "Le homard et le poisson, tout simplement.",
-      "getAround": "Bateau ou petit avion depuis Antigua.",
-      "tip": "Pour la lagune, passe par un guide local : c'est lui qui t'emmènera au bon endroit.",
+      "eat": "La langouste, au cœur de la cuisine et de la pêche de l'île, et les fruits de mer, conques en tête.",
+      "getAround": "Ferry ou avion depuis Antigua : l'île a son aéroport et une liaison en bateau. Sur place, privilégie les taxis licenciés.",
+      "tip": "Ne t'aventure pas seul dans les coins isolés et évite les plages désertes : c'est la recommandation de France Diplomatie pour tout le pays.",
       "photo": {
         "src": "/images/destinations/antigua-et-barbuda/barbuda.jpg",
         "alt": "Une plage de sable blanc et un palmier à Barbuda",

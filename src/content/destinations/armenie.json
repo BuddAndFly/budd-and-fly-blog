@@ -129,41 +129,46 @@
   "cities": [
     {
       "slug": "erevan",
+      "index": true,
       "name": "Erevan",
       "nights": "3 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "La « ville rose », bâtie en tuf volcanique, avec le mont Ararat enneigé en face. Vivante et chaleureuse, elle t'adopte en un rien de temps.",
+      "summary": "La « ville rose », où le tuf volcanique habille les façades, avec le mont Ararat en toile de fond, visible depuis toute la ville. Vivante et chaleureuse, elle t'adopte en un rien de temps.",
       "sleep": "Dans le centre, autour de la place de la République.",
       "see": [
         {
           "name": "La Cascade",
-          "note": "Des escaliers géants, de l'art contemporain et, tout en haut, la vue sur l'Ararat."
+          "note": "Un immense escalier qui grimpe la colline, avec à ses pieds un jardin de sculptures contemporaines et un centre d'art. Tout en haut, la vue file vers le centre et le mont Ararat."
         },
         {
           "name": "Le mémorial du génocide de Tsitsernakaberd",
-          "note": "Un lieu poignant. Prends aussi le temps de son musée."
+          "note": "Sur une colline, une flamme éternelle entourée de douze dalles de pierre et un long mur du souvenir. Un lieu poignant. Prends aussi le temps de son musée."
         },
         {
           "name": "Le Matenadaran",
-          "note": "Une collection de manuscrits anciens, un trésor pour les curieux."
+          "note": "L'institut des manuscrits anciens, en haut de l'avenue Mashtots, qui conserve des milliers de manuscrits arméniens. C'est aussi un musée ouvert au public."
+        },
+        {
+          "name": "La place de la République",
+          "note": "Le cœur de la ville, dessiné par l'architecte Tamanian et bordé d'édifices en tuf rose et jaune, dont le musée d'Histoire et la Galerie nationale, et des fontaines musicales."
         }
       ],
       "hidden": [
         {
           "name": "Le marché Vernissage",
-          "note": "Artisanat et tapis, le week-end, dans une ambiance animée. Prévois de la place dans ta valise."
+          "note": "Un marché en plein air, ouvert tous les jours : art arménien, bois sculpté, tapis traditionnels, bijoux. Prévois de la place dans ta valise."
         },
         {
           "name": "Etchmiadzine",
-          "note": "À 20 km, le siège de l'Église apostolique arménienne, un lieu de recueillement."
+          "note": "À une vingtaine de kilomètres à l'ouest, la cathédrale mère de l'Église apostolique arménienne, inscrite à l'Unesco avec les ruines de Zvartnots."
         }
       ],
-      "eat": "Le khorovats (barbecue), le lavash (pain classé à l'Unesco) et un verre de brandy arménien.",
-      "getAround": "À pied, métro et taxis par application.",
-      "tip": "Pour voir le mont Ararat, vise le petit matin par temps clair : c'est là qu'il se montre le mieux.",
+      "eat": "Le khorovats, la viande grillée des jours de fête, le lavash, pain inscrit au patrimoine immatériel de l'Unesco, et un verre de brandy arménien.",
+      "getAround": "À pied dans le centre, en métro (une seule ligne) et en taxi. Un bus relie le centre à l'aéroport de Zvartnots.",
+      "tip": "Laisse passeport et objets de valeur au coffre de l'hôtel, avec une photocopie sur toi. La nuit, reste prudent : France Diplomatie signale des agressions visant des femmes étrangères.",
       "photo": {
         "src": "/images/destinations/armenie/erevan.jpg",
         "alt": "Erevan sous le mont Ararat enneigé",
@@ -176,37 +181,46 @@
     },
     {
       "slug": "garni-gueghard",
+      "index": true,
       "name": "Garni, Gueghard et Khor Virap",
       "nights": "Excursions depuis Erevan",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Un temple gréco-romain, un monastère creusé dans la falaise et, pour finir, des vignes face à l'Ararat. Pas mal pour une seule journée.",
-      "sleep": "À Erevan.",
+      "summary": "Un temple gréco-romain, un monastère creusé dans la falaise et des églises plantées face à l'Ararat ou au creux de gorges rouges. Autant d'excursions à la journée depuis Erevan.",
+      "sleep": "À Erevan, d'où partent toutes ces excursions.",
       "see": [
         {
           "name": "Le temple de Garni",
-          "note": "Juste à côté, la « symphonie des pierres » et ses fascinantes orgues basaltiques."
+          "note": "Un temple gréco-romain à colonnes, au-dessus des gorges de l'Azat, à une trentaine de kilomètres d'Erevan. Effondré lors d'un séisme, il a été remonté avec ses pierres d'origine."
         },
         {
           "name": "Le monastère de Gueghard",
-          "note": "Creusé à même la falaise, et classé à l'Unesco. L'ambiance y est saisissante."
+          "note": "En partie creusé dans la montagne, au fond des gorges de l'Azat, et classé à l'Unesco. Certaines églises sont entièrement taillées dans la roche."
         },
         {
           "name": "Khor Virap",
-          "note": "Le monastère planté face à l'Ararat, au milieu des vignes."
+          "note": "Le monastère planté dans la plaine de l'Ararat, au milieu des vignes et des pâturages, face au mont Ararat. Un grand lieu de pèlerinage, tout près de la frontière turque."
+        },
+        {
+          "name": "Noravank",
+          "note": "Un monastère niché dans une gorge aux falaises rouge brique. On accède à l'étage de son église par un étroit escalier de pierre accroché à la façade."
         }
       ],
       "hidden": [
         {
-          "name": "Noravank",
-          "note": "Un monastère niché au creux d'une gorge de roche rouge. Le décor coupe le souffle."
+          "name": "La symphonie des pierres",
+          "note": "Dans les gorges de Garni, des orgues basaltiques, ces colonnes de roche naturelles, que l'Arménie a proposées pour l'Unesco."
+        },
+        {
+          "name": "Areni",
+          "note": "Un village réputé pour son vin, à quelques kilomètres de Noravank, avec sa fête du vin en octobre. Une grotte voisine a livré des vestiges de vinification vieux de plus de 6 000 ans."
         }
       ],
-      "eat": "Le lavash cuit au tonir, chez l'habitant, à Garni. Tout chaud, il est irrésistible.",
-      "getAround": "Taxi ou chauffeur à la journée.",
-      "tip": "Noravank se trouve hors du Syunik. En revanche, ne pousse pas plus au sud sans avoir vérifié la carte.",
+      "eat": "Le lavash, plaqué contre la paroi brûlante du tonir, le four en terre, et un verre de vin d'Areni.",
+      "getAround": "Taxi ou chauffeur à la journée depuis Erevan. Évite de rouler de nuit : les routes de montagne sont sinueuses et souvent dégradées.",
+      "tip": "Noravank et Areni sont dans le Vayots Dzor. Plus au sud, le Syunik est déconseillé sauf raison impérative, et les zones frontalières de l'Azerbaïdjan sont formellement déconseillées.",
       "photo": {
         "src": "/images/destinations/armenie/garni-gueghard.jpg",
         "alt": "Le monastère de Khor Virap et ses vignes au pied du mont Ararat",
@@ -219,37 +233,46 @@
     },
     {
       "slug": "sevan-dilijan",
+      "index": true,
       "name": "Le lac Sevan et Dilijan",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Un grand lac d'altitude bordé de monastères, puis les forêts de ce qu'on surnomme la « Suisse arménienne ». Le grand bol d'air de ton voyage.",
-      "sleep": "Au bord du lac, puis à Dilijan.",
+      "summary": "Un grand lac d'altitude bordé de monastères, puis les forêts de Dilijan, ville thermale nichée dans son parc national. Le grand bol d'air de ton voyage.",
+      "sleep": "Au bord du lac Sevan, puis à Dilijan, au cœur du parc national.",
       "see": [
         {
           "name": "Le monastère de Sevanavank",
-          "note": "Perché sur une presqu'île, au-dessus de l'eau, face au grand lac."
+          "note": "Sur une presqu'île de la rive nord-ouest du lac, qui était une île avant la baisse du niveau de l'eau. Fondé au IXe siècle, il garde deux églises face au grand lac."
+        },
+        {
+          "name": "Le cimetière de Noratus",
+          "note": "Près de Gavar et du lac, un champ de près d'un millier de khatchkars, ces croix de pierre sculptées propres à l'Arménie."
         },
         {
           "name": "Le parc national de Dilijan",
-          "note": "Des forêts et des sentiers pour te dégourdir les jambes au grand air."
+          "note": "Un parc largement boisé, où vivent ours bruns, loups et lynx. Les sentiers sont rarement balisés en Arménie : pars avec un guide local."
         },
         {
           "name": "Les monastères de Haghartsin et Goshavank",
-          "note": "Cachés dans la forêt, hors du temps."
+          "note": "Deux monastères médiévaux près de Dilijan. À Goshavank, admire les khatchkars aux ornements fins comme de la dentelle."
         }
       ],
       "hidden": [
         {
+          "name": "La rue Sharambeyan",
+          "note": "Le vieux Dilijan restauré, avec ses ateliers d'artisans, une galerie et un musée."
+        },
+        {
           "name": "Haghpat et Sanahin",
-          "note": "Deux monastères du nord, tous deux classés à l'Unesco, pour prolonger la magie."
+          "note": "Deux monastères du nord, dans la région de Lori, au-dessus de la rivière Debed, inscrits ensemble à l'Unesco."
         }
       ],
-      "eat": "Les écrevisses et le poisson du lac.",
-      "getAround": "Marchroutka ou chauffeur.",
-      "tip": "Si tu continues vers la Géorgie, évite le tronçon Idjevan-Noyemberian et passe plutôt par Vanadzor.",
+      "eat": "Les écrevisses et le poisson du lac Sevan, qui fournit l'essentiel des prises du pays.",
+      "getAround": "Minibus depuis Erevan, ou chauffeur. L'axe M-4 relie Erevan à Dilijan.",
+      "tip": "Si tu continues vers la Géorgie, évite le tronçon Idjevan-Noyemberian, exposé à des tirs depuis l'Azerbaïdjan, et passe plutôt par Vanadzor.",
       "photo": {
         "src": "/images/destinations/armenie/sevan-dilijan.jpg",
         "alt": "Le monastère de Sevanavank au-dessus du lac Sevan, en hiver",

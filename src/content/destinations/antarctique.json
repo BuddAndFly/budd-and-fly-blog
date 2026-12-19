@@ -122,37 +122,46 @@
   "cities": [
     {
       "slug": "peninsule",
+      "index": true,
       "name": "La péninsule Antarctique",
       "nights": "5 à 6 nuits à bord",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Des baies de glace, des icebergs sculptés, des colonies de manchots et des débarquements en zodiac au pied des glaciers. C'est là que tu réalises vraiment où tu es.",
-      "sleep": "À bord du navire d'expédition.",
+      "summary": "Des baies de glace, des icebergs sculptés et des colonies de manchots, au pied des glaciers. La péninsule accueille la grande majorité des croisières en Antarctique : c'est le cœur de ton voyage.",
+      "sleep": "À bord du navire d'expédition, qui te sert à la fois d'hôtel et de point de départ pour les débarquements.",
       "see": [
         {
           "name": "Le canal Lemaire",
-          "note": "Un passage étroit qui se faufile entre des falaises de glace, au milieu des icebergs sculptés."
+          "note": "Un passage étroit entre la péninsule et l'île Booth, bordé de falaises abruptes et parsemé d'icebergs. Ses eaux abritées sont souvent calmes comme celles d'un lac."
         },
         {
           "name": "Paradise Bay",
-          "note": "Tu poses le pied sur le continent, et tu peux pagayer en kayak au milieu des icebergs. Inoubliable."
+          "note": "Sur ses rives, la base argentine Brown est posée sur le continent lui-même. Une escale prisée des navires d'expédition, avec des manchots papous et un point de vue au-dessus de la base."
         },
         {
           "name": "Port Lockroy",
-          "note": "Une ancienne base britannique devenue musée et bureau de poste. Oui, tu peux envoyer une carte postale du bout du monde."
+          "note": "Une ancienne base britannique sur l'île Goudier, devenue musée et bureau de poste pendant l'été austral. Oui, tu peux envoyer une carte postale du bout du monde."
+        },
+        {
+          "name": "Neko Harbour",
+          "note": "Une crique de la baie Andvord, sur la côte ouest de la péninsule. Les manchots papous nichent sur la colline, à l'abri des vagues soulevées par les blocs qui se détachent du glacier voisin."
         }
       ],
       "hidden": [
         {
-          "name": "Une nuit en camping sur la glace",
-          "note": "Certains opérateurs proposent une nuit sous la tente, à même la glace. Une expérience rare."
+          "name": "L'île Petermann",
+          "note": "Plus au sud, une petite île où nichent manchots papous et manchots Adélie. Le Français Jean-Baptiste Charcot y a hiverné en 1909 avec son navire, le Pourquoi-Pas."
+        },
+        {
+          "name": "L'île de Cuverville",
+          "note": "Une île rocheuse et sombre du chenal Errera, qui abrite une grande colonie de manchots papous. Elle porte le nom d'un vice-amiral français."
         }
       ],
-      "eat": "Les repas du bord.",
-      "getAround": "En zodiac depuis le navire, selon la météo.",
-      "tip": "Ici, ce sont la météo et les glaces qui décident du programme. Garde l'esprit ouvert : ça fait partie de l'aventure.",
+      "eat": "Les repas du bord, servis sur le navire entre deux sorties.",
+      "getAround": "En zodiac depuis le navire, selon la météo et les glaces. Les règles de l'IAATO limitent à 100 le nombre de personnes à terre en même temps, par petits groupes encadrés par des guides.",
+      "tip": "Ici, les glaces décident : les icebergs bouchent parfois le canal Lemaire et obligent le navire à faire le tour. Garde l'esprit ouvert, le programme peut changer.",
       "photo": {
         "src": "/images/destinations/antarctique/peninsule.jpg",
         "alt": "Des icebergs sculptés dans le canal Lemaire, sur la péninsule Antarctique",
@@ -165,32 +174,46 @@
     },
     {
       "slug": "shetland-du-sud",
+      "index": true,
       "name": "Les îles Shetland du Sud",
       "nights": "1 à 2 nuits à bord",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Le premier contact avec l'Antarctique, et quel accueil : volcans, éperons enneigés, manchots à jugulaire et éléphants de mer. Un avant-goût qui donne le frisson.",
-      "sleep": "À bord.",
+      "summary": "Le premier contact avec l'Antarctique : un volcan dont on pénètre la caldeira en bateau, des manchots à jugulaire et des éléphants de mer. L'archipel se trouve entre le passage de Drake et la péninsule.",
+      "sleep": "À bord du navire d'expédition.",
       "see": [
         {
           "name": "Deception Island",
-          "note": "Une caldeira volcanique dans laquelle on entre en bateau. Un décor saisissant."
+          "note": "La caldeira d'un volcan actif, où le navire entre par une passe étroite, le soufflet de Neptune. Dans la baie des Baleiniers, les ruines rouillées d'une ancienne station baleinière."
         },
         {
           "name": "Half Moon Island",
-          "note": "Une colonie de manchots à jugulaire, à observer sans te lasser."
+          "note": "Une petite île en croissant où niche une colonie de manchots à jugulaire. Un sentier longe la plage puis grimpe sur une colline, face aux montagnes de l'île Livingston."
         },
         {
-          "name": "Les éléphants de mer",
-          "note": "Vautrés sur les plages de galets, en pleine sieste."
+          "name": "Hannah Point",
+          "note": "Sur la côte sud de l'île Livingston, un site très prisé des croisières. Manchots papous et gorfous macaronis y nichent, et l'on y croise éléphants de mer et otaries."
+        },
+        {
+          "name": "Les îles Aitcho",
+          "note": "Un petit groupe d'îles souvent visité par les croisières pendant l'été austral. Manchots à jugulaire et manchots papous y nichent, et des éléphants de mer fréquentent les plages."
         }
       ],
-      "hidden": [],
+      "hidden": [
+        {
+          "name": "L'île de l'Éléphant",
+          "note": "Au bout de l'archipel, la pointe Wild, où les hommes de Shackleton ont attendu les secours. Un buste du capitaine Pardo, qui les a sauvés, y est installé. L'île n'offre aucun mouillage sûr."
+        },
+        {
+          "name": "L'île du Roi-George",
+          "note": "La grande île de l'archipel, où dix pays entretiennent des bases scientifiques. La base chilienne Frei fonctionne comme un petit village permanent, avec maisons, banque et poste."
+        }
+      ],
       "eat": "Les repas du bord.",
-      "getAround": "En zodiac.",
-      "tip": "Garde 5 mètres entre toi et les animaux, c'est la règle de l'IAATO, même quand un manchot curieux s'approche.",
+      "getAround": "En zodiac depuis le navire, puis à pied, à terre, par petits groupes encadrés par des guides.",
+      "tip": "Garde au moins 5 mètres entre toi et les manchots ou les phoques, c'est la règle de l'IAATO, même quand un animal curieux s'approche.",
       "photo": {
         "src": "/images/destinations/antarctique/shetland-du-sud.jpg",
         "alt": "Des manchots au pied d'un éperon rocheux enneigé, dans les îles Shetland du Sud",
@@ -203,31 +226,45 @@
     },
     {
       "slug": "ushuaia-drake",
+      "index": true,
       "name": "Ushuaia et le passage de Drake",
       "nights": "1 à 2 nuits à Ushuaia, 2 jours en mer",
       "for": [
         "tous"
       ],
-      "summary": "D'abord la ville du bout du monde, entre glaciers et sommets enneigés, puis la traversée mythique de la mer la plus agitée du globe. Accroche-toi, ça fait partie de la légende.",
-      "sleep": "À Ushuaia, avant l'embarquement.",
+      "summary": "D'abord Ushuaia, entre montagnes et canal Beagle, port de départ de la plupart des croisières vers l'Antarctique. Puis la traversée du passage de Drake, réputé pour être l'une des mers les plus redoutables.",
+      "sleep": "À Ushuaia, avant l'embarquement, dans la ville posée au bord de sa baie, entre les montagnes et le canal Beagle.",
       "see": [
         {
           "name": "Le parc national de la Terre de Feu",
-          "note": "Des sentiers au bord du canal Beagle, face aux sommets."
+          "note": "À une dizaine de kilomètres de la ville, des forêts, des lacs et le sentier côtier qui relie la baie Ensenada à la baie Lapataia, au bord du canal Beagle."
         },
         {
-          "name": "Le canal Beagle",
-          "note": "Lions de mer et cormorans au programme, entre les glaciers."
+          "name": "Le canal Beagle et le phare des Éclaireurs",
+          "note": "En bateau depuis le port, tu longes des îlots où vivent oiseaux, manchots et phoques, jusqu'au phare rouge et blanc des Éclaireurs, souvent appelé à tort phare du bout du monde."
         },
         {
-          "name": "Les albatros du passage de Drake",
-          "note": "Ils planent dans le sillage du navire pendant la traversée."
+          "name": "Le train du bout du monde",
+          "note": "L'ancien train des bagnards, construit pour le pénitencier, est devenu un train touristique à vapeur. Il remonte la vallée du Pipo jusqu'au parc national."
+        },
+        {
+          "name": "Le passage de Drake",
+          "note": "La traversée entre l'Amérique du Sud et l'Antarctique. Baleines, dauphins, pétrels et albatros fréquentent ces eaux : ouvre l'œil depuis le pont."
         }
       ],
-      "hidden": [],
-      "eat": "Le centolla (crabe royal), à goûter à Ushuaia.",
-      "getAround": "Vol vers Ushuaia, embarquement au port.",
-      "tip": "Arrive à Ushuaia au moins un jour avant le départ : si ton vol a du retard, le navire, lui, ne t'attendra pas.",
+      "hidden": [
+        {
+          "name": "L'ancien bagne d'Ushuaia",
+          "note": "La prison autour de laquelle la ville s'est construite, fermée en 1947. Elle abrite aujourd'hui le musée maritime d'Ushuaia."
+        },
+        {
+          "name": "Le glacier Martial",
+          "note": "Au-dessus de la ville, des sentiers partent des dernières maisons jusqu'au pied de ce petit glacier, qui a beaucoup reculé en un siècle."
+        }
+      ],
+      "eat": "La centolla, le crabe royal du Sud, pêchée dans la baie d'Ushuaia et le canal Beagle.",
+      "getAround": "Vol vers l'aéroport d'Ushuaia depuis Buenos Aires ou El Calafate, puis embarquement au port. Pour le parc national, la route ou le train du bout du monde.",
+      "tip": "Les cendres des volcans andins perturbent parfois les vols vers le sud de l'Argentine : arrive à Ushuaia au moins un jour avant l'embarquement.",
       "photo": {
         "src": "/images/destinations/antarctique/ushuaia-drake.jpg",
         "alt": "Glaciers et sommets enneigés au bord du canal Beagle, près d'Ushuaia",
