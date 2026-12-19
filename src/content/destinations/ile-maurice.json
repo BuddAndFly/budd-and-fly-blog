@@ -22,6 +22,31 @@
     }
   },
   "summary": "Lagons, montagnes du sud-ouest et culture à la fois créole, indienne et chinoise : l'île Maurice se découvre en voiture, à ton rythme. Vise la période d'avril à décembre, car de novembre à avril, c'est la saison chaude et cyclonique. Pas de visa pour moins de 3 mois, avec un passeport valable pendant le séjour et un billet retour. Le pays est en vigilance normale.",
+  "intro": [
+    "L'île Maurice, ce sont des lagons, des montagnes au sud-ouest et une culture à la fois créole, indienne et chinoise. Au sud-ouest, les cocotiers poussent au pied de la montagne du Morne, non loin de la terre des sept couleurs de Chamarel. Au nord, la côte la plus animée alterne jardin botanique, petite église au toit rouge et îlots au large. À l'est, de longues plages de sable blanc bordent un lagon turquoise abrité par le récif.",
+    "Vise la période d'avril à décembre : de novembre à avril, c'est la saison chaude et cyclonique. Le cyclone est d'ailleurs le principal risque d'un pays par ailleurs en vigilance normale. Côté papiers, pas de visa pour moins de 3 mois : un tampon est apposé à l'arrivée, sur présentation d'un passeport valide pour tout le séjour et d'un billet retour.",
+    "L'île se découvre en voiture, à ton rythme. Pour un premier voyage, compte dix jours pour en faire le tour : le sud-ouest, puis le nord, puis l'est avant de rejoindre l'aéroport. Ce guide te donne, pour chaque coin de l'île, les lieux à voir et les infos pratiques pour dormir, manger et circuler."
+  ],
+  "whenIntro": "À l'île Maurice, la saison chaude et cyclonique court de novembre à avril. D'avril à décembre, le temps est plus doux et plus sec : c'est la période à viser.",
+  "seasons": [
+    {
+      "title": "La saison chaude, de janvier à mars",
+      "text": "Janvier est chaud et humide, avec un risque de cyclone. Février marque le pic de la saison cyclonique : c'est le mois le moins conseillé. En mars, il fait toujours chaud et les cyclones restent possibles. Si tu pars à cette période, suis la météo et respecte strictement le système d'alerte."
+    },
+    {
+      "title": "Le retour du sec, d'avril à juin",
+      "text": "Avril marque la fin de la saison chaude. En mai, le temps devient doux et sec. Juin ouvre l'hiver austral : frais le soir, c'est le moment idéal pour la randonnée, au Morne Brabant ou dans les gorges de Rivière Noire."
+    },
+    {
+      "title": "Vent et soleil, de juillet à septembre",
+      "text": "En juillet et en août, la côte ouest est abritée, tandis que le vent souffle à l'est : c'est le temps du kitesurf. Septembre est sec et ensoleillé. Toute cette période fait partie de la meilleure saison, qui court d'avril à décembre."
+    },
+    {
+      "title": "La fin d'année, d'octobre à décembre",
+      "text": "Octobre est excellent. En novembre, il fait chaud, et les fortes chaleurs commencent. Décembre reste chaud et marque le début de la saison cyclonique : de novembre à avril, c'est le principal risque du pays, alors garde un œil sur la météo."
+    }
+  ],
+  "stepsIntro": "Trois étapes pour faire le tour de l'île en voiture : le sud-ouest et ses montagnes, le nord et son animation, puis l'est et son lagon.",
   "essentials": {
     "bestPeriod": "Avril à décembre",
     "languages": "Créole mauricien, français et anglais",
@@ -129,6 +154,11 @@
         "avantgardiste"
       ],
       "summary": "Des cocotiers au pied de la montagne du Morne, la terre des sept couleurs et les gorges de Rivière Noire. Le coin le plus spectaculaire de l'île, à notre avis.",
+      "story": [
+        "Des cocotiers au pied de la montagne du Morne, la terre des sept couleurs et les gorges de Rivière Noire : à notre avis, c'est le coin le plus spectaculaire de l'île. Commence par le Morne Brabant, une randonnée sur un lieu de mémoire du marronnage, classé à l'Unesco, avec la mer à tes pieds.",
+        "À Chamarel, la terre des sept couleurs offre des teintes étonnantes, sans oublier la cascade juste à côté. Le parc national des gorges de Rivière Noire, lui, garde de la forêt endémique et des belvédères où le regard plonge dans les gorges.",
+        "Pour changer de décor, quitte un moment la montagne : depuis La Gaulette, on file en bateau jusqu'à l'île aux Bénitiers, pour une échappée sur le lagon."
+      ],
       "sleep": "À La Gaulette ou Flic en Flac.",
       "see": [
         {
@@ -172,6 +202,10 @@
         "tous"
       ],
       "summary": "La côte la plus animée, avec son jardin botanique, sa petite église au toit rouge et ses îlots au large. Parfaite pour alterner balades, sorties en mer et soirées.",
+      "story": [
+        "Changement d'ambiance sur la côte la plus animée de l'île, parfaite pour alterner balades, sorties en mer et soirées. Au jardin de Pamplemousses, la promenade se fait au calme dans la verdure, entre nénuphars géants et palmiers. Au Cap Malheureux, la petite église au toit rouge fait face aux îlots : la carte postale.",
+        "Ces îlots du nord, Gabriel, Plate et les autres, on les rejoint en catamaran, le vent dans les voiles. Et pour l'effervescence, fais un détour par Port-Louis, pour son marché central et les ruelles de son quartier chinois."
+      ],
       "sleep": "À Grand Baie ou Trou aux Biches.",
       "see": [
         {
@@ -215,6 +249,10 @@
         "tous"
       ],
       "summary": "De longues plages de sable blanc et un lagon turquoise abrité par le récif, avec l'île aux Cerfs au large. Tu sors la serviette ?",
+      "story": [
+        "De longues plages de sable blanc et un lagon turquoise abrité par le récif, avec l'île aux Cerfs au large : tu sors la serviette ? Pour rejoindre l'île aux Cerfs et son lagon turquoise, prends le bateau depuis Trou d'Eau Douce.",
+        "Sur la terre ferme, la plage de Belle Mare, l'une des plus longues de l'île, se prête aux grandes balades au bord de l'eau. Et pour une jolie petite aventure, remonte la rivière en bateau jusqu'à la cascade de GRSE."
+      ],
       "sleep": "À Belle Mare ou Trou d'Eau Douce.",
       "see": [
         {
