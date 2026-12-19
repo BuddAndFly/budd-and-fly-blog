@@ -23,7 +23,7 @@
   },
   "summary": "Les Maldives, c'est de décembre à avril, pendant la saison sèche. Le visa de 30 jours est gratuit à l'arrivée, avec un passeport valable 6 mois après le séjour, un billet retour et une réservation d'hébergement. Tout le pays est en vigilance renforcée. Et bonne nouvelle : depuis l'ouverture des guesthouses sur les îles locales, tu peux y aller sans le budget d'un resort.",
   "intro": [
-    "Les Maldives, ce sont des cocotiers penchés sur l'eau turquoise, des bancs de sable posés au milieu du lagon et des raies et tortues qui nagent tout près des plages. Mais c'est aussi Malé, capitale minuscule et dense, avec sa vieille mosquée de corail et son marché aux poissons animé. Et, pour finir en beauté, une île entière pour un seul hôtel, avec une jetée vers ta villa sur pilotis.",
+    "Les Maldives, ce sont des îles nées du corail, des récifs où croisent raies et tortues marines, et des îles habitées où dormir en guesthouse. Mais c'est aussi Malé, capitale minuscule et dense, avec sa vieille mosquée de corail et son marché aux poissons. Et, pour finir en beauté, une île entière pour un seul hôtel, entourée de récifs.",
     "La meilleure période va de décembre à avril, pendant la saison sèche. Le visa de 30 jours est délivré gratuitement à l'arrivée, avec un passeport valable 6 mois après la fin du séjour, un billet de départ et une réservation d'hôtel. Tout le pays est en vigilance renforcée : tiens-toi à l'écart des rassemblements politiques ou religieux, et reste attentif à Malé, où des gangs sont présents.",
     "Bonne nouvelle : depuis l'ouverture des guesthouses sur les îles locales, tu peux y aller sans le budget d'un resort. En dix jours, tu passes par Malé, tu vis six jours sur une île locale comme Maafushi ou Ukulhas, puis tu termines par quelques nuits en resort. Ce guide t'aide à composer ce mélange, île par île."
   ],
@@ -144,41 +144,51 @@
   "cities": [
     {
       "slug": "iles-locales",
+      "index": true,
       "name": "Les îles locales (Maafushi, Thoddoo, Ukulhas)",
       "nights": "6 à 8 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Un cocotier penché sur l'eau turquoise, une guesthouse au cœur du village et des « bikini beaches » pour se baigner. Les Maldives à petit budget, au plus près de la vie des îles : on adore l'idée.",
+      "summary": "Depuis l'ouverture des guesthouses, tu peux dormir sur une île habitée, au milieu des Maldiviens. Maafushi, Ukulhas, Rasdhoo ou Thoddoo : les Maldives à petit budget, au plus près de la vie des îles.",
       "story": [
-        "Un cocotier penché sur l'eau turquoise, une guesthouse au cœur du village et des « bikini beaches » pour se baigner : voilà les Maldives à petit budget, au plus près de la vie des îles. On adore l'idée. Le jour, pars une demi-journée en excursion sur les bancs de sable, ces langues de sable posées au milieu du lagon. Le snorkeling, lui, se fait depuis certaines plages : raies et tortues nagent tout près, et tu n'as même pas besoin de bateau.",
-        "Prends aussi le temps de la vie de village. La mosquée, l'école, le port de pêche : un aperçu sincère du quotidien des îles. Et pour changer d'horizon, file à Thoddoo, île agricole entre plantations de pastèques et de papayes. Une autre facette des Maldives."
+        "Depuis l'ouverture des guesthouses, tu peux dormir sur une île habitée, au milieu des Maldiviens : les Maldives à petit budget, au plus près de la vie des îles. Point de départ facile, Maafushi, dans l'atoll de Kaafu au sud de Malé, est reliée par ferry et compte le plus de guesthouses du pays. Les clients des îles-hôtels voisines y passent en excursion.",
+        "Ukulhas, elle, est un îlot ovale et plat de sable corallien. Première île du pays à gérer ses déchets de façon systématique, elle sert de modèle pour l'environnement. Rasdhoo, seule île habitée d'un petit atoll naturel, se rejoint en ferry ou en speedboat. Et Thoddoo vit de ses champs : premier producteur de pastèques du pays, elle cultive aussi légumes et papayes.",
+        "Sur une partie de Thoddoo, des ruines bouddhiques rappellent le passé des Maldives avant l'islam : une tête de Bouddha en corail y a été trouvée. Et si tu pousses jusqu'à l'atoll de Baa, réserve de biosphère de l'Unesco, Dharavandhoo a son aéroport. Ses eaux, dont la baie de Hanifaru, accueillent raies manta et requins-baleines."
       ],
       "sleep": "En guesthouse, au cœur de l'île habitée.",
       "see": [
         {
-          "name": "Les bancs de sable",
-          "note": "Une demi-journée en excursion sur ces langues de sable posées au milieu du lagon."
+          "name": "Maafushi",
+          "note": "Dans l'atoll de Kaafu, au sud de Malé, et reliée par ferry : l'île habitée qui compte le plus de guesthouses du pays. Les clients des îles-hôtels voisines y passent en excursion."
         },
         {
-          "name": "Le snorkeling avec raies et tortues",
-          "note": "Raies et tortues nagent tout près de certaines plages : tu n'as même pas besoin de bateau."
+          "name": "Ukulhas",
+          "note": "Un îlot ovale et plat de sable corallien, au nord de l'atoll d'Alif Alif. Première île du pays à gérer ses déchets de façon systématique, c'est un modèle pour l'environnement."
         },
         {
-          "name": "La vie de village",
-          "note": "La mosquée, l'école, le port de pêche : un aperçu sincère du quotidien des îles."
+          "name": "Rasdhoo",
+          "note": "La seule île habitée d'un petit atoll naturel du même nom, reliée à Malé par ferry ou par speedboat. Plusieurs guesthouses y accueillent les voyageurs."
+        },
+        {
+          "name": "Thoddoo",
+          "note": "Une île agricole de l'atoll d'Alif Alif, premier producteur de pastèques du pays, entre cultures de légumes et de papayes."
         }
       ],
       "hidden": [
         {
-          "name": "Thoddoo",
-          "note": "Une île agricole, entre plantations de pastèques et de papayes : une autre facette des Maldives."
+          "name": "Les ruines bouddhiques de Thoddoo",
+          "note": "Sur une partie de l'île, des vestiges bouddhiques rappellent le passé des Maldives avant l'islam. Une tête de Bouddha en corail y a été trouvée."
+        },
+        {
+          "name": "Dharavandhoo",
+          "note": "Une île habitée de l'atoll de Baa, réserve de biosphère de l'Unesco, avec son aéroport. Ses eaux, dont la baie de Hanifaru, accueillent raies manta et requins-baleines."
         }
       ],
-      "eat": "Le mas huni (thon, coco, oignon) pour bien commencer la journée, et le garudhiya, une soupe de poisson réconfortante.",
-      "getAround": "Ferries publics bon marché, ou speedboats pour aller plus vite.",
-      "tip": "Sur les îles locales, l'alcool est interdit et le maillot de bain se porte uniquement sur les plages dédiées.",
+      "eat": "Le mas huni au petit déjeuner (poisson, coco, oignon et piment) avec le roshi, une galette à la noix de coco, puis le garudhiya, bouillon de thon et plat national.",
+      "getAround": "Ferries publics entre les îles habitées, ou speedboats, plus rapides, pour les courtes distances. Pour un atoll lointain comme Baa, avion depuis Malé.",
+      "tip": "Sur les îles habitées, l'alcool est interdit. Renseigne-toi sur la baignade en maillot, surtout pour les femmes, et ne bois ni ne fume en public pendant le ramadan.",
       "photo": {
         "src": "/images/destinations/maldives/iles-locales.jpg",
         "alt": "Un cocotier penché au-dessus de l'eau turquoise sur une plage de Maafushi",
@@ -191,35 +201,50 @@
     },
     {
       "slug": "male",
+      "index": true,
       "name": "Malé",
       "nights": "1 nuit",
       "for": [
         "technofluenceur"
       ],
-      "summary": "Une capitale minuscule et dense, posée au milieu de l'océan, avec sa vieille mosquée de corail et son marché aux poissons animé. Une escale pleine de vie entre deux lagons.",
+      "summary": "Une capitale minuscule et très dense, avec sa vieille mosquée de corail, son parc du Sultan et son marché aux poissons. Une escale pleine de vie entre deux lagons.",
       "story": [
-        "Posée au milieu de l'océan, Malé est une capitale minuscule et dense, pleine de vie, à glisser entre deux lagons. Commence par la vieille mosquée du Vendredi, bâtie en blocs de corail sculptés. Approche-toi pour en détailler les motifs.",
-        "En fin de journée, descends au marché aux poissons, animé, pour voir les thoniers rentrer au port. Et quand la ville devient trop dense, le parc du Sultan offre un petit îlot de verdure et d'ombre en pleine ville."
+        "Minuscule et très dense, la capitale se glisse entre deux lagons. Commence par la vieille mosquée du Vendredi, achevée au XVIIe siècle en blocs de corail : à l'intérieur, boiseries sculptées et laques. Dehors, son minaret rond, bleu et blanc, se dresse au milieu d'un cimetière aux stèles de corail sculptées.",
+        "Le parc du Sultan, jardin public près de la grande mosquée, occupe le site de l'ancien palais royal. Le musée national y expose trônes, ombrelles royales, costumes, pièces et armes du temps des sultans. Plus récente, la grande mosquée du Vendredi brille de sa coupole dorée, en réalité en aluminium. Et comme la pêche compte beaucoup ici, fais un tour au marché aux poissons.",
+        "En face de la vieille mosquée, le Medhu Ziyaaraiy abrite la tombe d'Abu al-Barakat, à qui l'on attribue la conversion du roi des Maldives à l'islam, avec Muliaage, la résidence du président, tout près. Pour souffler, prends le ferry qui tourne jour et nuit vers Villimalé : ancienne île-hôtel devenue résidentielle, elle attire les habitants de Malé le week-end, pour sa plage publique."
       ],
-      "sleep": "À Malé ou à Hulhumalé, tout près de l'aéroport.",
+      "sleep": "À Malé, ou à Hulhumalé, île artificielle reliée par la route à l'aéroport de Hulhulé et par bus à la capitale.",
       "see": [
         {
           "name": "La vieille mosquée du Vendredi",
-          "note": "Bâtie en blocs de corail sculptés : approche-toi pour en détailler les motifs."
+          "note": "Achevée au XVIIe siècle en blocs de corail, avec boiseries sculptées et laques. Son minaret rond, bleu et blanc, se dresse dans un cimetière aux stèles de corail sculptées."
+        },
+        {
+          "name": "Le parc du Sultan et le musée national",
+          "note": "Un jardin public sur le site de l'ancien palais royal. Le musée national y expose trônes, ombrelles royales, costumes, pièces et armes du temps des sultans."
+        },
+        {
+          "name": "La grande mosquée du Vendredi",
+          "note": "Construite dans les années quatre-vingt, avec sa coupole dorée, en réalité en aluminium, et une immense salle de prière. C'est l'un des lieux les plus visités de Malé."
         },
         {
           "name": "Le marché aux poissons",
-          "note": "Viens en fin de journée pour voir les thoniers rentrer au port."
-        },
-        {
-          "name": "Le parc du Sultan",
-          "note": "Un petit îlot de verdure et d'ombre en pleine ville."
+          "note": "La pêche compte beaucoup à Malé, et son marché aux poissons fait partie des lieux à voir dans la capitale."
         }
       ],
-      "hidden": [],
-      "eat": "Les « short eats », ces petites bouchées salées qu'on picore dans les cafés locaux.",
-      "getAround": "À pied ou en taxi.",
-      "tip": "En ville, prévois une tenue couvrante.",
+      "hidden": [
+        {
+          "name": "Le Medhu Ziyaaraiy",
+          "note": "En face de la vieille mosquée, ce mausolée abrite la tombe d'Abu al-Barakat, à qui l'on attribue la conversion du roi des Maldives à l'islam. Muliaage, la résidence du président, est tout près."
+        },
+        {
+          "name": "Villimalé",
+          "note": "Une île voisine reliée par un ferry qui tourne jour et nuit, ancienne île-hôtel devenue résidentielle. Les habitants de Malé y viennent le week-end, pour sa plage publique."
+        }
+      ],
+      "eat": "Les hedhikaa, ces « short eats » à base de thon : gulha, boulettes frites au thon, à la coco et au piment, souvent servies avec un thé chaud, bajiyaa ou masroshi.",
+      "getAround": "À pied dans les rues étroites, où les deux-roues sont nombreux, ou en taxi. Le pont Sinamalé file vers l'aéroport et Hulhumalé, et un ferry rejoint Villimalé.",
+      "tip": "Une tenue correcte est exigée dans les mosquées, et évite de les filmer ou de les photographier. Des gangs sont présents à Malé : garde l'œil ouvert en ville.",
       "photo": {
         "src": "/images/destinations/maldives/male.jpg",
         "alt": "L'île de Malé, entièrement bâtie, vue du ciel au milieu de l'océan",
@@ -232,36 +257,51 @@
     },
     {
       "slug": "resort",
+      "index": true,
       "name": "Une île-hôtel (resort)",
       "nights": "2 à 4 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une île entière pour un seul hôtel : une jetée vers ta villa sur pilotis, un récif privé et un calme absolu. Le rêve, tout simplement, à offrir à la fin du voyage.",
+      "summary": "Une île entière pour un seul hôtel, entourée de récifs de corail, pour plus d'intimité. Le rêve à t'offrir en fin de voyage, après quelques jours sur une île locale.",
       "story": [
-        "Une île entière pour un seul hôtel : une jetée vers ta villa sur pilotis, un récif privé et un calme absolu. Le rêve, tout simplement, à t'offrir à la fin du voyage. Le récif maison commence au pied de ta villa : tu enfiles ton masque et tu plonges directement.",
-        "Pour nager aux côtés des requins-baleines, la plongée se passe dans l'atoll d'Ari. Et le soir, embarque sur un dhoni, le bateau traditionnel, pour regarder le soleil plonger dans l'océan."
+        "Une île entière pour un seul hôtel : c'est le principe, pour plus d'intimité, et le rêve à t'offrir en fin de voyage. Tout autour, les récifs coralliens rappellent que ces îles sont nées de la croissance du corail. Poissons de récif, murènes, raies et requins à pointe noire y vivent.",
+        "La plongée est l'activité touristique la plus populaire du pays, et les îles-hôtels partent en dhoni, le bateau traditionnel aujourd'hui motorisé, bas sur l'eau et pratique pour plonger. Trois espèces de tortues marines fréquentent l'archipel, et les tortues vertes et imbriquées viennent pondre sur ses plages. Raies pastenagues, raies aigles, raies manta, baleines et dauphins complètent la liste.",
+        "Plus rare encore, la réserve marine du sud de l'atoll d'Ari, de Rangali au récif de Dhigurah, est l'un des seuls endroits au monde où les requins-baleines vivent toute l'année. Et à terre, lève les yeux : deux espèces de roussettes, ces grandes chauves-souris, sont originaires de l'archipel."
       ],
-      "sleep": "Dans le resort choisi, souvent en pension complète.",
+      "sleep": "Sur l'île-hôtel choisie : un seul hôtel y occupe toute l'île, pour plus d'intimité.",
       "see": [
         {
-          "name": "Le récif maison",
-          "note": "Tu enfiles ton masque et tu plonges directement depuis ta villa."
+          "name": "Les récifs coralliens",
+          "note": "Les îles elles-mêmes sont nées de la croissance du corail. Autour, poissons de récif, murènes, raies et requins à pointe noire."
         },
         {
-          "name": "Une plongée avec les requins-baleines",
-          "note": "Nager aux côtés des requins-baleines, ça se passe dans l'atoll d'Ari."
+          "name": "La plongée en dhoni",
+          "note": "L'activité touristique la plus populaire du pays. Les îles-hôtels plongent depuis des dhonis à moteur, le bateau traditionnel, bas sur l'eau et pratique pour s'immerger."
         },
         {
-          "name": "Le coucher du soleil en dhoni",
-          "note": "Le soleil qui plonge dans l'océan, à bord d'un bateau traditionnel."
+          "name": "Les tortues marines",
+          "note": "Trois espèces de tortues marines fréquentent l'archipel, et les tortues vertes et imbriquées viennent pondre sur ses plages."
+        },
+        {
+          "name": "Les raies et les dauphins",
+          "note": "Raies pastenagues, raies aigles et raies manta, mais aussi plusieurs espèces de baleines et de dauphins, croisent dans les eaux de l'archipel."
         }
       ],
-      "hidden": [],
-      "eat": "Les restaurants du resort, sans quitter ton île.",
-      "getAround": "Speedboat ou hydravion depuis l'aéroport.",
-      "tip": "Pour équilibrer le budget, combine quelques nuits en resort avec un séjour sur une île locale.",
+      "hidden": [
+        {
+          "name": "Les requins-baleines du sud d'Ari",
+          "note": "Dans la réserve marine du sud de l'atoll d'Ari, de Rangali au récif de Dhigurah : l'un des seuls endroits au monde où ils vivent toute l'année."
+        },
+        {
+          "name": "Les roussettes",
+          "note": "Lève les yeux : deux espèces de ces grandes chauves-souris sont originaires de l'archipel."
+        }
+      ],
+      "eat": "Les restaurants de l'île-hôtel, les seuls endroits du pays où l'alcool est servi : il est interdit à Malé et sur les îles habitées.",
+      "getAround": "Depuis l'aéroport Velana, sur l'île de Hulhulé : speedboat pour les îles proches, hydravion ou avion vers les atolls plus lointains.",
+      "tip": "Même sur une île-hôtel, évite de te baigner sans personne autour, les courants peuvent être forts. En plongée, vérifie le sérieux du club et attends assez avant l'avion.",
       "photo": {
         "src": "/images/destinations/maldives/resort.jpg",
         "alt": "Une jetée menant aux villas sur pilotis au-dessus du lagon, aux Maldives",

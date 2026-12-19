@@ -39,7 +39,7 @@
     },
     {
       "title": "L'été, en juillet et août",
-      "text": "Juillet est très chaud et fréquenté, avec des plages bondées. Août marque le pic de chaleur et de fréquentation. C'est aussi la saison des fêtes de village, avec processions, fanfares et feux d'artifice. Au lagon bleu de Comino, le nombre de visiteurs est limité en saison : réserve."
+      "text": "Juillet est très chaud et fréquenté, avec des plages bondées. Août marque le pic de chaleur et de fréquentation. C'est aussi la saison des fêtes de village, avec processions, fanfares et feux d'artifice."
     },
     {
       "title": "L'automne, en septembre et octobre",
@@ -151,42 +151,51 @@
   "cities": [
     {
       "slug": "la-valette",
+      "index": true,
       "name": "La Valette",
       "nights": "3 nuits",
       "for": [
         "technofluenceur",
         "tous"
       ],
-      "summary": "La plus petite capitale de l'Union européenne, toute baroque, bâtie par les chevaliers de l'ordre de Malte : balcons colorés, escaliers, chaque rue est un décor. Le camp de base idéal pour rayonner sur l'île.",
+      "summary": "La plus petite capitale de l'Union européenne, toute baroque, bâtie par les chevaliers de l'ordre de Malte et classée à l'Unesco. Le camp de base idéal pour rayonner sur l'île.",
       "story": [
-        "La plus petite capitale de l'Union européenne est toute baroque, bâtie par les chevaliers de l'ordre de Malte. Balcons colorés, escaliers : chaque rue est un décor. Pousse la porte de la cocathédrale Saint-Jean, à l'intérieur entièrement doré, pour ses deux tableaux du Caravage. On reste bouche bée.",
-        "Monte ensuite aux jardins de la Haute-Barrakka : le Grand Port s'étale sous tes yeux et, à midi, le canon tonne. Au palais des Grands Maîtres, ne manque pas l'armurerie. La ville est le camp de base idéal pour rayonner sur l'île.",
-        "Plus rare, l'hypogée de Ħal Saflieni est une nécropole néolithique creusée sous terre, mystérieuse. Les visites sont très limitées : réserve des mois à l'avance si tu veux la voir."
+        "Toute baroque, bâtie par les chevaliers de l'ordre de Malte, la plus petite capitale de l'Union européenne est classée à l'Unesco. Pousse la porte de la cocathédrale Saint-Jean, ancienne église conventuelle de l'Ordre. Son intérieur très orné, décoré par Mattia Preti, garde des pierres tombales de marbre dans la nef et deux tableaux du Caravage.",
+        "Monte ensuite aux jardins de la Haute-Barrakka : depuis le bastion, la vue embrasse le Grand Port et les Trois Cités, et la batterie du Salut tire ses coups de canon en contrebas. Le palais des Grands Maîtres, bureau du président, ouvre ses salles d'apparat et son armurerie. À la pointe de la péninsule, le fort Saint-Elme, celui du Grand Siège, abrite le musée national de la Guerre et accueille les parades In Guardia.",
+        "Hors de la ville, deux sites néolithiques classés à l'Unesco t'attendent. À Paola, l'hypogée de Ħal Saflieni est une nécropole creusée sur trois niveaux sous terre : les entrées sont limitées, réserve en ligne des mois à l'avance. À Tarxien, les temples gardent leurs spirales et leurs animaux sculptés en relief."
       ],
       "sleep": "Dans la ville même pour le charme, ou à Sliema pour la mer et les ferries.",
       "see": [
         {
           "name": "La cocathédrale Saint-Jean",
-          "note": "Un intérieur entièrement doré et deux tableaux du Caravage. On reste bouche bée."
+          "note": "L'ancienne église conventuelle des chevaliers : intérieur baroque très orné, décoré par Mattia Preti, pierres tombales de marbre dans la nef et deux tableaux du Caravage."
         },
         {
           "name": "Les jardins de la Haute-Barrakka",
-          "note": "Le Grand Port s'étale sous tes yeux et, à midi, le canon tonne."
+          "note": "Depuis le bastion, la vue embrasse le Grand Port et les Trois Cités. En contrebas, la batterie du Salut tire chaque jour ses coups de canon, dont celui de midi."
         },
         {
           "name": "Le palais des Grands Maîtres",
-          "note": "Ne manque pas son armurerie."
+          "note": "Il abrite le bureau du président de Malte. Ses salles d'apparat et son armurerie, ouverte au public depuis le XIXe siècle, se visitent."
+        },
+        {
+          "name": "Le fort Saint-Elme",
+          "note": "À la pointe de la péninsule, le fort du Grand Siège de 1565 abrite le musée national de la Guerre et accueille les parades militaires In Guardia."
         }
       ],
       "hidden": [
         {
           "name": "L'hypogée de Ħal Saflieni",
-          "note": "Une nécropole néolithique creusée sous terre, mystérieuse et rare. Les visites sont très limitées : réserve des mois à l'avance."
+          "note": "À Paola, une nécropole néolithique creusée sur trois niveaux sous terre, classée à l'Unesco. Les entrées sont limitées chaque jour : réserve en ligne, des mois à l'avance."
+        },
+        {
+          "name": "Les temples de Tarxien",
+          "note": "À Tarxien, des temples mégalithiques classés à l'Unesco, ornés de spirales et d'animaux sculptés en relief, protégés sous de grands auvents."
         }
       ],
-      "eat": "Les pastizzi, feuilletés croustillants à la ricotta ou aux pois, et le lapin mijoté, le plat national.",
-      "getAround": "À pied ; ferries vers Sliema et les Trois Cités ; bus pour toute l'île.",
-      "tip": "Ça monte, ça descend, il y a des escaliers partout : de bonnes chaussures, sinon rien.",
+      "eat": "Les pastizzi, feuilletés à la ricotta ou aux petits pois au curry, et le stuffat tal-fenek, le lapin mijoté souvent présenté comme le plat national.",
+      "getAround": "À pied dans la ville ; ferries vers Sliema et les Trois Cités ; bus pour toute l'île, dont la plupart partent du terminus de La Valette.",
+      "tip": "Des pickpockets agissent dans les lieux touristiques, les boutiques et les marchés de La Valette : laisse tes papiers en lieu sûr et sors avec une copie.",
       "photo": {
         "src": "/images/destinations/malte/la-valette.jpg",
         "alt": "Les balcons colorés de La Valette",
@@ -199,35 +208,50 @@
     },
     {
       "slug": "trois-cites",
+      "index": true,
       "name": "Les Trois Cités",
       "nights": "Une demi-journée ou 1 nuit",
       "for": [
         "souvenirs"
       ],
-      "summary": "Birgu, Senglea et Cospicua font face à La Valette : plus anciennes, plus calmes et très authentiques, avec leurs ruelles où le temps ralentit. Une échappée paisible, à une courte traversée de la capitale.",
+      "summary": "Birgu, Senglea et Cospicua font face à La Valette, de l'autre côté du Grand Port : c'est depuis Birgu que les chevaliers ont tenu le Grand Siège. Une échappée plus calme, à une courte traversée de la capitale.",
       "story": [
-        "Juste en face de La Valette, Birgu, Senglea et Cospicua sont plus anciennes, plus calmes et très authentiques. À une courte traversée de la capitale, leurs ruelles font ralentir le temps. À la pointe de Birgu, face à la mer, se dresse le fort Saint-Ange, la forteresse des chevaliers.",
-        "Laisse-toi ensuite porter dans les ruelles de Birgu, entre balcons colorés et petites places où l'on s'attarde : ici, on flâne sans compter. À Senglea, monte à la vigie du jardin : La Valette s'offre tout entière, de l'autre côté de l'eau."
+        "De l'autre côté du Grand Port, face à La Valette, Birgu, Senglea et Cospicua offrent une échappée plus calme, à une courte traversée. Tout commence au fort Saint-Ange, au centre du port, à la pointe de Birgu : c'était le quartier général des chevaliers pendant le Grand Siège de 1565.",
+        "Dans les ruelles de Birgu, tu passes devant les auberges des chevaliers, dont celle d'Angleterre devenue bibliothèque, et devant l'église Saint-Laurent, ancienne église conventuelle de l'Ordre. Le palais de l'Inquisiteur, siège de l'Inquisition avec son tribunal et ses prisons, abrite aujourd'hui le musée national d'ethnographie. À Senglea, file au jardin de la Gardjola, sur l'éperon face à La Valette, avec sa guérite de guet reconstruite.",
+        "Pour souffler, longe le front de mer rénové de Birgu, au bord de la marina, devant l'ancien palais du général des galères. Plus loin, à Kalkara, le fort Rinella, batterie de l'époque victorienne devenue musée en plein air, garde son canon Armstrong de cent tonnes : des guides en soldats britanniques y font des démonstrations."
       ],
       "sleep": "Dans une maison d'hôtes de Birgu, pour vivre au rythme du village.",
       "see": [
         {
           "name": "Le fort Saint-Ange",
-          "note": "La forteresse des chevaliers, dressée à la pointe de Birgu face à la mer."
+          "note": "Au centre du Grand Port, à la pointe de Birgu : le quartier général des chevaliers pendant le Grand Siège de 1565."
         },
         {
           "name": "Les ruelles de Birgu",
-          "note": "Des balcons colorés, de petites places où l'on s'attarde : ici, on flâne sans compter."
+          "note": "Entre les auberges des chevaliers, dont celle d'Angleterre devenue bibliothèque, et l'église Saint-Laurent, ancienne église conventuelle de l'Ordre."
         },
         {
-          "name": "Le jardin de Senglea",
-          "note": "Monte à la vigie : La Valette s'offre tout entière, de l'autre côté de l'eau."
+          "name": "Le palais de l'Inquisiteur",
+          "note": "Le siège de l'Inquisition à Malte, avec son tribunal et ses prisons, pendant plus de deux siècles. C'est aujourd'hui le musée national d'ethnographie."
+        },
+        {
+          "name": "Le jardin de la Gardjola",
+          "note": "À Senglea, sur l'éperon face à La Valette : un jardin public avec sa guérite de guet reconstruite, la Gardjola."
         }
       ],
-      "hidden": [],
-      "eat": "Les restaurants du port de plaisance de Birgu, face aux bateaux.",
-      "getAround": "En dghajsa (barque traditionnelle) ou en ferry depuis La Valette.",
-      "tip": "La traversée en barque traditionnelle est courte, et elle fait partie du plaisir.",
+      "hidden": [
+        {
+          "name": "Le front de mer de Birgu",
+          "note": "Rénové, il longe la marina, devant l'ancien palais du général des galères. La fête de Saint-Laurent l'anime de fin juillet à début août."
+        },
+        {
+          "name": "Le fort Rinella",
+          "note": "À Kalkara, une batterie de l'époque victorienne devenue musée en plein air, avec son canon Armstrong de cent tonnes. Des guides en soldats britanniques y font des démonstrations."
+        }
+      ],
+      "eat": "Les restaurants du front de mer de Birgu, face à la marina, et les pastizzi, ces feuilletés à la ricotta ou aux petits pois.",
+      "getAround": "Ferry depuis La Valette. La dgħajsa, ancienne barque-taxi du Grand Port, emmène aujourd'hui surtout les visiteurs en tour des ports.",
+      "tip": "Par tempête, les ferries vers les Trois Cités sont souvent perturbés : vérifie les liaisons avant de traverser.",
       "photo": {
         "src": "/images/destinations/malte/trois-cites.jpg",
         "alt": "Le fort Saint-Ange, à Birgu",
@@ -240,41 +264,51 @@
     },
     {
       "slug": "mdina",
+      "index": true,
       "name": "Mdina et Rabat",
       "nights": "Une journée",
       "for": [
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "La « cité du silence », ancienne capitale fortifiée au cœur de l'île, où les pas résonnent dans des ruelles presque désertes. Le surnom dit tout : une parenthèse hors du temps, à glisser dans une journée.",
+      "summary": "La « cité du silence », ancienne capitale fortifiée de l'île, où les voitures sont en grande partie interdites. À ses portes, Rabat garde catacombes et maison romaine : une parenthèse à glisser dans une journée.",
       "story": [
-        "On l'appelle la « cité du silence », et le surnom dit tout. L'ancienne capitale fortifiée, au cœur de l'île, est une parenthèse hors du temps, où les pas résonnent dans des ruelles presque désertes. Le soir, quand la ville se vide presque, tu as l'impression de l'avoir pour toi. Magique. En plein cœur de la vieille ville trône la cathédrale Saint-Paul.",
-        "Juste à côté de Mdina, à Rabat, les catacombes ouvrent un monde souterrain. Puis, à quelques kilomètres, rejoins les falaises de Dingli, où la terre s'arrête net au-dessus de la mer : parfait pour le coucher du soleil, en fin de journée."
+        "On l'appelle la « cité du silence » : capitale de l'île de l'Antiquité au Moyen Âge, la ville fortifiée a perdu son rang quand les chevaliers se sont installés à Birgu. Dans ses ruelles, les voitures sont en grande partie interdites, d'où ce calme, et elles ont servi de décor à Port-Réal dans Game of Thrones. La cathédrale Saint-Paul, fondée au XIIIe siècle et en partie détruite par un séisme, a été rebâtie en style baroque.",
+        "Juste à côté, Rabat est née des faubourgs de l'ancienne cité romaine. Ses catacombes, utilisées du IIIe au VIIIe siècle, gardent deux tables d'agapes taillées dans la roche, pour les repas en mémoire des défunts. Entre Mdina et Rabat, la Domvs Romana, riche maison de l'ancienne Melite, montre ses mosaïques bien conservées.",
+        "À deux kilomètres de Rabat, près du point culminant de Malte, les falaises de Dingli regardent la mer et l'îlot inhabité de Filfla. Plus à l'abri, les jardins de Buskett forment l'un des rares bois de l'île, sous le palais de Verdala : la fête de l'Imnarja s'y tient fin juin, avec musique folklorique et repas."
       ],
       "sleep": "On y vient en journée depuis La Valette ou Sliema.",
       "see": [
         {
           "name": "Les ruelles de Mdina",
-          "note": "Le soir, quand la ville se vide presque, tu as l'impression de l'avoir pour toi seul. Magique."
+          "note": "Les voitures y sont en grande partie interdites, d'où le surnom de cité du silence. Elles ont servi de décor à Port-Réal dans la première saison de Game of Thrones."
         },
         {
           "name": "La cathédrale Saint-Paul",
-          "note": "Elle trône en plein cœur de la vieille ville."
+          "note": "Fondée au XIIIe siècle et en partie détruite par un séisme à la fin du XVIIe, elle a été rebâtie en style baroque."
         },
         {
           "name": "Les catacombes de Rabat",
-          "note": "Un monde souterrain, juste à côté de Mdina."
+          "note": "Utilisées du IIIe au VIIIe siècle. Au bas de l'escalier, deux tables d'agapes taillées dans la roche servaient aux repas en mémoire des défunts."
+        },
+        {
+          "name": "La Domvs Romana",
+          "note": "Entre Mdina et Rabat, une riche maison de l'ancienne cité romaine de Melite, aux mosaïques bien conservées. Elle est ouverte en musée depuis le XIXe siècle."
         }
       ],
       "hidden": [
         {
           "name": "Les falaises de Dingli",
-          "note": "À quelques kilomètres, la terre s'arrête net au-dessus de la mer : parfait pour le coucher du soleil."
+          "note": "À deux kilomètres de Rabat, près du point culminant de Malte, la vue s'ouvre sur la mer et sur l'îlot inhabité de Filfla."
+        },
+        {
+          "name": "Les jardins de Buskett",
+          "note": "L'un des rares bois de Malte, sous le palais de Verdala. La fête de l'Imnarja s'y tient fin juin, avec musique folklorique et repas."
         }
       ],
-      "eat": "Les salons de thé installés dans les remparts.",
-      "getAround": "Bus depuis La Valette.",
-      "tip": "Enchaîne avec les falaises de Dingli pour le coucher du soleil.",
+      "eat": "Le stuffat tal-fenek, le lapin mijoté souvent présenté comme le plat national, ou des pastizzi à la ricotta pour une pause rapide.",
+      "getAround": "Bus depuis La Valette, d'où partent la plupart des lignes. Dans Mdina, on circule à pied.",
+      "tip": "Mdina se parcourt à pied, les voitures y étant en grande partie interdites. Enchaîne avec Rabat juste à côté, puis les falaises de Dingli.",
       "photo": {
         "src": "/images/destinations/malte/mdina.jpg",
         "alt": "Mdina, la cité fortifiée, vue du ciel",
@@ -287,41 +321,51 @@
     },
     {
       "slug": "gozo",
+      "index": true,
       "name": "Gozo",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "La petite sœur rurale de Malte : falaises sculptées par la mer, villages tranquilles, salines, et des sites de plongée parmi les meilleurs de Méditerranée. Offre-lui au moins une nuit pour la savourer.",
+      "summary": "La petite sœur rurale de Malte : temples mégalithiques, citadelle, falaises de Dwejra, plage de sable rouge et salines. Offre-lui au moins une nuit pour la savourer.",
       "story": [
-        "La petite sœur rurale de Malte mêle falaises sculptées par la mer, villages tranquilles, salines et sites de plongée parmi les meilleurs de Méditerranée. Commence par la citadelle de Victoria et grimpe sur ses remparts : toute l'île est à tes pieds. Les temples de Ġgantija comptent parmi les plus anciennes constructions en pierre du monde, une émotion rare.",
-        "À Dwejra, falaises et mer intérieure composent un décor brut. L'arche de la fenêtre d'Azur, elle, s'est effondrée en 2017. Au ras de la mer, les salines de Xwejni alignent leurs bassins de sel taillés dans la roche. Offre à l'île au moins une nuit pour la savourer."
+        "Plus rurale que sa grande sœur, l'île se savoure en prenant le temps. À Victoria, la citadelle domine la campagne et une grande partie de la côte : derrière ses remparts, la cathédrale de l'Assomption et plusieurs petits musées. À Xagħra, les temples de Ġgantija, élevés il y a plus de cinq mille ans et classés à l'Unesco, seraient selon la légende l'œuvre d'une géante, Sansuna.",
+        "À Dwejra, mer intérieure, îlot de Fungus Rock et tour de guet des chevaliers composent un décor brut. La fenêtre d'Azur, elle, s'est effondrée en 2017. Sur la côte nord-est, près de Xagħra, la baie de Ramla porte bien son nom maltais, « sables rouges », pour la couleur de sa plage.",
+        "Pour souffler, file entre Marsalforn et la baie de Xwejni : les habitants y récoltent encore le sel de la mer dans les salines. Près du village de Għarb, la basilique de Ta' Pinu, sanctuaire national, garde une image de la Vierge entourée d'ex-voto."
       ],
       "sleep": "À Victoria (Rabat), au centre, ou à Marsalforn, près de la mer.",
       "see": [
         {
           "name": "La citadelle de Victoria",
-          "note": "Grimpe sur les remparts : toute l'île est à tes pieds."
+          "note": "Ses remparts dominent la campagne et une grande partie de la côte. À l'intérieur, la cathédrale de l'Assomption et plusieurs petits musées."
         },
         {
           "name": "Les temples de Ġgantija",
-          "note": "Parmi les plus anciennes constructions en pierre du monde, une émotion rare."
+          "note": "À Xagħra, des temples mégalithiques élevés il y a plus de cinq mille ans, classés à l'Unesco. La légende les attribue à une géante, Sansuna."
         },
         {
           "name": "Dwejra",
-          "note": "Falaises et mer intérieure, un décor brut. L'arche de la fenêtre d'Azur, elle, s'est effondrée en 2017."
+          "note": "Mer intérieure, îlot de Fungus Rock et tour de guet des chevaliers, un décor brut. L'arche de la fenêtre d'Azur, elle, s'est effondrée en 2017."
+        },
+        {
+          "name": "La baie de Ramla",
+          "note": "Sur la côte nord-est, près de Xagħra. Son nom maltais signifie « sables rouges », pour la couleur de sa plage."
         }
       ],
       "hidden": [
         {
           "name": "Les salines de Xwejni",
-          "note": "Des bassins de sel taillés dans la roche, au ras de la mer."
+          "note": "Entre Marsalforn et la baie de Xwejni, des salines où les habitants récoltent encore le sel de la mer."
+        },
+        {
+          "name": "La basilique de Ta' Pinu",
+          "note": "Près du village de Għarb, une basilique et sanctuaire national, où l'image de la Vierge est entourée d'ex-voto."
         }
       ],
-      "eat": "Le ftira de Gozo, un pain généreusement garni, et le fromage de chèvre local.",
-      "getAround": "Ferry public depuis Ċirkewwa (25 minutes), puis bus ou voiture.",
-      "tip": "Gozo mérite au moins une nuit : en une journée d'excursion, tu n'en verras qu'un petit bout.",
+      "eat": "La ftira de Gozo, un pain plat garni de pommes de terre, et les ġbejniet, ces petits fromages de l'île.",
+      "getAround": "Ferry fréquent de Ċirkewwa à Mġarr, toute l'année, ou ferry rapide depuis La Valette. Puis bus ou voiture.",
+      "tip": "Par mauvais temps, les ferries vers Gozo sont souvent perturbés : vérifie les liaisons avant de partir, surtout pour le retour.",
       "photo": {
         "src": "/images/destinations/malte/gozo.jpg",
         "alt": "Fungus Rock au coucher du soleil, à Gozo",
@@ -334,36 +378,51 @@
     },
     {
       "slug": "comino",
+      "index": true,
       "name": "Comino et le lagon bleu",
       "nights": "Une journée",
       "for": [
         "experimentateur",
         "tous"
       ],
-      "summary": "Une petite île presque inhabitée entre Malte et Gozo, et un lagon d'un turquoise irréel, transparent comme une vitre. Une journée de baignade inoubliable, si tu évites les heures de foule.",
+      "summary": "Une petite île presque inhabitée entre Malte et Gozo, réserve naturelle et sanctuaire d'oiseaux, bordée par le chenal turquoise du lagon bleu. Une journée de baignade et de balade, à rejoindre en ferry.",
       "story": [
-        "Entre Malte et Gozo, cette petite île presque inhabitée cache un lagon d'un turquoise irréel, transparent comme une vitre. Le lagon bleu a une eau cristalline, mais il est pris d'assaut en été : viens tôt le matin ou en fin de journée pour une journée de baignade inoubliable.",
-        "Sur l'île, la tour Sainte-Marie, ancienne tour de guet des chevaliers, veille toujours. Et pour fuir la foule, embarque vers le lagon de cristal : on y accède en bateau, et le calme est au bout de la traversée."
+        "Entre Malte et Gozo, cette petite île presque inhabitée est une réserve naturelle et un sanctuaire d'oiseaux. Son trésor, c'est le lagon bleu, le chenal aux eaux magnifiques qui la sépare de Cominotto. Il attire chaque jour une foule de touristes et de bateaux, et de forts courants tournants y circulent : baigne-toi avec prudence.",
+        "Sur l'île, la tour Sainte-Marie veille depuis l'époque des chevaliers, qui l'ont bâtie contre les corsaires et pour relier Gozo à Malte : elle a même joué le château d'If au cinéma. Plus loin, la batterie Sainte-Marie garde encore ses deux gros canons d'origine, et la baie de Santa Maria s'étend sous une petite chapelle.",
+        "Pour souffler, regarde vers Cominotto, le petit îlot inhabité de l'autre côté du lagon. Ou embarque pour une sortie en bateau le long de la côte : elle est creusée de grottes profondes, autrefois repaires de pirates."
       ],
       "sleep": "On y vient en journée.",
       "see": [
         {
           "name": "Le lagon bleu",
-          "note": "Une eau cristalline, mais prise d'assaut en été. Viens tôt le matin ou en fin de journée."
+          "note": "Le chenal entre Comino et Cominotto, aux eaux magnifiques, attire chaque jour une foule de touristes et de bateaux. Attention aux forts courants tournants."
         },
         {
           "name": "La tour Sainte-Marie",
-          "note": "Une ancienne tour de guet des chevaliers, qui veille sur l'île."
+          "note": "Bâtie par les chevaliers pour protéger l'île des corsaires et relier Gozo à Malte. Ouverte au public, elle a joué le château d'If au cinéma."
         },
         {
-          "name": "Le lagon de cristal",
-          "note": "On y accède en bateau, et le calme est au bout de la traversée."
+          "name": "La batterie Sainte-Marie",
+          "note": "Une batterie des chevaliers qui gardait le chenal sud. Ses deux gros canons d'origine y sont toujours, et elle se visite toute l'année."
+        },
+        {
+          "name": "La baie de Santa Maria",
+          "note": "Ramla ta' Santa Marija en maltais : une baie dominée par une petite chapelle catholique."
         }
       ],
-      "hidden": [],
-      "eat": "Emporte ton pique-nique et de l'eau.",
-      "getAround": "Bateaux depuis Malte ou Gozo. Le nombre de visiteurs du lagon bleu est limité en saison : réserve.",
-      "tip": "Il n'y a quasiment pas d'ombre : chapeau et parasol, c'est non négociable.",
+      "hidden": [
+        {
+          "name": "Cominotto",
+          "note": "Le petit îlot inhabité qui fait face à Comino, de l'autre côté du lagon bleu."
+        },
+        {
+          "name": "Les grottes de la côte",
+          "note": "Le littoral de Comino est creusé de grottes profondes, autrefois repaires de pirates. Des sorties en bateau privées vont les explorer."
+        }
+      ],
+      "eat": "L'île ne compte qu'une poignée d'habitants : prévois ton pique-nique et de l'eau.",
+      "getAround": "Ferries depuis Ċirkewwa, à Malte, ou Mġarr, à Gozo. Des sorties en bateau font aussi le tour des grottes.",
+      "tip": "Au lagon bleu, des courants tournants causent des noyades chaque année : vérifie si la baignade est surveillée et regarde les drapeaux de sécurité.",
       "photo": {
         "src": "/images/destinations/malte/comino.jpg",
         "alt": "Le lagon bleu de Comino",
@@ -502,7 +561,6 @@
     "Carte européenne d'assurance maladie",
     "Adaptateur de prise type G (conseillé par France Diplomatie)",
     "Hypogée réservée des mois à l'avance si tu veux la voir",
-    "Réservation pour le lagon bleu en saison",
     "Logement réservé sur une plateforme fiable, sans paiement intégral à l'avance"
   ],
   "faq": [
