@@ -22,6 +22,23 @@
     }
   },
   "summary": "Le Panama se visite de décembre à avril, en saison sèche côté Pacifique. Pas de visa pour 90 jours, mais il te faut un billet retour et la preuve d'au moins 500 dollars de ressources. Le Darién et la frontière colombienne sont formellement déconseillés, Colón aussi sauf raison impérative. Le voyage se dessine donc entre Panama City, le canal, les îles San Blas de l'ouest et Bocas del Toro, et c'est déjà beaucoup.",
+  "intro": [
+    "Le Panama aime les contrastes. À Panama City, une skyline futuriste et un quartier colonial classé face à la mer se partagent la ville, et aux écluses de Miraflores, les géants des mers passent d'un océan à l'autre. Aux San Blas, les petites îles de sable blanc gérées par le peuple guna invitent à débrancher, Boquete offre la fraîcheur de ses montagnes et de ses plantations de café, et Bocas del Toro déroule son rythme caribéen, entre plages, maisons sur pilotis et dauphins.",
+    "La saison sèche, de décembre à avril côté Pacifique, est la meilleure période. Pas de visa pour moins de 90 jours, mais il te faut un billet retour ou de continuation et la preuve d'un minimum de ressources, ou une carte de crédit ; un passeport valable 6 mois est vivement conseillé. Le Darién et la frontière colombienne sont formellement déconseillés, Colón et l'extrême est de Guna Yala le sont sauf raison impérative, et Panama City est en vigilance renforcée.",
+    "Douze jours permettent d'enchaîner Panama City et son canal, les San Blas, Boquete puis Bocas del Toro, avant un vol retour vers la capitale. En six jours, tu peux déjà combiner Panama City et les San Blas. Ce guide te donne, étape par étape, les lieux à voir, ceux à garder pour souffler, et les conseils pour circuler entre bus, vols intérieurs et bateaux."
+  ],
+  "whenIntro": "Au Panama, l'année se partage entre la saison sèche, de décembre à avril côté Pacifique, et la saison des pluies, de mai à novembre. Bocas del Toro, lui, a sa propre météo.",
+  "seasons": [
+    {
+      "title": "La saison sèche, de décembre à avril",
+      "text": "Le temps sec revient fin décembre. Janvier est en pleine saison sèche côté Pacifique, février est idéal, avec le carnaval, et mars reste sec et chaud. Avril marque la fin de la saison sèche. C'est la période conseillée pour le voyage, de Panama City aux San Blas."
+    },
+    {
+      "title": "La saison des pluies, de mai à novembre",
+      "text": "Les pluies débutent en mai, puis tombent l'après-midi en juin. Juillet et août restent pluvieux, mais Bocas del Toro y est souvent plus sec. En septembre, c'est même la saison à Bocas, quand il pleut ailleurs, et l'archipel reste souvent plus sec en octobre, pourtant le mois le plus pluvieux. Novembre apporte des pluies abondantes."
+    }
+  ],
+  "stepsIntro": "Quatre étapes, de la capitale à l'archipel caribéen de Bocas del Toro : la ville et son canal, les îles guna, puis la fraîcheur des montagnes de Boquete, à mi-chemin.",
   "essentials": {
     "bestPeriod": "Décembre à avril",
     "languages": "Espagnol (anglais compris à Panama City et Bocas)",
@@ -128,6 +145,10 @@
         "technofluenceur"
       ],
       "summary": "Une skyline futuriste, un quartier colonial classé face à la mer et l'un des grands ouvrages du monde. Panama City aime les contrastes, et nous aussi : le point de départ idéal.",
+      "story": [
+        "Une skyline futuriste, un quartier colonial classé face à la mer et l'un des grands ouvrages du monde : la capitale aime les contrastes, et nous aussi. C'est le point de départ idéal. Aux écluses de Miraflores, regarde les géants des mers passer lentement d'un océan à l'autre. Fascinant.",
+        "Le Casco Viejo, quartier colonial classé à l'Unesco, s'arpente le nez en l'air, puis la Calzada de Amador, une digue avec vue sur la ville et sur le canal, se prête à la balade. Pour respirer, le parc métropolitain abrite une forêt tropicale en pleine ville. Et le Biomuseo est un musée signé Frank Gehry, rien que ça."
+      ],
       "sleep": "Dans le Casco Viejo.",
       "see": [
         {
@@ -175,6 +196,10 @@
         "avantgardiste"
       ],
       "summary": "Un archipel de petites îles de sable blanc posées sur une eau turquoise, gérées par le peuple guna. Ici, on débranche vraiment, le temps de quelques jours hors du monde.",
+      "story": [
+        "Un archipel de petites îles de sable blanc posées sur une eau turquoise, géré par le peuple guna : ici, on débranche vraiment, le temps de quelques jours hors du monde. Cap sur les îles de l'ouest de l'archipel, que l'on rejoint en bateau depuis la côte de Carti.",
+        "Dans l'eau, la piscine naturelle est une étendue peu profonde et transparente, constellée d'étoiles de mer. À terre, prends le temps de regarder les molas, les textiles brodés par les femmes guna, un savoir-faire précieux. Les Guna gèrent leur territoire de façon autonome : respecte leurs règles et demande avant de photographier."
+      ],
       "sleep": "En cabane simple sur une île, en forfait.",
       "see": [
         {
@@ -213,6 +238,10 @@
         "souvenirs"
       ],
       "summary": "Un archipel caribéen décontracté, entre plages, maisons sur pilotis, dauphins et plongée. On y vient pour deux jours, on y reste une semaine, bercé par le rythme des îles.",
+      "story": [
+        "Un archipel caribéen décontracté, entre plages, maisons sur pilotis, dauphins et plongée : on y vient pour deux jours, on y reste une semaine. À Starfish Beach, des étoiles de mer parsèment une eau claire, et le parc marin de Bastimentos offre du snorkeling et des plages sauvages, pour jouer les naufragés.",
+        "La baie des Dauphins se rejoint en bateau, l'œil rivé sur l'eau. Et à Red Frog Beach, de petites grenouilles rouges se cachent dans la forêt : à toi de les dénicher, au rythme des îles."
+      ],
       "sleep": "Sur l'île Colón ou à Bastimentos.",
       "see": [
         {
@@ -256,6 +285,10 @@
         "souvenirs"
       ],
       "summary": "La fraîcheur des montagnes, une vallée verdoyante couverte de plantations de café et le volcan Barú. Une vraie bouffée d'air après la chaleur de la côte, à mi-chemin du voyage.",
+      "story": [
+        "Après la chaleur de la côte, voici la fraîcheur des montagnes : une vallée verdoyante couverte de plantations de café, et le volcan Barú. Visite une plantation de café geisha, un café parmi les plus chers du monde, à découvrir à la source.",
+        "Sur le sentier du Quetzal, ouvre grand les yeux pour tenter d'apercevoir l'oiseau. Et pour le grand final, grimpe au volcan Barú : par temps clair, le lever du soleil s'offre sur les deux océans. Le réveil pique, mais quel spectacle."
+      ],
       "sleep": "Au village.",
       "see": [
         {
