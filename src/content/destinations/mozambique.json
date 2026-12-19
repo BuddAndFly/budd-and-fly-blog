@@ -23,7 +23,7 @@
   },
   "summary": "Le sud du Mozambique, c'est Maputo, les plages de Tofo et l'archipel de Bazaruto, à découvrir de mai à novembre. Demande ton autorisation de visa en ligne avant de partir, avec un passeport valable 6 mois après le séjour et deux pages vierges. Le nord, lui, est formellement déconseillé (Cabo Delgado, dont Pemba et les Quirimbas).",
   "intro": [
-    "Le sud du Mozambique, c'est un voyage tourné vers l'océan. Tu commences à Maputo, entre avenues bordées de jacarandas et marchés qui sentent les épices. Puis cap sur Tofo, sa grande plage et ses plongées avec les requins-baleines et les raies manta. Tu termines à Vilanculos, d'où les boutres à voile glissent vers les dunes et les lagons turquoise de l'archipel de Bazaruto.",
+    "Le sud du Mozambique, c'est un voyage tourné vers l'océan. Tu commences à Maputo, entre avenues bordées de jacarandas et architecture coloniale. Puis cap sur Tofo, sa grande plage et ses plongées avec les requins-baleines et les raies manta. Tu termines à Vilanculos, d'où les boutres à voile glissent vers les dunes et les récifs coralliens de l'archipel de Bazaruto.",
     "Pars de mai à novembre, et évite la saison des cyclones, de janvier à mars. Pour un séjour touristique de 30 jours maximum, demande ton autorisation en ligne sur le portail officiel e-visa, 5 à 7 jours avant le voyage : le visa est finalisé à l'arrivée. Ton passeport doit être valable 6 mois après la fin du séjour, avec au moins deux pages vierges. Le nord du pays est formellement déconseillé, dont tout le Cabo Delgado avec Pemba et les Quirimbas, et le reste du pays est en vigilance renforcée.",
     "En dix jours, tu enchaînes Maputo, Tofo, puis Vilanculos et Bazaruto. Avec six jours, concentre-toi sur Maputo et Tofo, entre plongée et surf. Dans ce guide, tu trouves les lieux à voir à chaque étape, un coin plus calme pour chacune, et tout le pratique pour préparer ton voyage dans le sud."
   ],
@@ -139,79 +139,99 @@
   "cities": [
     {
       "slug": "maputo",
+      "index": true,
       "name": "Maputo",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Des avenues bordées de jacarandas, une architecture coloniale pleine de caractère et des marchés qui sentent les épices. La capitale, une première immersion avant de filer vers les plages.",
+      "summary": "Des avenues bordées d'acacias et de jacarandas, qui lui valent le surnom de « ville des acacias », et une architecture coloniale pleine de caractère. La capitale, une première immersion avant de filer vers les plages.",
       "story": [
-        "Des avenues bordées de jacarandas, une architecture coloniale pleine de caractère et des marchés qui sentent les épices : la capitale est une première immersion avant de filer vers les plages. Son bâtiment emblématique, c'est la gare centrale, à admirer sous tous les angles. Entre ses vieux murs, la forteresse de Maputo abrite un petit musée historique.",
-        "Pour les curieux et les gourmands, le marché central aligne fruits de mer et épices à profusion. Et pour changer d'air, prends le bateau depuis la capitale jusqu'à l'île d'Inhaca."
+        "Première immersion avant les plages, la capitale déroule ses avenues bordées d'acacias et de jacarandas, d'où son surnom de « ville des acacias », et une architecture coloniale pleine de caractère. Commence par la gare centrale, construite de 1908 à 1916 : son dôme de cuivre est souvent attribué à tort à Gustave Eiffel, et un musée ferroviaire s'y est installé en 2015.",
+        "Dans la Baixa, la ville basse, l'édifice du marché municipal, ancien marché Vasco de Gama, témoigne lui aussi de l'époque coloniale. La forteresse de Maputo, bâtie à la fin du XVIIIe siècle, abrite le musée d'histoire militaire et les restes de Gungunhana, rapatriés des Açores en 1985. Sur la place de l'Indépendance, la cathédrale Notre-Dame-de-l'Immaculée-Conception, achevée en 1944, voisine avec l'hôtel de ville.",
+        "Pour une pause au vert, les jardins Tunduru, dessinés en 1885 par un jardinier britannique, occupent le centre-ville. Et pour changer d'air, l'île d'Inhaca ferme la baie face à l'océan Indien : on y trouve une station de biologie marine, et les sternes se reposent sur l'île des Portugais, au nord."
       ],
-      "sleep": "Dans le quartier de Polana ou dans la Baixa.",
+      "sleep": "Dans le quartier de Polana ou dans la Baixa, la ville basse, où la zone portuaire demande de la prudence à pied.",
       "see": [
         {
           "name": "La gare centrale",
-          "note": "Le bâtiment emblématique de la ville, à admirer sous tous les angles."
+          "note": "Construite de 1908 à 1916, coiffée d'un dôme de cuivre souvent attribué à tort à Gustave Eiffel. Elle abrite un musée ferroviaire depuis 2015."
         },
         {
-          "name": "Le marché central",
-          "note": "Fruits de mer et épices à profusion, pour les curieux et les gourmands."
+          "name": "Le marché municipal",
+          "note": "L'ancien marché Vasco de Gama, dans la Baixa, l'un des édifices qui témoignent de l'architecture coloniale de la ville."
         },
         {
           "name": "La forteresse de Maputo",
-          "note": "Elle abrite un petit musée historique, entre ses vieux murs."
+          "note": "Bâtie à la fin du XVIIIe siècle, elle abrite le musée d'histoire militaire et les restes de Gungunhana, rapatriés des Açores en 1985."
+        },
+        {
+          "name": "La cathédrale de l'Immaculée-Conception",
+          "note": "Achevée en 1944, sur la place de l'Indépendance, en plein centre, à côté de l'hôtel de ville."
         }
       ],
       "hidden": [
         {
           "name": "L'île d'Inhaca",
-          "note": "Une île à rejoindre en bateau depuis la capitale, pour changer d'air."
+          "note": "Une île qui ferme la baie de Maputo face à l'océan Indien, avec une station de biologie marine. Au nord, les sternes se reposent sur l'île des Portugais."
+        },
+        {
+          "name": "Les jardins Tunduru",
+          "note": "Un jardin public dessiné en 1885 par le jardinier britannique Thomas Honney, en plein centre-ville. Pour une pause au vert."
         }
       ],
-      "eat": "Les crevettes grillées et le matapa, des feuilles de manioc mijotées.",
-      "getAround": "Taxi ; évite de marcher seul la nuit.",
-      "tip": "Pour les taxis, fie-toi aux recommandations de ton hébergement."
+      "eat": "Le caril de camarão, un curry de crevettes, et le matapa, des feuilles de manioc mijotées aux cacahuètes ou au lait de coco, souvent servi avec du riz.",
+      "getAround": "En taxi. Évite de marcher la nuit, même dans les quartiers résidentiels, et redouble de prudence à pied sur l'avenue Marginal et dans la Baixa portuaire.",
+      "tip": "Les agressions sont en hausse en ville. Pour les taxis, fie-toi à ton hébergement, et évite les chapas, minibus collectifs déconseillés par France Diplomatie."
     },
     {
       "slug": "tofo",
+      "index": true,
       "name": "Tofo et Inhambane",
       "nights": "3 nuits",
       "for": [
         "experimentateur",
         "avantgardiste"
       ],
-      "summary": "Une grande plage de sable réputée pour nager avec les requins-baleines et les raies manta. Oui, rien que ça, et des couchers de soleil pour finir la journée en beauté.",
+      "summary": "Une grande plage de sable réputée pour croiser des requins-baleines. Oui, rien que ça, à deux pas d'Inhambane, l'une des plus anciennes cités de la côte.",
       "story": [
-        "Une grande plage de sable réputée pour nager avec les requins-baleines et les raies manta. Oui, rien que ça. Selon la saison, la plongée et le snorkeling t'offrent ces rencontres qui marquent une vie. Sur la plage de Tofo, place au surf, puis aux couchers de soleil flamboyants pour finir la journée.",
-        "Tout près, la ville d'Inhambane est une petite ville historique, au rythme tranquille. Et pour avoir le sable presque pour toi, file à la pointe de Barra, une plage voisine plus calme."
+        "Sur la presqu'île de Barra, à 22 kilomètres d'Inhambane, Tofo étire une grande plage réputée pour ses requins-baleines. Oui, rien que ça. La plongée et le snorkeling y promettent des rencontres qui marquent une vie : les plongeurs y croisent régulièrement des requins-baleines, et des raies manta fréquentent aussi le sud du pays. C'est d'ailleurs sur la plage de Tofo qu'est née en 2009 la Marine Megafauna Foundation, consacrée à la faune marine.",
+        "Côté terre, la ville d'Inhambane est l'une des plus anciennes cités de la côte est, que Vasco de Gama baptisa « Terre des bonnes gens ». Son marché central vend épices, produits frais, fruits de mer et noix de cajou. Monte ensuite au clocher de l'ancienne cathédrale Notre-Dame-de-la-Conception, pour la vue sur la ville et le port.",
+        "Pour changer de sable, la plage de Barra, sur la même presqu'île, offre une autre grande étendue au bord de l'océan. Et pour une croisière du quotidien, embarque sur un boutre qui traverse la baie jusqu'à Maxixe, la ville sœur d'Inhambane."
       ],
       "sleep": "En lodge, les pieds dans le sable.",
       "see": [
         {
           "name": "La plongée et le snorkeling",
-          "note": "Requins-baleines et raies manta, selon la saison : des rencontres qui marquent une vie."
+          "note": "Les plongeurs croisent régulièrement des requins-baleines à Tofo, et des raies manta fréquentent aussi le sud du pays. Des rencontres qui marquent une vie."
         },
         {
           "name": "La plage de Tofo",
-          "note": "Du surf, et des couchers de soleil flamboyants pour finir la journée."
+          "note": "Une grande plage sur la presqu'île de Barra, à 22 km d'Inhambane. C'est ici qu'est née en 2009 la Marine Megafauna Foundation, consacrée à la faune marine."
         },
         {
           "name": "La ville d'Inhambane",
-          "note": "Une petite ville historique, au rythme tranquille."
+          "note": "L'une des plus anciennes cités de la côte est, que Vasco de Gama baptisa « Terre des bonnes gens ». Son marché central vend épices, produits frais et noix de cajou."
+        },
+        {
+          "name": "La cathédrale d'Inhambane",
+          "note": "L'ancienne cathédrale Notre-Dame-de-la-Conception, dont le clocher offre une vue sur la ville et le port."
         }
       ],
       "hidden": [
         {
-          "name": "La pointe de Barra",
-          "note": "Une plage voisine, plus calme, pour avoir le sable presque pour toi."
+          "name": "La plage de Barra",
+          "note": "L'autre plage de la presqu'île, voisine de Tofo, pour changer de sable."
+        },
+        {
+          "name": "Le boutre vers Maxixe",
+          "note": "Des boutres et des bateaux-taxis traversent la baie d'Inhambane jusqu'à Maxixe, la ville sœur. Une petite croisière du quotidien."
         }
       ],
-      "eat": "Le poisson et les fruits de mer.",
-      "getAround": "Bus ou transfert depuis Maputo ; vol jusqu'à Inhambane.",
-      "tip": "Choisis bien ton opérateur : il doit respecter les animaux marins.",
+      "eat": "Le poisson et les fruits de mer, et, au marché d'Inhambane, épices et noix de cajou.",
+      "getAround": "Route EN1 depuis Maputo, ou vol jusqu'à Inhambane ; Tofo est à 22 km de la ville. Évite absolument de rouler de nuit hors des villes.",
+      "tip": "Choisis un opérateur qui respecte les animaux marins. La baignade n'est pas surveillée et souvent dangereuse : reste près du rivage.",
       "photo": {
         "src": "/images/destinations/mozambique/tofo.jpg",
         "alt": "La grande plage de sable de Tofo, au Mozambique",
@@ -224,40 +244,50 @@
     },
     {
       "slug": "vilanculos-bazaruto",
+      "index": true,
       "name": "Vilanculos et Bazaruto",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Des boutres à voile qui glissent sur une eau turquoise, des dunes et des lagons à perte de vue. Vilanculos est la porte d'entrée de l'archipel de Bazaruto, un parc national marin.",
+      "summary": "Des boutres à voile, des îles de dunes et de récifs coralliens, et un parc national marin où vivent dugongs, tortues et raies manta. Vilanculos est la porte d'entrée de l'archipel de Bazaruto.",
       "story": [
-        "Vilanculos est la porte d'entrée de l'archipel de Bazaruto, un parc national marin. Là-bas, des dunes de sable plongent dans des lagons turquoise. Pour naviguer, offre-toi une sortie en boutre (dhow), le bateau à voile traditionnel, porté par le vent. Et au récif, le snorkeling te met, masque sur le nez, au milieu des poissons tropicaux.",
-        "De retour sur le continent, guette la marée basse : la plage de Vilanculos se transforme alors en une immense étendue de sable, à parcourir pieds nus."
+        "Vilanculos est la porte d'entrée de l'archipel de Bazaruto, et la traversée se fait à l'ancienne : les sorties en boutre, le bateau à voile traditionnel, relient la ville aux îles, portées par le vent. L'archipel est un parc national marin depuis 1971, où vivent tortues de mer, raies manta, requins-baleines, baleines à bosse et l'une des dernières grandes populations de dugongs du pays.",
+        "L'île de Bazaruto, la plus grande, dresse à l'est des dunes qui montent jusqu'à 90 mètres et cache de petits lacs d'eau douce. Autour, le snorkeling au récif te met masque sur le nez au-dessus des coraux, au milieu des poissons de récif.",
+        "Pour sortir des sentiers battus, l'île de Benguerra mêle forêt, savane et lacs d'eau douce où vivent des crocodiles, avec quelque 140 espèces d'oiseaux. Et Santa Carolina, surnommée Paradise Island, île rocheuse aux chenaux profonds, passe pour le bijou de l'archipel."
       ],
       "sleep": "À Vilanculos ou sur une île de l'archipel.",
       "see": [
         {
           "name": "L'archipel de Bazaruto",
-          "note": "Des dunes de sable qui plongent dans des lagons turquoise."
+          "note": "Un parc national marin depuis 1971 : tortues de mer, raies manta, requins-baleines, baleines à bosse et l'une des dernières grandes populations de dugongs du pays."
+        },
+        {
+          "name": "L'île de Bazaruto",
+          "note": "La plus grande île de l'archipel, avec, à l'est, des dunes qui montent jusqu'à 90 m, et de petits lacs d'eau douce."
         },
         {
           "name": "Le snorkeling au récif",
-          "note": "Masque sur le nez, au milieu des poissons tropicaux."
+          "note": "Masque sur le nez, au-dessus des récifs coralliens de l'archipel, au milieu des poissons de récif."
         },
         {
           "name": "Les sorties en boutre (dhow)",
-          "note": "À bord du bateau à voile traditionnel, porté par le vent."
+          "note": "À bord du bateau à voile traditionnel, qui relie Vilanculos aux îles, porté par le vent."
         }
       ],
       "hidden": [
         {
-          "name": "La plage de Vilanculos à marée basse",
-          "note": "À marée basse, une immense étendue de sable à parcourir pieds nus."
+          "name": "L'île de Benguerra",
+          "note": "Forêt, savane et lacs d'eau douce où vivent des crocodiles, avec quelque 140 espèces d'oiseaux."
+        },
+        {
+          "name": "Santa Carolina",
+          "note": "Surnommée Paradise Island, une île rocheuse aux chenaux profonds, considérée comme le bijou de l'archipel."
         }
       ],
-      "eat": "Les crevettes et le poisson grillé.",
-      "getAround": "Bateau depuis Vilanculos.",
+      "eat": "Les crevettes, en curry ou grillées, et le poisson.",
+      "getAround": "Boutres et bateaux depuis Vilanculos vers les îles. L'aéroport de Vilanculos a des vols vers Maputo et Johannesburg.",
       "tip": "Les excursions dépendent du vent et des marées : reste souple.",
       "photo": {
         "src": "/images/destinations/mozambique/vilanculos-bazaruto.jpg",

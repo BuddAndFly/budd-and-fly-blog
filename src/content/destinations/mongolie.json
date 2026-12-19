@@ -144,40 +144,50 @@
   "cities": [
     {
       "slug": "oulan-bator",
+      "index": true,
       "name": "Oulan-Bator",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "tous"
       ],
-      "summary": "Une capitale où se croisent monastères bouddhistes, immeubles soviétiques et quartiers de yourtes. Un drôle de mélange qui ne laisse pas indifférent, et le sas idéal avant de filer vers la steppe.",
+      "summary": "Une capitale où se croisent monastères bouddhistes, immeubles de style soviétique et quartiers de yourtes. Un drôle de mélange, et le sas idéal avant de filer vers la steppe.",
       "story": [
-        "Monastères bouddhistes, immeubles soviétiques et quartiers de yourtes : la capitale est un drôle de mélange, et le sas idéal avant de filer vers la steppe. Commence par le monastère de Gandan, son temple principal et sa grande statue de bouddha, dans une atmosphère recueillie. Le musée national, ensuite, t'aide à comprendre l'histoire de l'Empire mongol avant de partir sur les pistes.",
-        "À 1 h de la ville, la statue équestre de Gengis Khan, géante, impressionne de loin : difficile de la rater. Et pour un avant-goût grandeur nature de la steppe, file au parc de Terelj, à 1 h 30, entre rochers, rivière et premières yourtes."
+        "Monastères bouddhistes, immeubles de style soviétique et quartiers de yourtes : la capitale mêle tout, et c'est le sas idéal avant la steppe. Commence par le monastère de Gandan, où vivent plus de cent moines. Son temple abrite une statue dorée d'Avalokiteshvara de plus de 26 mètres, refaite en 1996. File ensuite au musée national, qui déroule l'histoire du pays de la préhistoire à l'Empire mongol, avec une belle collection de costumes traditionnels.",
+        "Le palais d'hiver du Bogd Khan, seule de ses quatre résidences encore debout, est devenu un musée : on y voit son trône, son lit, ses collections d'art et sa yourte de cérémonie. À 54 kilomètres à l'est, la statue équestre de Gengis Khan, haute de 40 mètres et tout en acier inoxydable, se visite de l'intérieur : tu montes par le poitrail jusqu'à la tête du cheval, pour une vue panoramique.",
+        "Juste au sud de la place Sükhbaatar, le temple de Choijin Lama, devenu musée, garde une grande collection de masques de la danse rituelle tsam. Et pour un premier bol d'air, le parc de Terelj, traversé par la Tuul, aligne rochers aux formes étonnantes, comme le rocher de la Tortue, camps de yourtes et chevaux à louer."
       ],
-      "sleep": "Dans le centre, près de la place Gengis Khan.",
+      "sleep": "Dans le centre, autour de la place Sükhbaatar, la place centrale de la ville.",
       "see": [
         {
           "name": "Le monastère de Gandan",
-          "note": "Son temple principal et sa grande statue de bouddha, dans une atmosphère recueillie."
+          "note": "Le grand monastère bouddhiste de la ville, où vivent plus de cent moines. Son temple abrite une statue dorée d'Avalokiteshvara de plus de 26 m, refaite en 1996."
         },
         {
           "name": "Le musée national",
-          "note": "Pour comprendre l'histoire de l'Empire mongol avant de partir sur les pistes."
+          "note": "Pour comprendre l'histoire du pays, de la préhistoire à l'Empire mongol, avant de partir sur les pistes. Belle collection de costumes traditionnels."
+        },
+        {
+          "name": "Le palais d'hiver du Bogd Khan",
+          "note": "La seule des quatre résidences du Bogd Khan encore debout, devenue musée : son trône, son lit, ses collections d'art et sa yourte de cérémonie."
         },
         {
           "name": "La statue équestre de Gengis Khan",
-          "note": "Géante, à 1 h de la ville, elle impressionne de loin. Difficile de la rater."
+          "note": "Haute de 40 m, en acier inoxydable, à 54 km à l'est de la ville. On monte par le poitrail jusqu'à la tête du cheval, pour une vue panoramique."
         }
       ],
       "hidden": [
         {
           "name": "Le parc de Terelj",
-          "note": "Rochers, rivière et premières yourtes, à 1 h 30. Un avant-goût grandeur nature de la steppe."
+          "note": "Traversé par la Tuul : rochers aux formes étonnantes, comme le rocher de la Tortue, camps de yourtes et chevaux à louer. Un avant-goût grandeur nature de la steppe."
+        },
+        {
+          "name": "Le temple de Choijin Lama",
+          "note": "Juste au sud de la place Sükhbaatar, un temple bouddhiste du début du XXe siècle devenu musée, avec une grande collection de masques de la danse rituelle tsam."
         }
       ],
-      "eat": "Les buuz, raviolis cuits à la vapeur, et le khuushuur, beignets dorés à la viande.",
-      "getAround": "Taxis ; trafic très dense.",
+      "eat": "Les buuz, raviolis à la viande cuits à la vapeur, le khuushuur, beignets frits à la viande, et le thé salé au lait et au beurre.",
+      "getAround": "Bus et taxis, mais les embouteillages sont un vrai problème aux heures de pointe : garde de la marge.",
       "tip": "Organise ton circuit en 4x4 avec une agence reconnue, avant d'arriver et pas une fois sur place.",
       "photo": {
         "src": "/images/destinations/mongolie/oulan-bator.jpg",
@@ -191,40 +201,50 @@
     },
     {
       "slug": "gobi",
+      "index": true,
       "name": "Le désert de Gobi",
       "nights": "4 à 5 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Des dunes chantantes, des falaises rouges gorgées de fossiles et des canyons glacés, à perte de vue. Le Gobi ne fait rien comme tout le monde, et c'est ce qui le rend inoubliable.",
+      "summary": "Des dunes chantantes, des falaises rouges où furent découverts des œufs de dinosaures et une gorge où la glace tient une bonne partie de l'année. Le Gobi ne fait rien comme tout le monde, et c'est ce qui le rend inoubliable.",
       "story": [
-        "Le Gobi ne fait rien comme tout le monde, et c'est ce qui le rend inoubliable. Les dunes de Khongor, hautes de 300 m, dominent le désert : les grimper, c'est une autre histoire. Au pied des falaises rouges de Bayanzag, on a découvert des œufs de dinosaures. Rien que ça.",
-        "Plus surprenant encore en plein désert, la vallée de Yolyn Am est un canyon où la glace tient bon, même en été. Et à Tsagaan Suvarga, les falaises érodées prennent des couleurs pastel, comme peintes à la main. Un décor irréel."
+        "Le Gobi ne fait rien comme tout le monde, et c'est ce qui le rend inoubliable. Au sud, dans le parc national de Gobi Gurvansaikhan, les dunes de Khongor, surnommées les « sables chantants », s'étirent sur une centaine de kilomètres, et leur sable gronde quand le vent le fait glisser. Les grimper, c'est une autre histoire.",
+        "Aux falaises de Bayanzag, les « falaises flamboyantes », le grès rouge et orangé s'embrase au coucher du soleil : c'est ici que furent découverts les premiers œufs de dinosaures. Rien que ça. Plus surprenant encore en plein désert, la vallée de Yolyn Am est une gorge étroite des monts Gurvan Saikhan où un champ de glace tient une bonne partie de l'année, sous l'œil des gypaètes. Dans la province de Dundgovi, le monastère d'Ongi dresse ses ruines sur les deux rives de la rivière : détruit en 1939, il a retrouvé un premier temple en 2004.",
+        "Pour un décor irréel, fais un détour par Tsagaan Suvarga, la « stupa blanche », des falaises calcaires érodées dont la silhouette rappelle des stupas. Et à Dalanzadgad, porte d'entrée du parc, le musée de la Nature et de l'Histoire du Gobi complète le tableau."
       ],
       "sleep": "En yourte de camp ou chez des éleveurs nomades.",
       "see": [
         {
           "name": "Les dunes de Khongor",
-          "note": "Hautes de 300 m, elles dominent le désert. Les grimper, c'est une autre histoire."
+          "note": "Les « sables chantants » du parc national de Gobi Gurvansaikhan : des dunes sur une centaine de kilomètres, dont le sable gronde quand le vent le déplace. Les grimper, c'est une autre histoire."
         },
         {
           "name": "Les falaises de Bayanzag",
-          "note": "C'est ici que furent découverts des œufs de dinosaures, au pied de falaises rouges. Rien que ça."
+          "note": "Les « falaises flamboyantes », dont le grès rouge et orangé s'embrase au coucher du soleil. C'est ici que furent découverts les premiers œufs de dinosaures. Rien que ça."
         },
         {
           "name": "La vallée de Yolyn Am",
-          "note": "Un canyon où la glace tient bon, même en été. Surprenant en plein désert."
+          "note": "Une gorge étroite des monts Gurvan Saikhan, où un champ de glace tient une bonne partie de l'année. Surprenant en plein désert, sous l'œil des gypaètes."
+        },
+        {
+          "name": "Le monastère d'Ongi",
+          "note": "Dans la province de Dundgovi, les ruines d'un des grands monastères du pays, sur les deux rives de l'Ongi, détruit en 1939. Un premier temple a été rebâti en 2004."
         }
       ],
       "hidden": [
         {
           "name": "Tsagaan Suvarga",
-          "note": "Des falaises érodées aux couleurs pastel, comme peintes à la main. Un décor irréel."
+          "note": "La « stupa blanche » : des falaises calcaires érodées, dans le sud de la province de Dundgovi, dont la silhouette rappelle des stupas. Un décor irréel."
+        },
+        {
+          "name": "Le musée du Gobi à Dalanzadgad",
+          "note": "Le musée de la Nature et de l'Histoire du Gobi, à Dalanzadgad, capitale de la province et porte d'entrée du parc national."
         }
       ],
-      "eat": "Le lait de chamelle fermenté, partagé chez les éleveurs.",
-      "getAround": "4x4 avec chauffeur (UAZ ou Land Cruiser).",
+      "eat": "L'airag, lait de jument fermenté, et le thé salé au lait et au beurre, partagés chez les éleveurs.",
+      "getAround": "4x4 avec chauffeur. Des vols intérieurs réguliers relient Oulan-Bator à Dalanzadgad, capitale de la province.",
       "tip": "Les journées de piste sont longues. Prévois de quoi t'occuper et des médicaments contre le mal des transports.",
       "photo": {
         "src": "/images/destinations/mongolie/gobi.jpg",
@@ -238,41 +258,51 @@
     },
     {
       "slug": "orkhon-kharkhorin",
+      "index": true,
       "name": "La vallée de l'Orkhon et Kharkhorin",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "L'ancienne capitale de l'empire, les stupas blancs de son monastère et une vallée de cascades où vivent les éleveurs. La Mongolie dans ce qu'elle a de plus doux, à découvrir à cheval.",
+      "summary": "L'ancienne capitale de l'empire, son monastère ceint de stupas et une vallée classée à l'Unesco où vivent les éleveurs nomades. La Mongolie dans ce qu'elle a de plus doux, à découvrir à cheval.",
       "story": [
-        "Ici, la Mongolie se fait douce : l'ancienne capitale de l'empire, les stupas blancs de son monastère et une vallée de cascades où vivent les éleveurs. À Kharkhorin, le monastère d'Erdene Zuu, le plus ancien du pays, se dresse ceint de ses stupas blancs. Dans la vallée classée à l'Unesco, la cascade de l'Orkhon offre sa chute d'eau.",
-        "Après des jours de piste, les sources chaudes de Tsenkher offrent une baignade en pleine nature, dans l'eau chaude. Le bonheur. Et pour un bout du monde de plus, le lac Khövsgöl, la « perle bleue » du nord, se rejoint en avion."
+        "Ici, la Mongolie montre ce qu'elle a de plus doux, à découvrir à cheval. À Kharkhorin, sur les traces de l'ancienne capitale de l'empire, le monastère d'Erdene Zuu, bâti à partir de 1585 avec ses pierres, est probablement le premier monastère bouddhiste du pays encore debout. Ceint de son mur de stupas, il est toujours actif. Le musée de Kharakhorum, ouvert en 2011, expose les trouvailles du site et une maquette de la ville de Karakorum.",
+        "Dans la vallée, classée au patrimoine mondial de l'Unesco, la cascade de l'Orkhon tombe d'une vingtaine de mètres sur la rivière Ulaan Tsutgalan, tout près de l'Orkhon. Après des jours de piste, les sources chaudes de Tsenkher, dans la province d'Arkhangai, offrent une baignade en pleine nature. Le bonheur.",
+        "Plus haut, le monastère de Tövkhön, fondé en 1648 par Zanabazar, s'accroche vers 2 600 mètres sur une montagne, à une cinquantaine de kilomètres de Kharkhorin, et des moines y vivent de nouveau. Pour un bout du monde de plus, le lac Khövsgöl, la « mère mer », s'étend au nord-ouest, près de la frontière russe."
       ],
       "sleep": "En yourte dans la vallée.",
       "see": [
         {
           "name": "Le monastère d'Erdene Zuu",
-          "note": "Le plus ancien du pays, à Kharkhorin, ceint de ses stupas blancs."
+          "note": "Probablement le premier monastère bouddhiste du pays encore debout, à Kharkhorin, bâti à partir de 1585 et ceint d'un mur de stupas. Il est toujours actif."
         },
         {
           "name": "La cascade de l'Orkhon",
-          "note": "Une chute d'eau dans une vallée classée à l'Unesco."
+          "note": "Une chute d'une vingtaine de mètres sur la rivière Ulaan Tsutgalan, tout près de l'Orkhon, dans une vallée classée à l'Unesco."
         },
         {
           "name": "Les sources chaudes de Tsenkher",
-          "note": "Une baignade en pleine nature, dans l'eau chaude, après des jours de piste. Le bonheur."
+          "note": "Une source chaude de la province d'Arkhangai, pour une baignade en pleine nature après des jours de piste. Le bonheur."
+        },
+        {
+          "name": "Le musée de Kharakhorum",
+          "note": "Ouvert en 2011 à Kharkhorin, il expose les objets mis au jour sur le site de l'ancienne capitale, avec une maquette de la ville de Karakorum."
         }
       ],
       "hidden": [
         {
+          "name": "Le monastère de Tövkhön",
+          "note": "Fondé en 1648 par Zanabazar, perché vers 2 600 m sur une montagne, à une cinquantaine de kilomètres au sud-ouest de Kharkhorin. Des moines y vivent de nouveau."
+        },
+        {
           "name": "Le lac Khövsgöl",
-          "note": "La « perle bleue » du nord, qu'on rejoint en avion pour un bout du monde de plus."
+          "note": "La « mère mer » des Mongols, un grand lac protégé du nord-ouest, près de la frontière russe, au pied des monts Saïan. Un bout du monde de plus."
         }
       ],
-      "eat": "Le khorkhog, une viande cuite avec des pierres chaudes.",
-      "getAround": "4x4 avec chauffeur.",
-      "tip": "Fais une balade à cheval avec les éleveurs. Ce sera le meilleur moment du voyage.",
+      "eat": "Le khorkhog, des morceaux de mouton cuits dans un bidon fermé avec des pierres chauffées au feu.",
+      "getAround": "4x4 avec chauffeur. L'aérodrome de Kharkhorin a des vols réguliers vers Oulan-Bator.",
+      "tip": "Fais une balade à cheval avec les éleveurs, pour vivre la vallée à leur rythme.",
       "photo": {
         "src": "/images/destinations/mongolie/orkhon-kharkhorin.jpg",
         "alt": "Les stupas blancs du monastère d'Erdene Zuu, à Kharkhorin",

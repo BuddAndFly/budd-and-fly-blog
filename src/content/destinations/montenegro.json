@@ -23,7 +23,7 @@
   },
   "summary": "Le Monténégro, c'est en mai-juin et en septembre qu'on le préfère : la mer est chaude sur la côte et les montagnes du nord sont accessibles. Une carte d'identité suffit pour moins de 30 jours ; au-delà, il faut un passeport. Le pays est petit, et c'est sa force : en une semaine, tu combines les bouches de Kotor, la côte et le parc du Durmitor.",
   "intro": [
-    "Le Monténégro est petit, et c'est sa force : la mer et la montagne se partagent le pays. Au fond d'un fjord méditerranéen, Kotor, ville médiévale fortifiée, fait face à un îlot-église posé sur l'eau. Budva joue la carte du soleil et des soirées, le lac de Skadar celle du calme, entre nénuphars et villages de pêcheurs, et le parc du Durmitor celle du grand air, avec ses lacs glaciaires et le canyon de la Tara.",
+    "Le Monténégro est petit, et c'est sa force : la mer et la montagne se partagent le pays. Au fond d'une baie aux allures de fjord, Kotor, ville médiévale fortifiée, fait face à un îlot-église posé sur l'eau. Budva joue la carte du soleil et des soirées, le lac de Skadar celle du calme, entre oiseaux et monastères sur ses îles, et le parc du Durmitor celle du grand air, avec ses lacs glaciaires et le canyon de la Tara.",
     "On le préfère en mai-juin et en septembre : la mer est chaude sur la côte et les montagnes du nord sont accessibles. Pas de visa pour moins de 90 jours ; une carte d'identité valide suffit pour un séjour de moins de 30 jours, au-delà il faut un passeport. Le pays est en vigilance normale, et les principaux risques sont naturels : incendies l'été, crues l'hiver et séismes.",
     "En une semaine, tu combines les bouches de Kotor, le lac de Skadar et le parc du Durmitor, avant de repartir depuis Podgorica. Ce guide te donne, pour chaque étape, les lieux à voir, les coins plus secrets, où dormir et comment te déplacer."
   ],
@@ -149,6 +149,7 @@
   "cities": [
     {
       "slug": "kotor",
+      "index": true,
       "name": "Kotor et ses bouches",
       "nights": "3 nuits",
       "for": [
@@ -156,36 +157,44 @@
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "Une ville médiévale fortifiée au fond d'un fjord méditerranéen, cernée de montagnes abruptes, avec un îlot-église posé sur l'eau. Le décor est fou, et la baie se savoure tôt le matin.",
+      "summary": "Une ville médiévale fortifiée au fond d'une baie aux allures de fjord, cernée de montagnes abruptes, avec un îlot-église posé sur l'eau. Le décor est fou, et la baie se savoure tôt le matin.",
       "story": [
-        "Au fond d'un fjord méditerranéen, cernée de montagnes abruptes, cette ville médiévale fortifiée fait face à un îlot-église posé sur l'eau. Le décor est fou, et la baie se savoure tôt le matin. C'est aussi le meilleur moment pour la vieille ville de Kotor : ses ruelles, ses places et ses églises, quand la pierre est encore silencieuse.",
-        "Ensuite, grimpe à la forteresse Saint-Jean : environ 1 350 marches au-dessus de la ville, et toute la baie déployée sous tes yeux. Ça grimpe, mais ça vaut le coup. Puis cap sur Perast, village baroque, et Notre-Dame-du-Rocher, l'îlot-église posé sur l'eau, à rejoindre en bateau.",
-        "Pour prendre de la hauteur, attaque la route de Lovćen et ses vingt-cinq virages en lacets suspendus au-dessus de la baie, jusqu'au mausolée de Njegoš. Accroche-toi au volant, la vue est vertigineuse."
+        "Au fond d'une baie aux allures de fjord, cernée de montagnes abruptes, la ville médiévale fortifiée se savoure tôt le matin. La vieille ville de Kotor, classée à l'Unesco, déroule ses remparts vénitiens, ses places comme celle des Armes, et ses chats, devenus l'emblème de la ville. Au cœur des ruelles, la cathédrale Saint-Tryphon, consacrée en 1166, garde des fresques du XIVe siècle.",
+        "Pour prendre de la hauteur, suis les remparts jusqu'à la forteresse Saint-Jean, perchée à 280 mètres, en passant par l'église Notre-Dame-du-Remède : toute la baie se déploie sous tes yeux. Ça grimpe, mais ça vaut le coup. Plus loin, Perast aligne ses palais baroques face à Notre-Dame-du-Rocher, îlot artificiel bâti de rochers et d'épaves, avec son église et son musée, à rejoindre en bateau.",
+        "Hors des foules, file au fond de la baie, à Risan, héritière de Rhizon, la toute première cité des bouches, pour ses mosaïques romaines. Ou prends la route en lacets de Lovćen, qui monte de Kotor vers Njeguši, berceau de la dynastie Petrović-Njegoš : accroche-toi au volant, la vue est vertigineuse."
       ],
       "sleep": "Dans la vieille ville, ou à Perast et Dobrota pour le calme au bord de l'eau.",
       "see": [
         {
           "name": "La vieille ville de Kotor",
-          "note": "Des ruelles, des places et des églises à découvrir tôt le matin, quand la pierre est encore silencieuse."
+          "note": "Classée à l'Unesco, avec ses remparts vénitiens, ses places, comme celle des Armes, et ses nombreux chats, devenus l'emblème de la ville. À découvrir tôt le matin."
+        },
+        {
+          "name": "La cathédrale Saint-Tryphon",
+          "note": "Consacrée en 1166, cette cathédrale romane de la vieille ville garde des fresques du XIVe siècle. Elle a été restaurée après le séisme de 1979."
         },
         {
           "name": "La forteresse Saint-Jean",
-          "note": "Environ 1 350 marches au-dessus de la ville, et toute la baie déployée sous tes yeux. Ça grimpe, mais ça vaut le coup."
+          "note": "Les remparts grimpent jusqu'au château perché à 280 m, en passant par l'église Notre-Dame-du-Remède, et toute la baie se déploie sous tes yeux. Ça grimpe, mais ça vaut le coup."
         },
         {
           "name": "Perast et Notre-Dame-du-Rocher",
-          "note": "Un village baroque et un îlot-église posé sur l'eau, à rejoindre en bateau."
+          "note": "Un village aux palais baroques face à un îlot artificiel bâti de rochers et d'épaves, avec son église et son musée. À rejoindre en bateau."
         }
       ],
       "hidden": [
         {
           "name": "La route de Lovćen en lacets",
-          "note": "Vingt-cinq virages suspendus au-dessus de la baie, jusqu'au mausolée de Njegoš. Accroche-toi au volant, la vue est vertigineuse."
+          "note": "La route qui monte de Kotor à Njeguši, berceau de la dynastie Petrović-Njegoš, dans le parc national du Lovćen. Accroche-toi au volant, la vue est vertigineuse."
+        },
+        {
+          "name": "Les mosaïques romaines de Risan",
+          "note": "Au fond de la baie, Risan, héritière de Rhizon, la toute première cité des bouches, garde de précieuses mosaïques romaines."
         }
       ],
-      "eat": "Les moules de la baie et le jambon de Njeguši.",
+      "eat": "Le jambon de Njeguši, le fromage du même village conservé dans l'huile, les moules et le risotto noir à la seiche.",
       "getAround": "Bus le long de la baie, bateaux-taxis vers Perast.",
-      "tip": "Les jours d'escale des paquebots, la vieille ville est bondée. Visite-la avant 9 h ou après 17 h.",
+      "tip": "Beaucoup de visiteurs arrivent en bateau de croisière : les jours d'escale, visite la vieille ville tôt le matin ou en fin de journée.",
       "photo": {
         "src": "/images/destinations/montenegro/kotor.jpg",
         "alt": "L'îlot de Notre-Dame-du-Rocher, dans les bouches de Kotor",
@@ -198,35 +207,50 @@
     },
     {
       "slug": "budva",
+      "index": true,
       "name": "Budva et la côte",
       "nights": "2 nuits",
       "for": [
         "experimentateur"
       ],
-      "summary": "La station balnéaire la plus animée du pays, avec sa jolie vieille ville entre remparts et mer, et des plages tout le long de la côte. Le pays côté soleil, baignade et soirées.",
+      "summary": "Le cœur touristique du pays, réputé pour ses nuits animées, avec sa vieille ville entre remparts et mer, et des plages tout le long de la côte. Le pays côté soleil, baignade et soirées.",
       "story": [
-        "Place au soleil, à la baignade et aux soirées dans la station balnéaire la plus animée du pays. Entre remparts et mer, la vieille ville de Budva se découvre au fil de ruelles qui plongent vers la mer, et les plages s'enchaînent tout le long de la côte.",
-        "Sveti Stefan, l'îlot-village le plus photographié du pays, s'admire depuis la plage voisine. Et pour une baignade en douceur, file aux plages de Petrovac, plus familiales et moins bondées."
+        "Côté soleil, baignade et soirées, voici le cœur touristique du pays, réputé pour ses nuits animées. La vieille ville de Budva, entièrement ceinte de remparts de pierre, garde sa citadelle à la pointe sud. Dévastée par le séisme de 1979, elle a été restaurée jusqu'en 1987. Pour la baignade, la plage de Mogren, la plus connue de la ville, se partage en deux parties.",
+        "Le long de la côte, Sveti Stefan est un îlot-village relié à la terre par un étroit tombolo, devenu un complexe hôtelier : admire-le depuis la côte et ses plages de sable rose. Tout au sud de la commune, Petrovac, plus calme, garde une forteresse vénitienne du XVIe siècle, avec les plages voisines de Lučice et Buljarica.",
+        "Hors des foules, regarde l'île Sveti Nikola, face à la vieille ville, à environ un kilomètre de l'autre côté de la baie. Et monte au monastère de Praskvica, relié à Sveti Stefan par un chemin : mentionné dès 1307, il doit son nom à une source au parfum de pêche."
       ],
       "sleep": "Dans la vieille ville ou à Bečići ; à Petrovac pour plus de calme.",
       "see": [
         {
           "name": "La vieille ville de Budva",
-          "note": "Des remparts et des ruelles qui plongent vers la mer."
+          "note": "Entièrement ceinte de remparts de pierre, avec sa citadelle à la pointe sud. Dévastée par le séisme de 1979, elle a été restaurée jusqu'en 1987."
+        },
+        {
+          "name": "La plage de Mogren",
+          "note": "Sans doute la plage la plus connue de Budva, en deux parties, Mogren 1 et Mogren 2."
         },
         {
           "name": "Sveti Stefan",
-          "note": "L'îlot-village le plus photographié du pays, à admirer depuis la plage voisine."
+          "note": "Un îlot-village relié à la terre par un étroit tombolo, devenu un complexe hôtelier. Admire-le depuis la côte, bordée de plages de sable rose."
         },
         {
           "name": "Les plages de Petrovac",
-          "note": "Plus familiales et moins bondées, pour une baignade en douceur."
+          "note": "Tout au sud de la commune, une station plus calme que Budva, avec sa forteresse vénitienne du XVIe siècle et les plages voisines de Lučice et Buljarica."
         }
       ],
-      "hidden": [],
-      "eat": "Poissons grillés et risotto noir.",
-      "getAround": "Bus côtiers fréquents.",
-      "tip": "En août, Budva fait la fête, et fort. Si tu cherches le repos, file à Petrovac.",
+      "hidden": [
+        {
+          "name": "L'île Sveti Nikola",
+          "note": "L'île qui fait face à la vieille ville, à environ un kilomètre de l'autre côté de la baie de Budva."
+        },
+        {
+          "name": "Le monastère de Praskvica",
+          "note": "Relié à Sveti Stefan par un chemin, un monastère mentionné dès 1307, dont le nom vient d'une source au parfum de pêche. Sa seconde église date de 1413."
+        }
+      ],
+      "eat": "Le risotto noir à la seiche, les moules et les fruits de mer de la côte.",
+      "getAround": "Bus le long de la côte, de Budva à Petrovac.",
+      "tip": "Budva est réputée pour sa vie nocturne. Si tu cherches le repos, file à Petrovac, plus calme.",
       "photo": {
         "src": "/images/destinations/montenegro/budva.jpg",
         "alt": "L'îlot de Sveti Stefan, près de Budva",
@@ -239,6 +263,7 @@
     },
     {
       "slug": "durmitor",
+      "index": true,
       "name": "Le parc national du Durmitor",
       "nights": "2 nuits",
       "for": [
@@ -246,32 +271,41 @@
       ],
       "summary": "Des montagnes, des lacs glaciaires et le canyon de la Tara, l'un des plus profonds d'Europe. Le Monténégro côté grand air, à respirer à pleins poumons après la côte.",
       "story": [
-        "Après la côte, place au grand air : des montagnes, des lacs glaciaires et le canyon de la Tara, l'un des plus profonds d'Europe. Commence en douceur avec le Lac noir, une boucle facile et paisible autour du lac, au pied des sommets.",
-        "Le pont de Đurđevića Tara enjambe le canyon, avec une tyrolienne pour les plus courageux. Au printemps et en été, le rafting sur la Tara te fait dévaler la rivière en équipe, avec un opérateur agréé. Et pour le défi, le Bobotov Kuk, plus haut sommet du parc, se conquiert en une journée de randonnée."
+        "Après la côte, respire à pleins poumons. Montagnes, lacs glaciaires et canyon de la Tara composent le Monténégro côté grand air. À 3 kilomètres de Žabljak, le Lac noir, au pied du pic Međed, réunit deux bassins reliés par un étroit chenal, et un sentier en fait tout le tour.",
+        "Le canyon de la Tara, l'un des plus profonds d'Europe, plonge jusqu'à 1 300 mètres : on le descend en rafting, sur une journée ou plus. Au-dessus, le pont de Đurđevića Tara, achevé en 1940, l'enjambe à environ 170 mètres de la rivière. À l'ouest du massif, le lac de Piva est né d'un barrage qui a englouti l'ancienne Plužine.",
+        "Pour les marcheurs en forme, le Bobotov Kuk, plus haut sommet du massif, se conquiert en une longue journée de randonnée depuis Žabljak. Plus tranquille, le monastère de Piva, réputé pour ses fresques, a été déplacé pierre par pierre à Goransko pour échapper aux eaux du lac."
       ],
-      "sleep": "À Žabljak, en chalet ou en guesthouse.",
+      "sleep": "À Žabljak, la ville la plus haute des Balkans, au centre du massif, en chalet ou en guesthouse.",
       "see": [
         {
           "name": "Le Lac noir",
-          "note": "Une boucle facile et paisible autour du lac, au pied des sommets."
+          "note": "À 3 km de Žabljak, au pied du pic Međed, deux bassins reliés par un étroit chenal. Un sentier de 3,5 km fait le tour du lac."
+        },
+        {
+          "name": "Le canyon de la Tara",
+          "note": "L'un des canyons les plus profonds d'Europe, jusqu'à 1 300 m. On le descend en rafting, sur une journée ou plus."
         },
         {
           "name": "Le pont de Đurđevića Tara",
-          "note": "Il enjambe le canyon, avec une tyrolienne pour les plus courageux."
+          "note": "Un pont en arcs achevé en 1940, qui enjambe le canyon à environ 170 m au-dessus de la rivière."
         },
         {
-          "name": "Le rafting sur la Tara",
-          "note": "Au printemps et en été, avec un opérateur agréé, pour dévaler la rivière en équipe."
+          "name": "Le lac de Piva",
+          "note": "Un lac de barrage, à l'ouest du massif, né de la construction du barrage de Mratinje, qui a englouti l'ancienne Plužine."
         }
       ],
       "hidden": [
         {
           "name": "Le Bobotov Kuk",
-          "note": "Le plus haut sommet du parc, à conquérir en une journée de randonnée."
+          "note": "Le plus haut sommet du massif, à 2 523 m. Une randonnée exigeante d'une dizaine d'heures aller-retour depuis Žabljak, pour marcheurs en forme."
+        },
+        {
+          "name": "Le monastère de Piva",
+          "note": "Bâti à la fin du XVIe siècle et réputé pour ses fresques, il a été déplacé pierre par pierre à Goransko, au sud de Plužine, pour échapper aux eaux du lac."
         }
       ],
-      "eat": "Les plats de montagne : agneau, fromage, kačamak (bouillie de maïs).",
-      "getAround": "Voiture conseillée ; routes de montagne étroites.",
+      "eat": "Les plats de montagne, comme le kačamak, une polenta aux pommes de terre et au kaymak, servie avec du lait ou du yaourt.",
+      "getAround": "Voiture conseillée ; routes de montagne étroites. La route rénovée de Risan à Žabljak a rapproché le massif de la côte.",
       "tip": "En altitude, le temps change vite, même en été : garde une veste chaude dans ton sac.",
       "photo": {
         "src": "/images/destinations/montenegro/durmitor.jpg",
@@ -285,34 +319,49 @@
     },
     {
       "slug": "lac-de-skadar",
+      "index": true,
       "name": "Le lac de Skadar",
       "nights": "1 à 2 nuits",
       "for": [
         "souvenirs"
       ],
-      "summary": "Le plus grand lac des Balkans, tapissé de nénuphars, avec ses monastères sur des îlots et ses villages de pêcheurs. Tout est calme ici, la parenthèse idéale entre mer et montagne.",
+      "summary": "Le plus grand lac des Balkans, avec ses îles, ses monastères et ses oiseaux, dont certains des derniers pélicans d'Europe. Tout est calme ici, la parenthèse idéale entre mer et montagne.",
       "story": [
-        "Tout est calme sur le plus grand lac des Balkans, tapissé de nénuphars, avec ses monastères sur des îlots et ses villages de pêcheurs : la parenthèse idéale entre mer et montagne. Le mieux est de le découvrir lors d'une sortie en bateau, au lever ou au coucher du soleil, pour glisser entre les nénuphars, au milieu des oiseaux.",
-        "Au point de vue de Pavlova Strana, la boucle de la rivière Crnojević serpente en contrebas. Puis direction les vignobles autour de Virpazar, pour déguster le vranac, le vin rouge local, au milieu des vignes."
+        "Tout est calme ici, et c'est la parenthèse idéale entre mer et montagne. Le plus grand lac des Balkans se découvre lors d'une sortie en bateau : il forme l'une des grandes réserves d'oiseaux d'Europe, avec quelque 270 espèces, dont certains des derniers pélicans du continent. Côté terre, Virpazar, au cœur de la Crmnica, t'invite dans ses vignobles pour goûter le vranac, le cépage rouge le plus planté du pays.",
+        "Au point de vue de Pavlova Strana, le panorama embrasse la rivière Crnojević et le lac. En contrebas, Rijeka Crnojevića fut un siège de la dynastie, dont l'imprimerie sortit les premiers livres du sud-est de l'Europe. Le pont voulu par le prince Danilo y date de 1853.",
+        "Hors des sentiers battus, le monastère de Kom, bâti entre 1415 et 1427 par la famille Crnojević sur l'îlot d'Odrinska Gora, garde des fresques du XVe siècle. Tout près, là où la Morača rejoint le lac, la forteresse abandonnée de Žabljak Crnojevića, ancienne capitale de la Zeta, dresse encore ses hauts murs et ses tours."
       ],
       "sleep": "À Virpazar ou dans une maison d'hôtes au bord du lac.",
       "see": [
         {
           "name": "Une sortie en bateau",
-          "note": "Au lever ou au coucher du soleil, tu glisses entre les nénuphars, au milieu des oiseaux."
+          "note": "Tu glisses sur l'une des grandes réserves d'oiseaux d'Europe, avec quelque 270 espèces, dont certains des derniers pélicans du continent."
         },
         {
           "name": "Le point de vue de Pavlova Strana",
-          "note": "La boucle de la rivière Crnojević, qui serpente en contrebas."
+          "note": "Un panorama réputé sur la rivière Crnojević, qui serpente en contrebas, et sur le lac."
+        },
+        {
+          "name": "Rijeka Crnojevića",
+          "note": "Un ancien siège des Crnojević, au bord de la rivière, dont l'imprimerie sortit les premiers livres du sud-est de l'Europe. Le pont du prince Danilo date de 1853."
         },
         {
           "name": "Les vignobles autour de Virpazar",
-          "note": "Pour déguster le vranac, le vin rouge local, au milieu des vignes."
+          "note": "Virpazar est au cœur de la Crmnica, terre du vranac, le cépage rouge le plus planté du pays. À déguster au milieu des vignes."
         }
       ],
-      "hidden": [],
-      "eat": "La carpe et l'ablette du lac.",
-      "getAround": "Voiture ou excursion depuis la côte.",
+      "hidden": [
+        {
+          "name": "Le monastère de Kom",
+          "note": "Sur l'îlot d'Odrinska Gora, près de l'embouchure de la rivière Crnojević, un monastère bâti entre 1415 et 1427 par la famille Crnojević, aux fresques du XVe siècle."
+        },
+        {
+          "name": "La forteresse de Žabljak Crnojevića",
+          "note": "Capitale de la Zeta sous les Crnojević au XVe siècle, cette ville fortifiée abandonnée garde ses hauts murs, ses tours et une porte, là où la Morača rejoint le lac."
+        }
+      ],
+      "eat": "La carpe du lac, fraîche ou fumée, et l'ablette fumée et séchée.",
+      "getAround": "Voiture ou excursion depuis la côte. Virpazar a aussi une gare sur la ligne Belgrade-Bar.",
       "tip": "Ajoute une nuit à Cetinje, l'ancienne capitale royale : ça se combine très bien avec le lac.",
       "photo": {
         "src": "/images/destinations/montenegro/lac-de-skadar.jpg",

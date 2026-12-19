@@ -148,6 +148,7 @@
   "cities": [
     {
       "slug": "monaco-ville",
+      "index": true,
       "name": "Le Rocher (Monaco-Ville)",
       "nights": "1 nuit",
       "for": [
@@ -156,33 +157,42 @@
       ],
       "summary": "La vieille ville perchée sur son rocher, entre canons, remparts et vue plongeante sur la côte, avec le palais princier, la cathédrale et le Musée océanographique. Le cœur historique de la principauté, à découvrir de bon matin.",
       "story": [
-        "Le cœur historique de la principauté se découvre de bon matin. Perchée sur son rocher, la vieille ville aligne canons, remparts et vue plongeante sur la côte. Sur sa place bordée de canons se dresse le palais princier, résidence des princes ; chaque jour en fin de matinée, les carabiniers du prince y assurent la relève de la garde, en accès libre.",
-        "Au cœur de la vieille ville, la cathédrale de Monaco est le lieu où reposent les princes. Entre ensuite au Musée océanographique : des aquariums fascinants et toute l'histoire de l'exploration des mers. On adore. Pour souffler, les jardins Saint-Martin offrent une promenade à l'ombre, suspendue au-dessus de la mer, le petit coin de calme du Rocher."
+        "Le cœur historique de la principauté se découvre de bon matin, quand la vieille ville perchée sur son rocher aligne encore au calme canons, remparts et vue plongeante sur la côte. Sur sa place bordée de canons, le palais princier, résidence des princes, voit chaque jour les carabiniers assurer la relève de la garde. L'été, ses Grands Appartements s'ouvrent au public.",
+        "Tout près, la cathédrale de Monaco, en pierre blanche de La Turbie, abrite les tombes de la plupart des princes, dont Rainier III et la princesse Grace, qui s'y étaient mariés en 1956. Le Musée océanographique, fondé par le prince Albert Ier, s'accroche à la falaise face à la mer : aquariums, lagon aux requins et toute l'histoire de l'exploration des mers. On adore. À la pointe nord-est du Rocher, le fort Antoine, forteresse du début du XVIIIe siècle, s'est mué en théâtre en plein air pour les pièces et concerts d'été.",
+        "Pour souffler, glisse-toi dans les jardins Saint-Martin, les plus anciens jardins publics de la principauté : leurs sentiers ombragés de pins épousent la falaise au-dessus de la mer, sous la statue du prince Albert Ier à la barre. Dans la vieille ville, pousse aussi la porte de la chapelle de la Miséricorde, celle des pénitents noirs, dont la première pierre fut bénie en 1639, pour ses sculptures en bois de Bosio."
       ],
-      "sleep": "À Monaco ou dans une ville voisine de la Côte d'Azur.",
+      "sleep": "À Monaco-Ville ou ailleurs dans la principauté, ou dans une ville voisine de la Côte d'Azur.",
       "see": [
         {
           "name": "Le palais princier",
-          "note": "La résidence des princes, et sa place bordée de canons."
+          "note": "La résidence des princes, sur sa place bordée de canons. Chaque jour, les carabiniers y assurent la relève de la garde, et les Grands Appartements s'ouvrent au public l'été."
         },
         {
           "name": "Le Musée océanographique",
-          "note": "Des aquariums fascinants et toute l'histoire de l'exploration des mers. On adore."
+          "note": "Fondé par le prince Albert Ier et bâti à flanc de falaise face à la mer : des aquariums, un lagon aux requins et toute l'histoire de l'exploration des mers. On adore."
         },
         {
           "name": "La cathédrale de Monaco",
-          "note": "C'est ici, au cœur de la vieille ville, que reposent les princes."
+          "note": "En pierre blanche de La Turbie, au cœur de la vieille ville. La plupart des princes y reposent, dont Rainier III et la princesse Grace, mariés ici en 1956."
+        },
+        {
+          "name": "Le fort Antoine",
+          "note": "Une forteresse du début du XVIIIe siècle, à la pointe nord-est du Rocher, devenue un théâtre en plein air qui accueille pièces et concerts l'été."
         }
       ],
       "hidden": [
         {
           "name": "Les jardins Saint-Martin",
-          "note": "Une promenade à l'ombre, suspendue au-dessus de la mer. Le petit coin de calme du Rocher."
+          "note": "Les plus anciens jardins publics de la principauté : des sentiers à l'ombre des pins, accrochés à la falaise au-dessus de la mer, avec la statue du prince Albert Ier à la barre."
+        },
+        {
+          "name": "La chapelle de la Miséricorde",
+          "note": "La chapelle de la confrérie des pénitents noirs, dans la vieille ville, dont la première pierre fut bénie en 1639. À l'intérieur, des sculptures en bois de François Joseph Bosio."
         }
       ],
-      "eat": "Le barbagiuan, un beignet farci typique de Monaco.",
-      "getAround": "À pied, par les escaliers et les ascenseurs publics.",
-      "tip": "Viens tôt le matin : en milieu de journée, le Rocher est pris d'assaut.",
+      "eat": "Le barbagiuan, un beignet farci de blettes, de riz et de ricotta, typique de Monaco et dégusté surtout le 19 novembre, jour de la fête nationale.",
+      "getAround": "À pied, par les escaliers et les ascenseurs publics, ou en bus depuis le reste de la principauté.",
+      "tip": "Viens tôt le matin : en milieu de journée, le Rocher est pris d'assaut. Pour la relève de la garde, sois sur la place du Palais un peu avant midi.",
       "photo": {
         "src": "/images/destinations/monaco/monaco-ville.jpg",
         "alt": "Canons et remparts sur la place du Palais, avec vue sur la côte, à Monaco-Ville",
@@ -195,6 +205,7 @@
     },
     {
       "slug": "monte-carlo",
+      "index": true,
       "name": "Monte-Carlo",
       "nights": "1 nuit",
       "for": [
@@ -203,32 +214,41 @@
       ],
       "summary": "Le casino illuminé la nuit, les grands hôtels et les yachts du port Hercule : Monaco version paillettes. Le quartier où l'on vient flâner et se laisser éblouir.",
       "story": [
-        "Ici, c'est Monaco version paillettes : grands hôtels, yachts et casino illuminé, dans un quartier où l'on vient flâner et se laisser éblouir. Le casino de Monte-Carlo vaut pour son architecture et sa place, surtout le soir, quand tout s'illumine. Côté mer, longe les quais du port Hercule, entre les yachts.",
-        "Pour ralentir le pas, le jardin japonais offre un coin paisible tout près du Larvotto. Et quand vient l'envie de te baigner, la plage du Larvotto, plage publique de la principauté, est équipée de filets anti-méduses."
+        "Ici, c'est Monaco version paillettes : grands hôtels, yachts et casino illuminé, dans un quartier où l'on vient flâner et se laisser éblouir. Le casino de Monte-Carlo, en partie signé Charles Garnier, s'entoure de jardins et d'une terrasse d'où la vue file jusqu'à Bordighera, en Italie. Reviens le soir, quand tout s'illumine. Collé au casino, l'opéra de Monte-Carlo, la salle Garnier, a été inauguré en 1879, puis entièrement rénové avant de rouvrir en 2005.",
+        "Descends ensuite vers le port Hercule, le grand port de plaisance de la principauté, au pied du palais dans le quartier de La Condamine, et longe ses quais entre les yachts. Depuis 2022, les passionnés d'automobile y trouvent aussi la collection de voitures du prince, installée au bord du circuit du Grand Prix.",
+        "Pour ralentir le pas, file au Larvotto. Le jardin japonais, jardin zen dessiné en 1994 par le paysagiste Yasuo Beppu, borde l'avenue Princesse-Grace. Tout près, la plage du Larvotto, dernière plage de la principauté accessible au public, est équipée de filets anti-méduses : parfait pour une pause baignade."
       ],
       "sleep": "À Monte-Carlo ou dans une ville voisine.",
       "see": [
         {
           "name": "Le casino de Monte-Carlo",
-          "note": "Pour son architecture et sa place, surtout quand tout s'illumine le soir."
+          "note": "En partie signé Charles Garnier, il s'entoure de jardins et d'une terrasse d'où la vue file jusqu'à Bordighera, en Italie. À voir surtout le soir, quand tout s'illumine."
+        },
+        {
+          "name": "L'opéra de Monte-Carlo",
+          "note": "La salle Garnier, attenante au casino, inaugurée en 1879. Entièrement rénovée, elle a rouvert ses portes en 2005."
         },
         {
           "name": "Le port Hercule",
-          "note": "On y flâne le long des quais, entre les yachts."
+          "note": "Le grand port de plaisance de la principauté, dans le quartier de La Condamine, au pied du palais. On y flâne le long des quais, entre les yachts."
         },
         {
           "name": "Le jardin japonais",
-          "note": "Un jardin paisible tout près du Larvotto, pour ralentir le pas."
+          "note": "Un jardin zen créé en 1994 par le paysagiste Yasuo Beppu, avenue Princesse-Grace, au Larvotto. Pour ralentir le pas."
         }
       ],
       "hidden": [
         {
           "name": "La plage du Larvotto",
-          "note": "La plage publique de la principauté, pour une pause baignade."
+          "note": "La dernière plage de la principauté accessible au public, le long de l'avenue Princesse-Grace, équipée de filets anti-méduses. Pour une pause baignade."
+        },
+        {
+          "name": "La collection de voitures du prince",
+          "note": "Depuis 2022, elle a quitté Fontvieille pour le port Hercule, au bord du circuit du Grand Prix. Un régal pour les passionnés."
         }
       ],
       "eat": "La socca et les spécialités niçoises, les voisines.",
-      "getAround": "À pied ou en bus.",
+      "getAround": "À pied ou en bus, entre le port Hercule, le casino et le Larvotto.",
       "tip": "L'entrée des salles de jeu du casino est réglementée : renseigne-toi avant d'y aller.",
       "photo": {
         "src": "/images/destinations/monaco/monte-carlo.jpg",
@@ -242,6 +262,7 @@
     },
     {
       "slug": "jardin-exotique",
+      "index": true,
       "name": "Le Jardin exotique et Fontvieille",
       "nights": "Demi-journée",
       "for": [
@@ -250,33 +271,42 @@
       ],
       "summary": "Un jardin de plantes succulentes accroché à la falaise, avec la principauté à tes pieds, et en contrebas un quartier gagné sur la mer. Le Monaco plus calme, loin des paillettes.",
       "story": [
-        "Loin des paillettes, voici le Monaco plus calme. Le Jardin exotique accroche ses plantes succulentes et ses cactus à flanc de falaise, avec toute la principauté à tes pieds.",
-        "En contrebas, Fontvieille est un quartier gagné sur la mer, plus calme, avec son port au pied du Rocher. Dans le parc de Fontvieille, la roseraie Princesse-Grace offre une parenthèse fleurie. Et les passionnés y trouveront un régal : la collection de voitures du prince."
+        "Loin des paillettes, voici le Monaco plus calme. Le Jardin exotique rassemble des plantes succulentes, surtout des cactus venus des régions arides du monde entier, accrochées à la falaise, avec toute la principauté à tes pieds. Dans son enceinte, le musée d'anthropologie préhistorique, fondé en 1902 par le prince Albert Ier, présente les vestiges préhistoriques de Monaco et des environs.",
+        "En contrebas, Fontvieille est un quartier gagné sur la mer entre 1966 et 1973. Son port, l'un des trois de la principauté, s'étire au pied du Rocher. Dans le parc de Fontvieille, la roseraie Princesse-Grace offre une parenthèse fleurie, idéale pour un pique-nique.",
+        "Plus confidentielle, la grotte de l'Observatoire s'ouvre au pied de la falaise du Jardin exotique : on la visite avec un guide, entre stalactites et stalagmites, là où l'on a trouvé des traces de présence humaine préhistorique. De retour à Fontvieille, le musée des timbres et des monnaies expose les monnaies monégasques depuis 1640 et raconte l'histoire postale de la principauté."
       ],
-      "sleep": "À Monaco.",
+      "sleep": "À Monaco, ou dans une ville voisine de la Côte d'Azur.",
       "see": [
         {
           "name": "Le Jardin exotique",
-          "note": "Des cactus à flanc de falaise, et toute la principauté à tes pieds."
+          "note": "Des plantes succulentes, surtout des cactus venus des régions arides du monde entier, accrochées à la falaise, et toute la principauté à tes pieds."
+        },
+        {
+          "name": "Le musée d'anthropologie préhistorique",
+          "note": "Fondé en 1902 par le prince Albert Ier et installé dans l'enceinte du Jardin exotique : des vestiges préhistoriques de Monaco et des environs."
         },
         {
           "name": "Le port de Fontvieille",
-          "note": "Un quartier plus calme, au pied du Rocher."
+          "note": "L'un des trois ports de la principauté, au pied du Rocher, dans un quartier gagné sur la mer entre 1966 et 1973."
         },
         {
           "name": "La roseraie Princesse-Grace",
-          "note": "Une parenthèse fleurie dans le parc de Fontvieille."
+          "note": "Une parenthèse fleurie dans le parc de Fontvieille, avec lequel elle partage environ quatre hectares de verdure."
         }
       ],
       "hidden": [
         {
-          "name": "La collection de voitures du prince",
-          "note": "La collection de voitures du prince, à Fontvieille : un régal pour les passionnés."
+          "name": "La grotte de l'Observatoire",
+          "note": "Une grotte calcaire au pied de la falaise du Jardin exotique, qui se visite avec un guide, entre stalactites et stalagmites. On y a trouvé des traces de présence humaine préhistorique."
+        },
+        {
+          "name": "Le musée des timbres et des monnaies",
+          "note": "À Fontvieille, il expose les monnaies monégasques depuis 1640 et raconte l'histoire postale de la principauté."
         }
       ],
       "eat": "Un pique-nique dans le parc de Fontvieille.",
-      "getAround": "Bus depuis le centre.",
-      "tip": "Jette un œil aux horaires du Jardin exotique avant de monter.",
+      "getAround": "Bus depuis le centre ; les lignes 4 et 6 desservent Fontvieille.",
+      "tip": "Jette un œil aux horaires du Jardin exotique avant de monter : il a longtemps été fermé pour des travaux de consolidation de la falaise.",
       "photo": {
         "src": "/images/destinations/monaco/jardin-exotique.jpg",
         "alt": "Le port de Fontvieille et ses immeubles au pied du Rocher, à Monaco",
