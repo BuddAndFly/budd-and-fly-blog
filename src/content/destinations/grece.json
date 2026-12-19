@@ -211,40 +211,50 @@
     },
     {
       "slug": "santorin",
+      "index": true,
       "name": "Santorin",
       "nights": "2 nuits",
       "for": [
         "souvenirs"
       ],
-      "summary": "La caldeira, les dômes bleus et les villages blancs accrochés à la falaise, sous des couchers de soleil célèbres. C'est magnifique, mais soyons honnêtes : très fréquenté et cher.",
+      "summary": "La caldeira, les dômes bleus et les villages blancs accrochés à la falaise, sous des couchers de soleil célèbres. C'est magnifique, mais soyons honnêtes : l'île est très fréquentée.",
       "story": [
-        "La caldeira, les dômes bleus et les villages blancs accrochés à la falaise : c'est magnifique, mais soyons honnêtes, très fréquenté et cher. Pour la voir sous son meilleur jour, attaque tôt le matin la randonnée de Fira à Oia, environ 10 km le long de la caldeira, la mer en contrebas tout du long. Ensuite, direction Akrotiri, une cité de l'âge du bronze ensevelie par une éruption, un peu la Pompéi grecque. Fascinant.",
-        "Reste le coucher de soleil, célèbre. Oia est bondée : file plutôt à Imerovigli ou au phare d'Akrotiri, pour un moment plus intime. Et pour flâner en paix, rejoins Pyrgos, un village perché à l'intérieur des terres, loin des foules."
+        "La caldeira, les dômes bleus et les villages blancs accrochés à la falaise : c'est magnifique, mais soyons honnêtes, l'île est très fréquentée. Pour la voir sous son meilleur jour, attaque tôt le matin la randonnée de Fira à Oia. Le chemin suit le bord de la caldeira par Imerovigli, au pied du rocher de Skaros et des restes de son château vénitien, la mer en contrebas. Au bout, Oia aligne ses maisons creusées dans la falaise et ses églises à coupoles bleues. Le soir, la foule s'y presse en été pour le coucher de soleil, et des marches raides descendent au petit port d'Ammoudi.",
+        "Côté histoire, Akrotiri est une ville de l'âge du bronze ensevelie sous les cendres de l'éruption minoenne, souvent comparée à Pompéi, aux fresques remarquablement conservées. Fascinant. Bien plus tard, des colons venus de Sparte ont fondé Théra antique sur la montagne de Mesa Vouno : agora, théâtre et sanctuaire d'Apollon s'atteignent par une route en lacets depuis Kamari, ou par les sentiers.",
+        "Pour flâner à l'écart, monte à Pyrgos, bâti en amphithéâtre sur une colline et coiffé des ruines d'un château vénitien, le Kasteli : d'en haut, la vue file sur presque toute l'île. Et à Fira, le musée de Théra préhistorique expose les trouvailles des fouilles de l'île, dont celles d'Akrotiri, avec leurs peintures murales."
       ],
-      "sleep": "Imerovigli ou Firostefani, pour la vue sur la caldeira avec moins de foule qu'à Oia.",
+      "sleep": "À Fira, d'où partent les bus vers toute l'île, ou à Imerovigli, bâti sur le rebord de la caldeira, pour la vue.",
       "see": [
         {
           "name": "La randonnée de Fira à Oia",
-          "note": "Environ 10 km le long de la caldeira, la mer en contrebas tout du long. À attaquer tôt le matin."
+          "note": "Un chemin suit le bord de la caldeira par Imerovigli, au pied du rocher de Skaros et des restes de son château vénitien, la mer en contrebas. À attaquer tôt le matin."
         },
         {
           "name": "Akrotiri",
-          "note": "Une cité de l'âge du bronze ensevelie par une éruption, un peu la Pompéi grecque. Fascinant."
+          "note": "Une ville de l'âge du bronze ensevelie sous les cendres de l'éruption minoenne, souvent comparée à Pompéi. Ses fresques sont remarquablement conservées. Fascinant."
         },
         {
-          "name": "Le coucher de soleil",
-          "note": "Oia est bondée : file plutôt à Imerovigli ou au phare d'Akrotiri, pour un moment plus intime."
+          "name": "Oia et son coucher de soleil",
+          "note": "Maisons creusées dans la falaise et églises à coupoles bleues. Le soir, la foule s'y presse en été pour le coucher de soleil. En bas, des marches raides mènent au petit port d'Ammoudi."
+        },
+        {
+          "name": "Théra antique",
+          "note": "Sur la montagne de Mesa Vouno, les vestiges d'une cité fondée par des colons venus de Sparte : agora, théâtre, sanctuaire d'Apollon. Route en lacets depuis Kamari, ou sentiers."
         }
       ],
       "hidden": [
         {
           "name": "Pyrgos",
-          "note": "Un village perché à l'intérieur des terres, loin des foules, où l'on flâne en paix."
+          "note": "Un village bâti en amphithéâtre sur une colline, coiffé des ruines d'un château vénitien, le Kasteli. D'en haut, la vue file sur presque toute l'île."
+        },
+        {
+          "name": "Le musée de Théra préhistorique",
+          "note": "À Fira, il expose les trouvailles des fouilles de l'île, dont celles d'Akrotiri, avec leurs peintures murales."
         }
       ],
-      "eat": "Les tomates séchées, la fava (purée de pois) et l'assyrtiko, le vin blanc local.",
-      "getAround": "Bus entre les villages, ou quad et voiture de location.",
-      "tip": "En journée, les paquebots déversent des milliers de visiteurs : garde Oia et Fira pour le petit matin ou le soir.",
+      "eat": "Les tomates cerises et la fava (purée de pois) de l'île, et ses vins : l'assyrtiko, un blanc, et le vinsanto, vin de dessert.",
+      "getAround": "Bus fréquents depuis la gare routière de Fira. Ferries quotidiens depuis Le Pirée jusqu'au port d'Athinios, et un aéroport tout proche. Téléphérique, marches ou ânes entre le vieux port de Skala et Fira.",
+      "tip": "Santorin est exposée au risque sismique et volcanique : garde la géolocalisation de ton téléphone active pour recevoir les alertes GR-Alert, et suis les consignes.",
       "photo": {
         "src": "/images/destinations/grece/santorin.jpg",
         "alt": "Un dôme bleu face à la caldeira, à Oia, Santorin",
@@ -257,6 +267,7 @@
     },
     {
       "slug": "naxos",
+      "index": true,
       "name": "Naxos",
       "nights": "3 nuits",
       "for": [
@@ -264,34 +275,43 @@
         "avantgardiste",
         "tous"
       ],
-      "summary": "De longues plages de sable, des villages de montagne entre les oliviers et une vraie vie locale. Notre chouchou des Cyclades pour souffler.",
+      "summary": "De longues plages de sable, des villages de montagne et une vraie vie locale, sur l'île la plus fertile des Cyclades. Notre chouchou pour souffler.",
       "story": [
-        "Notre chouchou des Cyclades pour souffler : de longues plages de sable, des villages de montagne entre les oliviers et une vraie vie locale. Commence par la Portara, la porte de marbre d'un temple inachevé, ouverte sur la mer. À voir quand le soleil se couche derrière. Sur la côte ouest, Agios Prokopios, Agia Anna et Plaka alignent de longues plages de sable où étendre ta serviette.",
-        "Dans l'intérieur, Halki, Apiranthos et Filoti, entre montagnes et oliviers, te font goûter à l'âme de l'île. Et pour les marcheurs, le mont Zas, plus haut sommet des Cyclades, récompense la randonnée par une vue sur les îles."
+        "Notre chouchou des Cyclades pour souffler : de longues plages de sable, des villages de montagne et une vraie vie locale, sur l'île la plus fertile de l'archipel. Commence par la Portara, l'immense porte de marbre d'un temple d'Apollon jamais achevé, sur l'îlot de Palatia relié à la ville par une digue. L'été, on s'y presse pour le coucher du soleil. Juste derrière le port, le Kastro de Chora est le quartier fortifié élevé par le Vénitien Marco Sanudo, fondateur du duché de Naxos, autour du palais ducal et de la cathédrale catholique.",
+        "Sur la côte ouest, près de Chora, Agios Prokopios, Agia Anna et Plaka alignent de longues plages de sable, et le vent qui balaie l'île fait le bonheur des véliplanchistes et des kitesurfeurs. Dans l'intérieur, Halki sur le plateau central, Filoti et Apiranthos, accroché au flanc du mont Fanari avec ses quatre musées, gardent des traditions proches de celles des villages crétois.",
+        "Pour les marcheurs, le mont Zas, aussi appelé mont Zeus, est le plus haut sommet des Cyclades. Et pour une curiosité hors des foules, cherche les kouroi inachevés : près d'Apollonas, au nord, un géant de plus de 10 m gît encore dans sa carrière antique, sans doute un Dionysos. Deux autres reposent à Melanes, dans un jardin."
       ],
       "sleep": "Chora (la ville principale) pour l'animation, ou près des plages de Plaka et Agios Prokopios.",
       "see": [
         {
           "name": "La Portara",
-          "note": "La porte de marbre d'un temple inachevé, ouverte sur la mer. À voir quand le soleil se couche derrière."
+          "note": "L'immense porte de marbre d'un temple d'Apollon jamais achevé, sur l'îlot de Palatia, relié à la ville par une digue. On s'y presse l'été pour le coucher du soleil."
         },
         {
           "name": "Les plages de la côte ouest",
-          "note": "Agios Prokopios, Agia Anna, Plaka : de longues plages de sable où étendre ta serviette."
+          "note": "Agios Prokopios, Agia Anna, Plaka : de longues plages de sable près de Chora. Le vent qui balaie l'île fait aussi le bonheur des véliplanchistes et des kitesurfeurs."
         },
         {
           "name": "Les villages de l'intérieur",
-          "note": "Halki, Apiranthos et Filoti, entre montagnes et oliviers, pour goûter à l'âme de l'île."
+          "note": "Halki sur le plateau central, Filoti, et Apiranthos, accroché au flanc du mont Fanari, avec ses quatre musées et des traditions proches de celles des villages crétois."
+        },
+        {
+          "name": "Le Kastro de Chora",
+          "note": "Le quartier fortifié élevé au bord de la mer par le Vénitien Marco Sanudo, fondateur du duché de Naxos au XIIIe siècle, autour du palais ducal et de la cathédrale catholique."
         }
       ],
       "hidden": [
         {
           "name": "Le mont Zas",
-          "note": "Le plus haut sommet des Cyclades : une randonnée récompensée par une vue sur les îles."
+          "note": "Aussi appelé mont Zeus, c'est le plus haut sommet des Cyclades, à un peu plus de 1 000 m d'altitude. Un beau but de randonnée."
+        },
+        {
+          "name": "Les kouroi inachevés",
+          "note": "Près d'Apollonas, au nord, un kouros de plus de 10 m gît dans une carrière antique ; on y voit sans doute Dionysos. Deux autres reposent à Melanes, dans un jardin."
         }
       ],
-      "eat": "Le fromage graviera de Naxos, les pommes de terre locales et le kitron, liqueur d'agrume.",
-      "getAround": "Bus vers les plages et les villages ; voiture pour plus de liberté.",
+      "eat": "L'arseniko, fromage de Naxos, la patata Naxou, pomme de terre protégée par une IGP, et le kitron, liqueur de cédrat.",
+      "getAround": "Ferries quotidiens vers Le Pirée, Paros, Ios et Santorin, et un petit aéroport. Sur l'île, la voiture te laisse libre de rejoindre plages et villages.",
       "tip": "Naxos est bien reliée par ferry à Paros, Santorin et Athènes : pose-y tes valises pour rayonner dans les Cyclades.",
       "photo": {
         "src": "/images/destinations/grece/naxos.jpg",
@@ -305,6 +325,7 @@
     },
     {
       "slug": "crete",
+      "index": true,
       "name": "La Crète",
       "nights": "5 nuits",
       "for": [
@@ -314,36 +335,41 @@
       ],
       "summary": "Une île qui a tout d'un continent : des gorges, des lagons turquoise, des villes vénitiennes et le palais de Cnossos. Choisis ton coin et prends le temps de l'explorer.",
       "story": [
-        "Une île qui a tout d'un continent : gorges, lagons turquoise, villes vénitiennes et palais antique. Le mieux est de choisir ton coin et de prendre le temps de l'explorer. À La Canée, arpente le port vénitien, ses ruelles et son phare quand la lumière dore les façades. Près d'Héraklion, le palais de Cnossos, centre de la civilisation minoenne, t'offre un saut dans l'Antiquité.",
-        "Les gorges de Samaria, ouvertes de mai à octobre selon la météo, demandent une journée entière : 16 km de descente au cœur des falaises. À Balos et Elafonissi, lagons turquoise et sable rosé sont d'une beauté folle, mais attends-toi à beaucoup de monde en été. Pour changer d'ambiance, monte sur le plateau de Lassithi, entre moulins et villages. Selon la légende, la grotte de Zeus s'y trouve."
+        "Une île qui a tout d'un continent : gorges, lagons, villes vénitiennes et palais antique. Le mieux est de choisir ton coin et de prendre le temps de l'explorer. À La Canée, arpente le port vénitien et son phare, les ruelles de Topanas et de Splantzia, la mosquée de Küçük Hasan et les halles couvertes, quand la lumière dore les façades. À 5 km du centre d'Héraklion, le palais de Cnossos, grand centre de la civilisation minoenne en partie reconstruit par Arthur Evans, t'offre un saut dans l'Antiquité. Ses trésors t'attendent au musée archéologique d'Héraklion.",
+        "Les gorges de Samaria, parc national ouvert de mai à octobre et refuge du kri-kri, déroulent 16 km du plateau d'Omalos jusqu'à Agia Roumeli, sur la mer de Libye, d'où un bateau te ramène. À l'ouest, le lagon de Balos, entre l'île de Gramvousa et la côte, et le sable rose d'Elafonissi, réserve naturelle, sont deux sites très prisés.",
+        "Pour changer d'ambiance, monte sur le plateau de Lassithi, à plus de 800 m, semé de moulins à voiles blanches : près de Psychro, la grotte du Dicté passe dans la mythologie pour le lieu de naissance de Zeus. Puis embarque à Elounda, Plaka ou Agios Nikolaos pour Spinalonga, île fortifiée par les Vénitiens et devenue léproserie jusqu'en 1957."
       ],
       "sleep": "La Canée (Chania) à l'ouest pour le charme, Héraklion pour Cnossos, Réthymnon entre les deux.",
       "see": [
         {
           "name": "La vieille ville de La Canée",
-          "note": "Le port vénitien, ses ruelles et son phare, à arpenter quand la lumière dore les façades."
+          "note": "Le port vénitien et son phare, les ruelles de Topanas et de Splantzia, la mosquée de Küçük Hasan et les halles couvertes, à arpenter quand la lumière dore les façades."
         },
         {
           "name": "Les gorges de Samaria",
-          "note": "16 km de descente, une journée entière au cœur des falaises ; ouvertes de mai à octobre, selon la météo."
+          "note": "16 km de gorge, du plateau d'Omalos jusqu'à Agia Roumeli, sur la mer de Libye, d'où un bateau te ramène. Un parc national ouvert de mai à octobre, refuge du kri-kri."
         },
         {
           "name": "Le palais de Cnossos",
-          "note": "Le centre de la civilisation minoenne, près d'Héraklion. Un saut dans l'Antiquité."
+          "note": "Le grand centre de la civilisation minoenne, à 5 km du centre d'Héraklion, en partie reconstruit par Arthur Evans. Ses trésors sont au musée archéologique d'Héraklion."
         },
         {
           "name": "Balos et Elafonissi",
-          "note": "Des lagons turquoise et du sable rosé, d'une beauté folle, mais beaucoup de monde en été."
+          "note": "Le lagon de Balos, entre l'île de Gramvousa et la côte nord-ouest, et le sable rose d'Elafonissi, réserve naturelle au sud-ouest. Deux sites très prisés."
         }
       ],
       "hidden": [
         {
           "name": "Le plateau de Lassithi",
-          "note": "Des moulins, des villages et, selon la légende, la grotte de Zeus."
+          "note": "Un plateau à plus de 800 m d'altitude, semé de moulins à voiles blanches. Près de Psychro, la grotte du Dicté passe dans la mythologie pour le lieu de naissance de Zeus."
+        },
+        {
+          "name": "Spinalonga",
+          "note": "Une île du golfe d'Elounda, fortifiée par les Vénitiens, devenue léproserie jusqu'en 1957. Des bateaux y partent d'Elounda, de Plaka et d'Agios Nikolaos."
         }
       ],
-      "eat": "Le dakos (pain d'orge, tomate, fromage), l'huile d'olive crétoise et le raki offert en fin de repas.",
-      "getAround": "Une voiture est quasiment indispensable pour profiter de l'île.",
+      "eat": "Le dakos (pain d'orge, tomate, feta ou mizithra), l'huile d'olive crétoise et le tsikoudia, une eau-de-vie de marc souvent offerte en fin de repas.",
+      "getAround": "Une voiture est quasiment indispensable pour profiter de l'île. Aéroport près de La Canée, et ferries quotidiens vers Le Pirée depuis le port de Souda.",
       "tip": "La Crète est grande : choisis l'ouest ou l'est, plutôt que de vouloir tout voir en une semaine et de passer ta vie en voiture.",
       "photo": {
         "src": "/images/destinations/grece/crete.jpg",
@@ -357,35 +383,50 @@
     },
     {
       "slug": "meteores",
+      "index": true,
       "name": "Les Météores",
       "nights": "1 à 2 nuits",
       "for": [
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "Des monastères perchés au sommet de pitons rocheux, comme suspendus entre ciel et terre. Un site unique au monde, et on pèse nos mots.",
+      "summary": "Des monastères perchés au sommet de pitons rocheux, comme suspendus entre ciel et terre. Six y subsistent, classés par l'Unesco pour leur architecture et leur beauté.",
       "story": [
-        "Des monastères perchés au sommet de pitons rocheux, comme suspendus entre ciel et terre. Six d'entre eux sont ouverts à la visite, chacun avec son jour de fermeture : vérifie avant de bâtir ton programme.",
-        "Pour les découvrir comme autrefois, emprunte les sentiers anciens, ces chemins de moines qui relient les monastères à pied. En fin de journée, poste-toi à l'un des points de vue de la route des monastères pour regarder le coucher de soleil embraser les rochers."
+        "Des monastères perchés au sommet de pitons rocheux, comme suspendus entre ciel et terre. Sur vingt-quatre bâtis surtout au XIVe siècle, six subsistent, classés par l'Unesco, et le Grand Météore, Varlaam, la Sainte-Trinité et le couvent Saint-Étienne sont encore habités. Le Grand Météore, fondé en 1356 par Athanase le Météorite, domine de plus de 400 m la vallée du Pénée et garde la plus riche collection de manuscrits du site.",
+        "La Sainte-Trinité, sur sa falaise au nord-est de Kalambaka, se gagne par des tunnels et 130 marches de pierre, et un sentier d'environ 3 km y monte depuis la ville. En bas, Kalambaka s'étend au pied du massif : sa cathédrale byzantine, de la fin du XIe ou du début du XIIe siècle, est le seul monument médiéval de l'ancien évêché.",
+        "Pour sortir des circuits, passe par Kastraki, sur le versant ouest : les creux des rochers ont abrité les premiers ermites, et les parois attirent aujourd'hui randonneurs et grimpeurs. Et à 3 km au sud de Kalambaka, la grotte de Theopetra, habitée par l'homme il y a quelque 50 000 ans, a rouvert au public après restauration, avec un musée au village."
       ],
       "sleep": "Kalambaka ou le village de Kastraki, au pied des rochers.",
       "see": [
         {
-          "name": "Les six monastères ouverts",
-          "note": "Chacun a son jour de fermeture : vérifie avant de bâtir ton programme."
+          "name": "Les six monastères",
+          "note": "Sur vingt-quatre monastères bâtis surtout au XIVe siècle, six subsistent, classés par l'Unesco. Le Grand Météore, Varlaam, la Sainte-Trinité et le couvent Saint-Étienne sont encore habités."
         },
         {
-          "name": "Le coucher de soleil sur les rochers",
-          "note": "Depuis les points de vue de la route des monastères, regarde la lumière embraser les rochers."
+          "name": "Le Grand Météore",
+          "note": "Fondé en 1356 par Athanase le Météorite, perché à plus de 400 m au-dessus de la vallée du Pénée, il garde la plus riche collection de manuscrits des Météores."
         },
         {
-          "name": "Les sentiers anciens",
-          "note": "D'anciens chemins de moines relient les monastères à pied, pour les découvrir comme autrefois."
+          "name": "La Sainte-Trinité",
+          "note": "Perchée sur une falaise au nord-est de Kalambaka, elle se gagne par des tunnels et 130 marches de pierre. Un sentier d'environ 3 km y monte depuis la ville."
+        },
+        {
+          "name": "Kalambaka et sa cathédrale",
+          "note": "La ville s'étend au pied du massif. Sa cathédrale byzantine, de la fin du XIe ou du début du XIIe siècle, est le seul monument médiéval de l'ancien évêché."
         }
       ],
-      "hidden": [],
+      "hidden": [
+        {
+          "name": "La grotte de Theopetra",
+          "note": "À 3 km au sud de Kalambaka, une grotte habitée par l'homme il y a quelque 50 000 ans, ouverte au public après restauration. Un musée l'explique au village."
+        },
+        {
+          "name": "Kastraki",
+          "note": "Le village du versant ouest du massif. Autour, les creux des rochers ont abrité les premiers ermites, et les parois attirent aujourd'hui randonneurs et grimpeurs."
+        }
+      ],
       "eat": "Les tavernes de Kastraki, entre viandes grillées et tourtes aux légumes.",
-      "getAround": "Train depuis Athènes jusqu'à Kalambaka, puis bus, taxi ou marche.",
+      "getAround": "La ligne de Kalambaka est fermée : train d'Athènes à Palaiofarsalos, puis car de remplacement. Sur place, taxi, voiture ou marche.",
       "tip": "Dans les monastères, tenue correcte exigée : jambes et épaules couvertes, et jupe pour les femmes (souvent prêtée à l'entrée).",
       "photo": {
         "src": "/images/destinations/grece/meteores.jpg",
@@ -399,6 +440,7 @@
     },
     {
       "slug": "rhodes",
+      "index": true,
       "name": "Rhodes et le Dodécanèse",
       "nights": "3 à 4 nuits",
       "for": [
@@ -407,41 +449,46 @@
       ],
       "summary": "Une cité médiévale ceinte de remparts, bâtie par les chevaliers Hospitaliers, et l'acropole de Lindos qui domine la mer. Une étape qui mêle histoire et baignade, avec l'île de Symi à portée de bateau.",
       "story": [
-        "Histoire et baignade se mêlent dans cette étape du Dodécanèse. La cité médiévale de Rhodes, bâtie par les chevaliers Hospitaliers et classée à l'Unesco, est entourée de remparts. Remonte la rue des Chevaliers jusqu'au palais des Grands Maîtres. À Lindos, l'acropole domine la mer : le temple d'Athéna Lindia et un château des chevaliers se perchent au-dessus du village et de la baie Saint-Paul.",
-        "Depuis Mandraki, des bateaux partent chaque jour pour Symi, l'île voisine, avec son port bordé de maisons néoclassiques colorées et le monastère de Panormitis.",
-        "À l'écart des grands sites, Kamiros garde les vestiges d'une cité antique sur la côte nord-ouest. Loin des plages, la vallée des Papillons, Petaloudes, accueille en été une foule de papillons de nuit, des écailles. Une balade à part."
+        "Histoire et baignade se mêlent dans cette étape du Dodécanèse. La cité médiévale de Rhodes, classée par l'Unesco, tient dans 4 km de remparts bâtis par les chevaliers Hospitaliers. Remonte la rue des Chevaliers jusqu'au palais des Grands Maîtres : ancienne citadelle byzantine soufflée par une explosion en 1856, rebâtie par les Italiens, c'est aujourd'hui un musée aux mosaïques venues de Kos. Puis flâne jusqu'à La Juderia, l'ancien quartier juif.",
+        "À 40 km au sud, Lindos et son acropole dominent la mer : le temple dorique d'Athéna Lindia et un château des chevaliers se perchent au-dessus du village et de la baie Saint-Paul. Depuis le port de Mandraki, des bateaux d'excursion filent vers Symi, l'île voisine, avec le port de Gialos bordé de maisons néoclassiques colorées et le monastère de Panormitis.",
+        "À l'écart des grands sites, Kamiros, fondée par les Doriens sur la côte nord-ouest, garde son acropole, ses quartiers en terrasses et son agora. Et dans la vallée des Papillons, Petaloudes, des milliers d'écailles, des papillons de nuit, se posent vers la fin mai, attirées par les liquidambars. Reste discret : les déranger les épuise."
       ],
       "sleep": "Dans la vieille ville de Rhodes ou près du port de Mandraki pour les bateaux, à Lindos pour le village et ses plages.",
       "see": [
         {
           "name": "La cité médiévale de Rhodes",
-          "note": "Classée à l'Unesco et entourée de remparts. Remonte la rue des Chevaliers jusqu'au palais des Grands Maîtres."
+          "note": "Classée par l'Unesco, elle tient dans 4 km de remparts bâtis par les Hospitaliers. Remonte la rue des Chevaliers, puis flâne jusqu'à La Juderia, l'ancien quartier juif."
+        },
+        {
+          "name": "Le palais des Grands Maîtres",
+          "note": "Ancienne citadelle byzantine devenue palais des Hospitaliers, soufflée par une explosion en 1856 puis rebâtie par les Italiens. C'est aujourd'hui un musée, avec des mosaïques de Kos."
         },
         {
           "name": "Lindos et son acropole",
-          "note": "Le temple d'Athéna Lindia et un château des chevaliers, perchés au-dessus du village et de la baie Saint-Paul."
+          "note": "À 40 km au sud de Rhodes, le temple dorique d'Athéna Lindia et un château des chevaliers coiffent l'acropole, au-dessus du village et de la baie Saint-Paul."
         },
         {
           "name": "Symi",
-          "note": "Une île voisine, avec son port bordé de maisons néoclassiques colorées et le monastère de Panormitis. Des bateaux y partent chaque jour depuis Mandraki."
+          "note": "Une île voisine, avec le port de Gialos bordé de maisons néoclassiques colorées et le monastère de Panormitis. Des bateaux d'excursion y vont depuis le port de Mandraki."
         }
       ],
       "hidden": [
         {
           "name": "Kamiros",
-          "note": "Les vestiges d'une cité antique sur la côte nord-ouest, à l'écart des grands sites de l'île."
+          "note": "Une cité antique fondée par les Doriens sur la côte nord-ouest : acropole et temple d'Athéna, quartiers d'habitation en terrasses et agora, à l'écart des grands sites."
         },
         {
           "name": "La vallée des Papillons (Petaloudes)",
-          "note": "En été, une foule de papillons de nuit, des écailles, s'y rassemble. Une balade à part, loin des plages."
+          "note": "Vers la fin mai, des milliers d'écailles, des papillons de nuit, s'y posent, attirées par les liquidambars. Reste discret : les déranger les épuise."
         }
       ],
       "eat": "Le meze et le poisson grillé des tavernes, les spécialités de l'île comme les pitaroudia, et un verre de souma, l'alcool local.",
-      "getAround": "Bus RODA en ville, KTEL vers les villages de la côte est, et bateaux depuis Mandraki vers Symi et Lindos. Voiture pour explorer la côte ouest.",
+      "getAround": "Bus RODA en ville, KTEL vers les villages de la côte est, et bateaux depuis Mandraki vers Symi et la côte sud-est. Voiture pour explorer la côte ouest.",
       "tip": "Monte à l'acropole de Lindos tôt le matin : c'est l'un des coins les plus chauds de Grèce, et l'été la montée en plein soleil est rude."
     },
     {
       "slug": "mykonos-paros",
+      "index": true,
       "name": "Mykonos, Délos et Paros",
       "nights": "3 à 4 nuits",
       "for": [
@@ -450,28 +497,37 @@
       ],
       "summary": "Des moulins alignés face à la mer, une île sacrée couverte de ruines et des ports blancs où l'on traîne le soir. Avec Naxos et Santorin, elles dessinent un beau tour des Cyclades en ferry.",
       "story": [
-        "Moulins alignés face à la mer, île sacrée couverte de ruines, ports blancs où l'on traîne le soir. Dans la Chora de Mykonos, les moulins vénitiens s'alignent sur la colline, près de l'église Paraportiani et de la Petite Venise, ses maisons de pêcheurs au-dessus de l'eau, où l'on se retrouve au coucher du soleil.",
-        "Des bateaux partent de Mykonos pour Délos, tout près, l'île où seraient nés Apollon et Artémis, classée par l'UNESCO. Suis la Voie sacrée jusqu'à la terrasse des Lions. Sur Paros, Parikia, la capitale, est bâtie sur le site de l'ancienne cité : entre dans l'église de la Panagia Ekatontapiliani, dont le nom évoque « cent portes ». Pour une pause tranquille, monte à Lefkes, un village de montagne au cœur de Paros, loin des ports, au milieu des collines de l'île."
+        "Moulins alignés face à la mer, île sacrée couverte de ruines, ports blancs où l'on traîne le soir. Dans la Chora de Mykonos, les moulins vénitiens du XVIe siècle s'alignent sur la colline, près de l'église Paraportiani et de la Petite Venise, ses maisons aux balcons au-dessus de l'eau, où l'on se retrouve au coucher du soleil. Des bateaux partent souvent de Mykonos pour Délos, l'île où seraient nés Apollon et Artémis, classée par l'Unesco : suis la Voie sacrée jusqu'à la terrasse des Lions, puis cherche la maison de Dionysos.",
+        "Sur Paros, Parikia, la capitale, est bâtie sur le site de la cité antique. Entre dans la Panagia Ekatontapiliani, l'église « aux cent portes », puis monte au château médiéval, fait du marbre d'un temple d'Apollon. Au nord-est, Naoussa, village de pêcheurs fondé par les Vénitiens, garde les restes du fort qui protégeait son port, avec les plages de Kolympithres tout près.",
+        "Pour une pause tranquille, monte à Lefkes, village de montagne à une dizaine de kilomètres de Parikia, loin des ports. Ou saute dans le ferry de Pounda pour Antiparos, la petite voisine : au centre, une grotte fréquentée dès le Néolithique et couverte de noms gravés, au port, le Kastro vénitien de 1440."
       ],
-      "sleep": "À Mykonos, dans la Chora ou tout près. À Paros, à Parikia, le port des ferries, ou à Naoussa, au nord de l'île.",
+      "sleep": "À Mykonos, dans la Chora ou tout près. À Paros, à Parikia, le port des ferries, ou à Naoussa, au nord-est de l'île.",
       "see": [
         {
           "name": "La Chora de Mykonos",
-          "note": "Les moulins vénitiens alignés sur la colline, l'église Paraportiani et la Petite Venise, ses maisons de pêcheurs au-dessus de l'eau, où l'on se retrouve au coucher du soleil."
+          "note": "Les moulins vénitiens du XVIe siècle alignés sur la colline, l'église Paraportiani et la Petite Venise, ses maisons aux balcons au-dessus de l'eau, où l'on se retrouve au coucher du soleil."
         },
         {
           "name": "Délos",
-          "note": "Tout près de Mykonos, l'île où seraient nés Apollon et Artémis, classée par l'UNESCO. Suis la Voie sacrée jusqu'à la terrasse des Lions. Les bateaux partent de Mykonos."
+          "note": "L'île où seraient nés Apollon et Artémis, classée par l'Unesco, où des bateaux vont souvent depuis Mykonos. Suis la Voie sacrée jusqu'à la terrasse des Lions, puis la maison de Dionysos."
         },
         {
           "name": "Parikia",
-          "note": "La capitale de Paros, bâtie sur le site de l'ancienne cité. Entre dans l'église de la Panagia Ekatontapiliani, dont le nom évoque « cent portes »."
+          "note": "La capitale de Paros, bâtie sur la cité antique. Entre dans la Panagia Ekatontapiliani, l'église « aux cent portes », puis monte au château médiéval fait du marbre d'un temple d'Apollon."
+        },
+        {
+          "name": "Naoussa",
+          "note": "Un village de pêcheurs au nord-est de Paros, fondé par les Vénitiens, qui garde les restes de son fort bâti pour protéger le port. Les plages de Kolympithres sont tout près."
         }
       ],
       "hidden": [
         {
           "name": "Lefkes",
-          "note": "Un village de montagne au cœur de Paros, loin des ports. Une pause tranquille au milieu des collines de l'île."
+          "note": "Un village de montagne de l'intérieur, à une dizaine de kilomètres de Parikia, loin des ports. Une pause tranquille au cœur de Paros."
+        },
+        {
+          "name": "Antiparos",
+          "note": "La petite voisine, à un saut de ferry depuis Pounda. Au centre, une grotte fréquentée dès le Néolithique et couverte de noms gravés ; au port, le Kastro vénitien de 1440."
         }
       ],
       "eat": "À Mykonos, le kopanisti, un fromage local, et la louza, une viande de porc séchée. Sur le port, poisson et mezze face à la mer.",
@@ -480,6 +536,7 @@
     },
     {
       "slug": "corfou",
+      "index": true,
       "name": "Corfou et Paxos (îles Ioniennes)",
       "nights": "3 nuits",
       "for": [
@@ -488,37 +545,46 @@
       ],
       "summary": "Une vieille ville vénitienne serrée entre deux forteresses, des baies turquoise et des collines d'oliviers. Corfou ouvre la Grèce par l'ouest, entre culture et baignade.",
       "story": [
-        "Corfou ouvre la Grèce par l'ouest, entre culture et baignade. La vieille ville, classée par l'UNESCO, garde l'empreinte de Venise et se serre entre deux forteresses. Fais une pause sous les arcades du Liston, bordées de cafés. À Gastouri, au sud de la ville, l'Achilleion est le palais d'été que l'impératrice Élisabeth d'Autriche, Sissi, fit bâtir : statues et peintures y célèbrent le héros Achille.",
-        "Sur la côte nord-ouest, Paleokastritsa est connu pour ses falaises et ses plages, avec un monastère sur la presqu'île. Juste au nord, les ruines byzantines d'Angelokastro dominent la mer du haut d'une falaise.",
-        "Au sud de Corfou, la petite île de Paxos, couverte d'oliviers, offre le port de Gaios et des falaises percées de grottes bleues. Antipaxos est juste à côté."
+        "Corfou ouvre la Grèce par l'ouest, entre culture et baignade. La vieille ville, classée par l'Unesco, garde l'empreinte de Venise entre ses deux forteresses. Flâne sur le Liston, rue piétonne inspirée de la rue de Rivoli, puis entre dans l'église Saint-Spyridon. Mon Repos, villa bâtie pour le haut-commissaire britannique et maison natale du prince Philip, abrite le musée de Palaiopolis au milieu des jardins.",
+        "À Gastouri, à 10 km au sud, l'Achilleion est le palais que l'impératrice Élisabeth d'Autriche, Sissi, fit bâtir en hommage à Achille, avant qu'il devienne la résidence d'été de Guillaume II. Sur la côte nord-ouest, Paleokastritsa est connu pour ses falaises et ses plages, avec un monastère du XIIIe siècle et son musée au sommet de la presqu'île. Juste au nord se dresse la forteresse d'Angelokastro.",
+        "Loin de la foule, grimpe au mont Pantokrator, le plus haut sommet de l'île, coiffé d'un monastère : la vue porte sur toute l'île et sur l'Albanie, et le vieux village de Perithia est à son pied. Ou embarque pour Paxos, à 15 km au sud, couverte d'oliviers, avec les ports de Gaios et de Lakka et des falaises blanches percées de grottes bleues. Antipaxos est juste à côté."
       ],
       "sleep": "Dans la vieille ville de Corfou ou tout près, puis sur la côte nord-ouest, autour de Paleokastritsa, pour la mer.",
       "see": [
         {
           "name": "La vieille ville de Corfou",
-          "note": "Classée par l'UNESCO, elle garde l'empreinte de Venise et deux forteresses l'encadrent. Fais une pause sous les arcades du Liston, bordées de cafés."
+          "note": "Classée par l'Unesco, elle garde l'empreinte de Venise entre ses deux forteresses. Flâne sur le Liston, rue piétonne inspirée de la rue de Rivoli, puis entre dans l'église Saint-Spyridon."
         },
         {
           "name": "L'Achilleion",
-          "note": "Le palais d'été que l'impératrice Élisabeth d'Autriche, Sissi, fit bâtir à Gastouri, au sud de la ville. Statues et peintures y célèbrent le héros Achille."
+          "note": "Le palais que l'impératrice Élisabeth d'Autriche, Sissi, fit bâtir à Gastouri, à 10 km au sud de la ville, en hommage à Achille. Il fut ensuite la résidence d'été de Guillaume II."
         },
         {
           "name": "Paleokastritsa",
-          "note": "Un village de la côte nord-ouest, connu pour ses falaises et ses plages, avec un monastère sur la presqu'île. Juste au nord, les ruines byzantines d'Angelokastro dominent la mer du haut d'une falaise."
+          "note": "Sur la côte nord-ouest, des falaises et des plages, avec un monastère du XIIIe siècle et son musée au sommet de la presqu'île. Juste au nord, la forteresse d'Angelokastro."
+        },
+        {
+          "name": "Mon Repos",
+          "note": "Une villa bâtie pour le haut-commissaire britannique, où naquit le prince Philip. Elle abrite le musée de Palaiopolis, au milieu des jardins, sur le site de la cité antique."
         }
       ],
       "hidden": [
         {
           "name": "Paxos",
-          "note": "Une petite île au sud de Corfou, couverte d'oliviers, avec le port de Gaios et des falaises percées de grottes bleues. Antipaxos est juste à côté."
+          "note": "À 15 km au sud de Corfou, une île couverte d'oliviers, avec les ports de Gaios et de Lakka et des falaises blanches percées de grottes bleues. Antipaxos est juste à côté."
+        },
+        {
+          "name": "Le mont Pantokrator",
+          "note": "Le plus haut sommet de l'île, au nord-est, coiffé d'un monastère. De là-haut, la vue porte sur toute l'île et sur l'Albanie. Le vieux village de Perithia est à son pied."
         }
       ],
       "eat": "La pastitsada, héritée de Venise, et le sofrito, l'un des plats les plus populaires de l'île.",
-      "getAround": "L'aéroport de Corfou, tout près de la ville, reçoit des vols d'Europe surtout d'avril à octobre. Ferries depuis Igoumenitsa et vers Paxos. Voiture pour sillonner l'île.",
+      "getAround": "L'aéroport, à 2 km au sud de la ville, reçoit surtout des vols d'avril à octobre. Ferries vers Igoumenitsa et Paxos. Voiture pour sillonner l'île.",
       "tip": "Loue une voiture pour quelques jours : les baies, les villages et l'Achilleion sont dispersés sur toute l'île."
     },
     {
       "slug": "peloponnese",
+      "index": true,
       "name": "Le Péloponnèse (Nauplie, Mycènes, Olympie)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -527,77 +593,90 @@
       ],
       "summary": "La porte des Lionnes de Mycènes, le théâtre d'Épidaure et le stade d'Olympie : la Grèce antique à chaque étape. Une boucle en voiture depuis Athènes, avec Nauplie comme port d'attache.",
       "story": [
-        "La Grèce antique à chaque étape, dans une boucle en voiture depuis Athènes. Nauplie, première capitale de la Grèce moderne aux maisons colorées, sert de port d'attache. La forteresse vénitienne de Palamède la domine, et le fort Bourtzi occupe le milieu du port.",
-        "À Mycènes, la porte des Lionnes et le trésor d'Atrée sont classés par l'UNESCO. À Épidaure, le théâtre antique, réputé pour son acoustique, accueille encore des spectacles l'été. Plus loin, Olympie, sanctuaire de Zeus et berceau des Jeux antiques, est aussi classée : c'est ici, devant le temple d'Héra, qu'on allume la flamme olympique.",
-        "Pour une étape à part, rejoins Monemvasia, une ville fortifiée sur un rocher, reliée à la côte par une étroite langue de sable. Ses ruelles ne laissent passer que les piétons et les ânes."
+        "La Grèce antique à chaque étape, dans une boucle en voiture depuis Athènes. Nauplie, capitale du pays de 1829 à 1834, sert de port d'attache. La forteresse de Palamède, dernier grand chantier de Venise, la domine, et le fort Bourtzi occupe le milieu du port. Tout près, Mycènes aligne la porte des Lionnes, ses murs cyclopéens et le trésor d'Atrée, une grande tombe à coupole. Le site est classé par l'Unesco avec Tirynthe.",
+        "Le théâtre d'Épidaure, réputé pour son acoustique, appartient au sanctuaire d'Asclépios, lui aussi classé, et le festival d'Épidaure y joue chaque été. Plus loin, Olympie, sanctuaire de Zeus et berceau des Jeux antiques, est également classée : c'est ici, devant le temple d'Héra, qu'on allume la flamme olympique, et le musée garde l'Hermès de Praxitèle.",
+        "Pour une étape à part, file au-dessus de Sparte jusqu'à Mystra, ville byzantine des despotes de Morée, avec ses églises à fresques, sa forteresse et le monastère de la Pantanassa, habité par des religieuses. Puis rejoins Monemvasia, ville fortifiée sur un rocher reliée à la côte par une étroite langue de sable : bien des ruelles ne laissent passer que piétons et ânes, et la ville haute garde l'église Sainte-Sophie."
       ],
-      "sleep": "À Nauplie, dans la vieille ville, pour rayonner vers Mycènes et Épidaure. Puis à Olympie ou à Monemvasia selon ta route.",
+      "sleep": "À Nauplie, dans la vieille ville, pour rayonner vers Mycènes et Épidaure. Puis à Olympie, à Sparte pour Mystra, ou à Monemvasia, selon ta route.",
       "see": [
         {
           "name": "Nauplie",
-          "note": "La première capitale de la Grèce moderne, aux maisons colorées. La forteresse vénitienne de Palamède la domine et le fort Bourtzi occupe le milieu du port."
+          "note": "Capitale de la Grèce de 1829 à 1834. La forteresse de Palamède, dernier grand chantier de Venise, la domine, et le fort Bourtzi occupe le milieu du port."
         },
         {
-          "name": "Mycènes et Épidaure",
-          "note": "À Mycènes, la porte des Lionnes et le trésor d'Atrée, classés par l'UNESCO. À Épidaure, un théâtre antique réputé pour son acoustique, où l'on joue encore l'été."
+          "name": "Mycènes",
+          "note": "La porte des Lionnes, les murs cyclopéens et le trésor d'Atrée, grande tombe à coupole. Le site est classé par l'Unesco avec celui de Tirynthe, tout proche."
+        },
+        {
+          "name": "Le théâtre d'Épidaure",
+          "note": "Réputé pour son acoustique, ce théâtre du IVe siècle av. J.-C. fait partie du sanctuaire d'Asclépios, classé par l'Unesco. Le festival d'Épidaure y joue chaque été."
         },
         {
           "name": "Olympie",
-          "note": "Le sanctuaire de Zeus, berceau des Jeux antiques, classé par l'UNESCO. C'est ici, devant le temple d'Héra, qu'on allume la flamme olympique."
+          "note": "Le sanctuaire de Zeus, berceau des Jeux antiques, classé par l'Unesco. C'est ici, devant le temple d'Héra, qu'on allume la flamme olympique. Le musée garde l'Hermès de Praxitèle."
         }
       ],
       "hidden": [
         {
           "name": "Monemvasia",
-          "note": "Une ville fortifiée sur un rocher, reliée à la côte par une étroite langue de sable. Ses ruelles ne laissent passer que les piétons et les ânes."
+          "note": "Une ville fortifiée sur un rocher, reliée à la côte par une étroite langue de sable. Bien des ruelles ne laissent passer que piétons et ânes, et la ville haute garde l'église Sainte-Sophie."
+        },
+        {
+          "name": "Mystra",
+          "note": "Au-dessus de Sparte, la ville byzantine fortifiée des despotes de Morée, classée par l'Unesco : églises à fresques, forteresse, et le monastère de la Pantanassa, habité par des religieuses."
         }
       ],
       "eat": "Le vin rouge de Némée, issu du cépage agiorgitiko, et les olives de Kalamata, au sud-ouest de la péninsule.",
-      "getAround": "La voiture est indispensable sur les routes de montagne du Péloponnèse. Des bus KTEL relient Athènes à Nauplie.",
+      "getAround": "La voiture te laisse libre de relier les sites. Des bus KTEL relient Athènes à Nauplie en un peu plus de deux heures.",
       "tip": "Le printemps est idéal : les sites antiques se visitent au frais, avant la grande chaleur de l'été."
     },
     {
       "slug": "thessalonique",
+      "index": true,
       "name": "Thessalonique",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "technofluenceur"
       ],
-      "summary": "Une promenade au bord de l'eau, une tour blanche et des églises byzantines classées. La grande ville du nord se goûte autant qu'elle se visite, et se relie en train aux Météores.",
+      "summary": "Une promenade au bord de l'eau, une tour blanche et des églises byzantines classées. La grande ville du nord se goûte autant qu'elle se visite, et se relie en train à Athènes.",
       "story": [
-        "La grande ville du nord se goûte autant qu'elle se visite. La Tour blanche, son symbole, abrite un musée sur son histoire, et à ses pieds commencent les jardins de la Nea Paralia, le long du golfe Thermaïque. Un peu plus loin, la Rotonde et l'arc de Galère, deux monuments romains voulus par l'empereur Galère. La Rotonde fait partie des monuments paléochrétiens et byzantins de la ville classés par l'UNESCO.",
-        "Grimpe ensuite à Ano Poli, la ville haute épargnée par le grand incendie du début du XXe siècle : le quartier le plus traditionnel, avec ses ruelles en pente.",
-        "Pour sentir le pouls de la ville, plonge dans le marché Modiano, le marché central du quartier de Kapani. Et hors de la ville, Vergina, l'ancienne Aigai, première capitale de la Macédoine classée par l'UNESCO, abrite un musée construit sur les tombes royales, laissées en place sous le tumulus."
+        "La grande ville du nord se goûte autant qu'elle se visite. La Tour blanche, son symbole, abrite un musée sur son histoire, et à ses pieds commencent les jardins à thème de la Nea Paralia, sur environ 3 km le long du golfe Thermaïque. Un peu plus loin, la Rotonde et l'arc de Galère, deux monuments romains voulus par l'empereur Galère. La Rotonde fait partie des monuments paléochrétiens et byzantins de la ville classés par l'Unesco.",
+        "Classée elle aussi, l'église Saint-Démétrios est le grand sanctuaire du saint patron de la ville : quelques mosaïques anciennes ont survécu à l'incendie de 1917, et sa crypte accueille des expositions. Grimpe ensuite à Ano Poli, la ville haute épargnée par ce grand incendie, qui a gardé son caractère traditionnel.",
+        "Pour sentir le pouls de la ville, plonge dans le marché Modiano, le marché central du quartier de Kapani, près de la place Aristote. Et hors de la ville, Vergina, l'ancienne Aigai, première capitale de la Macédoine classée par l'Unesco, abrite un musée construit sur les tombes royales, laissées en place sous le tumulus."
       ],
       "sleep": "Dans le centre, entre la place Aristote et le front de mer, ou dans la ville haute, Ano Poli, plus calme.",
       "see": [
         {
           "name": "La Tour blanche et le front de mer",
-          "note": "Le symbole de la ville abrite un musée sur son histoire. À ses pieds commencent les jardins de la Nea Paralia, le long du golfe Thermaïque."
+          "note": "Le symbole de la ville abrite un musée sur son histoire. À ses pieds commencent les jardins à thème de la Nea Paralia, sur environ 3 km le long du golfe Thermaïque."
         },
         {
           "name": "La Rotonde et l'arc de Galère",
-          "note": "Deux monuments romains voulus par l'empereur Galère. La Rotonde fait partie des monuments paléochrétiens et byzantins de la ville classés par l'UNESCO."
+          "note": "Deux monuments romains voulus par l'empereur Galère. La Rotonde fait partie des monuments paléochrétiens et byzantins de la ville classés par l'Unesco."
         },
         {
           "name": "Ano Poli",
-          "note": "La ville haute, épargnée par le grand incendie du début du XXe siècle. Le quartier le plus traditionnel de la ville, avec ses ruelles en pente."
+          "note": "La ville haute, épargnée par le grand incendie de 1917, a gardé son caractère traditionnel."
+        },
+        {
+          "name": "L'église Saint-Démétrios",
+          "note": "Le grand sanctuaire du saint patron de la ville, classé par l'Unesco. Quelques mosaïques anciennes ont survécu à l'incendie de 1917, et sa crypte accueille des expositions."
         }
       ],
       "hidden": [
         {
           "name": "Vergina (Aigai)",
-          "note": "L'ancienne Aigai, première capitale de la Macédoine, classée par l'UNESCO. Un musée a été construit sur les tombes royales, laissées en place sous le tumulus."
+          "note": "L'ancienne Aigai, première capitale de la Macédoine, classée par l'Unesco. Un musée a été construit sur les tombes royales, laissées en place sous le tumulus."
         },
         {
           "name": "Le marché Modiano",
-          "note": "Le marché central, dans le quartier de Kapani. Un bon endroit pour sentir le pouls de la ville."
+          "note": "Le marché central, dans le quartier de Kapani, près de la place Aristote. Un bon endroit pour sentir le pouls de la ville."
         }
       ],
-      "eat": "La bougatsa au petit-déjeuner, feuilletée et garnie de crème, de fromage ou de viande, le koulouri à grignoter en marchant et, au dessert, les trigona Panoramatos.",
-      "getAround": "Aéroport Makedonia et trains depuis Athènes. En ville, la marche, le bus et le métro, ouvert récemment.",
-      "tip": "Prends le temps de manger : restée ottomane plus longtemps que le sud, la ville a une cuisine plus épicée que le reste de la Grèce."
+      "eat": "La bougatsa au petit-déjeuner, sucrée ou salée, le koulouri à grignoter en marchant, et les étals de poisson, d'épices et de douceurs du marché de Kapani.",
+      "getAround": "Aéroport Makedonia, à 13 km au sud-est, et trains depuis Athènes. En ville, la marche, le bus et le métro, ouvert en 2024.",
+      "tip": "Depuis l'aéroport, le bus 01X roule jour et nuit jusqu'à la gare routière. Une navette rejoint aussi le métro à Nea Elvetia."
     }
   ],
   "itineraries": [

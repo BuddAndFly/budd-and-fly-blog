@@ -144,6 +144,7 @@
   "cities": [
     {
       "slug": "accra",
+      "index": true,
       "name": "Accra",
       "nights": "3 nuits",
       "for": [
@@ -152,37 +153,42 @@
       ],
       "summary": "Une capitale qui vibre, entre scène culturelle, marchés bruyants et pirogues peintes du vieux Jamestown. Le point de départ plein d'énergie de ton voyage.",
       "story": [
-        "Une capitale qui vibre, entre scène culturelle, marchés bruyants et pirogues peintes : c'est le point de départ plein d'énergie de ton voyage. File d'abord à Jamestown, le vieux quartier de pêcheurs et son phare, où la vie se joue au bord de l'eau. Puis plonge dans le marché de Makola, le grand marché de la ville, bruyant et coloré, où tous tes sens sont en éveil. Changement de ton au mausolée Kwame Nkrumah, un lieu solennel qui rend hommage au père de l'indépendance.",
-        "Pour vivre Accra comme ses habitants, va à la Labadi Beach, la plage qui s'anime le week-end. Et ne repars pas sans avoir vu les fabricants de cercueils de Teshie : leurs cercueils prennent la forme d'objets du quotidien, inventifs et joyeux. Il fallait y penser."
+        "Une capitale qui vibre, entre scène culturelle, marchés bruyants et pirogues peintes. Commence par Jamestown, le plus vieux quartier d'Accra avec Usshertown, né au XVIIe siècle autour de James Fort et d'Ussher Fort. C'est encore un village de pêcheurs ga, avec son phare et les salles de boxe de Bukom. Plonge ensuite dans le marché de Makola, tenu surtout par des femmes : on y trouve de tout, des pièces auto aux escargots, des perles artisanales aux ustensiles de cuisine.",
+        "Changement de ton au mausolée Kwame Nkrumah. Le premier président du pays y repose avec son épouse Fathia, sur l'ancien terrain de polo où il proclama l'indépendance, et un musée retrace sa vie. Tout près, Black Star Square, la place de l'Indépendance qu'il a voulue, aligne l'arche de l'Indépendance et la porte de l'Étoile noire, où passe le défilé de la fête nationale, le 6 mars.",
+        "Pour vivre la ville comme ses habitants, file à la Labadi Beach, la plage de La, près de Teshie, où reggae, hiplife et percussions animent souvent le week-end. On n'y vient pas pour nager : France Diplomatie juge la baignade dangereuse sur toute la côte. Et à Teshie même, va voir les fabricants de cercueils : chez les Ga, le cercueil prend la forme d'un animal ou d'un objet qui évoque le métier du défunt. Il fallait y penser."
       ],
-      "sleep": "À Osu ou East Legon.",
+      "sleep": "À Osu, quartier né autour de l'ancien fort danois de Christiansborg, ou à East Legon.",
       "see": [
         {
           "name": "Jamestown",
-          "note": "Le vieux quartier de pêcheurs et son phare, où la vie se joue au bord de l'eau."
+          "note": "Avec Usshertown, le plus vieux quartier d'Accra, né au XVIIe siècle autour de James Fort et d'Ussher Fort. Un village de pêcheurs ga, avec son phare et les salles de boxe de Bukom."
         },
         {
           "name": "Le mausolée Kwame Nkrumah",
-          "note": "Un lieu solennel qui rend hommage au père de l'indépendance."
+          "note": "Le premier président du pays y repose avec son épouse Fathia, sur l'ancien terrain de polo où il proclama l'indépendance. Un musée retrace sa vie."
         },
         {
           "name": "Le marché de Makola",
-          "note": "Le grand marché de la ville, bruyant et coloré, où tous tes sens sont en éveil."
+          "note": "Le grand marché du centre-ville, tenu surtout par des femmes. On y trouve de tout, des pièces auto aux escargots, des perles artisanales aux ustensiles de cuisine."
+        },
+        {
+          "name": "La place de l'Étoile noire (Black Star Square)",
+          "note": "La place de l'Indépendance voulue par Nkrumah. L'arche de l'Indépendance et la porte de l'Étoile noire y encadrent le défilé de la fête nationale, le 6 mars."
         }
       ],
       "hidden": [
         {
           "name": "La Labadi Beach",
-          "note": "La plage qui s'anime le week-end, pour vivre Accra comme ses habitants."
+          "note": "La plage de La, près de Teshie, où reggae, hiplife et percussions animent souvent le week-end. France Diplomatie juge la baignade dangereuse sur toute la côte."
         },
         {
           "name": "Les fabricants de cercueils de Teshie",
-          "note": "Des cercueils en forme d'objets du quotidien, inventifs et joyeux. Il fallait y penser."
+          "note": "Les cercueils figuratifs des Ga prennent la forme d'un animal ou d'un objet qui évoque le métier du défunt. Plusieurs ateliers réputés se sont installés à Teshie."
         }
       ],
-      "eat": "Le jollof rice, le kelewele (plantains épicés) et le banku au tilapia.",
-      "getAround": "VTC ; tro-tros (minibus) pour les aventureux.",
-      "tip": "La circulation est dense : pour l'aéroport, prends large.",
+      "eat": "Le jollof rice, riz mijoté à la tomate, le kelewele (bananes plantains épicées), le banku au tilapia grillé et le kenkey des Ga avec du poisson frit.",
+      "getAround": "VTC et taxis, souvent sans compteur : fixe la course avant de monter. Les tro-tros, des minibus aux arrêts fixes, pour les aventureux. À l'aéroport, seulement taxis officiels ou VTC.",
+      "tip": "La nuit, évite la marche et les taxis, surtout à Jamestown et Nima, et à Osu garde un œil sur tes affaires : France Diplomatie y signale des vols à l'arraché.",
       "photo": {
         "src": "/images/destinations/ghana/accra.jpg",
         "alt": "Pirogues de pêche traditionnelles en bois peint, sur la côte du Ghana",
@@ -195,6 +201,7 @@
     },
     {
       "slug": "cape-coast",
+      "index": true,
       "name": "Cape Coast et Elmina",
       "nights": "3 nuits",
       "for": [
@@ -203,32 +210,41 @@
       ],
       "summary": "Les forts blanchis de la traite négrière, face à l'océan, et la canopée de la forêt de Kakum. Une étape forte, à tous les sens du terme.",
       "story": [
-        "Une étape forte, à tous les sens du terme. Sur cette côte, les forts blanchis de la traite négrière font face à l'océan. Le château de Cape Coast, avec ses remparts blancs, est un lieu de mémoire bouleversant. Celui d'Elmina, plus ancien bâtiment européen d'Afrique subsaharienne, porte une histoire tout aussi lourde.",
-        "Pour respirer ensuite, direction la forêt de Kakum et sa passerelle, à 40 m au-dessus du sol, entre les cimes des arbres. À éviter si tu as le vertige. Plus à l'ouest, Busua offre une plage pour surfer et se laisser vivre, une bonne façon de terminer l'étape en douceur."
+        "Une étape forte, à tous les sens du terme. Sur cette côte, les forts blanchis de la traite négrière font face à l'océan. Le château de Cape Coast, d'abord comptoir suédois puis forteresse anglaise, a enfermé des captifs dans ses cachots souterrains avant la traversée de l'Atlantique. Classé par l'Unesco, il se visite avec son musée. Un lieu de mémoire bouleversant.",
+        "À Elmina, le château bâti par les Portugais à partir de 1482 est le plus ancien bâtiment européen encore debout en Afrique subsaharienne. Grand dépôt de la traite, il est devenu un musée national. Sur la colline d'en face, le fort Coenraadsburg, hollandais, a été construit pour le défendre. Pour respirer ensuite, monte vers le parc national de Kakum, à une trentaine de kilomètres au nord : sa passerelle court à 40 m de haut entre les cimes de la forêt humide. À éviter si tu as le vertige.",
+        "Hors des sentiers battus, arrête-toi à Anomabu, bourg de pêcheurs à une douzaine de kilomètres à l'est, sur la route d'Accra : il garde Fort William, ancien fort britannique de la traite. Plus à l'ouest, Busua aligne sa longue plage de sable, où l'on vient aussi surfer, et Dixcove avec son fort Metal Cross n'est qu'à une marche. Une façon douce de terminer l'étape."
       ],
-      "sleep": "À Cape Coast, ou dans un lodge en bord de mer.",
+      "sleep": "À Cape Coast, capitale de la région du Centre, ou à Elmina, juste à côté, pour visiter les deux châteaux sans longs trajets.",
       "see": [
         {
           "name": "Le château de Cape Coast",
-          "note": "Des remparts blancs face à l'océan, et un lieu de mémoire bouleversant."
+          "note": "D'abord comptoir suédois, puis forteresse anglaise. Ses cachots souterrains ont enfermé des captifs avant la traversée de l'Atlantique. Classé par l'Unesco, il se visite avec son musée."
         },
         {
           "name": "Le château d'Elmina",
-          "note": "Le plus ancien bâtiment européen d'Afrique subsaharienne, chargé d'une histoire lourde."
+          "note": "Bâti par les Portugais à partir de 1482, c'est le plus ancien bâtiment européen encore debout en Afrique subsaharienne. Grand dépôt de la traite, il est devenu un musée national."
+        },
+        {
+          "name": "Le fort Coenraadsburg",
+          "note": "Sur la colline face au château d'Elmina, ce fort hollandais a été bâti pour le défendre. Il fait partie du même ensemble de forts classé par l'Unesco."
         },
         {
           "name": "La passerelle de Kakum",
-          "note": "Une balade à 40 m au-dessus de la forêt, entre les cimes. Pas pour les sujets au vertige."
+          "note": "Dans le parc national de Kakum, à une trentaine de kilomètres au nord de Cape Coast, une passerelle à 40 m de haut entre les cimes de la forêt humide. Pas pour les sujets au vertige."
         }
       ],
       "hidden": [
         {
           "name": "Busua",
-          "note": "Plus à l'ouest, une plage pour surfer et se laisser vivre."
+          "note": "Plus à l'ouest, un village de pêcheurs au bord d'une longue plage de sable, où l'on vient aussi surfer. À pied, Dixcove et son fort Metal Cross ne sont pas loin."
+        },
+        {
+          "name": "Anomabu et Fort William",
+          "note": "À une douzaine de kilomètres à l'est de Cape Coast, sur la route d'Accra, ce bourg de pêcheurs garde Fort William, l'ancien fort britannique de la traite."
         }
       ],
-      "eat": "Le fufu et la soupe de poisson.",
-      "getAround": "Bus ou chauffeur depuis Accra (environ 3 h).",
+      "eat": "Le fufu, pâte de manioc et de plantain pilés, avec une soupe de poisson ou de noix de palme, et le kenkey servi avec du poisson frit.",
+      "getAround": "Bus ou chauffeur depuis Accra, à environ 130 km par la route côtière de Takoradi. Sur place, taxis et minibus. Ne roule pas de nuit, comme le recommande France Diplomatie.",
       "tip": "Fais les forts avec une visite guidée : c'est indispensable pour comprendre ce qui s'y est passé.",
       "photo": {
         "src": "/images/destinations/ghana/cape-coast.jpg",
@@ -242,41 +258,51 @@
     },
     {
       "slug": "kumasi",
+      "index": true,
       "name": "Kumasi",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "avantgardiste"
       ],
-      "summary": "La capitale du royaume ashanti, entre tisserands du kente, palais royal et l'un des plus grands marchés d'Afrique. Une plongée dans la culture vivante du pays.",
+      "summary": "La capitale du royaume ashanti, entre tisserands du kente, palais royal et l'un des plus grands marchés d'Afrique de l'Ouest. Une plongée dans la culture vivante du pays.",
       "story": [
-        "Capitale du royaume ashanti, Kumasi est une plongée dans la culture vivante du pays. Commence par le palais Manhyia : l'ancien palais abrite aujourd'hui le musée de la royauté ashanti. Puis lance-toi dans le marché de Kejetia, l'un des plus grands d'Afrique, immense et bouillonnant, où il est facile de se perdre.",
-        "Prends ensuite la direction de Bonwire, l'un des villages du kente, où les tisserands font naître le célèbre tissu sur leurs métiers. Et pour retrouver le calme, rejoins le lac Bosumtwi, un lac de cratère considéré comme sacré, calme et mystérieux."
+        "Capitale du royaume ashanti, Kumasi est une plongée dans la culture vivante du pays. Commence par le palais Manhyia : l'ancien palais, offert à Prempeh Ier à son retour d'exil, abrite le musée de la royauté ashanti, avec le mobilier des rois et des effigies de cire. Le roi actuel vit dans le nouveau palais, juste à côté. Au Centre national de la culture, le musée du jubilé de Prempeh II, fondé en 1954, est consacré à un autre roi ashanti.",
+        "Lance-toi ensuite dans le marché de Kejetia, des milliers de boutiques et d'étals, avec la réputation de plus grand marché d'Afrique de l'Ouest. Immense et bouillonnant, il est facile de s'y perdre. Puis prends la route de Mampong jusqu'à Bonwire, à 18 km, que la tradition akan tient pour le berceau du kente : les tisserands y font naître le célèbre tissu sur leurs métiers.",
+        "Sur la même route, à environ 9 km de la ville, Ahwiaa est connu pour ses sculpteurs sur bois. Et pour retrouver le calme, rejoins le lac Bosumtwi, à une trentaine de kilomètres au sud-est : le seul lac naturel du Ghana, au creux d'un ancien cratère d'impact. Sacré pour les Ashanti, on n'y pêche que sur des planches de bois."
       ],
-      "sleep": "En ville.",
+      "sleep": "En ville, près du centre et du marché de Kejetia, pour rayonner ensuite vers Bonwire, Ahwiaa et le lac Bosumtwi.",
       "see": [
         {
           "name": "Le palais Manhyia",
-          "note": "Le musée de la royauté ashanti, installé dans l'ancien palais."
+          "note": "L'ancien palais, offert à Prempeh Ier à son retour d'exil, abrite le musée de la royauté ashanti : mobilier des rois et effigies de cire. Le roi actuel vit dans le nouveau palais voisin."
         },
         {
           "name": "Le marché de Kejetia",
-          "note": "Un marché immense et bouillonnant, où il est facile de se perdre."
+          "note": "Des milliers de boutiques et d'étals, et la réputation de plus grand marché d'Afrique de l'Ouest. Immense et bouillonnant, il est facile de s'y perdre."
         },
         {
           "name": "Les villages du kente",
-          "note": "Direction Bonwire, où les tisserands font naître le kente sur leurs métiers."
+          "note": "Direction Bonwire, à 18 km sur la route de Mampong, que la tradition akan tient pour le berceau du kente. Les tisserands y font naître le tissu sur leurs métiers."
+        },
+        {
+          "name": "Le Centre national de la culture",
+          "note": "Il abrite le musée du jubilé de Prempeh II, fondé en 1954 et consacré à ce roi ashanti."
         }
       ],
       "hidden": [
         {
           "name": "Le lac Bosumtwi",
-          "note": "Un lac de cratère considéré comme sacré, calme et mystérieux."
+          "note": "Le seul lac naturel du Ghana, dans un ancien cratère d'impact à une trentaine de kilomètres au sud-est. Sacré pour les Ashanti, on n'y pêche que sur des planches de bois."
+        },
+        {
+          "name": "Ahwiaa",
+          "note": "À environ 9 km de Kumasi sur la route de Mampong, un village connu pour ses sculpteurs sur bois et son artisanat."
         }
       ],
-      "eat": "Le fufu à la soupe d'arachide.",
-      "getAround": "Bus depuis Accra, ou vol.",
-      "tip": "Avant d'aller plus au nord, jette un œil à la carte de France Diplomatie.",
+      "eat": "Le fufu, manioc et plantain pilés, servi avec une soupe d'arachide ou de noix de palme.",
+      "getAround": "Bus depuis Accra, à quelque 200 km à vol d'oiseau, ou vol vers l'aéroport Prempeh Ier. En ville, tro-tros et taxis.",
+      "tip": "France Diplomatie signale des vols à la tire dans les grandes villes, Kumasi comprise. Et avant d'aller plus au nord, regarde sa carte.",
       "photo": {
         "src": "/images/destinations/ghana/kumasi.jpg",
         "alt": "Le palais Manhyia, devenu musée, à Kumasi",
@@ -295,16 +321,16 @@
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "La savane, des éléphants qui passent près du lodge et une mosquée de terre vieille de six siècles. Le grand parc du pays offre une autre facette du Ghana, loin de la côte.",
+      "summary": "La savane, des éléphants qui passent près du lodge et une mosquée de terre que la tradition fait remonter au XVe siècle. Le grand parc du pays offre une autre facette du Ghana, loin de la côte.",
       "story": [
-        "Loin de la côte, le nord offre une tout autre facette du Ghana : la savane. Le parc national de Mole est la plus grande réserve de faune du pays, gardée par des rangers professionnels. Les éléphants y passent près du lodge : habitués à l'homme, ils se laissent approcher à pied, une rencontre rare en Afrique. Suis toujours les consignes des rangers.",
-        "À quelques kilomètres de l'entrée du parc, la mosquée de Larabanga, en terre et de style soudanais, a six siècles d'histoire. Elle passe pour la plus ancienne du pays."
+        "Loin de la côte, le nord offre une tout autre facette du Ghana : la savane. Le parc national de Mole est la plus grande réserve de faune du pays, gardée par des rangers professionnels : éléphants, hippopotames, buffles, phacochères, antilopes et des centaines d'espèces d'oiseaux. Les éléphants qui vivent autour du lodge, habitués à l'homme, se laissent approcher à pied, une rencontre rare en Afrique. Suis toujours les consignes des rangers.",
+        "À 4 km au sud de l'entrée du parc, la mosquée de Larabanga, en terre et de style soudanais, aurait été fondée en 1421 selon la tradition. Elle passe pour la plus ancienne du pays. Avant ou après le parc, Tamale, capitale de la région du Nord, te fait entrer dans le royaume dagomba de Dagbon, et son centre culturel présente les arts et les peuples de la région."
       ],
       "sleep": "Près de l'entrée du parc national de Mole, ou à Tamale, la grande ville du nord, avant ou après le parc.",
       "see": [
         {
           "name": "Le parc national de Mole",
-          "note": "La plus grande réserve de faune du pays, une savane gardée par des rangers professionnels."
+          "note": "La plus grande réserve de faune du pays : éléphants, hippopotames, buffles, phacochères, antilopes et des centaines d'espèces d'oiseaux, sous la garde de rangers professionnels."
         },
         {
           "name": "Les éléphants du lodge",
@@ -312,13 +338,17 @@
         },
         {
           "name": "La mosquée de Larabanga",
-          "note": "Une mosquée de terre de style soudanais, à quelques kilomètres de l'entrée du parc. Elle passe pour la plus ancienne du pays."
+          "note": "Une mosquée de terre de style soudanais, à 4 km au sud de l'entrée du parc. Fondée en 1421 selon la tradition, elle passe pour la plus ancienne du pays."
+        },
+        {
+          "name": "Tamale",
+          "note": "La capitale de la région du Nord, au cœur du royaume dagomba de Dagbon. Son centre culturel présente les arts et les peuples de la région, et son aéroport la relie à Accra."
         }
       ],
       "hidden": [],
       "eat": "Le tuo zaafi, la pâte de maïs du nord, servie avec une soupe de feuilles d'ayoyo et de gombo.",
       "getAround": "Vol d'Accra vers Tamale, puis route jusqu'au parc par Larabanga.",
-      "tip": "Évite de rouler de nuit sur les routes isolées du nord, comme le conseille France Diplomatie. La saison sèche regroupe les animaux autour des points d'eau."
+      "tip": "Évite de rouler de nuit sur les routes isolées du nord, comme le conseille France Diplomatie. De mi-décembre à mi-avril, le manque d'eau rapproche les animaux des points d'eau."
     }
   ],
   "itineraries": [
