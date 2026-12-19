@@ -138,6 +138,7 @@
   "cities": [
     {
       "slug": "soufriere",
+      "index": true,
       "name": "Soufrière et les Pitons",
       "nights": "4 nuits",
       "for": [
@@ -146,32 +147,41 @@
       ],
       "summary": "Deux pitons volcaniques qui plongent dans la mer, classés à l'Unesco, et un « volcan drive-in » où l'on se baigne dans la boue. Le décor est à couper le souffle : le temps fort de ton séjour.",
       "story": [
-        "Deux pitons volcaniques qui plongent dans la mer, classés à l'Unesco : le décor est à couper le souffle, et c'est le temps fort de ton séjour. Pour le voir d'en haut, attaque le Gros Piton, une randonnée exigeante avec guide obligatoire. Là-haut, le Petit Piton te fait face.",
-        "Changement d'ambiance aux Sulphur Springs, le « volcan drive-in », où l'on se baigne dans la boue : un soin pas comme les autres, en pleine terre volcanique. Les Diamond Falls, elles, surprennent par leurs couleurs minérales, au milieu de la verdure. Et pour la baignade, Sugar Beach se glisse entre les deux Pitons. Rien que ça."
+        "Deux pitons volcaniques plongent dans la mer, classés à l'Unesco : autour de Soufrière, l'ancienne capitale de l'île, le décor est à couper le souffle. Pour le voir d'en haut, attaque le Gros Piton. La rando est exigeante, mais elle se fait sans corde ni expérience d'alpinisme, avec un guide du parc compris dans l'entrée. Là-haut, le Petit Piton te fait face.",
+        "Changement d'ambiance aux Sulphur Springs, le « volcan drive-in » : dans la caldeira du Qualibou, sources chaudes et fumerolles côtoient des bains de boue minérale. Dans le domaine de Soufrière, les Diamond Falls changent de couleur au gré des dépôts minéraux, au milieu d'un jardin botanique et de bains anciens. Pour la baignade, Sugar Beach se glisse entre les deux Pitons. Rien que ça.",
+        "Pour souffler, rejoins la plage d'Anse Chastanet, d'où partent plusieurs sentiers le long de la côte. Et si la forêt t'appelle, le sentier d'Enbas Saut s'enfonce dans la forêt tropicale du centre de l'île, au pied du mont Gimie, le point culminant de Sainte-Lucie, jusqu'à des cascades. Renseigne-toi sur le guide avant de partir."
       ],
-      "sleep": "Dans un hôtel ou une villa autour de Soufrière, avec les Pitons en toile de fond.",
+      "sleep": "Autour de Soufrière, l'ancienne capitale de l'île, avec les Pitons en toile de fond. Organise tes trajets avec ton hébergement, qui peut te réserver un taxi certifié.",
       "see": [
         {
           "name": "Le Gros Piton",
-          "note": "Une rando exigeante, guide obligatoire. Là-haut, le Petit Piton te fait face."
+          "note": "Une rando exigeante, sans corde ni expérience d'alpinisme, avec un guide du parc compris dans l'entrée. Là-haut, le Petit Piton te fait face."
         },
         {
           "name": "Les Sulphur Springs",
-          "note": "Le « volcan drive-in » et ses bains de boue. Un soin pas comme les autres, en pleine terre volcanique."
+          "note": "Le « volcan drive-in », dans la caldeira du Qualibou : sources chaudes, fumerolles et bains de boue minérale, en pleine terre volcanique."
         },
         {
           "name": "Les Diamond Falls",
-          "note": "Une cascade aux couleurs minérales, étonnante au milieu de la verdure."
+          "note": "Dans le domaine de Soufrière, une cascade aux couleurs changeantes, dues aux dépôts minéraux, au cœur d'un jardin botanique avec ses bains anciens."
+        },
+        {
+          "name": "Sugar Beach",
+          "note": "Une plage entre les deux Pitons, ouverte à tous comme toutes les plages de l'île. Rien que ça."
         }
       ],
       "hidden": [
         {
-          "name": "Sugar Beach",
-          "note": "Une plage entre les deux Pitons. Rien que ça."
+          "name": "Anse Chastanet",
+          "note": "Une plage près de Soufrière, d'où partent plusieurs sentiers le long de la côte."
+        },
+        {
+          "name": "Le sentier d'Enbas Saut",
+          "note": "Dans la forêt tropicale du centre de l'île, au pied du mont Gimie, point culminant de Sainte-Lucie, un sentier mène à des cascades. Renseigne-toi sur le guide avant d'y aller."
         }
       ],
-      "eat": "La green fig and saltfish (bananes vertes et morue), le plat national.",
-      "getAround": "Chauffeur ou bateau-taxi depuis Rodney Bay ou Marigot Bay.",
+      "eat": "La green fig and saltfish (bananes vertes et morue), le plat national, dans une cuisine qui mêle influences africaines, européennes, indiennes et caribéennes.",
+      "getAround": "Taxis certifiés, réservés de préférence par ton hôtel. Si tu conduis, France Diplomatie conseille un 4x4, portes verrouillées et vitres fermées.",
       "tip": "Organise tous tes déplacements avec ton hébergement ou des chauffeurs reconnus. Pas d'improvisation ici.",
       "photo": {
         "src": "/images/destinations/sainte-lucie/soufriere.jpg",
@@ -185,6 +195,7 @@
     },
     {
       "slug": "rodney-bay",
+      "index": true,
       "name": "Rodney Bay et le nord",
       "nights": "3 nuits",
       "for": [
@@ -193,33 +204,42 @@
       ],
       "summary": "La baie animée du nord, ses voiliers amarrés, ses plages et le parc historique de Pigeon Island. Parfait pour alterner farniente et sorties, en fin de séjour.",
       "story": [
-        "Au nord, la baie de Rodney Bay s'anime autour de ses voiliers amarrés et de ses plages : parfait pour alterner farniente et sorties, en fin de séjour. Visite le fort de Pigeon Island, dans le parc historique, et regarde la Martinique se dessiner au loin. Puis pose ta serviette sur Reduit Beach, la plage principale du nord, pour lézarder.",
-        "Le vendredi soir, la Friday night de Gros Islet transforme le village en fête de rue, et la musique envahit tout. Vas-y avec prudence, et en groupe. Pour une parenthèse plus calme, Marigot Bay, baie abritée entourée de palmiers, ressemble à un secret bien gardé."
+        "Au nord, la baie s'anime autour de ses voiliers et de ses plages, parfaite pour alterner farniente et sorties en fin de séjour. La marina de Rodney Bay, la principale de l'île, a été creusée dans une ancienne mangrove et abrite le yacht-club de Sainte-Lucie. Pose ensuite ta serviette sur Reduit Beach, la plage principale du nord, à l'eau calme, pour lézarder ou tenter les sports nautiques.",
+        "Pigeon Island, elle, est reliée à la côte par une digue. Parcours les ruines de Fort Rodney, puis grimpe à Signal Hill : l'amiral Rodney y surveillait la base française de la Martinique, qui se dessine au loin. Le vendredi soir, la Friday night de Gros Islet transforme l'ancien village de pêcheurs en fête de rue, entre grillades et musique. Vas-y en groupe, en taxi certifié, avec prudence.",
+        "Pour une parenthèse plus calme, file vers Marigot Bay, sur la côte ouest, si abritée qu'elle sert de refuge aux bateaux pendant les ouragans : on y a tourné Docteur Dolittle en 1967. En journée, Castries, la capitale, t'attend avec son marché, sa cathédrale basilique et la place Derek-Walcott, nommée en l'honneur du poète prix Nobel."
       ],
-      "sleep": "Dans un hôtel de Rodney Bay.",
+      "sleep": "À Rodney Bay ou à Gros Islet, où hôtels, resorts et villas se sont multipliés autour de la marina.",
       "see": [
         {
           "name": "Pigeon Island",
-          "note": "Un fort, et la Martinique qui se dessine au loin."
+          "note": "Un îlot relié à la côte par une digue, avec les ruines de Fort Rodney. Depuis Signal Hill, l'amiral Rodney surveillait la base française de la Martinique, qui se dessine au loin."
         },
         {
           "name": "Reduit Beach",
-          "note": "La plage principale du nord, pour lézarder."
+          "note": "La plage principale du nord, à l'eau calme, pour lézarder ou tenter les sports nautiques."
         },
         {
           "name": "La Friday night de Gros Islet",
-          "note": "La fête de rue du vendredi, où la musique envahit le village. À faire avec prudence, et en groupe."
+          "note": "Chaque vendredi soir, l'ancien village de pêcheurs se transforme en fête de rue, entre grillades et musique. Vas-y en groupe, en taxi certifié, avec prudence."
+        },
+        {
+          "name": "La marina de Rodney Bay",
+          "note": "La principale marina de l'île, creusée dans une ancienne mangrove, avec le yacht-club de Sainte-Lucie. C'est elle qui donne à la baie ses voiliers."
         }
       ],
       "hidden": [
         {
           "name": "Marigot Bay",
-          "note": "Une baie abritée, entourée de palmiers, comme un secret bien gardé."
+          "note": "Une baie de la côte ouest, si abritée qu'elle sert de refuge aux bateaux pendant les ouragans. On y a tourné le film Docteur Dolittle en 1967."
+        },
+        {
+          "name": "Castries",
+          "note": "La capitale, avec son marché, sa cathédrale basilique et la place Derek-Walcott, nommée en l'honneur du poète prix Nobel. Vas-y de jour, en taxi certifié."
         }
       ],
-      "eat": "Le poisson grillé et le cacao local.",
-      "getAround": "Taxis officiels.",
-      "tip": "Le soir, ne te déplace pas à pied tout seul.",
+      "eat": "Les grillades de poisson et de fruits de mer de la fête du vendredi à Gros Islet, et le cacao, cultivé sur l'île.",
+      "getAround": "Taxis certifiés, réservés de préférence par ton hôtel. Les bus privés suivent des lignes fixées par l'État, mais évite les transports en commun la nuit.",
+      "tip": "Le soir, pas de marche en solo : prends un taxi certifié, réservé par ton hôtel, comme le conseille France Diplomatie.",
       "photo": {
         "src": "/images/destinations/sainte-lucie/rodney-bay.jpg",
         "alt": "Voiliers amarrés dans la marina de Rodney Bay",

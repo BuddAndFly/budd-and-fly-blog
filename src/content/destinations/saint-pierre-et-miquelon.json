@@ -23,7 +23,7 @@
   },
   "summary": "Saint-Pierre-et-Miquelon, c'est de juin à septembre, quand le climat est le plus doux. Une carte d'identité suffit pour un Français, mais il te faut un passeport si ton trajet transite par un pays étranger. Au programme de ce bout de France en Amérique du Nord : maisons colorées, nature sauvage, phoques et baleines.",
   "intro": [
-    "Saint-Pierre-et-Miquelon, c'est la seule terre française d'Amérique du Nord, un archipel que la pêche a façonné. À Saint-Pierre, les maisons colorées se serrent autour du port, et en face, l'île aux Marins garde son ancien village de pêcheurs. À Miquelon-Langlade, deux îles reliées par un isthme de sable, la nature a le dernier mot, entre landes, dunes, phoques et baleines.",
+    "Saint-Pierre-et-Miquelon, c'est la seule terre française d'Amérique du Nord, un archipel que la pêche a façonné. À Saint-Pierre, les maisons colorées se serrent autour du port, et en face, l'île aux Marins garde son ancien village de pêcheurs. À Miquelon-Langlade, deux îles reliées par un isthme de sable, la nature a le dernier mot, entre dune, lagune, phoques et baleines.",
     "Pars de juin à septembre, quand le climat est le plus doux. Pour un Français, une carte d'identité en cours de validité suffit. Mais si ton vol transite par un pays étranger, un passeport devient obligatoire, avec les formalités du pays de transit : vérifie bien l'itinéraire avant de partir. Et prévois des vêtements chauds et coupe-vent, même en été.",
     "Six jours permettent de faire tout l'archipel : trois à Saint-Pierre avec l'île aux Marins, puis deux à Miquelon-Langlade pour la nature. Avec quatre jours, reste à Saint-Pierre et sur l'île aux Marins. Ce guide te raconte les deux étapes, puis te donne toutes les infos pratiques pour préparer ton voyage."
   ],
@@ -125,41 +125,51 @@
   "cities": [
     {
       "slug": "saint-pierre",
+      "index": true,
       "name": "Saint-Pierre et l'île aux Marins",
       "nights": "3 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Des maisons colorées serrées autour du port, puis l'île aux Marins et son ancien village de pêcheurs figé face à Saint-Pierre. Le point de départ pour sentir l'âme maritime de l'archipel.",
+      "summary": "Des maisons colorées serrées autour du port, puis l'île aux Marins et son ancien village de pêcheurs, face à Saint-Pierre. Le point de départ pour sentir l'âme maritime de l'archipel.",
       "story": [
-        "Le point de départ pour sentir l'âme maritime de l'archipel. Dans le centre de Saint-Pierre, les maisons colorées se serrent autour du port : une architecture typique aux façades pleines de couleurs, à photographier sous toutes les coutures. Commence par le musée de l'Arche, pour plonger dans l'histoire de l'archipel avant de partir l'explorer.",
-        "Puis prends la navette pour l'île aux Marins, face à Saint-Pierre. Son village de pêcheurs abandonné est resté figé, et ses maisons en bardeaux racontent le passé. De retour en ville, flâne au bord du port jusqu'au phare de la pointe aux Canons."
+        "Ici, tout commence au port. Les maisons de bois aux vives couleurs s'y serrent les unes contre les autres, et cette architecture typique se photographie sous toutes les coutures. C'est la porte d'entrée vers l'âme maritime d'un archipel que la pêche à la morue a façonné. Pour en saisir l'histoire, file au musée de l'Arche, qui réunit le musée et les archives de l'archipel sous un même toit.",
+        "Passe ensuite par la cathédrale Saint-Pierre, reconstruite au début du XXe siècle après un incendie. À l'intérieur, elle reprend le style des églises basques, et quelques vitraux ont été offerts par le général de Gaulle. Puis prends la navette pour l'île aux Marins, juste en face. Son village de pêcheurs, déserté dans les années 1960, ne s'anime plus qu'à la belle saison, et sa chapelle Notre-Dame-des-Marins est classée, comme plusieurs de ses maisons.",
+        "Pour souffler, marche jusqu'à la pointe aux Canons, à l'entrée du port : le phare y veille sur l'emplacement d'un ancien fort qui défendait l'île, avec des canons à ses pieds. Et ne manque pas le fronton Zazpiak Bat, bâti au début du XXe siècle pour la pelote basque, trace vivante des pêcheurs basques venus jusqu'ici."
       ],
-      "sleep": "À Saint-Pierre.",
+      "sleep": "Dans la ville de Saint-Pierre, près du port et de la place du Général-de-Gaulle : le centre se parcourt facilement à pied.",
       "see": [
         {
           "name": "Les maisons colorées du centre",
-          "note": "Une architecture typique aux façades pleines de couleurs, à photographier sous toutes les coutures."
+          "note": "Des maisons de bois aux vives couleurs, serrées autour du port : l'architecture typique de la ville, à photographier sous toutes les coutures."
         },
         {
           "name": "L'île aux Marins",
-          "note": "Un village de pêcheurs abandonné, rejoint en navette, où les maisons en bardeaux racontent le passé."
+          "note": "Face à Saint-Pierre, en navette, un village de pêcheurs déserté dans les années 1960 et habité seulement à la belle saison. Sa chapelle Notre-Dame-des-Marins et plusieurs maisons sont classées."
         },
         {
           "name": "Le musée de l'Arche",
-          "note": "Pour plonger dans l'histoire de l'archipel avant de partir l'explorer."
+          "note": "Le musée et les archives de l'archipel réunis sous un même toit, pour plonger dans son histoire avant de partir l'explorer."
+        },
+        {
+          "name": "La cathédrale Saint-Pierre",
+          "note": "Reconstruite au début du XXe siècle après un incendie, elle reprend à l'intérieur le style des églises basques. Quelques vitraux ont été offerts par le général de Gaulle."
         }
       ],
       "hidden": [
         {
           "name": "Le phare de la pointe aux Canons",
-          "note": "Juste au bord du port, au fil d'une flânerie."
+          "note": "À l'entrée du port, sur l'emplacement d'un ancien fort qui défendait l'île, avec des canons au pied du phare."
+        },
+        {
+          "name": "Le fronton Zazpiak Bat",
+          "note": "Un fronton bâti au début du XXe siècle pour la pelote basque, près de la place du Général-de-Gaulle : la trace vivante des pêcheurs basques venus sur l'archipel."
         }
       ],
-      "eat": "Les produits de la mer : morue, homard, crabe, tout droit sortis de l'océan.",
-      "getAround": "À pied ; navette pour l'île aux Marins.",
-      "tip": "Vérifie les horaires des navettes : ils dépendent de la météo.",
+      "eat": "La cuisine française, avec la mer en toile de fond : l'archipel a vécu de la pêche à la morue. La rue Albert-Briand, piétonne, aligne bars et restaurants.",
+      "getAround": "À pied dans Saint-Pierre. Navette pour l'île aux Marins, ferry vers Miquelon et vers Fortune, sur l'île canadienne de Terre-Neuve.",
+      "tip": "L'île aux Marins n'est habitée qu'à la belle saison : vise cette période pour la visiter, et garde un coupe-vent dans ton sac.",
       "photo": {
         "src": "/images/destinations/saint-pierre-et-miquelon/saint-pierre.jpg",
         "alt": "Une maison en bardeaux sur l'île aux Marins, face à Saint-Pierre",
@@ -172,41 +182,51 @@
     },
     {
       "slug": "miquelon-langlade",
+      "index": true,
       "name": "Miquelon-Langlade",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Deux îles reliées par un isthme de sable, entre landes, dunes et lagune. Ici, la nature a le dernier mot, et c'est elle que tu viens écouter.",
+      "summary": "Deux îles reliées par un long isthme de sable, entre lagune, phoques et forêt boréale. Ici, la nature a le dernier mot, et c'est elle que tu viens écouter.",
       "story": [
-        "Deux îles reliées par un isthme de sable, entre landes, dunes et lagune. Ici, la nature a le dernier mot, et c'est elle que tu viens écouter. Au Grand Barachois, une lagune, vivent des phoques, à observer en silence. L'isthme de Langlade, lui, déroule ses dunes sur plusieurs kilomètres.",
-        "Le reste se découvre à pied, par les randonnées des landes, des paysages sauvages à perte de vue, rien que pour toi. Pour souffler, entre dans la forêt de Langlade, l'une des rares forêts de l'archipel, un îlot d'ombre et de calme."
+        "Deux îles, Miquelon et Langlade, reliées par un long isthme de sable : ici, la nature a le dernier mot. Ce cordon, appelé La Dune, a été formé au XVIIIe siècle par les courants et s'étire sur plusieurs kilomètres. Au sud de Miquelon, le Grand Barachois, une grande lagune, abrite une importante population de phoques : observe-les en silence, sans les déranger.",
+        "Presque tous les habitants vivent au village de Miquelon, près du Cap. Son église Notre-Dame-des-Ardilliers est classée, et son musée raconte l'origine des habitants, d'ascendance basque, normande, bretonne et acadienne. Le Cap de Miquelon, la partie nord de l'île, se parcourt par l'un des sentiers de randonnée, et l'île est réputée pour l'observation des oiseaux.",
+        "Pour souffler, passe sur Langlade. L'archipel abrite la seule forêt boréale française, et sur cette île, on croise sapins et bouleaux, tandis que la Belle Rivière, seule rivière de l'archipel, la traverse du sud au nord. À l'Anse du Gouvernement, un petit hameau de résidences secondaires et sa chapelle vivent au rythme des séjours d'été."
       ],
-      "sleep": "À Miquelon ou en gîte à Langlade.",
+      "sleep": "Au village de Miquelon, où vit presque toute la population de l'île. Langlade n'a qu'un hameau de résidences secondaires, à l'Anse du Gouvernement.",
       "see": [
         {
           "name": "Le Grand Barachois",
-          "note": "Une lagune où vivent des phoques, à observer en silence."
+          "note": "Une grande lagune au sud de Miquelon, où vit une importante population de phoques. À observer en silence, sans les déranger."
         },
         {
           "name": "L'isthme de Langlade",
-          "note": "Des dunes à perte de vue sur plusieurs kilomètres."
+          "note": "Un long cordon de sable, appelé La Dune, formé au XVIIIe siècle par les courants. Il relie Miquelon à Langlade sur plusieurs kilomètres."
         },
         {
-          "name": "Les randonnées des landes",
-          "note": "Des paysages sauvages à perte de vue, rien que pour toi."
+          "name": "Le village de Miquelon",
+          "note": "Le cœur habité de l'île, près du Cap. Son église Notre-Dame-des-Ardilliers est classée, et son musée raconte l'origine des habitants, d'ascendance basque, normande, bretonne et acadienne."
+        },
+        {
+          "name": "Le Cap de Miquelon",
+          "note": "La partie nord de l'île, que parcourt l'un des sentiers de randonnée de Miquelon. L'île est aussi réputée pour l'observation des oiseaux."
         }
       ],
       "hidden": [
         {
           "name": "La forêt de Langlade",
-          "note": "L'une des rares forêts de l'archipel, un îlot d'ombre et de calme."
+          "note": "L'archipel abrite la seule forêt boréale française. Sur Langlade poussent sapins et bouleaux, et la Belle Rivière, seule rivière de l'archipel, la traverse du sud au nord."
+        },
+        {
+          "name": "L'Anse du Gouvernement",
+          "note": "Le petit hameau de résidences secondaires de Langlade, avec sa chapelle Sainte-Thérèse-de-l'Enfant-Jésus. L'île vit au rythme des séjours d'été."
         }
       ],
-      "eat": "Les produits locaux et la cuisine de la mer.",
-      "getAround": "Ferry ou avion depuis Saint-Pierre.",
-      "tip": "Emporte des vêtements coupe-vent : la météo change en un clin d'œil.",
+      "eat": "Les produits de la mer, car la pêche continue, et ceux de la petite agriculture locale, qui fournit le marché de l'île.",
+      "getAround": "Ferry ou avion depuis Saint-Pierre. Sur place, Miquelon et Langlade sont reliées par l'isthme de sable.",
+      "tip": "Emporte des vêtements chauds et coupe-vent, même en été, et respecte la tranquillité des phoques du Grand Barachois.",
       "photo": {
         "src": "/images/destinations/saint-pierre-et-miquelon/miquelon-langlade.jpg",
         "alt": "L'anse du Gouverneur et la côte boisée de Langlade",

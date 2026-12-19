@@ -23,7 +23,7 @@
   },
   "summary": "Aux Samoa, on dort en fale, des huttes ouvertes posées au bord des plages d'Upolu et de Savai'i. Rien que pour ça, on signe. Viens de mai à octobre, en saison sèche. Pas de visa pour les Français jusqu'à 90 jours sur six mois, avec un passeport valable 6 mois après le séjour et un billet retour, et tout le pays est en vigilance normale.",
   "intro": [
-    "Aux Samoa, on dort en fale, des huttes traditionnelles ouvertes posées au bord des plages d'Upolu et de Savai'i. Rien que pour ça, on signe. Upolu, l'île principale, réunit la capitale Apia, un bassin naturel caché dans la végétation et les plus belles plages du sud. En face, Savai'i, la grande île sauvage, déroule ses champs de lave et ses souffleurs.",
+    "Aux Samoa, on dort en fale, des huttes traditionnelles ouvertes posées au bord des plages d'Upolu et de Savai'i. Rien que pour ça, on signe. Upolu, l'île principale, réunit la capitale Apia, un bassin naturel caché dans la végétation et les plages de la côte est. En face, Savai'i, la grande île sauvage, déroule ses champs de lave et ses souffleurs.",
     "Viens de mai à octobre, en saison sèche. Pas de visa pour les Français jusqu'à 90 jours sur six mois, avec un passeport valable 6 mois après le séjour et un billet retour ou vers un autre pays. Tout le pays est en vigilance normale, mais la prudence reste de mise sur la route, où mieux vaut éviter de rouler de nuit, et dans certains lagons aux courants puissants : renseigne-toi avant de te baigner.",
     "Huit jours suffisent pour un premier voyage : Apia à l'arrivée, puis le sud d'Upolu, To Sua et Lalomanu, avant de passer à Savai'i en ferry. Avec cinq jours, reste sur Upolu, entre plages et fale. Ce guide te dit quoi voir sur chaque île, où trouver un coin plus confidentiel, où dormir et quoi goûter."
   ],
@@ -139,41 +139,51 @@
   "cities": [
     {
       "slug": "upolu",
+      "index": true,
       "name": "Upolu",
       "nights": "4 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "L'île principale, avec la capitale Apia, un bassin naturel caché dans la végétation et les plus belles plages du sud. Le cœur de ton voyage, entre lagon et vie locale.",
+      "summary": "L'île principale, avec la capitale Apia, un bassin naturel au fond d'une faille et les plages de la côte est. Le cœur de ton voyage, entre lagon et vie locale.",
       "story": [
-        "L'île principale, avec la capitale Apia, est le cœur de ton voyage, entre lagon et vie locale. Sa merveille se cache dans la végétation : To Sua Ocean Trench, un bassin naturel au fond d'une faille, entouré de verdure. Spectaculaire. Au sud, la plage de Lalomanu offre son sable blanc et un lagon où flotter.",
-        "Près d'Apia, le musée Robert Louis Stevenson occupe la maison de l'écrivain. Puis plonge dans le marché d'Apia, entre fruits, artisanat et cuisine locale, pour un vrai bain de vie samoane."
+        "Le cœur du voyage bat sur l'île principale, entre lagon et vie locale. Sur la côte sud, à Lotofaga, To Sua Ocean Trench est un bassin naturel au fond d'un tube de lave effondré, relié à l'océan : une échelle descend jusqu'à l'eau. Spectaculaire. Sur la côte est, la plage de Lalomanu fait face aux îlots protégés d'Aleipata, comme Nu'utele. Renseigne-toi sur les courants avant d'y nager.",
+        "Sur la route de la côte est, la Piula Cave Pool t'offre un bassin d'eau douce et claire, dans un ancien tube de lave, au collège théologique de Piula. Près d'Apia, le musée Robert Louis Stevenson occupe la villa Vailima, maison de l'écrivain, et l'on peut monter de là jusqu'à sa tombe, au sommet du mont Vaea.",
+        "Pour un vrai bain de vie samoane, file au marché d'Apia, le Maketi Fou, à Fugalei, près de la gare routière, entre fruits, légumes et produits locaux. Et à quelques minutes à pied de la ville, la réserve marine de Palolo Deep, riche en coraux et en poissons, se prête au snorkeling."
       ],
-      "sleep": "En fale à Lalomanu, les pieds dans le sable, ou dans un hôtel d'Apia.",
+      "sleep": "En fale de plage sur la côte est, autour de Lalomanu, les pieds dans le sable, ou à Apia, près du marché et de la gare routière.",
       "see": [
         {
           "name": "To Sua Ocean Trench",
-          "note": "Un bassin naturel au fond d'une faille, entouré de verdure. Spectaculaire."
+          "note": "À Lotofaga, sur la côte sud, un bassin naturel au fond d'un tube de lave effondré, relié à l'océan. Une échelle descend jusqu'à l'eau. Spectaculaire."
         },
         {
           "name": "La plage de Lalomanu",
-          "note": "Du sable blanc et un lagon où flotter."
+          "note": "Sur la côte est, face aux îlots protégés d'Aleipata, comme Nu'utele. Renseigne-toi sur les courants avant de te baigner."
         },
         {
           "name": "Le musée Robert Louis Stevenson",
-          "note": "La maison de l'écrivain, près d'Apia."
+          "note": "La villa Vailima, maison de l'écrivain près d'Apia. Depuis le musée, on peut monter jusqu'à sa tombe, au sommet du mont Vaea."
+        },
+        {
+          "name": "La Piula Cave Pool",
+          "note": "Un bassin d'eau douce et claire dans un ancien tube de lave, au collège théologique de Piula, sur la route de la côte est."
         }
       ],
       "hidden": [
         {
           "name": "Le marché d'Apia",
-          "note": "Fruits, artisanat et cuisine locale, pour un vrai bain de vie samoane."
+          "note": "Le Maketi Fou, à Fugalei, près de la gare routière : fruits, légumes et produits locaux, pour un vrai bain de vie samoane."
+        },
+        {
+          "name": "La réserve marine de Palolo Deep",
+          "note": "À quelques minutes à pied d'Apia, une réserve marine riche en coraux et en poissons, idéale pour le snorkeling."
         }
       ],
-      "eat": "Le oka (poisson cru mariné) et le palusami (feuilles de taro à la crème de coco).",
-      "getAround": "Bus colorés ou location de voiture.",
-      "tip": "Le dimanche, place à l'église et à la famille : beaucoup de choses sont fermées, organise-toi en conséquence.",
+      "eat": "Le oka, poisson cru mariné au citron et à la crème de coco, et le palusami, feuilles de taro mijotées au lait de coco.",
+      "getAround": "Bus colorés, souvent bondés, ou voiture de location avec un permis temporaire local. Évite de rouler de nuit.",
+      "tip": "Le dimanche, certains villages ferment l'accès à leurs plages : renseigne-toi à l'avance et organise-toi en conséquence.",
       "photo": {
         "src": "/images/destinations/samoa/upolu.jpg",
         "alt": "La piscine naturelle de To Sua Ocean Trench entourée de végétation, sur Upolu",
@@ -186,41 +196,51 @@
     },
     {
       "slug": "savaii",
+      "index": true,
       "name": "Savai'i",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "La grande île sauvage, avec ses champs de lave, ses souffleurs et ses pirogues glissant sur l'eau. Pour prolonger le voyage loin de tout, au rythme de la nature.",
+      "summary": "La grande île sauvage, avec ses champs de lave, ses souffleurs et ses cascades. Pour prolonger le voyage loin de tout, au rythme de la nature.",
       "story": [
-        "La grande île sauvage se découvre au rythme de la nature, loin de tout, avec ses pirogues qui glissent sur l'eau. La lave y a marqué le paysage : dans les champs de lave de Saleaula, une église a été engloutie. Saisissant. Aux souffleurs d'Alofaaga, des jets d'eau puissants jaillissent des rochers dans un grand fracas.",
-        "Pour te poser, file sur les plages de la côte nord, calmes et peu fréquentées : la côte pour toi. Et à Falealupo, une passerelle dans la canopée t'emmène en balade perchée dans la forêt, au milieu des arbres."
+        "Plus sauvage, Savai'i prolonge le voyage loin de tout, au rythme de la nature. Sur la côte sud, à Taga, les souffleurs d'Alofaaga font jaillir l'océan : les vagues s'engouffrent dans des tubes de lave et ressortent en fontaines toutes les quelques secondes. Sur la même côte, les chutes d'Afu Aau tombent de la forêt tropicale dans un bassin d'eau douce où se baigner.",
+        "Au centre de la côte nord, les champs de lave de Saleaula racontent les éruptions du mont Matavanu, entre 1905 et 1911 : les coulées ont enseveli le village, et il reste des ruines d'églises et la tombe d'une religieuse encerclée par la lave. Saisissant. Toujours au nord, la plage de Manase invite à la baignade et au snorkeling, avec ses fale de plage.",
+        "Pour sortir des sentiers battus, rejoins l'ouest de l'île et la passerelle dans la canopée de Falealupo, suspendue entre les plateformes d'un banian géant, dans une forêt protégée par le village. Dans le district de Palauli, la cascade Mu Pagoa se jette directement dans l'océan, et son bassin peu profond réunit visiteurs et habitants."
       ],
-      "sleep": "En fale au bord de la plage, au son des vagues.",
+      "sleep": "En fale de plage, que proposent de nombreux villages tout autour de l'île, comme Manase sur la côte nord.",
       "see": [
         {
           "name": "Les souffleurs d'Alofaaga",
-          "note": "Des jets d'eau puissants qui jaillissent des rochers dans un grand fracas."
+          "note": "À Taga, sur la côte sud, les vagues s'engouffrent dans des tubes de lave et jaillissent en fontaines toutes les quelques secondes. Le village demande un droit d'entrée."
         },
         {
           "name": "Les champs de lave de Saleaula",
-          "note": "Une église engloutie par la lave. Saisissant."
+          "note": "Les coulées du mont Matavanu, entre 1905 et 1911, ont enseveli le village. Restent des ruines d'églises et la tombe d'une religieuse encerclée par la lave. Saisissant."
         },
         {
-          "name": "Les plages de la côte nord",
-          "note": "Calmes et peu fréquentées : la côte pour toi."
+          "name": "La plage de Manase",
+          "note": "Sur la côte nord, une plage pour la baignade et le snorkeling, où l'on dort en fale de plage."
+        },
+        {
+          "name": "Les chutes d'Afu Aau",
+          "note": "Sur la côte sud, une cascade qui tombe de la forêt tropicale dans un bassin d'eau douce où se baigner."
         }
       ],
       "hidden": [
         {
           "name": "La passerelle dans la canopée de Falealupo",
-          "note": "Une balade perchée dans la forêt, au milieu des arbres."
+          "note": "Dans la forêt protégée de Falealupo, à l'ouest de l'île, une passerelle suspendue entre les plateformes d'un banian géant. Le village perçoit un droit d'entrée."
+        },
+        {
+          "name": "La cascade Mu Pagoa",
+          "note": "Dans le district de Palauli, une rivière qui se jette directement dans l'océan, avec un bassin peu profond où se baignent visiteurs et habitants."
         }
       ],
-      "eat": "Le poisson grillé et le taro.",
-      "getAround": "Ferry depuis Upolu ; voiture sur place.",
-      "tip": "Sur les sites, demande l'autorisation et paie le droit d'accès coutumier.",
+      "eat": "Le taro et le fruit à pain cuits à l'umu, le four de pierres chaudes du repas familial du dimanche.",
+      "getAround": "Ferry depuis le quai de Mulifanua, sur Upolu, jusqu'à Salelologa : environ une heure et demie, de jour seulement. Voiture sur place.",
+      "tip": "Sur de nombreux sites, le village demande un droit d'entrée : demande l'autorisation et paie-le avant de visiter.",
       "photo": {
         "src": "/images/destinations/samoa/savaii.jpg",
         "alt": "Une pirogue à balancier (va'a) sur l'eau du village de Matavai, à Savai'i",

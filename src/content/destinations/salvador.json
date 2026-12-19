@@ -23,7 +23,7 @@
   },
   "summary": "Le Salvador se visite de novembre à avril, en saison sèche. Pas de visa pour les Français jusqu'à 90 jours (dans l'espace C4), avec un passeport valable 6 mois. Tout le pays est en vigilance renforcée : la sécurité s'est nettement améliorée, mais l'état d'exception donne de larges pouvoirs à la police. Ce qui t'attend : des volcans, les villages de la Ruta de las Flores et des plages de surf.",
   "intro": [
-    "Le Salvador, ce sont des volcans, des villages colorés et des plages de surf sur le Pacifique. Tu montes au volcan de Santa Ana, le plus haut du pays, avant de te baigner dans le lac de Coatepeque. Sur la Ruta de las Flores, les villages défilent entre plantations de café et montagnes, et Suchitoto, ville coloniale, est perchée au-dessus du lac Suchitlán. Le voyage se termine à El Tunco, le village des surfeurs.",
+    "Le Salvador, ce sont des volcans, des villages colorés et des plages de surf sur le Pacifique. Tu montes au volcan de Santa Ana, le plus haut du pays, avant de descendre au lac de Coatepeque, au creux d'une caldeira. Sur la Ruta de las Flores, les villages défilent entre plantations de café et montagnes, et Suchitoto, ville coloniale, est perchée au-dessus du lac Suchitlán. Le voyage se termine à El Tunco, le village des surfeurs.",
     "Pars de novembre à avril, en saison sèche. Pas de visa pour les Français jusqu'à 90 jours, valables pour l'ensemble de l'espace C4 (Honduras, Guatemala, Nicaragua, Salvador), avec un passeport valable au moins 6 mois à l'entrée. Tout le pays est en vigilance renforcée : l'état d'exception, en vigueur depuis 2022, a fortement réduit l'activité des gangs, mais des vols avec violence restent signalés. Garde une pièce d'identité sur toi, couvre tes tatouages et ne circule pas de nuit.",
     "En neuf jours, enchaîne Suchitoto, Santa Ana et Coatepeque, la Ruta de las Flores, puis El Tunco pour le surf. Avec cinq jours, vise le volcan de Santa Ana puis la plage et le surf à El Tunco. Ce guide te donne, pour chaque étape, les lieux à voir, un coin plus discret et les infos pratiques pour t'organiser."
   ],
@@ -139,6 +139,7 @@
   "cities": [
     {
       "slug": "ruta-de-las-flores",
+      "index": true,
       "name": "La Ruta de las Flores",
       "nights": "2 nuits",
       "for": [
@@ -147,32 +148,41 @@
       ],
       "summary": "Une route de villages colorés qui serpente entre plantations de café et montagnes, avec des cascades cachées dans la végétation. On s'arrête partout, et c'est tout l'intérêt.",
       "story": [
-        "Sur la Ruta de las Flores, la route serpente entre plantations de café et montagnes, de village coloré en village coloré, avec des cascades cachées dans la végétation. On s'arrête partout, et c'est tout l'intérêt. À Concepción de Ataco, les fresques murales surgissent à chaque coin de rue : une flânerie haute en couleur.",
-        "Juayúa est célèbre pour sa foire gastronomique du week-end : viens avec l'appétit. Entre deux villages, les plantations de café t'accueillent pour des visites et des dégustations, au milieu des caféiers. Et autour de Juayúa, pars avec un guide local à la découverte de ses cascades, en pleine verdure."
+        "La route serpente entre plantations de café et montagnes, et l'on s'arrête dans chaque village : c'est tout l'intérêt. À Concepción de Ataco, les fresques murales surgissent à chaque coin de rue pavée, et les boutiques d'artisanat alignent sculptures, tissages et broderies. Juayúa, elle, vit au rythme de sa foire gastronomique du week-end, sur la place centrale, face à l'église Santa Lucía et son Christ noir. Viens le ventre vide.",
+        "Nahuizalco garde de fortes traditions indigènes : on y travaille l'osier et le tule, et le soir, son marché s'éclaire à la bougie. Apaneca, village d'altitude au climat frais, est réputé pour son café, et l'on y pratique tyrolienne, buggy et VTT.",
+        "Pour souffler, prends le chemin de Los Chorros de la Calera, des cascades à la sortie de Juayúa, rejointes par une marche à travers les plantations de café, de préférence avec un guide local. Près d'Apaneca, la Laguna Verde, considérée comme une zone humide d'altitude, accueille des oiseaux nicheurs, à découvrir à pied, à vélo ou en barque."
       ],
-      "sleep": "À Juayúa ou Concepción de Ataco.",
+      "sleep": "À Juayúa ou à Concepción de Ataco, pour profiter des villages le soir sans reprendre la route de nuit.",
       "see": [
         {
           "name": "Concepción de Ataco",
-          "note": "Des ruelles où des fresques murales surgissent à chaque coin de rue. Une flânerie haute en couleur."
+          "note": "Des rues pavées où les fresques murales surgissent à chaque coin, et des boutiques d'artisanat : sculptures, tissages, broderies. Une flânerie haute en couleur."
         },
         {
           "name": "Juayúa",
-          "note": "Célèbre pour sa foire gastronomique du week-end. Viens le ventre vide."
+          "note": "Sa foire gastronomique du week-end envahit la place centrale, face à l'église Santa Lucía et son Christ noir. Viens le ventre vide."
         },
         {
-          "name": "Les plantations de café",
-          "note": "Visites et dégustations au programme, au milieu des caféiers."
+          "name": "Nahuizalco",
+          "note": "Un village aux fortes traditions indigènes, connu pour son artisanat en osier et en tule. Le soir, son marché s'éclaire à la bougie."
+        },
+        {
+          "name": "Apaneca",
+          "note": "Un village d'altitude au climat frais, réputé pour son café. On y pratique la tyrolienne, le buggy et le VTT."
         }
       ],
       "hidden": [
         {
-          "name": "Les cascades de Juayúa",
-          "note": "À découvrir avec un guide local, en pleine verdure."
+          "name": "Los Chorros de la Calera",
+          "note": "Des cascades à la sortie de Juayúa, rejointes par une marche à travers les plantations de café. À découvrir avec un guide local."
+        },
+        {
+          "name": "La Laguna Verde",
+          "note": "Près d'Apaneca, une lagune considérée comme une zone humide d'altitude, où nichent des oiseaux. À découvrir à pied, à vélo ou en barque."
         }
       ],
-      "eat": "Les pupusas, galettes de maïs farcies, plat national.",
-      "getAround": "Bus locaux ou voiture.",
+      "eat": "Les pupusas, le plat national : des galettes de maïs farcies de fromage, de haricots ou de loroco, servies avec le curtido, un chou épicé.",
+      "getAround": "Voiture avec chauffeur, taxi officiel ou VTC connu. France Diplomatie déconseille les bus et microbus, ainsi que la route de nuit.",
       "tip": "Viens le week-end, pour profiter de la foire gastronomique de Juayúa.",
       "photo": {
         "src": "/images/destinations/salvador/ruta-de-las-flores.jpg",
@@ -186,41 +196,51 @@
     },
     {
       "slug": "santa-ana",
+      "index": true,
       "name": "Le volcan de Santa Ana et le lac de Coatepeque",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "L'ascension du plus haut volcan du pays, puis un lac de cratère pour récupérer au creux de sa caldeira. Une journée parfaite, entre effort et baignade.",
+      "summary": "L'ascension du plus haut volcan du pays et de son lac de cratère, puis le lac de Coatepeque, au creux d'une caldeira voisine. Une étape entre volcans, lac et sites mayas.",
       "story": [
-        "Une journée parfaite, entre effort et baignade. Elle commence par l'ascension du volcan de Santa Ana, le plus haut du pays : au bout de l'effort, un lac de cratère turquoise récompense chaque pas. Puis direction le lac de Coatepeque, au creux de sa caldeira, pour récupérer entre baignade et kayak.",
-        "Côté ville, Santa Ana montre sa cathédrale et son théâtre. Et pour un saut dans le temps, le site de Joya de Cerén, classé à l'Unesco, garde un village maya préservé sous les cendres, comme un instant figé dans le temps."
+        "Ici, tout commence par l'effort. Le volcan de Santa Ana est le plus haut du pays : au sommet, quatre cratères s'emboîtent, et le dernier abrite un petit lac acide. Grimpe avec un guide local. Juste à l'est, le lac de Coatepeque remplit une caldeira voisine et passe du bleu au turquoise selon les années. L'île Teopán y fut un site maya, et des sources chaudes bordent ses rives.",
+        "Côté ville, Santa Ana, deuxième ville du pays, aligne sa cathédrale Nuestra Señora de Santa Ana, son Théâtre national et son palais municipal. Dans le même département, à Chalchuapa, le site maya de Tazumal t'attend : sa grande pyramide domine le complexe, ancien centre cérémoniel de l'époque classique, avec un musée sur place.",
+        "Hors des foules, le site de Joya de Cerén garde un village maya enseveli sous les cendres d'une éruption vers 600, si bien conservé qu'on l'appelle la Pompéi des Amériques. Il est classé à l'Unesco. Et dans le parc national Los Volcanes, le volcan d'Izalco, surnommé le « phare du Pacifique », est régulièrement gravi par les visiteurs : sa dernière éruption date de 1966."
       ],
-      "sleep": "Au bord du lac de Coatepeque, pour te réveiller face à l'eau, ou à Santa Ana.",
+      "sleep": "Au bord du lac de Coatepeque, pour te réveiller face à l'eau, ou à Santa Ana, la deuxième ville du pays.",
       "see": [
         {
           "name": "L'ascension du volcan de Santa Ana",
-          "note": "Avec, au bout de l'effort, un lac de cratère turquoise qui récompense chaque pas."
+          "note": "Le plus haut volcan du pays. Au sommet, quatre cratères s'emboîtent, et le dernier abrite un petit lac acide. Grimpe avec un guide local."
         },
         {
           "name": "Le lac de Coatepeque",
-          "note": "Baignade et kayak au creux du cratère."
+          "note": "Un grand lac de cratère dans la caldeira de Coatepeque, qui passe du bleu au turquoise selon les années. L'île Teopán fut un site maya, et des sources chaudes bordent ses rives."
         },
         {
           "name": "La ville de Santa Ana",
-          "note": "Sa cathédrale et son théâtre, côté ville."
+          "note": "La deuxième ville du pays : sa cathédrale Nuestra Señora de Santa Ana, son Théâtre national et son palais municipal, côté ville."
+        },
+        {
+          "name": "Tazumal",
+          "note": "À Chalchuapa, un site maya dont la grande pyramide domine le complexe, avec un musée sur place. Un centre cérémoniel important à l'époque classique."
         }
       ],
       "hidden": [
         {
           "name": "Le site de Joya de Cerén",
-          "note": "Un village maya préservé sous les cendres, classé à l'Unesco. Comme un instant figé dans le temps."
+          "note": "Un village maya enseveli sous les cendres d'une éruption vers 600, classé à l'Unesco. On l'appelle la Pompéi des Amériques."
+        },
+        {
+          "name": "Le volcan d'Izalco",
+          "note": "Surnommé le « phare du Pacifique », ce volcan du parc national Los Volcanes est régulièrement gravi par les visiteurs. Sa dernière éruption date de 1966."
         }
       ],
-      "eat": "Les pupusas et le poisson du lac.",
-      "getAround": "Bus ou voiture ; départ des randonnées depuis le parc national.",
-      "tip": "L'ascension se fait avec un guide, au départ du parc.",
+      "eat": "Les pupusas, à la farine de maïs ou de riz, servies avec une sauce tomate et le curtido.",
+      "getAround": "Taxi officiel ou voiture avec chauffeur. Les volcans de Santa Ana et d'Izalco font partie du parc national Los Volcanes, aussi appelé Cerro Verde.",
+      "tip": "Pars avec un guide local : France Diplomatie déconseille les ascensions de volcans sans guide. La police touristique veille sur les sites.",
       "photo": {
         "src": "/images/destinations/salvador/santa-ana.jpg",
         "alt": "Le lac de Coatepeque au creux de sa caldeira",
@@ -233,41 +253,51 @@
     },
     {
       "slug": "suchitoto",
+      "index": true,
       "name": "Suchitoto",
       "nights": "1 à 2 nuits",
       "for": [
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "Une ville coloniale perchée au-dessus du lac Suchitlán, avec son église blanche sur la place. Le genre d'endroit où l'on ralentit sans s'en rendre compte.",
+      "summary": "Une ville coloniale aux rues pavées, qui domine le lac Suchitlán. Le genre d'endroit où l'on ralentit sans s'en rendre compte.",
       "story": [
-        "Perchée au-dessus du lac Suchitlán, Suchitoto est le genre d'endroit où l'on ralentit sans s'en rendre compte. Son centre historique déroule des rues pavées et des maisons coloniales, à parcourir le nez en l'air, jusqu'à la place principale et l'église Santa Lucía, toute blanche.",
-        "En contrebas, le lac Suchitlán se découvre en bateau, au fil de l'eau. Et pour mettre les mains dans le bleu, pousse la porte des ateliers de teinture à l'indigo : un savoir-faire local, que tu découvres de près."
+        "Le genre d'endroit où l'on ralentit sans s'en rendre compte. Le centre historique de Suchitoto aligne une architecture coloniale bien conservée et des rues pavées, à parcourir le nez en l'air, souvenir d'une ville qui a prospéré grâce à l'indigo. En son cœur, l'église Santa Lucía compte parmi les beaux exemples d'architecture coloniale du pays.",
+        "Pousse la porte de la Casa Museo Alejandro Cotto, maison de l'écrivain et cinéaste né ici, celui qui a donné son nom au lac : peintures, art religieux et vue sur l'eau. Puis rejoins le lac Suchitlán, né d'un barrage dans les années 1970 : balade en bateau, kayak et observation des oiseaux, dans une zone importante pour eux.",
+        "Pour sortir des sentiers battus, initie-toi à la teinture dans un atelier d'indigo, les mains dans le bleu, en réservant à l'avance : la ville est redevenue un centre de production. À environ un kilomètre du centre, la cascade Los Tercios glisse sur des blocs de pierre hexagonaux, et même quand le débit faiblit, les formations rocheuses valent le détour."
       ],
-      "sleep": "Dans le centre historique, pour en profiter le soir venu.",
+      "sleep": "Dans le centre historique, pour en profiter le soir venu sans reprendre la route de nuit.",
       "see": [
         {
           "name": "Le centre historique",
-          "note": "Des rues pavées et des maisons coloniales, à parcourir le nez en l'air."
+          "note": "Une architecture coloniale bien conservée et des rues pavées, à parcourir le nez en l'air. La ville a prospéré grâce à l'indigo."
         },
         {
           "name": "Le lac Suchitlán",
-          "note": "Pour une balade en bateau, au fil de l'eau."
+          "note": "Un lac artificiel né d'un barrage dans les années 1970, zone importante pour les oiseaux. Balade en bateau, kayak et observation des oiseaux au programme."
         },
         {
           "name": "L'église Santa Lucía",
-          "note": "Toute blanche, sur la place principale."
+          "note": "L'un des beaux exemples d'architecture coloniale du pays, au cœur du centre historique."
+        },
+        {
+          "name": "La Casa Museo Alejandro Cotto",
+          "note": "La maison de l'écrivain et cinéaste né à Suchitoto, qui a donné son nom au lac. Peintures, art religieux et vue sur le lac Suchitlán."
         }
       ],
       "hidden": [
         {
           "name": "Les ateliers de teinture à l'indigo",
-          "note": "Un savoir-faire local à découvrir, les mains dans le bleu."
+          "note": "La ville est redevenue un centre de production d'indigo : des ateliers proposent de s'initier à la teinture, les mains dans le bleu. Réserve à l'avance."
+        },
+        {
+          "name": "La cascade Los Tercios",
+          "note": "À environ un kilomètre du centre, l'eau glisse sur des blocs de pierre hexagonaux. Même quand le débit faiblit, les formations rocheuses valent le détour."
         }
       ],
-      "eat": "Les spécialités locales, à goûter sur la place.",
-      "getAround": "Bus depuis San Salvador.",
-      "tip": "Organise-toi pour arriver avant la nuit.",
+      "eat": "Les pupusas, le plat national, et les spécialités locales.",
+      "getAround": "Taxi officiel ou voiture avec chauffeur depuis San Salvador, plutôt que le bus, déconseillé par France Diplomatie. Le centre se visite à pied.",
+      "tip": "Organise-toi pour arriver avant la nuit : France Diplomatie déconseille de circuler de nuit.",
       "photo": {
         "src": "/images/destinations/salvador/suchitoto.jpg",
         "alt": "L'église blanche Santa Lucía sur la place principale de Suchitoto",
@@ -280,41 +310,51 @@
     },
     {
       "slug": "el-tunco",
+      "index": true,
       "name": "El Tunco et la côte",
       "nights": "2 à 3 nuits",
       "for": [
         "experimentateur",
         "tous"
       ],
-      "summary": "Le village des surfeurs sur la côte pacifique, son rocher et ses couchers de soleil flamboyants. Planche ou pas, l'ambiance vaut le détour pour finir le voyage en douceur.",
+      "summary": "Le village des surfeurs sur la côte pacifique, avec son gros rocher sur la plage et des vagues pour tous les niveaux alentour. Planche ou pas, l'ambiance vaut le détour pour finir le voyage en douceur.",
       "story": [
-        "Sur la côte pacifique, El Tunco est le village des surfeurs. Planche ou pas, l'ambiance vaut le détour pour finir le voyage en douceur. Ses vagues conviennent aux surfeurs confirmés comme aux débutants.",
-        "Le rocher d'El Tunco, symbole de la plage, est superbe au couchant. Chaque soir, les couchers de soleil embrasent le Pacifique : ne les manque pas. Et pour souffler, file à El Zonte, une plage voisine plus calme."
+        "Fin de voyage côté Pacifique, dans le village des surfeurs. Le symbole de la plage, c'est ce gros rocher à moitié dans l'eau, dont la silhouette évoquait un cochon et qui a donné son nom à El Tunco. Juste à côté, à l'embouchure du Río Grande, les vagues d'El Tunco offrent La Bocana, une gauche rare sur cette côte de droites, réservée aux surfeurs confirmés.",
+        "Planche ou pas, l'ambiance vaut le détour. À pied depuis El Tunco, El Sunzal déroule une longue vague de droite appréciée des débutants. Pour un niveau plus solide, file à Punta Roca, à La Libertad, capitale du surf du pays : sa droite rapide et creuse accueille des compétitions internationales.",
+        "Pour souffler, El Zonte, village de surf voisin, s'est fait surnommer Bitcoin Beach : il a été l'un des premiers endroits du pays à accepter le bitcoin. Et sur le quai de La Libertad, ancien port devenu quai de pêche et marché, les pêcheurs vendent leur prise du jour."
       ],
-      "sleep": "À El Tunco ou El Zonte.",
+      "sleep": "À El Tunco ou à El Zonte, deux villages de surf du département de La Libertad.",
       "see": [
         {
           "name": "Les vagues d'El Tunco",
-          "note": "Il y en a pour les surfeurs confirmés comme pour les débutants."
+          "note": "La Bocana, une gauche qui casse à l'embouchure du Río Grande, rare sur une côte de droites. Elle est réservée aux surfeurs confirmés."
         },
         {
           "name": "Le rocher d'El Tunco",
-          "note": "Le symbole de la plage, superbe au couchant."
+          "note": "Le symbole de la plage : ce gros rocher à moitié dans l'eau, dont la silhouette évoquait un cochon, a donné son nom au village."
         },
         {
-          "name": "Les couchers de soleil",
-          "note": "Chaque soir, le Pacifique s'embrase. À ne pas manquer."
+          "name": "El Sunzal",
+          "note": "La plage voisine, qu'on rejoint à pied depuis El Tunco : une longue vague de droite, appréciée des débutants."
+        },
+        {
+          "name": "Punta Roca",
+          "note": "À La Libertad, la capitale du surf du pays, une droite rapide et creuse qui accueille des compétitions internationales. Pour surfeurs aguerris."
         }
       ],
       "hidden": [
         {
           "name": "El Zonte",
-          "note": "Une plage voisine, plus calme, pour souffler."
+          "note": "Un village de surf voisin, surnommé Bitcoin Beach : l'un des premiers endroits du pays à accepter le bitcoin. Pour souffler un peu à l'écart."
+        },
+        {
+          "name": "Le quai de La Libertad",
+          "note": "Un ancien port devenu quai de pêche, marché et lieu de promenade. Les pêcheurs y vendent leur prise du jour."
         }
       ],
-      "eat": "Le poisson et les fruits de mer.",
-      "getAround": "Bus ou taxi depuis San Salvador.",
-      "tip": "Les courants sont forts : suis les consignes de baignade.",
+      "eat": "Le poisson et les fruits de mer, tout juste débarqués au quai de La Libertad.",
+      "getAround": "Taxi officiel ou VTC connu depuis San Salvador, plutôt que les bus et microbus, déconseillés par France Diplomatie. Évite la route de nuit.",
+      "tip": "Courants très forts : drapeau rouge, pas de baignade ; drapeau jaune, reste près du bord. Ne nage pas là où il n'y a personne.",
       "photo": {
         "src": "/images/destinations/salvador/el-tunco.jpg",
         "alt": "Coucher de soleil sur la plage d'El Tunco et son rocher",
@@ -379,7 +419,7 @@
   "transport": [
     {
       "title": "Bus locaux",
-      "text": "Très bon marché, mais lents."
+      "text": "Déconseillés par France Diplomatie : conduite dangereuse et risque de vol."
     },
     {
       "title": "Navettes touristiques",

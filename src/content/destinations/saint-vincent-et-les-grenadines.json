@@ -135,79 +135,99 @@
   "cities": [
     {
       "slug": "saint-vincent",
+      "index": true,
       "name": "Saint-Vincent",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "L'île principale, verte et volcanique, entre forêt, cascades et villages de pêcheurs. C'est elle qui donne le ton : commence ici avant de filer vers les petites îles.",
+      "summary": "L'île principale, verte et volcanique, entre forêt tropicale, cascades et volcan de la Soufrière. C'est elle qui donne le ton : commence ici avant de filer vers les petites îles.",
       "story": [
-        "Commence par l'île principale, verte et volcanique, entre forêt, cascades et villages de pêcheurs. Le grand moment, c'est la randonnée jusqu'au cratère du volcan de la Soufrière, à travers une nature puissante, si l'activité du volcan le permet. Dans la forêt, les chutes de Dark View cachent deux cascades.",
-        "À Kingstown, le jardin botanique, l'un des plus anciens des Caraïbes, invite à flâner au calme. Et loin de l'agitation, la côte sous le vent aligne ses villages de pêcheurs, avant de filer vers les petites îles."
+        "Verte et volcanique, l'île principale donne le ton du voyage avant les petites îles du sud. Au nord, le volcan de la Soufrière est actif : quand il est calme, un sentier traverse la forêt tropicale jusqu'au bord du cratère, et le plus facile part de la côte au vent, côté Atlantique. Sur la rivière Richmond, les chutes de Dark View se superposent, au bout d'une courte marche et d'un pont de bambou, et l'on se baigne au pied de la première.",
+        "À Kingstown, flâne au jardin botanique, fondé au XVIIIe siècle et l'un des plus anciens des Caraïbes. Un arbre à pain y descend d'un plant rapporté par le capitaine Bligh, et une volière protège l'amazone de Saint-Vincent. Grimpe ensuite à Fort Charlotte, achevé au début du XIXe siècle sur une colline à l'ouest de la ville : la vue embrasse la côte sous le vent, Bequia et les Grenadines.",
+        "Hors des sentiers battus, longe la côte sous le vent jusqu'à Wallilabou Bay, où ont été tournées les scènes du port de Pirates des Caraïbes, avec des décors encore debout. Autre escapade, les chutes de Baleine plongent dans un bassin d'eau douce entouré de roche, parfait pour se baigner : on n'y va qu'en bateau, avec un opérateur agréé."
       ],
-      "sleep": "À Kingstown ou Villa.",
+      "sleep": "À Kingstown, la capitale, d'où partent les ferries pour Bequia : pratique pour enchaîner ensuite avec les Grenadines.",
       "see": [
         {
           "name": "Le volcan de la Soufrière",
-          "note": "Une randonnée jusqu'au cratère, à travers une nature puissante, si l'activité du volcan le permet."
+          "note": "Le volcan actif du nord de l'île. Quand il est calme, un sentier en forêt tropicale mène au bord du cratère, le plus facile partant de la côte au vent, côté Atlantique."
         },
         {
           "name": "Le jardin botanique de Kingstown",
-          "note": "L'un des plus anciens des Caraïbes, pour flâner au calme."
+          "note": "Fondé au XVIIIe siècle, l'un des plus anciens des Caraïbes. Un arbre à pain y descend d'un plant rapporté par le capitaine Bligh, et une volière protège l'amazone de Saint-Vincent."
         },
         {
           "name": "Les chutes de Dark View",
-          "note": "Deux cascades cachées en pleine forêt."
+          "note": "Deux cascades l'une au-dessus de l'autre, sur la rivière Richmond, au bout d'une courte marche en forêt et d'un pont de bambou. On se baigne au pied de la première."
+        },
+        {
+          "name": "Fort Charlotte",
+          "note": "Un fort britannique achevé au début du XIXe siècle sur une colline à l'ouest de Kingstown. La vue embrasse la côte sous le vent, Bequia et les Grenadines."
         }
       ],
       "hidden": [
         {
-          "name": "La côte sous le vent",
-          "note": "Une côte de villages de pêcheurs, loin de l'agitation."
+          "name": "Wallilabou Bay",
+          "note": "Une baie de la côte sous le vent où ont été tournées les scènes du port de Pirates des Caraïbes. Des décors sont restés debout."
+        },
+        {
+          "name": "Les chutes de Baleine",
+          "note": "Une cascade qui plonge dans un bassin d'eau douce entouré de roche, parfait pour se baigner. On n'y accède qu'en bateau, avec un opérateur agréé par les parcs nationaux."
         }
       ],
-      "eat": "Le fruit à pain rôti et le poisson frit.",
-      "getAround": "Minibus et taxis.",
-      "tip": "Avant de randonner, renseigne-toi sur l'activité du volcan."
+      "eat": "Le fruit à pain rôti et le poisson frit, le jackfish : c'est le plat national. L'arbre à pain est arrivé sur l'île avec le capitaine Bligh.",
+      "getAround": "Minibus et taxis. On roule à gauche ; si tu conduis, France Diplomatie conseille un 4x4, portes verrouillées, sans prendre d'auto-stoppeurs.",
+      "tip": "Ne randonne jamais en solo : prends un guide professionnel, et renseigne-toi sur l'activité de la Soufrière, surveillée chaque jour."
     },
     {
       "slug": "grenadines",
+      "index": true,
       "name": "Bequia et les Tobago Cays",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Les petites îles du sud, entre voile, plages et lagons, avec des catamarans au mouillage au crépuscule. La carte postale des Caraïbes, en vrai et rien que pour toi.",
+      "summary": "Les petites îles du sud, entre voile, plages et lagons, avec des voiliers au mouillage dans les baies. La carte postale des Caraïbes, en vrai et rien que pour toi.",
       "story": [
-        "Au sud, les petites îles composent la carte postale des Caraïbes, en vrai, avec des catamarans au mouillage au crépuscule. Bequia et son port, Port Elizabeth, donnent le rythme : ici, tout va lentement, et ça fait un bien fou. Ses plages, Princess Margaret Beach et Lower Bay, sont faites pour ne plus bouger.",
-        "Le parc marin des Tobago Cays offre une eau turquoise où l'on nage aux côtés des tortues. Et pour aller plus loin encore, Mayreau, petite île qu'on rejoint en bateau, a des airs de bout du monde."
+        "Au sud, les petites îles composent la carte postale des Caraïbes, en vrai, avec leurs voiliers au mouillage. Bequia donne le rythme : son port, Port Elizabeth, s'ouvre sur Admiralty Bay, grand mouillage naturel, et l'île garde une longue tradition de construction de bateaux en bois. Ici, tout va lentement. Juste à côté du port, Princess Margaret Beach, puis Lower Bay un peu plus au sud, sont faites pour ne plus bouger.",
+        "Le grand moment, c'est le parc marin des Tobago Cays : cinq îlots, un lagon et une barrière de corail. Les tortues viennent se nourrir dans les herbiers, et tu peux nager et faire du snorkeling. Dans le même parc, Mayreau, toute petite île habitée qu'on rejoint seulement en bateau, offre depuis la colline derrière son église une vue sur les Cays, et Saltwhistle Bay accueille les voiliers.",
+        "Pour sortir des sentiers battus, file à Union Island, d'où partent de nombreux bateaux-taxis vers les Tobago Cays : à l'ouest, Chatham Bay cache une plage isolée et de quoi faire du snorkeling. De retour à Bequia, pousse la porte du petit musée de la chasse à la baleine : l'île est l'un des rares endroits au monde où une chasse limitée reste autorisée."
       ],
-      "sleep": "À Bequia, en pension, pour vivre au rythme tranquille de l'île.",
+      "sleep": "À Bequia, autour de Port Elizabeth et de ses plages. Union Island ou Mayreau te placent au plus près des Tobago Cays.",
       "see": [
         {
           "name": "Bequia et Port Elizabeth",
-          "note": "Une île où tout va lentement, et ça fait un bien fou."
+          "note": "Le port de Bequia s'ouvre sur Admiralty Bay, grand mouillage naturel. L'île garde une longue tradition de construction de bateaux en bois, et tout y va lentement."
         },
         {
           "name": "Le parc marin des Tobago Cays",
-          "note": "Une eau turquoise où l'on nage aux côtés des tortues."
+          "note": "Cinq îlots, un lagon et une barrière de corail. Les tortues viennent se nourrir dans les herbiers, et la baignade comme le snorkeling y sont permis."
         },
         {
           "name": "Les plages de Bequia",
-          "note": "Princess Margaret Beach et Lower Bay, pour ne plus bouger."
+          "note": "Princess Margaret Beach, juste à côté de Port Elizabeth dans Admiralty Bay, et Lower Bay, un peu plus au sud, pour ne plus bouger."
+        },
+        {
+          "name": "Mayreau",
+          "note": "Une toute petite île habitée, accessible seulement en bateau. Derrière son église, la colline offre une vue sur les Tobago Cays, et Saltwhistle Bay accueille les voiliers."
         }
       ],
       "hidden": [
         {
-          "name": "Mayreau",
-          "note": "Une petite île qu'on rejoint en bateau, au bout du monde."
+          "name": "Union Island",
+          "note": "L'île d'où partent de nombreux bateaux-taxis vers les Tobago Cays. À l'ouest, Chatham Bay offre une plage isolée et de quoi faire du snorkeling."
+        },
+        {
+          "name": "Le musée de la chasse à la baleine de Bequia",
+          "note": "Bequia est l'un des rares endroits au monde où une chasse limitée à la baleine reste autorisée. Un petit musée raconte cette tradition."
         }
       ],
-      "eat": "Le homard et le poisson grillé.",
-      "getAround": "Ferry et bateaux-taxis.",
-      "tip": "Réserve une sortie en bateau pour les Tobago Cays : c'est la journée dont tu te souviendras.",
+      "eat": "Le fruit à pain rôti et le poisson frit, le plat national du pays.",
+      "getAround": "Ferries entre Kingstown et Port Elizabeth, en une heure environ, et entre Kingstown et Union Island. Vols vers Bequia et Union. Bateaux-taxis pour les Tobago Cays.",
+      "tip": "Au mouillage hors des marinas, garde l'œil ouvert : des vols sur les bateaux sont signalés. Et il n'y a pas de caisson de décompression dans le pays.",
       "photo": {
         "src": "/images/destinations/saint-vincent-et-les-grenadines/grenadines.jpg",
         "alt": "Un catamaran au mouillage au crépuscule, dans les Tobago Cays",
