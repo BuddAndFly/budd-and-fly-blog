@@ -150,6 +150,7 @@
   "cities": [
     {
       "slug": "lucerne",
+      "index": true,
       "name": "Lucerne",
       "nights": "2 nuits",
       "for": [
@@ -158,33 +159,42 @@
       ],
       "summary": "Une ville médiévale au bord d'un lac, cerné de montagnes qu'on rejoint en bateau puis en train à crémaillère. Difficile de faire plus suisse : un début de voyage tout en douceur.",
       "story": [
-        "Une ville médiévale au bord d'un lac, cerné de montagnes qu'on rejoint en bateau puis en train à crémaillère. Difficile de faire plus suisse : Lucerne est un début de voyage tout en douceur. Le pont de la Chapelle, pont couvert en bois du XIVe siècle, enjambe la rivière avec sa tour octogonale.",
-        "L'été, grimpe au mont Pilate par le train à crémaillère le plus raide du monde, le nez collé à la vitre. Le Rigi, la « reine des montagnes », se rejoint en bateau puis en train : un vrai voyage dans le voyage. Pour prendre de la hauteur sans dépenser, les tours des remparts de la Musegg sont accessibles gratuitement, avec les toits de la ville à tes pieds."
+        "Une ville médiévale au bord d'un lac, cerné de montagnes qu'on rejoint en bateau puis en train à crémaillère : difficile de faire plus suisse, et quel début de voyage tout en douceur. Le pont de la Chapelle, pont couvert en bois du XIVe siècle, enjambe la Reuss avec sa tour octogonale et ses peintures du XVIIe siècle, en partie détruites par l'incendie de 1993. Non loin, le monument du Lion, un lion mourant taillé dans la falaise de grès, rend hommage aux gardes suisses tués à Paris aux Tuileries, en 1792.",
+        "Puis cap sur les sommets. De mai à octobre, grimpe sur le mont Pilate depuis Alpnachstad par le train à crémaillère le plus raide du monde, le nez collé à la vitre. En face, le Rigi, la « reine des montagnes », a son train à crémaillère qui part de Vitznau, au bord du lac : le premier chemin de fer de montagne d'Europe.",
+        "Pour prendre de la hauteur sans quitter la ville, monte aux remparts de la Musegg : plusieurs tours, dont la Männli et la Zyt, se visitent d'avril à octobre, avec les toits de la ville à tes pieds. Et traverse la Spreuerbrücke, l'autre pont couvert en bois de Lucerne, orné d'une danse macabre peinte au XVIIe siècle."
       ],
-      "sleep": "Dans la vieille ville ou au bord du lac.",
+      "sleep": "Dans la vieille ville, sur la rive nord de la Reuss, ou au bord du lac.",
       "see": [
         {
           "name": "Le pont de la Chapelle",
-          "note": "Un pont couvert en bois du XIVe siècle, qui enjambe la rivière avec sa tour octogonale."
+          "note": "Un pont couvert en bois du XIVe siècle sur la Reuss, avec sa tour octogonale et ses peintures du XVIIe siècle, en partie détruites par l'incendie de 1993."
         },
         {
           "name": "Le mont Pilate",
-          "note": "L'été, grimpe par le train à crémaillère le plus raide du monde, le nez collé à la vitre."
+          "note": "De mai à octobre, grimpe depuis Alpnachstad par le train à crémaillère le plus raide du monde, le nez collé à la vitre."
         },
         {
           "name": "Le Rigi",
-          "note": "La « reine des montagnes », qu'on rejoint en bateau puis en train. Un vrai voyage dans le voyage."
+          "note": "La « reine des montagnes ». Son train à crémaillère part de Vitznau, au bord du lac : c'est le premier chemin de fer de montagne d'Europe."
+        },
+        {
+          "name": "Le monument du Lion",
+          "note": "Un lion mourant taillé dans une falaise de grès, en mémoire des gardes suisses tués à Paris lors de la prise des Tuileries, en 1792."
         }
       ],
       "hidden": [
         {
           "name": "Les remparts de la Musegg",
-          "note": "Des tours accessibles gratuitement, avec les toits de la ville à tes pieds."
+          "note": "Plusieurs tours de l'ancienne enceinte, dont la Männli et la Zyt, se visitent d'avril à octobre, avec les toits de la ville à tes pieds."
+        },
+        {
+          "name": "La Spreuerbrücke",
+          "note": "L'autre pont couvert en bois de Lucerne, sur la Reuss, orné d'une danse macabre peinte au XVIIe siècle."
         }
       ],
-      "eat": "La luzerner chügelipastete, le vol-au-vent local, bien réconfortant.",
-      "getAround": "À pied, et bateaux sur le lac.",
-      "tip": "La boucle « bateau + train + téléphérique » du Pilate se fait de mai à novembre.",
+      "eat": "La chügelipastete, le vol-au-vent de Lucerne, garni de veau, de petites boulettes de viande et de champignons. Bien réconfortant.",
+      "getAround": "À pied dans la vieille ville, et bateaux de la compagnie de navigation du lac des Quatre-Cantons, au départ du quai de la gare.",
+      "tip": "Le train à crémaillère du Pilate ne roule que de mai à octobre. Le reste de l'année, monte par le téléphérique depuis Kriens.",
       "photo": {
         "src": "/images/destinations/suisse/lucerne.jpg",
         "alt": "Le pont de la Chapelle et sa tour octogonale sur la Reuss, à Lucerne",
@@ -197,6 +207,7 @@
     },
     {
       "slug": "interlaken",
+      "index": true,
       "name": "Interlaken et la Jungfrau",
       "nights": "3 nuits",
       "for": [
@@ -205,32 +216,41 @@
       ],
       "summary": "Entre deux lacs, au pied de l'Eiger, du Mönch et de la Jungfrau, des cascades tombent des falaises au-dessus des villages. Bienvenue dans la capitale suisse du plein air : tu vas avoir des fourmis dans les jambes.",
       "story": [
-        "Entre deux lacs, au pied de l'Eiger, du Mönch et de la Jungfrau, des cascades tombent des falaises au-dessus des villages. Bienvenue dans la capitale suisse du plein air : tu vas avoir des fourmis dans les jambes. La vallée de Lauterbrunnen compte 72 cascades qui dévalent entre des falaises vertigineuses.",
-        "Le Jungfraujoch, la gare la plus haute d'Europe, à 3 454 m, t'ouvre le royaume de la glace, mais le billet est très cher. Plus doux, le lac de Brienz offre une eau turquoise et le village d'Iseltwald, posé au bord du lac. Pour le calme, monte à Mürren, un village sans voitures accroché à la falaise, où l'on n'entend que la montagne."
+        "Entre le lac de Thoune et celui de Brienz, au pied de l'Eiger, du Mönch et de la Jungfrau, des cascades tombent des falaises au-dessus des villages. Bienvenue dans la capitale suisse du plein air : tu vas avoir des fourmis dans les jambes. La vallée de Lauterbrunnen, vallée glaciaire en U aux parois presque verticales, compte 72 cascades, dont le Staubbach, qui tombe en chute libre près du village.",
+        "Plus haut, le Jungfraujoch, gare la plus haute d'Europe à 3 454 m, ouvre ses tunnels vers le palais de glace creusé sous le glacier et vers l'observatoire du Sphinx, face au glacier d'Aletsch. Plus doux, le lac de Brienz se parcourt en bateau depuis Interlaken Ost, jusqu'à Iseltwald sur la rive sud et au funiculaire des chutes du Giessbach. Et juste au-dessus de la ville, un funiculaire grimpe au Harder Kulm, belvédère tourné vers les hauts sommets de l'Oberland bernois.",
+        "Pour le calme, file à Mürren, village sans voitures qu'aucune route publique ne dessert : on y monte en téléphérique ou en train, et un autre téléphérique file au Schilthorn. Dans la vallée, les chutes du Trümmelbach grondent à l'intérieur de la montagne, nourries par les glaciers de l'Eiger, du Mönch et de la Jungfrau, et des tunnels et escaliers t'y mènent."
       ],
-      "sleep": "À Interlaken, ou à Lauterbrunnen et Wengen pour le calme.",
+      "sleep": "À Interlaken, ou à Lauterbrunnen, Wengen et Mürren pour le calme.",
       "see": [
         {
           "name": "La vallée de Lauterbrunnen",
-          "note": "72 cascades qui dévalent entre des falaises vertigineuses."
+          "note": "Une vallée glaciaire en U, aux parois presque verticales, qui compte 72 cascades. Le Staubbach tombe en chute libre près du village."
         },
         {
           "name": "Le Jungfraujoch",
-          "note": "La gare la plus haute d'Europe (3 454 m), au royaume de la glace. Le billet est très cher."
+          "note": "La gare la plus haute d'Europe, à 3 454 m. Ses tunnels mènent au palais de glace, creusé sous le glacier, et à l'observatoire du Sphinx, face au glacier d'Aletsch."
         },
         {
           "name": "Le lac de Brienz",
-          "note": "Une eau turquoise et le village d'Iseltwald, posé au bord du lac."
+          "note": "En bateau depuis Interlaken Ost, jusqu'à Iseltwald, sur la rive sud, ou jusqu'au funiculaire qui monte aux chutes du Giessbach."
+        },
+        {
+          "name": "Le Harder Kulm",
+          "note": "Juste au-dessus d'Interlaken, un funiculaire grimpe à ce belvédère tourné vers les hauts sommets de l'Oberland bernois."
         }
       ],
       "hidden": [
         {
           "name": "Mürren",
-          "note": "Un village sans voitures, accroché à la falaise, où l'on n'entend que la montagne."
+          "note": "Un village sans voitures, qu'aucune route publique ne dessert. On y monte en téléphérique ou en train, et un autre téléphérique file au Schilthorn."
+        },
+        {
+          "name": "Les chutes du Trümmelbach",
+          "note": "Dans la vallée de Lauterbrunnen, des chutes qui grondent à l'intérieur de la montagne, nourries par les glaciers de l'Eiger, du Mönch et de la Jungfrau. Tunnels et escaliers y mènent."
         }
       ],
       "eat": "La raclette et la rösti, parfaites après une journée en montagne.",
-      "getAround": "Trains de montagne et téléphériques.",
+      "getAround": "Trains de montagne, funiculaires et téléphériques. Les bateaux du lac de Brienz partent de la gare d'Interlaken Ost.",
       "tip": "Jette un œil à la webcam du sommet avant de monter : par temps couvert, tu ne verras rien.",
       "photo": {
         "src": "/images/destinations/suisse/interlaken.jpg",
@@ -244,16 +264,18 @@
     },
     {
       "slug": "zermatt",
+      "index": true,
       "name": "Zermatt",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Un village sans voitures au pied du Cervin, sa silhouette parfaite qui se reflète dans les lacs. On y randonne l'été et on skie toute l'année sur le glacier.",
+      "summary": "Un village sans voitures au pied du Cervin, dont la silhouette parfaite se reflète dans les lacs. On y randonne l'été et on y skie l'hiver, jusque sur les glaciers.",
       "story": [
-        "Un village sans voitures au pied du Cervin, dont la silhouette parfaite se reflète dans les lacs : on y randonne l'été et on skie toute l'année sur le glacier. Monte au Gornergrat en train à crémaillère, et te voilà face au Cervin et aux glaciers.",
-        "Sur le sentier des 5 lacs, le Cervin se reflète dans l'eau, d'un lac à l'autre. Magique. Et le Matterhorn Glacier Paradise, téléphérique le plus haut d'Europe, t'emmène toucher les neiges éternelles."
+        "Pas de voitures à essence, le Cervin en majesté et sa silhouette parfaite dans l'eau des lacs : ici, on randonne l'été et on skie l'hiver, jusque sur les glaciers. Monte au Gornergrat en train à crémaillère, et te voilà face au Cervin et aux glaciers. De retour au village, le musée du Cervin raconte la première ascension du sommet, en 1865, qui tourna au drame à la descente.",
+        "Le sentier des 5 lacs relie Blauherd à Sunnegga, d'un lac à l'autre, et le Cervin se reflète dans le Stellisee, le Grindjisee et le Leisee. Magique. Pour toucher les neiges éternelles, le Matterhorn Glacier Paradise, plus haute gare de téléphérique d'Europe à 3 883 m, t'attend avec son palais de glace et sa plateforme panoramique.",
+        "Pour souffler, une courte marche au sud du village mène aux gorges du Gorner : des passerelles de bois y longent l'eau des glaciers dans une étroite fente de roche, à la belle saison. Ou grimpe à pied jusqu'à Zmutt, hameau à l'ouest de Zermatt, et sa chapelle dédiée à sainte Catherine, patronne du Valais."
       ],
       "sleep": "Au village ; réserve tôt.",
       "see": [
@@ -263,17 +285,30 @@
         },
         {
           "name": "Le sentier des 5 lacs",
-          "note": "Le Cervin se reflète dans l'eau, d'un lac à l'autre. Magique."
+          "note": "Une boucle entre Blauherd et Sunnegga, d'un lac à l'autre. Le Cervin se reflète dans le Stellisee, le Grindjisee et le Leisee. Magique."
         },
         {
           "name": "Le Matterhorn Glacier Paradise",
-          "note": "Le téléphérique le plus haut d'Europe, pour toucher les neiges éternelles."
+          "note": "La plus haute gare de téléphérique d'Europe, à 3 883 m, avec un palais de glace et une plateforme panoramique, pour toucher les neiges éternelles."
+        },
+        {
+          "name": "Le musée du Cervin",
+          "note": "Au village, il raconte la première ascension du Cervin, en 1865, qui tourna au drame à la descente."
         }
       ],
-      "hidden": [],
+      "hidden": [
+        {
+          "name": "Les gorges du Gorner",
+          "note": "À une courte marche au sud du village, des passerelles de bois longent l'eau des glaciers dans une étroite fente de roche. Ouvertes à la belle saison."
+        },
+        {
+          "name": "Zmutt",
+          "note": "Un hameau à l'ouest de Zermatt, qu'on rejoint à pied, avec sa chapelle dédiée à sainte Catherine, patronne du Valais."
+        }
+      ],
       "eat": "Une fondue dans un restaurant d'altitude, face aux sommets.",
-      "getAround": "Train jusqu'à Zermatt, puis à pied ou en navette électrique.",
-      "tip": "Le Glacier Express relie Zermatt à Saint-Moritz en une journée de train panoramique.",
+      "getAround": "Train depuis Viège ou Brigue, ou navette ferroviaire depuis Täsch. Ensuite, à pied ou en véhicule électrique : les moteurs thermiques sont interdits.",
+      "tip": "Le Glacier Express relie Zermatt à Saint-Moritz en une journée de train panoramique, par le col de l'Oberalp.",
       "photo": {
         "src": "/images/destinations/suisse/zermatt.jpg",
         "alt": "Le Cervin se dressant au-dessus d'un petit lac de montagne, près de Zermatt",
@@ -286,6 +321,7 @@
     },
     {
       "slug": "geneve-lausanne",
+      "index": true,
       "name": "Genève et le lac Léman",
       "nights": "2 nuits",
       "for": [
@@ -294,33 +330,42 @@
       ],
       "summary": "La Suisse qui parle français : Genève l'internationale, Lausanne tout en pente et les vignobles en terrasses de Lavaux qui plongent dans le lac. Une fin de voyage pleine de douceur, verre à la main.",
       "story": [
-        "La Suisse qui parle français : Genève l'internationale, Lausanne tout en pente et les vignobles en terrasses de Lavaux qui plongent dans le lac. À Genève, admire le panache du jet d'eau, puis grimpe par les ruelles de la vieille ville jusqu'à la cathédrale Saint-Pierre.",
-        "Les terrasses de Lavaux, des vignes classées à l'Unesco en gradins au-dessus du lac, offrent une balade lumineuse. Près de Montreux, le château de Chillon, posé sur l'eau, semble sorti d'un conte. Le soir, à Lausanne, le quartier du Flon réunit bars et boutiques dans d'anciens entrepôts, pour les soirées animées."
+        "La Suisse qui parle français : Genève l'internationale, Lausanne tout en pente et les vignobles en terrasses de Lavaux qui plongent dans le lac. À Genève, admire le panache du jet d'eau, là où le Léman devient le Rhône, puis grimpe sur la colline de la vieille ville jusqu'à la cathédrale Saint-Pierre, où prêchait Calvin.",
+        "Les terrasses de Lavaux, vignes classées par l'UNESCO, s'étagent au-dessus du lac : le sentier des Terrasses de Lavaux relie Saint-Saphorin à Lutry, entre les ceps de chasselas. Près de Montreux, le château de Chillon se dresse sur un îlot rocheux du lac, et sa visite a inspiré à Byron Le Prisonnier de Chillon. À Lausanne, la cathédrale gothique domine la vieille ville : chaque nuit, un guet y annonce les heures du haut du clocher, une tradition qui remonte à 1405.",
+        "Le soir venu, descends au Flon, ancien quartier d'entrepôts de Lausanne devenu lieu de sorties, avec ses restaurants, sa boîte de nuit et le terminus du métro M1. Aux portes de Genève, Carouge, la « cité sarde », a été bâtie au XVIIIe siècle par le roi de Sardaigne, et le tram 12, héritier de la première ligne de tram de Suisse, t'y conduit."
       ],
       "sleep": "À Lausanne pour rayonner, ou à Genève à l'arrivée.",
       "see": [
         {
           "name": "Le jet d'eau et la vieille ville de Genève",
-          "note": "Le panache du jet d'eau, puis les ruelles de la vieille ville jusqu'à la cathédrale Saint-Pierre."
+          "note": "Le panache du jet d'eau, là où le Léman devient le Rhône, puis la colline de la vieille ville jusqu'à la cathédrale Saint-Pierre, où prêchait Calvin."
         },
         {
           "name": "Les terrasses de Lavaux",
-          "note": "Des vignes classées à l'Unesco, en gradins au-dessus du lac. Une balade lumineuse."
+          "note": "Des vignes en terrasses classées par l'UNESCO, au-dessus du lac. Le sentier des Terrasses de Lavaux relie Saint-Saphorin à Lutry, entre les ceps de chasselas."
         },
         {
           "name": "Le château de Chillon",
-          "note": "Un château posé sur l'eau, près de Montreux, comme sorti d'un conte."
+          "note": "Un château médiéval sur un îlot rocheux du lac, près de Montreux. Sa visite a inspiré à Byron Le Prisonnier de Chillon."
+        },
+        {
+          "name": "La cathédrale de Lausanne",
+          "note": "La cathédrale gothique domine la vieille ville. Chaque nuit, un guet annonce les heures du haut du clocher, une tradition qui remonte à 1405."
         }
       ],
       "hidden": [
         {
           "name": "Le quartier du Flon",
-          "note": "Des bars et des boutiques dans d'anciens entrepôts de Lausanne, pour les soirées animées."
+          "note": "Un ancien quartier d'entrepôts de Lausanne devenu lieu de sorties, avec ses restaurants et sa boîte de nuit. Le métro M1 y a son terminus."
+        },
+        {
+          "name": "Carouge",
+          "note": "La « cité sarde », bâtie au XVIIIe siècle par le roi de Sardaigne aux portes de Genève. Le tram 12, héritier de la première ligne de tram de Suisse, y mène."
         }
       ],
       "eat": "Les filets de perche du lac et un verre de chasselas, idéalement en terrasse.",
-      "getAround": "Train et bateaux sur le lac ; transports gratuits pour les clients des hôtels de Genève.",
-      "tip": "À Genève ou à Lausanne, ton hôtel te remet une carte de transports publics gratuite. Profites-en.",
+      "getAround": "Trains entre Genève, Lausanne et Montreux, bateaux sur le lac, métro à Lausanne, tram à Genève.",
+      "tip": "À Genève comme à Lausanne, hôtels, auberges et campings te remettent une carte de transports publics gratuite pour ton séjour. Profites-en.",
       "photo": {
         "src": "/images/destinations/suisse/geneve-lausanne.jpg",
         "alt": "Les vignobles en terrasses de Lavaux plongeant dans le lac Léman",
@@ -333,6 +378,7 @@
     },
     {
       "slug": "zurich-berne",
+      "index": true,
       "name": "Zurich et Berne",
       "nights": "2 à 3 nuits",
       "for": [
@@ -341,9 +387,9 @@
       ],
       "summary": "Une ville au bord de son lac, les Alpes à l'horizon, et une capitale médiévale aux arcades classée par l'UNESCO. Moins d'une heure de train les sépare : un duo parfait pour commencer ou finir le voyage.",
       "story": [
-        "Une ville au bord de son lac, les Alpes à l'horizon, et une capitale médiévale aux arcades classée par l'Unesco, à moins d'une heure de train l'une de l'autre. À Zurich, la vieille ville s'étend sur les deux rives de la Limmat, autour du Grossmünster où prêchait Zwingli, avant la promenade au bord du lac. Par temps clair, les Alpes se dessinent au fond.",
-        "Le Musée national suisse, à Zurich, est le grand musée d'histoire du pays, pour comprendre son passé avant d'en parcourir les montagnes. À Berne, la vieille ville classée aligne des kilomètres d'arcades, des fontaines Renaissance et la tour de l'horloge Zytglogge avec ses automates.",
-        "Pour prendre du recul, la roseraie de Berne, un jardin de roses sur une colline, offre une vue d'ensemble sur la vieille ville. À Zurich, l'Uetliberg se rejoint en train, et sa tour d'observation donne sur la ville, le lac et les Alpes."
+        "Une ville au bord de son lac, les Alpes à l'horizon, et une capitale médiévale aux arcades classée par l'UNESCO, à moins d'une heure de train l'une de l'autre. À Zurich, la vieille ville s'étend sur les deux rives de la Limmat, autour du Grossmünster où prêchait Zwingli, avant la promenade au bord du lac et les Alpes au fond par temps clair. À côté de la gare centrale, le Musée national suisse retrace l'histoire du pays, de la préhistoire au XXIe siècle : idéal avant d'en parcourir les montagnes.",
+        "À Berne, la vieille ville classée par l'UNESCO déroule 6 km d'arcades, des fontaines Renaissance et la tour de l'horloge Zytglogge, dont les automates s'animent juste avant chaque heure. Le Palais fédéral, siège du Parlement et du gouvernement suisses, bâti entre 1857 et 1902, se visite.",
+        "Pour prendre du recul, monte à la roseraie de Berne, jardin de roses sur une colline, ancien cimetière, avec une vue d'ensemble sur la vieille ville. À Zurich, le train S10 te hisse depuis la gare centrale sur l'Uetliberg, la colline de la ville, dont la tour d'observation donne sur la ville, le lac et les Alpes."
       ],
       "sleep": "À Zurich, dans la vieille ville ou près de la gare centrale, et à Berne, dans la vieille ville.",
       "see": [
@@ -353,29 +399,34 @@
         },
         {
           "name": "La vieille ville de Berne",
-          "note": "Classée par l'UNESCO : des kilomètres d'arcades, des fontaines Renaissance et la tour de l'horloge Zytglogge avec ses automates."
+          "note": "Classée par l'UNESCO : 6 km d'arcades, des fontaines Renaissance et la tour de l'horloge Zytglogge, dont les automates s'animent juste avant chaque heure."
         },
         {
           "name": "Le Musée national suisse",
-          "note": "À Zurich, le grand musée d'histoire du pays, pour comprendre l'histoire du pays avant d'en parcourir les montagnes."
+          "note": "À côté de la gare centrale de Zurich, il retrace l'histoire du pays, de la préhistoire au XXIe siècle. Idéal avant d'en parcourir les montagnes."
+        },
+        {
+          "name": "Le Palais fédéral",
+          "note": "À Berne, le siège du Parlement et du gouvernement suisses, bâti entre 1857 et 1902. Il se visite."
         }
       ],
       "hidden": [
         {
           "name": "La roseraie de Berne",
-          "note": "Un jardin de roses sur une colline, avec une vue d'ensemble sur la vieille ville."
+          "note": "Un jardin de roses sur une colline, ancien cimetière, avec une vue d'ensemble sur la vieille ville."
         },
         {
           "name": "L'Uetliberg",
-          "note": "La colline de Zurich, qu'on rejoint en train. Sa tour d'observation donne sur la ville, le lac et les Alpes."
+          "note": "La colline de Zurich, qu'on rejoint en train S10 depuis la gare centrale. Sa tour d'observation donne sur la ville, le lac et les Alpes."
         }
       ],
-      "eat": "Le zürcher geschnetzeltes, émincé de veau à la crème et au vin blanc, servi avec une rösti.",
+      "eat": "Le zürcher geschnetzeltes, émincé de veau aux champignons, à la crème et au vin blanc, servi avec une rösti.",
       "getAround": "Trains fréquents entre Zurich et Berne, en moins d'une heure. Trams et marche à pied dans les deux villes.",
       "tip": "L'aéroport et la gare de Zurich sont les plus grands du pays : idéal pour arriver en Suisse, puis filer en train vers Lucerne ou Interlaken."
     },
     {
       "slug": "tessin",
+      "index": true,
       "name": "Le Tessin (Lugano, Locarno, Bellinzone)",
       "nights": "3 nuits",
       "for": [
@@ -384,37 +435,46 @@
       ],
       "summary": "Des lacs, des villages de pierre et un air d'Italie : bienvenue dans la Suisse italophone, au climat doux toute l'année. Une belle étape au sud des Alpes, à moins de deux heures de train de Zurich.",
       "story": [
-        "Des lacs, des villages de pierre et un air d'Italie : bienvenue dans la Suisse italophone, au climat doux toute l'année, au sud des Alpes. À Bellinzone, trois châteaux, Castelgrande, Montebello et Sasso Corbaro, sont reliés par des remparts qui barraient la vallée, et classés par l'Unesco.",
-        "Au large de Locarno, sur le lac Majeur, les îles de Brissago sont les seules îles suisses au sud des Alpes, couvertes d'un jardin botanique. Tout près, la vallée de la Verzasca aligne ses maisons de pierre grise aux toits de lauzes, fermée par un barrage connu pour son saut à l'élastique.",
-        "Plus à l'écart, le Monte San Giorgio, au-dessus du lac de Lugano, est classé par l'Unesco pour ses fossiles marins du Trias, présentés dans un musée à Meride."
+        "Des lacs, des villages de pierre et un air d'Italie : bienvenue dans le seul canton suisse où l'italien est l'unique langue officielle, au climat doux, au sud des Alpes. À Bellinzone, trois châteaux, Castelgrande, Montebello et Sasso Corbaro, sont reliés par la Murata, un mur qui barrait toute la vallée, et classés par l'UNESCO. À Lugano, au bord de son lac, flâne de la piazza della Riforma au parc Ciani, puis prends le funiculaire du Monte San Salvatore pour la vue sur la ville.",
+        "Sur la rive suisse du lac Majeur, les îles de Brissago abritent, sur San Pancrazio, un jardin botanique qui profite de la douceur du lac : azalées, camélias, palmiers. Près de Locarno, la vallée de la Verzasca aligne ses maisons de pierre grise aux lourds toits de pierre, fermée par le barrage d'où James Bond saute dans GoldenEye. On s'en jette aujourd'hui à l'élastique.",
+        "Pour prendre de la hauteur, le Monte San Giorgio, au-dessus du lac de Lugano, est classé par l'UNESCO pour ses fossiles marins du Trias, présentés dans un musée à Meride. Et au-dessus de Locarno, à Orselina, le sanctuaire de la Madonna del Sasso, né d'une vision en 1480, se rejoint en funiculaire : sa terrasse donne sur la ville et le lac Majeur."
       ],
       "sleep": "À Lugano, au bord de son lac, ou à Locarno, sur le lac Majeur, pour rayonner vers les vallées.",
       "see": [
         {
           "name": "Les châteaux de Bellinzone",
-          "note": "Trois châteaux, Castelgrande, Montebello et Sasso Corbaro, reliés par des remparts qui barraient la vallée. Classés par l'UNESCO."
+          "note": "Trois châteaux, Castelgrande, Montebello et Sasso Corbaro, reliés par la Murata, un mur qui barrait toute la vallée. Classés par l'UNESCO."
         },
         {
           "name": "Le lac Majeur et les îles de Brissago",
-          "note": "Au large de Locarno, les seules îles suisses au sud des Alpes, couvertes d'un jardin botanique."
+          "note": "Sur la rive suisse du lac, l'île de San Pancrazio porte un jardin botanique qui profite de la douceur du lac : azalées, camélias, palmiers."
         },
         {
           "name": "La vallée de la Verzasca",
-          "note": "Près de Locarno, une vallée de maisons de pierre grise aux toits de lauzes, fermée par un barrage connu pour son saut à l'élastique."
+          "note": "Près de Locarno, des maisons de pierre grise aux lourds toits de pierre, et un barrage d'où James Bond saute dans GoldenEye. On s'en jette aujourd'hui à l'élastique."
+        },
+        {
+          "name": "Lugano et le Monte San Salvatore",
+          "note": "Au bord de son lac, flâne de la piazza della Riforma au parc Ciani. Un funiculaire monte au Monte San Salvatore, pour la vue sur la ville."
         }
       ],
       "hidden": [
         {
           "name": "Le Monte San Giorgio",
           "note": "Une montagne au-dessus du lac de Lugano, classée par l'UNESCO pour ses fossiles marins du Trias. Un musée les présente à Meride."
+        },
+        {
+          "name": "La Madonna del Sasso",
+          "note": "Au-dessus de Locarno, à Orselina, un sanctuaire né d'une vision en 1480. Un funiculaire y monte, et sa terrasse donne sur la ville et le lac Majeur."
         }
       ],
       "eat": "Un repas dans un grotto, ces restaurants rustiques en plein air, avec un verre de merlot, le vin rouge du canton, servi dans un boccalino.",
       "getAround": "Train par le tunnel de base du Gothard depuis Zurich, puis trains régionaux et bateaux sur les lacs.",
-      "tip": "Le climat doux du Tessin en fait une belle destination de randonnée, du printemps à l'automne. Locarno accueille chaque année son festival international du film."
+      "tip": "Locarno accueille chaque mois d'août son festival international du film. Si tu passes à ce moment-là, réserve ton logement tôt."
     },
     {
       "slug": "grisons",
+      "index": true,
       "name": "Les Grisons (Engadine, Saint-Moritz)",
       "nights": "3 nuits",
       "for": [
@@ -424,8 +484,8 @@
       "summary": "Des lacs de haute vallée, des villages aux façades décorées et des petits trains qui franchissent les cols. Le seul canton trilingue de Suisse se découvre au rythme du Bernina Express.",
       "story": [
         "Des lacs de haute vallée, des villages aux façades décorées et des petits trains qui franchissent les cols : le seul canton trilingue de Suisse se découvre au rythme du Bernina Express. Saint-Moritz, berceau du tourisme d'hiver dans les Alpes, a été deux fois ville olympique, et l'hiver, son lac gelé accueille des courses de chevaux et du polo sur neige.",
-        "Le Bernina Express relie Coire ou Saint-Moritz à Tirano, en Italie, par les lignes de l'Albula et de la Bernina, classées par l'Unesco, et le viaduc hélicoïdal de Brusio. Près de Zernez, le Parc national suisse est le plus ancien parc national des Alpes, et on n'y marche que sur les sentiers balisés.",
-        "Hors des foules, Guarda, village de Basse-Engadine sur une terrasse au-dessus de l'Inn, a été primé pour la sauvegarde de son patrimoine. Ses maisons sont ornées de sgraffites."
+        "Le Bernina Express relie Coire ou Saint-Moritz à Tirano, en Italie, par les lignes de l'Albula et de la Bernina, classées par l'UNESCO, et le viaduc hélicoïdal de Brusio. Près de Zernez, le Parc national suisse, le plus ancien parc national des Alpes, ne se parcourt que sur les sentiers balisés : c'est la règle. Plus à l'est, dans le val Müstair, le couvent Saint-Jean, fondé vers 780, peut-être sur ordre de Charlemagne, est classé par l'UNESCO pour ses fresques carolingiennes peintes vers l'an 800.",
+        "Hors des foules, Guarda, village de Basse-Engadine sur une terrasse au-dessus de l'Inn, a reçu le prix Wakker pour la sauvegarde de son patrimoine, et ses maisons sont ornées de sgraffites. Dans le val Bregaglia, Soglio occupe une terrasse du versant nord de la vallée, avec ses demeures historiques, dont la maison-tour médiévale Cas' Alta."
       ],
       "sleep": "À Saint-Moritz ou dans un village de Haute-Engadine, puis à Zernez ou Scuol pour la Basse-Engadine et le parc national.",
       "see": [
@@ -440,15 +500,23 @@
         {
           "name": "Le Parc national suisse",
           "note": "Près de Zernez, le plus ancien parc national des Alpes. On n'y marche que sur les sentiers balisés : c'est la règle."
+        },
+        {
+          "name": "Le couvent Saint-Jean de Müstair",
+          "note": "Dans le val Müstair, une abbaye fondée vers 780, peut-être sur ordre de Charlemagne, classée par l'UNESCO pour ses fresques carolingiennes peintes vers l'an 800."
         }
       ],
       "hidden": [
         {
           "name": "Guarda",
-          "note": "Un village de Basse-Engadine sur une terrasse au-dessus de l'Inn, primé pour la sauvegarde de son patrimoine. Ses maisons sont ornées de sgraffites."
+          "note": "Un village de Basse-Engadine sur une terrasse au-dessus de l'Inn, qui a reçu le prix Wakker pour la sauvegarde de son patrimoine. Ses maisons sont ornées de sgraffites."
+        },
+        {
+          "name": "Soglio",
+          "note": "Un village du val Bregaglia, sur une terrasse du versant nord de la vallée, avec ses demeures historiques, dont la maison-tour médiévale Cas' Alta."
         }
       ],
-      "eat": "Les capuns, des boulettes de pâte et de viande roulées dans des feuilles de bette, la viande des Grisons séchée et la tourte aux noix caramélisées et au miel, la Bündner Nusstorte.",
+      "eat": "Les capuns, une pâte à la viande séchée roulée dans des feuilles de bette, la viande des Grisons séchée et la tourte aux noix d'Engadine, pâte sablée garnie de noix dans un caramel à la crème.",
       "getAround": "Les trains des Chemins de fer rhétiques et les cars postaux desservent presque toutes les vallées : pas besoin de voiture.",
       "tip": "Pour le Bernina Express, la réservation d'une place est obligatoire : réserve dès que tes dates sont fixées."
     }

@@ -23,7 +23,7 @@
   },
   "summary": "La Suède se vit de juin à août pour les archipels et le soleil de minuit, ou en hiver en Laponie pour la neige et les aurores boréales. Deux ambiances, deux voyages. Pas de visa, et France Diplomatie conseille de partir avec un passeport ou une carte d'identité électronique récente.",
   "intro": [
-    "La Suède, c'est Stockholm, capitale bâtie sur quatorze îles, où les façades colorées de la vieille ville se reflètent dans l'eau. C'est Göteborg et les îles de granit de la côte ouest, Gotland et sa ville médiévale fortifiée, la Scanie tournée vers le Danemark. Et tout au nord, la Laponie, ses aurores boréales, son hôtel de glace, la culture sami et le soleil de minuit l'été.",
+    "La Suède, c'est Stockholm, capitale bâtie sur quatorze îles, avec sa vieille ville aux ruelles pavées médiévales. C'est Göteborg et les îles de granit de la côte ouest, Gotland et sa ville médiévale fortifiée, la Scanie tournée vers le Danemark. Et tout au nord, la Laponie, ses aurores boréales, son hôtel de glace, la culture sami et le soleil de minuit l'été.",
     "Deux ambiances, deux voyages : de juin à août pour les archipels et les nuits claires, ou de décembre à mars en Laponie pour la neige et les aurores. Pas de visa, mais France Diplomatie conseille un passeport ou une carte d'identité électronique récente. Tout le pays est en vigilance normale, et les routes du nord sont dangereuses en hiver.",
     "Cinq jours suffisent pour Stockholm et son archipel, six pour la Laponie en hiver en arrivant par le train de nuit, et dix pour un été entre villes et côtes, de Stockholm à Gotland puis Göteborg. Ce guide te donne, pour chaque étape, quoi voir, où dormir, quoi goûter et les bons plans hors des foules."
   ],
@@ -146,46 +146,51 @@
   "cities": [
     {
       "slug": "stockholm",
+      "index": true,
       "name": "Stockholm",
       "nights": "3 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Une capitale bâtie sur quatorze îles, où les façades colorées de la vieille ville se reflètent dans l'eau avec des musées et un archipel de milliers d'îles à explorer. On tombe vite sous le charme.",
+      "summary": "Une capitale bâtie sur quatorze îles, là où le lac Mälar rejoint la Baltique, avec ses musées et un archipel de milliers d'îles à explorer. On tombe vite sous le charme.",
       "story": [
-        "Une capitale bâtie sur quatorze îles, où les façades colorées se reflètent dans l'eau, avec des musées et un archipel de milliers d'îles à explorer : on tombe vite sous le charme. Gamla Stan, la vieille ville, déroule ses ruelles colorées jusqu'au palais royal. On s'y perd avec plaisir.",
-        "Au musée Vasa, un navire de guerre du XVIIe siècle presque intact surgit de la pénombre. Bluffant. Skansen, musée en plein air, te fait remonter le temps dans la Suède traditionnelle.",
-        "L'été, le bon plan, c'est l'archipel de Stockholm : en bateau public, file jusqu'à Vaxholm ou Sandhamn, entre îles et rochers. Et sous terre, les stations du métro sont de vraies galeries d'art, comme à T-Centralen ou Kungsträdgården. Lève les yeux entre deux rames."
+        "Quatorze îles, l'eau du lac Mälar qui rejoint la Baltique, des musées partout : on tombe vite sous le charme. Commence par Gamla Stan, la vieille ville, ses ruelles pavées médiévales et le palais royal baroque. Sur Stortorget, la grand-place bordée de maisons de marchands, le bain de sang de Stockholm s'est joué en 1520.",
+        "Traverse ensuite vers Djurgården. Au musée Vasa, un navire de guerre coulé en 1628 dès son premier voyage, renfloué en 1961 avec une coque presque intacte, surgit de la pénombre. Bluffant. Juste à côté, Skansen, musée en plein air, rassemble des maisons venues de toute la Suède et un zoo d'ours, d'élans, de lynx et de rennes. Sur la pointe de Kungsholmen, l'hôtel de ville abrite la Salle bleue du banquet Nobel, et sa tour se gravit à pied ou en ascenseur.",
+        "L'été, le bon plan, c'est l'archipel de Stockholm : des dizaines de milliers d'îles et d'îlots, que les bateaux publics du comté desservent jusqu'à Vaxholm. Et sous terre, les stations du métro sont presque toutes décorées, au point qu'on le surnomme la plus longue galerie d'art du monde. Commence par T-Centralen, ou par Kungsträdgården et ses vestiges de bâtiments démolis."
       ],
-      "sleep": "Gamla Stan pour le charme, Södermalm pour l'ambiance.",
+      "sleep": "Gamla Stan pour le charme des ruelles, Södermalm pour l'ambiance, ou Kungsholmen, près de l'hôtel de ville.",
       "see": [
         {
           "name": "Gamla Stan",
-          "note": "La vieille ville, ses ruelles colorées et le palais royal. On s'y perd avec plaisir."
+          "note": "La vieille ville, ses ruelles pavées médiévales et le palais royal baroque. Sur Stortorget, la grand-place bordée de maisons de marchands, s'est joué le bain de sang de Stockholm en 1520."
         },
         {
           "name": "Le musée Vasa",
-          "note": "Un navire de guerre du XVIIe siècle presque intact, qui surgit de la pénombre. Bluffant."
+          "note": "Un navire de guerre coulé en 1628 lors de son premier voyage, renfloué en 1961 avec une coque presque intacte. Il surgit de la pénombre du musée, sur Djurgården. Bluffant."
         },
         {
           "name": "Skansen",
-          "note": "Un musée en plein air pour remonter le temps dans la Suède traditionnelle."
+          "note": "Sur l'île de Djurgården, un musée en plein air où des maisons venues de toute la Suède racontent la vie d'avant l'industrie, avec un zoo d'ours, d'élans, de lynx et de rennes."
+        },
+        {
+          "name": "L'hôtel de ville",
+          "note": "Sur la pointe de l'île de Kungsholmen, sa Salle bleue accueille le banquet qui suit la remise des prix Nobel. Sa tour se gravit à pied ou en ascenseur."
         }
       ],
       "hidden": [
         {
           "name": "L'archipel de Stockholm",
-          "note": "En bateau public, jusqu'à Vaxholm ou Sandhamn, entre îles et rochers. Le bon plan de l'été."
+          "note": "Des dizaines de milliers d'îles et d'îlots. Les bateaux publics du comté filent jusqu'à Vaxholm, l'une des plus grandes villes de l'archipel. Le bon plan de l'été."
         },
         {
           "name": "Les stations du métro",
-          "note": "De vraies galeries d'art souterraines, comme à T-Centralen ou Kungsträdgården. Lève les yeux entre deux rames."
+          "note": "Presque toutes décorées, au point qu'on surnomme le métro la plus longue galerie d'art du monde. Va voir T-Centralen, ou Kungsträdgården et ses vestiges de bâtiments démolis."
         }
       ],
-      "eat": "Le fika (café et brioche à la cannelle) et les boulettes de viande suédoises.",
-      "getAround": "Métro, tram et bateaux, avec la carte de transport.",
-      "tip": "Beaucoup de commerces n'acceptent plus les espèces. Garde une carte sans contact sous la main.",
+      "eat": "Le fika, pause café avec une brioche à la cannelle, et les boulettes de viande suédoises, servies avec des pommes de terre, une sauce et des airelles rouges.",
+      "getAround": "Métro, tram, bus et trains de banlieue avec les billets SL. Le ferry de Djurgården, ligne 82, relie Slussen à l'île de Skansen et du musée Vasa avec le même billet.",
+      "tip": "En Suède, presque tout se paie par carte et les espèces sont devenues rares. Garde une carte sans contact sous la main.",
       "photo": {
         "src": "/images/destinations/suede/stockholm.jpg",
         "alt": "Les quais et les façades colorées de Gamla Stan vus de l'autre côté de l'eau, à Stockholm",
@@ -198,36 +203,51 @@
     },
     {
       "slug": "goteborg",
+      "index": true,
       "name": "Göteborg",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "experimentateur"
       ],
-      "summary": "Une ville portuaire décontractée, avec ses maisons anciennes et ses cafés. C'est la porte d'entrée de l'archipel de la côte ouest et de ses îles de granit.",
+      "summary": "Une ville portuaire décontractée, avec ses maisons de bois et ses cafés. C'est la porte d'entrée de l'archipel de la côte ouest et de ses îles sans voitures.",
       "story": [
-        "Ville portuaire décontractée, avec ses maisons anciennes et ses cafés, Göteborg est la porte d'entrée de l'archipel de la côte ouest et de ses îles de granit. Dans le quartier de Haga, les maisons de bois et les cafés chaleureux sont l'endroit parfait pour une fika.",
-        "L'archipel sud aligne des îles sans voitures, rejointes en ferry public, pour une journée au rythme de la mer. Et le parc Liseberg, grand parc d'attractions de la ville, est là pour retrouver ton âme d'enfant."
+        "Port décontracté aux maisons de bois et aux cafés, Göteborg ouvre la porte de l'archipel de la côte ouest. Commence par le quartier de Haga et sa rue piétonne Haga Nygata : on y sert la Hagabulle, grosse brioche à la cannelle, l'endroit parfait pour une fika. Puis file au bord du canal Rosenlund voir la Feskekörka, l'« église aux poissons », ancienne halle néogothique de 1874 qui ressemble à une église et abrite aujourd'hui un restaurant.",
+        "Côté mer, l'archipel sud aligne des îles sans voitures, Styrsö, Vrångö, Brännö ou Donsö, rejointes toute l'année en ferry depuis Saltholmen, avec le billet du tram. Une journée au rythme de la mer. Et le parc Liseberg, grand parc d'attractions de la ville, te fait retrouver ton âme d'enfant, puis rouvre en fin d'année pour son marché de Noël.",
+        "Pour souffler, embarque vers Nya Älvsborg, forteresse maritime du XVIIe siècle posée sur l'îlot de Kyrkogårdsholmen, près de l'embouchure du Göta älv : elle gardait le port et se visite aujourd'hui. Ou flâne dans Slottsskogen, grand parc à l'anglaise en pleine ville, avec son petit zoo d'animaux suédois et son bassin de phoques et de manchots."
       ],
-      "sleep": "Dans le quartier de Haga ou près de l'avenue Avenyn.",
+      "sleep": "Dans le quartier de Haga, ou près de Kungsportsavenyn, le grand boulevard de la ville, plein de bars et de clubs.",
       "see": [
         {
           "name": "Le quartier de Haga",
-          "note": "Maisons de bois et cafés chaleureux : l'endroit parfait pour une fika."
+          "note": "Maisons de bois, rue piétonne Haga Nygata et cafés où l'on sert la Hagabulle, grosse brioche à la cannelle. L'endroit parfait pour une fika."
         },
         {
           "name": "L'archipel sud",
-          "note": "Des îles sans voitures, rejointes en ferry public, pour une journée au rythme de la mer."
+          "note": "Styrsö, Vrångö, Brännö, Donsö : des îles sans voitures, rejointes toute l'année en ferry depuis Saltholmen, avec le billet du tram. Une journée au rythme de la mer."
         },
         {
           "name": "Le parc Liseberg",
-          "note": "Le grand parc d'attractions de la ville, pour retrouver ton âme d'enfant."
+          "note": "Le grand parc d'attractions de la ville, pour retrouver ton âme d'enfant. En fin d'année, il rouvre pour son marché de Noël."
+        },
+        {
+          "name": "La Feskekörka",
+          "note": "L'« église aux poissons » : une ancienne halle aux poissons néogothique de 1874, au bord du canal Rosenlund, qui ressemble à une église. Elle abrite aujourd'hui un restaurant."
         }
       ],
-      "hidden": [],
-      "eat": "Les fruits de mer de la côte ouest, et les crevettes du marché aux poissons.",
-      "getAround": "Tram et ferries inclus dans la carte de transport.",
-      "tip": "L'été, prends la voiture pour longer la côte de Bohuslän, au nord. Superbe.",
+      "hidden": [
+        {
+          "name": "La forteresse de Nya Älvsborg",
+          "note": "Une forteresse maritime du XVIIe siècle, sur l'îlot de Kyrkogårdsholmen, près de l'embouchure du Göta älv. Elle gardait le port et se visite aujourd'hui."
+        },
+        {
+          "name": "Le parc Slottsskogen",
+          "note": "Un grand parc à l'anglaise en pleine ville, avec un petit zoo d'animaux suédois et un bassin de phoques et de manchots. Il accueille chaque année le festival Way Out West."
+        }
+      ],
+      "eat": "Les poissons et fruits de mer de la côte ouest, et la Hagabulle, la grosse brioche à la cannelle des cafés de Haga.",
+      "getAround": "Trams et bus dans la ville. Les ferries de l'archipel sud partent de Saltholmen, avec les mêmes billets Västtrafik que le tram.",
+      "tip": "L'été, prends la voiture pour longer la côte de Bohuslän, au nord : granit, îles et anciens villages de pêcheurs.",
       "photo": {
         "src": "/images/destinations/suede/goteborg.jpg",
         "alt": "Les maisons anciennes de la rue Haga Nygata, dans le quartier de Haga à Göteborg",
@@ -240,35 +260,50 @@
     },
     {
       "slug": "gotland",
+      "index": true,
       "name": "Gotland (Visby)",
       "nights": "2 nuits",
       "for": [
         "souvenirs"
       ],
-      "summary": "Une île de la Baltique et sa ville médiévale fortifiée, entourée de plages et de champs de coquelicots. Un vrai petit bonheur d'été, à savourer à vélo.",
+      "summary": "Une île de la Baltique et sa ville médiévale fortifiée, classée par l'UNESCO, entre ruines d'églises, falaises et piliers de calcaire. Un vrai petit bonheur d'été, à savourer à vélo.",
       "story": [
-        "Une île de la Baltique et sa ville médiévale fortifiée, entourée de plages et de champs de coquelicots : un vrai petit bonheur d'été, à savourer à vélo. Les remparts de Visby, 3,4 km de murailles médiévales, se longent à pied comme on remonte le temps.",
-        "Plus de dix églises en ruines sont dispersées dans la ville, avec une ambiance à part, entre pierre et ciel. Sur l'île voisine de Fårö, les rauks, d'étranges piliers de calcaire, ont été sculptés par la nature."
+        "Une île de la Baltique, une ville hanséatique fortifiée classée par l'UNESCO, des ruines d'églises et des piliers de calcaire : un vrai petit bonheur d'été, à savourer à vélo. Les remparts de Visby, 3,4 km de murailles médiévales presque intactes, se longent à pied comme on remonte le temps.",
+        "Au Moyen Âge, Visby comptait de nombreuses églises, et beaucoup ont été détruites au XVIe siècle. Leurs ruines, Sainte-Catherine, Saint-Nicolas ou Saint-Drotten, gardent une ambiance à part, entre pierre et ciel. La cathédrale Sainte-Marie, bâtie en calcaire au XIIIe siècle par les marchands allemands, reste la seule église médiévale de la ville encore debout. Plus loin, un bac gratuit mène à Fårö, l'île voisine, et à ses rauks, d'étranges piliers de calcaire sculptés par l'érosion, comme à Langhammars.",
+        "Pour souffler, la grotte de Lummelunda, au nord de Visby, se visite de mai à septembre dans une réserve naturelle. Et par temps gris, le musée de Gotland raconte l'île dans sa section Fornsalen, de l'âge de pierre au Moyen Âge, avec une grande collection de monnaies et une partie du trésor viking de Spillings."
       ],
-      "sleep": "À l'intérieur des remparts de Visby, entre petites maisons aux tuiles rouges.",
+      "sleep": "À Visby, à l'intérieur des remparts, pour vivre au cœur de la ville médiévale.",
       "see": [
         {
           "name": "Les remparts de Visby",
-          "note": "3,4 km de murailles médiévales, à longer à pied comme on remonte le temps."
+          "note": "3,4 km de murailles médiévales presque intactes, classées par l'UNESCO avec la ville hanséatique. À longer à pied comme on remonte le temps."
         },
         {
           "name": "Les ruines d'églises",
-          "note": "Plus de dix églises en ruines, dispersées dans la ville. Une ambiance à part, entre pierre et ciel."
+          "note": "Visby comptait de nombreuses églises au Moyen Âge, et beaucoup ont été détruites au XVIe siècle. Sainte-Catherine, Saint-Nicolas ou Saint-Drotten : une ambiance à part, entre pierre et ciel."
         },
         {
           "name": "Fårö",
-          "note": "Sur l'île voisine, les rauks, d'étranges piliers de calcaire sculptés par la nature."
+          "note": "L'île voisine, reliée par un bac gratuit, et ses rauks, d'étranges piliers de calcaire sculptés par l'érosion, comme à Langhammars."
+        },
+        {
+          "name": "La cathédrale Sainte-Marie",
+          "note": "Bâtie en calcaire au XIIIe siècle par les marchands allemands, c'est la seule église médiévale de Visby encore debout, et toujours en service."
         }
       ],
-      "hidden": [],
-      "eat": "Le safranspannkaka, gâteau de riz au safran.",
-      "getAround": "Ferry depuis Nynäshamn, puis vélo.",
-      "tip": "Tu cherches le calme ? Évite la « semaine d'Almedalen », début juillet.",
+      "hidden": [
+        {
+          "name": "La grotte de Lummelunda",
+          "note": "Au nord de Visby, dans une réserve naturelle, une grotte calcaire qui se visite de mai à septembre."
+        },
+        {
+          "name": "Le musée de Gotland",
+          "note": "À Visby, sa section Fornsalen raconte l'île de l'âge de pierre au Moyen Âge, avec une grande collection de monnaies et une partie du trésor viking de Spillings."
+        }
+      ],
+      "eat": "La saffranspannkaka, plat emblématique de l'île : riz au lait, safran et amandes cuits au four, servis avec de la confiture et de la crème fouettée.",
+      "getAround": "Ferry depuis Nynäshamn, près de Stockholm, ou depuis Oskarshamn. Sur l'île, voiture ou vélo, et un bac gratuit pour Fårö.",
+      "tip": "Tu cherches le calme ? Évite la semaine d'Almedalen, début juillet, et la semaine médiévale de Visby, en août.",
       "photo": {
         "src": "/images/destinations/suede/gotland.jpg",
         "alt": "Une maisonnette aux tuiles rouges au pied des remparts de Visby, sur Gotland",
@@ -281,6 +316,7 @@
     },
     {
       "slug": "laponie-suedoise",
+      "index": true,
       "name": "La Laponie (Kiruna, Abisko)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -289,33 +325,42 @@
       ],
       "summary": "Le Grand Nord suédois : aurores boréales qui dansent dans le ciel, hôtel de glace, culture sami et soleil de minuit l'été. Le dépaysement total, au bout du monde.",
       "story": [
-        "Le Grand Nord suédois, c'est le dépaysement total : aurores boréales qui dansent dans le ciel, hôtel de glace, culture sami et soleil de minuit l'été. À Abisko, un microclimat souvent dégagé fait la réputation des aurores. Lève les yeux et croise les doigts.",
-        "L'hôtel de glace de Jukkasjärvi est reconstruit chaque hiver, comme une sculpture qu'on habite, une œuvre éphémère. Et pour une sortie en traîneau à chiens, un musher local t'emmène à travers la neige, dans le silence du Grand Nord. L'été, le Kungsleden, la « voie royale », est un sentier de randonnée à parcourir au cœur des grands espaces."
+        "Le Grand Nord suédois, c'est le dépaysement total : aurores boréales qui dansent dans le ciel, hôtel de glace, culture sami et soleil de minuit l'été. À l'abri des montagnes, Abisko est l'un des coins les plus secs du pays, et ses nuits noires d'hiver se prêtent aux aurores. Lève les yeux et croise les doigts.",
+        "À Jukkasjärvi, l'hôtel de glace est rebâti chaque hiver avec la glace de la rivière Torne, et des artistes en sculptent les suites : il n'existe que de décembre à avril. Autour de Kiruna, une sortie en traîneau à chiens avec un musher t'emmène à travers la neige. Ce n'est pas une tradition sami, mais l'une des activités d'hiver les plus prisées de la région. Kiruna elle-même est une ville qui déménage : sa mine de fer fait bouger le sol, son centre part vers l'est, et son église a été déplacée d'un bloc en 2025.",
+        "L'été, le Kungsleden, la « voie royale », part d'Abisko vers le sud jusqu'à Hemavan, de refuge en refuge, au cœur des grands espaces. Et tout près du parc national d'Abisko, Lapporten, la « porte de la Laponie », dessine sa vallée en U entre deux sommets : l'une des silhouettes les plus familières de ces montagnes."
       ],
-      "sleep": "À Kiruna, Jukkasjärvi ou Abisko.",
+      "sleep": "À Kiruna pour la ville, à Jukkasjärvi pour l'hôtel de glace, ou à Abisko pour les aurores et la randonnée.",
       "see": [
         {
           "name": "Les aurores à Abisko",
-          "note": "Un microclimat souvent dégagé, réputé pour les aurores. Lève les yeux et croise les doigts."
+          "note": "À l'abri des montagnes, Abisko est l'un des coins les plus secs de Suède, et ses nuits noires d'hiver se prêtent aux aurores. Lève les yeux et croise les doigts."
         },
         {
           "name": "L'hôtel de glace de Jukkasjärvi",
-          "note": "Reconstruit chaque hiver, comme une sculpture qu'on habite. Une œuvre éphémère."
+          "note": "Rebâti chaque hiver avec la glace de la rivière Torne, des artistes en sculptent les suites. Une œuvre éphémère, qui n'existe que de décembre à avril."
         },
         {
           "name": "Une sortie en traîneau à chiens",
-          "note": "Avec un musher local, file à travers la neige dans le silence du Grand Nord."
+          "note": "Avec un musher, file à travers la neige autour de Kiruna. Pas une tradition sami, mais l'une des activités d'hiver les plus prisées de la région."
+        },
+        {
+          "name": "Kiruna, la ville qui déménage",
+          "note": "La mine de fer fait bouger le sol, alors le centre-ville part vers l'est. En 2025, son église a même été déplacée d'un seul bloc."
         }
       ],
       "hidden": [
         {
           "name": "Le Kungsleden",
-          "note": "La « voie royale », un sentier de rando à parcourir l'été, au cœur des grands espaces."
+          "note": "La « voie royale », un sentier qui part d'Abisko vers le sud jusqu'à Hemavan, de refuge en refuge. À parcourir l'été, au cœur des grands espaces."
+        },
+        {
+          "name": "Lapporten",
+          "note": "La « porte de la Laponie », une vallée en U entre deux sommets, près du parc national d'Abisko. L'une des silhouettes les plus familières de ces montagnes."
         }
       ],
-      "eat": "La viande de renne et les baies arctiques.",
-      "getAround": "Train de nuit depuis Stockholm, ou vol vers Kiruna.",
-      "tip": "Le train de nuit Stockholm-Abisko est une belle façon d'arriver, et tu évites de conduire sur les routes enneigées.",
+      "eat": "La viande de renne, base de la cuisine sami, et la plaquebière, la baie la plus recherchée de Laponie.",
+      "getAround": "Train de nuit depuis Stockholm, sur la ligne de Narvik, avec arrêts à Kiruna et Abisko, ou vol vers Kiruna. Une navette gratuite relie la gare de Kiruna au centre.",
+      "tip": "Prends le train de nuit depuis Stockholm : tu évites l'E10 entre Kiruna et Abisko, une route qui peut être très dangereuse en hiver.",
       "photo": {
         "src": "/images/destinations/suede/laponie-suedoise.jpg",
         "alt": "Une aurore boréale verte dans le ciel d'Abisko, en Laponie suédoise",
@@ -328,6 +373,7 @@
     },
     {
       "slug": "scanie",
+      "index": true,
       "name": "La Scanie (Malmö, Lund, Ystad)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -337,8 +383,8 @@
       "summary": "Une ville tournée vers le Danemark, une cathédrale romane et une côte de champs, de hameaux de pêcheurs et de pierres levées. La Scanie se combine facilement avec Copenhague, de l'autre côté du pont.",
       "story": [
         "Une ville tournée vers le Danemark, une cathédrale romane et une côte de champs, de hameaux de pêcheurs et de pierres levées : la Scanie se combine facilement avec Copenhague. À Malmö, le château de Malmöhus est devenu musée, et Västra hamnen, ancien port industriel reconverti, est dominé par la tour torsadée Turning Torso.",
-        "La cathédrale de Lund est un grand édifice roman du XIIe siècle. Deux fois par jour, son horloge astronomique médiévale s'anime : des chevaliers croisent le fer et les Rois mages défilent. À Kåseberga, au sud-est d'Ystad, la ville du commissaire Wallander, les pierres d'Ale forment un navire de pierre mégalithique de cinquante-neuf gros blocs.",
-        "Plus discret, l'Österlen, le sud-est de la Scanie, mêle hameaux de pêcheurs, petites villes et champs, avec Kivik et son marché aux pommes annuel, et le parc national de Stenshuvud."
+        "La cathédrale de Lund est un grand édifice roman du XIIe siècle. Deux fois par jour, son horloge astronomique médiévale s'anime : des chevaliers croisent le fer et les Rois mages défilent. Cap ensuite sur Ystad, petite ville médiévale avec son couvent franciscain du XIIIe siècle et l'église Sainte-Marie en gothique de brique, décor de la série Wallander. Une dizaine de kilomètres plus loin, à Kåseberga, les pierres d'Ale forment un navire de pierre mégalithique de cinquante-neuf gros blocs.",
+        "Plus discret, l'Österlen, le sud-est de la Scanie, mêle hameaux de pêcheurs, petites villes et champs, avec Kivik et son grand marché de juillet, où pommes et cidre se vendent en quantité, et le parc national de Stenshuvud, colline boisée face à la Baltique. Près de Kivik, Kungagraven, la tombe du roi, est un grand cairn de l'âge du bronze : on entre dans sa chambre funéraire, aux dalles gravées de personnages, de navires et d'un char."
       ],
       "sleep": "À Malmö pour la vie urbaine, à Lund pour le centre historique, ou à Ystad pour la côte sud.",
       "see": [
@@ -352,13 +398,21 @@
         },
         {
           "name": "Les pierres d'Ale",
-          "note": "À Kåseberga, au sud-est d'Ystad, la ville du commissaire Wallander, un navire de pierre mégalithique formé de cinquante-neuf gros blocs."
+          "note": "À Kåseberga, une dizaine de kilomètres au sud-est d'Ystad, un navire de pierre mégalithique formé de cinquante-neuf gros blocs."
+        },
+        {
+          "name": "La vieille ville d'Ystad",
+          "note": "Une petite ville médiévale avec son couvent franciscain du XIIIe siècle et l'église Sainte-Marie, en gothique de brique. C'est aussi le décor de la série Wallander."
         }
       ],
       "hidden": [
         {
           "name": "L'Österlen",
-          "note": "Le sud-est de la Scanie : hameaux de pêcheurs, petites villes et champs, avec Kivik et son marché aux pommes annuel, et le parc national de Stenshuvud."
+          "note": "Le sud-est de la Scanie : hameaux de pêcheurs et champs, Kivik et son grand marché de juillet, où pommes et cidre se vendent en quantité, et le parc national de Stenshuvud, face à la Baltique."
+        },
+        {
+          "name": "Kungagraven",
+          "note": "Près de Kivik, la « tombe du roi », un grand cairn de l'âge du bronze. On entre dans sa chambre funéraire, aux dalles gravées de personnages, de navires et d'un char."
         }
       ],
       "eat": "La spettekaka, gâteau scanien cuit à la broche au-dessus du feu, à base d'œufs, de fécule de pomme de terre et de sucre.",
@@ -488,7 +542,7 @@
     },
     {
       "q": "Peut-on payer en espèces en Suède ?",
-      "a": "De moins en moins : beaucoup de commerces et transports n'acceptent que la carte bancaire."
+      "a": "De moins en moins : l'immense majorité des paiements se fait par carte ou par téléphone, et les espèces sont devenues rares."
     }
   ],
   "practical": {
