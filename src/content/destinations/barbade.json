@@ -120,37 +120,46 @@
   "cities": [
     {
       "slug": "bridgetown",
+      "index": true,
       "name": "Bridgetown",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "La capitale, son centre historique et sa garnison classés à l'Unesco. Entre deux visites, la plage n'est jamais loin.",
-      "sleep": "À Bridgetown ou sur la côte sud.",
+      "summary": "La capitale, son centre historique et sa garnison classés à l'Unesco, au bord de la baie de Carlisle. Entre deux visites, la plage n'est jamais loin.",
+      "sleep": "À Bridgetown, ou sur la côte sud, entre la capitale et Oistins.",
       "see": [
         {
           "name": "Le centre historique",
-          "note": "Le Parlement et les rues commerçantes, à parcourir à pied, au rythme de la ville."
+          "note": "Les bâtiments néogothiques du Parlement, au nord de National Heroes Square, et le Careenage, le bassin au cœur de la ville. Broad Street, la rue principale, est juste à côté."
         },
         {
           "name": "La garnison",
-          "note": "Un ensemble militaire chargé d'histoire, classé avec le centre."
+          "note": "L'ancienne garnison britannique, classée avec le centre. On y visite la George Washington House, où le futur président séjourna à dix-neuf ans avec son demi-frère."
         },
         {
-          "name": "La plage de Carlisle Bay",
-          "note": "À deux pas du centre, pour une baignade rafraîchissante entre deux visites."
+          "name": "La baie de Carlisle",
+          "note": "La baie sur laquelle s'ouvre Bridgetown est devenue un parc marin, apprécié des plongeurs : ancres et boulets de canon reposent au fond."
+        },
+        {
+          "name": "La synagogue Nidhe Israel",
+          "note": "Fondée au XVIIe siècle et reconstruite après un ouragan, elle abrite un musée. Un bain rituel ancien, un mikvé, a été mis au jour à côté."
         }
       ],
       "hidden": [
         {
+          "name": "Le musée de la Barbade",
+          "note": "Dans une ancienne prison militaire de la garnison : la vie dans les plantations, les galeries sur l'Afrique et l'histoire militaire, et des documents rares."
+        },
+        {
           "name": "Le fish fry d'Oistins",
-          "note": "Le marché aux poissons, qui s'anime joyeusement le vendredi soir."
+          "note": "Sur la côte sud, dans la paroisse de Christ Church : le vendredi soir, habitants et visiteurs s'y retrouvent autour des stands de poisson frit et de la musique."
         }
       ],
-      "eat": "Le cou-cou et le poisson volant, le plat national.",
-      "getAround": "Bus et minibus.",
-      "tip": "Le vendredi soir, file au fish fry d'Oistins : l'ambiance est géniale.",
+      "eat": "Le cou-cou et le poisson volant frit à la sauce épicée, le plat national, et le pudding and souse, du porc mariné servi avec de la patate douce épicée.",
+      "getAround": "À pied dans le centre. Pour le reste, France Diplomatie conseille la voiture ou les taxis licenciés plutôt que les transports collectifs. On roule à gauche.",
+      "tip": "Laisse tes papiers et objets de valeur au coffre et garde des photocopies sur toi. Évite les endroits isolés, surtout de nuit.",
       "photo": {
         "src": "/images/destinations/barbade/bridgetown.jpg",
         "alt": "Une tour à horloge néogothique surmontée du drapeau barbadien, à Bridgetown",
@@ -163,37 +172,46 @@
     },
     {
       "slug": "cote-ouest",
+      "index": true,
       "name": "La côte ouest",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Côté mer des Caraïbes, des plages de sable blanc, une eau calme et des couchers de soleil dorés. Le coin parfait pour décrocher.",
-      "sleep": "Dans les villages de Holetown ou de Speightstown.",
+      "summary": "Sur la côte ouest, à l'abri, des plages de sable blanc et des couchers de soleil sur la mer des Caraïbes. C'est là que les premiers colons anglais ont débarqué, et le coin parfait pour décrocher.",
+      "sleep": "Dans les villages de Holetown ou de Speightstown, ou le long de la côte de la paroisse de Saint James.",
       "see": [
         {
-          "name": "Les plages de la côte ouest",
-          "note": "Une mer calme et limpide, parfaite pour nager."
-        },
-        {
-          "name": "Le snorkeling avec les tortues",
-          "note": "Des sorties en bateau t'emmènent nager à leurs côtés. Magique."
+          "name": "La Platinum Coast",
+          "note": "Au nord de Holetown, dans la paroisse de Saint James, un ruban de sable blanc et poudreux sur la côte abritée de l'île, bordé de villas et de grands hôtels."
         },
         {
           "name": "Holetown",
-          "note": "L'un des tout premiers lieux colonisés de l'île, chargé d'histoire."
+          "note": "Le lieu du premier établissement anglais de l'île. L'église paroissiale Saint James y fut élevée un an après l'arrivée des colons, et un festival célèbre ce débarquement."
+        },
+        {
+          "name": "Le parc marin de Folkestone",
+          "note": "Juste au nord de Holetown, un parc marin avec son musée, devant le récif frangeant de Folkestone."
+        },
+        {
+          "name": "Speightstown",
+          "note": "Au nord, dans la paroisse de Saint Peter, l'ancien port surnommé « Little Bristol », d'où les navires partaient pour l'Angleterre. Une petite ville pittoresque aux bâtiments historiques."
         }
       ],
       "hidden": [
         {
-          "name": "Speightstown",
-          "note": "Au nord, une petite ville plus authentique, loin de l'agitation, où l'on prend son temps."
+          "name": "L'Animal Flower Cave",
+          "note": "Sous les falaises de North Point, à la pointe nord, une grotte marine où vivent des anémones de mer. Par temps calme, on se baigne dans ses bassins naturels, face à l'Atlantique."
+        },
+        {
+          "name": "La réserve animalière de la Barbade",
+          "note": "Dans la paroisse de Saint Peter, près du sommet de Farley Hill, une réserve où singes verts et autres animaux circulent librement au milieu des visiteurs."
         }
       ],
-      "eat": "Du poisson grillé, tout simplement.",
-      "getAround": "Bus le long de la côte.",
-      "tip": "Pour le snorkeling, pars tôt : la mer est plus calme le matin.",
+      "eat": "Le macaroni pie, le roti roulé garni de bœuf, de poulet ou de morue, et un rhum punch.",
+      "getAround": "En voiture de location, conduite à gauche, ou en taxi licencié : France Diplomatie conseille ces options plutôt que les transports collectifs.",
+      "tip": "Près du rivage, des bateaux à moteur et des scooters des mers passent parfois tout près des baigneurs, et des accidents ont eu lieu. Reste vigilant quand tu nages.",
       "photo": {
         "src": "/images/destinations/barbade/cote-ouest.jpg",
         "alt": "Coucher de soleil sur la mer des Caraïbes, à la Barbade",
@@ -206,37 +224,46 @@
     },
     {
       "slug": "cote-est",
+      "index": true,
       "name": "La côte est et le centre de l'île",
       "nights": "Journée",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Changement d'ambiance : une côte sauvage battue par l'Atlantique, ses cocotiers et ses rochers spectaculaires. Le contrepoint parfait aux eaux calmes de l'ouest.",
+      "summary": "Changement d'ambiance : une côte sauvage battue par l'Atlantique, un village de pêcheurs et des jardins tropicaux, avec au centre de l'île une grotte de calcaire. Le contrepoint parfait aux eaux calmes de l'ouest.",
       "sleep": "En excursion depuis la côte ouest ou sud.",
       "see": [
         {
           "name": "Bathsheba",
-          "note": "Des rochers sculptés par les vagues, fascinants à regarder."
+          "note": "Le principal village de pêcheurs de la paroisse de Saint Joseph, avec son gros rocher posé au large. Sa plage, la Soup Bowl, accueille des compétitions de surf."
         },
         {
           "name": "Le jardin botanique d'Andromeda",
-          "note": "Un jardin perché sur les hauteurs, pour une balade au calme."
+          "note": "À Bathsheba, un jardin créé par la botaniste Iris Bannochie, avec des centaines d'espèces de plantes tropicales, face à l'Atlantique."
         },
         {
           "name": "Harrison's Cave",
-          "note": "Une grotte qu'on visite en petit train, ludique et surprenante."
+          "note": "Dans les hauteurs du centre de l'île, une grotte creusée dans le calcaire, avec ses stalactites et ses stalagmites. On la parcourt en petit train."
+        },
+        {
+          "name": "Le moulin de Morgan Lewis",
+          "note": "Dans la paroisse de Saint Andrew, un moulin à vent sucrier resté complet, devenu musée du Barbados National Trust. Ses ailes ont été restaurées."
         }
       ],
       "hidden": [
         {
-          "name": "Les points de vue de la côte nord-est",
-          "note": "De beaux panoramas sur l'Atlantique, sauvage et puissant."
+          "name": "La station de signaux de Gun Hill",
+          "note": "Dans la paroisse de Saint George, l'ancien poste militaire qui relayait les signaux à travers l'île. Une célèbre sculpture de lion se dresse sur la colline en contrebas."
+        },
+        {
+          "name": "Codrington College",
+          "note": "Dans la paroisse de Saint John, un séminaire anglican en pierre de corail, fondé grâce au legs de Christopher Codrington, avec son allée d'arbres et son lac alimenté par une source."
         }
       ],
-      "eat": "Un déjeuner dans un restaurant de la côte, face à l'océan.",
-      "getAround": "Voiture ou bus.",
-      "tip": "Côté Atlantique, la mer est souvent agitée : renseigne-toi avant de piquer une tête.",
+      "eat": "Les fish cakes, les bakes et la cassava pone, un gâteau salé au manioc. Et le poisson volant, star du plat national.",
+      "getAround": "En voiture, conduite à gauche, ou en taxi licencié. France Diplomatie conseille ces options plutôt que les transports collectifs.",
+      "tip": "Bathsheba, c'est un spot de surf : viens y admirer les vagues de l'Atlantique et garde la baignade pour la côte ouest, abritée.",
       "photo": {
         "src": "/images/destinations/barbade/cote-est.jpg",
         "alt": "Cocotiers et rochers de la plage de Bathsheba, sur la côte est de la Barbade",

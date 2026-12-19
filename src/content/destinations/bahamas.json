@@ -122,32 +122,46 @@
   "cities": [
     {
       "slug": "exumas",
+      "index": true,
       "name": "Les Exumas",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une chaîne de cayes posées sur une eau turquoise, des bancs de sable à perte de vue et des cochons qui nagent. Oui, tu as bien lu.",
-      "sleep": "À George Town (Great Exuma) ou à Staniel Cay.",
+      "summary": "Une chaîne de centaines de cayes posées sur une eau turquoise, des grottes marines et des cochons qui nagent. Oui, tu as bien lu. Le coin des Bahamas pour vivre les pieds dans l'eau.",
+      "sleep": "À George Town, sur Great Exuma, ou à Staniel Cay, au cœur des cayes et tout près de la grotte de Thunderball et de Big Major Cay.",
       "see": [
         {
           "name": "Le parc marin de l'Exuma Cays",
-          "note": "Du snorkeling dans un parc marin protégé, au milieu des eaux turquoise."
+          "note": "Une aire protégée où toute pêche est interdite, entre mangroves et récifs. Sur Warderick Wells, siège du parc, un sentier grimpe à Boo Boo Hill pour la vue sur les cayes."
         },
         {
           "name": "La grotte de Thunderball",
-          "note": "Une grotte marine à explorer avec masque et tuba, pleine de mystère."
+          "note": "Une grotte de calcaire au large de Staniel Cay, où l'on entre à la nage à marée basse. La lumière tombe de la voûte sur les poissons-perroquets. James Bond y a tourné Opération Tonnerre."
         },
         {
-          "name": "Les bancs de sable de l'Exuma",
-          "note": "À rejoindre en bateau à marée basse, pour marcher sur l'eau."
+          "name": "Big Major Cay",
+          "note": "La fameuse « Pig Beach » : une caye inhabitée par les humains, mais peuplée de cochons qui nagent. Des excursions partent de Great Exuma et de Staniel Cay."
+        },
+        {
+          "name": "La plage du Tropique du Cancer",
+          "note": "Sur Little Exuma, reliée à Great Exuma par un petit pont, le tropique du Cancer traverse Pelican Beach. Sable blanc, eau turquoise."
         }
       ],
-      "hidden": [],
-      "eat": "La salade de conque et le poisson grillé, face à la mer.",
-      "getAround": "Vol depuis Nassau, puis bateau.",
-      "tip": "Aussi tentant que ce soit, ne donne pas à manger aux cochons ni aux requins : c'est mauvais pour eux.",
+      "hidden": [
+        {
+          "name": "Stocking Island",
+          "note": "Une île longue et étroite, presque inhabitée, juste en face de George Town. Elle abrite le port des vagues, avec ses plages et un trou bleu dans la baie de Hurricane Hole."
+        },
+        {
+          "name": "Rolleville et Rolletown",
+          "note": "Deux villages de Great Exuma qui portent le nom de John Rolle : à sa mort, ce colon loyaliste a légué ses terres à ses esclaves. Un pan d'histoire méconnu de l'archipel."
+        }
+      ],
+      "eat": "La conque, plat national, en salade ou en beignets, et le poisson grillé, face à la mer. À George Town, le Fish Fry réunit plusieurs petits restaurants.",
+      "getAround": "Vols depuis Nassau et l'Amérique du Nord vers l'aéroport d'Exuma, à George Town, et petites pistes à Staniel Cay et Black Point. Sur place, taxi, voiture ou voiturette de golf, et bateau pour les cayes.",
+      "tip": "Dans le parc marin de l'Exuma Cays, toute pêche est interdite : ne prélève ni coquillage ni poisson. Et pour les sorties en mer, choisis un prestataire reconnu et assuré.",
       "photo": {
         "src": "/images/destinations/bahamas/exumas.jpg",
         "alt": "Les eaux turquoise de Saddleback Cay, dans les Exumas",
@@ -160,37 +174,46 @@
     },
     {
       "slug": "eleuthera",
+      "index": true,
       "name": "Eleuthera et Harbour Island",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Une île toute en longueur et très calme, ses plages de sable rose et ses villages coloniaux. Parfaite pour ralentir et vivre au rythme de l'océan.",
-      "sleep": "À Governor's Harbour ou à Harbour Island.",
+      "summary": "Une île toute en longueur, ses plages de sable rose et ses villages coloniaux, entre l'Atlantique et le Grand banc des Bahamas. Parfaite pour ralentir après Nassau ou les Exumas.",
+      "sleep": "À Governor's Harbour, le chef-lieu historique au centre de l'île, ou à Dunmore Town, sur Harbour Island.",
       "see": [
         {
           "name": "Pink Sands Beach",
-          "note": "Le sable rosé de Harbour Island, doux sous les pieds. On adore."
+          "note": "Sur la côte est de Harbour Island, un sable rosé qui doit sa teinte à de minuscules organismes marins à coquille rouge, les foraminifères."
         },
         {
           "name": "Le Glass Window Bridge",
-          "note": "Un pont avec l'océan bleu foncé d'un côté et les eaux turquoise de l'autre. Saisissant."
+          "note": "Au point le plus étroit de l'île, un pont avec l'Atlantique d'un côté et les eaux peu profondes du Grand banc des Bahamas de l'autre. Saisissant."
         },
         {
-          "name": "Les Queen's Baths",
-          "note": "Des piscines naturelles creusées dans la roche, pour une baignade hors du commun."
+          "name": "Dunmore Town",
+          "note": "La seule ville de Harbour Island, que ses habitants appellent Briland. Ses maisons de style colonial anglais se découvrent à pied."
+        },
+        {
+          "name": "La grotte du Prêcheur",
+          "note": "Au nord de l'île, la grotte où s'abritèrent au XVIIe siècle les Eleutherian Adventurers, les premiers colons puritains. Des fouilles y ont révélé des vestiges amérindiens."
         }
       ],
       "hidden": [
         {
-          "name": "Lighthouse Beach",
-          "note": "Tout au bout de l'île, au bout d'une piste. Ça se mérite, et c'est tant mieux."
+          "name": "La réserve Leon Levy",
+          "note": "Un parc national géré par le Bahamas National Trust, créé pour protéger les plantes indigènes et médicinales de l'île, avec un centre d'éducation à l'environnement."
+        },
+        {
+          "name": "Spanish Wells",
+          "note": "Une petite ville de pêcheurs sur St. George's Cay, à quelques centaines de mètres de la pointe nord d'Eleuthera, fondée au XVIIe siècle comme Harbour Island."
         }
       ],
-      "eat": "Les pâtisseries à l'ananas d'Eleuthera, douces et fruitées.",
-      "getAround": "Voiture, et bateau-taxi pour Harbour Island.",
-      "tip": "Sur Eleuthera, la voiture est indispensable.",
+      "eat": "L'ananas d'Eleuthera, longtemps cultivé pour l'export et fêté chaque année au Pineapple Festival de Gregory Town, et la conque, plat national des Bahamas.",
+      "getAround": "Trois aéroports : North Eleuthera, Governor's Harbour et Rock Sound. Une seule grande route, la Queen's Highway, parcourt l'île. Pour Harbour Island, court trajet en bateau-taxi depuis North Eleuthera.",
+      "tip": "L'île est très longue et une seule grande route la parcourt : prévois ton moyen de transport à l'avance. Et ne fais jamais de stop, comme le recommande France Diplomatie.",
       "photo": {
         "src": "/images/destinations/bahamas/eleuthera.jpg",
         "alt": "Le sable rose de Pink Sands Beach, à Harbour Island",
@@ -203,31 +226,45 @@
     },
     {
       "slug": "nassau",
+      "index": true,
       "name": "Nassau",
       "nights": "1 à 2 nuits",
       "for": [
         "technofluenceur"
       ],
-      "summary": "La capitale coloniale, ses forts qui veillent sur le port et ses cabanes de poisson frit. C'est souvent par là que tu entres dans l'archipel.",
-      "sleep": "À Cable Beach ou dans le centre, dans un hôtel sûr.",
+      "summary": "La capitale coloniale, ses forts qui veillent sur le port et ses cabanes de poisson frit, dans une ville qui fut un repaire de pirates. C'est souvent par là que tu entres dans l'archipel.",
+      "sleep": "À Cable Beach, le quartier des hôtels, ou près du centre. Renseigne-toi auprès de ton hébergement sur les quartiers à éviter.",
       "see": [
         {
           "name": "Le Queen's Staircase",
-          "note": "Un escalier taillé par des esclaves, un lieu chargé de mémoire."
+          "note": "Un escalier taillé dans le calcaire par des esclaves à la fin du XVIIIe siècle. Un lieu chargé de mémoire, qui mène au fort Fincastle."
         },
         {
           "name": "Le fort Fincastle",
-          "note": "Pour la vue sur le port, tout simplement."
+          "note": "Construit par Lord Dunmore pour protéger Nassau des pirates, en forme de bateau à aubes. Il domine la ville, Paradise Island et les approches est de l'île."
         },
         {
           "name": "Arawak Cay",
-          "note": "Le « Fish Fry » et ses cabanes de poisson frit, à l'ambiance conviviale."
+          "note": "Une île artificielle à l'ouest du centre, surnommée « Fish Fry », où se succèdent les petits restaurants de cuisine locale."
+        },
+        {
+          "name": "Bay Street et le marché de paille",
+          "note": "L'artère principale du centre, en face du port. Le Straw Market, reconstruit après un incendie, rassemble des stands d'artisanat bahaméen."
         }
       ],
-      "hidden": [],
-      "eat": "Le conch fritter, un beignet de conque bien doré.",
-      "getAround": "En taxi. Ne marche pas seul le soir.",
-      "tip": "À Nassau, reste très vigilant, surtout la nuit."
+      "hidden": [
+        {
+          "name": "La galerie nationale d'art",
+          "note": "Dans Villa Doyle, une demeure coloniale du centre, plus de cinq cents œuvres d'art bahaméen, du XIXe siècle à aujourd'hui."
+        },
+        {
+          "name": "Le parc national de Clifton",
+          "note": "À l'extrémité ouest de New Providence : vestiges lucayens, ruines d'une plantation loyaliste, un jardin de sculptures en hommage aux esclaves et un site de snorkeling."
+        }
+      ],
+      "eat": "Le conch fritter, un beignet de conque bien doré, la salade de conque et, en dessert, le guava duff à la goyave.",
+      "getAround": "Jitneys (bus publics) et taxis. Ferries vers Paradise Island. France Diplomatie conseille d'éviter de te déplacer seul le soir et de rouler vitres fermées, portières verrouillées.",
+      "tip": "Nassau connaît une recrudescence des violences : reste très vigilant, surtout la nuit, ne montre pas tes objets de valeur et garde tes papiers à l'hôtel avec une copie sur toi."
     }
   ],
   "itineraries": [

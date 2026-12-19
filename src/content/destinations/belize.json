@@ -125,37 +125,46 @@
   "cities": [
     {
       "slug": "caye-caulker",
+      "index": true,
       "name": "Caye Caulker et le récif",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une petite île sans voitures qui vit au rythme « go slow », entre transats et parasols. C'est aussi ta porte d'entrée vers la barrière de corail.",
-      "sleep": "Sur l'île, en guesthouse.",
+      "summary": "Une petite île sans voitures, toute proche de la barrière de corail, entre transats et parasols. C'est ta porte d'entrée vers les réserves marines du Belize.",
+      "sleep": "Sur l'île, en guesthouse ou en petit hôtel, pour tout faire à pied.",
       "see": [
         {
           "name": "La réserve marine de Hol Chan",
-          "note": "Du snorkeling en compagnie de raies et de requins nourrices, un face-à-face inoubliable."
+          "note": "Tout près de Caye Caulker et d'Ambergris Caye, une réserve où le snorkeling et la plongée se pratiquent dans la zone du récif, moyennant un droit d'entrée."
+        },
+        {
+          "name": "Shark Ray Alley",
+          "note": "Une zone sablonneuse peu profonde à l'intérieur du récif, rattachée à Hol Chan, où se rassemblent requins nourrices et raies. Un face-à-face inoubliable."
         },
         {
           "name": "Le Grand Trou bleu",
-          "note": "En plongée si tu es confirmé, sinon en survol, pour voir ce bleu profond."
+          "note": "Au cœur de l'atoll de Lighthouse Reef, un gouffre marin rendu célèbre par Cousteau, intégré aux réserves de la barrière de corail classées à l'Unesco."
         },
         {
           "name": "The Split",
-          "note": "Le canal où tout le monde se retrouve pour se baigner au coucher du soleil."
+          "note": "Le chenal qui coupe l'île en deux, creusé à la main par les habitants après le passage de l'ouragan Hattie."
         }
       ],
       "hidden": [
         {
           "name": "L'atoll de Turneffe",
-          "note": "Pour plonger sur des tombants préservés, loin de tout."
+          "note": "Le plus grand atoll corallien du Belize, réserve marine depuis 2012, parsemé de plus de cent cinquante îlots de mangrove."
+        },
+        {
+          "name": "Half Moon Caye",
+          "note": "À l'angle sud-est de Lighthouse Reef, un monument naturel qui abrite une colonie de fous à pieds rouges, dans le site Unesco de la barrière de corail."
         }
       ],
-      "eat": "La langouste grillée (en saison, de juin à février) et le ceviche de conque.",
-      "getAround": "À pied ou à vélo, et bateau-taxi depuis Belize City.",
-      "tip": "Ne traîne pas à Belize City : file directement à l'embarcadère.",
+      "eat": "Le poisson, la conque et la langouste, le ceviche, et au petit-déjeuner les fry jacks, des beignets servis avec haricots et œufs.",
+      "getAround": "À pied sur l'île sans voitures. Bateau-taxi rapide ou petit avion depuis Belize City.",
+      "tip": "France Diplomatie signale une dégradation de la sécurité à Belize City : n'y traîne pas et file à l'embarcadère. Pour plonger, passe par des guides expérimentés.",
       "photo": {
         "src": "/images/destinations/belize/caye-caulker.jpg",
         "alt": "Transats et parasols sur une plage de Caye Caulker",
@@ -168,37 +177,46 @@
     },
     {
       "slug": "san-ignacio",
+      "index": true,
       "name": "San Ignacio et le Cayo",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "La jungle de l'ouest, ses rivières et ses pyramides mayas. Et une grotte sacrée spectaculaire qui vaut le voyage à elle seule.",
-      "sleep": "À San Ignacio ou dans un lodge en pleine jungle.",
+      "summary": "La jungle de l'ouest, ses rivières et ses cités mayas, autour des villes jumelles de San Ignacio et Santa Elena. Et une grotte sacrée spectaculaire qui vaut le voyage à elle seule.",
+      "sleep": "À San Ignacio, au bord de la rivière Macal, ou dans un lodge en pleine jungle du district de Cayo.",
       "see": [
         {
           "name": "La grotte d'Actun Tunichil Muknal",
-          "note": "Avec un guide agréé, au programme : nage, escalade et squelettes mayas. Une aventure inoubliable."
+          "note": "Avec un guide agréé, une grotte sacrée où reposent poteries et squelettes mayas, dont la « Crystal Maiden ». Appareils photo interdits, et l'on visite la salle haute en chaussettes."
         },
         {
           "name": "Le site de Xunantunich",
-          "note": "Une pyramide qui se dresse face à la jungle."
+          "note": "Sur une crête au-dessus de la rivière Mopan, en vue de la frontière guatémaltèque. Sa pyramide, El Castillo, garde des frises de stuc sculptées."
         },
         {
           "name": "Caracol",
-          "note": "La plus grande cité maya du Belize, rien que ça."
+          "note": "Une grande cité maya du district de Cayo, qui fut l'un des centres politiques majeurs de l'époque classique. Sa pyramide Caana est la plus haute construction humaine du Belize."
+        },
+        {
+          "name": "Cahal Pech",
+          "note": "Juste à côté de San Ignacio, au-dessus de la rivière Macal, l'un des plus anciens sites mayas de l'ouest du Belize, avec un petit musée."
         }
       ],
       "hidden": [
         {
           "name": "La Mountain Pine Ridge",
-          "note": "Des cascades et des forêts de pins, pour respirer."
+          "note": "Une réserve de forêt de pins dans les hauteurs du Cayo, avec la cascade de Big Rock Falls et la grotte de Rio Frio, traversée par sa rivière."
+        },
+        {
+          "name": "La grotte de Barton Creek",
+          "note": "Une grotte que l'on explore sur l'eau, où des poteries et des restes humains mayas ont été retrouvés, près d'une communauté mennonite."
         }
       ],
-      "eat": "Le rice and beans au lait de coco, simple et savoureux.",
-      "getAround": "Bus depuis Belize City, puis excursions guidées.",
-      "tip": "Caracol est tout près de la frontière guatémaltèque : on y va en convoi ou avec une agence.",
+      "eat": "Le rice and beans mijoté au lait de coco, simple et savoureux, et les tamales au maïs et au poulet.",
+      "getAround": "Bus publics depuis le terminal de Belize City vers l'ouest, puis excursions guidées depuis San Ignacio.",
+      "tip": "La sécurité s'est dégradée près de la frontière guatémaltèque : pour les sites isolés comme Caracol, passe par une agence ou un guide qualifié, et ne roule pas de nuit.",
       "photo": {
         "src": "/images/destinations/belize/san-ignacio.jpg",
         "alt": "La pyramide El Castillo du site maya de Xunantunich",
@@ -211,37 +229,46 @@
     },
     {
       "slug": "placencia",
+      "index": true,
       "name": "Placencia et le sud",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Une presqu'île de longues plages de sable et, au large, les cayes du sud. Pour changer d'ambiance, plonge dans la culture garifuna.",
-      "sleep": "À Placencia ou à Hopkins.",
+      "summary": "Une presqu'île de longues plages de sable blanc et, au large, les cayes de la barrière de corail. Pour changer d'ambiance, plonge dans la culture garifuna des villages voisins.",
+      "sleep": "À Placencia, sur la presqu'île, ou à Hopkins, plus au nord sur la côte.",
       "see": [
         {
           "name": "La plage de Placencia",
-          "note": "Du sable et des cocotiers, tout simplement. Le paradis sans chichis."
+          "note": "Une longue plage de sable blanc sur le côté est de la presqu'île, et une rue principale piétonne bordée de boutiques et de bars de plage."
         },
         {
-          "name": "Le sanctuaire de jaguars de Cockscomb",
-          "note": "Des randonnées, et des cascades pour te rafraîchir."
+          "name": "Le sanctuaire de Cockscomb",
+          "note": "La première aire protégée créée pour le jaguar, dans le district de Stann Creek. Des sentiers, des rapides, des cascades et des bassins pour te rafraîchir."
         },
         {
-          "name": "Les cayes de Laughing Bird",
-          "note": "Du snorkeling dans un parc marin, au milieu des poissons."
+          "name": "Laughing Bird Caye",
+          "note": "Un îlot au large de Placencia, parc national intégré aux réserves de la barrière de corail classées à l'Unesco. Des coraux y sont replantés pour restaurer le récif."
+        },
+        {
+          "name": "Monkey River",
+          "note": "Au nord du district de Toledo, un village à l'embouchure de la rivière. Des guides t'y emmènent remonter le cours d'eau, où vivent plusieurs troupes de singes hurleurs."
         }
       ],
       "hidden": [
         {
           "name": "Hopkins",
-          "note": "Un village garifuna qui vit au son de ses tambours."
+          "note": "Un village côtier du district de Stann Creek, dont la majorité des habitants sont garifunas. Pour découvrir cette culture, au bord de la mer des Caraïbes."
+        },
+        {
+          "name": "Nim Li Punit",
+          "note": "Un site maya du district de Toledo, près du village d'Indian Creek. Son nom signifie « grand chapeau », d'après la coiffe d'un roi sculpté sur une stèle."
         }
       ],
-      "eat": "Le hudut garifuna (poisson au coco et banane plantain pilée).",
-      "getAround": "Bus ou petit avion.",
-      "tip": "D'avril à juin, les requins-baleines passent près de Gladden Spit. Garde ça en tête si tu cales tes dates.",
+      "eat": "Le hudut garifuna, du poisson au lait de coco servi avec de la banane plantain pilée, et l'ereba, le pain de manioc.",
+      "getAround": "Vols intérieurs vers Placencia, et bus sur les grandes routes du sud.",
+      "tip": "Les requins-baleines passent près de Gladden Spit lors des pleines lunes d'avril à juin. Garde ça en tête si tu cales tes dates.",
       "photo": {
         "src": "/images/destinations/belize/placencia.jpg",
         "alt": "Maya Beach, longue plage de sable de la péninsule de Placencia",

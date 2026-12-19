@@ -125,41 +125,46 @@
   "cities": [
     {
       "slug": "bruxelles",
+      "index": true,
       "name": "Bruxelles",
       "nights": "2 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Une capitale décontractée, qui passe d'une Grand-Place illuminée à l'Art nouveau et aux bandes dessinées peintes sur les murs. On l'aime pour ce joyeux mélange.",
-      "sleep": "Autour de la Grand-Place, ou à Ixelles, quartier animé.",
+      "summary": "Une capitale décontractée, qui passe de la Grand-Place à l'Art nouveau et aux bandes dessinées peintes sur les murs. On l'aime pour ce joyeux mélange, et c'est souvent ta porte d'entrée en Belgique.",
+      "sleep": "Autour de la Grand-Place pour tout faire à pied, ou à Saint-Gilles, près du musée Horta.",
       "see": [
         {
           "name": "La Grand-Place",
-          "note": "Classée à l'Unesco, et carrément magique quand elle s'illumine le soir."
+          "note": "Classée à l'Unesco, bordée par l'hôtel de ville gothique, la Maison du Roi et les maisons des corporations. Les années paires, à la mi-août, un tapis de fleurs géant la recouvre."
         },
         {
           "name": "L'Atomium",
-          "note": "Une molécule géante héritée de l'Expo 58, étonnante à souhait."
+          "note": "Une maille de cristal de fer agrandie, construite pour l'Exposition universelle de 1958, sur le plateau du Heysel. Plusieurs sphères se visitent, avec un panorama au sommet."
         },
         {
           "name": "Le parcours BD",
-          "note": "Des fresques de bande dessinée à dénicher au détour des rues du centre."
+          "note": "Depuis 1991, des fresques inspirées des grands auteurs de la bande dessinée belge fleurissent sur les murs du centre. À dénicher au détour des rues."
+        },
+        {
+          "name": "Les galeries royales Saint-Hubert",
+          "note": "Trois passages couverts d'une grande verrière, galeries du Roi, de la Reine et des Princes, près de la Grand-Place, avec boutiques, théâtre et cinéma."
         }
       ],
       "hidden": [
         {
-          "name": "La maison Horta",
-          "note": "Le chef-d'œuvre de l'Art nouveau, à Saint-Gilles. Un régal pour les yeux."
+          "name": "Le musée Horta",
+          "note": "L'ancienne maison et atelier de Victor Horta, rue Américaine à Saint-Gilles, classée à l'Unesco avec trois autres de ses œuvres. Un régal d'Art nouveau."
         },
         {
-          "name": "Le marché des Marolles",
-          "note": "Une brocante tous les jours, place du Jeu de Balle. On y chine pendant des heures."
+          "name": "Le marché aux puces des Marolles",
+          "note": "Tous les matins, place du Jeu de Balle, en plein cœur des Marolles. Le marché s'y tient depuis le XIXe siècle, et on y chine pendant des heures."
         }
       ],
-      "eat": "Des frites, des gaufres et des moules, avec une bière trappiste.",
-      "getAround": "Métro, tram et marche.",
-      "tip": "En arrivant à Bruxelles-Midi, garde un œil sur tes affaires.",
+      "eat": "Des frites, des gaufres de Bruxelles, des moules-frites, des chicons au gratin, et une bière trappiste pour accompagner.",
+      "getAround": "Métro, tram et bus couvrent la ville, et le centre se fait très bien à pied.",
+      "tip": "Les pickpockets sont très actifs dans les gares de Bruxelles, surtout à Bruxelles-Midi où arrivent les trains de Paris : surveille tes affaires sur les quais et dans les halls.",
       "photo": {
         "src": "/images/destinations/belgique/bruxelles.jpg",
         "alt": "La Grand-Place de Bruxelles illuminée à la tombée de la nuit",
@@ -172,6 +177,7 @@
     },
     {
       "slug": "bruges",
+      "index": true,
       "name": "Bruges",
       "nights": "1 à 2 nuits",
       "for": [
@@ -183,26 +189,34 @@
       "see": [
         {
           "name": "Le beffroi",
-          "note": "366 marches à gravir, et la vue sur les toits en récompense."
+          "note": "Sur la Grand-Place, classé à l'Unesco : 366 marches à gravir jusqu'au sommet, là où sonne son carillon."
         },
         {
           "name": "Une balade en bateau sur les canaux",
-          "note": "Le meilleur point de vue sur la ville, au fil de l'eau, tout simplement."
+          "note": "Les bateaux d'excursion glissent sur les reien, les canaux du centre, entre cygnes et ponts en arc. Le meilleur point de vue sur la ville, au fil de l'eau."
         },
         {
           "name": "Le béguinage",
-          "note": "Un enclos paisible de maisons blanches, où tout ralentit."
+          "note": "Classé à l'Unesco, un enclos de maisons blanches autour d'une vaste pelouse plantée d'arbres, toujours habité par des sœurs bénédictines. Tout y ralentit."
+        },
+        {
+          "name": "L'église Notre-Dame",
+          "note": "Sa haute tour de brique domine la ville, et elle abrite la Madone de Bruges, une sculpture de Michel-Ange."
         }
       ],
       "hidden": [
         {
           "name": "Damme",
-          "note": "Un village à rejoindre à vélo, le long d'un canal bordé de peupliers. Une balade toute douce."
+          "note": "L'ancien avant-port de Bruges, relié à la ville par un canal creusé sous Napoléon, à suivre à vélo ou en bateau l'été. Charles le Téméraire y épousa Marguerite d'York."
+        },
+        {
+          "name": "Le musée de l'hôpital Saint-Jean",
+          "note": "Dans l'ancien hôpital médiéval, un musée consacré au peintre Hans Memling, l'un des primitifs flamands."
         }
       ],
-      "eat": "Le chocolat artisanal et le stoofvlees, la carbonade flamande.",
-      "getAround": "À pied ou à vélo.",
-      "tip": "Les excursions débarquent vers 10 h : viens tôt le matin ou le soir, et tu auras la ville presque pour toi.",
+      "eat": "La carbonade flamande, mijotée à la bière, le chocolat, et les kletskoppen, de petits biscuits croquants aux amandes et au sucre caramélisé.",
+      "getAround": "À pied ou à vélo : dans le centre, les voitures doivent céder le passage aux piétons et aux cyclistes. Trains au moins toutes les heures vers les grandes villes belges.",
+      "tip": "Chaque année, la procession du Saint-Sang défile dans les rues, et la fête des canaux revient tous les trois ans : regarde les dates avant de réserver.",
       "photo": {
         "src": "/images/destinations/belgique/bruges.jpg",
         "alt": "Les maisons de briques et le beffroi au bord d'un canal de Bruges",
@@ -215,37 +229,46 @@
     },
     {
       "slug": "gand",
+      "index": true,
       "name": "Gand",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "Étudiante, médiévale et pleine de vie, Gand aligne ses façades à pignons au bord de l'eau, plus discrète que Bruges. Et elle garde un chef-d'œuvre de la peinture.",
-      "sleep": "Dans le centre, près du Graslei.",
+      "summary": "La ville étudiante la plus peuplée de Belgique aligne ses façades à pignons au bord de la Lys, entre château et beffroi. Et elle garde un chef-d'œuvre de la peinture.",
+      "sleep": "Dans le centre, près du Graslei, ou autour du Patershol.",
       "see": [
         {
           "name": "L'Agneau mystique",
-          "note": "Le retable des frères Van Eyck, dans la cathédrale Saint-Bavon. On reste longtemps devant."
+          "note": "Le retable des frères Van Eyck, exposé dans l'ancien baptistère de la cathédrale Saint-Bavon. Une œuvre fondatrice de la peinture occidentale, on reste longtemps devant."
         },
         {
-          "name": "Le Graslei et le Korenlei",
-          "note": "Des quais bordés de façades médiévales qui se reflètent dans l'eau."
+          "name": "Le Graslei",
+          "note": "Le quai des riches maisons anciennes qui abritaient les guildes de commerçants, au bord de la Lys. Elles se reflètent dans l'eau."
         },
         {
           "name": "Le château des comtes",
-          "note": "Une vraie forteresse en plein centre-ville, digne d'un roman de chevalerie."
+          "note": "Une vraie forteresse en plein centre, bâtie par Philippe d'Alsace et restaurée à la fin du XIXe siècle. Elle abrite armes, armures et une salle de tortures."
+        },
+        {
+          "name": "Le beffroi de Gand",
+          "note": "Classé à l'Unesco, coiffé de son dragon qui sert de girouette, avec la halle aux draps gothique accolée à sa base."
         }
       ],
       "hidden": [
         {
-          "name": "La ruelle des graffitis",
-          "note": "La Werregarenstraatje, couverte de fresques qui changent régulièrement."
+          "name": "Le Patershol",
+          "note": "Un vieux quartier aux ruelles médiévales, près du château des comtes, restauré depuis les années 1980 et rempli de petits cafés et restaurants."
+        },
+        {
+          "name": "Le musée des Beaux-Arts",
+          "note": "Des peintures de Jérôme Bosch, de Jean Fouquet et de nombreux maîtres flamands."
         }
       ],
-      "eat": "Le waterzooi, un ragoût crémeux local, réconfortant à souhait.",
-      "getAround": "À pied et en tram.",
-      "tip": "Pose tes valises à Gand : Bruges n'est qu'à 25 minutes de train.",
+      "eat": "Le waterzooi, une soupe crémeuse au poulet ou au poisson, la spécialité de Gand. Réconfortante à souhait.",
+      "getAround": "À pied dans le centre, en tram ou en bus pour le reste, et à vélo.",
+      "tip": "Les Gentse Feesten, la grande fête annuelle de la ville, attirent des foules immenses : si ton séjour tombe dessus, réserve ton logement très tôt.",
       "photo": {
         "src": "/images/destinations/belgique/gand.jpg",
         "alt": "Les façades à pignons du Graslei, au bord de la Lys à Gand",
@@ -258,37 +281,46 @@
     },
     {
       "slug": "anvers",
+      "index": true,
       "name": "Anvers",
       "nights": "1 à 2 nuits",
       "for": [
         "technofluenceur",
         "experimentateur"
       ],
-      "summary": "Rubens, le diamant, la mode et une gare parmi les plus belles du monde, sous sa grande verrière. Rien que pour elle, ça vaut le voyage.",
-      "sleep": "Dans le centre ou dans le quartier de l'Eilandje.",
+      "summary": "Rubens, le diamant, le port sur l'Escaut et une gare parmi les plus belles du monde, sous son grand dôme. Rien que pour elle, ça vaut le voyage.",
+      "sleep": "Dans le centre historique, près de la cathédrale, ou dans le quartier de l'Eilandje, au bord des anciens bassins.",
       "see": [
         {
           "name": "La gare centrale",
-          "note": "Surnommée la « cathédrale ferroviaire », et sous sa verrière, on comprend pourquoi."
+          "note": "Un vaste dôme au-dessus de la salle d'attente, une verrière de fer et de verre sur les voies, et des quais sur trois niveaux. On reste le nez en l'air."
         },
         {
-          "name": "La maison de Rubens",
-          "note": "L'atelier où créait le peintre."
+          "name": "La cathédrale Notre-Dame",
+          "note": "Un sommet du gothique brabançon, avec sa tour classée à l'Unesco. Elle abrite plusieurs grandes toiles de Rubens, dont L'Érection de la croix et La Descente de croix."
         },
         {
           "name": "Le MAS",
-          "note": "Un musée avec une terrasse panoramique gratuite, la ville à tes pieds."
+          "note": "Le musée au bord du bassin Bonaparte, dans l'Eilandje. Sa terrasse sur le toit offre une vue panoramique sur la ville et le port."
+        },
+        {
+          "name": "Le musée Plantin-Moretus",
+          "note": "L'imprimerie fondée au XVIe siècle par Christophe Plantin, classée à l'Unesco, avec deux des plus anciennes presses d'imprimerie du monde."
         }
       ],
       "hidden": [
         {
-          "name": "Le musée Plantin-Moretus",
-          "note": "Une imprimerie de la Renaissance, classée à l'Unesco. Fascinant."
+          "name": "Zurenborg",
+          "note": "À cheval entre Anvers et Berchem, un quartier protégé de maisons surtout Art nouveau, autour de la Cogels-Osylei. Une balade pour les amoureux d'architecture."
+        },
+        {
+          "name": "Het Steen",
+          "note": "Le plus vieux bâtiment de la ville, un château fort au bord de l'Escaut, rouvert comme centre d'accueil des visiteurs. Le géant Lange Wapper garde l'entrée."
         }
       ],
-      "eat": "Les frites du centre et les pralines, pour les gourmands.",
-      "getAround": "À pied et en tram.",
-      "tip": "Bon plan : le toit du MAS est accessible sans billet.",
+      "eat": "Les mains d'Anvers, des biscuits au beurre et aux amandes en forme de main, aussi déclinés en chocolats. Et des frites, bien sûr.",
+      "getAround": "À pied dans le centre, puis tram et prémétro. Les stations Diamant et Astrid desservent la gare centrale.",
+      "tip": "La partie résidence de la maison de Rubens a fermé pour rénovation : vérifie qu'elle a rouvert avant d'y aller. Pour voir ses toiles en attendant, file à la cathédrale.",
       "photo": {
         "src": "/images/destinations/belgique/anvers.jpg",
         "alt": "Le hall et la verrière de la gare centrale d'Anvers",
@@ -301,6 +333,7 @@
     },
     {
       "slug": "meuse-ardennes",
+      "index": true,
       "name": "La Meuse et les Ardennes (Dinant, Durbuy, Bouillon)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -321,17 +354,25 @@
         {
           "name": "Les grottes de Han",
           "note": "Près de Han-sur-Lesse, la Lesse disparaît sous terre et creuse un long réseau de galeries. La visite se fait à pied, avec un guide."
+        },
+        {
+          "name": "Les jardins d'Annevoie",
+          "note": "À Anhée, dans la province de Namur, des jardins d'eau créés au XVIIIe siècle, qui mêlent styles français, italien et anglais, avec fontaines, étangs et cascades."
         }
       ],
       "hidden": [
         {
           "name": "La Falize de Durbuy",
           "note": "Au-dessus de la petite vieille ville, des couches de calcaire pliées en U renversé. À voir avec le parc des Topiaires et ses buissons taillés en forme d'animaux."
+        },
+        {
+          "name": "Le château de Walzin",
+          "note": "Perché sur un éperon rocheux au-dessus d'un méandre de la Lesse. Il est privé et ne se visite pas, mais on l'admire depuis la rivière."
         }
       ],
-      "eat": "Le jambon d'Ardenne, salé, affiné et parfois fumé, et la couque de Dinant, un biscuit dur au miel cuit dans un moule de bois sculpté.",
+      "eat": "Le jambon d'Ardenne, salé et parfois fumé, et la couque de Dinant, un biscuit très dur au miel, imprimé dans un moule en bois.",
       "getAround": "Train depuis Bruxelles ou Namur jusqu'à Dinant. Pour Durbuy, Bouillon et les grottes, une voiture est bien plus pratique.",
-      "tip": "En été, des trains touristiques relient Dinant à Houyet pour la descente de la Lesse en kayak : une belle façon de voir la vallée depuis l'eau."
+      "tip": "Pour descendre la Lesse en kayak ou en canoë jusqu'à Anseremme, rejoins Houyet ou Gendron en train depuis Dinant ou Anseremme. Une belle façon de voir la vallée depuis l'eau."
     }
   ],
   "itineraries": [
