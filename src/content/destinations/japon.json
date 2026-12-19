@@ -329,15 +329,17 @@
     },
     {
       "slug": "kanazawa",
+      "index": true,
       "name": "Kanazawa",
       "nights": "2 nuits",
       "for": [
         "souvenirs"
       ],
-      "summary": "Un Kyoto en miniature, avec beaucoup moins de monde : jardins soignés, maisons de thé en bois sombre et artisanat raffiné. Notre petite pépite, à glisser entre Tokyo et Kyoto.",
+      "summary": "Une ville de château épargnée par les bombardements de la Seconde Guerre mondiale : jardins, anciennes maisons de geishas et artisanat de la feuille d'or. Notre petite pépite, à glisser entre Tokyo et Kyoto.",
       "story": [
-        "Un Kyoto en miniature, avec beaucoup moins de monde : notre petite pépite, à glisser entre Tokyo et Kyoto. Commence par Kenroku-en, l'un des trois plus beaux jardins du Japon. Viens à l'ouverture pour le savourer en paix. Puis rejoins Higashi Chaya, le quartier des maisons de thé tout en bois sombre. Ton appareil photo va chauffer.",
-        "Au marché d'Omicho, poissons et fruits de mer de la mer du Japon se dégustent sur place, ultra frais. Pour finir, flâne à Nagamachi, l'ancien quartier des samouraïs, avec ses murs de terre et ses canaux paisibles."
+        "Les bombardements de la Seconde Guerre mondiale ont épargné Kanazawa, et ses jardins, ses maisons de geishas et son artisanat de la feuille d'or sont restés debout. Commence par le Kenroku-en, l'un des trois grands jardins du Japon, ancien jardin extérieur du château. En hiver, les yukitsuri, ces cordes tendues en cône, y protègent les branches du poids de la neige.",
+        "Juste à côté, le château de Kanazawa était le siège des seigneurs Maeda. En partie reconstruit, il garde sa porte Ishikawa-mon d'origine et ses toits de tuiles de plomb, presque blancs. Traverse ensuite la rivière Asano pour Higashi Chaya : anciennes maisons de geishas de l'époque d'Edo, façades de bois à deux étages et, le soir, des lampadaires de style Taishō. Au marché couvert d'Omicho, qui remonte lui aussi à l'époque d'Edo, la plupart des étals vendent poissons et fruits de mer.",
+        "À Nagamachi, l'ancien quartier des samouraïs, les murs de terre battue coiffés de tuiles bordent encore les ruelles, même si les vraies maisons de samouraïs y sont rares : la plupart datent d'après-guerre. Le Myōryū-ji, surnommé « temple des ninjas » sans aucun lien réel avec eux, était un avant-poste défensif déguisé. Il semble avoir deux étages mais en compte quatre, avec pièces cachées, trappes et escaliers secrets."
       ],
       "photo": {
         "src": "/images/destinations/japon/kanazawa.jpg",
@@ -348,33 +350,42 @@
           "url": "https://commons.wikimedia.org/wiki/File:131109_Kenrokuen_Kanazawa_Ishikawa_pref_Japan05s3.jpg"
         }
       },
-      "sleep": "Près de la gare pour les trajets, ou dans le quartier de Higashi Chaya pour le charme.",
+      "sleep": "Près de la gare de Kanazawa pour les trajets en shinkansen, ou du côté de Higashi Chaya et du Kenroku-en pour vivre la vieille ville à pied.",
       "see": [
         {
           "name": "Kenroku-en",
-          "note": "L'un des trois plus beaux jardins du Japon. Viens à l'ouverture pour le savourer en paix."
+          "note": "L'un des trois grands jardins du Japon, ancien jardin extérieur du château. En hiver, les yukitsuri, des cordes tendues en cône, protègent les branches du poids de la neige."
+        },
+        {
+          "name": "Le château de Kanazawa",
+          "note": "Le siège des seigneurs Maeda, juste à côté du Kenroku-en. En partie reconstruit, il garde sa porte Ishikawa-mon d'origine et ses toits de tuiles de plomb, presque blancs."
         },
         {
           "name": "Higashi Chaya",
-          "note": "Le quartier des maisons de thé, tout en bois sombre. Ton appareil photo va chauffer."
+          "note": "Les anciennes maisons de geishas de l'époque d'Edo, aux façades de bois à deux étages, de l'autre côté de la rivière Asano. Le soir, des lampadaires de style Taishō éclairent la rue."
         },
         {
           "name": "Le marché d'Omicho",
-          "note": "Poissons et fruits de mer de la mer du Japon, à déguster sur place, ultra frais."
+          "note": "Un marché couvert en plein centre-ville, qui remonte à l'époque d'Edo. La plupart des étals y vendent poissons et fruits de mer."
         }
       ],
       "hidden": [
         {
           "name": "Nagamachi",
-          "note": "L'ancien quartier des samouraïs, avec ses murs de terre et ses canaux paisibles."
+          "note": "L'ancien quartier des samouraïs, avec ses murs de terre battue coiffés de tuiles. Les vraies maisons de samouraïs y sont rares : la plupart datent d'après-guerre."
+        },
+        {
+          "name": "Myōryū-ji, le « temple des ninjas »",
+          "note": "Un temple bouddhiste pensé comme un avant-poste défensif : il semble avoir deux étages mais en compte quatre, avec pièces cachées, trappes et escaliers secrets. Aucun lien réel avec les ninjas."
         }
       ],
-      "eat": "Les bols de poisson cru d'Omicho, et une glace à la feuille d'or, la spécialité locale.",
-      "getAround": "À pied et en bus urbain. Accès depuis Tokyo en shinkansen, environ 2 h 30 à 3 h.",
+      "eat": "La cuisine de Kaga, qui fait la part belle aux produits de la mer, le jibuni (canard mijoté aux légumes) et le kaburazushi, un plat fermenté. Kanazawa produit presque toute la feuille d'or du Japon, qu'on retrouve jusque dans le thé.",
+      "getAround": "Le shinkansen Hokuriku relie Tokyo à Kanazawa en 2 h 30 environ. Sur place, le château et le Kenroku-en se touchent, et le centre se parcourt à pied. L'aéroport le plus proche est celui de Komatsu.",
       "tip": "Fais de Kanazawa une étape entre Tokyo et Kyoto : ça t'évite de faire deux fois le même trajet."
     },
     {
       "slug": "hakone",
+      "index": true,
       "name": "Hakone",
       "nights": "1 nuit",
       "for": [
@@ -382,8 +393,9 @@
       ],
       "summary": "La montagne à 1 h 30 de Tokyo : bains chauds, lac et, si le ciel est clair, le mont Fuji qui se dresse en face. La pause dont tu as besoin.",
       "story": [
-        "La montagne à 1 h 30 de Tokyo : bains chauds, lac et, si le ciel est clair, le mont Fuji qui se dresse en face. La pause dont tu as besoin. Le lac Ashi se traverse en bateau, avec le portique du sanctuaire de Hakone qui se dresse au bord de l'eau.",
-        "En téléphérique, monte à Owakudani, une vallée volcanique qui fume. Elle ferme quand l'activité volcanique augmente : vérifie avant d'y aller. Au musée en plein air, les sculptures s'exposent dans un parc de montagne, avec un bain de pieds pour finir en beauté. Et pour une marche hors du temps, emprunte l'ancienne route du Tokaido, un chemin pavé bordé de cèdres entre le lac et une ancienne maison de thé."
+        "À 1 h 30 de Tokyo, la montagne t'attend : bains chauds, lac et, si le ciel est clair, le mont Fuji en face. Le lac Ashi, un lac de cratère, est sillonné de bateaux aux allures de navires pirates. Un portique du sanctuaire de Hakone se dresse au bord de l'eau et, par temps clair, le Fuji se reflète à sa surface.",
+        "En téléphérique, rejoins Owakudani, la « grande vallée bouillante », volcanique et soufrée. Son accès peut fermer quand l'activité volcanique augmente : vérifie avant d'y aller. Au musée en plein air, le premier du Japon, les sculptures se découvrent dans un parc de montagne, avec un pavillon Picasso et un bain de pieds alimenté par une source chaude. Au bord du lac, sur l'ancienne route du Tokaido, le poste-frontière de Hakone rappelle l'époque où les agents du shogun contrôlaient laissez-passer et bagages de tous ceux qui entraient à Edo ou en sortaient.",
+        "Pour changer d'ambiance, le musée Pola réunit plus de 9 500 œuvres, dont beaucoup d'impressionnistes français et de peintres de l'École de Paris, dans le parc national, avec un sentier nature qui longe le musée. Dans le nord de Hakone, le jardin botanique des zones humides se consacre aux plantes de ces milieux."
       ],
       "photo": {
         "src": "/images/destinations/japon/hakone.jpg",
@@ -394,33 +406,42 @@
           "url": "https://commons.wikimedia.org/wiki/File:Lake_Ashi_%26_Mt_Fuji_%26_Hakone_Shrine.jpg"
         }
       },
-      "sleep": "Dans un ryokan (auberge traditionnelle) avec bain : c'est tout l'intérêt de l'étape.",
+      "sleep": "Dans un ryokan (auberge traditionnelle) avec bain : à Hakone-Yumoto, porte d'entrée de la région, ou plus haut à Miyanoshita et Gōra, sur la ligne de montagne.",
       "see": [
         {
           "name": "Le lac Ashi",
-          "note": "On le traverse en bateau, avec le portique du sanctuaire de Hakone qui se dresse au bord de l'eau."
+          "note": "Un lac de cratère sillonné de bateaux aux allures de navires pirates. Un portique du sanctuaire de Hakone se dresse au bord de l'eau et, par temps clair, le Fuji se reflète dans le lac."
         },
         {
           "name": "Owakudani",
-          "note": "Une vallée volcanique qui fume, accessible en téléphérique. Elle ferme quand l'activité volcanique augmente : vérifie avant d'y aller."
+          "note": "La « grande vallée bouillante », volcanique et soufrée, accessible en téléphérique. L'accès peut fermer quand l'activité volcanique augmente : vérifie avant d'y aller."
         },
         {
           "name": "Le musée en plein air",
-          "note": "Des sculptures dans un parc de montagne, et un bain de pieds pour finir en beauté."
+          "note": "Le premier musée en plein air du Japon : des sculptures dans un parc de montagne, un pavillon Picasso, et un bain de pieds alimenté par une source chaude pour finir en beauté."
+        },
+        {
+          "name": "Le poste-frontière de Hakone",
+          "note": "Sur l'ancienne route du Tokaido, au bord du lac Ashi, les agents du shogun contrôlaient ici les laissez-passer et les bagages de tous les voyageurs qui entraient à Edo ou en sortaient."
         }
       ],
       "hidden": [
         {
-          "name": "L'ancienne route du Tokaido",
-          "note": "Un chemin pavé bordé de cèdres, entre le lac et une ancienne maison de thé. Une marche hors du temps."
+          "name": "Le musée Pola",
+          "note": "Plus de 9 500 œuvres, dont beaucoup d'impressionnistes français et de peintres de l'École de Paris, dans le parc national. Un sentier nature longe le musée."
+        },
+        {
+          "name": "Le jardin botanique des zones humides",
+          "note": "Un jardin consacré aux plantes des zones humides, dans le nord de Hakone."
         }
       ],
-      "eat": "Le dîner servi au ryokan, souvent compris dans la nuit.",
-      "getAround": "Un forfait local regroupe train, funiculaire, téléphérique et bateau pour faire la boucle.",
-      "tip": "Les tatouages peuvent être refusés dans les bains publics. Si tu en as, opte pour un bain privé (« kashikiri »)."
+      "eat": "Le dîner servi au ryokan. Et à Owakudani, les kuro-tamago : des œufs cuits dans l'eau des sources chaudes, qui en ressortent noirs.",
+      "getAround": "Le Romancecar relie Shinjuku à Hakone-Yumoto. Puis la boucle classique : train de montagne jusqu'à Gōra, funiculaire, téléphérique par Owakudani jusqu'au lac, bateau, puis bus. Le Hakone Free Pass couvre la plupart de ces transports.",
+      "tip": "Beaucoup de bains refusent les tatouages, d'autres les acceptent s'ils sont couverts. Si tu en as, renseigne-toi avant, ou choisis un bain privé."
     },
     {
       "slug": "kyushu",
+      "index": true,
       "name": "Kyushu (Fukuoka, Nagasaki, Beppu)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -429,9 +450,9 @@
       ],
       "summary": "Des stands de rue le soir à Fukuoka, un port longtemps ouvert sur le monde à Nagasaki et les sources chaudes de Beppu. L'île du sud se rejoint en shinkansen depuis Osaka, idéale pour prolonger le voyage.",
       "story": [
-        "L'île du sud se rejoint en shinkansen depuis Osaka, idéale pour prolonger le voyage. À Fukuoka, le soir, les yatai, ces stands de rue, s'installent à Nakasu et Tenjin. Assieds-toi au comptoir pour un bol de ramen tonkotsu, au bouillon d'os de porc. Près de la ville, le grand sanctuaire shinto de Dazaifu Tenman-gū est bâti sur la tombe du lettré Sugawara no Michizane, vénéré sous le nom de Tenjin.",
-        "Nagasaki, port longtemps ouvert sur le monde, est une étape de mémoire. Le parc de la Paix et le musée de la Bombe atomique racontent le bombardement de la ville. Puis viennent Dejima, l'ancien comptoir hollandais, et le jardin Glover face au port. Changement d'ambiance à Beppu, ville entière tournée vers les sources chaudes, avec plusieurs quartiers thermaux comme Kannawa. Prends le temps d'un bain, c'est tout l'esprit de l'étape.",
-        "Côté nature, pousse jusqu'au mont Aso, un volcan actif au cœur d'une immense caldeira, dans la préfecture de Kumamoto, dont le cratère Nakadake fume en permanence."
+        "L'île du sud se rejoint en shinkansen depuis Osaka, et c'est une belle façon de prolonger le voyage. Le soir à Fukuoka, les yatai, ces stands de rue, s'installent à Nakasu et Tenjin. Assieds-toi au comptoir pour un bol de ramen tonkotsu, au bouillon d'os de porc.",
+        "Nagasaki est une étape de mémoire : le parc de la Paix et le musée de la Bombe atomique, voisins, racontent le bombardement de la ville. Puis viennent Dejima, l'ancien comptoir hollandais, et le jardin Glover, sur la colline face au port. Beppu change d'ambiance avec ses huit grands quartiers thermaux. À Kannawa, les « enfers » sont des sources à regarder, pas à baigner : garde-toi un vrai bain pour après. À Kumamoto, le château aux murs de pierre incurvés, abîmé par les séismes de 2016, a retrouvé son donjon en 2019, mais les travaux se poursuivent sur le site.",
+        "Près de Fukuoka, le grand sanctuaire shinto de Dazaifu Tenman-gū est bâti sur la tombe du lettré Sugawara no Michizane, vénéré sous le nom de Tenjin. Ses pruniers sont célèbres, et l'allée vend des umegae mochi grillés. Côté nature, le mont Aso est un volcan actif au cœur d'une immense caldeira : son cratère Nakadake fume en permanence, et une navette monte jusqu'à son bord quand l'accès est ouvert."
       ],
       "sleep": "À Fukuoka, près de la gare de Hakata pour les trains, ou à Tenjin pour sortir. Puis une nuit à Nagasaki, et une autre à Beppu dans un ryokan avec bain.",
       "see": [
@@ -441,21 +462,25 @@
         },
         {
           "name": "Nagasaki, la mémoire et le port",
-          "note": "Le parc de la Paix et le musée de la Bombe atomique racontent le bombardement de la ville. Puis Dejima, l'ancien comptoir hollandais, et le jardin Glover face au port."
+          "note": "Le parc de la Paix et le musée de la Bombe atomique, voisins, racontent le bombardement de la ville. Puis Dejima, l'ancien comptoir hollandais, et le jardin Glover, sur la colline face au port."
         },
         {
           "name": "Les sources chaudes de Beppu",
-          "note": "Une ville entière tournée vers les onsen, avec plusieurs quartiers thermaux comme Kannawa. Prends le temps d'un bain, c'est tout l'esprit de l'étape."
+          "note": "Une ville entière tournée vers les onsen, avec huit grands quartiers thermaux. À Kannawa, les « enfers » sont des sources à regarder, pas à baigner : garde-toi un vrai bain pour après."
+        },
+        {
+          "name": "Le château de Kumamoto",
+          "note": "Une grande forteresse sur sa colline, aux murs de pierre incurvés. Abîmée par les séismes de 2016, elle a retrouvé son donjon en 2019, mais les travaux se poursuivent sur le site."
         }
       ],
       "hidden": [
         {
           "name": "Dazaifu Tenman-gū",
-          "note": "Un grand sanctuaire shinto près de Fukuoka, bâti sur la tombe du lettré Sugawara no Michizane, vénéré sous le nom de Tenjin."
+          "note": "Un grand sanctuaire shinto près de Fukuoka, bâti sur la tombe du lettré Sugawara no Michizane, vénéré sous le nom de Tenjin. Ses pruniers sont célèbres, et l'allée vend des umegae mochi grillés."
         },
         {
           "name": "Le mont Aso",
-          "note": "Un volcan actif au cœur d'une immense caldeira, dans la préfecture de Kumamoto. Le cratère Nakadake fume en permanence."
+          "note": "Un volcan actif au cœur d'une immense caldeira, dans la préfecture de Kumamoto. Le cratère Nakadake fume en permanence, et une navette monte jusqu'à son bord quand l'accès est ouvert."
         }
       ],
       "eat": "Le ramen tonkotsu et les yatai à Fukuoka. À Nagasaki, le champon (nouilles au porc, fruits de mer et légumes, cuites dans leur bouillon) et la castella, un gâteau moelleux hérité des Portugais.",
@@ -464,6 +489,7 @@
     },
     {
       "slug": "hiroshima-miyajima",
+      "index": true,
       "name": "Hiroshima et Miyajima",
       "nights": "2 nuits",
       "for": [
@@ -472,41 +498,46 @@
       ],
       "summary": "Une ville rebâtie autour de la mémoire, et une île sacrée où un grand portique rouge semble flotter sur la mer. Une étape forte, sur la ligne du shinkansen entre Osaka et Kyushu.",
       "story": [
-        "Une étape forte, sur la ligne du shinkansen entre Osaka et Kyushu. Hiroshima s'est rebâtie autour de la mémoire. Dans le parc du Mémorial de la Paix, le Dôme de Genbaku, ruine laissée en l'état et inscrite à l'UNESCO, côtoie le cénotaphe et le monument aux enfants, entouré de grues en papier. Prends le temps du musée. En plein centre, le jardin Shukkei-en, jardin japonais historique créé au XVIIe siècle, se trouve à côté du musée d'art de la préfecture.",
-        "Sur l'île sacrée de Miyajima, le sanctuaire d'Itsukushima et son célèbre portique « flottant » sont inscrits à l'UNESCO. À marée haute, l'eau passe sous les passerelles du sanctuaire ; à marée basse, le fond se découvre au-delà du portique. Pour prendre de la hauteur, le mont Misen domine l'île : un téléphérique te dépose à une demi-heure de marche du sommet, et en chemin, le temple Daishō-in est réputé pour ses érables en automne.",
-        "Dans la préfecture voisine de Yamaguchi, le pont Kintai, à Iwakuni, déploie ses cinq arches de bois sur la rivière Nishiki, au pied du château. Superbe aux cerisiers et aux couleurs d'automne."
+        "Sur la ligne du shinkansen entre Osaka et Kyushu, Hiroshima s'est rebâtie autour de la mémoire. Dans le parc du Mémorial de la Paix, le Dôme de Genbaku, ruine laissée en l'état et inscrite à l'UNESCO, côtoie le cénotaphe et le monument aux enfants, surmonté d'une grue en papier. Prends le temps du musée. Le château de Hiroshima a vu son donjon détruit par la bombe en 1945, puis reconstruit en béton en 1958, et trois arbres de son enceinte ont survécu. Vérifie avant si le donjon se visite.",
+        "Sur l'île sacrée de Miyajima, le sanctuaire d'Itsukushima et son portique « flottant » sont inscrits à l'UNESCO. Le portique ne semble flotter qu'à marée haute ; à marée basse, tu peux t'en approcher à pied, et le soir, il est illuminé. Sur l'île toujours, le mont Misen, montagne sacrée couverte au nord d'une forêt primaire protégée, se gagne en téléphérique. Sur ses pentes, le temple Daishō-in est réputé pour ses érables en automne.",
+        "Pour une pause en ville, le jardin Shukkei-en, commencé en 1620 pour le seigneur Asano, se trouve à côté du musée d'art de la préfecture. Et dans la préfecture voisine de Yamaguchi, à Iwakuni, le pont Kintai déploie ses cinq arches de bois sur la rivière Nishiki, au pied du mont où se dresse le château. Très prisé aux cerisiers et aux érables d'automne."
       ],
       "sleep": "À Hiroshima, près de la gare pour les trains ou autour du parc du Mémorial de la Paix. Ou une nuit sur Miyajima, pour profiter de l'île le soir.",
       "see": [
         {
           "name": "Le parc du Mémorial de la Paix",
-          "note": "Le Dôme de Genbaku, ruine laissée en l'état et inscrite à l'UNESCO, le cénotaphe et le monument aux enfants, entouré de grues en papier. Prends le temps du musée."
+          "note": "Le Dôme de Genbaku, ruine laissée en l'état et inscrite à l'UNESCO, le cénotaphe et le monument aux enfants, surmonté d'une grue en papier. Prends le temps du musée."
         },
         {
           "name": "Le sanctuaire d'Itsukushima",
-          "note": "Le célèbre portique « flottant » de Miyajima, inscrit à l'UNESCO. À marée haute, l'eau passe sous les passerelles du sanctuaire ; à marée basse, le fond se découvre au-delà du portique."
+          "note": "Le célèbre portique « flottant » de Miyajima, inscrit à l'UNESCO. Il ne semble flotter qu'à marée haute ; à marée basse, tu peux t'en approcher à pied. Le soir, il est illuminé."
         },
         {
           "name": "Le mont Misen",
-          "note": "Le sommet de l'île, avec un téléphérique qui te dépose à une demi-heure de marche du haut. En chemin, le temple Daishō-in, réputé pour ses érables en automne."
+          "note": "La montagne sacrée de l'île, couverte au nord d'une forêt primaire protégée, avec un téléphérique. Sur ses pentes, le temple Daishō-in est réputé pour ses érables en automne."
+        },
+        {
+          "name": "Le château de Hiroshima",
+          "note": "Son donjon, détruit par la bombe en 1945, a été reconstruit en béton en 1958. Dans l'enceinte, trois arbres ont survécu au bombardement. Vérifie avant si le donjon se visite."
         }
       ],
       "hidden": [
         {
           "name": "Le jardin Shukkei-en",
-          "note": "Un jardin japonais historique créé au XVIIe siècle, en plein Hiroshima, à côté du musée d'art de la préfecture."
+          "note": "Un jardin japonais historique commencé en 1620 pour le seigneur Asano, en plein Hiroshima, à côté du musée d'art de la préfecture."
         },
         {
           "name": "Le pont Kintai, à Iwakuni",
-          "note": "Un pont de bois aux cinq arches sur la rivière Nishiki, au pied du château d'Iwakuni, dans la préfecture voisine de Yamaguchi. Superbe aux cerisiers et aux couleurs d'automne."
+          "note": "Un pont de bois aux cinq arches sur la rivière Nishiki, au pied du mont où se dresse le château d'Iwakuni, dans la préfecture voisine de Yamaguchi. Très prisé aux cerisiers et aux érables d'automne."
         }
       ],
-      "eat": "L'okonomiyaki façon Hiroshima, monté en couches et non mélangé : chou, pousses de soja, porc, nouilles et sauce, cuit sur une plaque devant toi. Sur Miyajima, les momiji manjū, petits gâteaux en forme de feuille d'érable.",
-      "getAround": "Le shinkansen Sanyo dessert Hiroshima. En ville, le tramway Hiroden va presque partout. Pour Miyajima, train jusqu'à Miyajimaguchi puis ferry d'une dizaine de minutes, dont celui de la JR.",
+      "eat": "L'okonomiyaki façon Hiroshima, monté en couches et non mélangé : pâte, beaucoup de chou, porc et nouilles, cuit sur une plaque. Sur Miyajima, les momiji manjū, petits gâteaux en forme de feuille d'érable, fourrés aux haricots rouges.",
+      "getAround": "Le shinkansen Sanyo dessert Hiroshima. En ville, le tramway Hiroden, plus long réseau de tram du Japon, va presque partout, et sa ligne Miyajima file jusqu'à Miyajimaguchi. De là, un ferry traverse vers l'île.",
       "tip": "Regarde les horaires des marées avant d'aller à Miyajima : à marée haute, le portique semble flotter, à marée basse, tu peux t'en approcher à pied."
     },
     {
       "slug": "hokkaido",
+      "index": true,
       "name": "Hokkaido (Sapporo, Otaru, Hakodate)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -515,9 +546,9 @@
       ],
       "summary": "L'île du nord, ses grands espaces, sa neige poudreuse en hiver et ses collines fleuries en été. Hokkaido échappe en général à la saison des pluies de juin et juillet : une bonne idée pour un voyage en début d'été.",
       "story": [
-        "L'île du nord, ses grands espaces, sa neige poudreuse en hiver et ses collines fleuries en été. Elle échappe en général à la saison des pluies de juin et juillet, une bonne idée pour un voyage en début d'été. Sapporo, sa capitale, est bâtie en damier autour du parc Odori. En février, le festival de la neige y dresse des centaines de sculptures de neige et de glace.",
-        "Près de Sapporo, Otaru est un ancien port avec son canal bordé de lampadaires, ses ateliers de verre et son musée des boîtes à musique. Le soir, des sushis bien frais. Hakodate, elle, est posée sur une langue de terre entre deux baies : monte au mont Hakodate en téléphérique pour la vue, puis, le matin, file au marché aux poissons près de la gare.",
-        "Pour les grands espaces, rejoins Biei et Furano, leurs collines agricoles en patchwork, des parcs fleuris comme Shikisai-no-oka avec sa lavande, et l'étang bleu de Shirogane, entouré de mélèzes. À Shiraoi, Upopoy, le musée national aïnou et son parc, te fait découvrir l'histoire et la culture du peuple autochtone de l'île."
+        "Grands espaces, neige poudreuse en hiver, collines fleuries en été : l'île du nord échappe en général à la saison des pluies de juin et juillet, une bonne idée pour un voyage en début d'été. Sapporo, sa capitale, est bâtie en damier autour du parc Odori. En février, le festival de la neige y dresse des centaines de sculptures de neige et de glace.",
+        "Près de Sapporo, Otaru est un ancien port au canal bordé de lampadaires de style victorien, avec ses ateliers de verre, son musée des boîtes à musique et ses sushis bien frais. Hakodate est posée sur une langue de terre entre deux baies : monte au mont Hakodate en téléphérique pour la vue, puis, le matin, file au marché aux poissons près de la gare. Le parc national de Shiretoko, inscrit à l'UNESCO, est une péninsule sauvage de l'est dont la partie la plus reculée ne s'atteint qu'à pied ou en bateau. Elle abrite la plus grande population d'ours bruns du Japon.",
+        "Pour les paysages, rejoins Biei et Furano, leurs collines agricoles en patchwork, des parcs fleuris comme Shikisai-no-oka avec sa lavande, et l'étang bleu de Shirogane, entouré de mélèzes. À Shiraoi, Upopoy, le musée national aïnou et son parc, te fait découvrir l'histoire et la culture du peuple autochtone de l'île."
       ],
       "sleep": "À Sapporo, autour de la gare ou du parc Odori. Puis une nuit à Hakodate, près de la gare et du marché du matin. Pour l'est sauvage, Shari abrite le centre d'accueil du parc de Shiretoko.",
       "see": [
@@ -527,11 +558,15 @@
         },
         {
           "name": "Otaru et son canal",
-          "note": "Un ancien port près de Sapporo, avec son canal bordé de lampadaires, ses ateliers de verre et son musée des boîtes à musique. Le soir, des sushis bien frais."
+          "note": "Un ancien port près de Sapporo, avec son canal bordé de lampadaires de style victorien, ses ateliers de verre et son musée des boîtes à musique. Et des sushis bien frais."
         },
         {
           "name": "Hakodate",
           "note": "Monte au mont Hakodate en téléphérique pour la vue sur la ville, posée sur une langue de terre entre deux baies. Le matin, file au marché aux poissons près de la gare."
+        },
+        {
+          "name": "Le parc national de Shiretoko",
+          "note": "Une péninsule sauvage de l'est, inscrite à l'UNESCO, dont la partie la plus reculée ne s'atteint qu'à pied ou en bateau. Elle abrite la plus grande population d'ours bruns du Japon."
         }
       ],
       "hidden": [
@@ -545,11 +580,12 @@
         }
       ],
       "eat": "Le ramen de Sapporo, le jingisukan, mouton grillé sur une plaque bombée avec des légumes, et les fruits de mer : crabe, oursin et calamar au marché de Hakodate, qui a aussi son ramen au sel.",
-      "getAround": "La plupart des voyageurs arrivent en avion à l'aéroport New Chitose, près de Sapporo. Le shinkansen relie Tokyo à Shin-Hakodate-Hokuto par le tunnel du Seikan. Une voiture aide beaucoup pour Biei, Furano et l'est.",
-      "tip": "Les attaques d'ours augmentent à Hokkaido : en rando, reste sur les sentiers et signale ton itinéraire. L'hiver, pas de hors-piste sans préparation, les accidents sont mortels chaque année."
+      "getAround": "La plupart des voyageurs arrivent en avion à l'aéroport New Chitose, à une quarantaine de minutes de Sapporo en train rapide. Le shinkansen relie Tokyo à Shin-Hakodate-Hokuto par le tunnel du Seikan. Une voiture aide beaucoup pour Biei, Furano et l'est.",
+      "tip": "Les attaques d'ours sont en hausse à Hokkaido : en rando, reste sur les sentiers et accroche une clochette à ton sac. Shiretoko abrite beaucoup d'ours bruns."
     },
     {
       "slug": "okinawa",
+      "index": true,
       "name": "Okinawa et ses îles (Naha, Kerama, Ishigaki)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -558,37 +594,46 @@
       ],
       "summary": "Des îles subtropicales cernées de récifs coralliens, et l'héritage de l'ancien royaume de Ryukyu. L'escapade plage du Japon, à rejoindre en avion jusqu'à Naha.",
       "story": [
-        "L'escapade plage du Japon, à rejoindre en avion jusqu'à Naha : des îles subtropicales cernées de récifs coralliens, et l'héritage de l'ancien royaume de Ryukyu. À Naha, le château de Shuri était la résidence des rois de Ryukyu. Il est inscrit à l'UNESCO avec d'autres gusuku, les forteresses de l'archipel, et son hall principal, détruit par un incendie en 2019, a été reconstruit.",
-        "Dans le parc de l'Expo océanique, l'aquarium Churaumi recrée les fonds marins d'Okinawa, avec des requins-baleines et des raies manta. Pour te mettre à l'eau, prends le ferry depuis Naha vers les îles Kerama, un petit archipel de récifs coralliens classé parc national : plages, plongée et snorkeling.",
-        "Dans les îles Yaeyama, Taketomi est à dix minutes de bateau d'Ishigaki. Son village aux toits de tuiles rouges, murets de pierre et rues de sable se parcourt à pied, à vélo ou en char à bœufs."
+        "Des îles subtropicales cernées de récifs coralliens, et l'héritage de l'ancien royaume de Ryukyu : voilà l'escapade plage du Japon, à rejoindre en avion jusqu'à Naha. Là, le château de Shuri était la résidence des rois. Inscrit à l'UNESCO avec d'autres gusuku, les forteresses de l'archipel, il a vu son hall principal détruit par un incendie en 2019, puis rouvert au public en 2026.",
+        "Dans le parc de l'Expo océanique, l'aquarium Churaumi recrée les fonds marins d'Okinawa : dans son grand bassin, requins-baleines et raies manta nagent avec beaucoup d'autres poissons. Les îles Kerama, petit archipel de récifs coralliens classé parc national en 2014, sont très prisées pour leurs plages et la plongée, dans des eaux qui abritent tortues vertes et baleines à bosse. À Itoman, le musée mémorial de la Paix se dresse sur la colline de Mabuni, où s'acheva la bataille d'Okinawa, avec la Pierre angulaire de la paix, gravée du nom de tous ses morts.",
+        "Dans les îles Yaeyama, Taketomi, petite île de corail à quatre kilomètres d'Ishigaki, aligne maisons traditionnelles, murets de pierre et rues de sable, à parcourir à pied, à vélo ou en char à bœufs. Iriomote, la grande île sauvage couverte de jungle et de mangroves, se rejoint en ferry depuis Ishigaki : c'est le seul refuge du chat d'Iriomote, une espèce en danger critique."
       ],
       "sleep": "À Naha, près d'une station du monorail, pour une première base. Puis une ou deux nuits sur une île des Kerama, ou à Ishigaki pour rayonner dans les îles Yaeyama.",
       "see": [
         {
           "name": "Le château de Shuri, à Naha",
-          "note": "L'ancienne résidence des rois de Ryukyu, inscrite à l'UNESCO avec d'autres gusuku, les forteresses de l'archipel. Son hall principal, détruit par un incendie en 2019, a été reconstruit."
+          "note": "L'ancienne résidence des rois de Ryukyu, inscrite à l'UNESCO avec d'autres gusuku, les forteresses de l'archipel. Son hall principal, détruit par un incendie en 2019, a rouvert au public en 2026."
         },
         {
           "name": "L'aquarium Churaumi",
-          "note": "Dans le parc de l'Expo océanique, il recrée les fonds marins d'Okinawa. Tu y verras des requins-baleines et des raies manta."
+          "note": "Dans le parc de l'Expo océanique, il recrée les fonds marins d'Okinawa. Dans son grand bassin, requins-baleines et raies manta nagent avec beaucoup d'autres poissons."
         },
         {
           "name": "Les îles Kerama",
-          "note": "Un petit archipel de récifs coralliens, classé parc national, à rejoindre en ferry depuis Naha. Plages, plongée et snorkeling."
+          "note": "Un petit archipel de récifs coralliens, classé parc national en 2014, très prisé pour ses plages et la plongée. Ses eaux abritent tortues vertes et baleines à bosse."
+        },
+        {
+          "name": "Le musée mémorial de la Paix, à Itoman",
+          "note": "Sur la colline de Mabuni, où s'acheva la bataille d'Okinawa, le musée et la Pierre angulaire de la paix, gravée du nom de tous les morts de la bataille."
         }
       ],
       "hidden": [
         {
           "name": "Taketomi, dans les îles Yaeyama",
-          "note": "À dix minutes de bateau d'Ishigaki, un village aux toits de tuiles rouges, murets de pierre et rues de sable. On le parcourt à pied, à vélo ou en char à bœufs."
+          "note": "Une petite île de corail à quatre kilomètres d'Ishigaki : maisons traditionnelles, murets de pierre et rues de sable. On la parcourt à pied, à vélo ou en char à bœufs."
+        },
+        {
+          "name": "Iriomote",
+          "note": "La grande île sauvage des Yaeyama, couverte de jungle et de mangroves, qu'on rejoint en ferry depuis Ishigaki. C'est le seul refuge du chat d'Iriomote, espèce en danger critique."
         }
       ],
-      "eat": "L'Okinawa soba, soupe de nouilles souvent garnie de travers de porc (soki), le rafute, poitrine de porc mijotée, et le goya, melon amer. Le taco rice rappelle la présence américaine. À boire : l'awamori, alcool distillé à base de riz.",
-      "getAround": "À Naha, le monorail Yui Rail relie l'aéroport au centre et à Shuri : c'est la seule ligne ferroviaire de la préfecture. Ailleurs, loue une voiture. Ferries vers les Kerama, avion vers Ishigaki.",
-      "tip": "La saison des typhons va de mai à octobre : suis les consignes des autorités locales. En été, des méduses venimeuses fréquentent les côtes, renseigne-toi avant de te baigner."
+      "eat": "L'Okinawa soba, soupe de nouilles garnie de poitrine de porc ou de travers (soki), le rafute, poitrine de porc mijotée, et le goya, melon amer, en salade ou en chanpuru. Le taco rice est né à Okinawa. À boire : l'awamori, alcool distillé à base de riz.",
+      "getAround": "À Naha, le monorail Yui Rail relie l'aéroport au centre et à Shuri : c'est la seule ligne ferroviaire de la préfecture. Ailleurs, loue une voiture. Bateaux vers les Kerama, avion vers Ishigaki, puis ferries vers Taketomi et Iriomote.",
+      "tip": "La saison des typhons va de mai à octobre : suis les consignes locales. En mer, la méduse habu-kurage est très venimeuse, et sur Iriomote vit le serpent habu."
     },
     {
       "slug": "nikko",
+      "index": true,
       "name": "Nikko",
       "nights": "1 à 2 nuits",
       "for": [
@@ -597,14 +642,15 @@
       ],
       "summary": "Des sanctuaires richement sculptés au cœur d'une forêt de cèdres, puis un lac et des cascades en montagne. Une sortie facile depuis Tokyo, en train direct depuis Asakusa.",
       "story": [
-        "Une sortie facile depuis Tokyo, en train direct depuis Asakusa. Au cœur d'une forêt de cèdres, Nikkō Tōshō-gū est le mausolée du shogun Tokugawa Ieyasu, inscrit à l'UNESCO avec le Futarasan-jinja et le Rinnō-ji. Cherche les trois singes sculptés sur l'écurie sacrée, puis grimpe les marches dans les cèdres. À l'entrée de Nikko, le pont Shinkyō, laqué de vermillon au-dessus de la rivière Daiya, appartient au sanctuaire Futarasan.",
-        "En montagne, le lac Chūzenji est né d'une éruption du mont Nantai, et à côté, la grande cascade de Kegon. Superbe aux couleurs d'automne. En amont du lac, sur la route du plateau de Senjōgahara, les chutes de Ryūzu sont une autre cascade réputée. Pour finir la journée dans un bain chaud, la station de Kinugawa Onsen borde la rivière Kinu, desservie par la ligne Tōbu Kinugawa."
+        "Un train direct depuis Asakusa, et te voilà loin de Tokyo, dans la forêt de cèdres. Nikkō Tōshō-gū est le mausolée du shogun Tokugawa Ieyasu, inscrit à l'UNESCO avec le Futarasan-jinja et le Rinnō-ji. Cherche les trois singes de l'écurie sacrée et le chat endormi, puis grimpe les marches de pierre jusqu'à sa tombe. À l'entrée de Nikko, le pont Shinkyō, laqué de vermillon au-dessus de la rivière Daiya, appartient au sanctuaire Futarasan.",
+        "L'allée des cèdres de Nikko réunit des routes de l'époque d'Edo bordées de milliers de cryptomérias, en approche des sanctuaires : le seul bien du Japon classé à la fois site historique spécial et monument naturel spécial. En montagne, le lac Chūzenji est né d'une éruption du mont Nantai, et à côté tombe la grande cascade de Kegon. En automne, les visiteurs affluent pour les couleurs.",
+        "En amont du lac, sur la rivière Yukawa, les chutes de Ryūzu, la « tête de dragon », forment une double cascade en aval de la lande de Senjōgahara. Et pour un bain chaud, Kinugawa Onsen borde la rivière Kinu, dont le nom signifie « rivière du démon en colère ». Des trains Tōbu y vont directement depuis Asakusa."
       ],
       "sleep": "Près des gares de Nikko pour les sanctuaires, au bord du lac Chūzenji pour la montagne, ou à Kinugawa Onsen pour les bains chauds.",
       "see": [
         {
           "name": "Nikkō Tōshō-gū",
-          "note": "Le mausolée du shogun Tokugawa Ieyasu, inscrit à l'UNESCO avec le Futarasan-jinja et le Rinnō-ji. Cherche les trois singes sculptés sur l'écurie sacrée, puis grimpe les marches dans les cèdres."
+          "note": "Le mausolée du shogun Tokugawa Ieyasu, inscrit à l'UNESCO avec le Futarasan-jinja et le Rinnō-ji. Cherche les trois singes de l'écurie sacrée et le chat endormi, puis grimpe les marches de pierre jusqu'à sa tombe."
         },
         {
           "name": "Le pont Shinkyō",
@@ -612,25 +658,30 @@
         },
         {
           "name": "Le lac Chūzenji et les chutes de Kegon",
-          "note": "Un lac de montagne né d'une éruption du mont Nantai, et à côté, la grande cascade de Kegon. Superbe aux couleurs d'automne."
+          "note": "Un lac de montagne né d'une éruption du mont Nantai, et à côté, la grande cascade de Kegon. En automne, les visiteurs affluent pour les couleurs."
+        },
+        {
+          "name": "L'allée des cèdres de Nikko",
+          "note": "Des routes de l'époque d'Edo bordées de milliers de cryptomérias, en approche des sanctuaires. Le seul bien du Japon classé à la fois site historique spécial et monument naturel spécial."
         }
       ],
       "hidden": [
         {
           "name": "Les chutes de Ryūzu",
-          "note": "Une autre cascade réputée, en amont du lac Chūzenji, sur la route du plateau de Senjōgahara."
+          "note": "La « tête de dragon » : une double cascade en amont du lac Chūzenji, sur la rivière Yukawa, en aval de la lande de Senjōgahara."
         },
         {
           "name": "Kinugawa Onsen",
-          "note": "Une station thermale au bord de la rivière Kinu, desservie par la ligne Tōbu Kinugawa. Parfaite pour finir la journée dans un bain chaud."
+          "note": "Une station thermale au bord de la rivière Kinu, dont le nom signifie « rivière du démon en colère ». Des trains Tōbu y vont directement depuis Asakusa."
         }
       ],
-      "eat": "Le yuba, la fine peau qui se forme sur le lait de soja chauffé, spécialité de Nikko depuis des siècles. Tu le retrouveras dans de nombreux plats.",
-      "getAround": "Train Tōbu direct depuis Asakusa, ou JR via Utsunomiya. Les bus Tōbu relient les gares aux sanctuaires, puis montent au lac Chūzenji et jusqu'à Yumoto Onsen.",
-      "tip": "Les bus Tōbu proposent des pass d'un ou deux jours vers le lac Chūzenji et Yumoto Onsen : pratique si tu enchaînes les arrêts."
+      "eat": "Le yuba, la fine peau qui se forme sur le lait de soja chauffé, que la cuisine japonaise sert frais ou séché.",
+      "getAround": "Train Tōbu direct depuis Asakusa (express Spacia), ou ligne JR Nikkō. Des bus partent des gares de Nikko et de Tōbu-Nikkō. Pour Kinugawa Onsen, la ligne Tōbu Kinugawa.",
+      "tip": "En automne, la route de Nikko au lac Chūzenji peut être très encombrée par les visiteurs venus voir les couleurs : pars tôt."
     },
     {
       "slug": "takayama-shirakawa-go",
+      "index": true,
       "name": "Takayama et Shirakawa-go",
       "nights": "2 nuits",
       "for": [
@@ -639,15 +690,15 @@
       ],
       "summary": "Les ruelles anciennes de Takayama, dans les montagnes de Hida, et les fermes au toit de chaume de Shirakawa-go, inscrites à l'UNESCO. Une belle étape entre Nagoya et Kanazawa.",
       "story": [
-        "Une belle étape entre Nagoya et Kanazawa, dans les montagnes de Hida. À Takayama, le quartier de Sanmachi forme le cœur ancien de la ville, avec ses tavernes et ses boutiques : profites-en pour goûter le saké local. Le matin, plusieurs marchés s'installent au bord de la rivière, en centre-ville, tout près du Takayama Jin'ya, ancien siège du gouvernement de la province de Hida à l'époque d'Edo.",
-        "À Shirakawa-go, Ogimachi est le plus grand village de maisons gasshō-zukuri, inscrit à l'UNESCO. Leurs toits de chaume, raides comme des mains jointes, sont faits pour la neige, et ces fermes sont encore habitées.",
-        "Côté préfecture de Toyama, Ainokura et Suganuma, à Gokayama, sont deux hameaux de fermes au toit de chaume, plus petits qu'Ogimachi et inscrits à l'UNESCO avec Shirakawa-go. Près de Takayama, la petite ville de Hida-Furukawa est connue pour son saké et ses bougies japonaises traditionnelles."
+        "Entre Nagoya et Kanazawa, dans les montagnes de Hida, Takayama garde ses ruelles anciennes. Le quartier de Sanmachi en forme le cœur, avec ses vieilles maisons, ses tavernes et ses boutiques : profites-en pour goûter le saké local. Le matin, plusieurs marchés s'installent au bord de la rivière, en centre-ville, tout près du Takayama Jin'ya, ancien siège du gouvernement de la province de Hida à l'époque d'Edo.",
+        "Au Takayama Yatai Kaikan, tu découvres les yatai, les chars décorés des fêtes de Takayama, comptées parmi les trois grandes fêtes shinto du Japon et célébrées au printemps et à l'automne. Puis cap sur Shirakawa-go : Ogimachi est le plus grand des trois villages inscrits à l'UNESCO. Ses maisons gasshō-zukuri ont des toits de chaume raides comme des mains jointes, faits pour la neige, et ces fermes sont encore habitées.",
+        "Côté préfecture de Toyama, Ainokura et Suganuma, à Gokayama, sont deux hameaux de fermes au toit de chaume, plus petits qu'Ogimachi et inscrits à l'UNESCO avec Shirakawa-go. Près de Takayama, la petite ville de Hida-Furukawa est connue pour son saké et ses bougies japonaises traditionnelles, et sa grande fête a lieu chaque année en avril."
       ],
       "sleep": "À Takayama, près de la gare ou du quartier ancien de Sanmachi. À Shirakawa-go, certaines fermes gasshō-zukuri accueillent des voyageurs pour la nuit : réserve tôt.",
       "see": [
         {
           "name": "Le quartier de Sanmachi, à Takayama",
-          "note": "Le cœur ancien de la ville, avec ses tavernes et ses boutiques. Profites-en pour goûter le saké local."
+          "note": "Le cœur ancien de la ville, avec ses vieilles maisons, ses tavernes et ses boutiques. Profites-en pour goûter le saké local."
         },
         {
           "name": "Les marchés du matin et le Takayama Jin'ya",
@@ -655,7 +706,11 @@
         },
         {
           "name": "Ogimachi, à Shirakawa-go",
-          "note": "Le plus grand village de maisons gasshō-zukuri, aux toits de chaume raides comme des mains jointes, faits pour la neige. Ces fermes sont encore habitées."
+          "note": "Le plus grand des trois villages inscrits à l'UNESCO, avec ses maisons gasshō-zukuri aux toits de chaume raides comme des mains jointes, faits pour la neige. Ces fermes sont encore habitées."
+        },
+        {
+          "name": "Le Takayama Yatai Kaikan",
+          "note": "Le musée des yatai, les chars décorés des fêtes de Takayama, comptées parmi les trois grandes fêtes shinto du Japon. Elles ont lieu au printemps et à l'automne."
         }
       ],
       "hidden": [
@@ -665,12 +720,12 @@
         },
         {
           "name": "Hida-Furukawa",
-          "note": "Une petite ville proche de Takayama, connue pour son saké et ses bougies japonaises traditionnelles."
+          "note": "Une petite ville proche de Takayama, connue pour son saké et ses bougies japonaises traditionnelles. Sa grande fête a lieu chaque année en avril."
         }
       ],
       "eat": "Le bœuf de Hida, la marque de wagyu de la préfecture de Gifu, le ramen de Takayama, les soba et les légumes de montagne (sansai), avec un verre de saké local.",
-      "getAround": "Le train express Hida relie Nagoya à Takayama, et certains continuent vers Hida-Furukawa et Toyama. Des bus express relient Takayama, Shirakawa-go et Kanazawa.",
-      "tip": "Shirakawa-go est illuminé certains soirs de janvier et février : renseigne-toi et organise-toi tôt. Ces maisons sont habitées, respecte les propriétés privées."
+      "getAround": "Le train express Hida relie Nagoya à Takayama en 2 h 30 environ, et certains continuent vers Hida-Furukawa et Toyama. Des bus relient la gare routière de Shirakawa-go à Takayama, Kanazawa, Toyama et Nagoya.",
+      "tip": "Chaque propriétaire entretient lui-même sa maison gasshō : ce sont des maisons habitées, respecte les propriétés privées. L'hiver, la vallée reçoit beaucoup de neige."
     }
   ],
   "itineraries": [
