@@ -138,6 +138,7 @@
   "cities": [
     {
       "slug": "honiara",
+      "index": true,
       "name": "Honiara et Guadalcanal",
       "nights": "2 nuits",
       "for": [
@@ -145,33 +146,42 @@
       ],
       "summary": "Une capitale posée au bord de l'eau sur Guadalcanal, où les traces des batailles de la Seconde Guerre mondiale affleurent encore. L'étape idéale pour entrer dans l'histoire et la vie quotidienne des îles.",
       "story": [
-        "Posée au bord de l'eau sur Guadalcanal, la capitale garde encore les traces des batailles de la Seconde Guerre mondiale. Commence par ces sites : mémoriaux et vestiges y offrent un vrai moment de recueillement. Puis passe au musée national, pour plonger dans la culture des îles avant de partir à leur rencontre.",
-        "Pour sentir battre la vie locale, le marché central est l'endroit idéal, avec ses étals chargés de fruits et de poissons. Et pour souffler, prends masque et tuba : les épaves de la côte se dévoilent sous la surface, en snorkeling."
+        "Posée au bord de l'eau sur Guadalcanal, la capitale garde encore les traces des batailles de la Seconde Guerre mondiale. Commence par ces sites : le mémorial américain de Guadalcanal, inauguré en 1992 pour les 50 ans du débarquement de Red Beach, et le parc du mémorial de la paix, bâti par des vétérans japonais. Un vrai moment de recueillement.",
+        "Pour plonger dans la culture des îles, le musée national expose artisanat traditionnel, objets historiques et un obusier japonais surnommé « Pistol Pete ». Le marché central, cœur du commerce de l'archipel, est l'endroit idéal pour sentir battre la vie locale. Et l'après-midi, le jardin botanique invite à la promenade entre orchidées et arbustes, avec son herbier et un village reconstitué.",
+        "Hors des foules, regarde vers la mer à l'embouchure de la Mataniko : des épaves de navires japonais s'y devinent en eau peu profonde. Et à Vilu, sur Guadalcanal, le musée de guerre en plein air rassemble des épaves d'avions américains et japonais, et des plaques à la mémoire des unités engagées."
       ],
       "sleep": "À Honiara, pour avoir tout à portée de main.",
       "see": [
         {
           "name": "Les sites de la Seconde Guerre mondiale",
-          "note": "Des mémoriaux et des vestiges, pour un vrai moment de recueillement."
+          "note": "Le mémorial américain de Guadalcanal, inauguré en 1992 pour les 50 ans du débarquement de Red Beach, et le parc du mémorial de la paix, bâti par des vétérans japonais."
         },
         {
           "name": "Le marché central",
-          "note": "Des étals chargés de fruits et de poissons : l'endroit idéal pour sentir battre la vie locale."
+          "note": "Le cœur du commerce des îles, avec ses nombreux étals : l'endroit idéal pour sentir battre la vie locale."
         },
         {
           "name": "Le musée national",
-          "note": "Pour plonger dans la culture des îles avant de partir à leur rencontre."
+          "note": "Artisanat traditionnel, objets historiques et un obusier japonais surnommé « Pistol Pete », pour plonger dans la culture des îles."
+        },
+        {
+          "name": "Le jardin botanique",
+          "note": "Une promenade appréciée l'après-midi, entre orchidées et arbustes, avec un herbier et un village reconstitué."
         }
       ],
       "hidden": [
         {
           "name": "Les épaves de la côte",
-          "note": "Masque et tuba suffisent : elles se dévoilent sous la surface, en snorkeling."
+          "note": "À l'embouchure de la rivière Mataniko, des épaves de navires japonais se devinent en eau peu profonde."
+        },
+        {
+          "name": "Le musée de guerre de Vilu",
+          "note": "À Vilu, sur Guadalcanal, un petit musée en plein air : épaves d'avions américains et japonais, et plaques à la mémoire des unités engagées."
         }
       ],
-      "eat": "Le poisson et le taro, simples et généreux.",
-      "getAround": "En taxi.",
-      "tip": "Prévois des espèces : hors de la capitale, la carte bancaire passe rarement.",
+      "eat": "Le poisson, viande de base de la cuisine des îles, avec patate douce, manioc, taro et ses feuilles, ou l'ulu, le fruit à pain.",
+      "getAround": "En taxi, de préférence agréé, portes verrouillées et vitres fermées. Évite de conduire la nuit : les routes ne sont pas éclairées.",
+      "tip": "Autour du marché central, les vols à l'arraché et à la tire sont fréquents. Et ne touche jamais un engin de la guerre : il en reste dans les collines.",
       "photo": {
         "src": "/images/destinations/iles-salomon/honiara.jpg",
         "alt": "La côte de Honiara vue d'avion, à Guadalcanal",
@@ -184,6 +194,7 @@
     },
     {
       "slug": "province-occidentale",
+      "index": true,
       "name": "Gizo, Munda et le lagon de Marovo",
       "nights": "5 nuits",
       "for": [
@@ -192,33 +203,42 @@
       ],
       "summary": "Des lagons, des épaves englouties et des villages entre cocotiers et plages : la province occidentale. C'est ici que le voyage prend toute sa saveur.",
       "story": [
-        "C'est dans la province occidentale que le voyage prend toute sa saveur, entre lagons, épaves englouties et villages entre cocotiers et plages. Le lagon de Marovo, l'un des grands lagons du Pacifique, est bordé d'îlots et de cocotiers. Autour de Munda et de Gizo, la plongée sur les épaves t'attend, palme après palme.",
-        "Prends aussi le temps des villages, pour un accueil communautaire et chaleureux, au rythme de la vie locale ; pense à demander l'autorisation avant d'y entrer ou de te baigner sur une plage coutumière. Et pour souffler, pousse jusqu'à Kennedy Island, un petit îlot tout chargé de l'histoire de la guerre."
+        "C'est ici que le voyage prend toute sa saveur, entre lagons, épaves englouties et villages entre cocotiers et plages. Entre les îles de Vangunu et Nggatokae, le lagon de Marovo est le plus grand du monde fermé par une double barrière de corail. Certaines de ses îles sont habitées, et ses sculpteurs travaillent l'ébène.",
+        "Côté plongée, rejoins Gizo, la capitale de la province, centre touristique où la plongée et le surf sont les activités phares. Munda, plus grande localité de Nouvelle-Géorgie, a fait de sa piste japonaise de 1942 un aéroport, et le grand lagon de Roviana s'étend juste au large. Plus sauvage, l'île de Tetepare, inhabitée, est protégée par l'association de ses descendants : un écolodge y accueille les visiteurs, et les tortues luth pondent sur ses plages de sable noir de septembre à avril.",
+        "Pour souffler, embarque pour Kennedy Island, aussi appelée Kasolo, à environ quinze minutes de bateau de Gizo : en 1943, l'équipage du PT-109 de John F. Kennedy y a nagé après le naufrage de sa vedette. Dans le lagon de Vona Vona, près de l'île Lola, Skull Island est un îlot sacré : son sanctuaire de crânes rappelle le passé de chasseurs de têtes, et un droit coutumier est demandé aux visiteurs."
       ],
-      "sleep": "En écolodge, au plus près du lagon.",
+      "sleep": "À Gizo, la capitale provinciale, à Munda, ou dans un écolodge, comme celui de l'île de Tetepare.",
       "see": [
         {
           "name": "Le lagon de Marovo",
-          "note": "L'un des grands lagons du Pacifique, bordé d'îlots et de cocotiers."
+          "note": "Entre les îles de Vangunu et Nggatokae, le plus grand lagon du monde fermé par une double barrière de corail. Certaines îles sont habitées, et ses sculpteurs travaillent l'ébène."
         },
         {
-          "name": "La plongée sur les épaves",
-          "note": "Autour de Munda et de Gizo, des épaves à explorer palme après palme."
+          "name": "La plongée à Gizo",
+          "note": "La capitale de la province, sur l'île de Ghizo, est un centre touristique où la plongée et le surf sont les activités phares."
         },
         {
-          "name": "Les villages",
-          "note": "Pour un accueil communautaire et chaleureux, au rythme du village."
+          "name": "Munda et le lagon de Roviana",
+          "note": "La plus grande localité de Nouvelle-Géorgie, avec sa piste japonaise de 1942 devenue aéroport, et le grand lagon de Roviana juste au large."
+        },
+        {
+          "name": "L'île de Tetepare",
+          "note": "Une île inhabitée, protégée par l'association de ses descendants, avec un écolodge et des plages de sable noir où pondent les tortues luth, de septembre à avril."
         }
       ],
       "hidden": [
         {
           "name": "Kennedy Island",
-          "note": "Un petit îlot tout chargé de l'histoire de la guerre."
+          "note": "Aussi appelée Kasolo, à environ quinze minutes de bateau de Gizo. En 1943, l'équipage du PT-109 de John F. Kennedy y a nagé après le naufrage de sa vedette."
+        },
+        {
+          "name": "Skull Island",
+          "note": "Un îlot sacré près de l'île Lola, dans le lagon de Vona Vona : son sanctuaire de crânes rappelle le passé de chasseurs de têtes. Un droit coutumier est demandé."
         }
       ],
-      "eat": "Le poisson grillé et les fruits tropicaux, face à l'eau.",
-      "getAround": "Avion intérieur et bateau.",
-      "tip": "Les vols intérieurs changent souvent d'horaire : garde toujours de la marge.",
+      "eat": "Le poisson, avec taro, manioc, patate douce ou ulu, le fruit à pain ; et pour les fêtes, le poi, à base de taro fermenté.",
+      "getAround": "En avion : vols quotidiens vers Munda, piste de Gizo sur l'îlot de Nusatupe, et une heure de petit avion de Honiara au lagon de Marovo. Puis en bateau d'une île à l'autre.",
+      "tip": "France Diplomatie juge les trajets en ferry dangereux : préfère l'avion, et si tu prends le bateau, vérifie qu'il y a assez de gilets de sauvetage.",
       "photo": {
         "src": "/images/destinations/iles-salomon/province-occidentale.jpg",
         "alt": "Cocotiers et plage sur une île du lagon de Marovo",

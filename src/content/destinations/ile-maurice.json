@@ -23,7 +23,7 @@
   },
   "summary": "Lagons, montagnes du sud-ouest et culture à la fois créole, indienne et chinoise : l'île Maurice se découvre en voiture, à ton rythme. Vise la période d'avril à décembre, car de novembre à avril, c'est la saison chaude et cyclonique. Pas de visa pour moins de 3 mois, avec un passeport valable pendant le séjour et un billet retour. Le pays est en vigilance normale.",
   "intro": [
-    "L'île Maurice, ce sont des lagons, des montagnes au sud-ouest et une culture à la fois créole, indienne et chinoise. Au sud-ouest, les cocotiers poussent au pied de la montagne du Morne, non loin de la terre des sept couleurs de Chamarel. Au nord, la côte la plus animée alterne jardin botanique, petite église au toit rouge et îlots au large. À l'est, de longues plages de sable blanc bordent un lagon turquoise abrité par le récif.",
+    "L'île Maurice, ce sont des lagons, des montagnes au sud-ouest et une culture à la fois créole, indienne et chinoise. Au sud-ouest, les cocotiers poussent au pied de la montagne du Morne, non loin de la terre des sept couleurs de Chamarel. Au nord, la côte alterne jardin botanique, petite église au toit rouge et îlots au large. À l'est, de longues plages de sable blanc bordent un lagon turquoise abrité par le récif.",
     "Vise la période d'avril à décembre : de novembre à avril, c'est la saison chaude et cyclonique. Le cyclone est d'ailleurs le principal risque d'un pays par ailleurs en vigilance normale. Côté papiers, pas de visa pour moins de 3 mois : un tampon est apposé à l'arrivée, sur présentation d'un passeport valide pour tout le séjour et d'un billet retour.",
     "L'île se découvre en voiture, à ton rythme. Pour un premier voyage, compte dix jours pour en faire le tour : le sud-ouest, puis le nord, puis l'est avant de rejoindre l'aéroport. Ce guide te donne, pour chaque coin de l'île, les lieux à voir et les infos pratiques pour dormir, manger et circuler."
   ],
@@ -147,6 +147,7 @@
   "cities": [
     {
       "slug": "sud-ouest",
+      "index": true,
       "name": "Le sud-ouest (Le Morne, Chamarel)",
       "nights": "4 nuits",
       "for": [
@@ -155,34 +156,42 @@
       ],
       "summary": "Des cocotiers au pied de la montagne du Morne, la terre des sept couleurs et les gorges de Rivière Noire. Le coin le plus spectaculaire de l'île, à notre avis.",
       "story": [
-        "Des cocotiers au pied de la montagne du Morne, la terre des sept couleurs et les gorges de Rivière Noire : à notre avis, c'est le coin le plus spectaculaire de l'île. Commence par le Morne Brabant, une randonnée sur un lieu de mémoire du marronnage, classé à l'Unesco, avec la mer à tes pieds.",
-        "À Chamarel, la terre des sept couleurs offre des teintes étonnantes, sans oublier la cascade juste à côté. Le parc national des gorges de Rivière Noire, lui, garde de la forêt endémique et des belvédères où le regard plonge dans les gorges.",
-        "Pour changer de décor, quitte un moment la montagne : depuis La Gaulette, on file en bateau jusqu'à l'île aux Bénitiers, pour une échappée sur le lagon."
+        "Des cocotiers au pied de la montagne du Morne, une terre aux sept couleurs et des gorges couvertes de forêt : à notre avis, c'est le coin le plus spectaculaire de l'île. À l'extrême sud-ouest, le Morne Brabant dresse son monolithe de basalte de 556 mètres au-dessus du lagon. Refuge des marrons, il est classé à l'Unesco depuis 2008, lieu de mémoire de l'esclavage.",
+        "Monte ensuite vers Chamarel. Près du village, la terre des sept couleurs montre ses couches volcaniques qui changent de teinte au soleil, et la cascade voisine plonge d'environ 95 mètres. Le parc national des gorges de Rivière Noire garde l'essentiel de la forêt de pluie qui reste sur l'île, avec la crécerelle de Maurice, le pigeon rose et une soixantaine de kilomètres de sentiers. À environ 550 mètres d'altitude, Grand Bassin, lac de cratère sacré pour les hindous, est gardé par une statue de Shiva de 33 mètres.",
+        "Côté mer, la tour Martello de La Preneuse, bâtie par les Britanniques dans les années 1830, a été restaurée et transformée en musée, près de la plage publique. Et dans la baie de Tamarin, spot de surf rendu célèbre par un film de 1974, les dauphins se montrent souvent, surtout tôt le matin."
       ],
-      "sleep": "À La Gaulette ou Flic en Flac.",
+      "sleep": "À La Gaulette, ou sur la côte ouest, à Flic en Flac et à Tamarin.",
       "see": [
         {
           "name": "Le Morne Brabant",
-          "note": "Une randonnée sur un lieu de mémoire du marronnage, classé à l'Unesco, avec la mer à tes pieds."
+          "note": "Un monolithe de basalte de 556 mètres, à l'extrême sud-ouest de l'île, entouré d'un lagon. Refuge des marrons, il est classé à l'Unesco depuis 2008, lieu de mémoire de l'esclavage."
         },
         {
           "name": "La terre des sept couleurs de Chamarel",
-          "note": "Une terre aux teintes étonnantes, sans oublier la cascade juste à côté."
+          "note": "Près du village, des couches de terre volcanique qui prennent sept couleurs au soleil. Tout près, la cascade de Chamarel plonge d'environ 95 mètres."
         },
         {
           "name": "Le parc national des gorges de Rivière Noire",
-          "note": "De la forêt endémique et des belvédères où le regard plonge dans les gorges."
+          "note": "L'essentiel de la forêt de pluie qui reste sur l'île, avec la crécerelle de Maurice, le pigeon rose et une soixantaine de kilomètres de sentiers."
+        },
+        {
+          "name": "Grand Bassin (Ganga Talao)",
+          "note": "Un lac de cratère sacré pour les hindous, à environ 550 mètres d'altitude, gardé par une statue de Shiva de 33 mètres. Le cœur du pèlerinage de Maha Shivaratri."
         }
       ],
       "hidden": [
         {
-          "name": "L'île aux Bénitiers",
-          "note": "On y file en bateau depuis La Gaulette, pour une échappée sur le lagon."
+          "name": "La tour Martello de La Preneuse",
+          "note": "Les Britanniques ont bâti ces tours de défense entre 1832 et 1835. Celle-ci, près de la plage publique de La Preneuse, a été restaurée et transformée en musée."
+        },
+        {
+          "name": "La baie de Tamarin",
+          "note": "Une baie de surf rendue célèbre par un film de 1974. Les dauphins à long bec et les grands dauphins s'y montrent souvent, surtout tôt le matin."
         }
       ],
-      "eat": "Le rougaille, plein de saveurs, et le rhum arrangé de Chamarel.",
-      "getAround": "Voiture (conduite à gauche).",
-      "tip": "Pour les couchers de soleil, c'est sur la côte ouest que ça se passe.",
+      "eat": "Le rougaille, sauce tomate relevée d'ail, de piment et de gingembre, et à Chamarel, le rhum de canne et le café cultivé alentour.",
+      "getAround": "En voiture, conduite à gauche : c'est le plus simple pour monter à Chamarel, aux gorges et jusqu'à Grand Bassin.",
+      "tip": "Pendant Maha Shivaratri, près d'un demi-million de pèlerins se rendent à Grand Bassin, beaucoup à pied : prévois des routes chargées.",
       "photo": {
         "src": "/images/destinations/ile-maurice/sud-ouest.jpg",
         "alt": "Cocotiers sur la plage du Morne, au pied du Morne Brabant",
@@ -195,41 +204,51 @@
     },
     {
       "slug": "nord",
+      "index": true,
       "name": "Le nord (Grand Baie, Pamplemousses)",
       "nights": "3 nuits",
       "for": [
         "experimentateur",
         "tous"
       ],
-      "summary": "La côte la plus animée, avec son jardin botanique, sa petite église au toit rouge et ses îlots au large. Parfaite pour alterner balades, sorties en mer et soirées.",
+      "summary": "Le plus ancien jardin botanique de l'hémisphère sud, une petite église au toit rouge, des îlots au large et la capitale toute proche. Parfait pour alterner balades, sorties en mer et visites.",
       "story": [
-        "Changement d'ambiance sur la côte la plus animée de l'île, parfaite pour alterner balades, sorties en mer et soirées. Au jardin de Pamplemousses, la promenade se fait au calme dans la verdure, entre nénuphars géants et palmiers. Au Cap Malheureux, la petite église au toit rouge fait face aux îlots : la carte postale.",
-        "Ces îlots du nord, Gabriel, Plate et les autres, on les rejoint en catamaran, le vent dans les voiles. Et pour l'effervescence, fais un détour par Port-Louis, pour son marché central et les ruelles de son quartier chinois."
+        "Ici, on alterne balades, sorties en mer et visites. Commence au jardin de Pamplemousses, le plus ancien de l'hémisphère sud, créé par Pierre Poivre au XVIIIe siècle : un long bassin de nénuphars géants et 85 variétés de palmiers. À Cap Malheureux, la petite chapelle Notre-Dame-Auxiliatrice, au toit rouge, consacrée en 1938, fait face au Coin de Mire, à quelques kilomètres au large.",
+        "Ce Coin de Mire fait partie des îlots du nord, avec l'îlot Gabriel et l'île Plate, qui abrite l'un des deux phares encore en service du pays. Puis plonge dans l'effervescence de Port-Louis, à une dizaine de kilomètres du jardin : le marché central, l'Aapravasi Ghat, ancien dépôt d'immigration des travailleurs engagés classé à l'Unesco, et la galerie du dodo au musée d'histoire naturelle.",
+        "Pour souffler, file à Mapou visiter le château de Labourdonnais, une maison coloniale de 1859 devenue musée de la vie coloniale. Et dans le village de Triolet, le Maheswarnath Mandir est le plus grand temple de son genre sur l'île."
       ],
       "sleep": "À Grand Baie ou Trou aux Biches.",
       "see": [
         {
           "name": "Le jardin de Pamplemousses",
-          "note": "Des nénuphars géants et des palmiers, pour une promenade au calme dans la verdure."
+          "note": "Le plus ancien jardin botanique de l'hémisphère sud, créé par Pierre Poivre au XVIIIe siècle : un long bassin de nénuphars géants et 85 variétés de palmiers."
         },
         {
           "name": "Le Cap Malheureux",
-          "note": "Sa petite église au toit rouge, face aux îlots. La carte postale."
+          "note": "Sa petite chapelle Notre-Dame-Auxiliatrice, au toit rouge, consacrée en 1938, fait face à l'îlot du Coin de Mire, à quelques kilomètres au large."
         },
         {
           "name": "Les îlots du nord",
-          "note": "Gabriel, Plate… on les rejoint en catamaran, le vent dans les voiles."
+          "note": "Le Coin de Mire, l'îlot Gabriel et l'île Plate, qui abrite l'un des deux phares encore en service du pays."
+        },
+        {
+          "name": "Port-Louis",
+          "note": "La capitale, à une dizaine de kilomètres du jardin : le marché central, l'Aapravasi Ghat, ancien dépôt d'immigration classé à l'Unesco, et la galerie du dodo au musée d'histoire naturelle."
         }
       ],
       "hidden": [
         {
-          "name": "Port-Louis",
-          "note": "Pour l'effervescence du marché central et les ruelles du quartier chinois."
+          "name": "Le château de Labourdonnais",
+          "note": "À Mapou, une maison coloniale de 1859, sur un domaine de 1777, devenue un musée de la vie coloniale à Maurice."
+        },
+        {
+          "name": "Le temple de Triolet",
+          "note": "Dans le village de Triolet, le Maheswarnath Mandir, le plus grand temple de son genre sur l'île."
         }
       ],
-      "eat": "Le dholl puri (galette aux pois cassés), à dévorer dans la rue.",
-      "getAround": "Bus et voiture.",
-      "tip": "Grand Baie s'anime le soir. Si tu cherches le calme, file plutôt à Trou aux Biches.",
+      "eat": "Le dholl puri, galette fourrée aux pois cassés jaunes, servie avec un curry et une sauce tomate, et les gâteaux piment, beignets de pois cassés au piment.",
+      "getAround": "En voiture, conduite à gauche, ou en bus : le réseau compte plus de deux cents lignes. Le Metro Express, un métro léger, part de Port-Louis vers Rose Hill.",
+      "tip": "À Port-Louis, l'Aapravasi Ghat est sur la baie de Trou Fanfaron, près du Caudan Waterfront : combine les deux dans la même promenade.",
       "photo": {
         "src": "/images/destinations/ile-maurice/nord.jpg",
         "alt": "L'église Notre-Dame-Auxiliatrice au toit rouge, au Cap Malheureux",
@@ -242,6 +261,7 @@
     },
     {
       "slug": "est",
+      "index": true,
       "name": "L'est (Belle Mare, île aux Cerfs)",
       "nights": "3 nuits",
       "for": [
@@ -250,28 +270,42 @@
       ],
       "summary": "De longues plages de sable blanc et un lagon turquoise abrité par le récif, avec l'île aux Cerfs au large. Tu sors la serviette ?",
       "story": [
-        "De longues plages de sable blanc et un lagon turquoise abrité par le récif, avec l'île aux Cerfs au large : tu sors la serviette ? Pour rejoindre l'île aux Cerfs et son lagon turquoise, prends le bateau depuis Trou d'Eau Douce.",
-        "Sur la terre ferme, la plage de Belle Mare, l'une des plus longues de l'île, se prête aux grandes balades au bord de l'eau. Et pour une jolie petite aventure, remonte la rivière en bateau jusqu'à la cascade de GRSE."
+        "De longues plages de sable blanc et un lagon turquoise abrité par le récif : tu sors la serviette ? Au large de Trou d'Eau Douce, l'île aux Cerfs n'est qu'à cinq minutes de bateau, pour ses plages, son golf et ses sports nautiques. Sur la côte de Flacq, bordée de récifs coralliens, la plage de Belle Mare se prête aux grandes balades au bord de l'eau.",
+        "Autre sortie, la cascade de GRSE, à l'embouchure de la Grande Rivière Sud-Est, entre ravines et chute d'eau : des sorties y partent chaque jour de Trou d'Eau Douce et du village. Dans le sud-est, le parc marin de Blue Bay est protégé depuis 2000, et inscrit depuis 2008 parmi les zones humides d'importance internationale.",
+        "Pour souffler, embarque pour l'île aux Aigrettes, à un kilomètre de Mahébourg : réserve naturelle depuis 1965, elle garde le dernier morceau de forêt côtière sèche de l'île, avec ses pigeons roses et ses tortues géantes d'Aldabra. Puis flâne à Mahébourg, sur son front de mer, et pousse la porte du musée naval, qui raconte les batailles entre marines française et britannique."
       ],
-      "sleep": "À Belle Mare ou Trou d'Eau Douce.",
+      "sleep": "À Belle Mare ou Trou d'Eau Douce, ou plus au sud, à Mahébourg, sur la côte sud-est.",
       "see": [
         {
           "name": "L'île aux Cerfs",
-          "note": "En bateau depuis Trou d'Eau Douce, pour rejoindre son lagon turquoise."
+          "note": "Un îlot au large de la côte est, à environ cinq minutes de bateau de Trou d'Eau Douce. On y vient pour ses plages, son golf et ses sports nautiques."
         },
         {
           "name": "La plage de Belle Mare",
-          "note": "L'une des plus longues de l'île, idéale pour de grandes balades au bord de l'eau."
+          "note": "Sur la côte de Flacq, bordée de récifs coralliens, une longue plage idéale pour de grandes balades au bord de l'eau."
         },
         {
           "name": "La cascade de GRSE",
-          "note": "On remonte la rivière en bateau pour l'atteindre. Une jolie petite aventure."
+          "note": "À l'embouchure de la Grande Rivière Sud-Est, des ravines et une cascade. Des sorties y partent chaque jour de Trou d'Eau Douce et du village."
+        },
+        {
+          "name": "Le parc marin de Blue Bay",
+          "note": "Dans le sud-est, un parc marin depuis 2000, inscrit en 2008 sur la liste Ramsar des zones humides d'importance internationale."
         }
       ],
-      "hidden": [],
-      "eat": "Les fruits de mer grillés sur la plage, les pieds dans le sable.",
-      "getAround": "Voiture.",
-      "tip": "En hiver austral, l'est est plus venté. Bonne nouvelle pour les amateurs de kitesurf.",
+      "hidden": [
+        {
+          "name": "L'île aux Aigrettes",
+          "note": "À un kilomètre de Mahébourg, une réserve naturelle depuis 1965. Elle garde le dernier morceau de forêt côtière sèche de Maurice, avec pigeons roses et tortues géantes d'Aldabra."
+        },
+        {
+          "name": "Mahébourg",
+          "note": "Sur la côte sud-est, une ville de commerce avec son front de mer et son musée naval, qui raconte les batailles entre marines française et britannique."
+        }
+      ],
+      "eat": "Le vindaye, poisson ou poulpe relevé de curcuma, de graines de moutarde, de gingembre et de piment, et les produits de la mer : marlin fumé, crevettes, poulpe.",
+      "getAround": "En voiture, le long de la côte. Pour l'île aux Cerfs, bateau depuis Trou d'Eau Douce ; pour la cascade, sorties quotidiennes depuis Trou d'Eau Douce ou Grande Rivière Sud-Est.",
+      "tip": "La traversée vers l'île aux Cerfs dure environ cinq minutes, souvent en bateau à fond de verre : regarde sous la coque en passant le lagon.",
       "photo": {
         "src": "/images/destinations/ile-maurice/est.jpg",
         "alt": "L'île aux Cerfs et son lagon turquoise vus du ciel",

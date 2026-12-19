@@ -137,42 +137,51 @@
   "cities": [
     {
       "slug": "rarotonga",
+      "index": true,
       "name": "Rarotonga",
       "nights": "4 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Des montagnes couvertes de forêt, un lagon bordé de filaos et une vie douce. Rarotonga, c'est une île facile à vivre, parfaite pour commencer.",
+      "summary": "Des montagnes couvertes de forêt, un récif tout autour et une route côtière pour en faire le tour. Rarotonga, c'est une île facile à vivre, parfaite pour commencer.",
       "story": [
-        "Des montagnes couvertes de forêt, un lagon bordé de filaos et une vie douce : Rarotonga est facile à vivre, parfaite pour commencer. Le lagon de Muri met kayak, paddle et snorkeling au menu, dans une eau d'un bleu irrésistible.",
-        "Pour te dégourdir les jambes, la traversée de l'île, le Cross-Island Track, est une randonnée en pleine forêt, d'un bout à l'autre de l'île. Le samedi matin, ne manque pas le marché Punanga Nui d'Avarua, pour l'ambiance et les saveurs locales.",
-        "Le dimanche, pousse la porte des églises de corail pour écouter leurs chants pendant l'office. Ils donnent des frissons, et c'est vraiment un moment à part."
+        "Des montagnes couvertes de forêt, un récif tout autour et une route côtière pour en faire le tour : ici, la vie est facile, parfaite pour commencer. Sur la côte est, le lagon de Muri aligne ses petits motu, Motutapu, Oneroa et Koromiri : c'est le grand pôle touristique de l'île. Le samedi matin, rends-toi au marché Punanga Nui d'Avarua, près du port d'Avatiu, pour les produits frais, la cuisine locale, l'artisanat et la musique.",
+        "Aucune route ne traverse le centre de l'île, mais un sentier, oui : la traversée de l'île, le Cross-Island Track, part de la vallée d'Avatiu, monte au pied de l'aiguille de Te Rua Manga, puis redescend par la cascade Wigmore vers la côte sud. Pour toucher du doigt l'histoire polynésienne, va voir le marae Arai Te Tonga, le sanctuaire le plus sacré de Rarotonga.",
+        "Le dimanche, glisse-toi dans une des églises de la CICC, l'Église chrétienne des îles Cook, qui réunit environ la moitié des habitants : les offices résonnent de chants à plusieurs voix, héritiers des hymnes des missionnaires. Et pour une autre lecture de l'île, emprunte l'Ara Metua, l'ancienne route intérieure, en retrait de la côte."
       ],
-      "sleep": "Au bord du lagon de Muri, ou à Avarua.",
+      "sleep": "Au bord du lagon de Muri, sur la côte est, ou à Avarua, la capitale, sur la côte nord.",
       "see": [
         {
           "name": "Le lagon de Muri",
-          "note": "Kayak, paddle et snorkeling au menu, dans une eau d'un bleu irrésistible."
+          "note": "Sur la côte est, un lagon semé de petits îlots, les motu, dont Motutapu, Oneroa et Koromiri. C'est le grand pôle touristique de l'île."
         },
         {
           "name": "La traversée de l'île (Cross-Island Track)",
-          "note": "Une randonnée en pleine forêt, d'un bout à l'autre de l'île."
+          "note": "Aucune route ne franchit le centre de l'île, mais ce sentier, oui : de la vallée d'Avatiu au pied de l'aiguille de Te Rua Manga, puis par la cascade Wigmore jusqu'à la côte sud."
         },
         {
           "name": "Le marché Punanga Nui d'Avarua",
-          "note": "À ne pas manquer le samedi matin, pour l'ambiance et les saveurs locales."
+          "note": "Le samedi matin, près du port d'Avatiu : produits frais, cuisine locale, artisanat et musique."
+        },
+        {
+          "name": "Le marae Arai Te Tonga",
+          "note": "Le sanctuaire le plus sacré de Rarotonga, pour toucher du doigt l'histoire polynésienne de l'île."
         }
       ],
       "hidden": [
         {
-          "name": "Les églises de corail",
-          "note": "Pour leurs chants du dimanche, qui donnent des frissons."
+          "name": "Les églises de la CICC",
+          "note": "L'Église chrétienne des îles Cook réunit environ la moitié des habitants. Le dimanche, ses offices résonnent de chants à plusieurs voix, héritiers des hymnes des missionnaires."
+        },
+        {
+          "name": "L'Ara Metua",
+          "note": "L'ancienne route intérieure, qui longe une bonne partie de l'île, en retrait de la route côtière."
         }
       ],
-      "eat": "L'ika mata, poisson cru au citron et au lait de coco.",
-      "getAround": "Bus qui font le tour de l'île dans les deux sens ; scooter.",
-      "tip": "Le dimanche, va écouter les chants pendant un office : c'est un moment à part.",
+      "eat": "L'ika mata, poisson cru mariné au citron et au lait de coco, avec des légumes en dés.",
+      "getAround": "Deux lignes de bus font le tour de l'île par la route côtière, l'Ara Tapu : l'une dans le sens des aiguilles d'une montre, l'autre en sens inverse.",
+      "tip": "Le lagon de Muri a connu des épisodes de pollution, avec algues et eau troublée : renseigne-toi sur place avant de t'y baigner.",
       "photo": {
         "src": "/images/destinations/iles-cook/rarotonga.jpg",
         "alt": "Plage ombragée de filaos au bord du lagon de Muri, à Rarotonga",
@@ -185,41 +194,51 @@
     },
     {
       "slug": "aitutaki",
+      "index": true,
       "name": "Aitutaki",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Un atoll avec l'un des plus beaux lagons du Pacifique, turquoise à perte de vue. Oui, c'est aussi beau que sur les photos.",
+      "summary": "Un « presque-atoll » : un grand lagon fermé par un récif et semé d'îlots, avec l'île principale sur un bord. Oui, c'est aussi beau que sur les photos.",
       "story": [
-        "Aitutaki est un atoll qui a l'un des plus beaux lagons du Pacifique, turquoise à perte de vue. Oui, c'est aussi beau que sur les photos. La croisière dans le lagon passe entre des îlots et des bancs de sable qui émergent de l'eau turquoise, un décor de rêve.",
-        "En route, One Foot Island, un îlot posé au milieu du lagon, a des airs de bout du monde. Et dès que tu mets la tête sous l'eau, le snorkeling fait défiler poissons et bénitiers sous ton masque. Pour finir, monte au point de vue de Maunga Pu, le sommet de l'île, pour embrasser tout le lagon d'un seul regard."
+        "Un « presque-atoll » : un grand lagon fermé par un récif et semé d'îlots, avec l'île principale sur un bord. Oui, c'est aussi beau que sur les photos. L'atoll compte 22 îles, et la croisière dans le lagon passe de l'une à l'autre sur l'eau turquoise. Ne manque pas One Foot Island, Tapuaetai, « l'île d'un pied », posée sur le bord sud-est du lagon.",
+        "Dès que tu mets la tête sous l'eau, le snorkeling te fait chercher les bénitiers géants, les pa'ua, que le ministère des Ressources marines élève depuis 1990 pour repeupler le lagon. De retour sur terre, à Arutanga, le bourg principal, l'église de la CICC, bâtie en 1828 par la London Missionary Society, est la plus ancienne du pays.",
+        "Pour prendre de la hauteur, grimpe au Maunga Pu, point culminant de l'île à environ 123 mètres, et regarde le lagon d'en haut. Pense aussi à Akaiami, sur le bord est : dans les années 1950, les hydravions de la Coral Route s'y posaient, et il en reste les ruines d'un ponton."
       ],
-      "sleep": "En bungalow au bord du lagon.",
+      "sleep": "Sur l'île principale, en bungalow au bord du lagon ou près d'Arutanga, le bourg principal.",
       "see": [
         {
           "name": "La croisière dans le lagon",
-          "note": "Des îlots et des bancs de sable qui émergent de l'eau turquoise : un décor de rêve."
+          "note": "L'atoll compte 22 îles : la croisière passe d'un îlot à l'autre sur l'eau turquoise. Un décor de rêve."
         },
         {
           "name": "One Foot Island",
-          "note": "Un îlot posé au milieu du lagon, comme un bout du monde."
+          "note": "Tapuaetai, « l'île d'un pied », posée sur le bord sud-est du lagon, à environ sept kilomètres de l'île principale."
         },
         {
           "name": "Le snorkeling",
-          "note": "Poissons et bénitiers défilent sous ton masque."
+          "note": "Sous ton masque, cherche les bénitiers géants, les pa'ua : le ministère des Ressources marines en élève depuis 1990 pour repeupler le lagon."
+        },
+        {
+          "name": "L'église d'Arutanga",
+          "note": "Bâtie en 1828 par la London Missionary Society, l'église de la CICC d'Arutanga est la plus ancienne du pays."
         }
       ],
       "hidden": [
         {
           "name": "Le point de vue de Maunga Pu",
-          "note": "Le sommet de l'île, pour embrasser tout le lagon d'un seul regard."
+          "note": "Le point culminant de l'île, à environ 123 mètres, pour voir le lagon d'en haut."
+        },
+        {
+          "name": "Akaiami",
+          "note": "Sur le bord est du lagon, l'îlot où se posaient, dans les années 1950, les hydravions de la Coral Route. Il en reste les ruines d'un ponton."
         }
       ],
-      "eat": "Le poisson frais, tout simplement.",
-      "getAround": "Vol intérieur depuis Rarotonga.",
-      "tip": "Réserve ta croisière dans le lagon dès que tu arrives.",
+      "eat": "Le poisson frais, tout simplement, et l'ika mata, poisson cru mariné au citron et au lait de coco.",
+      "getAround": "Vol intérieur depuis Rarotonga, jusqu'à l'aéroport bâti pendant la Seconde Guerre mondiale. Sur le lagon, place aux bateaux des croisières.",
+      "tip": "Réserve ta croisière dans le lagon dès ton arrivée : c'est elle qui t'emmène vers les îlots.",
       "photo": {
         "src": "/images/destinations/iles-cook/aitutaki.jpg",
         "alt": "Le lagon turquoise d'Aitutaki encadré par une palme de cocotier",

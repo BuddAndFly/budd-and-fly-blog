@@ -209,36 +209,51 @@
     },
     {
       "slug": "balaton",
+      "index": true,
       "name": "Le lac Balaton",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "experimentateur"
       ],
-      "summary": "La « mer hongroise », le plus grand lac d'Europe centrale, entre plages animées et collines couvertes de vignes. L'été, tout le pays s'y retrouve, et tu comprendras vite pourquoi.",
+      "summary": "La « mer hongroise », le plus grand lac d'Europe centrale : stations balnéaires sur la rive sud, plus plate, et collines de vignes au nord. Deux nuits suffisent pour en faire une belle pause après Budapest.",
       "story": [
-        "On l'appelle la « mer hongroise » : c'est le plus grand lac d'Europe centrale, entre plages animées et collines couvertes de vignes. L'été, tout le pays s'y retrouve. Commence par la presqu'île de Tihany, son abbaye perchée, ses champs de lavande et ses vues à couper le souffle sur le lac.",
-        "Sur la rive nord, les vignobles t'invitent à des dégustations autour de Badacsony, entre les rangs de vignes, avec le lac en contrebas. Puis termine au lac thermal de Hévíz, où l'on se baigne toute l'année dans une eau chaude. Un vrai délice."
+        "On l'appelle la « mer hongroise » : c'est le plus grand lac d'Europe centrale, avec ses stations balnéaires au sud et ses collines de vignes au nord. Commence par la presqu'île de Tihany. Son abbaye bénédictine, fondée en 1055, a laissé le plus ancien écrit conservé en langue hongroise. Le village a fait de la lavande sa spécialité, et la vue sur le lac est superbe.",
+        "Sur la rive nord, Badacsony, montagne volcanique, veille sur sa région viticole : on y déguste entre les rangs de vignes, le lac en contrebas. À Keszthely, le palais Festetics, baroque et agrandi au XIXe siècle, abrite un musée, une grande bibliothèque aristocratique et un parc à l'anglaise. Tout près, le lac thermal de Hévíz se couvre de nénuphars, et son eau reste chaude même en hiver : on s'y baigne toute l'année.",
+        "Loin des plages, grimpe aux ruines restaurées du château de Szigliget, forteresse du XIIIe siècle posée sur une colline volcanique, avec le lac en panorama. Le village était une île jusqu'en 1822. Puis descends sous Tapolca : sa grotte, presque entièrement remplie d'eau karstique, s'explore en petite barque."
       ],
-      "sleep": "Tihany ou Balatonfüred sur la rive nord, plus calmes et plus belles ; Siófok au sud pour la fête.",
+      "sleep": "À Balatonfüred, ancienne ville de bains de la rive nord, ou à Keszthely, près de Hévíz. Siófok, sur la rive sud, si tu viens pour ses grands clubs.",
       "see": [
         {
           "name": "La presqu'île de Tihany",
-          "note": "Une abbaye perchée, des champs de lavande et des vues à couper le souffle sur le lac."
+          "note": "Son abbaye bénédictine, fondée en 1055, a laissé le plus ancien écrit conservé en langue hongroise. Le village a fait de la lavande sa spécialité, et la vue sur le lac est superbe."
         },
         {
           "name": "Les vignobles de la rive nord",
-          "note": "Des dégustations autour de Badacsony, entre les rangs de vignes, avec le lac en contrebas."
+          "note": "Badacsony, montagne volcanique, est au cœur de sa région viticole. On y déguste entre les rangs de vignes, avec le lac en contrebas."
         },
         {
           "name": "Le lac thermal de Hévíz",
-          "note": "Ici, on se baigne toute l'année dans une eau chaude. Un vrai délice."
+          "note": "Près de Keszthely, le plus grand lac thermal d'Europe où l'on peut nager, couvert de nénuphars. Son eau reste chaude même en hiver : on s'y baigne toute l'année."
+        },
+        {
+          "name": "Le palais Festetics de Keszthely",
+          "note": "Un palais baroque agrandi au XIXe siècle, avec sa grande bibliothèque aristocratique et son parc à l'anglaise. Il abrite aujourd'hui un musée."
         }
       ],
-      "hidden": [],
-      "eat": "Le poisson du lac (fogas) et le vin blanc local, à savourer face à l'eau.",
-      "getAround": "Train et bus autour du lac, ferries entre les rives.",
-      "tip": "Sur la rive sud, l'eau est peu profonde : parfait si tu voyages avec des enfants.",
+      "hidden": [
+        {
+          "name": "Le château de Szigliget",
+          "note": "Sur une colline volcanique de la rive nord, les ruines restaurées d'une forteresse du XIIIe siècle, avec un panorama sur le lac. Szigliget était une île jusqu'en 1822."
+        },
+        {
+          "name": "La grotte-lac de Tapolca",
+          "note": "Sous le centre de Tapolca, tout près du lac, une grotte presque entièrement remplie d'eau karstique, que l'on explore en petite barque."
+        }
+      ],
+      "eat": "Le sandre du lac, le fogas en hongrois, et les vins de la rive nord, autour de Badacsony, à savourer face à l'eau.",
+      "getAround": "Toutes les villes principales du lac ont une gare. Un bac relie Tihany à Szántód, sur la rive sud, et un catamaran va de Badacsony à Fonyód.",
+      "tip": "Pour passer d'une rive à l'autre en voiture sans faire le tour du lac, prends le bac entre Tihany et Szántód.",
       "photo": {
         "src": "/images/destinations/hongrie/balaton.jpg",
         "alt": "Le lac Balaton vu de Balatonfüred",
@@ -251,6 +266,7 @@
     },
     {
       "slug": "eger",
+      "index": true,
       "name": "Eger",
       "nights": "1 à 2 nuits",
       "for": [
@@ -259,28 +275,42 @@
       ],
       "summary": "Une ville baroque aux maisons colorées, au pied d'une forteresse, célèbre pour son vin rouge, le « Sang de taureau ». Rien que le nom donne envie de trinquer.",
       "story": [
-        "Maisons colorées, façades baroques, une forteresse qui veille sur la ville, et un vin rouge au nom qui donne envie de trinquer : le « Sang de taureau ». Monte d'abord à la forteresse, symbole de la résistance hongroise face aux Ottomans.",
-        "Le grand moment d'Eger, c'est la vallée des Belles-Femmes : des dizaines de caves creusées dans la roche, où l'on passe de l'une à l'autre en dégustant. En ville, ne manque pas le minaret, le plus septentrional d'Europe, un vestige ottoman étonnant au cœur de la ville."
+        "Maisons colorées, façades baroques et un vin rouge au nom qui donne envie de trinquer : le « Sang de taureau ». Tout commence à la forteresse, où les défenseurs menés par István Dobó ont repoussé l'assaut ottoman de 1552. Elle veille toujours sur la ville et reste le symbole de la résistance hongroise.",
+        "Dans le centre, deux mondes se répondent. Le minaret, haut d'une quarantaine de mètres et élevé à la fin du XVIIe siècle, est le minaret ottoman le plus septentrional d'Europe encore debout. La basilique, deuxième plus grande église de Hongrie, déploie le style classique de József Hild. Le soir, file à la vallée des Belles-Femmes, aux portes de la ville : des dizaines de caves creusées dans la roche volcanique, où l'on passe de l'une à l'autre en dégustant.",
+        "Pour une curiosité moins connue, monte au sommet du Lycée, grand bâtiment du XVIIIe siècle : son musée d'astronomie garde son matériel d'origine, et une camera obscura projette l'image de la ville sur une table. Avec une journée de plus, pousse jusqu'à Szilvásvárad, à l'orée du parc national du Bükk, pour son haras de lipizzans, la vallée de la Szalajka et son petit train forestier."
       ],
-      "sleep": "Dans le centre historique.",
+      "sleep": "Dans le centre historique, un quartier baroque protégé, pour aller à pied de la forteresse à la basilique.",
       "see": [
         {
           "name": "La forteresse",
-          "note": "Le symbole de la résistance hongroise face aux Ottomans, qui veille sur la ville."
+          "note": "Ses défenseurs, menés par István Dobó, ont repoussé l'assaut ottoman de 1552. Elle reste le symbole de la résistance hongroise et veille sur la ville."
         },
         {
           "name": "La vallée des Belles-Femmes",
-          "note": "Des dizaines de caves creusées dans la roche, où l'on passe de l'une à l'autre en dégustant."
+          "note": "Aux portes de la ville, des dizaines de caves creusées dans la roche volcanique, où l'on passe de l'une à l'autre en dégustant."
         },
         {
           "name": "Le minaret",
-          "note": "Le plus septentrional d'Europe, un vestige ottoman étonnant au cœur de la ville."
+          "note": "Haut d'une quarantaine de mètres et élevé à la fin du XVIIe siècle, c'est le minaret ottoman le plus septentrional d'Europe encore debout."
+        },
+        {
+          "name": "La basilique",
+          "note": "La deuxième plus grande église de Hongrie, bâtie de 1831 à 1837 dans un style classique, sur les plans de József Hild."
         }
       ],
-      "hidden": [],
-      "eat": "Le Bikavér (Sang de taureau), à déguster dans la fraîcheur des caves.",
-      "getAround": "Train direct depuis Budapest, en 2 h environ.",
-      "tip": "Si tu as encore soif, Tokaj, l'autre grande région viticole, n'est qu'à environ 1 h 30 de route.",
+      "hidden": [
+        {
+          "name": "Le Lycée et sa camera obscura",
+          "note": "Ce grand bâtiment du XVIIIe siècle abrite un musée d'astronomie au matériel d'origine. Tout en haut, une camera obscura projette l'image de la ville sur une table."
+        },
+        {
+          "name": "Szilvásvárad",
+          "note": "À l'orée du parc national du Bükk, un village connu pour son haras de lipizzans, sa vallée de la Szalajka et son petit train forestier."
+        }
+      ],
+      "eat": "Le Bikavér, le « Sang de taureau d'Eger », un vin rouge à déguster dans la fraîcheur des caves de la vallée des Belles-Femmes.",
+      "getAround": "Des trains interrégionaux relient Budapest à Eger en 1 h 30 environ. Sur place, le centre baroque se parcourt à pied.",
+      "tip": "La gare principale est à environ 1,5 km du centre historique : prévois une petite marche à l'arrivée.",
       "photo": {
         "src": "/images/destinations/hongrie/eger.jpg",
         "alt": "La statue d'István Dobó et les maisons colorées d'Eger",
@@ -293,36 +323,51 @@
     },
     {
       "slug": "pecs",
+      "index": true,
       "name": "Pécs",
       "nights": "1 à 2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Une ville du sud au climat doux, où se mêlent héritages romain, ottoman et Art nouveau, jusqu'aux fresques dorées de sa cathédrale. Un joli mélange qu'on ne s'attendait pas à trouver.",
+      "summary": "Une ville du sud où se mêlent héritages romain, ottoman et Art nouveau, jusqu'aux chapelles peintes de sa cathédrale. Un joli mélange qu'on ne s'attendait pas à trouver.",
       "story": [
-        "Dans le sud, au climat doux, Pécs mêle les héritages romain, ottoman et Art nouveau, jusqu'aux fresques dorées de sa cathédrale. Un joli mélange qu'on ne s'attend pas à trouver. Sur la place Széchenyi, la mosquée-église en est le meilleur résumé : une mosquée ottomane devenue église, où deux histoires se rencontrent.",
-        "Remonte encore plus loin dans le temps avec la nécropole paléochrétienne, classée à l'Unesco, pour un voyage fascinant dans le passé de la ville. Puis change d'époque au quartier Zsolnay, l'ancienne manufacture de céramique devenue un lieu culturel plein de vie."
+        "Romain, ottoman, Art nouveau : Pécs empile les époques, jusqu'aux chapelles peintes de sa cathédrale. Sur la place Széchenyi, la mosquée-église résume tout. Le pacha Qasim l'a bâtie entre 1543 et 1546, elle est devenue église en 1702, et c'est l'une des plus grandes constructions ottomanes encore debout en Hongrie.",
+        "Remonte plus loin dans le temps à la nécropole paléochrétienne, classée à l'Unesco en 2000 : sous des chapelles et des mausolées, des chambres funéraires du IVe siècle peintes de scènes chrétiennes. La cathédrale, fondée au XIe siècle, a pris son visage néo-roman entre 1882 et 1891, avec des tours de 60 mètres et des chapelles peintes par Bertalan Székely et Károly Lotz. Change ensuite d'époque au quartier Zsolnay, bâti sur l'ancienne manufacture de céramique quand Pécs était capitale européenne de la culture, en 2010.",
+        "Moins attendue, la mosquée de Yakovali Hassan, du XVIIe siècle, est la seule de Hongrie à avoir gardé à la fois son minaret et sa fonction d'origine, avec une petite exposition sur l'époque ottomane. Et pour l'art optique, pousse la porte du musée Vasarely, ouvert en 1976 dans la maison natale de l'artiste grâce à un grand don de ses œuvres."
       ],
-      "sleep": "Autour de la place Széchenyi.",
+      "sleep": "Autour de la place Széchenyi, la grand-place, pour rayonner à pied entre la mosquée-église, la cathédrale et les musées.",
       "see": [
         {
           "name": "La mosquée-église de la place Széchenyi",
-          "note": "Une mosquée ottomane devenue église, où deux histoires se rencontrent."
+          "note": "Bâtie par le pacha Qasim entre 1543 et 1546, devenue église en 1702 : l'une des plus grandes constructions ottomanes encore debout en Hongrie."
         },
         {
           "name": "La nécropole paléochrétienne",
-          "note": "Classée à l'Unesco, pour un voyage fascinant dans le passé de la ville."
+          "note": "Des chambres funéraires du IVe siècle, peintes de scènes chrétiennes, sous des chapelles et des mausolées. Classée à l'Unesco en 2000."
         },
         {
           "name": "Le quartier Zsolnay",
-          "note": "L'ancienne manufacture de céramique, devenue un lieu culturel plein de vie."
+          "note": "Bâti sur l'ancienne manufacture de céramique Zsolnay quand Pécs était capitale européenne de la culture, en 2010. On y trouve théâtres et quartier universitaire."
+        },
+        {
+          "name": "La cathédrale",
+          "note": "Fondée au XIe siècle, rebâtie de 1882 à 1891 dans un style néo-roman, avec des tours de 60 mètres. Ses chapelles ont été peintes par Bertalan Székely et Károly Lotz."
         }
       ],
-      "hidden": [],
-      "eat": "Les vins de Villány, à 30 minutes.",
-      "getAround": "Train ou bus depuis Budapest.",
-      "tip": "C'est une ville étudiante : tu trouveras plein de terrasses et une vie culturelle animée.",
+      "hidden": [
+        {
+          "name": "La mosquée de Yakovali Hassan",
+          "note": "Du XVIIe siècle, c'est la seule mosquée ottomane de Hongrie qui a gardé à la fois son minaret et sa fonction d'origine. Elle abrite une petite exposition sur l'époque ottomane."
+        },
+        {
+          "name": "Le musée Vasarely",
+          "note": "Dans la maison natale de Victor Vasarely, figure de l'art optique, un musée ouvert en 1976 grâce à un grand don de ses œuvres."
+        }
+      ],
+      "eat": "Les rouges de Villány, région viticole de la même province de Baranya, connue pour ses assemblages de style bordelais.",
+      "getAround": "Le train relie Budapest à Pécs. Sur place, le centre historique se visite à pied, autour de la place Széchenyi.",
+      "tip": "La mosquée de Yakovali Hassan est un lieu de culte actif : elle ferme le lundi, et aussi pendant la prière du vendredi après-midi.",
       "photo": {
         "src": "/images/destinations/hongrie/pecs.jpg",
         "alt": "Les fresques dorées de la cathédrale de Pécs",
@@ -335,6 +380,7 @@
     },
     {
       "slug": "boucle-du-danube",
+      "index": true,
       "name": "La boucle du Danube (Szentendre, Visegrád, Esztergom)",
       "nights": "1 à 2 nuits",
       "for": [
@@ -343,29 +389,33 @@
       ],
       "summary": "Le Danube s'enroule entre des collines boisées, sous une forteresse royale et une immense basilique. La boucle du Danube, c'est l'escapade parfaite au nord de Budapest, en train ou en bateau.",
       "story": [
-        "Au nord de Budapest, le Danube s'enroule entre des collines boisées, sous une forteresse royale et une immense basilique. L'escapade se fait en train ou en bateau. Première halte à Szentendre, petite ville d'artistes au bord du fleuve, avec ses églises orthodoxes serbes et ses musées, dont la collection de céramiques Margit Kovács.",
-        "Plus loin, la citadelle de Visegrád, perchée sur une colline au-dessus du fleuve, domine la boucle. En contrebas, le palais royal du roi Matthias a été en partie reconstitué. Puis vient la basilique d'Esztergom, la plus grande église de Hongrie et siège de l'Église catholique du pays : grimpe jusqu'au dôme pour la vue sur la ville et le Danube.",
-        "Hors des sentiers les plus battus, le musée en plein air de Szentendre, le Skanzen, reconstitue la vie des villages et des villes hongroises du XVIIIe au XXe siècle, avec maisons, églises et ateliers. Et à Esztergom, traverse le pont Mária Valéria jusqu'à Štúrovo, en Slovaquie : une autre façon de voir la basilique, depuis l'autre rive."
+        "Au nord de Budapest, le Danube s'enroule entre des collines boisées, sous une forteresse royale et une immense basilique. L'escapade se fait en train ou en bateau. Première halte à Szentendre, ville d'artistes depuis le début du XXe siècle, avec ses églises orthodoxes serbes et ses musées, dont la collection de céramiques Margit Kovács.",
+        "La citadelle de Visegrád, perchée sur une colline au-dessus du fleuve, domine la boucle, et en contrebas, le palais royal du roi Matthias a été en partie reconstitué. Sur la rive est, Vác déroule son centre baroque, sa cathédrale inspirée de Saint-Pierre de Rome et le seul arc de triomphe de Hongrie. Puis vient la basilique d'Esztergom, la plus grande église du pays et siège de l'Église catholique hongroise : grimpe jusqu'au dôme pour la vue panoramique sur la ville.",
+        "Hors des sentiers les plus battus, le musée en plein air de Szentendre, le Skanzen, ouvert en 1967, fait revivre les modes de vie hongrois de la fin du XVIIIe au milieu du XXe siècle. Et à Esztergom, traverse le pont Mária Valéria jusqu'à Štúrovo, en Slovaquie : une autre façon de voir la basilique, depuis l'autre rive."
       ],
       "sleep": "À Szentendre, aux portes de Budapest, à Visegrád au cœur de la boucle, ou à Esztergom au pied de la basilique.",
       "see": [
         {
           "name": "Szentendre",
-          "note": "Une petite ville d'artistes au bord du Danube, avec ses églises orthodoxes serbes et ses musées, dont la collection de céramiques Margit Kovács."
+          "note": "Une ville d'artistes depuis le début du XXe siècle, au bord du Danube, avec ses églises orthodoxes serbes et ses musées, dont la collection de céramiques Margit Kovács."
         },
         {
           "name": "La citadelle de Visegrád",
           "note": "Perchée sur une colline au-dessus du fleuve, la forteresse domine la boucle. En bas, le palais royal du roi Matthias a été en partie reconstitué."
         },
         {
+          "name": "Vác",
+          "note": "Sur la rive est du Danube, un centre baroque, une cathédrale inspirée de Saint-Pierre de Rome et le seul arc de triomphe de Hongrie."
+        },
+        {
           "name": "La basilique d'Esztergom",
-          "note": "La plus grande église de Hongrie, siège de l'Église catholique du pays. Grimpe jusqu'au dôme pour la vue sur la ville et le Danube."
+          "note": "La plus grande église de Hongrie, siège de l'Église catholique du pays. Grimpe jusqu'au dôme pour la vue panoramique sur la ville."
         }
       ],
       "hidden": [
         {
           "name": "Le musée en plein air de Szentendre",
-          "note": "Le Skanzen reconstitue la vie des villages et des villes hongroises, du XVIIIe au XXe siècle, avec maisons, églises et ateliers."
+          "note": "Le Skanzen, ouvert en 1967, fait revivre les modes de vie hongrois de la fin du XVIIIe au milieu du XXe siècle."
         },
         {
           "name": "Le pont Mária Valéria",
@@ -373,7 +423,7 @@
         }
       ],
       "eat": "La halászlé, soupe de poissons de rivière bien rouge de paprika, et le lángos, beignet salé.",
-      "getAround": "Le HÉV, train de banlieue, relie Budapest à Szentendre. Des trains vont à Esztergom. À la belle saison, des bateaux remontent le Danube jusqu'à Visegrád et Esztergom.",
+      "getAround": "Le HÉV, train de banlieue, relie Budapest à Szentendre, et des trains vont jusqu'à Esztergom. À la belle saison, des bateaux remontent le Danube jusqu'à Visegrád et Esztergom.",
       "tip": "Les bateaux de la boucle ne circulent qu'à la belle saison : vérifie les horaires sur le site de Mahart avant de partir."
     }
   ],
