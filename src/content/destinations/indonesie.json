@@ -42,7 +42,7 @@
       "text": "Les pluies reviennent en novembre, surtout en fin de journée. En décembre, les vacances de fin d'année amènent beaucoup de monde à Bali malgré la météo. Janvier est le cœur de la saison : averses fortes, mer agitée, routes parfois coupées. Février reste pluvieux, mais calme et moins cher."
     }
   ],
-  "stepsIntro": "Huit étapes, de Bali à Sumatra : choisis-en quelques-unes selon ton temps, entre rizières, temples, volcans, îles et villages traditionnels.",
+  "stepsIntro": "Neuf étapes, de Bali à Sumatra : choisis-en quelques-unes selon ton temps, entre rizières, temples, volcans, îles et villages traditionnels.",
   "essentials": {
     "bestPeriod": "Mai à septembre",
     "languages": "Indonésien (anglais dans les zones touristiques)",
@@ -209,41 +209,51 @@
     },
     {
       "slug": "uluwatu",
+      "index": true,
       "name": "Uluwatu et le sud de Bali",
       "nights": "2 à 3 nuits",
       "for": [
         "experimentateur",
         "avantgardiste"
       ],
-      "summary": "Falaises, plages de surf et couchers de soleil spectaculaires sur la péninsule de Bukit. Ici, tes journées se terminent les yeux tournés vers l'horizon.",
+      "summary": "Falaises, plages de surf et couchers de soleil sur la péninsule de Bukit, le sud sec et rocailleux de Bali. Ici, tes journées se terminent les yeux tournés vers l'horizon.",
       "story": [
-        "Sur la péninsule de Bukit, les falaises, les plages de surf et les couchers de soleil spectaculaires décident du programme : tes journées se terminent les yeux tournés vers l'horizon. Le temple d'Uluwatu se perche au bord de la falaise, et la danse kecak s'y joue au coucher du soleil. Le combo parfait.",
-        "Au pied des falaises, les plages de Padang Padang et Bingin cachent des criques pour une baignade au calme. Pour une session de surf, des cours pour débutants t'attendent à Kuta ou Canggu : tomber fait partie du jeu, le plaisir de la première vague aussi. Et pour une journée d'aventure, file en bateau rapide vers Nusa Penida, une île sauvage aux falaises vertigineuses."
+        "Ici, Bali change de visage : la péninsule de Bukit, sèche et rocailleuse, aligne falaises, plages de surf et couchers de soleil. À sa pointe sud-ouest, le temple d'Uluwatu, temple de la mer, se tient au bord d'une falaise d'environ 70 m. Chaque soir, la danse kecak s'y joue face au soleil couchant. Surveille tes affaires : les macaques du temple sont de fameux chapardeurs.",
+        "En contrebas, la petite plage de Padang Padang se cache entre de hautes falaises, au bout d'un escalier, et son rouleau accueille chaque année une compétition de surf réputée. Pour tes propres vagues, Kuta attire les surfeurs depuis les années 1960, et Canggu reste l'un des rares spots de l'île adaptés au longboard. À Ungasan, le parc Garuda Wisnu Kencana dresse une statue géante de Vishnou sur l'oiseau Garuda : 121 m avec son socle, inaugurée en 2018.",
+        "Pour changer d'île, traverse le détroit de Badung jusqu'à Nusa Penida, vallonnée et plus sèche que Bali, avec ses plages comme Kelingking ou Crystal Bay et ses sites de plongée, dont Manta Point. Sa petite voisine, Nusa Lembongan, entourée de récifs et de sable blanc, se prête au surf, à la plongée et au snorkeling, et un pont suspendu la relie à Nusa Ceningan."
       ],
-      "sleep": "Autour d'Uluwatu ou de Bingin pour les plages, à Canggu pour l'ambiance et les cafés.",
+      "sleep": "Autour d'Uluwatu, sur la péninsule de Bukit, pour les plages et le temple, ou à Canggu, sur la côte sud-ouest, pour le surf.",
       "see": [
         {
           "name": "Le temple d'Uluwatu",
-          "note": "Perché au bord de la falaise, avec la danse kecak au coucher du soleil. Le combo parfait."
+          "note": "Un temple de la mer bâti au bord d'une falaise d'environ 70 m, à la pointe sud-ouest de la péninsule. Chaque soir, la danse kecak s'y joue face au coucher du soleil. Gare aux macaques chapardeurs."
         },
         {
-          "name": "Les plages de Padang Padang et Bingin",
-          "note": "Des criques au pied des falaises, pour une baignade au calme."
+          "name": "La plage de Padang Padang",
+          "note": "Une petite plage de sable blanc entre de hautes falaises, à laquelle on descend par un escalier. Son rouleau, le Padang Padang Left, accueille chaque année une compétition de surf réputée."
         },
         {
-          "name": "Une session de surf",
-          "note": "Des cours pour débutants à Kuta ou Canggu. Tomber fait partie du jeu, et le plaisir de la première vague aussi."
+          "name": "Le surf à Kuta et Canggu",
+          "note": "La plage de Kuta attire les surfeurs depuis les années 1960 pour ses vagues régulières. Plus au nord-ouest, Canggu est l'un des rares spots de l'île adaptés au longboard."
+        },
+        {
+          "name": "Le parc Garuda Wisnu Kencana",
+          "note": "À Ungasan, un parc dédié à Vishnou et à sa monture, l'oiseau Garuda. Sa statue géante, inaugurée en 2018, atteint 121 m avec son socle, et une scène y accueille aussi la danse kecak."
         }
       ],
       "hidden": [
         {
           "name": "Nusa Penida",
-          "note": "Une île sauvage aux falaises vertigineuses, à rejoindre en bateau rapide pour une journée d'aventure."
+          "note": "De l'autre côté du détroit de Badung, une île vallonnée au climat plus sec que Bali. Des plages comme Kelingking ou Crystal Bay, et des sites de plongée, dont Manta Point."
+        },
+        {
+          "name": "Nusa Lembongan",
+          "note": "Sa petite voisine, entourée de récifs coralliens et de plages de sable blanc, réputée pour le surf, la plongée et le snorkeling. Un pont suspendu la relie à Nusa Ceningan."
         }
       ],
-      "eat": "Des poissons grillés à Jimbaran, les pieds dans le sable.",
-      "getAround": "Chauffeur ou VTC. Le trafic dans le sud de Bali est souvent très dense.",
-      "tip": "Les courants sont forts sur beaucoup de plages : baigne-toi entre les drapeaux, toujours.",
+      "eat": "Les fruits de mer de Jimbaran, au nord de la péninsule : tu choisis ta pièce vivante sur l'étal, puis elle est grillée sur un feu de bourre de coco.",
+      "getAround": "Chauffeur ou VTC. Un bateau rapide relie Padang Padang à Canggu, et des speed-boats partent de Sanur pour Nusa Lembongan. Les routes ne sont pas sûres : évite le scooter, surtout de nuit.",
+      "tip": "Beaucoup de plages ne sont pas surveillées et les courants y sont très forts, parfois difficiles à repérer, prévient France Diplomatie : renseigne-toi avant chaque baignade.",
       "photo": {
         "src": "/images/destinations/indonesie/uluwatu.jpg",
         "alt": "Le temple d'Uluwatu au bord de la falaise, à Bali",
@@ -256,41 +266,51 @@
     },
     {
       "slug": "gili",
+      "index": true,
       "name": "Les îles Gili",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "experimentateur"
       ],
-      "summary": "Trois petites îles sans voitures au large de Lombok, où l'on nage avec les tortues dans une eau turquoise et où l'on vit au rythme de la plage. Le mode pause, enfin activé.",
+      "summary": "Trois petites îles sans voitures au large de Lombok, entourées de récifs où nagent les tortues. Le mode pause, enfin activé : on circule à pied, à vélo ou en charrette à cheval.",
       "story": [
-        "Au large de Lombok, trois petites îles sans voitures où l'on vit au rythme de la plage : le mode pause, enfin activé. Les tortues se montrent souvent juste au bord des plages, et il suffit d'un masque pour partir en snorkeling à leurs côtés, dans une eau turquoise. Magique.",
-        "À Gili Trawangan, une heure suffit pour faire le tour de l'île à vélo, cheveux au vent. Le soir, rejoins la côte ouest : le soleil plonge derrière le mont Agung et embrase le ciel. Et si l'envie de relief te prend, l'île voisine de Lombok, plus sauvage que Bali, réserve le volcan Rinjani aux sportives et aux sportifs."
+        "Au large de Lombok, trois petites îles où ni voitures ni motos ne circulent : on vit à pied, à vélo ou au pas d'une charrette à cheval. Le mode pause, enfin activé. Masque sur le nez, file vers la côte est de Gili Air : des tortues se montrent le long du récif corallien. Magique. Sur Gili Trawangan, la plus grande, 3 km sur 2, loue un vélo et fais le tour de l'île, cheveux au vent.",
+        "Gili Meno, la plus calme des trois, a des plages tout autour et un sanctuaire de tortues. Sous l'eau, 48 statues humaines disposées en cercle s'y découvrent en snorkeling. Les récifs attirent aussi les plongeurs : Shark Point, Manta Point et Simon's Reef sont les sites les plus connus, et au sud de Gili Air, l'épave d'un patrouilleur japonais repose à 45 m.",
+        "Pour une autre facette, grimpe sur la colline au sud de Trawangan, le seul relief notable des Gili : les bases des canons antiaériens japonais de la Seconde Guerre mondiale y subsistent au bout d'un tunnel. Sur l'île voisine de Lombok, le Rinjani, volcan actif, cache dans sa caldeira le lac bleu Segara Anak et des sources chaudes. Un trek exigeant, à faire avec un guide accrédité."
       ],
       "sleep": "Gili Trawangan pour la fête, Gili Air pour l'équilibre, Gili Meno pour le calme.",
       "see": [
         {
           "name": "Le snorkeling avec les tortues",
-          "note": "Elles se montrent souvent juste au bord des plages : il suffit d'un masque pour nager à leurs côtés. Magique."
+          "note": "Au large de la côte est de Gili Air, des tortues se montrent le long du récif corallien. Un masque suffit pour les observer. Magique."
         },
         {
-          "name": "Le tour de l'île à vélo",
-          "note": "À Gili Trawangan, une heure suffit pour boucler la boucle, cheveux au vent."
+          "name": "Le tour de Gili Trawangan à vélo",
+          "note": "Ni voitures ni motos sur la plus grande des trois îles, 3 km sur 2 : on loue un vélo pour en faire le tour, cheveux au vent."
         },
         {
-          "name": "Le coucher de soleil sur le mont Agung",
-          "note": "Depuis la côte ouest, le soleil plonge derrière le mont Agung et embrase le ciel."
+          "name": "Gili Meno et ses statues sous-marines",
+          "note": "La plus calme des trois, avec des plages tout autour et un sanctuaire de tortues. Sous l'eau, 48 statues humaines disposées en cercle se découvrent en snorkeling."
+        },
+        {
+          "name": "La plongée autour des Gili",
+          "note": "Récifs coralliens et vie marine foisonnante : Shark Point, Manta Point et Simon's Reef sont les sites les plus connus. Au sud de Gili Air, l'épave d'un patrouilleur japonais repose à 45 m."
         }
       ],
       "hidden": [
         {
-          "name": "Lombok",
-          "note": "L'île voisine, plus sauvage que Bali, avec le volcan Rinjani pour les sportives et les sportifs."
+          "name": "La colline de Gili Trawangan",
+          "note": "Le seul relief notable des Gili, au sud de Trawangan. L'occupant japonais y installa des canons antiaériens pendant la Seconde Guerre mondiale : leurs bases subsistent au bout d'un tunnel."
+        },
+        {
+          "name": "Lombok et le Rinjani",
+          "note": "Sur l'île voisine, le Rinjani, volcan actif, garde dans sa caldeira le lac bleu Segara Anak et des sources chaudes. Un trek exigeant, à faire avec un guide accrédité."
         }
       ],
-      "eat": "Le poisson grillé des marchés de nuit.",
-      "getAround": "À pied, à vélo ou en charrette à cheval (cidomo). Bateaux rapides depuis Bali.",
-      "tip": "Par mer forte, les bateaux rapides depuis Bali sont parfois annulés. Garde une journée de marge avant ton vol.",
+      "eat": "La cuisine de Lombok, l'île voisine : l'ayam taliwang, poulet grillé très épicé, servi avec le plecing kangkung, liseron d'eau au sambal.",
+      "getAround": "À pied, à vélo ou en cidomo, la petite charrette à cheval. Bateaux rapides depuis Padang Bai, Serangan ou Amed, à Bali, ou bateaux locaux depuis le port de Bangsal, à Lombok.",
+      "tip": "Des drogues sont parfois proposées ouvertement sur les îles : la loi indonésienne est extrêmement sévère, jusqu'à la peine de mort. Ne te laisse pas tenter.",
       "photo": {
         "src": "/images/destinations/indonesie/gili.jpg",
         "alt": "Bateaux sur l'eau turquoise de Gili Trawangan",
@@ -303,40 +323,50 @@
     },
     {
       "slug": "yogyakarta",
+      "index": true,
       "name": "Yogyakarta (Java)",
       "nights": "3 nuits",
       "for": [
         "technofluenceur",
         "avantgardiste"
       ],
-      "summary": "La capitale culturelle de Java, entre deux temples majeurs : Borobudur et ses stupas, Prambanan et ses tours élancées. Rien que ça, pour une étape qui marque.",
+      "summary": "Le cœur de la culture javanaise, autour du palais du sultan, entre deux temples classés par l'UNESCO : Borobudur et ses stupas, Prambanan et ses tours élancées. Rien que ça, pour une étape qui marque.",
       "story": [
-        "La capitale culturelle de Java se tient entre deux temples majeurs, de quoi faire une étape qui marque. Borobudur, le plus grand temple bouddhiste du monde, est hérissé de stupas ; l'accès au sommet est limité, alors réserve. Prambanan dresse ses temples hindous élancés, superbes quand le soleil se couche et dore leurs pierres.",
-        "En ville, le kraton, le palais du sultan, toujours habité, te fait sentir l'âme de Yogyakarta. Et pour une échappée, monte sur le plateau de Dieng, perché en altitude, avec ses lacs aux couleurs étonnantes et ses temples anciens."
+        "Ici bat le cœur de la culture javanaise, entre deux temples classés par l'UNESCO, de quoi faire une étape qui marque. Au nord-ouest de la ville, Borobudur, le plus grand temple bouddhiste du monde, date du IXe siècle : 72 bouddhas assis dans des stupas ajourés entourent son dôme central. La montée sur le temple est limitée, alors réserve.",
+        "À 17 km au nord-est, Prambanan rassemble des temples hindous du IXe siècle, dominés par celui de Shiva, haut de 47 m. Les soirs de pleine lune, le ballet du Ramayana s'y joue en plein air. En ville, le kraton, palais du sultan toujours habité par sa famille, abrite un musée d'objets royaux. Tout près, Taman Sari, l'ancien jardin royal surnommé le « château d'eau », garde son complexe de bains au milieu d'un quartier habité.",
+        "Pour prendre de la hauteur, monte sur le plateau de Dieng, le plus haut de Java, à plus de 2 100 m au fond d'une caldeira, entre temples hindous des VIIIe et IXe siècles, cratères actifs et lacs volcaniques. Plus près, Kotagede, première capitale du sultanat de Mataram au XVIe siècle, garde les vestiges du palais, la mosquée et le cimetière royaux, et ses artisans travaillent l'argent."
       ],
-      "sleep": "Près de la rue Malioboro ou du palais du sultan (kraton).",
+      "sleep": "Autour de la rue Malioboro, cœur du quartier touristique, ou près du palais du sultan (kraton).",
       "see": [
         {
           "name": "Borobudur",
-          "note": "Le plus grand temple bouddhiste du monde, hérissé de stupas. L'accès au sommet est limité, alors réserve."
+          "note": "Au nord-ouest de la ville, le plus grand temple bouddhiste du monde, du IXe siècle : 72 bouddhas assis dans des stupas ajourés entourent son dôme central. La montée sur le temple est limitée, alors réserve."
         },
         {
           "name": "Prambanan",
-          "note": "Des temples hindous élancés, superbes quand le soleil se couche et dore leurs pierres."
+          "note": "À 17 km au nord-est, des temples hindous du IXe siècle dominés par celui de Shiva, haut de 47 m. Les soirs de pleine lune, le ballet du Ramayana s'y joue en plein air."
         },
         {
           "name": "Le kraton",
-          "note": "Le palais du sultan, toujours habité, pour sentir l'âme de la ville."
+          "note": "Le palais du sultan de Yogyakarta, toujours habité par sa famille. Centre de la culture javanaise, il abrite un musée d'objets royaux."
+        },
+        {
+          "name": "Taman Sari",
+          "note": "L'ancien jardin royal du XVIIIe siècle, surnommé le « château d'eau ». Seul son complexe de bains est bien conservé, au milieu d'un quartier habité."
         }
       ],
       "hidden": [
         {
           "name": "Le plateau de Dieng",
-          "note": "Des lacs aux couleurs étonnantes et des temples anciens, perchés en altitude."
+          "note": "Le plus haut plateau de Java, à plus de 2 100 m, au fond d'une caldeira. Temples hindous des VIIIe et IXe siècles, cratères encore actifs et lacs volcaniques."
+        },
+        {
+          "name": "Kotagede",
+          "note": "Le quartier de la première capitale du sultanat de Mataram, au XVIe siècle : vestiges du palais, mosquée et cimetière royaux. Il est réputé pour son artisanat de l'argent."
         }
       ],
-      "eat": "Le gudeg, ragoût de jacquier et spécialité de la ville.",
-      "getAround": "VTC, becak (vélo-taxi) et train vers les autres villes de Java.",
+      "eat": "Le gudeg, jacquier vert mijoté avec sucre de palme et lait de coco, spécialité de la ville. Le soir, les lesehan, petits restaurants de rue en plein air, s'installent le long de Malioboro.",
+      "getAround": "Bus Trans Jogja en ville. La gare de Yogyakarta, au nord de Malioboro, dessert en train les autres villes de Java.",
       "tip": "Ajoute le volcan Bromo et le cratère Ijen, à l'est de Java, avant de rejoindre Bali par la route et le ferry.",
       "photo": {
         "src": "/images/destinations/indonesie/yogyakarta.jpg",
@@ -350,41 +380,51 @@
     },
     {
       "slug": "labuan-bajo",
+      "index": true,
       "name": "Labuan Bajo et Komodo",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "La porte d'entrée du parc national de Komodo : dragons, plage rose, baies sculptées et parmi les plus beaux fonds marins du monde. Un rêve d'aventurière.",
+      "summary": "La porte d'entrée du parc national de Komodo : dragons, îles volcaniques aux baies profondes et fonds marins d'une grande richesse. Un rêve d'aventure, au bout ouest de Flores.",
       "story": [
-        "Labuan Bajo est la porte d'entrée du parc national de Komodo, et le programme a de quoi faire rêver : dragons, plage rose, baies sculptées et parmi les plus beaux fonds marins du monde. Les dragons de Komodo se voient sur les îles de Komodo ou de Rinca, toujours avec un ranger, et face à eux, on garde ses distances.",
-        "Sur l'île de Padar, grimpe au lever du soleil jusqu'au point de vue sur trois baies : le réveil vaut largement le coup. La plage rose t'offre son sable rose sous les pieds et, selon la saison, du snorkeling avec les raies manta. Pour une autre facette, plus secrète, pars dans l'intérieur de Flores, entre rizières en toile d'araignée et villages traditionnels."
+        "Au bout ouest de Flores, Labuan Bajo ouvre la porte du parc national de Komodo, un rêve d'aventure. Le plus grand lézard du monde vit sur les îles de Komodo et de Rinca : à Rinca, moins fréquentée, des rangers t'accompagnent à pied pour observer les dragons. Ils attaquent parfois l'homme, alors garde tes distances. Entre les deux, l'île de Padar dresse ses collines volcaniques couvertes de savane autour de quatre baies profondes, aux plages blanches, grises ou roses.",
+        "Sous la surface, le parc appartient au Triangle de corail : raies manta, requins-baleines et poissons-lunes croisent autour de sites connus comme Manta Alley, Batu Bolong ou Castle Rock, où les courants sont parfois violents. Le soir, regarde vers l'île Kalong, dans la baie à l'est de Komodo : des milliers de roussettes s'envolent de ses mangroves et traversent le détroit vers Flores.",
+        "Pour une autre facette de Flores, rejoins Wae Rebo, à 1 200 m d'altitude : sept maisons coniques au toit de chaume, les mbaru niang, y forment un cercle, et l'UNESCO Asie-Pacifique a distingué le village en 2012. On y arrive par la route, puis par 4,5 km de sentier. Près de Ruteng, les rizières en toile d'araignée, les lingko, déploient leurs parcelles en coins autour d'un point central, selon le partage traditionnel des terres manggarai."
       ],
-      "sleep": "À Labuan Bajo, ou à bord d'un bateau pour une croisière de 2 ou 3 jours.",
+      "sleep": "À Labuan Bajo, petite ville qui se traverse à pied, ou à bord d'un bateau : croisières de plongée ou traversées de plusieurs jours depuis Lombok.",
       "see": [
         {
           "name": "Les dragons de Komodo",
-          "note": "Sur les îles de Komodo ou de Rinca, toujours avec un ranger. Face à eux, on garde ses distances."
+          "note": "Le plus grand lézard du monde vit sur les îles de Komodo et de Rinca. À Rinca, moins fréquentée, des rangers t'accompagnent à pied pour les observer. Ils attaquent parfois l'homme : garde tes distances."
         },
         {
           "name": "L'île de Padar",
-          "note": "Grimpe au lever du soleil jusqu'au point de vue sur trois baies. Le réveil vaut largement le coup."
+          "note": "Entre Komodo et Rinca, des collines volcaniques escarpées couvertes de savane, qui découpent quatre baies profondes. Leurs plages sont blanches, grises ou roses."
         },
         {
-          "name": "La plage rose",
-          "note": "Le sable rose sous les pieds et, selon la saison, du snorkeling avec les raies manta."
+          "name": "La plongée dans le parc",
+          "note": "Le parc fait partie du Triangle de corail : raies manta, requins-baleines, poissons-lunes. Manta Alley, Batu Bolong ou Castle Rock comptent parmi les sites connus, mais les courants y sont parfois violents."
+        },
+        {
+          "name": "L'île Kalong",
+          "note": "Chaque soir, dans la baie à l'est de Komodo, des milliers de roussettes s'envolent des mangroves de cette petite île et traversent le détroit vers Flores."
         }
       ],
       "hidden": [
         {
-          "name": "L'intérieur de Flores",
-          "note": "Des rizières en toile d'araignée et des villages traditionnels. Une autre facette de l'île, plus secrète."
+          "name": "Le village de Wae Rebo",
+          "note": "À 1 200 m d'altitude, sept maisons coniques au toit de chaume, les mbaru niang, disposées en cercle. Distingué par l'UNESCO Asie-Pacifique en 2012, il se rejoint par la route puis 4,5 km de sentier."
+        },
+        {
+          "name": "Les rizières en toile d'araignée",
+          "note": "Près de Ruteng, dans l'intérieur de Flores, les lingko : des parcelles en forme de coins qui rayonnent d'un point central, selon le partage traditionnel des terres manggarai."
         }
       ],
-      "eat": "Le marché aux poissons du soir à Labuan Bajo.",
-      "getAround": "Vol depuis Bali, puis bateau. Choisis un opérateur sérieux, avec gilets de sauvetage.",
-      "tip": "Les droits d'entrée du parc ont augmenté ces dernières années. Vérifie le tarif en vigueur avant de réserver.",
+      "eat": "Le poisson de ce port de pêche, qui doit son nom à son port et au peuple bajo installé sur la côte.",
+      "getAround": "Vol depuis Bali (Denpasar) ou Jakarta jusqu'à l'aéroport de Komodo, puis bateau. Choisis un opérateur sérieux, avec gilets de sauvetage : un bateau de touristes a déjà sombré dans le parc.",
+      "tip": "Entre Komodo et Rinca, les courants comptent parmi les plus forts du monde. En plongée comme en snorkeling, ne pars qu'avec un guide expérimenté.",
       "photo": {
         "src": "/images/destinations/indonesie/labuan-bajo.jpg",
         "alt": "Les baies de l'île de Padar, dans le parc national de Komodo",
@@ -397,6 +437,7 @@
     },
     {
       "slug": "bromo-ijen",
+      "index": true,
       "name": "Les volcans de Java Est (Bromo, Ijen)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -405,8 +446,8 @@
       ],
       "summary": "Une mer de sable au fond d'une caldeira, un volcan qui fume, puis un lac turquoise au creux d'un cratère. Sur la route entre Yogyakarta et Bali, c'est l'étape volcanique du voyage.",
       "story": [
-        "Sur la route entre Yogyakarta et Bali, voici l'étape volcanique du voyage. Le mont Bromo, volcan actif, se dresse dans une mer de sable au fond d'une caldeira, une plaine protégée depuis 1919, qu'on rejoint à pied ou en jeep depuis Cemoro Lawang. Le belvédère du Penanjakan offre le point de vue le plus prisé sur tout le massif du Tengger, avec le Semeru, plus haut sommet de Java, dans le paysage.",
-        "Autre ambiance au cratère de l'Ijen : un lac acide turquoise au fond du cratère et des flammes bleues nées du gaz soufré, à découvrir lors de randonnées qui partent en pleine nuit.",
+        "Une mer de sable au fond d'une caldeira, un volcan qui fume, un lac turquoise au creux d'un cratère : sur la route entre Yogyakarta et Bali, voici l'étape volcanique du voyage. Le mont Bromo, volcan actif, se dresse au milieu de cette plaine de sable protégée depuis 1919, qu'on rejoint à pied ou en jeep depuis Cemoro Lawang. Juste à l'ouest, le mont Batok, cône éteint couvert de casuarinas, lui vole souvent la vedette : depuis les belvédères du nord, on le prend pour le Bromo.",
+        "Le belvédère du Penanjakan offre le point de vue le plus prisé sur tout le massif du Tengger, avec le Semeru, plus haut sommet de Java, dans le paysage. Autre ambiance au cratère de l'Ijen, où les randonnées partent en pleine nuit : un lac acide turquoise d'un kilomètre de large, des flammes bleues nées du gaz soufré, et des mineurs qui remontent le soufre à la main.",
         "Au milieu de la mer de sable, Pura Luhur Poten, le temple hindou des Tenggerais, est bâti en pierres volcaniques noires. Et à la pointe nord-est de Java, le parc national de Baluran déploie une savane où vivent des bantengs, ces bœufs sauvages menacés, et des paons verts."
       ],
       "sleep": "À Cemoro Lawang, le village d'où l'on part vers le Bromo, puis à Banyuwangi, au pied du plateau de l'Ijen.",
@@ -421,7 +462,11 @@
         },
         {
           "name": "Le cratère de l'Ijen",
-          "note": "Un lac acide turquoise au fond du cratère, et des flammes bleues nées du gaz soufré. Les randonnées partent en pleine nuit."
+          "note": "Un lac acide turquoise d'un kilomètre de large au fond du cratère, et des flammes bleues nées du gaz soufré. Les randonnées partent en pleine nuit, et des mineurs remontent le soufre à la main."
+        },
+        {
+          "name": "Le mont Batok",
+          "note": "Un cône volcanique éteint, couvert de casuarinas, posé dans la caldeira à l'ouest du Bromo. Depuis les belvédères du nord, on le prend souvent pour le Bromo lui-même."
         }
       ],
       "hidden": [
@@ -436,21 +481,22 @@
       ],
       "eat": "Le rawon, la soupe de bœuf de Java Est, noircie par la noix de keluak.",
       "getAround": "Chauffeur ou jeep pour les volcans, train jusqu'à Banyuwangi, puis ferry de Ketapang à Gilimanuk pour rejoindre Bali.",
-      "tip": "Le Bromo et l'Ijen sont actifs : vérifie leur niveau d'alerte avant de monter. Au bord de l'Ijen, les gaz soufrés irritent les voies respiratoires."
+      "tip": "Le Bromo et l'Ijen sont actifs : vérifie leur niveau d'alerte avant de monter, et randonne avec un guide accrédité, comme le demande France Diplomatie."
     },
     {
       "slug": "pays-toraja",
+      "index": true,
       "name": "Le pays Toraja (Sulawesi)",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des maisons tongkonan aux toits en forme de bateau, des tombeaux creusés dans les falaises et des funérailles qui réunissent des centaines de personnes. Une plongée culturelle intense, loin du duo Bali-Java.",
+      "summary": "Des maisons tongkonan aux toits en forme de bateau, des tombeaux creusés dans les falaises et des funérailles qui peuvent réunir des milliers de personnes. Une plongée culturelle intense, loin du duo Bali-Java.",
       "story": [
-        "Loin du duo Bali-Java, Sulawesi t'offre une plongée culturelle intense, entre maisons tongkonan aux toits en forme de bateau et tombeaux creusés dans les falaises. Au sud de Rantepao, le village de Ke'te' Kesu' aligne ses grands tongkonan, ses greniers à riz et une grotte funéraire. Aux tombeaux de Lemo, le cimetière est creusé dans la falaise, et les tau tau, effigies de bois des défunts, regardent la vallée.",
-        "Les funérailles toraja sont au cœur de la vie sociale : des cérémonies de plusieurs jours, qui réunissent des centaines de personnes et sont parfois organisées des mois après le décès.",
-        "À Kambira, les tombes d'enfants rappellent une pratique ancienne des Toraja : les nourrissons y étaient inhumés dans le creux d'arbres vivants. Au nord de Rantepao, Pallawa montre un tongkonan orné de cornes de buffle."
+        "Loin du duo Bali-Java, Sulawesi t'offre une plongée culturelle intense, entre maisons tongkonan aux toits en forme de bateau et tombeaux creusés dans les falaises. Au sud de Rantepao, le village de Ke'te' Kesu' aligne ses grands tongkonan, ses greniers à riz et une grotte funéraire. Aux tombeaux de Lemo, le cimetière perché dans la falaise, surnommé la demeure des esprits, on change les vêtements des défunts lors de la cérémonie du Ma' Nene.",
+        "Les funérailles toraja sont au cœur de la vie sociale : des cérémonies de plusieurs jours, organisées parfois des semaines, des mois, voire des années après le décès, le temps de réunir les fonds. Celles des nobles rassemblent des milliers de personnes. Le tongkonan de Buntu Kalando, d'où les rois de Sangalla' gouvernaient leur royaume, abrite aujourd'hui un musée d'objets préhistoriques et de reliques royales.",
+        "À Kambira, les tombes d'enfants rappellent une pratique ancienne : les nourrissons morts avant d'avoir leurs dents étaient placés dans le creux d'un arbre vivant. À une douzaine de kilomètres au nord de Rantepao, Pallawa montre un tongkonan orné de cornes de buffle, parmi les bambous, au sommet d'une colline."
       ],
       "sleep": "À Rantepao, le centre culturel du pays Toraja et le point de départ des visites.",
       "see": [
@@ -460,29 +506,34 @@
         },
         {
           "name": "Les tombeaux de Lemo",
-          "note": "Un cimetière creusé dans la falaise, où les tau tau, effigies de bois des défunts, regardent la vallée."
+          "note": "Un cimetière dans la falaise, surnommé la demeure des esprits. Lors de la cérémonie du Ma' Nene, on y change les vêtements des défunts."
         },
         {
           "name": "Les funérailles toraja",
-          "note": "Des cérémonies de plusieurs jours, organisées parfois des mois après le décès, au cœur de la vie sociale toraja."
+          "note": "Des cérémonies de plusieurs jours, parfois des semaines, des mois ou des années après le décès, le temps de réunir les fonds. Celles des nobles rassemblent des milliers de personnes."
+        },
+        {
+          "name": "Le tongkonan de Buntu Kalando",
+          "note": "La maison des rois de Sangalla', d'où se gouvernait leur royaume. Elle abrite aujourd'hui un musée d'objets préhistoriques et de reliques royales."
         }
       ],
       "hidden": [
         {
           "name": "Les tombes d'enfants de Kambira",
-          "note": "Les nourrissons y étaient inhumés dans le creux d'arbres vivants, une pratique ancienne des Toraja."
+          "note": "Les nourrissons morts avant d'avoir leurs dents y étaient placés dans le creux d'un arbre vivant, une pratique ancienne des Toraja."
         },
         {
           "name": "Pallawa",
-          "note": "Un tongkonan orné de cornes de buffle, au nord de Rantepao."
+          "note": "Un tongkonan orné de cornes de buffle, parmi les bambous au sommet d'une colline, à une douzaine de kilomètres au nord de Rantepao."
         }
       ],
-      "eat": "Le pa'piong, viande grillée enveloppée de feuilles de bananier, et le café arabica des hautes terres de Toraja, réputé bien au-delà de l'Indonésie.",
-      "getAround": "Par la route depuis Makassar, à environ trois cents kilomètres, ou en vol depuis Makassar. Sur place, voiture avec chauffeur et guide local pour les villages.",
+      "eat": "Le café de Toraja, cultivé dans les hautes terres, qui a retrouvé une solide réputation de qualité dans le monde du café de spécialité.",
+      "getAround": "Par la route depuis Makassar, à environ trois cents kilomètres au sud, ou en vol depuis Makassar jusqu'à l'aéroport de Toraja. Sur place, voiture avec chauffeur et guide local pour les villages.",
       "tip": "Les funérailles sont des moments de deuil : n'y va qu'avec un guide local, en tenue sobre, et demande toujours avant de photographier."
     },
     {
       "slug": "lac-toba",
+      "index": true,
       "name": "Le lac Toba (Sumatra)",
       "nights": "3 nuits",
       "for": [
@@ -492,7 +543,8 @@
       "summary": "Le plus grand lac volcanique du monde, avec l'île de Samosir en son centre et les maisons batak aux toits recourbés. Une parenthèse au calme dans le nord de Sumatra, au pays des Batak Toba.",
       "story": [
         "Dans le nord de Sumatra, au pays des Batak Toba, voici le plus grand lac volcanique du monde, une parenthèse au calme. En son centre, l'île de Samosir est née de la remontée du fond de la caldeira ; Tuktuk y concentre les hébergements, reliés en ferry à Parapat. Sur l'île, nombre de maisons batak traditionnelles se dressent encore, avec leurs toits recourbés vers le ciel et leurs façades colorées.",
-        "Tout au nord de la caldeira, près de Tongging, la cascade de Sipisopiso plonge vers le lac depuis le plateau karo, et un belvédère offre la vue sur la chute et le lac. Au cœur de Samosir, le petit lac Sidihoni réserve une curiosité : un lac sur une île, elle-même au milieu d'un lac."
+        "Samosir garde aussi les sigale-gale, marionnettes de bois articulées qui dansaient lors des funérailles des personnes mortes sans enfants : leur danse est devenue l'une des attractions de l'île. Tout au nord de la caldeira, près de Tongging, la cascade de Sipisopiso jaillit d'une grotte de la paroi et plonge d'environ 120 m vers le lac, et un belvédère embrasse la chute et le lac.",
+        "Au cœur de Samosir, le petit lac Sidihoni réserve une curiosité : un lac sur une île, elle-même au milieu d'un lac. Et sur la bordure sud-ouest de la caldeira, le Pusuk Buhit, petit cône volcanique, est né après la grande éruption qui a formé le lac."
       ],
       "sleep": "À Tuktuk, sur Samosir, où se concentrent les hébergements, ou à Parapat, sur la rive, pour être près des ferries.",
       "see": [
@@ -506,18 +558,26 @@
         },
         {
           "name": "La cascade de Sipisopiso",
-          "note": "Tout au nord de la caldeira, près de Tongging, elle plonge vers le lac depuis le plateau karo. Un belvédère offre la vue sur la chute et le lac."
+          "note": "Tout au nord de la caldeira, près de Tongging, elle jaillit d'une grotte de la paroi et plonge d'environ 120 m vers le lac. Un belvédère offre la vue sur la chute et le lac."
+        },
+        {
+          "name": "Les marionnettes sigale-gale",
+          "note": "Sur Samosir, ces marionnettes de bois articulées dansaient lors des funérailles des personnes mortes sans enfants. Leur danse est devenue l'une des attractions de l'île."
         }
       ],
       "hidden": [
         {
           "name": "Le lac Sidihoni",
           "note": "Un petit lac au cœur de Samosir, elle-même au milieu du lac Toba : un lac sur une île dans un lac."
+        },
+        {
+          "name": "Le Pusuk Buhit",
+          "note": "Un petit cône volcanique né sur la bordure sud-ouest de la caldeira, après la grande éruption qui a formé le lac."
         }
       ],
-      "eat": "La cuisine batak : la carpe arsik, relevée de curcuma et d'andaliman, le « poivre batak », et le saksang, porc mijoté.",
-      "getAround": "Vol vers Medan ou l'aéroport de Silangit, puis la route jusqu'à Parapat et le ferry pour Samosir.",
-      "tip": "Ne monte jamais sur un bateau surchargé et renonce par gros temps : un naufrage meurtrier, dû à la surcharge et au mauvais temps, a eu lieu sur le lac."
+      "eat": "La cuisine batak : l'arsik, carpe relevée de curcuma, de gingembre et d'andaliman, cousin du poivre du Sichuan, et le saksang, porc haché mijoté dans son sang avec lait de coco et épices.",
+      "getAround": "Vol vers Medan, à environ 170 km de Parapat par la route, ou vers l'aéroport Sisingamangaraja XII, à 76 km. Puis le ferry de Parapat pour Samosir.",
+      "tip": "Ne monte jamais sur un bateau surchargé et renonce par gros temps : en 2018, le naufrage d'un ferry irrégulier, surchargé et sorti par mauvais temps, a fait 167 morts sur le lac."
     },
     {
       "slug": "jakarta",

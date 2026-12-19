@@ -210,36 +210,51 @@
     },
     {
       "slug": "galway",
+      "index": true,
       "name": "Galway",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "La ville la plus festive de l'ouest : colorée, musicale et étudiante, avec ses maisons peintes au bord de la baie. Le soir, ça chante à tous les coins de rue.",
+      "summary": "Rues piétonnes, musiciens de rue et pubs où résonne la musique traditionnelle : Galway vit au bord de sa baie. C'est aussi la porte des îles d'Aran et du Connemara.",
       "story": [
-        "La ville la plus festive de l'ouest est colorée, musicale et étudiante, avec ses maisons peintes au bord de la baie. Le soir, ça chante à tous les coins de rue, surtout dans le Latin Quarter : dans ses rues piétonnes, on passe d'un musicien de rue à l'autre, avant de filer au pub.",
-        "Pour prendre l'air, la promenade de Salthill longe la baie de Galway, l'air marin en prime. Et si tu as une journée devant toi, embarque en ferry pour les îles d'Aran, leurs murets de pierre à perte de vue et leurs forts préhistoriques face à l'océan."
+        "Rues piétonnes, musiciens de rue et pubs où résonne la musique traditionnelle : Galway vit au bord de sa baie. Commence par Shop Street, la grande rue piétonne bordée de vieux immeubles de brique, où se succèdent artistes et musiciens. Au passage, Lynch's Castle, maison forte du XVIe siècle, garde sa façade. Au bord de la Corrib, l'arche espagnole est un vestige des remparts, et juste derrière, le musée de la ville raconte Galway et l'art irlandais du XXe siècle.",
+        "Pour prendre l'air, suis le « Prom » de Salthill, 2 km de promenade face à la baie, jusqu'au plongeoir de Blackrock, d'où l'on saute dans la mer le jour de Noël. Et garde une journée pour les îles d'Aran, à l'entrée de la baie, où l'on parle surtout irlandais : murets de pierre à perte de vue et forts préhistoriques, dont Dún Aonghasa, au bord d'une falaise de 100 m.",
+        "Juste en face de l'arche espagnole, là où la Corrib rejoint la baie, le Claddagh fut un village de pêcheurs. C'est ici qu'est née la bague de Claddagh, deux mains tenant un cœur couronné. Autre visite, la cathédrale de Galway, bâtie de 1958 à 1965 sur le site de l'ancienne prison, passe pour la dernière grande cathédrale de pierre construite en Europe."
       ],
-      "sleep": "Dans le Latin Quarter, au cœur de l'ambiance.",
+      "sleep": "Dans le centre, autour d'Eyre Square et de Shop Street, pour tout faire à pied. La gare est juste à côté de la place.",
       "see": [
         {
-          "name": "Le Latin Quarter",
-          "note": "Des rues piétonnes où l'on passe d'un musicien de rue à l'autre, avant de filer au pub."
+          "name": "Shop Street",
+          "note": "La grande rue piétonne, bordée de vieux immeubles de brique et de pubs, où se succèdent artistes et musiciens de rue. Au passage, Lynch's Castle, maison forte du XVIe siècle."
         },
         {
           "name": "La promenade de Salthill",
-          "note": "Une balade le long de la baie de Galway, l'air marin en prime."
+          "note": "Le « Prom », 2 km de promenade face à la baie de Galway. Au bout, le plongeoir de Blackrock, d'où l'on saute dans la mer le jour de Noël."
         },
         {
           "name": "Les îles d'Aran",
-          "note": "En ferry, pour leurs murets de pierre à perte de vue et leurs forts préhistoriques face à l'océan."
+          "note": "Trois îles à l'entrée de la baie, où l'on parle surtout irlandais. Murets de pierre à perte de vue et forts préhistoriques, dont Dún Aonghasa, au bord d'une falaise de 100 m."
+        },
+        {
+          "name": "L'arche espagnole et le musée de la ville",
+          "note": "Un vestige des remparts du XVIe siècle, au bord de la Corrib. Juste derrière, le musée de la ville raconte le patrimoine de Galway et l'art irlandais du XXe siècle."
         }
       ],
-      "hidden": [],
-      "eat": "Les huîtres de la baie de Galway et un chowder bien chaud.",
-      "getAround": "À pied ; bus et train depuis Dublin (2 h 30).",
-      "tip": "En juillet, le festival des arts remplit la ville : réserve tôt.",
+      "hidden": [
+        {
+          "name": "Le Claddagh",
+          "note": "L'ancien village de pêcheurs, juste en face de l'arche espagnole, là où la Corrib rejoint la baie. C'est ici qu'est née la bague de Claddagh, deux mains tenant un cœur couronné."
+        },
+        {
+          "name": "La cathédrale de Galway",
+          "note": "Bâtie de 1958 à 1965 sur le site de l'ancienne prison, elle passe pour la dernière grande cathédrale de pierre construite en Europe. Dôme et piliers d'inspiration Renaissance."
+        }
+      ],
+      "eat": "Les huîtres de la baie de Galway, à l'honneur chaque septembre lors du festival international de l'huître.",
+      "getAround": "À pied dans le centre. Train depuis Dublin Heuston, en un peu moins de 3 h, et bus. Pour Aran, ferry toute l'année depuis Rossaveal, relié à Galway par un bus.",
+      "tip": "En juillet, le festival du film et le festival des arts remplissent la ville : réserve tôt.",
       "photo": {
         "src": "/images/destinations/irlande/galway.jpg",
         "alt": "Les maisons colorées du Long Walk au bord de la baie, à Galway",
@@ -252,40 +267,50 @@
     },
     {
       "slug": "connemara",
+      "index": true,
       "name": "Le Connemara",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Des tourbières, des lacs et des montagnes nues : les paysages les plus sauvages d'Irlande. Ici, on roule lentement pour tout savourer, et c'est tant mieux.",
+      "summary": "Des montagnes, des tourbières, des lacs et un fjord : le Connemara, c'est l'ouest irlandais à l'état brut, et la plus grande région gaélophone du pays. Ici, on roule lentement pour tout savourer.",
       "story": [
-        "Tourbières, lacs et montagnes nues : voici les paysages les plus sauvages d'Irlande, et on y roule lentement pour tout savourer. L'abbaye de Kylemore se pose au bord de son lac, avec un jardin victorien où l'on flâne avec bonheur. Dans le parc national du Connemara, grimpe le Diamond Hill pour embrasser du regard lacs et tourbières.",
-        "Près de Clifden, la Sky Road dessine une boucle panoramique au-dessus de l'océan : garde l'appareil photo à portée de main. Et pour une parenthèse hors du temps, prends le ferry vers Inishbofin, une petite île paisible."
+        "Montagnes, tourbières, lacs et fjord : le Connemara, c'est l'ouest irlandais à l'état brut, et la plus grande région gaélophone du pays. On y roule lentement pour tout savourer. L'abbaye de Kylemore occupe un château de 1868, où des bénédictines chassées d'Ypres par la guerre se sont installées en 1920 ; ses grands jardins victoriens clos se visitent.",
+        "Le parc national du Connemara réunit 2 000 ha de montagnes, de tourbières, de landes et de forêts, semés de tombes mégalithiques : depuis l'entrée, près de Letterfrack, des sentiers balisés grimpent sur le Diamond Hill. Près de Clifden, la Sky Road file sur 11 km au-dessus des baies et monte à plus de 150 m, face à l'Atlantique et aux îles. Au nord de la région, Killary Harbour, fjord de 16 km entre Galway et Mayo, se découvre en catamaran d'avril à mi-octobre.",
+        "Pour une parenthèse hors du temps, prends le ferry de Cleggan vers Inishbofin, petite île à 8 km de la côte, où vivent phoques et râles des genêts autour des ruines d'un fort en étoile. Et à 6 km au sud de Clifden, la tourbière de Derrygimlagh garde le souvenir d'Alcock et Brown : leur avion, premier vol transatlantique sans escale, s'y est posé en catastrophe en 1919, près de la station radio de Marconi."
       ],
-      "sleep": "À Clifden ou dans un B&B isolé, au calme absolu.",
+      "sleep": "À Clifden, la « capitale du Connemara », ou dans un B&B isolé, au calme.",
       "see": [
         {
           "name": "L'abbaye de Kylemore",
-          "note": "Posée au bord de son lac, avec un jardin victorien où l'on flâne avec bonheur."
+          "note": "Un château bâti en 1868, devenu abbaye en 1920 quand des bénédictines chassées d'Ypres par la guerre s'y installent. Ses grands jardins victoriens clos se visitent."
         },
         {
           "name": "Le parc national du Connemara",
-          "note": "Pour grimper le Diamond Hill et embrasser du regard lacs et tourbières."
+          "note": "2 000 ha de montagnes, de tourbières, de landes et de forêts, avec des tombes mégalithiques. Depuis l'entrée, près de Letterfrack, des sentiers balisés grimpent sur le Diamond Hill."
         },
         {
           "name": "La Sky Road",
-          "note": "Une boucle panoramique au-dessus de l'océan, près de Clifden. Garde l'appareil photo à portée de main."
+          "note": "11 km de route le long des baies de Clifden et de Streamstown, qui monte à plus de 150 m : vue sur l'Atlantique, les ruines du château de Clifden et les îles."
+        },
+        {
+          "name": "Killary Harbour",
+          "note": "Un fjord de 16 km entre Galway et Mayo, dominé au nord par le Mweelrea, plus haut sommet du Connacht. D'avril à mi-octobre, un catamaran le parcourt."
         }
       ],
       "hidden": [
         {
           "name": "Inishbofin",
-          "note": "Une petite île paisible, à rejoindre en ferry pour une parenthèse hors du temps."
+          "note": "Une petite île à 8 km de la côte, à rejoindre en ferry depuis Cleggan. Phoques, râles des genêts et ruines d'un fort en étoile, dit « caserne de Cromwell »."
+        },
+        {
+          "name": "La tourbière de Derrygimlagh",
+          "note": "À 6 km au sud de Clifden, la tourbière où s'est posé en catastrophe, en 1919, le premier vol transatlantique sans escale, d'Alcock et Brown, près de l'ancienne station radio de Marconi."
         }
       ],
-      "eat": "L'agneau du Connemara.",
-      "getAround": "Voiture conseillée ; routes étroites.",
+      "eat": "Les moules du fjord de Killary, élevées sur des radeaux.",
+      "getAround": "Voiture conseillée : la N59 relie Galway à Clifden et contourne les Twelve Bens. Ferry depuis Cleggan pour Inishbofin.",
       "tip": "Tends l'oreille : dans certains villages, on parle encore gaélique au quotidien.",
       "photo": {
         "src": "/images/destinations/irlande/connemara.jpg",
@@ -299,6 +324,7 @@
     },
     {
       "slug": "moher",
+      "index": true,
       "name": "Les falaises de Moher et le Burren",
       "nights": "1 nuit",
       "for": [
@@ -306,28 +332,42 @@
       ],
       "summary": "Des falaises de plus de 200 m qui plongent dans l'Atlantique, et un plateau calcaire aux airs lunaires. Garde ton manteau : le spectacle se mérite, et il le vaut bien.",
       "story": [
-        "Des falaises de plus de 200 m qui plongent dans l'Atlantique, et un plateau calcaire aux airs lunaires : le spectacle se mérite, et il le vaut bien. Pour les falaises de Moher, prends le sentier côtier depuis Doolin tôt le matin, et laisse-les se dévoiler pas à pas.",
-        "Dans le Burren, les dalles calcaires s'étendent à perte de vue, avec le dolmen de Poulnabrone dressé au milieu. Le soir, retour à Doolin, village réputé pour sa musique traditionnelle : ses pubs accueillent des sessions de musique, une pinte à la main. On y passerait la nuit."
+        "Des falaises de plus de 200 m qui plongent dans l'Atlantique, et un plateau calcaire aux airs lunaires : le spectacle se mérite, et il le vaut bien. Les falaises de Moher culminent à 214 m près de la tour O'Brien ; prends le sentier côtier officiel depuis Doolin et laisse-les se dévoiler pas à pas. Par temps clair, les îles d'Aran se dessinent au large, et des macareux nichent sur les parois.",
+        "Dans le Burren, les dalles calcaires s'étendent à perte de vue, et plus de 70 % des espèces de fleurs d'Irlande y poussent : fin mai, gentianes et dryades sont en pleine floraison. Sur l'un de ses points les plus hauts, le dolmen de Poulnabrone, élevé au néolithique, pose une lourde dalle sur trois pierres dressées. Le soir, retour à Doolin, réputé pour la musique traditionnelle jouée chaque soir dans ses pubs. C'est aussi de son port que partent les bateaux pour Aran.",
+        "Sous terre, la grotte de Doolin abrite le Great Stalactite, découvert en 1952, la plus longue stalactite libre connue d'Europe ; les visites y sont limitées pour la protéger. Au nord du Burren, près de Ballyvaughan, l'abbaye de Corcomroe dresse les ruines gothiques d'un monastère cistercien du XIIIe siècle, aux sculptures de pierre parmi les plus belles du genre en Irlande."
       ],
       "sleep": "À Doolin, village réputé pour sa musique traditionnelle.",
       "see": [
         {
           "name": "Les falaises de Moher",
-          "note": "Prends le sentier côtier depuis Doolin tôt le matin, et laisse les falaises se dévoiler pas à pas."
+          "note": "Elles culminent à 214 m près de la tour O'Brien. Le sentier côtier officiel les longe depuis Doolin ; par temps clair, on voit les îles d'Aran, et des macareux nichent sur les parois."
         },
         {
           "name": "Le Burren",
-          "note": "Des dalles calcaires à perte de vue et le dolmen de Poulnabrone, dressé au milieu."
+          "note": "Un paysage karstique de dalles calcaires à perte de vue, où poussent plus de 70 % des espèces de fleurs d'Irlande. Fin mai, gentianes et dryades sont en pleine floraison."
         },
         {
           "name": "Doolin",
-          "note": "Ses pubs et ses sessions de musique le soir, une pinte à la main. On y passerait la nuit."
+          "note": "Un village réputé pour la musique traditionnelle irlandaise, jouée chaque soir dans ses pubs. De son port partent les bateaux pour les îles d'Aran et le pied des falaises."
+        },
+        {
+          "name": "Le dolmen de Poulnabrone",
+          "note": "Trois pierres dressées portant une lourde dalle, sur l'un des points les plus hauts et désolés du Burren. Élevé au néolithique, c'est le plus connu des dolmens d'Irlande."
         }
       ],
-      "hidden": [],
-      "eat": "Dans les pubs chaleureux de Doolin.",
-      "getAround": "Voiture ou bus depuis Galway.",
-      "tip": "Au bord des falaises, le vent est violent : reste derrière les barrières, même pour la photo.",
+      "hidden": [
+        {
+          "name": "La grotte de Doolin",
+          "note": "Elle abrite le Great Stalactite, découvert en 1952, la plus longue stalactite libre connue d'Europe. Le nombre de visiteurs y est limité pour la protéger."
+        },
+        {
+          "name": "L'abbaye de Corcomroe",
+          "note": "Les ruines gothiques d'un monastère cistercien du XIIIe siècle, au nord du Burren, près de Ballyvaughan. Ses sculptures de pierre comptent parmi les plus belles du genre en Irlande."
+        }
+      ],
+      "eat": "Une assiette au pub, à Doolin, avant la session de musique du soir.",
+      "getAround": "Voiture conseillée pour le Burren. Doolin est à 7 km des falaises, reliée par le sentier côtier, et des bateaux en partent pour les îles d'Aran.",
+      "tip": "Reste sur le sentier officiel, en retrait du bord : le chemin non officiel, au ras des falaises, a déjà été fermé pour risque d'éboulements.",
       "photo": {
         "src": "/images/destinations/irlande/moher.jpg",
         "alt": "Les falaises de Moher plongeant dans l'Atlantique",
@@ -340,6 +380,7 @@
     },
     {
       "slug": "kerry",
+      "index": true,
       "name": "Le Kerry (Killarney)",
       "nights": "3 nuits",
       "for": [
@@ -348,33 +389,42 @@
       ],
       "summary": "L'anneau du Kerry, la péninsule de Dingle et les lacs de Killarney sous les montagnes : le sud-ouest dans toute sa splendeur. Le bouquet final d'un road trip irlandais.",
       "story": [
-        "Le sud-ouest dans toute sa splendeur, et le bouquet final d'un road trip irlandais. L'anneau du Kerry trace une boucle de 180 km autour de la péninsule d'Iveragh, avec un nouveau panorama à chaque virage. Le parc national de Killarney, lui, réunit lacs, forêts et la maison de Muckross, pour une journée au vert.",
-        "Sur la péninsule de Dingle, la route de Slea Head relie ses villages, entre ciel et océan. Et si tu parviens à y accéder, gagne Skellig Michael, un monastère accroché à un rocher en pleine mer, comme au bout du monde : l'accès y est très limité en saison."
+        "Le sud-ouest dans toute sa splendeur, et le bouquet final d'un road trip irlandais. L'anneau du Kerry trace une boucle de 179 km autour de la péninsule d'Iveragh, par Kenmare, Sneem, Waterville et Cahersiveen, avec un nouveau panorama à chaque virage. Près de Killarney, le premier parc national d'Irlande réunit lacs, forêts de chênes et d'ifs, la maison de Muckross et le seul troupeau de cerfs élaphes d'Irlande continentale ; des bateaux filent vers l'île d'Innisfallen.",
+        "Entre les MacGillycuddy's Reeks et les Purple Mountains, le Gap of Dunloe glisse un étroit col semé de cinq lacs reliés par la rivière Loe. Plus au nord, sur la péninsule de Dingle, dont l'ouest parle irlandais, la route de Slea Head relie plages, forts préhistoriques et cabanes de pierre en ruche, face aux îles Blasket.",
+        "Ces îles, abandonnées en 1954, ont inspiré des écrivains de langue irlandaise, et un ferry relie Dún Chaoin à Great Blasket. Plus loin en mer, à 11,6 km de la côte, Skellig Michael porte un monastère gaélique accroché au rocher, classé par l'UNESCO : les visites y sont limitées à 180 par jour, de mai à octobre, si la mer le permet."
       ],
       "sleep": "À Killarney pour le pratique, à Dingle pour le charme.",
       "see": [
         {
           "name": "L'anneau du Kerry",
-          "note": "Une boucle de 180 km autour de la péninsule d'Iveragh, avec un nouveau panorama à chaque virage."
+          "note": "Une boucle de 179 km autour de la péninsule d'Iveragh, par Kenmare, Sneem, Waterville et Cahersiveen, avec un nouveau panorama à chaque virage."
         },
         {
           "name": "Le parc national de Killarney",
-          "note": "Des lacs, des forêts et la maison de Muckross, pour une journée au vert."
+          "note": "Le premier parc national d'Irlande : lacs, forêts de chênes et d'ifs, la maison de Muckross et le seul troupeau de cerfs élaphes d'Irlande continentale. Bateaux vers l'île d'Innisfallen."
         },
         {
           "name": "La péninsule de Dingle",
-          "note": "La route de Slea Head et ses villages, entre ciel et océan."
+          "note": "La route de Slea Head relie plages, forts préhistoriques et cabanes de pierre en ruche, face aux îles Blasket. L'ouest de la péninsule est gaélophone."
+        },
+        {
+          "name": "Le Gap of Dunloe",
+          "note": "Un étroit col de montagne entre les MacGillycuddy's Reeks et les Purple Mountains, semé de cinq lacs reliés par la rivière Loe. Vers le sommet du col, la route devient étroite et sinueuse."
         }
       ],
       "hidden": [
         {
           "name": "Skellig Michael",
-          "note": "Un monastère accroché à un rocher en pleine mer, comme au bout du monde. L'accès est très limité en saison."
+          "note": "Un monastère gaélique accroché à un rocher, à 11,6 km de la côte, classé par l'UNESCO. Les visites sont limitées à 180 par jour, de mai à octobre, si la mer le permet."
+        },
+        {
+          "name": "Les îles Blasket",
+          "note": "Abandonnées en 1954, elles ont inspiré des écrivains de langue irlandaise. Un ferry relie Dún Chaoin à Great Blasket, surtout pour des visites à la journée."
         }
       ],
-      "eat": "Les fruits de mer de Dingle.",
-      "getAround": "Voiture conseillée ; sur l'anneau du Kerry, les cars tournent dans le sens inverse des aiguilles d'une montre.",
-      "tip": "Fais l'anneau du Kerry dans le sens des aiguilles d'une montre, sinon tu risques de passer ta journée derrière les cars.",
+      "eat": "Le poisson débarqué à Dingle, grand port de pêche de la péninsule.",
+      "getAround": "Voiture conseillée ; sur l'anneau du Kerry, les cars tournent dans le sens inverse des aiguilles d'une montre. Train depuis Cork ou Dublin jusqu'à Killarney.",
+      "tip": "Les cars font l'anneau par Killorglin : beaucoup conseillent aux voitures le sens inverse, par Kenmare, pour ne pas rester derrière eux sur les routes étroites.",
       "photo": {
         "src": "/images/destinations/irlande/kerry.jpg",
         "alt": "L'Upper Lake et les montagnes du parc national de Killarney, dans le Kerry",
@@ -387,44 +437,55 @@
     },
     {
       "slug": "cork-kinsale",
+      "index": true,
       "name": "Cork et le sud (Kinsale, Cobh)",
       "nights": "2 à 3 nuits",
       "for": [
         "souvenirs",
         "experimentateur"
       ],
-      "summary": "Un marché couvert plein de saveurs, un port coloré tourné vers l'Atlantique et le château de la pierre de Blarney. Le sud de l'Irlande, à glisser entre Dublin et le Kerry.",
+      "summary": "Un marché couvert plein de saveurs, le port de la dernière escale du Titanic et le château de la pierre de Blarney. Le sud de l'Irlande, à glisser entre Dublin et le Kerry.",
       "story": [
-        "Le sud de l'Irlande se glisse volontiers entre Dublin et le Kerry. En plein centre de Cork, l'English Market est un marché couvert réputé pour son poisson et ses bouchers : goûte le spiced beef, une spécialité locale. Le château de Blarney, lui, attire pour sa pierre de Blarney, l'un des grands sites touristiques du comté.",
-        "À Cobh, dernière escale du Titanic en 1912, on se souvient aussi que des millions d'Irlandais ont émigré d'ici vers l'Amérique du Nord. Plus discret, Charles Fort, un fort en étoile du XVIIe siècle en partie restauré, garde l'entrée du port de Kinsale."
+        "Le sud de l'Irlande se glisse volontiers entre Dublin et le Kerry. En plein centre de Cork, l'English Market, marché couvert installé sur ce site depuis 1788, est réputé pour son poisson et ses bouchers : goûte le spiced beef, le drisheen ou les buttered eggs, spécialités locales. Dans le comté, le château de Blarney dresse son donjon de 1446 au milieu de grands jardins, avec, tout en haut, la pierre de Blarney, dite pierre d'éloquence.",
+        "À Cobh, dernière escale du Titanic en 1912, on se souvient que 2,5 millions d'Irlandais ont émigré d'ici vers l'Amérique du Nord, et la cathédrale Saint-Colman domine le port. À environ 25 km au sud de Cork, Kinsale, port de pêche historique à l'embouchure de la Bandon, aligne restaurants et festivals gastronomiques, et garde le château Desmond et l'église St Multose, de 1190.",
+        "Plus discret, Charles Fort, fort en étoile de 1677 en partie restauré, veille à Summercove, tout près de Kinsale. Et depuis Cobh, les visites partent vers Spike Island, île de la rade dominée par Fort Mitchel, un fort bastionné du XVIIIe siècle qui fut longtemps une prison."
       ],
       "sleep": "À Cork, dans le centre, pour tout faire à pied, ou à Kinsale, au bord du port.",
       "see": [
         {
           "name": "L'English Market",
-          "note": "Un marché couvert en plein centre de Cork, réputé pour son poisson et ses bouchers. Goûte le spiced beef, une spécialité locale."
+          "note": "Un marché couvert du centre de Cork, sur ce site depuis 1788, réputé pour son poisson et ses bouchers. Goûte les spécialités locales : spiced beef, drisheen ou buttered eggs."
         },
         {
           "name": "Cobh",
-          "note": "Dernière escale du Titanic en 1912, c'est aussi d'ici que des millions d'Irlandais ont émigré vers l'Amérique du Nord."
+          "note": "Dernière escale du Titanic en 1912, c'est d'ici que 2,5 millions d'Irlandais ont émigré vers l'Amérique du Nord. La cathédrale Saint-Colman domine le port."
         },
         {
           "name": "Le château de Blarney",
-          "note": "On y vient pour la pierre de Blarney, l'un des grands sites touristiques du comté."
+          "note": "Un donjon de 1446, en partie en ruine, entouré de grands jardins. Tout en haut, la pierre de Blarney, dite pierre d'éloquence."
+        },
+        {
+          "name": "Kinsale",
+          "note": "Un port de pêche historique à l'embouchure de la Bandon, connu pour ses restaurants et ses festivals gastronomiques. Le château Desmond et l'église St Multose racontent son passé."
         }
       ],
       "hidden": [
         {
           "name": "Charles Fort",
-          "note": "Un fort en étoile du XVIIe siècle, en partie restauré, qui garde l'entrée du port de Kinsale."
+          "note": "Un fort en étoile de 1677, en partie restauré, à Summercove, tout près de Kinsale."
+        },
+        {
+          "name": "Spike Island",
+          "note": "Une île de la rade de Cork dominée par Fort Mitchel, fort bastionné du XVIIIe siècle longtemps utilisé comme prison. Les visites partent de Cobh."
         }
       ],
-      "eat": "Les produits de l'English Market, comme le spiced beef, et à Kinsale, réputée pour ses tables, le poisson tout juste pêché.",
-      "getAround": "Train depuis Dublin jusqu'à Cork, puis train de banlieue jusqu'à Cobh. Voiture conseillée pour Kinsale et la côte ouest du comté.",
+      "eat": "Les produits de l'English Market, comme le spiced beef ou le drisheen, et à Kinsale, ville de restaurants et de festivals gastronomiques, le poisson du port.",
+      "getAround": "Train depuis Dublin Heuston jusqu'à Cork, puis train de banlieue jusqu'à Cobh. Voiture conseillée pour Kinsale, à environ 25 km au sud de Cork.",
       "tip": "Pour Cobh, le train de banlieue depuis Cork est plus simple que la voiture. Et prévois un imperméable, la pluie ne prévient pas."
     },
     {
       "slug": "wicklow-glendalough",
+      "index": true,
       "name": "Les montagnes de Wicklow (Glendalough)",
       "nights": "1 à 2 nuits",
       "for": [
@@ -433,37 +494,42 @@
       ],
       "summary": "Une vallée glaciaire, deux lacs et une tour ronde dressée au milieu d'un monastère médiéval. Le grand bol d'air au sud de Dublin, à faire avant de partir vers l'ouest.",
       "story": [
-        "Le grand bol d'air au sud de Dublin, à faire avant de partir vers l'ouest. Le site monastique de Glendalough a été fondé par saint Kevin au VIe siècle, et sa tour ronde, haute d'une trentaine de mètres, veille encore sur la vallée glaciaire. Les lacs de Glendalough, le lac supérieur et le lac inférieur, sont reliés par des sentiers balisés du parc national : une boucle facile se fait en quelques heures.",
-        "Prends ensuite la Military Road à travers la lande, jusqu'au col du Sally Gap, l'un des plus hauts du pays. Au nord du massif, la cascade de Powerscourt est la deuxième plus haute chute d'eau d'Irlande. Et les marcheurs suivront la Wicklow Way, le premier sentier de grande randonnée balisé du pays, qui traverse les montagnes de Wicklow."
+        "Le grand bol d'air au sud de Dublin, à faire avant de partir vers l'ouest. Dans une vallée glaciaire, le site monastique de Glendalough a été fondé par saint Kevin au VIe siècle, et sa tour ronde, haute d'une trentaine de mètres, veille encore près des ruines de la cathédrale. Autour des lacs de Glendalough, le supérieur et l'inférieur, neuf sentiers balisés t'attendent : la boucle White Route, 9 km, longe les falaises du lac supérieur jusqu'à la vallée de Glenealo, où vivent des cerfs.",
+        "Prends ensuite la Military Road à travers la lande : depuis Laragh, elle remonte la vallée de Glenmacnass, où une cascade de 80 m offre un point de vue très fréquenté, puis atteint le col du Sally Gap, à 503 m. Le plateau de tourbières alentour voit naître la Liffey, le fleuve de Dublin.",
+        "Au nord du massif, près d'Enniskerry, la cascade de Powerscourt, deuxième plus haute chute d'eau d'Irlande avec ses 121 m, appartient au domaine de Powerscourt. Et pour les marcheurs, la Wicklow Way file sur 131 km, de Marlay Park, dans la banlieue sud de Dublin, jusqu'à Clonegal, balisée d'un petit marcheur jaune, en passant par Glendalough."
       ],
       "sleep": "Dans un village près de Glendalough, comme Laragh, pour marcher tôt le matin, ou à Dublin si tu viens à la journée.",
       "see": [
         {
           "name": "Le site monastique de Glendalough",
-          "note": "Fondé par saint Kevin au VIe siècle. Sa tour ronde, haute d'une trentaine de mètres, veille encore sur la vallée."
+          "note": "Fondé par saint Kevin au VIe siècle. Sa tour ronde, haute d'une trentaine de mètres, veille encore sur la vallée, près des ruines de la cathédrale."
         },
         {
           "name": "Les lacs de Glendalough",
-          "note": "Le lac supérieur et le lac inférieur, reliés par des sentiers balisés du parc national. Une boucle facile se fait en quelques heures."
+          "note": "Le lac supérieur et le lac inférieur, entourés de neuf sentiers balisés. La boucle White Route, 9 km, longe les falaises du lac supérieur jusqu'à la vallée de Glenealo, où vivent des cerfs."
         },
         {
           "name": "La Military Road et le Sally Gap",
-          "note": "Une route de montagne à travers la lande, jusqu'au col du Sally Gap, l'un des plus hauts du pays."
+          "note": "Une route de montagne à travers la lande, jusqu'au col du Sally Gap, à 503 m. Le plateau de tourbières alentour voit naître la Liffey, le fleuve de Dublin."
+        },
+        {
+          "name": "La cascade de Glenmacnass",
+          "note": "Une chute de 80 m au fond de la vallée de Glenmacnass, au bord de la Military Road, entre Laragh et le Sally Gap. Un point de vue très fréquenté."
         }
       ],
       "hidden": [
         {
           "name": "La cascade de Powerscourt",
-          "note": "La deuxième plus haute chute d'eau d'Irlande, au nord du massif."
+          "note": "La deuxième plus haute chute d'eau d'Irlande, 121 m, sur la Dargle près d'Enniskerry, au nord du massif. Elle fait partie du domaine de Powerscourt."
         },
         {
           "name": "La Wicklow Way",
-          "note": "Le premier sentier de grande randonnée balisé du pays, qui traverse les montagnes de Wicklow."
+          "note": "131 km de Marlay Park, dans la banlieue sud de Dublin, jusqu'à Clonegal, balisés d'un petit marcheur jaune. Le sentier traverse les montagnes et passe par Glendalough."
         }
       ],
-      "eat": "L'Irish stew, le ragoût d'agneau ou de mouton aux légumes racines, plat national, servi dans les pubs des villages.",
-      "getAround": "Voiture conseillée depuis Dublin : les routes de montagne sont étroites. Sur place, tout se fait à pied, sur les sentiers balisés.",
-      "tip": "Glendalough est très fréquenté : arrive tôt ou en fin de journée. En montagne, le temps change vite, emporte une veste chaude."
+      "eat": "L'Irish stew, plat national : agneau ou mouton mijoté avec pommes de terre, oignons et légumes racines.",
+      "getAround": "Voiture conseillée depuis Dublin. Laragh est au carrefour des routes de montagne, dont la Military Road. Sur place, tout se fait à pied, sur les sentiers balisés.",
+      "tip": "En montagne, le temps change vite : emporte une veste chaude et imperméable, et de bonnes chaussures de marche."
     }
   ],
   "itineraries": [
