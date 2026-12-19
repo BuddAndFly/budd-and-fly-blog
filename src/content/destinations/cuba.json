@@ -127,37 +127,46 @@
   "cities": [
     {
       "slug": "la-havane",
+      "index": true,
       "name": "La Havane",
       "nights": "3 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Des façades coloniales décrépies, des voitures anciennes, le Malecón et de la musique à chaque coin de rue. La Havane ne ressemble à aucune autre capitale.",
-      "sleep": "Dans une casa particular de la Habana Vieja ou du Vedado.",
+      "summary": "Des façades coloniales, des voitures anciennes, le Malecón et de la musique dans les rues. La Havane ne ressemble à aucune autre capitale, et c'est souvent par elle que commence un voyage à Cuba.",
+      "sleep": "Dans une casa particular agréée, reconnaissable à son logo aux deux triangles bleus, dans la Habana Vieja ou le Vedado.",
       "see": [
         {
           "name": "La Habana Vieja",
-          "note": "Des places coloniales classées à l'Unesco, à parcourir sans te presser."
+          "note": "Classée à l'UNESCO avec ses fortifications. Passe de la Plaza de Armas à la Plaza de la Catedral, puis à la Plaza Vieja et à la place Saint-François-d'Assise."
         },
         {
           "name": "Le Malecón",
-          "note": "Le front de mer, à voir au coucher du soleil, quand le ciel s'embrase au-dessus de l'eau."
+          "note": "Une digue-promenade d'environ 8 km, de l'entrée du port jusqu'au Vedado, construite pour protéger la ville des vagues. Les Havanais l'adorent."
         },
         {
-          "name": "Le Capitole et le Paseo del Prado",
-          "note": "Pour admirer la grande architecture de la ville."
+          "name": "Le Capitole",
+          "note": "L'ancien siège du Congrès, rendu à son éclat par une rénovation achevée en 2019 avec sa coupole. Il abrite aujourd'hui l'Assemblée nationale."
+        },
+        {
+          "name": "El Morro et La Cabaña",
+          "note": "Les forteresses qui gardent l'entrée du port, face à la vieille ville. Chaque soir à 21 h, le cañonazo rappelle la fermeture des portes de la ville coloniale."
         }
       ],
       "hidden": [
         {
           "name": "Fusterlandia",
-          "note": "Tout un quartier couvert de mosaïques par un artiste. Complètement fou."
+          "note": "À Jaimanitas, à l'ouest de la ville, l'artiste José Fuster a couvert une soixantaine de bâtiments de céramiques colorées. Complètement fou."
+        },
+        {
+          "name": "Le Callejón de Hamel",
+          "note": "Une ruelle couverte de fresques et de sculptures afro-cubaines de Salvador González Escalona, près de l'université. Le dimanche, place à la rumba."
         }
       ],
-      "eat": "Une ropa vieja (bœuf effiloché) et du riz aux haricots noirs.",
-      "getAround": "À pied et en taxi officiel.",
-      "tip": "Le soir, prends un taxi pour te déplacer, et ne sors jamais seule.",
+      "eat": "Une ropa vieja, bœuf effiloché en sauce tomate, l'un des plats nationaux, avec du congrí, riz et haricots noirs cuits ensemble. Et des tostones ou du yuca con mojo.",
+      "getAround": "À pied dans la Habana Vieja, en taxi pour le reste : pour un long trajet, vérifie l'état du véhicule. Évite de louer une voiture à l'aéroport, surtout de nuit.",
+      "tip": "France Diplomatie déconseille les voyages non essentiels (crise énergétique). Sur place, les vols sont en hausse : ne te déplace pas seul la nuit.",
       "photo": {
         "src": "/images/destinations/cuba/la-havane.jpg",
         "alt": "Une rue aux façades colorées et aux voitures anciennes, à La Havane",
@@ -176,26 +185,35 @@
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Une vallée de mogotes (des pitons calcaires), de plantations de tabac et de fermes. Le Cuba version campagne, à parcourir à cheval ou à pied.",
-      "sleep": "Dans une casa particular du village.",
+      "summary": "Une vallée classée à l'UNESCO, où des mogotes, pitons calcaires, surgissent comme des îles au-dessus des champs de tabac. Le Cuba version campagne, à parcourir à pied.",
+      "sleep": "Dans une casa particular agréée du village, fait de maisons en bois à un étage, avec leur porche.",
       "see": [
         {
-          "name": "La vallée à cheval ou à pied",
-          "note": "À cheval ou à pied, avec un guide local, au milieu des mogotes."
+          "name": "La vallée à pied",
+          "note": "Randonnée ou escalade au milieu des mogotes, entre petites fermes et séchoirs à tabac au toit de chaume, les bohíos."
         },
         {
           "name": "Une plantation de tabac",
-          "note": "Pour voir comment on fabrique les cigares, feuille après feuille."
+          "note": "Ici, le tabac se cultive encore à l'ancienne, parfois avec des bœufs pour labourer. Des méthodes lentes, réputées donner un tabac de qualité."
         },
         {
           "name": "La grotte de l'Indien",
-          "note": "Une grotte à visiter en barque, au fil de l'eau."
+          "note": "On y entre par le flanc d'un mogote, et elle garde des peintures rupestres précolombiennes."
+        },
+        {
+          "name": "Le mural de la Préhistoire",
+          "note": "Une fresque géante peinte sur le mogote de Pita, qui raconte l'évolution de la vie dans la Sierra de los Órganos. Surprenant."
         }
       ],
-      "hidden": [],
-      "eat": "Les repas fermiers des casas.",
-      "getAround": "Bus Viazul ou taxi collectif depuis La Havane.",
-      "tip": "Avec les pénuries de carburant, les liaisons peuvent être perturbées : garde toujours de la marge dans ton planning.",
+      "hidden": [
+        {
+          "name": "La Gran Caverna de Santo Tomás",
+          "note": "L'un des plus grands réseaux de grottes des Caraïbes. Comme d'autres grottes de la vallée, elle a servi de refuge aux esclaves en fuite."
+        }
+      ],
+      "eat": "Le dîner à la casa, souvent proposé en plus du petit-déjeuner, avec les classiques cubains : congrí, tostones ou yuca con mojo.",
+      "getAround": "Par la route depuis La Havane, en bus longue distance Víazul ou en taxi. Ne roule pas de nuit hors des villes : animaux, piétons et véhicules sans éclairage.",
+      "tip": "Avec la crise énergétique, les transports peuvent être perturbés : garde toujours de la marge dans ton planning.",
       "photo": {
         "src": "/images/destinations/cuba/vinales.jpg",
         "alt": "Les mogotes dominant la vallée de Viñales",
@@ -208,37 +226,46 @@
     },
     {
       "slug": "trinidad",
+      "index": true,
       "name": "Trinidad",
       "nights": "3 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Une ville coloniale pavée, comme figée dans le temps entre mer et montagnes, et baignée de lumière dorée. On y flâne sans fin.",
-      "sleep": "Dans le centre historique.",
+      "summary": "Une ville coloniale pavée, enrichie par le sucre et restée presque intacte, entre la mer et les montagnes de l'Escambray. Classée à l'UNESCO avec sa vallée des sucreries, elle se savoure sans te presser.",
+      "sleep": "Dans une casa particular du centre historique, pour tout faire à pied sur les pavés.",
       "see": [
         {
           "name": "La Plaza Mayor",
-          "note": "Le cœur colonial, classé à l'Unesco, superbe dans la lumière dorée."
+          "note": "Le cœur colonial, avec l'église de la Santísima Trinidad et ses rues pavées. Autour, plusieurs anciennes demeures abritent des musées."
         },
         {
           "name": "La vallée de los Ingenios",
-          "note": "Les anciennes sucreries, témoins du passé de la région."
+          "note": "À une douzaine de kilomètres, les ruines de plus de cinquante sucreries où ont travaillé des milliers d'esclaves. La tour Manaca-Iznaga, haute de 45 mètres, domine la vallée."
         },
         {
           "name": "La plage d'Ancón",
-          "note": "À 12 km de la ville, pour une pause au bord de la mer."
+          "note": "Une plage de sable blanc près de la ville, pour une pause au bord de la mer."
+        },
+        {
+          "name": "Les soirées musicales",
+          "note": "Salles de musique et discothèques animent la ville, dont certaines installées dans des ruines d'église ou dans une grotte."
         }
       ],
       "hidden": [
         {
           "name": "Le parc Topes de Collantes",
-          "note": "Des cascades en pleine montagne, pour une belle journée nature."
+          "note": "Dans les montagnes de l'Escambray, une forêt d'orchidées et de fougères. La cascade du Caburní tombe d'une paroi de 62 mètres, au bout d'un sentier entre les caféiers."
+        },
+        {
+          "name": "La baie de Casilda",
+          "note": "Près de Trinidad, un bon spot de snorkeling et de plongée. Son port était relié par le train à la vallée des sucreries, pour expédier le sucre."
         }
       ],
-      "eat": "Une canchánchara, le cocktail local au miel.",
-      "getAround": "À pied ; taxi pour les environs.",
-      "tip": "À la plage, garde toujours un œil sur tes affaires.",
+      "eat": "Une canchánchara, rhum, miel et citron vert, souvent présentée comme née à Trinidad. À table, les classiques cubains : ropa vieja, congrí, tostones.",
+      "getAround": "À pied dans le centre pavé, en taxi pour la vallée, la plage ou Topes de Collantes. Pour un long trajet, vérifie l'état du véhicule.",
+      "tip": "À la plage, les vols sont fréquents : laisse papiers, téléphone et portefeuille à ton logement, ou garde-les toujours sous les yeux.",
       "photo": {
         "src": "/images/destinations/cuba/trinidad.jpg",
         "alt": "L'église de la Plaza Mayor dans la lumière dorée, à Trinidad",

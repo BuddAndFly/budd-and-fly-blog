@@ -124,71 +124,89 @@
   "cities": [
     {
       "slug": "abidjan",
+      "index": true,
       "name": "Abidjan",
       "nights": "3 nuits",
       "for": [
         "experimentateur",
         "tous"
       ],
-      "summary": "Entre lagunes, tours du Plateau et maquis animés, la métropole économique de l'Afrique de l'Ouest vibre jour et nuit. Une ville qui ne dort pas beaucoup, et qui le fait savoir.",
-      "sleep": "À Cocody, au Plateau ou en zone 4 (Marcory).",
+      "summary": "Des tours du Plateau, une forêt primaire en pleine ville et la lagune Ébrié tout autour : Abidjan, capitale économique du pays, a de l'allure. Surnommée la « ville des maquis », elle se savoure aussi à table.",
+      "sleep": "Au Plateau, le quartier des affaires, ou à Cocody, réputée pour ses quartiers résidentiels comme les Deux-Plateaux ou la Riviera. Zone 4 et Biétry, à Marcory, sont aussi résidentiels.",
       "see": [
         {
           "name": "La cathédrale Saint-Paul",
-          "note": "Une architecture audacieuse, face à la lagune. Elle ne laisse pas indifférent."
+          "note": "Une église triangulaire signée de l'architecte italien Aldo Spirito, dont la tour centrale dessine une immense croix. À l'intérieur, des vitraux éclairés racontent l'histoire de l'Église en Côte d'Ivoire."
         },
         {
           "name": "Le parc national du Banco",
-          "note": "Une forêt primaire en pleine ville. On adore ce contraste entre tours et verdure."
+          "note": "Présenté comme la seule forêt tropicale dense primaire au cœur d'une agglomération, il est traversé de sentiers de randonnée et de pistes cyclables, parmi les acajous. Vas-y en journée."
+        },
+        {
+          "name": "Le musée des Civilisations de Côte d'Ivoire",
+          "note": "Au Plateau, des statues, des masques, des instruments de musique et des poids à peser l'or venus de toutes les régions du pays. Le bon endroit pour comprendre la richesse culturelle ivoirienne."
         },
         {
           "name": "Le marché de Treichville",
-          "note": "Des tissus colorés à perte de vue et une sacrée ambiance."
+          "note": "Le grand marché de Treichville, voisine du port et l'une des communes les plus animées de la ville. Dans la même commune, la rue 12 est l'un des axes les plus célèbres d'Abidjan."
         }
       ],
       "hidden": [
         {
-          "name": "Les maquis de Marcory",
-          "note": "Poisson braisé et musique le soir, dans une ambiance chaleureuse. Tu y vas en VTC."
+          "name": "Bingerville",
+          "note": "Capitale de la colonie de 1900 à 1934, au bord de la lagune Ébrié, dans l'agglomération d'Abidjan. On y trouve un immense jardin botanique et l'école de sculpture Combes."
+        },
+        {
+          "name": "Le palais de la Culture",
+          "note": "Sur le front lagunaire de Treichville, face au Plateau : concerts, théâtre et danse. Jette un œil à « l'oiseau-livres », un ancien avion présidentiel devenu bibliothèque."
         }
       ],
-      "eat": "L'attiéké-poisson braisé, l'alloco (bananes plantains frites) et le garba.",
-      "getAround": "VTC ; la nuit, évite les taxis non officiels.",
-      "tip": "Le soir, un seul réflexe : le VTC."
+      "eat": "L'attiéké, semoule de manioc, avec du poisson ou du poulet, l'alloco, banane plantain frite, et le garba, attiéké et thon frit, présenté comme le plat national. À boire : du bissap ou du gnamankoudji, jus de gingembre.",
+      "getAround": "En voiture, vitres fermées et portières verrouillées, rien de visible sur les sièges. Des bateaux-bus partent de la gare lagunaire du Plateau. L'aéroport Félix-Houphouët-Boigny est à Port-Bouët.",
+      "tip": "La nuit, ne va pas seul à Adjamé, Yopougon, Abobo ou Gonzagueville (Port-Bouët), et reste vigilant en sortant d'un maquis ou d'un distributeur de billets."
     },
     {
       "slug": "grand-bassam-assinie",
+      "index": true,
       "name": "Grand-Bassam et Assinie",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "D'abord l'ancienne capitale coloniale classée à l'Unesco, puis une langue de sable entre lagune et océan, où glissent les pirogues. Le combo parfait pour souffler.",
-      "sleep": "À Grand-Bassam ou dans un lodge d'Assinie.",
+      "summary": "D'abord la première capitale coloniale du pays, classée à l'UNESCO, puis une presqu'île de sable entre lagune et océan, à Assinie. Le combo parfait pour souffler après Abidjan.",
+      "sleep": "À Grand-Bassam, près du quartier France, ou sur la presqu'île d'Assinie, bordée de villas et de paillotes.",
       "see": [
         {
           "name": "Le quartier France de Grand-Bassam",
-          "note": "Des bâtiments coloniaux classés à l'Unesco, pour une balade dans le passé de la ville."
+          "note": "Le cœur historique, classé à l'UNESCO en 2012. Ses maisons coloniales en bois, surélevées, restent fraîches grâce à la circulation naturelle de l'air."
         },
         {
           "name": "Le musée national du Costume",
-          "note": "Un musée à voir à Grand-Bassam, entre deux balades."
+          "note": "Dans le quartier historique, il présente les costumes traditionnels ivoiriens. Le complément idéal de ta balade dans le quartier France."
+        },
+        {
+          "name": "Le phare de Grand-Bassam",
+          "note": "Mis en service en 1901, en même temps que le wharf maritime. Un repère de l'histoire de la ville, qui fut la première capitale de la colonie."
         },
         {
           "name": "Les plages d'Assinie",
-          "note": "Coincées entre lagune et océan, pour paresser au soleil."
+          "note": "Une presqu'île étroite entre l'océan et la lagune, qu'on rejoint en voiture, en bateau ou en pirogue. L'endroit rêvé pour paresser au soleil."
         }
       ],
       "hidden": [
         {
-          "name": "Le village artisanal de Grand-Bassam",
-          "note": "Masques et tissus, pour repartir avec un souvenir plein de couleurs."
+          "name": "Le centre de céramique de Grand-Bassam",
+          "note": "La ville a une forte tradition artisanale, et son centre de céramique en témoigne. Idéal pour repartir avec un souvenir fabriqué sur place."
+        },
+        {
+          "name": "La Passe d'Assinie",
+          "note": "Au bout de la presqu'île, l'embouchure de la lagune. Ni restaurant ni hôtel : juste le sable et la nature."
         }
       ],
-      "eat": "Des poissons grillés, en bord de lagune.",
-      "getAround": "Route depuis Abidjan (40 min pour Bassam, 1 h 30 pour Assinie).",
-      "tip": "Les courants de l'océan sont dangereux : pour te baigner, va côté lagune.",
+      "eat": "Du poisson avec de l'attiéké ou de l'alloco, en bord de lagune.",
+      "getAround": "Par la route depuis Abidjan : Grand-Bassam est à une quarantaine de kilomètres à l'est, Assinie à plus de 90 km. Ne roule pas de nuit, comme le recommande France Diplomatie.",
+      "tip": "La mer et les lagunes sont dangereuses, souvent sans surveillance, et les noyades fréquentes, même chez les bons nageurs. Prudence à chaque baignade.",
       "photo": {
         "src": "/images/destinations/cote-d-ivoire/grand-bassam-assinie.jpg",
         "alt": "Une pirogue de pêcheur sur la lagune à Grand-Bassam",
@@ -206,26 +224,35 @@
       "for": [
         "technofluenceur"
       ],
-      "summary": "Une capitale politique où se dresse la basilique Notre-Dame-de-la-Paix, l'une des plus grandes églises du monde. Ça surprend, vraiment, et ça vaut le détour.",
-      "sleep": "En ville.",
+      "summary": "La capitale politique du pays depuis 1983, avec sa basilique Notre-Dame-de-la-Paix inspirée de Saint-Pierre de Rome, parmi les plus grandes églises catholiques du monde. Un détour étonnant au centre du pays.",
+      "sleep": "En ville, pour une nuit : la route depuis Abidjan se fait uniquement de jour.",
       "see": [
         {
           "name": "La basilique Notre-Dame-de-la-Paix",
-          "note": "Elle s'inspire de Saint-Pierre de Rome, et la ressemblance saute aux yeux."
+          "note": "Inspirée de Saint-Pierre de Rome, consacrée par Jean-Paul II en 1990. Lève les yeux vers la coupole : son vitrail central représente une colombe, symbole de paix."
         },
         {
           "name": "Le lac aux crocodiles",
-          "note": "Près de l'ancien palais présidentiel, un lac peuplé de crocodiles."
+          "note": "Le palais présidentiel a son lac, peuplé de crocodiles. Un drôle de voisinage, typique de cette ville pas comme les autres."
         },
         {
           "name": "La grande mosquée",
-          "note": "Une architecture moderne, à découvrir au fil de ta visite."
+          "note": "Construite entre 1963 et 1968, elle compte parmi les édifices religieux marquants de la ville, avec la basilique."
+        },
+        {
+          "name": "La fondation Félix-Houphouët-Boigny",
+          "note": "Au sud de la ville, voulue par le premier président du pays. Sa grande salle des congrès accueille sommets et colloques consacrés à la paix."
         }
       ],
-      "hidden": [],
-      "eat": "Un foutou banane sauce graine.",
-      "getAround": "Route depuis Abidjan (environ 3 h), uniquement de jour.",
-      "tip": "Entre les villes, ne roule jamais de nuit."
+      "hidden": [
+        {
+          "name": "Le lac de Kossou",
+          "note": "À une quarantaine de kilomètres, le barrage de Kossou, sur le Bandama, a créé un lac aussi étendu que le Léman, où travaillent de nombreux pêcheurs."
+        }
+      ],
+      "eat": "Un foutou banane, plantain bouilli et pilé en boule, avec une sauce graine, préparée avec les graines du palmier à huile.",
+      "getAround": "Par la route : la ville est à environ 250 km d'Abidjan. Circule uniquement de jour, sur les grands axes.",
+      "tip": "France Diplomatie place la ville en vigilance renforcée : ne roule pas de nuit, reste sur les axes principaux et circule à deux véhicules au moins."
     }
   ],
   "itineraries": [

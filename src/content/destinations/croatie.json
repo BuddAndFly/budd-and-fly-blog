@@ -178,75 +178,89 @@
     },
     {
       "slug": "split",
+      "index": true,
       "name": "Split",
       "nights": "2 à 3 nuits",
       "for": [
         "experimentateur",
         "avantgardiste"
       ],
-      "summary": "Une ville pleine de vie, construite dans le palais d'un empereur romain, où l'on vit encore entre les vieilles pierres. C'est aussi d'ici que partent les ferries pour les îles.",
+      "summary": "Une ville vivante, née dans le palais d'un empereur romain, où l'on habite encore entre les vieilles pierres. C'est aussi d'ici que partent les ferries pour Brač, Hvar et les autres îles.",
       "sleep": "Dans le palais de Dioclétien ou juste autour, pour tout faire à pied.",
       "see": [
         {
           "name": "Le palais de Dioclétien",
-          "note": "Un palais romain du IVe siècle, toujours habité. Une ville dans la ville, où l'on se perd avec bonheur."
+          "note": "Bâti à la fin du IIIe siècle pour la retraite de l'empereur, il forme la moitié de la vieille ville. Environ 3 000 habitants, des cafés et des boutiques vivent entre ses murs."
         },
         {
           "name": "La colline de Marjan",
-          "note": "Un parc boisé au bout de la ville, avec des belvédères et des criques pour piquer une tête."
+          "note": "Une colline couverte de pinède au bout de la ville, avec des belvédères, de petites églises anciennes et, à ses pieds, les plages de Kašjuni et de Bene."
         },
         {
-          "name": "Les îles de Hvar et Brač",
-          "note": "En ferry ou en catamaran, pour la journée ou pour plusieurs nuits, cap sur les îles."
+          "name": "Les îles de Brač et Hvar",
+          "note": "Les ferries partent du port du centre. À Brač, file à la plage de Zlatni Rat, à Bol. Hvar, elle, est surnommée l'île de la lavande."
+        },
+        {
+          "name": "Trogir",
+          "note": "Une petite ville classée à l'UNESCO, posée sur un îlot à l'ouest de Split. La cathédrale Saint-Laurent et son portail sculpté par Radovan valent le trajet en bus."
         }
       ],
       "hidden": [
         {
-          "name": "Trogir",
-          "note": "Une petite ville médiévale posée sur une île, à 30 minutes. Une flânerie parfaite."
+          "name": "La forteresse de Klis",
+          "note": "Sur un rocher isolé au-dessus de Split, elle a tenu tête aux Ottomans pendant plus de vingt ans. La vue file sur la ville et les îles, et Game of Thrones y a tourné Meereen."
         },
         {
-          "name": "La forteresse de Klis",
-          "note": "Perchée sur un piton au-dessus de Split, avec une vue spectaculaire sur la ville."
+          "name": "Salone",
+          "note": "À Solin, aux portes de Split, les ruines de l'ancienne capitale romaine de la Dalmatie, ville natale de Dioclétien. Amphithéâtre et basiliques paléochrétiennes à la clé."
         }
       ],
-      "eat": "Une pašticada (bœuf mijoté) et des poissons grillés dans les konobas, ces petites tavernes.",
-      "getAround": "À pied ; bus vers Trogir ; ferries et catamarans vers les îles depuis le port.",
-      "tip": "En été, réserve tes catamarans pour les îles à l'avance : ils se remplissent vite."
+      "eat": "Une pašticada, bœuf mariné puis mijoté au vin et au prošek, servi avec des gnocchis, ou un crni rižot, le risotto noir à la seiche.",
+      "getAround": "À pied dans le centre. Bus réguliers vers Trogir et l'aéroport. Depuis le port, les ferries desservent Brač, Hvar, Vis et Šolta.",
+      "tip": "En été, les ferries vers Brač et Hvar sont très chargés : arrive en avance au port, surtout si tu embarques une voiture."
     },
     {
       "slug": "plitvice",
+      "index": true,
       "name": "Les lacs de Plitvice",
       "nights": "1 nuit",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Seize lacs turquoise reliés par des cascades, que tu parcours sur des passerelles en bois. Le parc national le plus célèbre du pays, et on comprend vite pourquoi.",
-      "sleep": "Dans les villages autour du parc, pour entrer à l'ouverture.",
+      "summary": "Seize lacs turquoise reliés par des cascades, que tu parcours sur des chemins de rondins. Inscrit à l'UNESCO dès 1979, le parc se glisse facilement entre Zagreb et la côte dalmate.",
+      "sleep": "Dans les hôtels et campings du parc, ou dans les villages alentour, pour commencer la visite tôt.",
       "see": [
         {
           "name": "Les lacs inférieurs",
-          "note": "La grande cascade (Veliki slap) et les passerelles que tout le monde photographie. Le spectacle est grandiose."
+          "note": "Quatre lacs au fond d'un canyon calcaire, et la grande cascade, Veliki slap, haute de 78 mètres. Le spectacle est grandiose."
         },
         {
           "name": "Les lacs supérieurs",
-          "note": "Plus calmes et en forêt, après une traversée en bateau électrique. Le bruit de l'eau pour seule compagnie."
+          "note": "Les douze premiers lacs, posés sur la dolomite. Les cascades des Prštavci, dont celle de Galovac, y forment un mur d'eau de plus de 200 mètres."
         },
         {
-          "name": "Le point de vue sur les lacs inférieurs",
-          "note": "Depuis l'entrée 1, les cascades s'étalent en contrebas. À couper le souffle."
+          "name": "Le lac Kozjak",
+          "note": "Le plus profond du parc, avec ses 47 mètres. Des bateaux électriques le traversent : une pause bienvenue entre deux portions de marche."
+        },
+        {
+          "name": "Plitvice sous la neige",
+          "note": "De novembre à mars, la neige tombe sur le parc, et les lacs gèlent souvent en décembre et en janvier. Un tout autre visage des cascades."
         }
       ],
       "hidden": [
         {
           "name": "Rastoke",
-          "note": "Un village de moulins posé sur des cascades, à 30 minutes au nord. Un décor de conte."
+          "note": "À Slunj, la Slunjčica se jette dans la Korana en une vingtaine de cascades, entre de vieux moulins à eau. On la surnomme les « petits lacs de Plitvice »."
+        },
+        {
+          "name": "Les grottes de Barać",
+          "note": "Dans la commune de Rakovica, les grottes supérieures de Barać ont rouvert aux visiteurs en 2004. On y a trouvé des outils probablement néandertaliens."
         }
       ],
-      "eat": "La truite grillée et les plats de montagne des restaurants autour du parc.",
-      "getAround": "En voiture ou en bus depuis Zagreb, Split ou Zadar. Billets d'entrée à réserver en ligne en été.",
-      "tip": "Pas de baignade dans le parc, c'est interdit. Et arrive dès l'ouverture : en été, les passerelles sont saturées dès 10 h.",
+      "eat": "Les pommes de terre de Lika (lički krumpir), grosses et rouges, et les fromages fermiers de Lika et du Kordun.",
+      "getAround": "En voiture : l'autoroute A1 Zagreb-Split passe à une cinquantaine de kilomètres à l'ouest. Dans le parc, bateaux électriques et train panoramique complètent la marche.",
+      "tip": "La baignade est interdite dans les lacs depuis 2006. En été, le nombre d'entrées par jour est plafonné : arrive tôt et prévois six à huit heures de visite.",
       "photo": {
         "src": "/images/destinations/croatie/plitvice.jpg",
         "alt": "Les lacs turquoise et passerelles de Plitvice",
@@ -259,37 +273,46 @@
     },
     {
       "slug": "rovinj",
+      "index": true,
       "name": "Rovinj et l'Istrie",
       "nights": "2 à 3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Une péninsule qui a un petit accent italien : ports de pêche colorés, villages perchés, huile d'olive et truffes. Une parenthèse gourmande, parfaite pour un road trip.",
+      "summary": "Une péninsule bilingue au petit accent italien : vieux ports, villages perchés, truffes et vin blanc. Une parenthèse gourmande, parfaite pour un road trip.",
       "sleep": "Dans la vieille ville de Rovinj, ou dans une maison de campagne à l'intérieur des terres.",
       "see": [
         {
           "name": "La vieille ville de Rovinj",
-          "note": "Des ruelles en pente qui grimpent jusqu'à l'église Sainte-Euphémie, au-dessus du port."
+          "note": "Une ancienne île, reliée à la terre en 1763. Ses ruelles grimpent jusqu'à l'église Sainte-Euphémie, dont le campanile rappelle celui de Saint-Marc à Venise."
         },
         {
           "name": "Pula",
-          "note": "Un amphithéâtre romain parmi les mieux conservés au monde. Impressionnant."
+          "note": "Son amphithéâtre romain est l'un des mieux conservés au monde, le seul à garder tout son mur d'enceinte. Il accueille toujours concerts, opéras et festival de cinéma."
         },
         {
           "name": "Motovun et Grožnjan",
-          "note": "Des villages perchés au-dessus des vallées de l'intérieur, la campagne à perte de vue."
+          "note": "Motovun garde ses remparts au-dessus de la vallée de la Mirna et de sa forêt à truffes. Grožnjan, la « ville des artistes », aligne une vingtaine de galeries."
+        },
+        {
+          "name": "La basilique euphrasienne de Poreč",
+          "note": "Un ensemble épiscopal du VIe siècle classé à l'UNESCO. Ses mosaïques byzantines sur fond d'or sont éblouissantes."
         }
       ],
       "hidden": [
         {
           "name": "Le cap Kamenjak",
-          "note": "Une réserve naturelle aux criques sauvages, au sud de Pula, pour te baigner loin de tout."
+          "note": "À la pointe sud de l'Istrie, près de Premantura, un parc paysager d'une vingtaine de coins de baignade sauvages, entre criques et falaises calcaires."
+        },
+        {
+          "name": "Le canal de Lim",
+          "note": "Entre Rovinj et Vrsar, une ria d'une dizaine de kilomètres, protégée comme réserve spéciale. On y élève poissons et huîtres."
         }
       ],
-      "eat": "Des pâtes aux truffes, de l'huile d'olive et un verre de vin malvazija.",
-      "getAround": "Une voiture est le plus pratique pour l'intérieur ; bus entre les villes.",
-      "tip": "Tu viens d'Italie en voiture ? L'Istrie est juste là, parfaite pour un road trip.",
+      "eat": "Les truffes noires et blanches de la forêt de Motovun, cherchées avec des chiens dressés, et un verre de malvazija, l'un des principaux vins blancs d'Istrie.",
+      "getAround": "Une voiture est le plus pratique pour l'intérieur, et l'autoroute en Y relie la côte ouest à Pula. À Rovinj, préfère le bus : les liaisons en train sont limitées.",
+      "tip": "L'Istrie est bilingue : sur les panneaux, beaucoup de lieux affichent leur nom croate et leur nom italien, comme Rovinj et Rovigno.",
       "photo": {
         "src": "/images/destinations/croatie/rovinj.jpg",
         "alt": "Le port et la vieille ville de Rovinj",
@@ -302,37 +325,46 @@
     },
     {
       "slug": "zagreb",
+      "index": true,
       "name": "Zagreb",
       "nights": "1 à 2 nuits",
       "for": [
         "technofluenceur",
         "souvenirs"
       ],
-      "summary": "Une capitale à taille humaine, entre ville haute médiévale et ville basse austro-hongroise, où les toits colorés égaient les places. On l'oublie souvent, et c'est bien dommage.",
+      "summary": "Une capitale à taille humaine, entre ville haute médiévale et ville basse austro-hongroise, avec des musées étonnants et un marché aux parasols rouges. Parfaite pour une ou deux nuits en début ou fin de voyage.",
       "sleep": "Dans le centre, entre la place Ban-Jelačić et la ville haute.",
       "see": [
         {
           "name": "La ville haute (Gornji Grad)",
-          "note": "Avec l'église Saint-Marc et son toit coloré, à découvrir au détour des ruelles."
+          "note": "L'église Saint-Marc et son toit de tuiles colorées aux armes de Zagreb et de la Croatie, au cœur des ruelles de Gradec."
         },
         {
           "name": "Le marché Dolac",
-          "note": "Le grand marché aux parasols rouges, à faire le matin, quand il bat son plein."
+          "note": "Au-dessus de la place Ban-Jelačić, les étals des producteurs sous leurs parasols rouges. En bas, la halle couverte vend le fromage et la crème, le fameux sir i vrhnje."
         },
         {
           "name": "Le musée des Relations brisées",
-          "note": "Des objets laissés après des ruptures. Original et franchement touchant."
+          "note": "Des objets laissés après des ruptures, chacun avec son histoire anonyme. Primé par le Forum européen des musées, original et franchement touchant."
+        },
+        {
+          "name": "Le cimetière Mirogoj",
+          "note": "Un cimetière-parc aux longues arcades, dont le bâtiment principal est signé Hermann Bollé. De nombreuses figures croates y reposent. Paisible et majestueux."
         }
       ],
       "hidden": [
         {
-          "name": "Le cimetière Mirogoj",
-          "note": "Des arcades et des jardins : l'un des plus beaux cimetières d'Europe, paisible et majestueux."
+          "name": "Le musée croate d'Art naïf",
+          "note": "Dans un palais du XVIIIe siècle de la ville haute, considéré comme le premier musée d'art naïf au monde. Les peintres de l'école de Hlebine y sont à l'honneur."
+        },
+        {
+          "name": "Le parc Maksimir",
+          "note": "Ouvert au public en 1794, à l'est du centre : prairies, bois, lacs artificiels et le zoo de la ville. Le tram s'arrête à l'entrée."
         }
       ],
-      "eat": "Des štrukli, une pâte fourrée au fromage, cuite au four et servie bien chaude.",
-      "getAround": "Tramways et marche. Aéroport à 30 minutes en bus.",
-      "tip": "En décembre, le marché de l'Avent vaut à lui seul le week-end.",
+      "eat": "Des štrukli, pâte fourrée au fromage frais, cuite au four ou à l'eau, et le sir i vrhnje, fromage frais et crème, du marché Dolac.",
+      "getAround": "Tramways et marche. Plusieurs lignes de tram desservent aussi le parc Maksimir.",
+      "tip": "En décembre, le marché de l'Avent, élu trois années de suite meilleur marché de Noël d'Europe par European Best Destinations, vaut à lui seul le week-end.",
       "photo": {
         "src": "/images/destinations/croatie/zagreb.jpg",
         "alt": "L'église Saint-Marc et son toit coloré, à Zagreb",
@@ -345,6 +377,7 @@
     },
     {
       "slug": "zadar-sibenik-krka",
+      "index": true,
       "name": "Zadar, Šibenik et le parc de Krka",
       "nights": "2 à 3 nuits",
       "for": [
@@ -352,7 +385,7 @@
         "souvenirs"
       ],
       "summary": "Un orgue joué par les vagues, une cathédrale toute en pierre et des cascades dans l'arrière-pays. La Dalmatie du Nord se glisse parfaitement entre Plitvice et Split, sur la route de la côte.",
-      "sleep": "Dans la vieille ville de Zadar, sur sa presqu'île, ou à Šibenik près de la cathédrale. Skradin est pratique pour entrer dans le parc de Krka.",
+      "sleep": "Dans la vieille ville de Zadar, sur sa presqu'île, ou à Šibenik près de la cathédrale. Le parc de Krka n'est qu'à une vingtaine de kilomètres au nord de Šibenik.",
       "see": [
         {
           "name": "L'orgue marin de Zadar",
@@ -365,6 +398,10 @@
         {
           "name": "Le parc national de Krka",
           "note": "La rivière Krka dévale en cascades, dont Skradinski buk et Roški slap. Les bateaux du parc mènent à l'îlot de Visovac et à son monastère franciscain."
+        },
+        {
+          "name": "L'église Saint-Donat de Zadar",
+          "note": "Une église ronde préromane du IXe siècle, bâtie sur le forum romain avec des pierres antiques. Son acoustique accueille les Soirées musicales de Saint-Donat."
         }
       ],
       "hidden": [
@@ -378,8 +415,8 @@
         }
       ],
       "eat": "Le marasquin, liqueur de cerise marasque produite à Zadar, et le paški sir, fromage de brebis de l'île de Pag.",
-      "getAround": "Aéroport de Zadar, avec des vols saisonniers depuis la France. Bus entre Zadar, Šibenik et Split, voiture pour Krka. Dans le parc, les bateaux mènent à Visovac et Roški slap.",
-      "tip": "La baignade est interdite dans le parc de Krka, même au pied de Skradinski buk. Garde le maillot pour les plages de la côte."
+      "getAround": "Aéroport de Zadar, avec des vols saisonniers depuis la France. Šibenik est sur la route côtière entre Zadar et Split, et la voiture est le plus simple pour Krka. Dans le parc, les bateaux mènent à Visovac et Roški slap.",
+      "tip": "Krka est un parc national : reste sur les sentiers et les passerelles, et renseigne-toi sur place sur les règles de baignade."
     }
   ],
   "itineraries": [
