@@ -22,6 +22,31 @@
     }
   },
   "summary": "La Turquie, on la préfère au printemps (avril-juin) et en septembre-octobre. Pas de visa pour 90 jours : une carte d'identité ou un passeport valable au moins 150 jours après l'arrivée suffit. Pour un premier voyage, Istanbul et la Cappadoce font un duo imbattable ; avec deux semaines, ajoute Éphèse, Pamukkale et la côte.",
+  "intro": [
+    "La Turquie passe d'un monde à l'autre au fil du voyage. Istanbul, à cheval sur deux continents, aligne mosquées, palais et bazars, et ses ferries sillonnent le Bosphore. En Cappadoce, les montgolfières s'élèvent au-dessus des cheminées de fée. Puis viennent les cités antiques d'Éphèse et de Hiérapolis, les vasques blanches de Pamukkale, les criques turquoise de la côte lycienne et, tout au nord, une mer Noire verte et pluvieuse.",
+    "On la préfère d'avril à juin et en septembre-octobre : l'été est très chaud à l'intérieur des terres. Pas de visa pour 90 jours sur 180, avec une carte d'identité ou un passeport en bon état, valable au moins 150 jours après l'arrivée ; si ta carte fait partie de celles prolongées de 5 ans, préfère le passeport. Les régions touristiques sont en vigilance renforcée et le sud-est, près de la Syrie et de l'Irak, est déconseillé. Évite les rassemblements et inscris-toi sur Ariane.",
+    "Pour un premier voyage, Istanbul et la Cappadoce font un duo imbattable en une semaine. Avec deux semaines, ajoute Pamukkale, Éphèse et la côte lycienne. Ce guide te raconte chaque étape, des grands sites aux coins plus discrets, puis réunit les infos pratiques pour préparer le départ."
+  ],
+  "whenIntro": "En Turquie, le printemps et l'automne sont les saisons reines. L'hiver est froid à Istanbul et enneigé en Cappadoce, l'été très chaud à l'intérieur des terres.",
+  "seasons": [
+    {
+      "title": "L'hiver, de décembre à février",
+      "text": "L'hiver s'installe à Istanbul en décembre, et il fait froid en Cappadoce. En janvier et février, Istanbul est froide et pluvieuse, mais se visite bien, sans la foule. La neige couvre la Cappadoce : les paysages sont superbes, mais les vols en montgolfière sont souvent annulés."
+    },
+    {
+      "title": "Le printemps, de mars à mai",
+      "text": "Le printemps arrive en mars, encore frais sur le plateau anatolien. En avril, les tulipes fleurissent à Istanbul, et les températures sont idéales partout. Mai est l'un des meilleurs mois : doux, vert, avec une mer qui commence à se réchauffer. C'est aussi la bonne saison pour marcher sur la voie lycienne."
+    },
+    {
+      "title": "L'été, de juin à août",
+      "text": "Juin est chaud et lumineux, bon pour combiner villes et côte. En juillet et en août, il fait très chaud en Cappadoce et sur les sites antiques, et les côtes sont très fréquentées. Préfère alors la mer, et visite les sites tôt le matin. Exception : sur la mer Noire, où il pleut beaucoup en automne et en hiver, l'été est la saison à préférer."
+    },
+    {
+      "title": "L'automne, de septembre à novembre",
+      "text": "En septembre, la chaleur retombe et la mer est chaude : excellent mois. Octobre, doux et lumineux, est idéal pour la Cappadoce et la randonnée sur la côte lycienne. Novembre est plus frais et pluvieux, mais calme et bon marché."
+    }
+  ],
+  "stepsIntro": "Huit étapes, d'Istanbul à la mer Noire en passant par la Cappadoce, les grandes cités antiques et les côtes égéenne et méditerranéenne : à toi de composer ton itinéraire.",
   "essentials": {
     "bestPeriod": "Avril à juin, septembre-octobre",
     "languages": "Turc (anglais dans les lieux touristiques)",
@@ -137,6 +162,11 @@
         "tous"
       ],
       "summary": "À cheval sur deux continents, une ville de mosquées, de palais et de bazars, où les ferries sillonnent le Bosphore. L'une des plus belles villes du monde, tout simplement.",
+      "story": [
+        "À cheval sur deux continents, Istanbul est l'une des plus belles villes du monde, tout simplement. À Sultanahmet, Sainte-Sophie et la Mosquée bleue se font face, deux merveilles qui se répondent. Prévois une tenue couvrante, et un foulard pour les femmes dans les mosquées. Tout près, le palais de Topkapı, palais des sultans, déroule son harem, ses cours et ses pavillons : garde-lui une demi-journée.",
+        "Plonge ensuite dans le Grand Bazar et le bazar aux épices : plus de 4 000 boutiques sous des voûtes, parfums d'épices en prime. Tu vas te perdre, et c'est le but. Puis embarque sur un ferry public pour traverser le Bosphore, entre l'Europe et l'Asie, pour quelques pièces et le vent du large dans les cheveux. Notre balade préférée.",
+        "Sous la ville, la citerne Basilique déploie une forêt de colonnes souterraines héritée de l'époque byzantine, baignée de pénombre. Et pour flâner loin de la foule, file à Balat et Fener, entre maisons colorées, églises grecques et cafés."
+      ],
       "sleep": "Sultanahmet pour les monuments, Karaköy ou Beyoğlu pour l'ambiance, Kadıköy (côté asiatique) pour la vie locale.",
       "see": [
         {
@@ -189,6 +219,11 @@
         "tous"
       ],
       "summary": "Des cheminées de fée, des vallées sculptées par le vent, des églises troglodytes et des montgolfières qui s'élèvent au lever du soleil. On a l'impression d'être dans un conte.",
+      "story": [
+        "Cheminées de fée, vallées sculptées par le vent, églises troglodytes : en Cappadoce, on a l'impression d'être dans un conte. Le grand moment, ce sont les montgolfières au lever du soleil, à bord ou depuis un point de vue, quand le ciel se couvre de ballons. Tout dépend de la météo.",
+        "Au musée en plein air de Göreme, des églises rupestres couvertes de fresques byzantines se cachent dans la roche. En fin de journée, les vallées Rose et Rouge offrent une randonnée facile, superbe quand le coucher du soleil fait rougeoyer la pierre.",
+        "Sous terre, la ville souterraine de Derinkuyu s'explore en descendant d'étage en étage. Impressionnant. Plus loin, la vallée d'Ihlara est un canyon verdoyant, avec des églises creusées dans la falaise."
+      ],
       "sleep": "Dans un hôtel troglodyte à Göreme ou Uçhisar, pour dormir dans la roche.",
       "see": [
         {
@@ -236,6 +271,10 @@
         "souvenirs"
       ],
       "summary": "L'une des cités antiques les mieux conservées de Méditerranée, avec la façade majestueuse de sa bibliothèque de Celsus. On s'y voit vraiment remonter le temps.",
+      "story": [
+        "Éphèse est l'une des cités antiques les mieux conservées de Méditerranée, et on s'y voit vraiment remonter le temps. Arrive à l'ouverture pour parcourir le site : la façade majestueuse de la bibliothèque de Celsus, le grand théâtre, la voie des Courètes. Les maisons en terrasses, villas romaines à l'abri avec leurs mosaïques, donnent l'impression que leurs habitants viennent de partir.",
+        "Pour une pause, le village de Şirince, village de vignerons perché dans les collines, est parfait. Et si l'Antiquité t'a donné envie de plus, Priène et Milet, deux autres cités antiques presque désertes, sont rien que pour toi. Un luxe."
+      ],
       "sleep": "À Selçuk, petite ville tranquille à 3 km du site.",
       "see": [
         {
@@ -278,6 +317,10 @@
         "tous"
       ],
       "summary": "Des vasques de calcaire blanc remplies d'eau chaude, qui dominent la cité antique de Hiérapolis. Ça ne ressemble à rien d'autre, surtout quand le soleil se couche.",
+      "story": [
+        "Des vasques de calcaire blanc remplies d'eau chaude, et une cité antique tout en haut : Pamukkale ne ressemble à rien d'autre. Sur les travertins, on marche pieds nus, c'est obligatoire, et l'eau chaude glisse sous tes pas.",
+        "Là-haut, Hiérapolis dévoile son théâtre et sa nécropole, avec la vue sur les terrasses blanches. Puis glisse-toi dans la piscine antique, pour nager au milieu de colonnes romaines (l'entrée est en supplément). Le meilleur moment arrive au coucher du soleil, quand les terrasses sont magiques."
+      ],
       "sleep": "Dans le village au pied des travertins, pour monter au lever ou au coucher du soleil.",
       "see": [
         {
@@ -316,6 +359,10 @@
         "souvenirs"
       ],
       "summary": "Des criques turquoise, des tombeaux lyciens taillés dans la falaise et l'un des plus beaux sentiers de randonnée côtière du monde. Une fin de voyage entre mer et montagne, on en redemande.",
+      "story": [
+        "Pour finir le voyage entre mer et montagne, la côte lycienne aligne criques turquoise et tombeaux lyciens taillés dans la falaise. Au lagon d'Ölüdeniz, l'eau est turquoise, et les plus audacieux s'élancent en parapente depuis le mont Babadağ. À Kekova, une ville antique engloutie se découvre en kayak ou en bateau, au-dessus des ruines.",
+        "La voie lycienne, l'un des plus beaux sentiers de randonnée côtière du monde, déroule plus de 500 km à parcourir par tronçons, la mer toujours en vue. Sur une colline, Kayaköy, village grec abandonné en 1923, est silencieux et émouvant. On en redemande."
+      ],
       "sleep": "À Kaş pour le charme, Fethiye pour les services.",
       "see": [
         {
@@ -359,6 +406,11 @@
         "tous"
       ],
       "summary": "Une vieille ville ceinte de remparts au-dessus de son petit port, les monts Taurus en toile de fond et des cités antiques tout autour. Une étape facile, entre plages et ruines, à coupler avec la côte lycienne.",
+      "story": [
+        "Antalya est une étape facile, entre plages et ruines, avec les monts Taurus en toile de fond. Dans Kaleiçi, la vieille ville ceinte de remparts, les ruelles pavées et les maisons ottomanes descendent vers le vieux port. Passe sous la porte d'Hadrien, arche romaine dédiée à l'empereur, et repère le minaret cannelé de Yivli.",
+        "Autour, les cités antiques se succèdent. Le théâtre d'Aspendos, théâtre romain remarquablement conservé, accueille encore un festival d'opéra et de ballet, et l'aqueduc antique est tout proche. Plus à l'est, Side pose ses ruines sur une presqu'île, avec le temple d'Apollon au bord de l'eau et un grand théâtre, au cœur d'une station balnéaire.",
+        "Plus à l'écart, Termessos se perche à flanc de montagne, dans un parc national : Alexandre le Grand n'a pas réussi à la prendre, et son théâtre domine la plaine. Côté nature, aux chutes de Düden, la rivière plonge directement dans la mer, au bord d'un parc. La chute supérieure, en amont, mérite aussi le détour."
+      ],
       "sleep": "Dans Kaleiçi, la vieille ville, pour ses maisons ottomanes, ou près des plages de Konyaaltı et de Lara. Side fait une autre base, plus à l'est.",
       "see": [
         {
@@ -397,6 +449,11 @@
         "technofluenceur"
       ],
       "summary": "Des maisons blanches aux volets bleus, un château des chevaliers au-dessus du port et des goélettes de bois au quai. Bodrum, l'antique Halicarnasse, est une belle halte sur la côte égéenne.",
+      "story": [
+        "Des maisons blanches aux volets bleus et des goélettes de bois au quai : Bodrum, l'antique Halicarnasse, est une belle halte sur la côte égéenne. Au-dessus du port, le château Saint-Pierre a été bâti par les chevaliers Hospitaliers avec des pierres du Mausolée. Il abrite le musée d'archéologie sous-marine et la reconstitution de l'épave d'Uluburun.",
+        "Le Mausolée d'Halicarnasse, tombeau de Mausole, comptait parmi les sept merveilles du monde antique. Il n'en reste que les fondations et quelques sculptures. Le théâtre antique d'Halicarnasse, bâti au IVe siècle avant notre ère, a ensuite été agrandi.",
+        "Sur la péninsule, Gümüşlük est un village de pêcheurs posé sur le site de l'antique Myndos : des fondations se voient encore sous l'eau, à faible profondeur. On s'y attable pour du poisson et des mezze en bord de mer."
+      ],
       "sleep": "À Bodrum même, près du port et du château, ou dans un village plus calme de la péninsule, comme Gümüşlük.",
       "see": [
         {
@@ -431,6 +488,11 @@
         "experimentateur"
       ],
       "summary": "Un monastère accroché à une falaise, des collines couvertes de thé et des lacs de montagne dans la brume. La côte de la mer Noire montre une Turquie verte et pluvieuse, loin des plages du sud.",
+      "story": [
+        "Loin des plages du sud, la côte de la mer Noire montre une Turquie verte et pluvieuse. Près de Maçka, le monastère de Sumela s'accroche au pied d'une falaise qui domine la vallée d'Altındere. Restauré, il dévoile de nouveau ses fresques, longtemps cachées sous la chaux.",
+        "À Trabzon, Sainte-Sophie, église byzantine devenue mosquée, est le grand monument de la ville. Monte ensuite au parc de Boztepe, un jardin de thé avec vue sur Trabzon. Dans la province de Trabzon, Uzungöl est un lac né d'un glissement de terrain, entouré de hautes montagnes et de forêts, où la brume se pose parfois la nuit.",
+        "Sur cette côte aux collines couvertes de thé, Rize est la ville du thé de la mer Noire. Plus haut, le plateau d'Ayder est un plateau d'estive aux forêts denses, avec des cascades et des sources chaudes."
+      ],
       "sleep": "À Trabzon pour la ville et Sumela, puis au bord du lac d'Uzungöl ou sur le plateau d'Ayder pour la montagne.",
       "see": [
         {
