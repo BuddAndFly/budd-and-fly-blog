@@ -23,7 +23,7 @@
   },
   "summary": "Au cœur de la Route de la soie, l'Ouzbékistan se visite au printemps (avril-mai) et à l'automne (septembre-octobre). L'été est brûlant et l'hiver glacial, tu es prévenu. Pas de visa pour 30 jours, avec un passeport valable 6 mois après le retour. Et les trains rapides relient Tachkent, Samarcande et Boukhara en quelques heures, c'est un vrai plaisir.",
   "intro": [
-    "Au cœur de la Route de la soie, l'Ouzbékistan te fait lever les yeux sans arrêt. À Samarcande, la ville de Tamerlan, ce sont les faïences bleues et le Registan. À Boukhara, une ville-musée de 2 500 ans, des coupoles commerçantes et des dômes turquoise. À Khiva, une ville entièrement fortifiée en briques ocre, aux portes du désert. Et à Tachkent, la capitale, des stations de métro décorées comme des palais.",
+    "Au cœur de la Route de la soie, l'Ouzbékistan te fait lever les yeux sans arrêt. À Samarcande, la ville de Tamerlan, ce sont les faïences bleues et le Registan. À Boukhara, une ville deux fois millénaire, des médersas et des coupoles bleues. À Khiva, une ville entièrement fortifiée en briques crues, aux portes du désert. Et à Tachkent, la capitale, des stations de métro décorées comme des palais.",
     "Pars au printemps, en avril-mai, ou à l'automne, en septembre-octobre : l'été dépasse souvent 40 °C et l'hiver est très froid. Pas de visa pour 30 jours maximum, avec un passeport valable au moins 6 mois après la date de retour. Au-delà de 72 heures, ton séjour doit être enregistré : hôtels et maisons d'hôtes s'en chargent, garde bien les justificatifs. Le pays est en vigilance renforcée en dehors des zones frontalières, et les villes de la Route de la soie ne sont pas concernées par les zones déconseillées.",
     "En huit jours, l'itinéraire de la Route de la soie relie Tachkent, Samarcande et Boukhara en train rapide, en quelques heures à chaque fois. Avec douze jours, tu ajoutes Khiva et les forteresses du désert. Ce guide te donne, ville par ville, les monuments à voir, les coins plus discrets et les infos pratiques pour circuler en train, en avion ou en taxi."
   ],
@@ -149,42 +149,51 @@
   "cities": [
     {
       "slug": "samarcande",
+      "index": true,
       "name": "Samarcande",
       "nights": "3 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "La ville de Tamerlan, de ses faïences bleues et du Registan, l'un des plus beaux ensembles architecturaux du monde islamique. Prépare-toi à lever les yeux, encore et encore.",
+      "summary": "La ville de Tamerlan, de ses faïences bleues et du Registan, l'un des sommets de l'architecture islamique d'Asie centrale. Prépare-toi à lever les yeux, encore et encore.",
       "story": [
-        "Ville de Tamerlan et des faïences bleues, Samarcande te fait lever les yeux, encore et encore. Le Registan, l'un des plus beaux ensembles architecturaux du monde islamique, aligne trois médersas face à face. Elles s'embrasent au coucher du soleil avant de s'illuminer le soir. Grandiose.",
-        "La nécropole de Shah-i-Zinda est notre coup de cœur : une allée de mausolées aux céramiques éblouissantes, où le bleu change à chaque pas. Ne manque pas non plus le Gour-Emir, le mausolée de Tamerlan.",
-        "Pour une pause loin des grands monuments, file au moulin à papier de Konigil. Tu y vois naître sous tes yeux le papier de soie, fabriqué à l'ancienne. Un autre visage de la ville, côté savoir-faire."
+        "Ville de Tamerlan et des faïences bleues, Samarcande te fait lever les yeux, encore et encore. Le Registan, cœur de l'Empire timouride et l'un des sommets de l'architecture islamique d'Asie centrale, aligne trois médersas face à face : celle d'Ulugh Beg, la Sher-Dor aux tigres sur son portail et la Tilla-Kari, dont la mosquée est abondamment dorée. Grandiose.",
+        "Au nord-est de la ville, la nécropole de Shah-i-Zinda est notre coup de cœur : plus de vingt édifices élevés du XIe au XIXe siècle, reliés par des passages voûtés, dont les mausolées de proches de Tamerlan. Le conquérant repose au Gour-Emir, mausolée qui a inspiré les tombeaux moghols de ses descendants en Inde, jusqu'au Taj Mahal. La mosquée Bibi-Khanym, élevée de 1399 à 1404, sous son règne, fut l'une des plus vastes du monde islamique, et garde sa coupole de céramique turquoise.",
+        "Loin des grands portails, l'observatoire d'Ulugh Beg rappelle que le petit-fils de Tamerlan était astronome : bâti dans les années 1420, détruit en 1449, redécouvert en 1908, il montre encore ses fondations et la partie enterrée de son quadrant de marbre. Près de Bibi-Khanym, la colline herbeuse d'Afrasiab cache la Samarcande antique, habitée jusqu'à l'invasion mongole, et ses fresques t'attendent au musée voisin."
       ],
-      "sleep": "Près du Registan ou dans la vieille ville.",
+      "sleep": "Près du Registan ou dans la vieille ville, où se trouvent les grands monuments.",
       "see": [
         {
           "name": "Le Registan",
-          "note": "Trois médersas face à face, qui s'embrasent au coucher du soleil avant de s'illuminer le soir. Grandiose."
+          "note": "Le cœur de l'Empire timouride : trois médersas face à face, celle d'Ulugh Beg, la Sher-Dor aux tigres sur son portail et la Tilla-Kari, dont la mosquée est abondamment dorée. Grandiose."
         },
         {
           "name": "La nécropole de Shah-i-Zinda",
-          "note": "Une allée de mausolées aux céramiques éblouissantes, où le bleu change à chaque pas. Notre coup de cœur."
+          "note": "Au nord-est de la ville, plus de vingt édifices élevés du XIe au XIXe siècle et reliés par des passages voûtés, dont les mausolées de proches de Tamerlan. Notre coup de cœur."
         },
         {
           "name": "Le Gour-Emir",
-          "note": "Le mausolée de Tamerlan, à ne pas manquer."
+          "note": "Le mausolée de Tamerlan. Son architecture a inspiré les tombeaux moghols bâtis par ses descendants en Inde, jusqu'au Taj Mahal."
+        },
+        {
+          "name": "La mosquée Bibi-Khanym",
+          "note": "Élevée de 1399 à 1404, sous Tamerlan, l'une des plus vastes mosquées du monde islamique de son temps. Restaurée en partie, avec sa coupole couverte de céramique turquoise."
         }
       ],
       "hidden": [
         {
-          "name": "Le moulin à papier de Konigil",
-          "note": "Pour voir naître sous tes yeux le papier de soie, fabriqué à l'ancienne."
+          "name": "L'observatoire d'Ulugh Beg",
+          "note": "Bâti dans les années 1420 par Ulugh Beg, petit-fils de Tamerlan et astronome, détruit en 1449 puis redécouvert en 1908. Restent les fondations et la partie enterrée du grand quadrant de marbre."
+        },
+        {
+          "name": "Le site d'Afrasiab",
+          "note": "La Samarcande antique, une colline herbeuse près de Bibi-Khanym, habitée jusqu'à l'invasion mongole. Ses fresques sont exposées au musée d'Afrasiab, juste à côté."
         }
       ],
-      "eat": "Le plov (riz aux carottes et à la viande) et le pain rond de Samarcande, tout juste sorti du four.",
-      "getAround": "À pied et en taxi par application. Train rapide depuis Tachkent (environ 2 h).",
-      "tip": "Le Registan est encore plus beau tôt le matin, avant l'arrivée des cars.",
+      "eat": "Le plov, plat national de riz, viande, carottes et oignons cuit au chaudron, et le pain de Samarcande, petit et épais, cuit au four tandir. Le bazar Siyob est juste à côté de Bibi-Khanym.",
+      "getAround": "À pied dans la vieille ville, et en taxi avec licence ou par application. Le train rapide Afrosiyob relie Tachkent en un peu plus de 2 heures, puis continue vers Boukhara.",
+      "tip": "Les billets du train rapide Afrosiyob partent souvent des mois à l'avance : réserve dès que tu connais tes dates.",
       "photo": {
         "src": "/images/destinations/ouzbekistan/samarcande.jpg",
         "alt": "Les faïences bleues et le minaret de la médersa Ulugh Beg, sur le Registan de Samarcande",
@@ -197,42 +206,51 @@
     },
     {
       "slug": "boukhara",
+      "index": true,
       "name": "Boukhara",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une ville-musée de 2 500 ans, avec ses coupoles commerçantes, ses médersas aux dômes turquoise et son bassin ombragé. On s'y sent tout de suite bien, et on y flâne des heures.",
+      "summary": "Une ville deux fois millénaire, avec son grand minaret, ses médersas, sa citadelle et un bassin à l'ombre de vieux arbres. On s'y sent tout de suite bien, et on y flâne des heures.",
       "story": [
-        "Une ville-musée de 2 500 ans, où l'on se sent tout de suite bien et où l'on flâne des heures, entre coupoles commerçantes et médersas aux dômes turquoise. Le minaret Kalon domine tout l'ensemble Poi-Kalon qui l'entoure. Saisissant.",
-        "La citadelle de l'Ark, forteresse des émirs, impose ses puissantes murailles. Puis, pour souffler à l'ombre, rejoins le Lyabi Khaouz, un bassin entouré de médersas et de salons de thé.",
-        "Garde du temps pour chercher le Tchor-Minor : cachée dans un quartier résidentiel, cette petite porte à quatre minarets se mérite. Une jolie surprise, au détour des maisons."
+        "Deux fois millénaire, la ville se parcourt à pied, et l'on s'y sent tout de suite bien. Le minaret Kalon, son symbole élevé au XIIe siècle, domine l'ensemble Poi-Kalon : la mosquée Kalon, coiffée d'une coupole bleue, et la médersa Mir-i-Arab lui font face. Saisissant.",
+        "Plus loin, la citadelle de l'Ark, forteresse massive qui abrita les cours royales pendant des siècles, garde aujourd'hui des musées, la salle du trône et la mosquée de la cour. Puis souffle au Lyabi Khaouz, l'un des rares bassins conservés, à l'ombre d'arbres centenaires, entre la médersa Koukeldach et les édifices de Nadir Divan-Beghi. Hors du centre historique, au milieu d'un parc, le mausolée des Samanides, cube de briques du Xe siècle au décor de vannerie, compte parmi les plus anciens de l'architecture islamique.",
+        "Garde du temps pour les coins plus discrets. Dans une ruelle au nord-est du Lyabi Khaouz, le Tchor-Minor, porte d'une médersa disparue, aligne ses quatre tours : son nom veut dire « quatre minarets ». Et la mosquée Magoki Attori, plus basse que les rues alentour, dégagée par des fouilles en 1935, montre une façade du XIIe siècle et abrite un musée du tapis."
       ],
       "sleep": "Dans une maison d'hôtes de la vieille ville, près du Lyabi Khaouz.",
       "see": [
         {
           "name": "Le minaret Kalon",
-          "note": "Il domine tout l'ensemble Poi-Kalon qui l'entoure. Saisissant."
+          "note": "Le symbole de Boukhara, élevé au XIIe siècle. Il domine l'ensemble Poi-Kalon, avec la mosquée Kalon, coiffée d'une coupole bleue, et la médersa Mir-i-Arab. Saisissant."
         },
         {
           "name": "La citadelle de l'Ark",
-          "note": "La forteresse des émirs et ses puissantes murailles."
+          "note": "Une forteresse massive, résidence des cours royales pendant des siècles, restée militaire jusqu'en 1920. Elle abrite aujourd'hui des musées, la salle du trône et la mosquée de la cour."
         },
         {
           "name": "Le Lyabi Khaouz",
-          "note": "Un bassin entouré de médersas et de salons de thé, pour souffler à l'ombre."
+          "note": "L'un des rares bassins conservés, à l'ombre d'arbres centenaires, bordé par la médersa Koukeldach et les deux édifices de Nadir Divan-Beghi. Pour souffler."
+        },
+        {
+          "name": "Le mausolée des Samanides",
+          "note": "Un cube de briques du Xe siècle, au décor qui imite la vannerie, l'un des plus anciens mausolées de l'architecture islamique. Il se trouve au centre d'un parc, juste hors du centre historique."
         }
       ],
       "hidden": [
         {
           "name": "Le Tchor-Minor",
-          "note": "Une petite porte à quatre minarets, cachée dans un quartier résidentiel. Une jolie surprise."
+          "note": "Dans une ruelle au nord-est du Lyabi Khaouz, la porte d'une médersa disparue, coiffée de quatre tours : son nom signifie « quatre minarets ». Une jolie surprise."
+        },
+        {
+          "name": "La mosquée Magoki Attori",
+          "note": "Plus basse que les rues qui l'entourent, elle a été dégagée par des fouilles en 1935. Sa façade sud remonte au XIIe siècle, et elle abrite un musée du tapis."
         }
       ],
-      "eat": "Le thé vert, à siroter dans les maisons de thé au bord du bassin.",
-      "getAround": "À pied : la vieille ville est compacte.",
-      "tip": "Sous les coupoles, les marchands proposent tapis et suzanis : prends le temps de comparer.",
+      "eat": "Le thé vert, boisson nationale servie sans sucre dans les maisons de thé, les tchaïkhanas, et le pain de Boukhara, saupoudré de sésame ou de nigelle.",
+      "getAround": "À pied dans le centre historique. Le train rapide Afrosiyob arrive de Tachkent, via Samarcande, en un peu plus de trois heures.",
+      "tip": "Laisse tes objets de valeur au coffre de l'hôtel et surveille tes affaires : France Diplomatie signale des vols à la tire, notamment dans les transports en commun.",
       "photo": {
         "src": "/images/destinations/ouzbekistan/boukhara.jpg",
         "alt": "La médersa Mir-i-Arab et ses coupoles turquoise, à Boukhara",
@@ -245,42 +263,51 @@
     },
     {
       "slug": "khiva",
+      "index": true,
       "name": "Khiva",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Une ville entièrement fortifiée en briques ocre, comme figée dans le temps aux portes du désert, hérissée de minarets. Le soir, sur les remparts, la magie opère.",
+      "summary": "Une ville intérieure entièrement ceinte de remparts de briques crues, hérissée de minarets, comme figée dans le temps aux portes du désert. Le premier site d'Ouzbékistan classé à l'Unesco.",
       "story": [
-        "Entièrement fortifiée en briques ocre et hérissée de minarets, la ville semble figée dans le temps, aux portes du désert. Son cœur, Itchan Kala, la ville intérieure classée à l'Unesco, est un dédale de terre et de briques.",
-        "Au détour des ruelles, le minaret Kalta Minor, resté inachevé, accroche la lumière avec ses céramiques turquoise. Le soir, monte sur les remparts au coucher du soleil : les toits et les minarets rougissent, et la magie opère.",
-        "Pour prolonger, pars en excursion vers les forteresses du Khorezm, les « qala » en ruines, perdues dans le désert. Une sortie hors les murs, après les ruelles de la ville intérieure."
+        "Entièrement ceinte de remparts de briques crues et hérissée de minarets, la ville semble figée dans le temps, aux portes du désert. Son cœur, Itchan Kala, la ville intérieure classée à l'Unesco depuis 1990, garde plus de cinquante monuments et quelque 250 vieilles maisons, surtout des XVIIIe et XIXe siècles.",
+        "Au détour des ruelles, le minaret Kalta Minor, « le minaret court », est resté inachevé à la mort du khan Mohammed Amin : il est couvert du pied au sommet de briques turquoise vernissées et de majoliques. Les remparts et les portes, une dizaine de mètres de briques crues flanqués de tours de guet, s'ouvrent aux quatre points cardinaux, d'Ota à l'ouest à Polvon à l'est. Entre les deux, la mosquée Djouma déploie sa salle au toit plat, portée par plus de deux cents colonnes de bois.",
+        "Pour prendre de la hauteur, monte à la tour d'Ak-Cheikh-Bobo : la vue embrasse la ville et la silhouette insolite du Kalta Minor. Puis pars en excursion vers les forteresses du Khorezm, dans le Karakalpakstan voisin, où Ayaz-Kala domine le désert du Kyzylkoum et où Toprak-Kala, ancienne capitale, a livré des peintures murales."
       ],
-      "sleep": "À l'intérieur des remparts d'Itchan Kala, pour la vivre une fois les visiteurs partis.",
+      "sleep": "À l'intérieur des remparts d'Itchan Kala, dans l'une des maisons d'hôtes de la ville.",
       "see": [
         {
           "name": "Itchan Kala",
-          "note": "La ville intérieure, classée à l'Unesco, un dédale de terre et de briques."
+          "note": "La ville intérieure, classée à l'Unesco depuis 1990 : plus de cinquante monuments et quelque 250 vieilles maisons, surtout des XVIIIe et XIXe siècles."
         },
         {
           "name": "Le minaret Kalta Minor",
-          "note": "Un minaret inachevé couvert de céramiques turquoise, qui accroche la lumière."
+          "note": "« Le minaret court », resté inachevé à la mort du khan Mohammed Amin, au milieu du XIXe siècle. Il est couvert du pied au sommet de briques turquoise vernissées et de majoliques."
         },
         {
-          "name": "Les remparts au coucher du soleil",
-          "note": "Les toits et les minarets qui rougissent quand le soleil se couche."
+          "name": "Les remparts et les portes",
+          "note": "Des murs de briques crues d'une dizaine de mètres, flanqués de tours de guet et percés de quatre portes : Ota à l'ouest, Polvon à l'est, Tosh au sud et Bogcha au nord."
+        },
+        {
+          "name": "La mosquée Djouma",
+          "note": "Au centre d'Itchan Kala, sur la rue qui relie les portes ouest et est, une grande salle au toit plat portée par plus de deux cents colonnes de bois, avec son minaret."
         }
       ],
       "hidden": [
         {
           "name": "Les forteresses du Khorezm",
-          "note": "Les « qala » en ruines, perdues dans le désert, à faire en excursion."
+          "note": "Dans le Karakalpakstan voisin, à faire en excursion : Ayaz-Kala domine le désert du Kyzylkoum depuis sa colline, et Toprak-Kala, ancienne capitale, a livré des peintures murales."
+        },
+        {
+          "name": "La tour d'Ak-Cheikh-Bobo",
+          "note": "Une tour d'observation d'Itchan Kala, d'où la vue embrasse la ville et la silhouette insolite du Kalta Minor."
         }
       ],
-      "eat": "Le shivit oshi, des nouilles vertes à l'aneth.",
-      "getAround": "Train ou vol vers Ourguentch, puis taxi (30 minutes).",
-      "tip": "Khiva est loin de tout : le train de nuit ou l'avion te feront gagner du temps.",
+      "eat": "Le plov, plat national cuit au chaudron, et les plats de nouilles, piliers de la cuisine ouzbèke, comme le lagman, servi en soupe ou en plat principal.",
+      "getAround": "Train direct depuis Tachkent jusqu'à la gare de Khiva, ou avion jusqu'à Ourguentch, à une trentaine de kilomètres, reliée à Khiva par un train de banlieue.",
+      "tip": "Khiva est loin de tout, de l'autre côté du désert du Kyzylkoum : le train direct ou l'avion te feront gagner du temps.",
       "photo": {
         "src": "/images/destinations/ouzbekistan/khiva.jpg",
         "alt": "Les toits de terre et le minaret Kalta Minor dans l'Itchan Kala, à Khiva",
@@ -293,36 +320,51 @@
     },
     {
       "slug": "tachkent",
+      "index": true,
       "name": "Tachkent",
       "nights": "1 à 2 nuits",
       "for": [
         "technofluenceur",
         "experimentateur"
       ],
-      "summary": "La capitale moderne, ses stations de métro somptueuses, son grand bazar et ses coupoles turquoise dans la lumière du soir. Pleine de surprises, au début comme à la fin du voyage.",
+      "summary": "La capitale moderne, son métro aux stations décorées comme des palais, son grand bazar sous un dôme bleu et ses médersas rescapées du séisme de 1966. Pleine de surprises, au début comme à la fin du voyage.",
       "story": [
-        "La capitale moderne est pleine de surprises, au début comme à la fin du voyage. Descends d'abord dans le métro : ses stations sont décorées comme des palais. Si, si. Et le soir, ses coupoles turquoise prennent la lumière.",
-        "Au bazar Tchorsou, sous une immense coupole verte, plonge dans un tourbillon de couleurs et d'odeurs. Termine par l'ensemble Khast Imam, qui garde l'un des plus anciens Corans du monde sous ses coupoles turquoise."
+        "Pleine de surprises, la capitale moderne ouvre et referme le voyage. Descends d'abord dans le métro, le premier d'Asie centrale, ouvert en 1977 : chaque station a son thème, ses œuvres d'art, son marbre ou ses céramiques, et l'ensemble ressemble à une suite de palais. Si, si.",
+        "En surface, le bazar Tchorsou s'abrite sous un grand dôme bleu des années 1980, inscrit à l'Unesco en 2026 avec neuf autres sites modernistes de la ville, et tout le quotidien s'y vend. Dans la vieille ville, l'ensemble Khast Imam réunit médersas, mosquées et mausolée près de la tombe du premier imam de Tachkent, et le Coran de Samarcande, longtemps gardé ici, a rejoint le Centre de la civilisation islamique, ouvert à côté en 2026. Le musée Amir Timour, ouvert en 1996, raconte Tamerlan, le conquérant dont Samarcande fut la capitale.",
+        "Au bord du bazar, la médersa Koukeldach, briques jaunes du XVIe siècle et portail flanqué de deux tours, a été caravansérail, forteresse et musée avant de redevenir médersa. Et pour les amoureux d'artisanat, le musée d'État des Arts appliqués réunit plus de 4 000 pièces : bois sculpté, céramique, bijoux, broderie et tissage d'or."
       ],
       "sleep": "Dans le centre, près de la place Amir Timour.",
       "see": [
         {
           "name": "Le métro",
-          "note": "Des stations décorées comme des palais. Si, si."
+          "note": "Le premier métro d'Asie centrale, ouvert en 1977. Chaque station a son thème, avec ses œuvres d'art, son marbre, son granit ou ses céramiques. Des stations décorées comme des palais. Si, si."
         },
         {
           "name": "Le bazar Tchorsou",
-          "note": "Sous une immense coupole verte, un tourbillon de couleurs et d'odeurs."
+          "note": "Le bazar traditionnel de la vieille ville, sous un grand dôme bleu des années 1980, inscrit à l'Unesco en 2026 avec neuf autres sites modernistes de Tachkent. Tout le quotidien s'y vend."
         },
         {
           "name": "L'ensemble Khast Imam",
-          "note": "Avec l'un des plus anciens Corans du monde, sous des coupoles turquoise."
+          "note": "Dans la vieille ville, médersas, mosquées et mausolée élevés près de la tombe du premier imam de Tachkent. Le Coran de Samarcande, longtemps gardé ici, a rejoint le Centre de la civilisation islamique, ouvert à côté en 2026."
+        },
+        {
+          "name": "Le musée Amir Timour",
+          "note": "Ouvert en 1996, il est consacré à Tamerlan, le conquérant dont Samarcande fut la capitale."
         }
       ],
-      "hidden": [],
-      "eat": "Le plov du centre du plov, cuisiné dans d'immenses chaudrons fumants.",
-      "getAround": "Métro et taxis par application.",
-      "tip": "Réserve tes billets de train rapide dès ton arrivée, ils partent vite.",
+      "hidden": [
+        {
+          "name": "La médersa Koukeldach",
+          "note": "Au bord du bazar Tchorsou, une médersa de briques jaunes du XVIe siècle, au portail flanqué de deux tours. Tour à tour caravansérail, forteresse et musée, elle est redevenue médersa."
+        },
+        {
+          "name": "Le musée d'État des Arts appliqués",
+          "note": "Plus de 4 000 pièces d'art décoratif ouzbek : bois sculpté, céramique, bijoux, broderie et tissage d'or."
+        }
+      ],
+      "eat": "Le plov, plat national inscrit par l'Unesco, que les maîtres oshpaz préparent dans d'immenses chaudrons, les kazans. Et à Tachkent, on boit plutôt du thé noir, sans lait ni sucre.",
+      "getAround": "Le métro, avec la carte de transport ATTO, et les taxis par application ou avec licence.",
+      "tip": "Réserve tôt tes billets de train rapide, souvent pris des mois à l'avance. Et le soir, évite les déplacements à pied, surtout en solo, comme le conseille France Diplomatie.",
       "photo": {
         "src": "/images/destinations/ouzbekistan/tachkent.jpg",
         "alt": "L'ensemble Khast Imam et ses coupoles turquoise dans la lumière du soir, à Tachkent",

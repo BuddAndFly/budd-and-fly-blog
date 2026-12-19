@@ -150,36 +150,51 @@
   "cities": [
     {
       "slug": "bwindi",
+      "index": true,
       "name": "La forêt impénétrable de Bwindi",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Une forêt primaire classée à l'Unesco, qui abrite près de la moitié des gorilles de montagne du monde. Rien que d'y penser, on a des frissons : une rencontre qui peut justifier tout le voyage.",
+      "summary": "Une forêt classée à l'Unesco, accessible seulement à pied, qui abrite près de la moitié des gorilles de montagne du monde. Rien que d'y penser, on a des frissons : une rencontre qui peut justifier tout le voyage.",
       "story": [
-        "Une forêt primaire classée à l'Unesco, qui abrite près de la moitié des gorilles de montagne du monde : rien que d'y penser, on a des frissons. Le pistage des gorilles t'offre une heure auprès d'une famille habituée à l'homme, encadrée par des rangers. Un face-à-face bouleversant, une rencontre qui peut justifier tout le voyage.",
-        "Les villages batwa se découvrent lors d'une visite communautaire, dans le respect et l'échange. Puis pose-toi au lac Bunyonyi, parsemé d'îles et bordé de terrasses, parfait pour souffler après l'effort."
+        "Ici, la forêt ne se traverse qu'à pied. Classée à l'Unesco, elle abrite près de la moitié des gorilles de montagne du monde, et rien que d'y penser, on a des frissons. Le pistage des gorilles te mène, avec des rangers, auprès de familles habituées à l'homme, dans les secteurs de Buhoma, Ruhija, Rushaga ou Nkuringo. Une règle demande de rester à sept mètres d'eux. Une rencontre qui peut justifier tout le voyage.",
+        "Autour, la forêt et sa faune comptent plus de 350 espèces d'oiseaux, dont des calaos et des touracos, et dix espèces de primates, du chimpanzé au colobe noir et blanc et au cercopithèque de L'Hoest. Les villages batwa racontent une autre histoire : ce peuple de chasseurs-cueilleurs vivait dans la forêt avant d'en être expulsé à la création du parc, et la rencontre se fait lors de visites communautaires, dans le respect.",
+        "Pour souffler, file au lac Bunyonyi, entre Kabale et Kisoro : 29 îles, des collines en terrasses, la baignade, les sorties en bateau et les oiseaux. Sur l'île de Bwama, le missionnaire Leonard Sharp a fondé dans les années 1930 un centre de soins pour les malades de la lèpre, avec une église. Tout près, Akampene, l'île de la Punition, garde une page sombre : les Bakiga y abandonnaient autrefois les jeunes filles enceintes hors mariage, une pratique disparue au XXe siècle."
       ],
-      "sleep": "En lodge, à proximité du secteur de pistage réservé.",
+      "sleep": "En lodge, près du secteur de pistage réservé, ou au bord du lac Bunyonyi, à l'ouest de Kabale, la ville la plus proche du parc.",
       "see": [
         {
           "name": "Le pistage des gorilles",
-          "note": "Une heure auprès d'une famille habituée à l'homme, encadrée par des rangers. Un face-à-face bouleversant."
+          "note": "Les familles habituées à l'homme se rejoignent à pied, avec des rangers, dans les secteurs de Buhoma, Ruhija, Rushaga et Nkuringo. Une règle demande de rester à sept mètres des gorilles."
+        },
+        {
+          "name": "La forêt et sa faune",
+          "note": "Plus de 350 espèces d'oiseaux, dont des calaos et des touracos, et dix espèces de primates, parmi lesquelles le chimpanzé, le colobe noir et blanc et le cercopithèque de L'Hoest."
         },
         {
           "name": "Les villages batwa",
-          "note": "Pour une visite communautaire, dans le respect et l'échange."
+          "note": "Ce peuple de chasseurs-cueilleurs vivait dans la forêt avant d'en être expulsé à la création du parc national. La rencontre se fait lors de visites communautaires, dans le respect."
         },
         {
           "name": "Le lac Bunyonyi",
-          "note": "Un lac parsemé d'îles et bordé de terrasses, parfait pour te poser après l'effort."
+          "note": "Entre Kabale et Kisoro, un lac d'altitude semé de 29 îles et entouré de collines en terrasses. Baignade, sorties en bateau et oiseaux, parfait pour te poser après l'effort."
         }
       ],
-      "hidden": [],
-      "eat": "Le rolex, une omelette roulée dans un chapati.",
-      "getAround": "4x4 avec chauffeur ou vol léger vers Kihihi ou Kisoro.",
-      "tip": "La marche peut durer de 1 à 6 heures sur des pentes raides. Prends des gants, des guêtres, et fais appel à un porteur local.",
+      "hidden": [
+        {
+          "name": "L'île de Bwama",
+          "note": "Sur le lac Bunyonyi, le missionnaire Leonard Sharp y a fondé un centre de soins pour les malades de la lèpre, avec une église, dans les années 1930."
+        },
+        {
+          "name": "Akampene, l'île de la Punition",
+          "note": "Un îlot du lac Bunyonyi où les Bakiga abandonnaient autrefois les jeunes filles enceintes hors mariage, une pratique disparue au XXe siècle. Une page sombre de l'histoire locale."
+        }
+      ],
+      "eat": "Le rolex, une omelette aux légumes roulée dans un chapati, que l'on mange à toute heure, et le matoke, de la banane verte cuite à la vapeur et écrasée, servie avec une sauce.",
+      "getAround": "En 4x4 avec chauffeur, la formule la plus sûre sur ces routes, ou en vol léger, par exemple jusqu'à l'aérodrome de Kisoro. Évite de rouler de nuit, comme le recommande France Diplomatie.",
+      "tip": "Le relief est très accidenté, le parc se parcourt uniquement à pied et la majeure partie dépasse 2 000 mètres. Ne quitte pas les sentiers et reste avec ton guide ou ton ranger.",
       "photo": {
         "src": "/images/destinations/ouganda/bwindi.jpg",
         "alt": "Un gorille de montagne assis dans la végétation de la forêt de Bwindi",
@@ -192,42 +207,51 @@
     },
     {
       "slug": "queen-elizabeth-kibale",
+      "index": true,
       "name": "Queen Elizabeth et Kibale",
       "nights": "4 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Des lions qui grimpent aux arbres, un chenal où se pressent hippopotames et buffles, et la forêt des chimpanzés. Le combo est assez dingue.",
+      "summary": "Des lions qui grimpent aux arbres, un chenal plein d'hippopotames et de crocodiles, et une forêt où vivent les chimpanzés. Le combo est assez dingue, dans deux parcs reliés par un même corridor de forêt.",
       "story": [
-        "Des lions qui grimpent aux arbres, un chenal où se pressent hippopotames et buffles, et la forêt des chimpanzés : le combo est assez dingue. À Kibale, pars sur la trace des chimpanzés dans la forêt, avec un permis à réserver.",
-        "À Queen Elizabeth, la croisière sur le canal de Kazinga fait défiler hippopotames, éléphants et oiseaux, au fil de l'eau. Dans le secteur d'Ishasha, cherche entre les branches les lions qui vivent dans les arbres.",
-        "Pour changer de rythme entre deux sorties, les lacs de cratère de Fort Portal invitent à randonner et à te baigner, dans un décor de cratères. Une autre façon de profiter de l'étape, à pied et dans l'eau."
+        "Des lions qui grimpent aux arbres, un chenal plein d'hippopotames, une forêt de chimpanzés : le combo est assez dingue. À Kibale, le pistage des chimpanzés te plonge dans une forêt tropicale humide où vivent des communautés habituées à l'homme, parmi treize espèces de primates, dont le colobe bai d'Ouganda et le mangabey d'Ouganda. Cette forêt se prolonge jusqu'à Queen Elizabeth par un corridor continu.",
+        "Au cœur de Queen Elizabeth, le canal de Kazinga relie les lacs Édouard et George, avec l'une des plus fortes concentrations d'hippopotames au monde, de nombreux crocodiles du Nil et des oiseaux. Dans le secteur d'Ishasha, district de Rukungiri, cherche entre les branches les lions qui grimpent aux arbres, dont les mâles portent souvent une crinière noire. Le parc aligne aussi cônes volcaniques et cratères profonds, comme ceux de Katwe, d'où l'on extrait le sel.",
+        "Hors des pistes de safari, la forêt de Maramagambo, au sud du parc, est bordée par les lacs de cratère Kyasanduka et Nyamasingiri, avec chimpanzés et cercopithèques à queue rouge, et une grotte aux chauves-souris à observer depuis une plateforme. Et Fort Portal, ancien siège du royaume du Tooro et ville touristique nommée d'après le diplomate Gerald Portal, fait une halte en altitude."
       ],
-      "sleep": "À Fort Portal ou en lodge près des parcs.",
+      "sleep": "À Fort Portal, ville touristique à l'ouest de Kampala, ou en lodge près des parcs, à Kibale comme à Queen Elizabeth.",
       "see": [
         {
           "name": "Le pistage des chimpanzés à Kibale",
-          "note": "Partir sur la trace des chimpanzés dans la forêt. Le permis se réserve."
+          "note": "Une forêt tropicale humide où vivent des communautés de chimpanzés habituées à l'homme, parmi treize espèces de primates, dont le colobe bai d'Ouganda et le mangabey d'Ouganda."
         },
         {
-          "name": "La croisière sur le canal de Kazinga",
-          "note": "Hippopotames, éléphants et oiseaux défilent sous tes yeux, au fil de l'eau."
+          "name": "Le canal de Kazinga",
+          "note": "Ce chenal naturel relie les lacs Édouard et George au cœur de Queen Elizabeth. L'une des plus fortes concentrations d'hippopotames au monde, de nombreux crocodiles du Nil et des oiseaux."
         },
         {
           "name": "Le secteur d'Ishasha",
-          "note": "Le coin des lions qui vivent dans les arbres, à repérer entre les branches."
+          "note": "Le coin des lions qui grimpent aux arbres, dans le district de Rukungiri. Les mâles y portent souvent une crinière noire."
+        },
+        {
+          "name": "Les cratères de Katwe",
+          "note": "Le parc est aussi connu pour ses cônes volcaniques et ses cratères profonds, dont beaucoup abritent un lac. Dans ceux de Katwe, on extrait le sel."
         }
       ],
       "hidden": [
         {
-          "name": "Les lacs de cratère de Fort Portal",
-          "note": "Pour randonner et te baigner, dans un décor de cratères."
+          "name": "La forêt de Maramagambo",
+          "note": "Au sud du parc, bordée par les lacs de cratère Kyasanduka et Nyamasingiri, avec chimpanzés et cercopithèques à queue rouge. Sa grotte aux chauves-souris s'observe depuis une plateforme."
+        },
+        {
+          "name": "Fort Portal",
+          "note": "L'ancien siège du royaume du Tooro, à plus de 1 500 mètres d'altitude, porte le nom du diplomate britannique Gerald Portal. Elle a reçu le statut de ville touristique."
         }
       ],
-      "eat": "Le matoke, de la banane plantain écrasée.",
-      "getAround": "4x4 avec chauffeur.",
-      "tip": "Reste dans les zones touristiques : la frontière congolaise, toute proche, est formellement déconseillée sans encadrement.",
+      "eat": "Le matoke, de la banane verte cuite à la vapeur et écrasée, avec une sauce aux arachides, aux haricots ou à la viande. Et le rolex, l'omelette roulée dans un chapati.",
+      "getAround": "En 4x4 avec chauffeur. Fort Portal se rejoint depuis Kampala par une route goudronnée. Ne roule pas de nuit hors de Kampala, comme le recommande France Diplomatie.",
+      "tip": "Queen Elizabeth est en vigilance renforcée : ne sors pas des sentiers et reste avec un guide ou un ranger. La frontière congolaise, toute proche, est formellement déconseillée.",
       "photo": {
         "src": "/images/destinations/ouganda/queen-elizabeth-kibale.jpg",
         "alt": "Buffles et hippopotames dans le canal de Kazinga, au parc Queen Elizabeth",
@@ -240,41 +264,51 @@
     },
     {
       "slug": "murchison",
+      "index": true,
       "name": "Murchison Falls",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Le Nil qui s'engouffre en grondant dans une gorge de 7 mètres, et un parc de savane plein de girafes. Un final grandiose, à combiner avec Ziwa sur la même route.",
+      "summary": "Le Nil qui se faufile dans une gorge de 7 mètres avant de plonger, et un parc de savane où vivent les girafes. Un final grandiose, à combiner avec Ziwa et la forêt de Budongo, sur la route depuis Kampala.",
       "story": [
-        "Le Nil s'engouffre en grondant dans une gorge de 7 mètres, au cœur d'un parc de savane plein de girafes. Au sommet des chutes, tout près de la gorge, tu sens toute la puissance du fleuve qui jaillit. Puis la croisière jusqu'au pied des chutes te mène au fracas de l'eau, avec crocodiles et hippopotames tout au long du trajet.",
-        "Sur la rive nord, le safari dévoile girafes, éléphants et lions dans les grands espaces de la savane. Et sur la même route, le sanctuaire de Ziwa te permet d'observer les rhinocéros à pied, une expérience rare."
+        "Un final grandiose. Au sommet des chutes, le Nil se force un passage de 7 mètres de large dans la roche, puis plonge avant de filer vers le lac Albert : tout près de la gorge, tu sens toute la puissance du fleuve. Le Nil Victoria coupe le parc d'est en ouest, et avec la forêt voisine de Budongo, le secteur abrite la plus grande population de crocodiles du Nil du pays.",
+        "Côté savane, la rive nord est le domaine des girafes de Rothschild, et le parc est reconnu comme unité de conservation du lion. Les oiseaux du parc, eux, se comptent par centaines : 450 espèces avec Budongo, dont le bec-en-sabot, le héron goliath, le calao à cuisses blanches et le touraco géant.",
+        "Sur la route depuis Kampala, fais halte à Ziwa, un ranch privé du district de Nakasongola, seul endroit du pays où voir des rhinocéros blancs dans la nature. On les approche à pied, et on y guette aussi le bec-en-sabot. Près de Masindi, la forêt de Budongo, sur l'escarpement au nord-est du lac Albert, cache de grands acajous et une importante population de chimpanzés, à pister à pied."
       ],
-      "sleep": "En lodge, dans le parc ou à proximité.",
+      "sleep": "À Masindi, la ville la plus proche de Budongo, ou en lodge dans le parc ou à proximité. Ziwa propose aussi un hébergement et un camping.",
       "see": [
         {
           "name": "Le sommet des chutes",
-          "note": "Tout près de la gorge, tu sens toute la puissance du Nil qui jaillit."
+          "note": "Le Nil s'y force un passage de 7 mètres de large dans la roche, puis plonge avant de filer vers le lac Albert. Tout près de la gorge, tu sens toute la puissance du fleuve."
         },
         {
-          "name": "La croisière jusqu'au pied des chutes",
-          "note": "Crocodiles et hippopotames tout au long du trajet, jusqu'au fracas de l'eau."
+          "name": "Le Nil Victoria",
+          "note": "Le fleuve coupe le parc d'est en ouest. Le parc et la forêt voisine de Budongo abritent la plus grande population de crocodiles du Nil du pays."
         },
         {
-          "name": "Le safari sur la rive nord",
-          "note": "Girafes, éléphants et lions, dans les grands espaces de la savane."
+          "name": "La savane de la rive nord",
+          "note": "Le domaine des girafes de Rothschild. Le parc est aussi reconnu comme unité de conservation du lion."
+        },
+        {
+          "name": "Les oiseaux du parc",
+          "note": "Avec la forêt de Budongo, 450 espèces d'oiseaux recensées, dont le bec-en-sabot, le héron goliath, le calao à cuisses blanches et le touraco géant."
         }
       ],
       "hidden": [
         {
           "name": "Ziwa",
-          "note": "Un sanctuaire où tu observes les rhinocéros à pied, une expérience rare."
+          "note": "Un ranch privé du district de Nakasongola, au nord de Kampala, seul endroit du pays où voir des rhinocéros blancs dans la nature. On les approche à pied, et on y guette aussi le bec-en-sabot."
+        },
+        {
+          "name": "La forêt de Budongo",
+          "note": "Près de Masindi, sur l'escarpement au nord-est du lac Albert, une forêt de grands acajous où vit une importante population de chimpanzés, que l'on piste à pied."
         }
       ],
-      "eat": "Le poisson du Nil (tilapia).",
-      "getAround": "Route depuis Kampala ou Entebbe.",
-      "tip": "Ziwa et Murchison sont sur la même route : fais les deux d'un coup.",
+      "eat": "Le luwombo, ragoût de poulet, de bœuf ou de poisson cuit à la vapeur dans des feuilles de bananier, et le matoke, banane verte écrasée, servi avec une sauce.",
+      "getAround": "Par la route depuis Kampala ou Entebbe, de jour. Ziwa se trouve près de la route Kampala-Gulu, sur le chemin du parc, qui s'étend sur les districts de Masindi, Buliisa, Nwoya et Kiryandongo.",
+      "tip": "Ziwa et Murchison sont sur la même route : fais les deux d'un coup. Et arrive avant la nuit, France Diplomatie déconseille de rouler de nuit hors de Kampala.",
       "photo": {
         "src": "/images/destinations/ouganda/murchison.jpg",
         "alt": "Les chutes de Murchison où le Nil jaillit d'une gorge étroite, en Ouganda",
@@ -287,42 +321,51 @@
     },
     {
       "slug": "jinja",
+      "index": true,
       "name": "Jinja et la source du Nil",
       "nights": "2 nuits",
       "for": [
         "experimentateur",
         "avantgardiste"
       ],
-      "summary": "Là où le Nil sort du lac Victoria, une petite ville tournée vers l'eau et les sensations fortes. Une étape facile à l'est de Kampala, pour finir le voyage au fil du fleuve.",
+      "summary": "Là où le Nil sort du lac Victoria, une ville tournée vers l'eau et les sensations fortes. Une étape facile, à l'est de Kampala par la grande route, pour finir le voyage au fil du fleuve.",
       "story": [
-        "Là où le Nil sort du lac Victoria, Jinja est une petite ville tournée vers l'eau et les sensations fortes, facile à rejoindre à l'est de Kampala. La source du Nil s'y trouve, sur la rive nord : le Nil Victoria naît à la sortie du lac, un lieu chargé d'histoire depuis les explorateurs.",
-        "En aval de la ville, les rapides font de Jinja le haut lieu du rafting en Ouganda. Plus tranquille, une balade au bord du lac Victoria, dont la ville borde la rive nord, te place face à l'horizon.",
-        "Entre Lugazi et Jinja, la forêt de Mabira est une forêt tropicale où l'on compte plus de trois cents espèces d'oiseaux, des singes, et même une tyrolienne pour finir le voyage en hauteur."
+        "Une ville tournée vers l'eau et les sensations fortes, facile à rejoindre à l'est de Kampala. La source du Nil est là : le lac Victoria s'y déverse dans le Nil Victoria, sur sa rive nord. Les chutes Ripon, longtemps tenues pour la source du fleuve, ont été noyées par la construction du barrage d'Owen Falls, aujourd'hui barrage de Nalubaale, qui enjambe le Nil près de sa sortie du lac. Nalubaale est d'ailleurs le nom du lac Victoria en luganda.",
+        "Pour l'adrénaline, le rafting en eaux vives fait partie des grandes attractions de Jinja, avec le saut à l'élastique : choisis un prestataire sérieux. Plus tranquille, une balade au bord du lac Victoria, dont la ville borde la rive nord, te place face à l'horizon, près du port où accostent les ferries du lac.",
+        "Entre Lugazi et Jinja, la forêt de Mabira, forêt tropicale aux plus de trois cents espèces d'oiseaux, se parcourt en balade guidée, à vélo ou en tyrolienne, sur la piste des singes. Et de l'autre côté du fleuve, Njeru, reliée à Jinja par le pont de la Source du Nil, accueille le festival Nyege Nyege."
       ],
-      "sleep": "À Jinja, au bord du lac ou du Nil, ou dans un lodge en amont du fleuve.",
+      "sleep": "À Jinja, au bord du lac Victoria ou du Nil, ou à Njeru, sur l'autre rive.",
       "see": [
         {
           "name": "La source du Nil",
-          "note": "Le Nil Victoria naît à la sortie du lac Victoria, à Jinja, sur la rive nord. Un lieu chargé d'histoire depuis les explorateurs."
+          "note": "Le lac Victoria s'y déverse dans le Nil Victoria, sur sa rive nord. Les chutes Ripon, longtemps tenues pour la source du fleuve, ont été noyées par la construction du barrage d'Owen Falls."
         },
         {
           "name": "Le rafting sur le Nil",
-          "note": "Jinja est le haut lieu du rafting en Ouganda, sur les rapides du Nil, en aval de la ville."
+          "note": "Le rafting en eaux vives fait partie des grandes attractions de Jinja, avec le saut à l'élastique. Choisis un prestataire sérieux."
         },
         {
           "name": "Le lac Victoria",
-          "note": "La ville borde la rive nord du lac. Une balade au bord de l'eau, face à l'horizon."
+          "note": "La ville borde sa rive nord, et son port accueille les ferries du lac. Une balade au bord de l'eau, face à l'horizon."
+        },
+        {
+          "name": "Le barrage de Nalubaale",
+          "note": "L'ancien barrage d'Owen Falls, achevé dans les années 1950, enjambe le Nil près de sa sortie du lac. Nalubaale est le nom du lac Victoria en luganda."
         }
       ],
       "hidden": [
         {
           "name": "La forêt de Mabira",
-          "note": "Une forêt tropicale entre Lugazi et Jinja, avec plus de trois cents espèces d'oiseaux, des singes et même de la tyrolienne."
+          "note": "Une forêt tropicale entre Lugazi et Jinja, avec plus de trois cents espèces d'oiseaux. On y vient pour l'observation des oiseaux, les balades guidées, le vélo, le pistage des singes et la tyrolienne."
+        },
+        {
+          "name": "Njeru",
+          "note": "Sur l'autre rive du Nil, reliée à Jinja par le pont de la Source du Nil. Elle accueille le festival Nyege Nyege."
         }
       ],
-      "eat": "Le poisson du lac Victoria, perche du Nil ou tilapia, et le rolex, l'omelette roulée dans un chapati.",
-      "getAround": "Route depuis Kampala, par la grande route Kampala-Jinja. Évite de rouler de nuit.",
-      "tip": "France Diplomatie signale une hausse récente de la criminalité à Jinja : reste vigilant. Pour le rafting, choisis un prestataire sérieux."
+      "eat": "Le rolex, une omelette aux légumes roulée dans un chapati, né dans la région du Busoga, celle de Jinja. Et le poisson, frais ou fumé, que l'on mêle volontiers à la sauce aux arachides.",
+      "getAround": "Par la route Kampala-Jinja, à environ 80 kilomètres à l'est de Kampala. Évite de rouler de nuit. En ville, passe par une application pour les taxis et les motos-taxis.",
+      "tip": "France Diplomatie signale une hausse récente de la criminalité à Jinja : reste très vigilant. Pour les motos-taxis (boda-boda), porte toujours un casque."
     }
   ],
   "itineraries": [

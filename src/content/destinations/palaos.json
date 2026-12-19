@@ -10,7 +10,7 @@
   "reviewer": null,
   "seo": {
     "title": "Guide Palaos : Rock Islands, plongée, lagons",
-    "description": "Préparer un voyage aux Palaos : sans visa 30 jours, Koror, Rock Islands classées à l'Unesco, plongée et kayak. Guide PDF gratuit."
+    "description": "Préparer un voyage aux Palaos : sans visa 30 jours, Koror, Rock Islands classées à l'Unesco, plongée et snorkeling. Guide PDF gratuit."
   },
   "hero": {
     "src": "/images/destinations/palaos/hero.jpg",
@@ -21,17 +21,17 @@
       "url": "https://commons.wikimedia.org/w/index.php?curid=91442592"
     }
   },
-  "summary": "Les Palaos se visitent plutôt de novembre à avril, pendant la saison sèche. Pas de visa pour 30 jours maximum, avec un passeport valable 6 mois après la sortie et un billet retour. Le pays est en vigilance renforcée. Ce qui fait rêver, ce sont les Rock Islands, des îlots calcaires classés à l'Unesco : une destination majeure pour la plongée et le kayak.",
+  "summary": "Les Palaos se visitent plutôt de novembre à avril, pendant la saison sèche. Pas de visa pour 30 jours maximum, avec un passeport valable 6 mois après la sortie et un billet retour. Le pays est en vigilance renforcée. Ce qui fait rêver, ce sont les Rock Islands, des îlots calcaires classés à l'Unesco : une destination majeure pour la plongée.",
   "intro": [
-    "Ce qui fait rêver aux Palaos, ce sont les Rock Islands : des centaines d'îlots calcaires couverts de forêt, posés sur une mer d'un bleu profond et classés à l'Unesco. Une destination majeure pour la plongée et le kayak. Avant de filer sur l'eau, Koror, la principale ville, te fait découvrir ses bai, des maisons communautaires traditionnelles au toit de chaume.",
+    "Ce qui fait rêver aux Palaos, ce sont les Rock Islands : des centaines d'îlots calcaires couverts de forêt, posés sur une mer d'un bleu profond et classés à l'Unesco. Une destination majeure pour la plongée. Avant de filer sur l'eau, Koror, la principale ville, te fait découvrir ses bai, des maisons communautaires traditionnelles.",
     "Viens plutôt de novembre à avril, pendant la saison sèche. Pas besoin de visa pour 30 jours maximum, avec un passeport valable 6 mois après la sortie et un billet retour ou vers une autre destination. Le pays est en vigilance renforcée : en plongée, choisis un centre reconnu et respecte les consignes de sécurité.",
-    "Une semaine suffit pour un premier voyage : deux jours à Koror pour arriver et visiter le musée, puis cinq jours dans les Rock Islands, entre plongée et kayak. Ce guide te donne les lieux à voir, où dormir et comment organiser tes sorties en bateau."
+    "Une semaine suffit pour un premier voyage : deux jours à Koror pour arriver et visiter le musée, puis cinq jours dans les Rock Islands, entre plongée et snorkeling. Ce guide te donne les lieux à voir, où dormir et comment organiser tes sorties en bateau."
   ],
   "whenIntro": "Aux Palaos, l'année se partage en deux : la saison sèche, de novembre à avril, et la saison des pluies, de mai à octobre.",
   "seasons": [
     {
       "title": "La saison sèche, de novembre à avril",
-      "text": "C'est la période conseillée pour partir. Le sec revient en novembre et dure jusqu'en avril, de décembre à mars compris. Le bon moment pour plonger et pagayer dans les Rock Islands. Pense à ton passeport valable 6 mois après la sortie et à ton billet retour."
+      "text": "C'est la période conseillée pour partir. Le sec revient en novembre et dure jusqu'en avril, de décembre à mars compris. Le bon moment pour plonger dans les Rock Islands. Pense à ton passeport valable 6 mois après la sortie et à ton billet retour."
     },
     {
       "title": "La saison des pluies, de mai à octobre",
@@ -134,40 +134,50 @@
   "cities": [
     {
       "slug": "koror",
+      "index": true,
       "name": "Koror",
       "nights": "2 nuits",
       "for": [
         "tous"
       ],
-      "summary": "La principale ville, avec ses bai, maisons communautaires traditionnelles au toit de chaume, et son port d'où partent les bateaux. Ton camp de base pour explorer les îles.",
+      "summary": "La ville la plus peuplée des Palaos, ancienne capitale, avec ses musées, son bai, maison de réunion traditionnelle, et son port. Ton camp de base pour explorer les îles.",
       "story": [
-        "La principale ville des Palaos est ton camp de base pour explorer les îles, avec ses bai, maisons communautaires traditionnelles au toit de chaume. Commence par le musée Belau, pour découvrir la culture paluane avant de filer sur l'eau. Puis rejoins les ponts et le port : c'est d'ici que partent les excursions, dans l'excitation des départs.",
-        "Côté assiette, la cuisine locale joue la simplicité, avec le poisson et le taro, à goûter sans hésiter. Et avant de plonger pour de vrai, l'aquarium du centre de recherche sur les récifs t'offre une première rencontre avec les récifs et leurs couleurs."
+        "Ville la plus peuplée des Palaos et ancienne capitale, Koror est ton camp de base pour explorer les îles. Commence par le musée Belau, fondé en 1955, le plus ancien musée de Micronésie encore ouvert : culture et arts paluans, monnaie de perles, et dans son enceinte un bai, maison de réunion traditionnelle, reconstruit selon les méthodes d'autrefois. Le musée Etpison, ouvert en 1999, complète la visite avec l'histoire et la culture du pays.",
+        "Ici, tout se relie par la route. Les ponts et le port mènent aux îles de Ngerekebesang et de Malakal, où se trouve le port principal, et les centres de plongée sont partout en ville. Le pont Koror-Babeldaob, à haubans, construit en 2002 par une entreprise japonaise pour remplacer l'ancien, effondré en 1996, file vers Airai et l'aéroport.",
+        "Avant de plonger pour de vrai, l'aquarium du centre de recherche sur les récifs coralliens t'offre une première rencontre avec les récifs. Puis passe le pont : à Airai, sur Babeldaob, se dresse le plus ancien bai des Palaos, maison de réunion des hommes, sans cloisons et ornée de scènes des légendes paluanes."
       ],
-      "sleep": "À Koror.",
+      "sleep": "À Koror, où séjournent la plupart des visiteurs : hôtels, restaurants et centres de plongée y sont réunis.",
       "see": [
         {
           "name": "Le musée Belau",
-          "note": "Pour découvrir la culture paluane avant de filer sur l'eau."
+          "note": "Fondé en 1955, c'est le plus ancien musée de Micronésie encore ouvert. Culture et arts paluans, dont la monnaie de perles, et un bai reconstruit selon les méthodes traditionnelles."
+        },
+        {
+          "name": "Le musée Etpison",
+          "note": "Ouvert en 1999 à Koror, il retrace l'histoire et la culture des Palaos."
         },
         {
           "name": "Les ponts et le port",
-          "note": "C'est d'ici que partent les excursions, dans l'excitation des départs."
+          "note": "Ponts et chaussées relient Koror aux îles de Ngerekebesang et de Malakal, où se trouve le port principal du pays. Les centres de plongée sont installés partout en ville."
         },
         {
-          "name": "La cuisine locale",
-          "note": "Poisson et taro, des saveurs simples à goûter sans hésiter."
+          "name": "Le pont Koror-Babeldaob",
+          "note": "Un pont à haubans de plus de 400 mètres, construit en 2002 par une entreprise japonaise pour remplacer l'ancien, effondré en 1996. Il mène à Airai, où se trouve l'aéroport."
         }
       ],
       "hidden": [
         {
           "name": "L'aquarium du centre de recherche sur les récifs",
-          "note": "Une première rencontre avec les récifs et leurs couleurs, avant de plonger pour de vrai."
+          "note": "Le Centre international de recherche sur les récifs coralliens des Palaos, à Koror, a son aquarium : une première rencontre avec les récifs, avant de plonger pour de vrai."
+        },
+        {
+          "name": "Le bai d'Airai",
+          "note": "Sur Babeldaob, de l'autre côté du pont, le plus ancien bai des Palaos, maison de réunion des hommes. Ces bâtiments sans cloisons sont ornés de scènes des légendes paluanes."
         }
       ],
-      "eat": "Le poisson et le taro.",
-      "getAround": "Taxi et voiture de location.",
-      "tip": "Réserve tes sorties en bateau dès ton arrivée, sans attendre.",
+      "eat": "Le poisson, le taro, le manioc et l'igname, avec des influences japonaises, américaines et philippines. En dessert, le tama, une douceur née aux Palaos.",
+      "getAround": "En taxi à Koror, et en voiture de location pour Babeldaob, par le pont. Roule de jour et avec prudence : France Diplomatie signale de nombreux accidents liés à l'alcool.",
+      "tip": "Un couvre-feu s'applique dès 2 heures du matin, surtout pour les bars et les lieux ouverts au public. Il ne t'empêche pas de rejoindre l'aéroport.",
       "photo": {
         "src": "/images/destinations/palaos/koror.jpg",
         "alt": "Un bai, maison communautaire traditionnelle au toit de chaume, à Koror",
@@ -180,41 +190,51 @@
     },
     {
       "slug": "rock-islands",
+      "index": true,
       "name": "Les Rock Islands",
       "nights": "4 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des centaines d'îlots calcaires couverts de forêt, posés sur une mer d'un bleu profond et classés à l'Unesco. Le cœur du voyage, et une vraie claque.",
+      "summary": "Des centaines d'îlots calcaires couverts de forêt, posés sur les lagons bleus entre Koror et Peleliu, et classés à l'Unesco. Le cœur du voyage, et une vraie claque.",
       "story": [
-        "Le cœur du voyage, et une vraie claque : des centaines d'îlots calcaires couverts de forêt, posés sur une mer d'un bleu profond. Sous l'eau, la plongée sur les tombants compte parmi les sites les plus réputés du Pacifique, avec des murs qui plongent dans le bleu. Les plongeurs en rêvent.",
-        "En surface, le kayak entre les îlots te fait pagayer entre lagons et grottes, au milieu des îlots boisés. On adore. Les plages des îlots accueillent le pique-nique, les pieds dans le sable. Et pour les non-plongeurs, le snorkeling dans les lagons permet d'en prendre quand même plein les yeux, masque sur le nez."
+        "Le cœur du voyage, et une vraie claque : des centaines d'îlots calcaires couverts de forêt, posés sur les lagons bleus entre Koror et Peleliu. Sous l'eau, c'est la destination de plongée la plus populaire des Palaos, et la plongée sur les tombants alterne murs, dérives dans le courant, raies manta, lagons peu profonds et grottes. Les plongeurs en rêvent.",
+        "Au sud-est de Koror, près du German Channel, Blue Corner avance ses parois abruptes côté océan, et sa grande variété de coraux et de faune en fait un site très demandé. Sur l'île d'Eil Malk, le lac aux Méduses abrite des millions de méduses dorées qui le traversent chaque jour : on s'y baigne avec masque et tuba, sans bouteille. Entre deux sorties, les plages des îlots, souvent en forme de champignon, accueillent le pique-nique, les pieds dans le sable.",
+        "Pour les non-plongeurs, le snorkeling dans les lagons peu profonds permet d'en prendre quand même plein les yeux, masque sur le nez. Et sur les îlots, ouvre l'œil : la zone est classée par BirdLife International pour ses oiseaux endémiques, comme le mégapode de Micronésie, la colombe des Palaos, le rhipidure des Palaos ou le zostérops géant."
       ],
-      "sleep": "À Koror, en excursions à la journée.",
+      "sleep": "À Koror, d'où partent les excursions à la journée.",
       "see": [
         {
           "name": "La plongée sur les tombants",
-          "note": "Parmi les sites les plus réputés du Pacifique, des murs qui plongent dans le bleu. Les plongeurs en rêvent."
+          "note": "La destination de plongée la plus populaire des Palaos : tombants, plongées dérivantes dans le courant, raies manta, lagons peu profonds et grottes. Les plongeurs en rêvent."
         },
         {
-          "name": "Le kayak entre les îlots",
-          "note": "Tu pagaies entre lagons et grottes, au milieu des îlots boisés. On adore."
+          "name": "Blue Corner",
+          "note": "Une avancée de la barrière de corail au sud-est de Koror, près du German Channel, aux parois abruptes côté océan. Sa grande variété de coraux et de faune en fait un site très demandé."
+        },
+        {
+          "name": "Le lac aux Méduses",
+          "note": "Sur l'île d'Eil Malk, un lac marin où des millions de méduses dorées migrent chaque jour d'une rive à l'autre. On s'y baigne avec masque et tuba : la plongée en bouteille y est interdite."
         },
         {
           "name": "Les plages des îlots",
-          "note": "Pique-nique les pieds dans le sable, au cœur de l'excursion."
+          "note": "Les îlots, souvent en forme de champignon, creusés à leur base par l'érosion, sont connus pour leurs plages et leurs lagons bleus. Pique-nique les pieds dans le sable."
         }
       ],
       "hidden": [
         {
           "name": "Le snorkeling dans les lagons",
-          "note": "Pour les non-plongeurs, qui en prennent quand même plein les yeux, masque sur le nez."
+          "note": "Les lagons peu profonds comptent parmi les sites de la zone. Pour les non-plongeurs, qui en prennent quand même plein les yeux, masque sur le nez."
+        },
+        {
+          "name": "Les oiseaux des îlots",
+          "note": "BirdLife International a classé la zone pour ses oiseaux endémiques : mégapode de Micronésie, colombe des Palaos, rhipidure des Palaos ou zostérops géant."
         }
       ],
-      "eat": "Le pique-nique de l'excursion, sur une plage.",
-      "getAround": "Bateau depuis Koror.",
-      "tip": "Un permis d'accès aux Rock Islands est généralement demandé. Pas de panique, ton opérateur s'en occupe.",
+      "eat": "Le pique-nique, à prévoir avec ton excursion : les îlots sont inhabités, à part Dolphin Bay.",
+      "getAround": "En bateau depuis Koror : plusieurs opérateurs organisent les sorties, dont celle du lac aux Méduses, sur l'île d'Eil Malk.",
+      "tip": "Un laissez-passer est obligatoire pour les Rock Islands et le lac aux Méduses. Choisis un centre de plongée reconnu : un caisson de décompression existe à l'hôpital de Koror.",
       "photo": {
         "src": "/images/destinations/palaos/rock-islands.jpg",
         "alt": "Des îlots boisés des Rock Islands sur une mer d'un bleu profond, aux Palaos",
@@ -242,7 +262,7 @@
         {
           "days": "Jours 3 à 7",
           "place": "Rock Islands",
-          "note": "Plongée et kayak."
+          "note": "Plongée et snorkeling."
         }
       ]
     }
@@ -277,7 +297,7 @@
     },
     {
       "q": "Que faire aux Palaos ?",
-      "a": "Plonger et faire du kayak dans les Rock Islands, classées à l'Unesco."
+      "a": "Plonger et faire du snorkeling dans les Rock Islands, classées à l'Unesco."
     }
   ],
   "practical": {
