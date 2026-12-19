@@ -23,9 +23,9 @@
   },
   "summary": "Le Zimbabwe se visite de mai à octobre, en saison sèche, la meilleure période pour les safaris ; les chutes Victoria, elles, sont au plus fort de février à mai. Le visa est obligatoire, en ligne ou à l'arrivée, et se paie en dollars. Seules la zone diamantifère de Marange et la frontière nord avec le Mozambique sont déconseillées. Chutes Victoria, Hwange et Mana Pools : trois noms qui comptent parmi les plus beaux sites d'Afrique australe.",
   "intro": [
-    "Le Zimbabwe, ce sont trois noms qui comptent parmi les plus beaux sites d'Afrique australe. Les chutes Victoria, « la fumée qui gronde », déroulent un rideau d'eau de 1,7 km de large. À Hwange, le plus grand parc du pays, les éléphants viennent par centaines aux points d'eau. Et à Mana Pools, les berges sauvages du Zambèze s'explorent en canoë ou à pied.",
+    "Le Zimbabwe, ce sont trois noms qui comptent parmi les plus beaux sites d'Afrique australe. Les chutes Victoria, « la fumée qui gronde », déroulent un rideau d'eau de 1,7 km de large. À Hwange, le plus grand parc du pays, les éléphants sont très nombreux. Et à Mana Pools, la faune se rassemble en saison sèche au bord du Zambèze.",
     "Pars de mai à octobre, en saison sèche, la meilleure période pour les safaris ; les chutes, elles, sont au plus fort de février à mai. Le visa est obligatoire, en ligne ou à l'arrivée, et se paie en dollars, en espèces ; le pré-enregistrement en ligne est fortement recommandé. Seules la zone diamantifère de Marange et la frontière nord avec le Mozambique sont déconseillées. Ailleurs, reste à l'écart des rassemblements.",
-    "Compte 9 jours pour enchaîner les chutes Victoria, Hwange et Mana Pools, avec un vol léger et un retour par Harare. En 6 jours, tu peux aussi combiner les chutes avec Chobe, au Botswana, à 1 h 30 de route. Ce guide te donne, étape par étape, les lieux à voir et les bons réflexes pour en profiter."
+    "Compte 9 jours pour enchaîner les chutes Victoria, Hwange et Mana Pools, avec un retour par Harare. En 6 jours, tu peux aussi combiner les chutes avec Chobe, au Botswana, à 1 h 30 de route. Ce guide te donne, étape par étape, les lieux à voir et les bons réflexes pour en profiter."
   ],
   "whenIntro": "Ici, la saison sèche, de mai à octobre, fait la part belle aux safaris, tandis que les pluies, de novembre à février, gonflent peu à peu les chutes Victoria jusqu'à leur maximum en avril.",
   "seasons": [
@@ -144,6 +144,7 @@
   "cities": [
     {
       "slug": "chutes-victoria",
+      "index": true,
       "name": "Les chutes Victoria",
       "nights": "3 nuits",
       "for": [
@@ -152,33 +153,42 @@
       ],
       "summary": "« La fumée qui gronde » : un rideau d'eau de 1,7 km de large, classé à l'Unesco. Le bruit, les embruns, la taille… on reste bouche bée.",
       "story": [
-        "On l'appelle « la fumée qui gronde » : un rideau d'eau de 1,7 km de large, classé à l'Unesco. Le bruit, les embruns, la taille… on reste bouche bée. Le sentier des chutes aligne une quinzaine de points de vue, dans le fracas et les embruns, et l'imperméable n'est pas une option.",
-        "Le soir, embarque pour la croisière au coucher du soleil sur le Zambèze, avec des hippopotames et des éléphants pour compagnie, pendant que le ciel s'embrase. Pour embrasser les gorges d'un seul regard, le survol en hélicoptère est vertigineux. Et sans aller loin, le parc national du Zambèze offre un safari tout près de la ville."
+        "On l'appelle « la fumée qui gronde » : un rideau d'eau de 1,7 km de large, classé à l'Unesco. Le bruit, les embruns, la taille… on reste bouche bée. Côté zimbabwéen, le sentier de la forêt pluviale longe les chutes dans une végétation nourrie par les embruns, entre fougères, palmiers et acajous. Près de la Cataracte du Diable, la statue de David Livingstone garde les lieux. Et l'imperméable n'est pas une option.",
+        "Autre point de vue, le pont des chutes Victoria tend son arche d'acier, ouverte en 1905, au-dessus de la deuxième gorge, entre le Zimbabwe et la Zambie. Certains y sautent à l'élastique, d'autres suivent la visite guidée sous le tablier. Pour changer d'angle, monte à bord d'un bateau sur le Zambèze, où hippopotames et crocodiles abondent dans les eaux calmes. Ou offre-toi un survol des chutes, en hélicoptère notamment, l'une des activités phares de la ville.",
+        "Pour t'éloigner des chutes, file au parc national du Zambèze, en amont, le long du fleuve : éléphants, buffles, girafes et zèbres s'y montrent sur la piste du bord de l'eau ou sur celle de Chamabonda, plus sauvage, au sud. En contrebas des chutes, les gorges de Batoka se descendent en rafting, à condition d'avoir la forme et une assurance adaptée."
       ],
-      "sleep": "À Victoria Falls, la ville.",
+      "sleep": "Dans la ville de Victoria Falls, au bord du Zambèze, dont le centre historique garde les plus vieux hôtels. Ou dans un lodge au bord du fleuve, dans le parc national du Zambèze.",
       "see": [
         {
-          "name": "Le sentier des chutes",
-          "note": "Une quinzaine de points de vue, dans le fracas et les embruns. L'imperméable n'est pas une option."
+          "name": "Le sentier de la forêt pluviale",
+          "note": "Côté zimbabwéen, il longe les chutes dans une forêt nourrie par les embruns, entre fougères, palmiers et acajous, jusqu'à la statue de Livingstone près de la Cataracte du Diable. Prévois l'imperméable."
         },
         {
-          "name": "La croisière au coucher du soleil sur le Zambèze",
-          "note": "Avec des hippopotames et des éléphants pour compagnie, pendant que le ciel s'embrase."
+          "name": "Le pont des chutes Victoria",
+          "note": "Une arche d'acier ouverte en 1905 au-dessus de la deuxième gorge, entre Zimbabwe et Zambie. On y saute à l'élastique, ou on suit une visite guidée sous le tablier."
         },
         {
-          "name": "Le survol en hélicoptère",
-          "note": "Pour embrasser les gorges d'un seul regard, vertigineux."
+          "name": "Une sortie en bateau sur le Zambèze",
+          "note": "Des bateaux de tourisme emmènent les visiteurs sur le fleuve, où hippopotames et crocodiles abondent dans les eaux calmes."
+        },
+        {
+          "name": "Le survol des chutes",
+          "note": "Les vols au-dessus des chutes, notamment en hélicoptère, comptent parmi les activités phares de la ville. De là-haut, tu embrasses les gorges d'un seul regard."
         }
       ],
       "hidden": [
         {
           "name": "Le parc national du Zambèze",
-          "note": "Un safari, tout près de la ville."
+          "note": "En amont des chutes, le long du fleuve. Éléphants, buffles, girafes et zèbres s'y montrent, sur la piste du bord de l'eau ou sur celle de Chamabonda, plus sauvage, au sud."
+        },
+        {
+          "name": "Les gorges de Batoka",
+          "note": "En contrebas des chutes, le fleuve file dans une série de gorges où se pratique le rafting. Vérifie ta forme et ton assurance avant de te lancer."
         }
       ],
-      "eat": "Le sadza (bouillie de maïs) avec du ragoût, et la viande de gibier.",
-      "getAround": "À pied et en taxi ; les chutes sont à 10 minutes de la ville.",
-      "tip": "En avril, les embruns sont si forts qu'on voit parfois mal les chutes. Pour la vue, préfère juin ou juillet.",
+      "eat": "Le sadza, la bouillie de maïs de base, que l'on roule en boulette à la main avant de la tremper dans une sauce, des légumes mijotés ou avec de la viande (nyama en shona).",
+      "getAround": "La ville borde l'extrémité ouest des chutes : tu y vas à pied. L'aéroport est à 18 km au sud. Le pont mène à Livingstone, en Zambie, avec un poste-frontière de chaque côté.",
+      "tip": "De février à mai, la crue cache le pied et la paroi des chutes sous les embruns. De septembre à janvier, une partie de la paroi peut se retrouver à sec.",
       "photo": {
         "src": "/images/destinations/zimbabwe/chutes-victoria.jpg",
         "alt": "Les chutes Victoria vues du côté zimbabwéen",
@@ -191,36 +201,51 @@
     },
     {
       "slug": "hwange",
+      "index": true,
       "name": "Le parc national de Hwange",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Le plus grand parc du pays, célèbre pour ses immenses troupeaux d'éléphants. Prépare-toi à en voir beaucoup, et à ne jamais t'en lasser.",
+      "summary": "Le plus grand parc du pays, entre Victoria Falls et Bulawayo, où les éléphants sont devenus bien plus nombreux que la nature seule ne le permettrait. Prépare-toi à en voir beaucoup, et à ne jamais t'en lasser.",
       "story": [
-        "Le plus grand parc du pays est célèbre pour ses immenses troupeaux d'éléphants : prépare-toi à en voir beaucoup, et à ne jamais t'en lasser. En saison sèche, ils viennent par centaines aux points d'eau. Un ballet saisissant.",
-        "Pour les lions et lycaons, pars avec un guide expérimenté, histoire de mettre toutes les chances de ton côté. Et tente le safari à pied, avec des guides professionnels réputés : une autre façon de vivre la brousse, tous les sens en éveil."
+        "Prépare-toi à voir des éléphants, beaucoup d'éléphants, et à ne jamais t'en lasser. Le plus grand parc du pays s'étend entre Victoria Falls et Bulawayo, et leur nombre y a doublé dans les cinq ans qui ont suivi la fin des abattages, en 1986. Hwange reste l'un des grands sanctuaires d'Afrique pour l'éléphant, le lion et le buffle.",
+        "En saison sèche, tout se joue aux points d'eau : les grands herbivores se concentrent autour des mares alimentées par pompage, et les lions chassent tout près. Ouvre l'œil pour les lycaons, ces chiens sauvages menacés, dont le parc abrite l'une des grandes populations encore présentes en Afrique. La plupart des visites partent de Main Camp, à l'est, la partie la plus aménagée, où l'on entre par la porte de Mpofu, près de Dete, au milieu des sables du Kalahari et des forêts de teck du Zambèze.",
+        "Hors des foules, le nord réserve deux surprises. À Bumbusi, entre Sinamatella et Robins, des murs de pierre, des plateformes et des ruines d'habitations des XVIIIe et XIXe siècles s'inscrivent dans la tradition du Grand Zimbabwe, et peu de visiteurs s'y rendent. Autour, Sinamatella et Robins, deux camps permanents, ouvrent sur une zone sauvage arrosée par les rivières Deka et Lukosi."
       ],
-      "sleep": "En camp de toile ou dans les camps du parc.",
+      "sleep": "Dans les camps permanents du parc : Main Camp à l'est, Sinamatella et Robins dans la zone sauvage du nord.",
       "see": [
         {
           "name": "Les points d'eau",
-          "note": "En saison sèche, les éléphants y viennent par centaines. Un ballet saisissant."
+          "note": "En saison sèche, les grands herbivores se concentrent autour des mares alimentées par pompage. Les lions chassent tout près."
         },
         {
-          "name": "Les lions et lycaons",
-          "note": "Avec un guide expérimenté, pour mettre toutes les chances de ton côté."
+          "name": "Les éléphants",
+          "note": "Leur nombre a doublé dans les cinq ans qui ont suivi la fin des abattages, en 1986. Hwange reste l'un des grands sanctuaires d'Afrique pour l'éléphant, le lion et le buffle."
         },
         {
-          "name": "Le safari à pied",
-          "note": "Avec des guides professionnels réputés. Une autre façon de vivre la brousse, tous les sens en éveil."
+          "name": "Les lycaons",
+          "note": "Ces chiens sauvages menacés ont ici l'une des grandes populations encore présentes en Afrique. Ouvre l'œil."
+        },
+        {
+          "name": "Main Camp et l'est du parc",
+          "note": "La partie la plus aménagée, où l'on entre par la porte de Mpofu, près de Dete. Autour, des sables du Kalahari couverts de forêts de teck du Zambèze."
         }
       ],
-      "hidden": [],
-      "eat": "Les repas du camp.",
-      "getAround": "Route depuis Victoria Falls (environ 2 h) ou vol léger.",
-      "tip": "Hwange n'est qu'à 2 heures de route des chutes : combine les deux.",
+      "hidden": [
+        {
+          "name": "Le monument national de Bumbusi",
+          "note": "Entre Sinamatella et Robins, des murs de pierre, des plateformes et des ruines d'habitations des XVIIIe et XIXe siècles, dans la tradition du Grand Zimbabwe. Isolé, donc peu visité."
+        },
+        {
+          "name": "Sinamatella et Robins",
+          "note": "Deux camps permanents dans la zone sauvage du nord du parc, arrosée par les rivières Deka et Lukosi."
+        }
+      ],
+      "eat": "Les repas se prennent au camp. Goûte le sadza, la bouillie de maïs de base, appelée isitshwala en ndébélé, avec une sauce ou des légumes mijotés.",
+      "getAround": "Le parc longe la route entre Victoria Falls et Bulawayo : combine-le avec les chutes. On entre surtout par le nord, par la porte de Mpofu. Dans le parc, roule sur les pistes autorisées, ou pars en véhicule de safari depuis les camps.",
+      "tip": "Pendant un safari, ne sors jamais du véhicule. Et ne roule pas de nuit hors des villes : France Diplomatie le déconseille formellement.",
       "photo": {
         "src": "/images/destinations/zimbabwe/hwange.jpg",
         "alt": "Un troupeau d'éléphants dans le parc national de Hwange",
@@ -233,41 +258,51 @@
     },
     {
       "slug": "mana-pools",
+      "index": true,
       "name": "Mana Pools et le lac Kariba",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Les berges sauvages du Zambèze, classées à l'Unesco, ses îles boisées à explorer en canoë ou à pied. Pour celles et ceux qui veulent le safari à l'état brut.",
+      "summary": "La plaine inondable du Zambèze, classée à l'Unesco, où la faune se rassemble en saison sèche autour de quatre grandes mares. Ajoute le lac Kariba, ses îles et son barrage, pour un safari au bord de l'eau.",
       "story": [
-        "Ici, le safari se vit à l'état brut, sur les berges sauvages du Zambèze classées à l'Unesco, avec leurs îles boisées à explorer en canoë ou à pied. Le canoë sur le Zambèze se fait avec un guide agréé, au fil de l'eau. Et garde l'œil ouvert : les éléphants se dressent sur leurs pattes arrière pour attraper les gousses d'acacia. Une scène incroyable.",
-        "Le lac Kariba, lui, aligne ses arbres morts dans l'eau, pour des couchers de soleil inoubliables. Et si tu as le temps de pousser jusqu'au sud du pays, le Grand Zimbabwe dévoile les ruines de pierre d'un royaume médiéval."
+        "Ici, tout tourne autour de l'eau. Mana veut dire « quatre » en shona : quatre grandes mares permanentes, nées des méandres du Zambèze, dans une plaine inondable classée à l'Unesco qui se change en chapelet de lacs après chaque saison des pluies. C'est la dernière plaine inondable du moyen Zambèze.",
+        "Quand l'eau se retire, en saison sèche, éléphants, buffles et zèbres se rassemblent, au milieu de la plus forte concentration d'hippopotames et de crocodiles du pays, et lions, guépards et lycaons rôdent. Le lac Kariba, lui, aligne ses îles : pêche au poisson-tigre, observation des animaux et house-boat y sont les activités reines. Va voir le mur du barrage de Kariba, puis monte à Kariba Heights, pour la vue sur le lac et le monument de l'opération Noé, qui sauva les animaux pendant la mise en eau.",
+        "Pour t'éloigner encore, gagne le parc national de Matusadona, sur la rive sud du lac, en bateau depuis Kariba ou Bumi Hills : éléphants, buffles et quelques rhinocéros noirs, transférés là, y vivent. Et si ton voyage passe un jour par le sud-est, près de Masvingo, le Grand Zimbabwe dévoile les murs de pierre sèche d'une cité médiévale, capitale d'un royaume, classée à l'Unesco."
       ],
-      "sleep": "En camp de toile.",
+      "sleep": "À Kariba, la ville du lac, ou en house-boat sur le lac. À Matusadona, dans les campings du parc, comme celui de Tashinga.",
       "see": [
         {
-          "name": "Le canoë sur le Zambèze",
-          "note": "Avec un guide agréé, au fil de l'eau."
+          "name": "Les quatre mares de Mana",
+          "note": "Mana veut dire « quatre » en shona : quatre grandes mares permanentes, dans une plaine inondable qui se change en lacs après chaque saison des pluies."
         },
         {
-          "name": "Les éléphants dressés sur leurs pattes arrière",
-          "note": "Ils se dressent pour attraper les gousses d'acacia. Une scène incroyable."
+          "name": "La faune de la saison sèche",
+          "note": "Quand l'eau se retire, éléphants, buffles et zèbres se rassemblent. Le parc compte la plus forte concentration d'hippopotames et de crocodiles du pays, et lions, guépards et lycaons."
         },
         {
           "name": "Le lac Kariba",
-          "note": "Des arbres morts dans l'eau et des couchers de soleil inoubliables."
+          "note": "Un lac semé d'îles, côté zimbabwéen comme zambien. Pêche au poisson-tigre, observation des animaux et house-boat y sont les activités reines."
+        },
+        {
+          "name": "Le barrage de Kariba",
+          "note": "On visite le mur du barrage, puis on monte à Kariba Heights pour la vue sur le lac et le monument de l'opération Noé, qui sauva les animaux pendant la mise en eau."
         }
       ],
       "hidden": [
         {
+          "name": "Le parc national de Matusadona",
+          "note": "Sur la rive sud du lac Kariba, au pied d'un escarpement. On y arrive surtout en bateau, depuis Kariba ou Bumi Hills. Éléphants, buffles et quelques rhinocéros noirs transférés là."
+        },
+        {
           "name": "Le Grand Zimbabwe",
-          "note": "Les ruines de pierre d'un royaume médiéval, au sud du pays."
+          "note": "Loin au sud-est, près de Masvingo : les murs de pierre sèche d'une cité médiévale, capitale d'un royaume, classée à l'Unesco. Un détour à part."
         }
       ],
-      "eat": "Les poissons kapenta du lac Kariba.",
-      "getAround": "Vol léger, ou 4x4 en saison sèche.",
-      "tip": "Le parc n'est accessible par la route qu'en saison sèche.",
+      "eat": "Le kapenta, petit poisson venu du lac Tanganyika, pêché dans le lac Kariba et souvent séché. Il accompagne volontiers le sadza, la bouillie de maïs.",
+      "getAround": "Kariba a un aéroport et des routes vers Harare et la frontière zambienne. Matusadona se rejoint surtout en bateau ; ses routes ferment en saison des pluies.",
+      "tip": "Ne te baigne jamais dans le fleuve ni dans le lac : noyade, parasites, hippopotames et crocodiles. Et ne pars pas randonner en solo.",
       "photo": {
         "src": "/images/destinations/zimbabwe/mana-pools.jpg",
         "alt": "Une île boisée sur le Zambèze, au parc national de Mana Pools",
@@ -301,7 +336,7 @@
         {
           "days": "Jours 7 à 9",
           "place": "Mana Pools",
-          "note": "Vol léger, retour par Harare."
+          "note": "Retour par Harare."
         }
       ]
     },
