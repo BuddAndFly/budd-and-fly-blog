@@ -222,7 +222,8 @@
       "summary": "Un château perché sur son rocher, une vieille ville gothique et une ville neuve géorgienne : la capitale écossaise joue sur trois tableaux. Tout se fait à pied, de pub en point de vue.",
       "story": [
         "Un château perché, une vieille ville gothique et une ville neuve géorgienne : la capitale écossaise joue sur trois tableaux, et tout se fait à pied. Le château, sur son rocher volcanique, domine toute la ville ; pense à réserver. Le Royal Mile, la grande rue de la vieille ville, aligne ses ruelles, les closes, et ses pubs chaleureux.",
-        "Arthur's Seat, colline sauvage en pleine ville, demande 45 minutes de montée et récompense d'une vue à 360°. Plus paisible, Dean Village est un ancien village de meuniers au bord de la rivière, en plein centre : on a du mal à y croire. Et pour la vue la plus facile sur la ville, monte à Calton Hill au coucher du soleil."
+        "Sur Chambers Street, le musée national d'Écosse, gratuit, raconte l'histoire et la culture du pays, des pièces d'échecs de Lewis à la brebis Dolly, et son jardin sur le toit offre une vue panoramique. Pour prendre de la hauteur au grand air, Arthur's Seat, colline sauvage en pleine ville, demande 45 minutes de montée et récompense d'une vue à 360°.",
+        "Plus paisible, Dean Village est un ancien village de meuniers au bord de la rivière, en plein centre : on a du mal à y croire. Et pour la vue la plus facile sur la ville, monte à Calton Hill au coucher du soleil."
       ],
       "sleep": "Dans la vieille ville ou dans la ville neuve : tout se fait à pied.",
       "see": [
@@ -237,6 +238,10 @@
         {
           "name": "Arthur's Seat",
           "note": "Une colline sauvage en pleine ville : 45 minutes de montée, et une vue à 360° pour récompense."
+        },
+        {
+          "name": "Le musée national d'Écosse",
+          "note": "Sur Chambers Street, ce musée gratuit raconte l'histoire et la culture de l'Écosse, des pièces d'échecs de Lewis à la brebis Dolly. Son jardin sur le toit offre une vue panoramique sur la ville."
         }
       ],
       "hidden": [
@@ -251,7 +256,7 @@
       ],
       "eat": "Le haggis (au moins une fois), le saumon fumé écossais et une dégustation de whisky.",
       "getAround": "À pied et en tram depuis l'aéroport. Train direct depuis Londres en 4 h 30 environ.",
-      "tip": "En août, le festival triple la population : réserve ton hébergement très tôt, ou choisis une autre période.",
+      "tip": "En août, c'est le festival : réserve ton hébergement très tôt, ou choisis une autre période.",
       "photo": {
         "src": "/images/destinations/royaume-uni/edimbourg.jpg",
         "alt": "Le château d'Édimbourg sur son rocher",
@@ -264,6 +269,7 @@
     },
     {
       "slug": "highlands",
+      "index": true,
       "name": "Les Highlands et l'île de Skye",
       "nights": "3 à 5 nuits",
       "for": [
@@ -272,33 +278,42 @@
       ],
       "summary": "Des montagnes, des lochs, des châteaux en ruines et des routes à une voie : l'Écosse des grands paysages, celle qu'on vient chercher. Prends ton temps, chaque virage réserve une vue.",
       "story": [
-        "Des montagnes, des lochs, des châteaux en ruines et des routes à une voie : voici l'Écosse des grands paysages, celle qu'on vient chercher. Prends ton temps, chaque virage réserve une vue. Glencoe, la vallée la plus spectaculaire des Highlands, propose des randonnées pour tous les niveaux.",
-        "Sur l'île de Skye, Old Man of Storr, Quiraing et Fairy Pools composent des paysages irréels, comme sortis d'un rêve. Le château d'Eilean Donan, posé sur son îlot au bord du loch, est la carte postale par excellence. Pour finir, la péninsule d'Applecross se rejoint par une route de montagne vertigineuse, jusqu'à un village au bout du monde."
+        "Des montagnes, des lochs, des châteaux en ruines et des routes à une voie : voici l'Écosse des grands paysages, celle qu'on vient chercher. Prends ton temps, chaque virage réserve une vue. Glencoe, vallée d'origine glaciaire creusée dans les restes d'un ancien volcan, est le berceau de l'alpinisme écossais : elle longe la grande route du nord, l'A82, et attire randonneurs et grimpeurs.",
+        "Sur l'île de Skye, le Old Man of Storr et les pinacles du Quiraing se dressent sur la péninsule de Trotternish, et les Fairy Pools alignent bassins et cascades au pied des Cuillin. Des paysages irréels. Le château d'Eilean Donan, sur son îlot au confluent de trois lochs marins près de Dornie, se rejoint par une passerelle ; reconstruit entre 1919 et 1932, il compte parmi les monuments les plus photographiés d'Écosse. Au sud-ouest d'Inverness commence le Loch Ness, le lac le plus vaste de Grande-Bretagne en volume, avec sur sa rive les ruines du château d'Urquhart, près de Drumnadrochit.",
+        "Plus à l'écart, la péninsule d'Applecross est restée longtemps accessible seulement par bateau ; on y passe aujourd'hui par le Bealach na Bà, un col en lacets parmi les routes les plus redoutées d'Écosse. Et au bout du loch Shiel, le viaduc de Glenfinnan porte la ligne de Fort William à Mallaig : l'été, un train à vapeur le franchit, et le viaduc apparaît dans plusieurs films Harry Potter."
       ],
-      "sleep": "Dans les B&B de Fort William, de Portree (Skye) ou des villages autour des lochs, à réserver tôt.",
+      "sleep": "Dans les B&B de Fort William, de Portree, la plus grande localité de Skye, ou des villages autour des lochs, à réserver tôt.",
       "see": [
         {
           "name": "Glencoe",
-          "note": "La vallée la plus spectaculaire des Highlands, avec des randonnées pour tous les niveaux."
+          "note": "Une vallée d'origine glaciaire creusée dans les restes d'un ancien volcan, berceau de l'alpinisme écossais. Elle longe la grande route du nord, l'A82, et attire randonneurs et grimpeurs."
         },
         {
           "name": "L'île de Skye",
-          "note": "Old Man of Storr, Quiraing, Fairy Pools : des paysages irréels, comme sortis d'un rêve."
+          "note": "Le Old Man of Storr et les pinacles du Quiraing sur la péninsule de Trotternish, les Fairy Pools, bassins et cascades au pied des Cuillin : des paysages irréels."
         },
         {
           "name": "Le château d'Eilean Donan",
-          "note": "Posé sur son îlot au bord du loch, c'est la carte postale par excellence."
+          "note": "Sur un îlot au confluent de trois lochs marins, près de Dornie, relié à la rive par une passerelle. Reconstruit entre 1919 et 1932, c'est l'un des monuments les plus photographiés d'Écosse."
+        },
+        {
+          "name": "Le Loch Ness et le château d'Urquhart",
+          "note": "Le lac le plus vaste de Grande-Bretagne en volume commence au sud-ouest d'Inverness. Sur sa rive, près de Drumnadrochit, les ruines d'Urquhart comptent parmi les châteaux les plus visités d'Écosse."
         }
       ],
       "hidden": [
         {
           "name": "La péninsule d'Applecross",
-          "note": "Une route de montagne vertigineuse qui mène à un village au bout du monde."
+          "note": "Une péninsule isolée, longtemps accessible seulement par bateau. On y passe par le Bealach na Bà, un col en lacets parmi les routes les plus redoutées d'Écosse."
+        },
+        {
+          "name": "Le viaduc de Glenfinnan",
+          "note": "Au bout du loch Shiel, il porte la ligne de Fort William à Mallaig. L'été, un train à vapeur touristique le franchit, et il apparaît dans plusieurs films Harry Potter."
         }
       ],
-      "eat": "Les fruits de mer de Skye et les pubs de village, chaleureux à souhait.",
-      "getAround": "Une voiture est le plus pratique ; on roule à gauche, souvent sur des routes à une voie avec aires de croisement.",
-      "tip": "De juin à septembre, les moucherons (midges) sont partout : prends un répulsif efficace, tu me remercieras.",
+      "eat": "Le saumon et les langoustines élevés autour de Skye, et un whisky single malt de l'île, distillé au bord du loch Harport. Les pubs de village, chaleureux à souhait.",
+      "getAround": "Une voiture est le plus pratique ; on roule à gauche, souvent sur des routes à une voie avec aires de croisement. Le pont de Skye relie l'île au continent.",
+      "tip": "De la fin du printemps à la fin de l'été, les moucherons (midges) pullulent dans le nord-ouest : couvre-toi, prends un filet de tête et un répulsif.",
       "photo": {
         "src": "/images/destinations/royaume-uni/highlands.jpg",
         "alt": "Le Quiraing, sur l'île de Skye",
@@ -311,6 +326,7 @@
     },
     {
       "slug": "bath",
+      "index": true,
       "name": "Bath et les Cotswolds",
       "nights": "2 nuits",
       "for": [
@@ -318,33 +334,42 @@
       ],
       "summary": "Une ville thermale romaine et géorgienne, puis des villages en pierre dorée au cœur de la campagne. L'Angleterre champêtre comme on l'imagine, entre thermes et cream tea.",
       "story": [
-        "Une ville thermale romaine et géorgienne, puis des villages en pierre dorée au cœur de la campagne : l'Angleterre champêtre comme on l'imagine, entre thermes et cream tea. À Bath, les thermes romains, parmi les mieux conservés d'Europe, offrent un vrai voyage dans le temps, et le Royal Crescent, arc majestueux de maisons géorgiennes, est le symbole de la ville.",
-        "Dans les Cotswolds, Bibury, Castle Combe ou Bourton-on-the-Water : choisis tes villages favoris et flâne entre les maisons de pierre dorée. De retour à Bath, garde du temps pour les bains thermaux modernes, avec leur piscine sur le toit alimentée par la source chaude. Le bon plan détente, avec vue sur la ville."
+        "L'Angleterre champêtre comme on l'imagine, entre thermes et cream tea : une ville thermale romaine et géorgienne, puis des villages en pierre dorée au cœur de la campagne. À Bath, les thermes romains, bien conservés, sont alimentés par une source chaude ; après les bassins et le musée, entre dans la Grand Pump Room, le salon néoclassique où l'on venait boire les eaux. Autre grand monument, l'abbaye de Bath, ancienne abbaye bénédictine, est réputée pour ses voûtes en éventail, et sur sa façade ouest, des anges grimpent au ciel par deux échelles de pierre.",
+        "Le Royal Crescent déroule son arc de 30 maisons géorgiennes, bâties entre 1767 et 1774, parmi les exemples les plus marquants de ce style au Royaume-Uni ; au numéro 1, une maison-musée montre la vie d'une famille aisée de l'époque. Puis cap sur les Cotswolds : Bibury, Castle Combe ou Bourton-on-the-Water, choisis tes villages favoris et flâne entre les maisons de calcaire doré, dans une campagne protégée.",
+        "Pour te détendre, les bains thermaux modernes ont une piscine en plein air sur le toit, alimentée par les sources chaudes de la ville, les plus chaudes du Royaume-Uni. Et près de Chippenham, Lacock, village presque entièrement propriété du National Trust, abrite dans son abbaye le musée Fox Talbot, pionnier de la photographie ; ses rues ont servi de décor à Harry Potter."
       ],
-      "sleep": "À Bath pour la ville, dans un village des Cotswolds pour le calme.",
+      "sleep": "À Bath, ville classée à l'Unesco et bâtie en pierre dorée, ou dans un village des Cotswolds pour le calme.",
       "see": [
         {
           "name": "Les thermes romains",
-          "note": "Parmi les mieux conservés d'Europe, pour un vrai voyage dans le temps."
+          "note": "Des thermes romains bien conservés, alimentés par une source chaude. Après les bassins et le musée, entre dans la Grand Pump Room, le salon néoclassique où l'on venait boire les eaux."
         },
         {
           "name": "Le Royal Crescent",
-          "note": "Un arc majestueux de maisons géorgiennes, symbole de la ville."
+          "note": "Un arc de 30 maisons géorgiennes bâties entre 1767 et 1774, parmi les exemples les plus marquants de ce style au Royaume-Uni. Au numéro 1, une maison-musée montre la vie d'une famille aisée de l'époque."
+        },
+        {
+          "name": "L'abbaye de Bath",
+          "note": "Une ancienne abbaye bénédictine, réputée pour ses voûtes en éventail. Sur sa façade ouest, des anges sculptés grimpent vers le ciel par deux échelles de pierre : l'échelle de Jacob."
         },
         {
           "name": "Les villages des Cotswolds",
-          "note": "Bibury, Castle Combe, Bourton-on-the-Water : choisis tes favoris et flâne entre les maisons de pierre dorée."
+          "note": "Bibury, Castle Combe, Bourton-on-the-Water : choisis tes favoris et flâne entre les maisons de calcaire doré, dans une campagne protégée."
         }
       ],
       "hidden": [
         {
           "name": "Les bains thermaux modernes",
-          "note": "Une piscine sur le toit, alimentée par la source chaude. Le bon plan détente, avec vue sur la ville."
+          "note": "Une piscine en plein air sur le toit, alimentée par les sources chaudes de la ville, les plus chaudes du Royaume-Uni. Le bon plan détente."
+        },
+        {
+          "name": "Lacock",
+          "note": "Un village du Wiltshire, près de Chippenham, presque entièrement propriété du National Trust. Son abbaye abrite le musée Fox Talbot, pionnier de la photographie, et le village a servi de décor à Harry Potter."
         }
       ],
       "eat": "Le cream tea : scones, crème et confiture, à savourer sans modération.",
-      "getAround": "Train depuis Londres en 1 h 30 ; voiture ou excursion pour les villages.",
-      "tip": "Va dans les Cotswolds en semaine : les villages sont bien moins fréquentés.",
+      "getAround": "Trains directs depuis Londres Paddington par la grande ligne de l'Ouest. Pour les villages, voiture ou excursion : il existe des bus locaux, mais certains sont peu fréquents.",
+      "tip": "Certains villages des Cotswolds, comme Bourton-on-the-Water ou Bibury, sont parfois très fréquentés : glisse aussi Castle Combe ou Lacock dans ton programme.",
       "photo": {
         "src": "/images/destinations/royaume-uni/bath.jpg",
         "alt": "Les thermes romains de Bath",
@@ -357,40 +382,50 @@
     },
     {
       "slug": "york",
+      "index": true,
       "name": "York",
       "nights": "1 à 2 nuits",
       "for": [
         "technofluenceur",
         "souvenirs"
       ],
-      "summary": "Une ville médiévale entourée de remparts, avec l'une des plus belles cathédrales gothiques d'Europe et des ruelles à colombages. Une étape qui a tout pour plaire, à arpenter à pied.",
+      "summary": "Une ville médiévale entourée de remparts, avec la deuxième plus grande cathédrale gothique d'Europe du Nord et des ruelles à colombages. Une étape à arpenter à pied, sur la route de Londres à Édimbourg.",
       "story": [
-        "Une ville médiévale entourée de remparts, avec l'une des plus belles cathédrales gothiques d'Europe et des ruelles à colombages, à arpenter à pied. York Minster, la cathédrale, se visite pour ses vitraux, et la vue depuis la tour vaut bien la montée.",
-        "Dans les Shambles, une ruelle médiévale, les maisons à colombages penchent, comme figées dans le temps. Les remparts offrent plus de 3 km de promenade autour de la vieille ville, à faire au calme. Et pour les amoureux du rail, le musée national du chemin de fer, gratuit, expose des locomotives légendaires."
+        "Des remparts tout autour, des ruelles à colombages et, au milieu, la deuxième plus grande cathédrale gothique d'Europe du Nord : la ville médiévale se parcourt à pied. York Minster garde dans son grand vitrail est une immense verrière médiévale, et 275 marches mènent au sommet de sa tour centrale. Dans les Shambles, certaines maisons à colombages remontent au XIVe siècle, leurs étages en surplomb au-dessus de la rue, et des crochets de boucher pendent encore devant plusieurs boutiques.",
+        "Les remparts, les plus longs d'Angleterre pour une ville, font le tour de la vieille ville de porte en porte, de Bootham Bar à Micklegate Bar. Changement d'époque au Jorvik Viking Centre : sur le site des fouilles de Coppergate, des nacelles te promènent dans une reconstitution de la ville viking, avec ses sons et ses odeurs.",
+        "À quelques pas de la gare, le musée national du chemin de fer, gratuit, expose des locomotives célèbres, dont la Mallard, et même une motrice de Shinkansen japonais. Pour souffler, file dans les jardins du musée, à l'ouest de la cathédrale : les ruines de l'abbaye St Mary's, ancienne abbaye bénédictine, s'y dressent près du Yorkshire Museum."
       ],
       "sleep": "Dans l'enceinte des remparts, au cœur de la vieille ville.",
       "see": [
         {
           "name": "York Minster",
-          "note": "La cathédrale, ses vitraux, et la vue depuis la tour, qui vaut bien la montée."
+          "note": "La deuxième plus grande cathédrale gothique d'Europe du Nord. Son grand vitrail est forme une immense verrière médiévale, et 275 marches mènent au sommet de la tour centrale."
         },
         {
           "name": "Les Shambles",
-          "note": "Une ruelle médiévale aux maisons à colombages qui penchent, comme figée dans le temps."
+          "note": "Une rue médiévale dont certaines maisons à colombages remontent au XIVe siècle, avec leurs étages en surplomb. Des crochets de boucher pendent encore devant plusieurs boutiques."
         },
         {
           "name": "Les remparts",
-          "note": "Plus de 3 km de promenade autour de la vieille ville, à faire au calme."
+          "note": "Les plus longs remparts urbains d'Angleterre font le tour de la vieille ville, de porte en porte : on les appelle les bars, comme Bootham Bar ou Micklegate Bar."
+        },
+        {
+          "name": "Le Jorvik Viking Centre",
+          "note": "Sur le site des fouilles de Coppergate, des nacelles te promènent dans une reconstitution de la ville viking, avec ses sons et ses odeurs."
         }
       ],
       "hidden": [
         {
           "name": "Le musée national du chemin de fer",
-          "note": "Gratuit, avec des locomotives légendaires."
+          "note": "Gratuit et à quelques pas de la gare, il expose des locomotives célèbres, dont la Mallard, et même une motrice de Shinkansen japonais."
+        },
+        {
+          "name": "Les jardins du musée et l'abbaye St Mary's",
+          "note": "À l'ouest de la cathédrale, les ruines d'une ancienne abbaye bénédictine se dressent dans les jardins du Yorkshire Museum."
         }
       ],
-      "eat": "Le Yorkshire pudding et un thé dans un salon historique.",
-      "getAround": "À pied. Train depuis Londres en 2 h environ, sur la ligne vers Édimbourg.",
+      "eat": "Le Yorkshire pudding, une pâte aux œufs cuite au four, servie avec le rôti et la sauce du Sunday roast.",
+      "getAround": "À pied. Train depuis Londres King's Cross, en 1 h 47 pour les plus rapides, sur la ligne de la côte est qui file vers Édimbourg.",
       "tip": "Entre Londres et Édimbourg en train, York fait une pause parfaite.",
       "photo": {
         "src": "/images/destinations/royaume-uni/york.jpg",
@@ -404,6 +439,7 @@
     },
     {
       "slug": "lake-district",
+      "index": true,
       "name": "Le Lake District",
       "nights": "2 à 3 nuits",
       "for": [
@@ -412,9 +448,9 @@
       ],
       "summary": "Des lacs, des montagnes et des moutons à perte de vue, qui ont inspiré Wordsworth et Beatrix Potter. Ce parc national classé à l'Unesco se place bien entre Londres et l'Écosse.",
       "story": [
-        "Des lacs, des montagnes et des moutons à perte de vue, qui ont inspiré Wordsworth et Beatrix Potter : ce parc national classé à l'Unesco se place bien entre Londres et l'Écosse. Le lac Windermere, le plus long et le plus grand d'Angleterre, est bordé par les villes de Windermere et de Bowness.",
-        "À Grasmere, Dove Cottage, la maison où le poète William Wordsworth a vécu avec sa sœur Dorothy, est devenue un musée. Avec un bon équipement de randonnée, tente Scafell Pike, le plus haut sommet d'Angleterre.",
-        "À Near Sawrey, Hill Top, la ferme de Beatrix Potter, est présentée telle qu'elle l'a connue, avec un jardin dans le style de ses illustrations. Autre lac, autre ambiance : Derwentwater, le lac de Keswick, où des bateaux circulent en saison."
+        "Des lacs, des montagnes et des moutons à perte de vue, qui ont inspiré Wordsworth et Beatrix Potter : ce parc national classé à l'Unesco se place bien entre Londres et l'Écosse. Le lac Windermere, le plus long et le plus grand d'Angleterre, est bordé par les villes de Windermere et de Bowness. Ullswater, le deuxième lac de la région, se parcourt en bateau entre Pooley Bridge, Glenridding, Howtown et la cascade d'Aira Force ; c'est sur ses rives que Wordsworth a vu les jonquilles de son poème.",
+        "Le poète, justement, a vécu avec sa sœur Dorothy de 1799 à 1808 à Dove Cottage, au bord de Grasmere, une maison devenue musée. Avec un bon équipement de randonnée, tente Scafell Pike, le plus haut sommet d'Angleterre.",
+        "À Near Sawrey, Hill Top, la ferme de Beatrix Potter, est présentée telle qu'elle l'a connue, avec un jardin dans le style de ses illustrations. Autre lac, autre ambiance : Derwentwater, juste au sud de Keswick, compte quatre îles principales, et une navette de passagers dessert ses rives."
       ],
       "sleep": "À Windermere ou à Bowness pour le lac, à Keswick ou à Ambleside pour les randonnées.",
       "see": [
@@ -424,11 +460,15 @@
         },
         {
           "name": "Grasmere et Dove Cottage",
-          "note": "La maison où le poète William Wordsworth a vécu avec sa sœur Dorothy, devenue un musée."
+          "note": "La maison au bord de Grasmere où le poète William Wordsworth a vécu avec sa sœur Dorothy de 1799 à 1808, devenue un musée."
         },
         {
           "name": "Scafell Pike",
           "note": "Le plus haut sommet d'Angleterre, pour les randonneurs bien équipés."
+        },
+        {
+          "name": "Ullswater",
+          "note": "Le deuxième lac de la région, après Windermere. Des bateaux relient Pooley Bridge, Glenridding, Howtown et la cascade d'Aira Force, et c'est sur ses rives que Wordsworth a vu les jonquilles de son poème."
         }
       ],
       "hidden": [
@@ -438,15 +478,16 @@
         },
         {
           "name": "Derwentwater",
-          "note": "Le lac de Keswick, où des bateaux circulent en saison."
+          "note": "Le lac de Keswick, juste au sud de la ville. Une navette de passagers dessert ses rives, et il compte quatre îles principales."
         }
       ],
-      "eat": "La saucisse du Cumberland, longue et enroulée en spirale, dans un pub de village après la randonnée.",
+      "eat": "La saucisse du Cumberland, longue et vendue enroulée, dans un pub de village après la randonnée.",
       "getAround": "Train jusqu'à Windermere, avec correspondance à Oxenholme. Voiture ou bus pour circuler d'un lac à l'autre.",
-      "tip": "C'est la région la plus pluvieuse d'Angleterre : imperméable et bonnes chaussures, même en été."
+      "tip": "Il pleut beaucoup : Seathwaite, dans le Borrowdale, est le lieu habité le plus arrosé d'Angleterre. Imperméable et bonnes chaussures, même en été."
     },
     {
       "slug": "irlande-du-nord",
+      "index": true,
       "name": "L'Irlande du Nord (Belfast, la Chaussée des Géants)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -455,11 +496,11 @@
       ],
       "summary": "Des milliers de colonnes de basalte qui plongent dans la mer, et une capitale qui a vu naître le Titanic. L'Irlande du Nord se combine facilement avec l'Irlande, en train depuis Dublin.",
       "story": [
-        "Des milliers de colonnes de basalte qui plongent dans la mer, et une capitale qui a vu naître le Titanic. La Chaussée des Géants aligne quelque 40 000 colonnes imbriquées sur la côte nord, classées à l'Unesco ; un sentier y mène depuis Portrush en longeant le château de Dunluce.",
-        "À Belfast, Titanic Belfast est un musée interactif dans le Titanic Quarter, près des anciens bureaux du chantier Harland & Wolff, où le paquebot a été construit. Les fresques du quartier de Falls et les murs de la paix aident à comprendre l'histoire de la ville et de ses divisions. Pour les produits locaux et l'artisanat, file au St George's Market, le dernier des anciens marchés du centre.",
-        "Près de Ballintoy, le pont de corde de Carrick-a-Rede relie la côte à un îlot, très haut au-dessus des rochers. Des pêcheurs de saumon y tendent des ponts depuis des siècles."
+        "Des milliers de colonnes de basalte qui plongent dans la mer, et une capitale qui a vu naître le Titanic. La Chaussée des Géants aligne quelque 40 000 colonnes imbriquées sur la côte nord, classées à l'Unesco ; un sentier y mène depuis Portrush en longeant le château de Dunluce. Autre visage du pays, les remparts de Derry (Londonderry), bâtis entre 1613 et 1619, n'ont jamais été percés : tu en fais tout le tour à pied, sur environ 1,6 km, entre sept portes et 22 canons anciens.",
+        "À Belfast, Titanic Belfast est un musée interactif dans le Titanic Quarter, près des anciens bureaux du chantier Harland & Wolff, où le paquebot a été construit. Les fresques de Falls Road et les murs de la paix, qui séparent quartiers nationalistes et unionistes de l'ouest de la ville, aident à comprendre son histoire et ses divisions. Pour les stands d'artisans et de nourriture, file au St George's Market, le dernier marché couvert victorien de la ville.",
+        "Près de Ballintoy, le pont de corde de Carrick-a-Rede relie la côte à un îlot, à 30 m au-dessus des rochers. Des pêcheurs de saumon y tendent des ponts depuis plus de 350 ans."
       ],
-      "sleep": "À Belfast pour la ville, à Portrush ou à Bushmills pour la côte d'Antrim.",
+      "sleep": "À Belfast pour la ville, à Portrush ou à Bushmills pour la côte d'Antrim, à Derry pour ses remparts.",
       "see": [
         {
           "name": "La Chaussée des Géants",
@@ -471,25 +512,30 @@
         },
         {
           "name": "Les fresques de Belfast",
-          "note": "Les fresques du quartier de Falls et les murs de la paix, pour comprendre l'histoire de la ville et de ses divisions."
+          "note": "Les fresques de Falls Road et les murs de la paix, qui séparent quartiers nationalistes et unionistes de l'ouest de la ville, pour comprendre son histoire et ses divisions."
+        },
+        {
+          "name": "Les remparts de Derry",
+          "note": "Bâtis entre 1613 et 1619 à Derry (Londonderry), ils n'ont jamais été percés. Tu en fais tout le tour à pied, sur environ 1,6 km, entre sept portes et 22 canons anciens."
         }
       ],
       "hidden": [
         {
           "name": "Le pont de corde de Carrick-a-Rede",
-          "note": "Près de Ballintoy, il relie la côte à un îlot, très haut au-dessus des rochers. Des pêcheurs de saumon y tendent des ponts depuis des siècles."
+          "note": "Près de Ballintoy, il relie la côte à un îlot, à 30 m au-dessus des rochers. Des pêcheurs de saumon y tendent des ponts depuis plus de 350 ans."
         },
         {
           "name": "Le St George's Market",
-          "note": "Le dernier des anciens marchés du centre de Belfast, aujourd'hui consacré aux produits locaux et à l'artisanat."
+          "note": "Le dernier marché couvert victorien de Belfast, avec ses stands d'artisans et de nourriture."
         }
       ],
       "eat": "L'Ulster fry, le petit-déjeuner local, avec son pain de pomme de terre et ses soda farls.",
-      "getAround": "Train Enterprise depuis Dublin, ou avion. Voiture pour la côte d'Antrim : on roule à gauche.",
+      "getAround": "Train Enterprise depuis Dublin jusqu'à Belfast Grand Central, ou avion. Voiture pour la côte d'Antrim : on roule à gauche.",
       "tip": "Tu changes de monnaie en arrivant de Dublin : en Irlande du Nord, on paie en livres sterling."
     },
     {
       "slug": "cornouailles",
+      "index": true,
       "name": "Les Cornouailles (St Ives, St Michael's Mount)",
       "nights": "3 nuits",
       "for": [
@@ -498,15 +544,15 @@
       ],
       "summary": "Des criques de sable, un château sur une île que la marée relie à la côte et une ville d'artistes au bord de l'Atlantique. La pointe sud-ouest de l'Angleterre invite à ralentir.",
       "story": [
-        "Des criques de sable, un château sur une île et une ville d'artistes au bord de l'Atlantique : la pointe sud-ouest de l'Angleterre invite à ralentir. Ancien port de pêche, St Ives est devenue une ville d'artistes, avec la Tate St Ives et le musée Barbara Hepworth ; Porthmeor y est la plage des surfeurs.",
+        "Des criques de sable, un château sur une île et une ville d'artistes au bord de l'Atlantique : la pointe sud-ouest de l'Angleterre invite à ralentir. Port longtemps tourné vers la pêche, St Ives est devenue une colonie d'artistes, avec la Tate St Ives et le musée Barbara Hepworth ; Porthmeor y est la plage des surfeurs. Sur la côte nord, le château de Tintagel n'est plus qu'une ruine de forteresse médiévale sur la presqu'île de Tintagel Island, associée de longue date au roi Arthur, et reliée à la terre par une passerelle d'acier depuis 2019.",
         "St Michael's Mount, île de Mount's Bay couronnée d'un château, est reliée à Marazion par une chaussée praticable entre la mi-marée et la marée basse. Près de St Austell, l'Eden Project a installé des dômes géants dans une ancienne carrière de kaolin : l'un abrite une forêt tropicale, l'autre un climat méditerranéen.",
-        "À Porthcurno, le théâtre Minack est taillé dans la falaise, en plein air, face à la mer. Les spectacles y ont lieu de Pâques à fin octobre, et il se visite toute l'année."
+        "À Porthcurno, le théâtre Minack s'accroche au-dessus d'une ravine, sur un éperon de granite face à la mer : spectacles de Pâques à fin octobre, visites toute l'année. Tout au sud, le cap Lizard et son phare marquent la pointe la plus méridionale de la Grande-Bretagne continentale, et à environ 3 km au nord, la crique de Kynance s'adosse à des falaises de serpentine."
       ],
       "sleep": "À St Ives pour la mer et les galeries, ou à Penzance, terminus du train, près de St Michael's Mount et du théâtre Minack.",
       "see": [
         {
           "name": "St Ives",
-          "note": "Un ancien port de pêche devenu ville d'artistes, avec la Tate St Ives et le musée Barbara Hepworth. Porthmeor est la plage des surfeurs."
+          "note": "Un port longtemps tourné vers la pêche, devenu colonie d'artistes, avec la Tate St Ives et le musée Barbara Hepworth. Porthmeor est la plage des surfeurs."
         },
         {
           "name": "St Michael's Mount",
@@ -515,12 +561,20 @@
         {
           "name": "L'Eden Project",
           "note": "Près de St Austell, des dômes géants installés dans une ancienne carrière de kaolin. L'un abrite une forêt tropicale, l'autre un climat méditerranéen."
+        },
+        {
+          "name": "Le château de Tintagel",
+          "note": "Les ruines d'une forteresse médiévale sur la presqu'île de Tintagel Island, au nord des Cornouailles, associée de longue date au roi Arthur. Une passerelle d'acier la relie à la terre depuis 2019."
         }
       ],
       "hidden": [
         {
           "name": "Le théâtre Minack",
-          "note": "Un théâtre en plein air taillé dans la falaise de Porthcurno, face à la mer. Les spectacles ont lieu de Pâques à fin octobre et il se visite toute l'année."
+          "note": "Un théâtre en plein air accroché au-dessus d'une ravine, sur un éperon de granite face à la mer, à Porthcurno. Spectacles de Pâques à fin octobre, visites toute l'année."
+        },
+        {
+          "name": "Le cap Lizard et Kynance Cove",
+          "note": "La pointe la plus méridionale de la Grande-Bretagne continentale, avec son phare. À environ 3 km au nord, la crique de Kynance s'adosse à des falaises de serpentine."
         }
       ],
       "eat": "Le Cornish pasty, un chausson en forme de D garni de bœuf, de pomme de terre, de rutabaga et d'oignon, et le cream tea à la mode de Cornouailles : la confiture d'abord, la crème ensuite.",
@@ -529,6 +583,7 @@
     },
     {
       "slug": "pays-de-galles",
+      "index": true,
       "name": "Le pays de Galles (Snowdonia, Conwy)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -537,34 +592,42 @@
       ],
       "summary": "Des montagnes dans la brume, des lacs glaciaires et des châteaux médiévaux au bord de la mer. Le nord du pays de Galles, où l'on parle encore gallois, se rejoint en train depuis Londres.",
       "story": [
-        "Des montagnes dans la brume, des lacs glaciaires et des châteaux médiévaux au bord de la mer : le nord du pays de Galles, où l'on parle encore gallois, se rejoint en train depuis Londres. Le Snowdon (Yr Wyddfa) est le plus haut sommet du pays : monte à pied par le Llanberis Path, le sentier le plus facile, ou par le train à crémaillère depuis Llanberis.",
-        "Conwy garde l'une des forteresses d'Édouard Ier classées par l'Unesco : fais le tour de la ville par le chemin de ronde de ses remparts, presque intacts. Le château de Caernarfon, autre forteresse d'Édouard Ier, classée avec celles de Conwy, Harlech et Beaumaris, a lui aussi des remparts qui entourent la ville.",
-        "Pour un détour, Portmeirion est un village à l'italienne imaginé par l'architecte Clough Williams-Ellis sur l'estuaire de la Dwyryd. Décor de la série Le Prisonnier, il se visite avec un billet d'entrée."
+        "Des montagnes dans la brume, des lacs glaciaires et des châteaux médiévaux au bord de la mer : le nord du pays de Galles, où l'on parle encore gallois, se rejoint en train depuis Londres. Le Snowdon (Yr Wyddfa) est le plus haut sommet du pays : monte à pied par le Llanberis Path, la voie la plus longue mais la plus facile, ou en train à crémaillère depuis Llanberis.",
+        "Conwy garde l'une des forteresses d'Édouard Ier classées par l'Unesco, et ses remparts très bien conservés alignent 21 tours ; une bonne partie de leur chemin de ronde se parcourt à pied. Le château de Caernarfon, autre forteresse d'Édouard Ier, classée avec celles de Conwy, Harlech et Beaumaris, a lui aussi des remparts qui entourent la ville. Au-dessus de Llandudno, le Great Orme, cap calcaire, se gravit en tramway ou en téléphérique, et l'on y visite des mines de cuivre de l'âge du bronze.",
+        "Pour un détour, Portmeirion est un village de style italien bâti par l'architecte Clough Williams-Ellis sur l'estuaire de la Dwyryd ; décor de la série Le Prisonnier, il se visite avec un billet d'entrée. Depuis le port de Porthmadog, le chemin de fer du Ffestiniog, petit train à voie étroite, monte à Blaenau Ffestiniog, la ville des ardoisières : sa compagnie est la plus ancienne compagnie ferroviaire encore en activité au monde."
       ],
       "sleep": "À Llanberis ou à Betws-y-Coed, aux portes du parc national d'Eryri, ou à Conwy, dans la ville fortifiée.",
       "see": [
         {
           "name": "Le Snowdon (Yr Wyddfa)",
-          "note": "Le plus haut sommet du pays de Galles. Monte à pied, le Llanberis Path étant le sentier le plus facile, ou par le train à crémaillère depuis Llanberis."
+          "note": "Le plus haut sommet du pays de Galles. Monte à pied par le Llanberis Path, la voie la plus longue mais la plus facile, ou en train à crémaillère depuis Llanberis."
         },
         {
           "name": "Le château et les remparts de Conwy",
-          "note": "Une des forteresses d'Édouard Ier classées par l'UNESCO. Fais le tour de la ville par le chemin de ronde de ses remparts, presque intacts."
+          "note": "Une des forteresses d'Édouard Ier classées par l'Unesco. Les remparts de la ville, très bien conservés, alignent 21 tours, et une bonne partie de leur chemin de ronde se parcourt à pied."
         },
         {
           "name": "Le château de Caernarfon",
           "note": "Une autre forteresse d'Édouard Ier, classée avec celles de Conwy, Harlech et Beaumaris. Ici aussi, des remparts entourent la ville."
+        },
+        {
+          "name": "Le Great Orme",
+          "note": "Un cap calcaire au-dessus de Llandudno. Un tramway et un téléphérique montent au sommet, où l'on visite des mines de cuivre de l'âge du bronze."
         }
       ],
       "hidden": [
         {
           "name": "Portmeirion",
-          "note": "Un village à l'italienne imaginé par l'architecte Clough Williams-Ellis sur l'estuaire de la Dwyryd. Décor de la série Le Prisonnier, il se visite avec un billet d'entrée."
+          "note": "Un village de style italien bâti par l'architecte Clough Williams-Ellis sur l'estuaire de la Dwyryd. Décor de la série Le Prisonnier, il se visite avec un billet d'entrée."
+        },
+        {
+          "name": "Le chemin de fer du Ffestiniog",
+          "note": "Depuis le port de Porthmadog, ce petit train à voie étroite monte à Blaenau Ffestiniog, la ville des ardoisières. Sa compagnie est la plus ancienne compagnie ferroviaire encore en activité au monde."
         }
       ],
       "eat": "Le cawl, une soupe de viande et de légumes vue comme le plat national, le Welsh rarebit, du fromage fondu sur du pain grillé, et le bara brith, un pain aux fruits pour l'heure du thé.",
-      "getAround": "Des trains directs relient Londres Euston à Bangor par la ligne de la côte nord, qui dessert aussi Conwy. Pour le parc d'Eryri, la voiture reste le plus simple.",
-      "tip": "Le Snowdon est très fréquenté et ses pentes sont parmi les plus arrosées de Grande-Bretagne : pars tôt, avec un vêtement de pluie."
+      "getAround": "Des trains relient Londres Euston à Bangor par la ligne de la côte nord, qui dessert aussi Conwy et Llandudno Junction. Pour le parc d'Eryri, la voiture reste le plus simple.",
+      "tip": "Le Snowdon est la montagne la plus fréquentée de Grande-Bretagne, et ses pentes parmi les plus arrosées : pars tôt, avec un vêtement de pluie."
     }
   ],
   "itineraries": [
