@@ -23,7 +23,7 @@
   },
   "summary": "Lagons, motus et montagnes : la Polynésie française, c'est le voyage d'une vie. Le meilleur moment va de mai à octobre, pendant la saison sèche et plus fraîche ; de novembre à avril, il fait plus chaud et humide. Une pièce d'identité en cours de validité suffit, mais le vol passe souvent par un pays étranger, et là, c'est passeport obligatoire.",
   "intro": [
-    "Lagons, motus et montagnes : la Polynésie française, c'est le voyage d'une vie. Tahiti ouvre ses vallées, Moorea ses baies et ses pitons verts, à 30 minutes de ferry. À Bora Bora, le lagon turquoise s'étale au pied du mont Otemanu, tandis que les atolls des Tuamotu cachent parmi les plus beaux sites de plongée du monde. Et loin de Tahiti, les Marquises, hautes et sauvages, font renaître l'art du tatouage et de la sculpture.",
+    "Lagons, motus et montagnes : la Polynésie française, c'est le voyage d'une vie. Tahiti ouvre ses vallées, Moorea ses baies et ses pitons verts, à 30 minutes de ferry. À Bora Bora, le lagon turquoise s'étale au pied du mont Otemanu, tandis que les atolls des Tuamotu, comme Fakarava, sont mondialement reconnus pour la plongée. Et loin de Tahiti, les Marquises, hautes et sauvages, font renaître l'art du tatouage et de la sculpture.",
     "Le meilleur moment va de mai à octobre, pendant la saison sèche et plus fraîche. De novembre à avril, il fait plus chaud et humide. Pour les papiers, une carte d'identité en cours de validité suffit, comme partout en outre-mer. Mais le vol passe souvent par un pays étranger, et là, c'est passeport obligatoire, avec les formalités du pays de transit, comme l'ESTA pour les États-Unis. Vérifie l'itinéraire de ton vol avant de partir.",
     "Compte deux semaines pour enchaîner Tahiti et Moorea, Huahine et Bora Bora par les vols inter-îles, puis Rangiroa pour la plongée. Avec dix jours, concentre-toi sur les lagons de la Société : Moorea, Huahine, Taha'a et Bora Bora. Ce guide te raconte chaque archipel, puis te donne toutes les infos pratiques."
   ],
@@ -125,6 +125,7 @@
   "cities": [
     {
       "slug": "tahiti-moorea",
+      "index": true,
       "name": "Tahiti et Moorea",
       "nights": "4 nuits",
       "for": [
@@ -133,33 +134,42 @@
       ],
       "summary": "La grande île et ses vallées, puis Moorea, ses baies spectaculaires et ses pitons verts, à 30 minutes de ferry. Une entrée en douceur dans le voyage, entre lagon et cocotiers.",
       "story": [
-        "Une entrée en douceur dans le voyage, entre lagon et cocotiers. Sur la grande île, Tahiti, commence par le marché de Papeete : des fleurs, des fruits et de l'artisanat, un festival de couleurs et de parfums. Puis prends le ferry pour Moorea, à 30 minutes, avec ses baies spectaculaires et ses pitons verts.",
-        "Monte au belvédère de Moorea pour la vue plongeante sur les baies de Cook et d'Opunohu. Ensuite, masque et tuba : dans le lagon de Moorea, tu croises en snorkeling raies et requins à pointe noire. Hors des sentiers battus, file tout au bout de la presqu'île de Tahiti, jusqu'à Teahupoo, la vague mythique."
+        "Une entrée en douceur dans le voyage, entre lagon et cocotiers. Tout commence à Papeete, au marché couvert : fruits, légumes, fleurs et poisson au rez-de-chaussée, paréos, monoï et perles à l'étage. File ensuite à Punaauia, au sud-ouest de la ville : le musée de Tahiti et des Îles, rouvert en 2023 sous le nom de Te Fare Iamanaha, y présente le patrimoine océanien, archipel par archipel.",
+        "Puis cap sur Moorea, ses baies et ses pitons verts, à 30 minutes de ferry. Monte au belvédère, à 240 mètres d'altitude : la vue plonge sur les baies de Cook et d'Opunohu, avec le mont Rotui au centre. Ensuite, glisse-toi dans le lagon, classé zone humide d'importance internationale, où vivent raies et requins à pointes noires, masque et tuba sur le nez ou depuis une pirogue.",
+        "Pour mieux comprendre ce que tu viens de croiser sous l'eau, pousse la porte du Fare Natura, l'écomusée de Moorea : quatre aquariums, de la mangrove à la crête récifale. Et de retour sur Tahiti, file sur la presqu'île de Tahiti Iti jusqu'à Teahupoo, une vague aux gauches puissantes qui déferle au-dessus d'un récif à fleur d'eau, et qui a accueilli le surf des Jeux olympiques de 2024."
       ],
-      "sleep": "En pension sur Moorea, près de la baie d'Opunohu.",
+      "sleep": "En pension sur Moorea, près de la baie d'Opunohu, ou à Papeete, pratique pour le marché, les roulottes et le ferry.",
       "see": [
         {
           "name": "Le belvédère de Moorea",
-          "note": "La vue plongeante sur les baies de Cook et d'Opunohu."
+          "note": "À 240 mètres d'altitude, la vue plongeante sur les baies de Cook et d'Opunohu, avec le mont Rotui au centre."
         },
         {
           "name": "Le lagon de Moorea",
-          "note": "Raies et requins à pointe noire, à croiser en snorkeling."
+          "note": "Classé zone humide d'importance internationale, il abrite raies et requins à pointes noires. À découvrir masque et tuba sur le nez, ou en pirogue."
         },
         {
           "name": "Le marché de Papeete",
-          "note": "Des fleurs, des fruits et de l'artisanat : un festival de couleurs et de parfums."
+          "note": "Un marché couvert sur deux niveaux : fruits, légumes, fleurs et poisson en bas, paréos, monoï et perles à l'étage."
+        },
+        {
+          "name": "Le musée de Tahiti et des Îles",
+          "note": "À Punaauia, au sud-ouest de Papeete, le musée Te Fare Iamanaha, rouvert en 2023, présente le patrimoine océanien en îlots, archipel par archipel."
         }
       ],
       "hidden": [
         {
           "name": "Teahupoo",
-          "note": "La vague mythique, tout au bout de la presqu'île de Tahiti."
+          "note": "Sur la presqu'île de Tahiti Iti, une vague réputée pour ses gauches puissantes, au-dessus d'un récif à fleur d'eau. Elle a accueilli le surf des Jeux olympiques de 2024."
+        },
+        {
+          "name": "Le Fare Natura",
+          "note": "Sur Moorea, un écomusée consacré à la nature polynésienne, avec quatre aquariums, de la mangrove à la crête récifale."
         }
       ],
-      "eat": "Le poisson cru au lait de coco, et les roulottes de la place Vaiete.",
-      "getAround": "Ferry Tahiti-Moorea, puis voiture ou scooter.",
-      "tip": "Le soir à Papeete, mange aux roulottes (les food trucks) : c'est la bonne affaire du voyage.",
+      "eat": "Le poisson cru au lait de coco (i'a ota), mariné au citron, et le soir, les roulottes de la place Vaiete, entre plats chinois, desserts et plats traditionnels.",
+      "getAround": "Ferry ou catamaran entre Papeete et le quai de Vaiare, à Moorea, puis voiture ou scooter pour faire le tour des îles.",
+      "tip": "Dans le lagon de Moorea, le nourrissage des requins est désormais interdit : observe-les sans jamais les nourrir.",
       "photo": {
         "src": "/images/destinations/polynesie-francaise/tahiti-moorea.jpg",
         "alt": "Un cocotier au bord de la baie de Cook, sous les pitons verts de Moorea",
@@ -172,41 +182,51 @@
     },
     {
       "slug": "bora-bora",
+      "index": true,
       "name": "Bora Bora et les îles Sous-le-Vent",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Le lagon le plus célèbre du Pacifique, turquoise au pied du mont Otemanu, et autour, des îles plus calmes comme Huahine et Taha'a. Le rêve polynésien, à vivre en pension.",
+      "summary": "Bora Bora, surnommée la perle du Pacifique, et son lagon turquoise au pied du mont Otemanu, puis Raiatea, Taha'a, Huahine et Maupiti, plus calmes. Le rêve polynésien, à vivre en pension.",
       "story": [
-        "Le rêve polynésien, à vivre en pension. Le lagon de Bora Bora, le plus célèbre du Pacifique, déroule son turquoise au pied du mont Otemanu : fais-en le tour en pirogue ou en bateau. Autour, les îles Sous-le-Vent offrent une version plus calme du décor.",
-        "À Taha'a, le jardin de corail se découvre en snorkeling : tu te laisses porter par un courant léger, au-dessus du corail. Huahine, restée paisible, cache des sites archéologiques, les marae, et des anguilles sacrées. Et pour un petit Bora Bora sans les grands hôtels, file à Maupiti."
+        "Le rêve polynésien, à vivre en pension. Bora Bora, surnommée la perle du Pacifique, se découvre en pirogue ou en bateau : une barrière de corail, ouverte par une seule passe, protège son lagon et ses motu, et au centre se dresse le mont Otemanu, point culminant de l'île.",
+        "Autour, les îles Sous-le-Vent changent de décor. À Taha'a, l'île Vanille, le jardin de corail se cache entre deux motu, à l'ouest : l'eau est claire et peu profonde, et tu te laisses porter par le courant au-dessus du corail, parmi les poissons. Sur Raiatea, qui partage le même lagon, le marae de Taputapuatea, lieu de culte polynésien, est inscrit au patrimoine mondial de l'UNESCO depuis 2017. Huahine aligne ses nombreux marae, ses anguilles tenues pour sacrées et le lac Fauna Nui, dernier reste d'un ancien lagon d'atoll.",
+        "Hors des sentiers battus, remonte en pirogue ou en paddle la rivière Faaroa, sur Raiatea, présentée comme la seule rivière navigable de Polynésie. Puis prends l'avion pour Maupiti, à l'ouest de Bora Bora : un pic volcanique entouré d'un lagon, d'une barrière de corail et de cinq motu."
       ],
-      "sleep": "En pension à Bora Bora, Huahine ou Taha'a.",
+      "sleep": "En pension à Bora Bora, à Huahine, à Taha'a ou à Raiatea.",
       "see": [
         {
           "name": "Le lagon de Bora Bora",
-          "note": "En pirogue ou en bateau, tout autour du mont Otemanu."
+          "note": "Une barrière de corail, ouverte par une seule passe, protège le lagon et ses motu. Au centre, le mont Otemanu, point culminant de l'île. À parcourir en pirogue ou en bateau."
         },
         {
           "name": "Le jardin de corail de Taha'a",
-          "note": "Un snorkeling où l'on se laisse porter par un courant léger, au-dessus du corail."
+          "note": "Entre deux motu, à l'ouest de l'île, une eau claire et peu profonde : tu te laisses porter par le courant au-dessus du corail, parmi les poissons."
         },
         {
           "name": "Huahine",
-          "note": "Des sites archéologiques (marae) et des anguilles sacrées, sur une île restée paisible."
+          "note": "De nombreux marae, vestiges archéologiques polynésiens, des anguilles tenues pour sacrées et le lac Fauna Nui, dernier reste d'un ancien lagon d'atoll."
+        },
+        {
+          "name": "Le marae de Taputapuatea",
+          "note": "Sur Raiatea, le principal marae de l'île, un lieu de culte polynésien inscrit au patrimoine mondial de l'UNESCO en 2017."
         }
       ],
       "hidden": [
         {
           "name": "Maupiti",
-          "note": "Un petit Bora Bora, sans les grands hôtels."
+          "note": "À l'ouest de Bora Bora, un pic volcanique entouré d'un lagon, d'une barrière de corail et de cinq motu. On y arrive en avion."
+        },
+        {
+          "name": "La rivière Faaroa",
+          "note": "Sur Raiatea, présentée comme la seule rivière navigable de Polynésie : on la remonte en pirogue ou en paddle sur quelques kilomètres."
         }
       ],
-      "eat": "Le four tahitien (ahima'a) et la vanille de Taha'a.",
-      "getAround": "Vols inter-îles et bateaux.",
-      "tip": "Pour retrouver la Polynésie d'avant le tourisme de luxe, file à Huahine ou à Maupiti.",
+      "eat": "Le four tahitien (ahima'a), où les aliments cuisent à l'étouffée sur des pierres volcaniques chauffées, et la vanille de Taha'a, l'île Vanille.",
+      "getAround": "Vols inter-îles (l'aéroport de Bora Bora est posé sur un motu), puis bateaux sur les lagons.",
+      "tip": "Raiatea et Taha'a partagent le même lagon : depuis l'une, l'autre se rejoint en bateau, sans reprendre l'avion.",
       "photo": {
         "src": "/images/destinations/polynesie-francaise/bora-bora.jpg",
         "alt": "Le mont Otemanu dominant le lagon turquoise de Bora Bora",
@@ -219,36 +239,51 @@
     },
     {
       "slug": "tuamotu",
+      "index": true,
       "name": "Les Tuamotu (Rangiroa, Fakarava)",
       "nights": "4 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des atolls immenses, des pontons qui s'avancent dans le lagon bleu, et parmi les plus beaux sites de plongée du monde. Les plongeurs savent.",
+      "summary": "Rangiroa, l'un des plus grands atolls du monde, et Fakarava, mondialement reconnu pour la plongée : des passes où croisent dauphins et requins. Les plongeurs savent.",
       "story": [
-        "Des atolls immenses, des pontons qui s'avancent dans le lagon bleu, et parmi les plus beaux sites de plongée du monde : les plongeurs savent. À Rangiroa, la passe de Tiputa t'attend avec ses dauphins et ses requins, dans le courant.",
-        "Toujours à Rangiroa, le lagon bleu est un lagon dans le lagon, d'un bleu irréel. Et à Fakarava, la passe sud, en réserve de biosphère, abrite le fameux « mur de requins ». Inoubliable."
+        "Ici, les plongeurs savent. Rangiroa est le deuxième plus grand atoll du monde par la superficie de son lagon, et l'aventure commence dans la passe de Tiputa : des grands dauphins sédentaires s'y regroupent, et de novembre à février, des requins-marteaux s'y rassemblent quand le courant entre dans le lagon. Plus calme, le lagon bleu forme un lagon dans le lagon, de très faible profondeur, d'un bleu irréel.",
+        "À Fakarava, atoll classé réserve de biosphère par l'UNESCO et mondialement reconnu pour la plongée, deux passes se répondent. Au nord, Garuae est la plus grande passe de Polynésie française. Au sud, la passe Tumakohua abrite une concentration exceptionnelle de requins gris de récif.",
+        "Hors de l'eau, Rangiroa garde deux surprises. À l'extrême sud de l'atoll, à l'autre bout du lagon, les Sables roses étirent leurs bancs de sable. Et au bord du lagon, à côté d'une cocoteraie, pousse un vignoble qui donne deux récoltes par an, avec son chai près d'Avatoru."
       ],
-      "sleep": "En pension de famille au bord du lagon, les pieds dans l'eau.",
+      "sleep": "En pension de famille au bord du lagon : à Rangiroa, du côté d'Avatoru ou de Tiputa, et à Fakarava, autour du village de Rotoava.",
       "see": [
         {
           "name": "La passe de Tiputa à Rangiroa",
-          "note": "Dauphins et requins t'y attendent, dans le courant de la passe."
+          "note": "Des grands dauphins sédentaires s'y regroupent, et de novembre à février, des requins-marteaux s'y rassemblent quand le courant entre dans le lagon."
         },
         {
           "name": "Le lagon bleu de Rangiroa",
-          "note": "Un lagon dans le lagon, d'un bleu irréel."
+          "note": "Un lagon dans le lagon, de très faible profondeur, d'un bleu irréel."
         },
         {
           "name": "La passe sud de Fakarava",
-          "note": "Le fameux « mur de requins », en réserve de biosphère. Inoubliable."
+          "note": "La passe Tumakohua, dans un atoll classé réserve de biosphère par l'UNESCO, abrite une concentration exceptionnelle de requins gris de récif."
+        },
+        {
+          "name": "La passe Garuae à Fakarava",
+          "note": "Au nord de l'atoll, la plus grande passe de Polynésie française, sur un atoll mondialement reconnu pour la plongée."
         }
       ],
-      "hidden": [],
-      "eat": "Le poisson pêché du jour.",
-      "getAround": "Vols inter-îles, puis vélo.",
-      "tip": "Les plongées dans les passes demandent un bon niveau : réserve avec un club local.",
+      "hidden": [
+        {
+          "name": "Les Sables roses de Rangiroa",
+          "note": "Des bancs de sable posés à l'extrême sud de l'atoll, à l'autre bout du lagon."
+        },
+        {
+          "name": "Le vignoble de Rangiroa",
+          "note": "Des vignes plantées au bord du lagon, à côté d'une cocoteraie, qui donnent deux récoltes par an. Le chai se trouve près d'Avatoru."
+        }
+      ],
+      "eat": "Le poisson pêché du jour et, à Rangiroa, le vin des vignes plantées au bord du lagon.",
+      "getAround": "Vols inter-îles depuis Tahiti, puis bateau sur le lagon pour rejoindre les passes et les bancs de sable.",
+      "tip": "Dans les passes, le courant entre et sort du lagon : plonge avec un club local, qui choisit le bon moment.",
       "photo": {
         "src": "/images/destinations/polynesie-francaise/tuamotu.jpg",
         "alt": "Un ponton de bois s'avançant dans le lagon bleu de l'atoll de Rangiroa",
@@ -261,23 +296,24 @@
     },
     {
       "slug": "marquises",
+      "index": true,
       "name": "Les Marquises (Nuku Hiva, Hiva Oa)",
       "nights": "4 à 5 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des îles hautes et sauvages, sans lagon, où l'art du tatouage et de la sculpture renaît. L'archipel est inscrit au patrimoine mondial de l'UNESCO : prévois plusieurs jours, il est loin de Tahiti.",
+      "summary": "Des îles hautes et sauvages, presque sans récif corallien, où l'art du tatouage et de la sculpture renaît. L'archipel est inscrit au patrimoine mondial de l'UNESCO : prévois plusieurs jours, il est loin de Tahiti.",
       "story": [
-        "Ici, pas de lagon : des îles hautes et sauvages, inscrites au patrimoine mondial de l'UNESCO, où l'art du tatouage et de la sculpture renaît. Nuku Hiva, l'île principale du nord, abrite le village de Taiohae au fond de sa baie et la vallée de Taipivai, racontée par Herman Melville dans Taïpi.",
-        "Sur Hiva Oa, Gauguin et Jacques Brel reposent au cimetière d'Atuona, et au centre du village, un musée expose des copies d'œuvres du peintre. Toujours à Hiva Oa, sur le site de Iipona, à Puamau, se dressent de très grands tikis, dont celui du chef Taka'i'i.",
-        "Pour aller plus loin dans l'archipel, Ua Huka, une autre île des Marquises, est réputée pour ses sculptures. Prévois plusieurs jours aux Marquises : l'archipel est loin de Tahiti."
+        "Ici, presque pas de récif corallien : des îles hautes et sauvages, inscrites au patrimoine mondial de l'UNESCO en 2024, où l'art du tatouage et de la sculpture renaît. Sur Nuku Hiva, l'île principale du nord, le village de Taiohae s'étire au fond de sa baie, et Taipivai rappelle les Taïpi, chez qui Herman Melville vécut avant d'écrire Taïpi.",
+        "Sur Hiva Oa, Gauguin et Jacques Brel reposent au cimetière d'Atuona, et au centre du village, un musée expose des copies d'œuvres du peintre. Près de Puamau, le site de Iipona garde de très grands tikis, dont celui du chef Taka'i'i. Ua Pou, elle, se reconnaît à ses quatre grandes colonnes de basalte et au mont Oave, point culminant de l'archipel. C'est aussi l'un des rares endroits au monde où l'on trouve la « pierre fleurie ».",
+        "Pour aller plus loin, Ua Huka, l'île aux chevaux, est réputée pour ses sculpteurs sur bois, avec un musée archéologique à Vaipaee et un musée de la mer à Hane. Et Fatu Hiva, sans piste d'atterrissage, ne se rejoint qu'en bateau : Hanavave s'y cache au fond de la baie des Vierges, et le tapa y est la spécialité. Prévois plusieurs jours, l'archipel est loin de Tahiti."
       ],
-      "sleep": "En pension de famille à Taiohae (Nuku Hiva) ou à Atuona (Hiva Oa).",
+      "sleep": "En pension de famille à Taiohae (Nuku Hiva), à Atuona (Hiva Oa) ou à Omoa (Fatu Hiva).",
       "see": [
         {
           "name": "Nuku Hiva",
-          "note": "L'île principale du nord, avec le village de Taiohae au fond de sa baie et la vallée de Taipivai, racontée par Herman Melville dans Taïpi."
+          "note": "L'île principale du nord, avec le village de Taiohae au fond de sa baie, et Taipivai, au pays des Taïpi, chez qui Herman Melville vécut avant d'écrire Taïpi."
         },
         {
           "name": "Atuona, sur Hiva Oa",
@@ -285,18 +321,26 @@
         },
         {
           "name": "Les tikis de Puamau",
-          "note": "Sur le site de Iipona, à Hiva Oa, se dressent de très grands tikis, dont celui du chef Taka'i'i."
+          "note": "Sur le site de Iipona, près de Puamau, à Hiva Oa, se dressent de très grands tikis, dont celui du chef Taka'i'i."
+        },
+        {
+          "name": "Ua Pou",
+          "note": "Quatre grandes colonnes de basalte dominent l'île, qui culmine au mont Oave, point culminant de l'archipel. L'un des rares endroits où l'on trouve la « pierre fleurie »."
         }
       ],
       "hidden": [
         {
           "name": "Ua Huka",
-          "note": "Une île des Marquises réputée pour ses sculptures."
+          "note": "Surnommée l'île aux chevaux, elle est réputée pour ses sculpteurs sur bois. Musée archéologique à Vaipaee, musée de la mer à Hane."
+        },
+        {
+          "name": "Fatu Hiva",
+          "note": "Sans piste d'atterrissage, on n'y arrive qu'en bateau. Hanavave se cache au fond de la baie des Vierges, et le tapa est la spécialité de l'île."
         }
       ],
-      "eat": "La langouste grillée à la marquisienne, nappée de sauce miti haari, l'un des plats phares de l'archipel.",
-      "getAround": "Vols depuis Papeete vers les aérodromes de Nuku Hiva et de Hiva Oa. Des cargos, qui ravitaillent les îles, embarquent aussi des voyageurs.",
-      "tip": "Pas de lagon ni de récif corallien ici, sauf exceptions : viens pour la randonnée et la culture plutôt que pour la plage."
+      "eat": "La langouste grillée à la marquisienne, l'un des plats traditionnels de l'archipel.",
+      "getAround": "Vols depuis Papeete vers Nuku Hiva, Hiva Oa et Ua Huka. L'Aranui, cargo mixte basé à Papeete, ravitaille l'archipel et embarque aussi des passagers.",
+      "tip": "Peu de récifs coralliens ici, sauf à Fatu Hiva et dans quelques baies comme Anaho, à Nuku Hiva : viens pour les paysages et la culture plutôt que pour la plage."
     }
   ],
   "itineraries": [

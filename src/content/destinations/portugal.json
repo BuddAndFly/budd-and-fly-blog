@@ -210,42 +210,51 @@
     },
     {
       "slug": "sintra",
+      "index": true,
       "name": "Sintra",
       "nights": "1 nuit ou une journée",
       "for": [
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "Des palais romantiques cachés dans une forêt de collines, entre maisons colorées, à seulement 40 minutes de train de Lisbonne. Un conte de fées à portée de main.",
+      "summary": "Des palais romantiques perchés dans les monts de Sintra, entre forêts et jardins, dans un paysage culturel classé par l'UNESCO. Un conte de fées à portée de train de Lisbonne.",
       "story": [
-        "À seulement 40 minutes de train de Lisbonne, des palais romantiques se cachent dans une forêt de collines, entre maisons colorées. Un conte de fées à portée de main. Le palais de Pena est coloré, perché, presque irréel, et très fréquenté : réserve un créneau tôt.",
-        "La Quinta da Regaleira est notre préférée, avec ses jardins mystérieux et son puits initiatique qui invite à descendre. Puis arpente les remparts du château des Maures, avec vue sur toute la région.",
-        "Pour finir, quitte les palais et pousse en bus jusqu'au cap da Roca, à 30 minutes : le point le plus à l'ouest de l'Europe continentale. Ici, plus de tourelles ni de jardins, juste un vrai bout du monde."
+        "Un conte de fées à portée de train de Lisbonne : la ligne part du Rossio et file jusqu'à Sintra, dont le paysage culturel est classé par l'UNESCO. En ville, le palais national se repère de loin à ses deux grandes cheminées coniques blanches. Résidence des rois pendant des siècles, il garde des azulejos du XVIe siècle.",
+        "Plus haut, le palais de Pena, rouge et jaune, coiffe une colline des monts de Sintra. C'est l'un des monuments les plus visités du Portugal, alors réserve ton billet à l'avance. Tout près, le château des Maures, bâti aux VIIIe et IXe siècles, déroule sa double ligne de remparts sur la roche, avec une vue panoramique sur la région. Puis descends à la Quinta da Regaleira, notre préférée : des jardins parcourus de grottes et de tunnels, et un puits initiatique, une tour inversée à l'escalier en spirale.",
+        "Pour souffler, le palais de Monserrate, néomauresque, se cache au milieu d'un vaste parc et d'un jardin botanique. Et pour finir, file au cap da Roca, le point le plus à l'ouest de l'Europe continentale : un phare posé au-dessus de falaises de plus de cent mètres, face à l'Atlantique."
       ],
-      "sleep": "Une nuit sur place te permet de visiter à l'ouverture, avant l'arrivée des excursions de la journée.",
+      "sleep": "Dans le centre de Sintra, près du palais national, pour enchaîner les palais à pied ou en bus sans dépendre du train.",
       "see": [
         {
           "name": "Le palais de Pena",
-          "note": "Coloré, perché, presque irréel, et très fréquenté : réserve un créneau tôt."
+          "note": "Rouge et jaune, perché au sommet d'une colline des monts de Sintra. C'est l'un des monuments les plus visités du Portugal : réserve ton billet à l'avance."
         },
         {
           "name": "La Quinta da Regaleira",
-          "note": "Des jardins mystérieux et un puits initiatique qui invite à descendre. Notre préféré."
+          "note": "Des jardins parcourus de grottes et de tunnels, et un puits initiatique, une tour inversée à l'escalier en spirale. Notre préférée."
         },
         {
           "name": "Le château des Maures",
-          "note": "Des remparts à arpenter, avec vue sur toute la région."
+          "note": "Bâti aux VIIIe et IXe siècles, il déroule une double ligne de remparts sur la roche, avec une vue panoramique sur la région de Sintra."
+        },
+        {
+          "name": "Le palais national de Sintra",
+          "note": "Au cœur de la ville, reconnaissable à ses deux grandes cheminées coniques blanches. Résidence des rois pendant des siècles, il garde des azulejos du XVIe siècle."
         }
       ],
       "hidden": [
         {
           "name": "Le cap da Roca",
-          "note": "Le point le plus à l'ouest de l'Europe continentale, à 30 minutes en bus : un vrai bout du monde."
+          "note": "Le point le plus à l'ouest de l'Europe continentale, au bout des monts de Sintra, avec son phare au-dessus de falaises de plus de cent mètres."
+        },
+        {
+          "name": "Le palais de Monserrate",
+          "note": "Un palais néomauresque du XIXe siècle, entouré d'un vaste parc et d'un jardin botanique."
         }
       ],
-      "eat": "Les travesseiros, feuilletés à la crème d'amande, la gourmandise locale.",
-      "getAround": "Train depuis Lisbonne, puis bus locaux ou marche d'un palais à l'autre.",
-      "tip": "Oublie la voiture : les routes sont étroites, et se garer relève presque de l'exploit.",
+      "eat": "Les travesseiros, feuilletés fourrés d'une crème aux œufs et aux amandes, et les queijadas, petites douceurs au fromage frais dont Sintra est la ville la plus réputée.",
+      "getAround": "Train depuis la gare du Rossio, à Lisbonne, puis bus locaux ou marche d'un palais à l'autre.",
+      "tip": "Prends le train à la gare du Rossio, en plein centre de Lisbonne : la ligne mène directement à Sintra.",
       "photo": {
         "src": "/images/destinations/portugal/sintra.jpg",
         "alt": "Les maisons colorées de Sintra",
@@ -315,46 +324,51 @@
     },
     {
       "slug": "algarve",
+      "index": true,
       "name": "L'Algarve",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "La côte sud, ses falaises dorées, ses criques et ses grottes marines à explorer en bateau ou en kayak. Et d'avril à octobre, le soleil est presque garanti.",
+      "summary": "La côte sud, ses falaises dorées, ses criques et ses grottes marines, de Lagos aux îles de la ria Formosa. Un bout de voyage les pieds dans l'eau, avec un retour possible depuis Faro.",
       "story": [
-        "Au sud, la côte aligne ses falaises dorées, ses criques et ses grottes marines à explorer en bateau ou en kayak. Et d'avril à octobre, le soleil est presque garanti. La grotte de Benagil se rejoint en bateau. L'accès à la nage y est réglementé, alors renseigne-toi sur place.",
-        "Près de Lagos, la Ponta da Piedade dresse ses falaises sculptées, à longer en kayak au ras de l'eau. Pour la voir d'en haut, emprunte le sentier des Sept Vallées suspendues, une randonnée au sommet des falaises, parmi les plus belles d'Europe, avec la mer en contrebas.",
-        "Les surfeurs filent sur la côte ouest, la Costa Vicentina, sauvage et venteuse. Pour plus de calme, il y a Tavira, une jolie ville, et la ria Formosa, une lagune protégée avec ses îles-plages où poser ta serviette."
+        "Au sud, la côte aligne ses falaises dorées, ses criques et ses grottes marines. Près de Lagos, la Ponta da Piedade dresse ses rochers jaune doré au-dessus de l'eau, avec son phare et des grottes à explorer en bateau. Plus à l'est, la grotte de Benagil laisse entrer la lumière par une ouverture dans sa voûte : on n'y entre plus qu'avec les sorties autorisées, et l'accostage sur sa plage est interdit.",
+        "Pour voir la côte d'en haut, emprunte le sentier des Sept Vallées suspendues, balisé entre Praia da Marinha et Praia de Vale Centeanes : il court au sommet des falaises, entre arches, criques et vallées suspendues au-dessus de la mer. À l'autre bout de la région, près de Sagres, le cap Saint-Vincent marque la pointe sud-ouest de l'Europe continentale, avec son phare au-dessus de falaises presque à pic.",
+        "Hors des foules, la côte ouest, la Costa Vicentina, protégée par un parc naturel, compte parmi les derniers bastions de la côte sauvage européenne, sillonnée par les sentiers de la Rota Vicentina. À l'est, Tavira ouvre sur la ria Formosa, une lagune protégée aux îles-barrières et aux plages, où les oiseaux migrateurs font halte au printemps et à l'automne."
       ],
-      "sleep": "Lagos pour l'ambiance et les plages, Tavira pour une ville plus calme, à l'est.",
+      "sleep": "Lagos pour la Ponta da Piedade et les plages, Tavira, à l'est, pour la ria Formosa, Sagres pour le cap Saint-Vincent.",
       "see": [
         {
           "name": "La grotte de Benagil",
-          "note": "Une grotte marine accessible en bateau ; l'accès à la nage est réglementé, renseigne-toi sur place."
+          "note": "Une grotte marine dont la voûte percée laisse entrer la lumière sur sa plage. On n'y entre qu'avec les sorties autorisées, et l'accostage sur la plage est interdit."
         },
         {
           "name": "La Ponta da Piedade",
-          "note": "Des falaises sculptées près de Lagos, à longer en kayak au ras de l'eau."
+          "note": "Près de Lagos, des falaises jaune doré sculptées par la mer, avec un phare et des grottes à explorer en bateau."
         },
         {
           "name": "Le sentier des Sept Vallées suspendues",
-          "note": "Une randonnée au sommet des falaises, parmi les plus belles d'Europe, avec la mer en contrebas."
+          "note": "Entre Praia da Marinha et Praia de Vale Centeanes, un sentier balisé au sommet des falaises, entre arches, criques et vallées suspendues au-dessus de la mer."
+        },
+        {
+          "name": "Le cap Saint-Vincent",
+          "note": "La pointe sud-ouest de l'Europe continentale, près de Sagres : un phare au-dessus de falaises qui tombent presque à pic dans l'Atlantique."
         }
       ],
       "hidden": [
         {
           "name": "La côte ouest (Costa Vicentina)",
-          "note": "Sauvage et venteuse, une côte que les surfeurs adorent."
+          "note": "Protégée par un parc naturel, l'un des derniers bastions de la côte sauvage européenne, sillonné par les sentiers de randonnée de la Rota Vicentina."
         },
         {
           "name": "Tavira et la ria Formosa",
-          "note": "Une jolie ville et une lagune protégée, avec ses îles-plages où poser ta serviette."
+          "note": "Une lagune protégée en parc naturel, avec ses îles-barrières, comme l'île de Tavira ou Culatra, et ses plages. Les oiseaux migrateurs y font halte."
         }
       ],
-      "eat": "La cataplana, un ragoût de poisson et de fruits de mer mijoté dans une marmite en cuivre.",
+      "eat": "La cataplana, plat cuit dans une poêle qui se referme comme une coquille, d'abord faite en cuivre : palourdes, poisson ou viande y mijotent.",
       "getAround": "Une voiture est le plus simple ; trains et bus relient les principales villes.",
-      "tip": "En juillet et août, réserve très tôt : c'est la destination balnéaire préférée des Européens, et ça se sent.",
+      "tip": "Août marque le pic de fréquentation en Algarve : en plein été, réserve ton logement tôt sur la côte.",
       "photo": {
         "src": "/images/destinations/portugal/algarve.jpg",
         "alt": "Les falaises de la côte de l'Algarve",
@@ -367,6 +381,7 @@
     },
     {
       "slug": "madere",
+      "index": true,
       "name": "Madère",
       "nights": "4 nuits",
       "for": [
@@ -375,33 +390,42 @@
       ],
       "summary": "Une île volcanique au climat doux toute l'année, faite de montagnes, de forêts et de sentiers qui longent les canaux d'irrigation. Le terrain de jeu des randonneurs, parfois au-dessus des nuages.",
       "story": [
-        "Une île volcanique au climat doux toute l'année, faite de montagnes, de forêts et de sentiers, parfois au-dessus des nuages. Les levadas suivent les canaux d'irrigation à travers la forêt, au son de l'eau qui court. Le grand moment, c'est le pic Ruivo depuis le pic do Arieiro, la randonnée la plus spectaculaire de l'île, au-dessus d'une mer de nuages.",
-        "Redescends ensuite à Funchal, pour sa vieille ville, son marché et son téléphérique, qui permet de prendre de la hauteur. Et pour te baigner, file à Porto Moniz : ses piscines naturelles sont creusées dans la roche volcanique, et l'on y nage face au large."
+        "Une île volcanique au climat doux toute l'année, faite de montagnes, de forêts et de sentiers. Les levadas, d'anciens canaux d'irrigation, sont aujourd'hui longées de chemins : certaines sont faciles, d'autres suivent d'étroites corniches, alors choisis selon ton niveau. Le grand moment, c'est le pic Ruivo, point culminant de l'île, rejoint depuis le pic do Arieiro par la Vereda do Areeiro, entre des rochers qui dépassent souvent des nuages.",
+        "Redescends ensuite à Funchal. Flâne dans le centre historique de la Sé, puis rue de Santa Maria, aux portes peintes par des artistes. Le téléphérique monte à Monte, d'où des luges menées par des conducteurs redescendent vers le centre. Un peu plus à l'ouest, près de Câmara de Lobos, le cap Girão dresse une falaise d'environ 580 mètres, avec au sommet une plateforme en verre au-dessus du vide.",
+        "Sur la côte nord, Santana garde ses maisons au toit triangulaire couvert de paille, aux murs blancs et aux portes rouges, au milieu de la forêt laurifère. Et pour te baigner, file au nord-ouest, à Porto Moniz, dont les piscines naturelles sont creusées dans la lave."
       ],
-      "sleep": "Funchal pour les services, ou un village du nord pour la nature.",
+      "sleep": "Funchal pour la vieille ville et les bus, ou Santana, sur la côte nord, pour la forêt et la montagne.",
       "see": [
         {
           "name": "Les levadas",
-          "note": "Des sentiers qui suivent les canaux d'irrigation à travers la forêt, au son de l'eau qui court."
+          "note": "D'anciens canaux d'irrigation longés de sentiers. Certains sont faciles, d'autres suivent d'étroites corniches : choisis selon ton niveau."
         },
         {
           "name": "Le pic Ruivo depuis le pic do Arieiro",
-          "note": "La randonnée la plus spectaculaire de l'île, au-dessus d'une mer de nuages."
+          "note": "Le point culminant de l'île. La Vereda do Areeiro relie trois des plus hauts sommets de Madère, entre des rochers qui dépassent souvent des nuages."
         },
         {
           "name": "Funchal",
-          "note": "Sa vieille ville, son marché et son téléphérique, pour prendre de la hauteur."
+          "note": "Le centre historique de la Sé, la rue de Santa Maria aux portes peintes, et le téléphérique qui monte à Monte, d'où des luges redescendent vers le centre."
+        },
+        {
+          "name": "Le cap Girão",
+          "note": "Près de Câmara de Lobos, une falaise d'environ 580 mètres, avec au sommet une plateforme en verre qui laisse voir le vide sous tes pieds."
         }
       ],
       "hidden": [
         {
           "name": "Porto Moniz",
-          "note": "Des piscines naturelles creusées dans la roche volcanique, où se baigner face au large."
+          "note": "Au nord-ouest de l'île, des piscines naturelles creusées dans la lave, où locaux et visiteurs se baignent."
+        },
+        {
+          "name": "Santana",
+          "note": "Sur la côte nord, des maisons au toit triangulaire couvert de paille, aux murs blancs et aux portes rouges, au cœur d'une région de forêt laurifère."
         }
       ],
-      "eat": "L'espada (sabre noir) à la banane et un poncha, le cocktail local.",
-      "getAround": "Une voiture est indispensable pour explorer l'île ; les routes sont sinueuses, prudence.",
-      "tip": "En montagne, la météo change vite : avant chaque randonnée, vérifie l'état des sentiers sur le site officiel.",
+      "eat": "L'espada (sabre noir), frit et servi avec de la banane, l'espetada, bœuf grillé sur des brochettes de laurier, et un poncha, à l'eau-de-vie de canne, au miel et au citron.",
+      "getAround": "Une voiture est le plus pratique pour explorer l'île ; Funchal a un vaste réseau de bus, et un ferry relie Madère à Porto Santo.",
+      "tip": "Avant chaque randonnée, vérifie l'état du sentier (ouvert, restreint ou fermé) sur le site officiel Visit Madeira ou sur celui de l'IFCN.",
       "photo": {
         "src": "/images/destinations/portugal/madere.jpg",
         "alt": "Une maison traditionnelle au toit de chaume, à Santana, sur l'île de Madère",
@@ -414,6 +438,7 @@
     },
     {
       "slug": "acores",
+      "index": true,
       "name": "Les Açores (São Miguel, Pico)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -422,9 +447,9 @@
       ],
       "summary": "Des lacs au fond de cratères, des sources chaudes et des vignes plantées dans la lave noire, en plein Atlantique. Un archipel de nature à part, à combiner avec Lisbonne ou à vivre pour lui seul.",
       "story": [
-        "En plein Atlantique, cet archipel de nature à part se combine avec Lisbonne ou se vit pour lui seul. Des lacs au fond de cratères, des sources chaudes et des vignes plantées dans la lave noire. À l'ouest de São Miguel, Sete Cidades est une immense caldeira qui abrite des lacs jumeaux. Le belvédère de Vista do Rei offre une vue d'ensemble sur le cratère.",
-        "Furnas est un village volcanique aux sources chaudes et aux fumerolles, près d'un lac de cratère. On y cuit le cozido directement dans les sources bouillonnantes. Sur l'île de Pico, les vignes, classées par l'UNESCO, poussent dans de petits enclos de basalte noir, les currais, qui les protègent du vent et des embruns. Au-dessus se dresse le volcan de Pico, point culminant du Portugal.",
-        "Pour une autre rencontre, pars en mer pour l'observation des cétacés : cachalots, baleines à bec et dauphins fréquentent les eaux des Açores, et les sorties partent notamment de São Miguel, de Faial et de Pico. Avant de repartir, goûte au thé de São Miguel. L'île cultive son propre thé, vert ou noir, vendu sous le nom de Gorreana."
+        "En plein Atlantique, cet archipel de nature à part se combine avec Lisbonne ou se vit pour lui seul. Des lacs au fond de cratères, des sources chaudes et des vignes plantées dans la lave noire. À l'ouest de São Miguel, Sete Cidades est une immense caldeira qui abrite des lacs jumeaux, et le belvédère de Vista do Rei offre une vue d'ensemble sur le cratère. Au centre de l'île, la Lagoa do Fogo, le plus haut lac de São Miguel, occupe la caldeira d'un volcan, en réserve naturelle.",
+        "Furnas est un village volcanique aux sources chaudes, près d'un lac de cratère bordé de fumerolles. On y cuit le cozido directement dans les sources bouillonnantes. Sur l'île de Pico, les vignes, classées par l'UNESCO, poussent dans de petits enclos de basalte noir, les currais, qui les protègent du vent et des embruns. Au-dessus se dresse le volcan de Pico, point culminant du Portugal.",
+        "Pour une autre rencontre, pars en mer pour l'observation des cétacés : cachalots, baleines à bec et dauphins sont les espèces les plus fréquentes dans la mer des Açores. Avant de repartir, goûte au thé de São Miguel : l'île cultive son propre thé, vert ou noir."
       ],
       "sleep": "À Ponta Delgada ou à Furnas sur São Miguel, puis à Madalena, sur Pico.",
       "see": [
@@ -434,21 +459,25 @@
         },
         {
           "name": "Furnas",
-          "note": "Un village volcanique aux sources chaudes et aux fumerolles, près d'un lac de cratère. On y cuit le cozido directement dans les sources bouillonnantes."
+          "note": "Un village volcanique aux sources chaudes, près d'un lac de cratère bordé de fumerolles. On y cuit le cozido directement dans les sources bouillonnantes."
         },
         {
           "name": "Les vignes de Pico",
           "note": "Classé par l'UNESCO, un paysage de petits enclos de basalte noir, les currais, qui protègent les vignes du vent et des embruns. Au-dessus, le volcan de Pico, point culminant du Portugal."
+        },
+        {
+          "name": "La Lagoa do Fogo",
+          "note": "Au centre de São Miguel, le plus haut lac de l'île occupe la caldeira d'un volcan. Le site est protégé en réserve naturelle."
         }
       ],
       "hidden": [
         {
           "name": "L'observation des cétacés",
-          "note": "Cachalots, baleines à bec et dauphins fréquentent la mer des Açores. Des sorties en mer partent notamment de São Miguel, de Faial et de Pico."
+          "note": "Cachalots, baleines à bec et dauphins sont les espèces les plus fréquentes dans la mer des Açores, à observer lors d'une sortie en mer."
         },
         {
           "name": "Le thé de São Miguel",
-          "note": "L'île cultive son propre thé, vert ou noir, vendu sous le nom de Gorreana."
+          "note": "L'île cultive son propre thé, vert ou noir, à goûter sur place."
         }
       ],
       "eat": "Le cozido das Furnas, un pot-au-feu cuit dans les sources chaudes du village, l'ananas des Açores et un verre de vin blanc de Pico.",
@@ -457,6 +486,7 @@
     },
     {
       "slug": "centre",
+      "index": true,
       "name": "Le Centre (Coimbra, Fátima, Nazaré)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -465,15 +495,15 @@
       ],
       "summary": "Une vieille ville universitaire, un grand sanctuaire marial et des vagues géantes au pied d'une falaise. Le Centre se glisse naturellement entre Lisbonne et Porto.",
       "story": [
-        "Entre Lisbonne et Porto, le Centre se glisse naturellement sur la route. À Coimbra, l'université, fondée à la fin du XIIIe siècle, est classée par l'UNESCO avec la ville haute. Sa bibliothèque Joanina date du XVIIIe siècle.",
+        "Entre Lisbonne et Porto, le Centre se glisse naturellement sur la route. À Coimbra, l'université, fondée à la fin du XIIIe siècle, est classée par l'UNESCO avec la ville haute et la Sofia. Sa bibliothèque Joanina, baroque, date du XVIIIe siècle. Plus au sud, le monastère d'Alcobaça, abbaye cistercienne fondée au XIIe siècle et classée par l'UNESCO, est un chef-d'œuvre du gothique cistercien : dans le transept, les tombeaux de Pierre Ier et d'Inês de Castro se font face.",
         "Le sanctuaire de Fátima est né des apparitions mariales de 1917 et compte parmi les grands lieux de pèlerinage catholique. La chapelle des Apparitions marque l'endroit, entre deux basiliques. Changement d'ambiance à Nazaré, station balnéaire connue pour les vagues géantes de Praia do Norte, nées d'un canyon sous-marin. Un funiculaire monte au Sítio, le vieux village en haut de la falaise.",
-        "Hors des foules, le monastère de Batalha, gothique flamboyant mêlé de manuélin, a été élevé après la victoire d'Aljubarrota et classé par l'UNESCO. Ses Chapelles inachevées rappellent qu'il n'a jamais été terminé. Puis promène-toi dans Óbidos, cité médiévale entourée de remparts, avec son château. Ville de littérature de l'UNESCO, elle compte de nombreuses librairies, dont une installée dans une église."
+        "Hors des foules, le monastère de Batalha, gothique, a été élevé après la victoire d'Aljubarrota et classé par l'UNESCO. Ses Chapelles inachevées n'ont jamais été terminées, et la chapelle du Fondateur abrite le tombeau de Jean Ier. Puis promène-toi dans Óbidos, cité médiévale entourée de remparts, avec son château. Ville de littérature de l'UNESCO, elle compte de nombreuses librairies, dont une installée dans une église."
       ],
       "sleep": "À Coimbra, dans la ville haute près de l'université, puis à Nazaré, côté plage ou au Sítio, en haut de la falaise.",
       "see": [
         {
           "name": "L'université de Coimbra",
-          "note": "Fondée à la fin du XIIIe siècle et classée par l'UNESCO avec la ville haute. Sa bibliothèque Joanina date du XVIIIe siècle."
+          "note": "Fondée à la fin du XIIIe siècle et classée par l'UNESCO avec la ville haute et la Sofia. Sa bibliothèque Joanina, baroque, date du XVIIIe siècle."
         },
         {
           "name": "Le sanctuaire de Fátima",
@@ -482,24 +512,29 @@
         {
           "name": "Nazaré",
           "note": "Une station balnéaire connue pour les vagues géantes de Praia do Norte, nées d'un canyon sous-marin. Un funiculaire monte au Sítio, le vieux village en haut de la falaise."
+        },
+        {
+          "name": "Le monastère d'Alcobaça",
+          "note": "Une abbaye cistercienne fondée au XIIe siècle, chef-d'œuvre du gothique cistercien classé par l'UNESCO. Dans le transept, les tombeaux de Pierre Ier et d'Inês de Castro se font face."
         }
       ],
       "hidden": [
         {
           "name": "Le monastère de Batalha",
-          "note": "Un monastère gothique flamboyant mêlé de manuélin, élevé après la victoire d'Aljubarrota et classé par l'UNESCO. Ses Chapelles inachevées rappellent qu'il n'a jamais été terminé."
+          "note": "Un monastère gothique élevé après la victoire d'Aljubarrota et classé par l'UNESCO. Ses Chapelles inachevées n'ont jamais été terminées. La chapelle du Fondateur abrite le tombeau de Jean Ier."
         },
         {
           "name": "Óbidos",
           "note": "Une cité médiévale entourée de remparts, avec son château. Ville de littérature de l'UNESCO, elle compte de nombreuses librairies, dont une installée dans une église."
         }
       ],
-      "eat": "Le leitão, cochon de lait rôti, spécialité de la Bairrada, au nord de Coimbra. Et à Óbidos, la ginja, liqueur de griotte servie dans un petit gobelet en chocolat.",
-      "getAround": "Coimbra est sur la ligne de train Lisbonne-Porto. Pour Fátima, Batalha, Nazaré et Óbidos, une voiture est plus pratique.",
+      "eat": "Le leitão, cochon de lait rôti, spécialité de la Bairrada, région viticole voisine de Coimbra. Et à Óbidos, la ginja, liqueur de griotte servie dans un petit gobelet en chocolat.",
+      "getAround": "Coimbra est sur la ligne de train Lisbonne-Porto. Pour Fátima, Batalha, Alcobaça, Nazaré et Óbidos, une voiture est plus pratique.",
       "tip": "Évite Fátima les 13 mai et 13 octobre si tu ne viens pas en pèlerin : près d'un million de personnes s'y rassemblent."
     },
     {
       "slug": "evora-alentejo",
+      "index": true,
       "name": "Évora et l'Alentejo",
       "nights": "2 à 3 nuits",
       "for": [
@@ -508,38 +543,42 @@
       ],
       "summary": "Des plaines piquées de chênes-lièges et d'oliviers, des villages fortifiés perchés et une ville-musée aux ruelles calmes. L'Alentejo se place bien entre Lisbonne et l'Algarve, pour ralentir.",
       "story": [
-        "Des plaines piquées de chênes-lièges et d'oliviers, des villages fortifiés perchés, et une ville-musée aux ruelles calmes. Entre Lisbonne et l'Algarve, l'Alentejo est l'endroit pour ralentir. Le centre historique d'Évora, classé par l'UNESCO, réunit le temple romain dédié au culte d'Auguste, la cathédrale gothique et la place do Giraldo, le cœur de la ville.",
-        "Dans l'église São Francisco, la chapelle des Os a les murs couverts d'ossements humains. Saisissant. Prends ensuite la route de Monsaraz, village fortifié sur une colline près de la frontière espagnole : la vue file sur le grand lac du barrage d'Alqueva.",
-        "Près d'Évora, le cromlech des Almendres dresse ses menhirs de granit en groupes, l'un des plus grands ensembles de la péninsule Ibérique. Au nord de la région, Marvão pose son village fortifié et son château sur un éperon rocheux de la serra de São Mamede, avec une vue immense."
+        "Des plaines piquées de chênes-lièges et d'oliviers, des villages fortifiés perchés, et une ville-musée aux ruelles calmes. Entre Lisbonne et l'Algarve, l'Alentejo est l'endroit pour ralentir. Le centre historique d'Évora, classé par l'UNESCO, réunit le temple romain, probablement dédié au culte d'Auguste, la cathédrale et la place do Giraldo, le cœur de la ville. Près de l'entrée de l'église São Francisco, la chapelle des Os a les murs couverts d'ossements humains. Saisissant.",
+        "Prends ensuite la route de Monsaraz, village fortifié sur une colline près de la frontière espagnole : la vue file sur le grand lac du barrage d'Alqueva. Plus au nord, Elvas, ville de garnison frontalière, est classée par l'UNESCO pour ses fortifications, ses forts et l'aqueduc d'Amoreira, l'un des plus longs d'Europe.",
+        "À l'ouest d'Évora, le cromlech des Almendres aligne près d'une centaine de pierres dressées dès le Néolithique, considéré comme le plus important ensemble mégalithique de la péninsule Ibérique. Au nord de la région, Marvão pose son village fortifié et son château sur un éperon rocheux de la serra de São Mamede, tout près de la frontière, avec une vue jusqu'à la serra da Estrela."
       ],
       "sleep": "Dans le centre historique d'Évora, puis une nuit à Monsaraz ou à Marvão pour la vue.",
       "see": [
         {
           "name": "Le centre historique d'Évora",
-          "note": "Classé par l'UNESCO, il réunit le temple romain dédié au culte d'Auguste, la cathédrale gothique et la place do Giraldo, le cœur de la ville."
+          "note": "Classé par l'UNESCO, il réunit le temple romain, probablement dédié au culte d'Auguste, la cathédrale et la place do Giraldo, le cœur de la ville."
         },
         {
           "name": "La chapelle des Os",
-          "note": "Dans l'église São Francisco d'Évora, une chapelle aux murs couverts d'ossements humains. Saisissant."
+          "note": "Près de l'entrée de l'église São Francisco d'Évora, une chapelle aux murs et aux piliers couverts d'ossements humains. Saisissant."
         },
         {
           "name": "Monsaraz",
           "note": "Un village fortifié sur une colline, près de la frontière espagnole. La vue file sur le grand lac du barrage d'Alqueva."
+        },
+        {
+          "name": "Elvas",
+          "note": "Près de la frontière espagnole, une ville de garnison classée par l'UNESCO pour ses fortifications, ses forts et l'aqueduc d'Amoreira, l'un des plus longs d'Europe."
         }
       ],
       "hidden": [
         {
           "name": "Le cromlech des Almendres",
-          "note": "Près d'Évora, un ensemble de menhirs de granit dressés en groupes, l'un des plus grands de la péninsule Ibérique."
+          "note": "À l'ouest d'Évora, près d'une centaine de pierres dressées dès le Néolithique : le plus important ensemble mégalithique de la péninsule Ibérique."
         },
         {
           "name": "Marvão",
-          "note": "Un village fortifié et son château posés sur un éperon rocheux de la serra de São Mamede, au nord de la région, avec une vue immense."
+          "note": "Un village fortifié et son château posés sur un éperon rocheux de la serra de São Mamede, sur la frontière, avec une vue jusqu'à la serra da Estrela."
         }
       ],
       "eat": "L'açorda à l'alentejana, une soupe de pain à l'ail, à la coriandre et à l'huile d'olive, servie avec un œuf poché. Ajoute les fromages d'Évora ou de Serpa et les vins de la région.",
-      "getAround": "Le train relie Lisbonne à Évora. Pour les villages et les menhirs, la voiture est le plus pratique.",
-      "tip": "L'été, il fait souvent très chaud dans l'intérieur de l'Alentejo : vise le printemps ou l'automne pour marcher et visiter."
+      "getAround": "Le train et le bus relient Lisbonne à Évora. Pour les villages, les menhirs et Elvas, la voiture est le plus pratique.",
+      "tip": "L'été, Évora compte parmi les villes les plus chaudes du Portugal : vise le printemps ou l'automne pour marcher et visiter."
     }
   ],
   "itineraries": [

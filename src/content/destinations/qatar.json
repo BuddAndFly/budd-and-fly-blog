@@ -23,7 +23,7 @@
   },
   "summary": "Le Qatar, c'est de novembre à mars, parce que l'été y est extrêmement chaud. Pas de visa pour moins de 90 jours, avec un passeport valable plus de 6 mois, un billet retour et un justificatif d'hébergement. La criminalité est parmi les plus faibles du monde, mais la situation régionale reste très instable : garde un œil sur les mises à jour de France Diplomatie. Doha, c'est parfait pour une escale de 2 ou 3 jours.",
   "intro": [
-    "Doha surprend : des musées d'exception, un souk restauré et une corniche face aux tours, où les boutres amarrés se découpent au crépuscule. On ne s'attendait pas à autant. Le temps d'une journée, le désert prend le relais, avec ses dunes qui plongent directement dans la mer intérieure de Khor Al Adaid, classée par l'Unesco. Un paysage qui ne ressemble à rien d'autre.",
+    "Doha surprend : des musées d'exception, un souk restauré et une corniche face aux tours, où les boutres amarrés se découpent au crépuscule. On ne s'attendait pas à autant. Le temps d'une journée, le désert prend le relais, avec ses dunes qui plongent directement dans la mer intérieure de Khor Al Adaid, inscrite sur la liste indicative de l'Unesco. Un paysage qui ne ressemble à rien d'autre.",
     "Pars de novembre à mars : l'été y est extrêmement chaud et dépasse souvent 40 °C. Pas de visa pour moins de 90 jours, avec un passeport valable plus de 6 mois, un billet retour et un justificatif d'hébergement. La criminalité est l'une des plus faibles du monde, mais la situation régionale reste très instable : consulte régulièrement les mises à jour de France Diplomatie et inscris-toi sur Ariane.",
     "Doha est parfaite pour une escale de 2 ou 3 jours : deux jours entre musées, corniche et souk, puis une excursion dans le désert avant le vol. Avec un jour de plus, file vers le fort de Zubarah et les mangroves du nord, puis vers les dunes de Khor Al Adaid. Ce guide te donne les lieux à voir, où dormir, où manger et comment te déplacer."
   ],
@@ -143,6 +143,7 @@
   "cities": [
     {
       "slug": "doha",
+      "index": true,
       "name": "Doha",
       "nights": "2 à 3 nuits",
       "for": [
@@ -151,37 +152,42 @@
       ],
       "summary": "Des musées d'exception, un souk restauré et une corniche face aux tours, où les boutres amarrés se découpent au crépuscule. On ne s'attendait pas à autant.",
       "story": [
-        "Des musées d'exception, un souk restauré, une corniche face aux tours : on ne s'attendait pas à autant. Face à la baie, le musée d'Art islamique porte la signature d'I. M. Pei. Le musée national du Qatar, imaginé par Jean Nouvel, prend la forme d'une rose des sables. Saisissant. Puis direction le souk Waqif, entre épices et faucons ; le soir, ses cafés pleins de vie donnent envie de s'attarder.",
-        "Pour aller plus loin, pousse la porte de la bibliothèque nationale : une architecture spectaculaire, et c'est gratuit. Puis arpente Msheireb, un quartier qui réinvente l'architecture traditionnelle, agréable à parcourir sans te presser."
+        "Des musées d'exception, un souk restauré, une corniche face aux tours : on ne s'attendait pas à autant. Le musée d'Art islamique, signé I. M. Pei, se dresse sur sa propre île, tout près de la corniche, face à la baie. Le musée national du Qatar, imaginé par Jean Nouvel et inspiré de la rose des sables, s'enroule autour de l'ancien palais du cheikh Abdallah ben Jassim. Saisissant.",
+        "Puis arpente la corniche, une promenade d'environ sept kilomètres qui épouse la baie de Doha, face aux tours, avec ses pontons pour les boutres. Direction ensuite le souk Waqif, restauré à partir de 2006 après un incendie : des épices, un quartier réservé aux faucons et de nombreux restaurants qataris et du Moyen-Orient.",
+        "Juste à côté, Msheireb réinvente l'architecture qatarie : ses anciennes maisons à cour sont devenues des musées, et un tram fait le tour du quartier. Pour finir, rejoins Education City et la bibliothèque nationale, signée Rem Koolhaas, qui abrite une bibliothèque patrimoniale de livres rares et de manuscrits sur la civilisation arabo-islamique."
       ],
-      "sleep": "Près du souk Waqif ou à West Bay.",
+      "sleep": "Près du souk Waqif et de Msheireb pour le vieux centre, ou à West Bay.",
       "see": [
         {
           "name": "Le musée d'Art islamique",
-          "note": "Signé I. M. Pei, posé face à la baie."
+          "note": "Signé I. M. Pei, il se dresse sur sa propre île artificielle, tout près de la corniche, face à la baie."
         },
         {
           "name": "Le musée national du Qatar",
-          "note": "En forme de rose des sables, imaginé par Jean Nouvel. Saisissant."
+          "note": "Imaginé par Jean Nouvel et inspiré de la rose des sables, il s'enroule autour de l'ancien palais du cheikh Abdallah ben Jassim. Saisissant."
         },
         {
           "name": "Le souk Waqif",
-          "note": "Des épices, des faucons et, le soir, des cafés pleins de vie où l'on s'attarde."
+          "note": "Restauré à partir de 2006 après un incendie : des épices, un quartier réservé aux faucons et de nombreux restaurants qataris et du Moyen-Orient."
+        },
+        {
+          "name": "La corniche",
+          "note": "Une promenade d'environ sept kilomètres qui épouse la baie de Doha, face aux tours, avec ses pontons pour les boutres."
         }
       ],
       "hidden": [
         {
           "name": "La bibliothèque nationale",
-          "note": "Une architecture spectaculaire, et c'est gratuit."
+          "note": "Dans Education City, un bâtiment signé Rem Koolhaas, avec une bibliothèque patrimoniale de livres rares et de manuscrits sur la civilisation arabo-islamique."
         },
         {
           "name": "Msheireb",
-          "note": "Un quartier qui réinvente l'architecture traditionnelle, agréable à arpenter."
+          "note": "Près du souk Waqif, un quartier qui réinvente l'architecture qatarie. Ses anciennes maisons à cour sont devenues des musées, et un tram en fait le tour."
         }
       ],
-      "eat": "Le machboos et le karak, un thé au lait épicé.",
-      "getAround": "Métro moderne et VTC.",
-      "tip": "Le souk Waqif prend vie surtout en soirée, quand la chaleur retombe.",
+      "eat": "Le machboos, plat national de riz, de viande, d'oignons et de tomates, et le karak, un thé au lait épicé à la cardamome et au safran.",
+      "getAround": "Le métro de Doha et les VTC, et dans Msheireb, un tram qui fait le tour du quartier.",
+      "tip": "Ne photographie ni bâtiments publics ni installations militaires, c'est interdit, et demande l'accord des Qatariens avant de les prendre en photo.",
       "photo": {
         "src": "/images/destinations/qatar/doha.jpg",
         "alt": "Les tours de Doha au crépuscule, derrière les boutres amarrés",
@@ -194,40 +200,50 @@
     },
     {
       "slug": "desert-qatar",
+      "index": true,
       "name": "Le désert et la mer intérieure",
       "nights": "Excursion à la journée",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des dunes qui plongent directement dans la mer intérieure de Khor Al Adaid, classée par l'Unesco. Un paysage qui ne ressemble à rien d'autre, à vivre le temps d'une journée.",
+      "summary": "Des dunes qui plongent directement dans la mer intérieure de Khor Al Adaid, puis au nord, les ruines de Zubarah, classées par l'Unesco. Des paysages qui ne ressemblent à rien d'autre, en excursions depuis Doha.",
       "story": [
-        "Ici, les dunes plongent directement dans la mer : à Khor Al Adaid, classée par l'Unesco, le désert rencontre la mer intérieure dans un silence immense. Un paysage qui ne ressemble à rien d'autre. Garde du temps pour le coucher du soleil sur les dunes de Sealine, quand le sable change de couleur.",
-        "Au nord, le fort de Zubarah marque une ancienne ville de pêcheurs de perles, elle aussi classée à l'Unesco. Et en plein désert se dresse la sculpture East-West/West-East, signée Richard Serra."
+        "Ici, les dunes plongent directement dans la mer. Au sud-est du pays, Khor Al Adaid, la plus grande réserve naturelle du Qatar, inscrite sur la liste indicative de l'Unesco, fait se rencontrer le désert et la mer intérieure. Plus près de Doha, au sud, les dunes de Mesaieed, près de la plage de Sealine, sont surnommées les « sables chantants » pour les sons qu'elles émettent, et le vent les déplace sans cesse.",
+        "Cap au nord pour une autre journée. Sur la côte nord-ouest, Zubarah garde les ruines d'une ville de commerce et de pêche des perles, classées par l'Unesco, et son fort, achevé en 1938, abrite un centre d'accueil et un musée. Sur la côte nord-est, Al Jassasiya réunit plus de 900 gravures rupestres sur d'anciennes dunes fossiles : cupules, animaux et bateaux, seuls dessins de bateaux recensés au Qatar.",
+        "Hors des sentiers battus, la réserve naturelle de Brouq, à l'ouest, abrite la sculpture East-West/West-East de Richard Serra : quatre plaques d'acier de plus de quatorze mètres, alignées sur plus d'un kilomètre dans le désert. Et au nord-est d'Al Khor, la mangrove d'Al Thakhira, la plus dense du pays, se parcourt en kayak, entre hérons, sternes et aigrettes."
       ],
       "sleep": "Depuis Doha, ou le temps d'une nuit en camp.",
       "see": [
         {
           "name": "Khor Al Adaid",
-          "note": "Là où le désert rencontre la mer, dans un silence immense."
+          "note": "Au sud-est du pays, la plus grande réserve naturelle du Qatar, où les dunes plongent dans la mer intérieure. Le site est sur la liste indicative de l'Unesco."
         },
         {
-          "name": "Les dunes de Sealine",
-          "note": "Pour le coucher du soleil, quand le sable change de couleur."
+          "name": "Les dunes de Mesaieed",
+          "note": "Au sud de Doha, près de la plage de Sealine, des dunes surnommées les « sables chantants » pour les sons qu'elles émettent, sans cesse déplacées par le vent."
         },
         {
           "name": "Le fort de Zubarah",
-          "note": "Une ancienne ville de pêcheurs de perles, classée à l'Unesco."
+          "note": "Sur la côte nord-ouest, les ruines d'une ville de commerce et de pêche des perles, classées par l'Unesco. Le fort, achevé en 1938, abrite un musée."
+        },
+        {
+          "name": "Les gravures d'Al Jassasiya",
+          "note": "Sur la côte nord-est, plus de 900 gravures rupestres sur d'anciennes dunes fossiles : cupules, animaux et bateaux, seuls dessins de bateaux recensés au Qatar."
         }
       ],
       "hidden": [
         {
           "name": "La sculpture East-West/West-East",
-          "note": "Signée Richard Serra, dressée en plein désert."
+          "note": "Dans la réserve naturelle de Brouq, à l'ouest du pays, quatre plaques d'acier de Richard Serra, hautes de plus de quatorze mètres, alignées sur plus d'un kilomètre."
+        },
+        {
+          "name": "La mangrove d'Al Thakhira",
+          "note": "Au nord-est d'Al Khor, la mangrove la plus dense du Qatar, à parcourir en kayak. Les ornithologues y guettent hérons, sternes et aigrettes."
         }
       ],
       "eat": "Le dîner en camp, au milieu des dunes.",
-      "getAround": "Excursion organisée en 4x4.",
+      "getAround": "Une voiture pour Zubarah, Al Jassasiya, Brouq et Al Thakhira. Pour Khor Al Adaid, à travers les dunes, une excursion organisée en 4x4.",
       "tip": "Passe par une agence reconnue : conduire dans les dunes, ça demande de l'expérience."
     }
   ],
