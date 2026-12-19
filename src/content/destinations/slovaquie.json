@@ -23,7 +23,7 @@
   },
   "summary": "La Slovaquie se visite de mai à octobre pour randonner, et l'hiver pour skier dans les Tatras. Attention aux papiers : le pays ne reconnaît pas les cartes d'identité prolongées de 5 ans, alors si la tienne semble périmée, prends ton passeport. Montagnes, châteaux en ruine et villages de bois : c'est une destination encore peu fréquentée, et franchement, profites-en.",
   "intro": [
-    "La Slovaquie, ce sont des montagnes, des châteaux en ruine et des villages de bois, dans une destination encore peu fréquentée. Bratislava, petite capitale au bord du Danube, se visite tranquillement, entre vieille ville piétonne et château blanc qui s'illumine la nuit. Les Hautes Tatras alignent lacs glaciaires, sommets de granit et refuges. Et le Paradis slovaque t'envoie sur ses échelles et ses passerelles, avant les ruines du château de Spiš.",
+    "La Slovaquie, ce sont des montagnes, des châteaux en ruine et des villages de bois, dans une destination encore peu fréquentée. Bratislava, petite capitale au bord du Danube, se visite tranquillement, entre vieille ville et château perché au-dessus du fleuve. Les Hautes Tatras alignent lacs glaciaires, hauts sommets et sentiers balisés. Et le Paradis slovaque t'envoie sur ses échelles et ses passerelles, avant les ruines du château de Spiš.",
     "Pars de mai à octobre pour randonner, de mi-juin à septembre pour la haute montagne, et l'hiver pour skier dans les Tatras. Pays de l'Union européenne, la Slovaquie accepte une carte d'identité ou un passeport valable pendant tout le séjour, mais elle ne reconnaît pas officiellement la prolongation de 5 ans des cartes délivrées entre 2004 et 2013 : si la tienne semble périmée, prends ton passeport. Le pays est en vigilance normale ; en montagne, environ 1 200 ours imposent de rester sur les sentiers balisés.",
     "En une semaine, tu files de Bratislava aux Hautes Tatras en train, puis vers le Paradis slovaque et Spiš, avec un retour depuis Košice ou Poprad. Avec 4 jours, Vienne et Bratislava se combinent en train ou en bateau sur le Danube. Ce guide te donne, pour chaque étape, les lieux à voir, un coin plus secret et tout le pratique pour en profiter."
   ],
@@ -146,41 +146,51 @@
   "cities": [
     {
       "slug": "bratislava",
+      "index": true,
       "name": "Bratislava",
       "nights": "2 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Une petite capitale au bord du Danube, avec sa vieille ville piétonne et son château blanc qui s'illumine la nuit. Elle se visite tranquillement, sans pression.",
+      "summary": "Une petite capitale au bord du Danube, avec sa vieille ville et son château à quatre tours perché sur sa colline. Elle se visite tranquillement, sans pression.",
       "story": [
-        "Une petite capitale au bord du Danube, qui se visite tranquillement, sans pression. Monte au château de Bratislava, le château blanc qui s'illumine la nuit, pour la vue sur le Danube et sur l'Autriche : magique une fois la nuit tombée. Redescends ensuite dans la vieille ville, ses rues piétonnes et ses statues insolites à dénicher au détour d'une flânerie.",
-        "Pour un autre point de vue, va jusqu'au château de Devín, des ruines au confluent du Danube et de la Morava, face à l'horizon. Et avant de partir, cherche l'église bleue, une église Art nouveau entièrement bleue. Oui, entièrement."
+        "Petite capitale, grand fleuve : ici, tout se fait sans pression. Monte d'abord au château de Bratislava, grande bâtisse carrée à quatre tours sur sa colline rocheuse au-dessus du Danube. La vue file sur la ville, sur l'Autriche et, par temps clair, jusqu'à la Hongrie. Juste en dessous, la cathédrale Saint-Martin, où furent couronnés les rois de Hongrie pendant près de trois siècles, pointe sa flèche au-dessus des toits.",
+        "Descends ensuite flâner dans la vieille ville, petit centre médiéval où la porte Saint-Michel reste la seule porte conservée des anciens remparts. Au palais du Primat fut signée la paix de Presbourg. Pour une échappée, file au château de Devín : ses ruines se dressent sur une falaise au confluent du Danube et de la Morava, face à l'Autriche, avec la petite tour de la Jeune Fille perchée sur son rocher.",
+        "À l'est de la vieille ville, l'église bleue, Sainte-Élisabeth, signée Ödön Lechner dans le style Art nouveau hongrois, couvre sa façade de mosaïques et de faïences bleues. Et pour un autre regard sur la ville, traverse le pont SNP, surnommé UFO : piétons et vélos passent sous la chaussée, au-dessus du Danube, jusqu'à Petržalka."
       ],
       "sleep": "Dans la vieille ville, pour flâner le soir venu.",
       "see": [
         {
           "name": "Le château de Bratislava",
-          "note": "Pour la vue sur le Danube et sur l'Autriche, magique une fois la nuit tombée."
+          "note": "Une grande bâtisse carrée à quatre tours, sur une colline rocheuse au-dessus du Danube. La vue file sur la ville, l'Autriche et, par temps clair, la Hongrie."
         },
         {
           "name": "La vieille ville",
-          "note": "Des rues piétonnes et des statues insolites à dénicher au détour d'une flânerie."
+          "note": "Le petit centre médiéval, avec la porte Saint-Michel, seule porte conservée des anciens remparts, et le palais du Primat, où fut signée la paix de Presbourg."
         },
         {
           "name": "Le château de Devín",
-          "note": "Des ruines au confluent du Danube et de la Morava, face à l'horizon."
+          "note": "Des ruines sur une falaise au confluent du Danube et de la Morava, face à l'Autriche. Ne rate pas la petite tour de la Jeune Fille, perchée sur son rocher."
+        },
+        {
+          "name": "La cathédrale Saint-Martin",
+          "note": "Au pied du château, l'église où furent couronnés les rois de Hongrie pendant près de trois siècles. Sa flèche domine la vieille ville."
         }
       ],
       "hidden": [
         {
           "name": "L'église bleue",
-          "note": "Une église Art nouveau entièrement bleue. Oui, entièrement."
+          "note": "L'église Sainte-Élisabeth, œuvre Art nouveau hongrois d'Ödön Lechner, à l'est de la vieille ville. Sa façade est couverte de mosaïques et de faïences bleues."
+        },
+        {
+          "name": "Le pont SNP",
+          "note": "Le pont à haubans sur le Danube surnommé UFO, à pylône unique, qui mène à Petržalka. Piétons et vélos passent à l'étage inférieur, sous la chaussée."
         }
       ],
-      "eat": "Les bryndzové halušky (gnocchis au fromage de brebis).",
-      "getAround": "À pied, tram et bus.",
-      "tip": "Vienne n'est qu'à 1 h de train : tu peux facilement combiner les deux capitales.",
+      "eat": "Les bryndzové halušky, l'un des plats nationaux : des boulettes de pâte de pomme de terre au fromage de brebis (bryndza), souvent avec des lardons.",
+      "getAround": "À pied dans la vieille ville, qui abrite aussi la gare principale, puis tram et bus pour le reste de la ville.",
+      "tip": "Vienne n'est qu'à 55 km : tu peux facilement combiner les deux capitales, en train ou en bateau sur le Danube.",
       "photo": {
         "src": "/images/destinations/slovaquie/bratislava.jpg",
         "alt": "Le château de Bratislava illuminé au-dessus du Danube, la nuit",
@@ -193,41 +203,51 @@
     },
     {
       "slug": "hautes-tatras",
+      "index": true,
       "name": "Les Hautes Tatras",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Les plus petites montagnes alpines d'Europe, entre lacs glaciaires, sommets de granit, refuges et fleurs le long des sentiers. Petites, mais costaudes : le grand bol d'air du voyage.",
+      "summary": "Surnommées les « Alpes en miniature », elles alignent lacs glaciaires, hauts sommets et sentiers fleuris. Petites, mais costaudes : le grand bol d'air du voyage.",
       "story": [
-        "Les plus petites montagnes alpines d'Europe, mais costaudes : c'est le grand bol d'air du voyage, entre lacs glaciaires, sommets de granit, refuges et fleurs le long des sentiers. Le lac Štrbské Pleso, lac glaciaire perché à 1 346 m, est cerné de sommets. Le Lomnický štít se gagne en téléphérique jusqu'à 2 634 m, avec des places limitées.",
-        "Pour une randonnée facile, file au lac Popradské pleso, parmi les fleurs, avec un refuge au bout. Et pour souffler en forêt, pars de Hrebienok vers les cascades de Studený potok, une balade au son de l'eau."
+        "On les surnomme les « Alpes en miniature », et le grand bol d'air commence au bord de l'eau. Le lac Štrbské Pleso, lac glaciaire sans ruisseau de sortie visible, s'étend au pied des sommets ; c'est aussi le point de départ de randonnées vers le Kriváň et le Rysy. Depuis Tatranská Lomnica, le téléphérique du Lomnický štít grimpe jusqu'au sommet, où veillent un observatoire solaire et une station météo. Le temps là-haut est compté.",
+        "À pied, rejoins le Popradské pleso, lac glaciaire posé sur le sentier de la Tatranská magistrála et l'un des coins les plus fréquentés du massif, d'où partent aussi des randonnées vers le Rysy. Sous terre, la grotte de Belianska prend le relais : cette grotte à stalactites au-dessus de Tatranská Kotlina est la seule des Tatras slovaques ouverte au public, avec deux circuits de visite.",
+        "Pour souffler, pars à la rencontre des cascades de Studený potok, parmi les plus populaires du parc national des Tatras. Et près du Popradské pleso, le cimetière symbolique rend hommage aux victimes de la montagne : un lieu de recueillement, en pleine nature."
       ],
-      "sleep": "À Starý Smokovec ou Štrbské Pleso.",
+      "sleep": "À Starý Smokovec, carrefour du petit train et départ du funiculaire de Hrebienok, à Štrbské Pleso, au bord du lac, ou à Tatranská Lomnica, au pied du téléphérique.",
       "see": [
         {
           "name": "Le lac Štrbské Pleso",
-          "note": "Un lac glaciaire perché à 1 346 m, cerné de sommets."
+          "note": "Un lac glaciaire sans ruisseau de sortie visible, au pied des sommets. Station et gare du petit train, c'est le départ de randonnées vers le Kriváň et le Rysy."
         },
         {
           "name": "Le Lomnický štít",
-          "note": "En téléphérique jusqu'à 2 634 m, avec des places limitées."
+          "note": "Le téléphérique part de Tatranská Lomnica et grimpe jusqu'au sommet, où veillent un observatoire solaire et une station météo. Le temps passé là-haut est limité."
         },
         {
           "name": "Le lac Popradské pleso",
-          "note": "Une randonnée facile parmi les fleurs, avec un refuge au bout."
+          "note": "Un lac glaciaire sur le sentier de la Tatranská magistrála, l'un des coins les plus fréquentés du massif et un départ de randonnées vers le Rysy."
+        },
+        {
+          "name": "La grotte de Belianska",
+          "note": "Une grotte à stalactites au-dessus de Tatranská Kotlina, la seule des Tatras slovaques ouverte au public. Deux circuits permettent de la parcourir."
         }
       ],
       "hidden": [
         {
           "name": "Les cascades de Studený potok",
-          "note": "Une balade en forêt au départ de Hrebienok, au son de l'eau."
+          "note": "Elles comptent parmi les cascades les plus populaires du parc national des Tatras. Un bon but de balade, au son de l'eau."
+        },
+        {
+          "name": "Le cimetière symbolique",
+          "note": "Près du Popradské pleso, un mémorial dédié aux victimes de la montagne dans les Hautes Tatras. Un lieu de recueillement, en pleine nature."
         }
       ],
-      "eat": "Les plats de refuge et la kapustnica (soupe de choux), parfaits après l'effort.",
-      "getAround": "Petit train électrique des Tatras entre les stations.",
-      "tip": "Beaucoup de sentiers d'altitude sont fermés du 1er novembre au 15 juin : vérifie avant de bâtir ton itinéraire.",
+      "eat": "La kapustnica, soupe au chou, et les bryndzové halušky, boulettes de pomme de terre au fromage de brebis, parfaites après l'effort.",
+      "getAround": "Le petit train électrique des Tatras relie Poprad à Starý Smokovec, Štrbské Pleso et Tatranská Lomnica. Un funiculaire monte de Starý Smokovec à Hrebienok, et un train à crémaillère relie Štrbské Pleso à Štrba.",
+      "tip": "Des ours vivent dans les Tatras, et des attaques ont été signalées : reste sur les sentiers balisés et respecte la signalisation.",
       "photo": {
         "src": "/images/destinations/slovaquie/hautes-tatras.jpg",
         "alt": "Des épilobes en fleurs devant les sommets des Hautes Tatras, sur le sentier de Popradské pleso",
@@ -240,41 +260,51 @@
     },
     {
       "slug": "paradis-slovaque",
+      "index": true,
       "name": "Le Paradis slovaque et Spiš",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Des gorges équipées d'échelles et de passerelles, et l'un des plus grands châteaux d'Europe centrale, en ruines sur sa colline. De quoi faire le plein d'aventure.",
+      "summary": "Des gorges équipées d'échelles et de passerelles, et les ruines immenses du château de Spiš, classées à l'Unesco. De quoi faire le plein d'aventure.",
       "story": [
-        "De quoi faire le plein d'aventure. Dans les gorges de Suchá Belá, des échelles et des passerelles longent les cascades, uniquement en montée : ça grimpe. Cap ensuite sur le château de Spiš, l'un des plus grands châteaux d'Europe centrale, dont les ruines immenses, classées à l'Unesco, coiffent leur colline.",
-        "À Levoča, ville médiévale, prends le temps d'admirer l'autel en bois sculpté, tout en finesse. Et pour finir, descends dans la grotte de glace de Dobšiná, classée à l'Unesco : un monde figé et étincelant."
+        "Place à l'aventure, échelles comprises. Dans le Paradis slovaque, les gorges de Suchá Belá, l'un des coins les plus visités du parc, se remontent entre cascades, échelles fixes et passerelles : ça grimpe. Le Prielom Hornádu, canyon de la rivière Hornád, compte aussi parmi les itinéraires les plus fréquentés, avec ses échelles, ses chaînes et ses passerelles.",
+        "Côté patrimoine, le château de Spiš dresse ses ruines immenses au-dessus de Spišské Podhradie et de Žehra, classées à l'Unesco ; un incendie à la fin du XVIIIe siècle l'a laissé en ruines. Levoča, elle aussi classée, garde ses remparts bien conservés, et dans sa basilique Saint-Jacques, le grand autel en bois sculpté de l'atelier de Maître Paul.",
+        "Plus au calme, Spišská Kapitula, petite ville d'Église ceinte de murs, aligne sa cathédrale Saint-Martin et une seule rue médiévale ; de sa porte basse, la vue file vers le château de Spiš. Et la grotte de glace de Dobšiná, classée à l'Unesco et seule grotte du parc ouverte au public, garde une température proche de 0 °C toute l'année."
       ],
-      "sleep": "À Levoča ou Hrabušice.",
+      "sleep": "À Levoča pour la vieille ville, ou à Hrabušice et dans les centres touristiques de Čingov et Podlesok, au départ des sentiers du parc.",
       "see": [
         {
           "name": "Les gorges de Suchá Belá",
-          "note": "Des échelles et des passerelles le long des cascades, uniquement en montée. Ça grimpe !"
+          "note": "L'un des coins les plus visités du parc : une gorge semée de cascades, où échelles fixes et passerelles aident à passer. Ça grimpe."
         },
         {
           "name": "Le château de Spiš",
-          "note": "Des ruines immenses sur leur colline, classées à l'Unesco."
+          "note": "Des ruines immenses au-dessus de Spišské Podhradie et de Žehra, classées à l'Unesco. Ravagé par un incendie à la fin du XVIIIe siècle, le château est en ruines depuis."
         },
         {
           "name": "Levoča",
-          "note": "Une ville médiévale et son autel en bois sculpté, tout en finesse."
+          "note": "Une ville classée à l'Unesco, ceinte de remparts bien conservés. Dans la basilique Saint-Jacques, admire le grand autel en bois sculpté de l'atelier de Maître Paul."
+        },
+        {
+          "name": "Le Prielom Hornádu",
+          "note": "Le canyon de la rivière Hornád, l'un des itinéraires les plus fréquentés du parc, sur des sentiers souvent équipés d'échelles, de chaînes et de passerelles."
         }
       ],
       "hidden": [
         {
           "name": "La grotte de glace de Dobšiná",
-          "note": "Une grotte de glace classée à l'Unesco, un monde figé et étincelant."
+          "note": "Classée à l'Unesco, c'est la seule grotte du parc ouverte au public : un monde de glace où la température tourne autour de 0 °C toute l'année."
+        },
+        {
+          "name": "Spišská Kapitula",
+          "note": "Une petite ville d'Église ceinte de murs, avec sa cathédrale Saint-Martin et une seule rue médiévale. De sa porte basse, la vue file vers le château de Spiš."
         }
       ],
-      "eat": "Les pirohy (raviolis) des auberges.",
-      "getAround": "Voiture recommandée.",
-      "tip": "Les gorges se font en sens unique : compte une demi-journée et chausse-toi bien.",
+      "eat": "Les bryndzové pirohy, raviolis farcis au fromage de brebis, ou un goulasch servi avec des tranches de pain cuit à la vapeur.",
+      "getAround": "La voiture reste le plus simple pour relier le parc, Levoča et le château de Spiš.",
+      "tip": "Les sentiers du parc sont souvent équipés d'échelles, de chaînes et de passerelles : prévois de bonnes chaussures de marche.",
       "photo": {
         "src": "/images/destinations/slovaquie/paradis-slovaque.jpg",
         "alt": "Les ruines du château de Spiš sur sa colline herbeuse",

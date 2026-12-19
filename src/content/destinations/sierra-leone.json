@@ -23,9 +23,9 @@
   },
   "summary": "La Sierra Leone se visite de novembre à avril, en saison sèche. Le visa est obligatoire, et la vaccination contre la fièvre jaune est une condition d'entrée. Le pays est en vigilance renforcée, et la frontière avec le Libéria est déconseillée sauf raison impérative. Ce qu'on retient : les plages de la péninsule de Freetown, les îles Banana et les chimpanzés de Tacugama.",
   "intro": [
-    "La Sierra Leone est une belle surprise, à savourer en prenant ton temps. Sur la péninsule de Freetown, de longues plages de sable s'étirent au pied des collines, entre surf et calme. Au-dessus de la capitale, les chimpanzés de Tacugama vivent dans les collines verdoyantes. Et au bout d'une longue route, sur la rivière Moa, l'île de Tiwai abrite une forêt réputée pour ses primates.",
+    "La Sierra Leone est une belle surprise, à savourer en prenant ton temps. Sur la péninsule de Freetown, de longues plages de sable s'étirent au pied des collines, jusqu'au seul club de surf du pays. Tout près de la capitale, dans la forêt protégée de la péninsule, les chimpanzés de Tacugama ont trouvé refuge. Et au bout d'une longue route, sur la rivière Moa, l'île de Tiwai abrite une forêt réputée pour ses primates.",
     "Pars de novembre à avril, en saison sèche. Le visa est obligatoire : il se demande en ligne, et le visa à l'arrivée à l'aéroport de Freetown reste possible pour les Français, sachant qu'il n'y a pas d'ambassade de Sierra Leone en France. La vaccination contre la fièvre jaune est une condition d'entrée. Le pays est en vigilance renforcée, et la zone frontalière avec le Libéria est déconseillée sauf raison impérative.",
-    "Compte une semaine pour un premier voyage : quatre jours sur la péninsule de Freetown, entre plages et chimpanzés, puis trois jours à Tiwai, entre forêt et rivière. Ce guide te donne les deux étapes, les saisons et les précautions à connaître, des îles Banana aux sentiers de nuit."
+    "Compte une semaine pour un premier voyage : quatre jours sur la péninsule de Freetown, entre plages et chimpanzés, puis trois jours à Tiwai, entre forêt et rivière. Ce guide te donne les deux étapes, les saisons et les précautions à connaître, des îles Banana aux primates de Tiwai."
   ],
   "whenIntro": "Ici, l'année se partage en deux : la saison sèche de novembre à avril, et la saison des pluies de mai à octobre.",
   "seasons": [
@@ -135,41 +135,51 @@
   "cities": [
     {
       "slug": "peninsule",
+      "index": true,
       "name": "Freetown et la péninsule",
       "nights": "4 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "La capitale, puis de longues plages de sable au pied des collines de la péninsule. Une belle surprise, à savourer en prenant ton temps.",
+      "summary": "La capitale, puis de longues plages de sable le long de la péninsule de Freetown. Une belle surprise, à savourer en prenant ton temps.",
       "story": [
-        "La capitale d'abord, puis de longues plages de sable au pied des collines de la péninsule. À River Number Two, le sable blanc borde une rivière, et l'envie de rester te gagne vite. Côté surf, les plages de Tokeh et Bureh offrent des vagues, et beaucoup de calme.",
-        "Dans les collines verdoyantes au-dessus de Freetown, rends visite au sanctuaire de chimpanzés de Tacugama. Puis mets le cap vers le large : les îles Banana se rejoignent en bateau depuis Kent."
+        "Commence en douceur par Freetown, la capitale. En plein centre, le Musée national de Sierra Leone expose des objets précoloniaux et coloniaux, et des pièces qui racontent l'histoire du pays. Tout près de la ville, dans la forêt protégée de la péninsule, le sanctuaire de chimpanzés de Tacugama accueille des chimpanzés orphelins, maltraités ou abandonnés.",
+        "Puis file vers les longues plages de sable de la péninsule. La plage de River Number Two compte parmi les plus réputées, connue bien au-delà du pays. Les plages de Tokeh et Bureh sont deux autres adresses populaires ; à Bureh, le seul club de surf de Sierra Leone t'attend pour une session.",
+        "Pour changer d'horizon, prends le large. Depuis Kent, village de pêcheurs, un ferry rejoint les îles Banana, au sud-ouest de la péninsule : Dublin pour ses plages, Ricketts pour ses forêts, reliées par une chaussée. Sur le fleuve Sierra Leone, en amont de Freetown, l'île de Bunce garde les ruines d'un fort de la traite négrière, d'où des dizaines de milliers d'Africains furent déportés. Une visite forte, en bateau."
       ],
-      "sleep": "Sur une plage de la péninsule, pour te réveiller face à la mer.",
+      "sleep": "Dans les villages balnéaires de la péninsule, comme Lakka ou Bureh Town, pour te réveiller face à la mer.",
       "see": [
         {
           "name": "La plage de River Number Two",
-          "note": "Du sable blanc, une rivière, et l'envie de rester."
+          "note": "L'une des plages les plus réputées de la péninsule, connue bien au-delà de la Sierra Leone."
         },
         {
           "name": "Les plages de Tokeh et Bureh",
-          "note": "Du surf, et beaucoup de calme."
+          "note": "Deux plages populaires de la péninsule. À Bureh, le seul club de surf du pays t'attend pour une session."
         },
         {
           "name": "Le sanctuaire de chimpanzés de Tacugama",
-          "note": "Dans les collines verdoyantes, au-dessus de Freetown."
+          "note": "Dans la forêt protégée de la péninsule, à quelques kilomètres du centre de Freetown, un refuge pour chimpanzés orphelins, maltraités ou abandonnés."
+        },
+        {
+          "name": "Le Musée national de Sierra Leone",
+          "note": "En plein centre de Freetown, des objets précoloniaux et coloniaux, et des pièces qui racontent l'histoire du pays."
         }
       ],
       "hidden": [
         {
           "name": "Les îles Banana",
-          "note": "À rejoindre en bateau depuis Kent, cap vers le large."
+          "note": "Au large, au sud-ouest de la péninsule : Dublin et ses plages, Ricketts et ses forêts, reliées par une chaussée. Le ferry part de Kent, village de pêcheurs."
+        },
+        {
+          "name": "L'île de Bunce",
+          "note": "Sur le fleuve Sierra Leone, en amont de Freetown, les ruines d'un fort de la traite négrière, d'où des dizaines de milliers d'Africains furent déportés. À rejoindre en bateau."
         }
       ],
-      "eat": "Le poisson grillé et les feuilles de manioc.",
-      "getAround": "Taxi ou voiture avec chauffeur.",
-      "tip": "Pour Tacugama, pense à réserver la visite à l'avance.",
+      "eat": "Le plat national, les feuilles de manioc mijotées à l'huile de palme et servies avec du riz, et le ragoût d'arachide, souvent au poulet.",
+      "getAround": "Voiture avec chauffeur : France Diplomatie déconseille fortement les taxis-motos, les kékés et les transports collectifs.",
+      "tip": "Les plages ne sont pas surveillées et les courants peuvent emporter les nageurs : renseigne-toi sur place. Évite la plage de Lumley à pied la nuit.",
       "photo": {
         "src": "/images/destinations/sierra-leone/peninsule.jpg",
         "alt": "Une longue plage de sable à Freetown, face aux collines de la péninsule",
@@ -187,35 +197,35 @@
       "for": [
         "avantgardiste"
       ],
-      "summary": "Une île couverte de forêt sur la rivière Moa, réputée pour ses primates. Garde tes jumelles à portée de main : la forêt vit tout autour de toi.",
+      "summary": "Une île couverte de forêt sur la rivière Moa, inscrite au patrimoine mondial de l'Unesco avec la forêt de Gola. Garde tes jumelles à portée de main : onze espèces de primates y vivent.",
       "story": [
-        "Une île couverte de forêt sur la rivière Moa, réputée pour ses primates : garde tes jumelles à portée de main. Dans la forêt de Tiwai vivent plusieurs espèces de singes, alors ouvre l'œil. Puis glisse sur la rivière Moa en pirogue, au fil de l'eau.",
-        "À la nuit tombée, les sentiers de nuit se parcourent avec un guide, quand la forêt vit tout autour de toi. Et pour une autre rencontre, pousse jusqu'aux villages voisins, où t'attend un accueil communautaire chaleureux."
+        "Au bout d'une longue route, une île de forêt t'attend sur la rivière Moa. Inscrite au patrimoine mondial de l'Unesco avec la forêt de Gola, la forêt de Tiwai est une réserve de faune gérée par une ONG sierra-léonaise. Onze espèces de primates y vivent, dont le chimpanzé et plusieurs colobes : garde tes jumelles à portée de main.",
+        "La forêt cache aussi des hippopotames pygmées, animaux rares, discrets et nocturnes, et les oiseaux de Tiwai comptent plus de 135 espèces. L'île a enfin une histoire humaine : les communautés barri et koya, des deux rives de la Moa, se la partagent depuis la fin du XIXe siècle."
       ],
-      "sleep": "En camp sur l'île, au cœur de la forêt.",
+      "sleep": "Sur l'île, dans les installations touristiques reconstruites après la guerre civile par l'ONG qui gère le sanctuaire.",
       "see": [
         {
           "name": "La forêt de Tiwai",
-          "note": "Plusieurs espèces de singes y vivent : ouvre l'œil."
+          "note": "Une réserve de faune gérée par une ONG sierra-léonaise. Onze espèces de primates y vivent, dont le chimpanzé et plusieurs colobes : ouvre l'œil."
         },
         {
-          "name": "Les balades en pirogue",
-          "note": "Sur la rivière Moa, au fil de l'eau."
+          "name": "Les hippopotames pygmées",
+          "note": "L'île abrite une population de cet hippopotame rare, discret et nocturne, difficile à observer."
         },
         {
-          "name": "Les sentiers de nuit",
-          "note": "Avec un guide, à la nuit tombée."
+          "name": "Les oiseaux de Tiwai",
+          "note": "Plus de 135 espèces d'oiseaux vivent sur l'île : un terrain de jeu pour tes jumelles."
         }
       ],
       "hidden": [
         {
-          "name": "Les villages voisins",
-          "note": "Un accueil communautaire chaleureux."
+          "name": "Les communautés barri et koya",
+          "note": "Les deux peuples des rives de la Moa se partagent la propriété de l'île depuis la fin du XIXe siècle."
         }
       ],
-      "eat": "Les repas du camp.",
-      "getAround": "Voiture avec chauffeur, puis pirogue.",
-      "tip": "La route est longue : prévois une journée entière pour y arriver."
+      "eat": "Renseigne-toi sur les repas auprès de l'ONG qui gère l'île au moment de réserver ton séjour.",
+      "getAround": "Voiture avec chauffeur jusqu'à la rivière Moa, puis bateau pour rejoindre l'île.",
+      "tip": "Roule de jour : France Diplomatie déconseille de circuler la nuit sur les routes de province, et la saison des pluies peut rendre les routes impraticables."
     }
   ],
   "itineraries": [

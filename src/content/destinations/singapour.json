@@ -150,41 +150,51 @@
   "cities": [
     {
       "slug": "marina-bay",
+      "index": true,
       "name": "Marina Bay et les jardins",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Le Singapour futuriste des cartes postales : arbres géants qui s'illuminent, serres climatisées et gratte-ciel. Le soir, la ville entière se met en lumière.",
+      "summary": "Le Singapour futuriste des cartes postales : arbres géants qui s'illuminent, serres climatisées et gratte-ciel. Le soir, place aux spectacles de lumière autour de la baie.",
       "story": [
-        "Voici le Singapour futuriste des cartes postales : arbres géants qui s'illuminent, serres climatisées et gratte-ciel. Aux Gardens by the Bay, les Supertrees offrent chaque soir un spectacle lumineux gratuit. Lève les yeux et laisse-toi éblouir. Juste à côté, le Cloud Forest est une serre qui abrite une cascade intérieure, comme une forêt sous verre.",
-        "Le soir, la ville entière se met en lumière. Sur la promenade de Marina Bay, près du Merlion, place au spectacle de lumière et de son au bord de l'eau. Et pour prendre de la hauteur, les Southern Ridges t'emmènent sur un sentier suspendu dans la canopée, jusqu'au pont Henderson Waves : une balade perchée entre les arbres."
+        "Le soir, la baie se met en scène. Au Gardens by the Bay, les Supertrees, arbres géants de métal couverts de plantes, s'animent pendant le Garden Rhapsody, spectacle de lumière et de musique : lève les yeux et laisse-toi éblouir. Juste à côté, la serre du Cloud Forest te hisse en ascenseur au sommet d'une montagne de végétation, puis te fait redescendre sous une grande cascade intérieure.",
+        "Sur l'eau, le Merlion, statue mi-lion mi-poisson et emblème de la ville, crache son jet face à la baie. Le soir, Spectra, spectacle de lumière et d'eau, se joue devant Marina Bay Sands. Pour boucler le tour de la baie à pied, emprunte le pont Helix, passerelle en double hélice inspirée de l'ADN, avec ses belvédères tournés vers les gratte-ciel et ses lumières la nuit.",
+        "Pour souffler, file vers les Southern Ridges : des sentiers relient trois parcs du sud de l'île, entre forêt et passerelles, jusqu'aux nervures de bois ondulées du pont Henderson Waves. Plus près du centre, Fort Canning Hill, colline où Raffles avait sa résidence avant qu'un fort n'y soit bâti, se prête à la promenade, à une expo ou à un concert."
       ],
-      "sleep": "Autour de Marina Bay ou de Clarke Quay.",
+      "sleep": "Autour de Marina Bay pour la vue, ou à Clarke Quay, quartier animé de restaurants et de cafés.",
       "see": [
         {
           "name": "Les Gardens by the Bay",
-          "note": "Les Supertrees, et leur spectacle lumineux gratuit le soir. Lève les yeux et laisse-toi éblouir."
+          "note": "Les Supertrees, arbres géants de métal couverts de plantes, s'animent chaque soir pendant le Garden Rhapsody, un spectacle de lumière et de musique. Lève les yeux et laisse-toi éblouir."
         },
         {
           "name": "Le Cloud Forest",
-          "note": "Une serre qui abrite une cascade intérieure, comme une forêt sous verre."
+          "note": "Une serre où l'ascenseur te dépose en haut d'une montagne de végétation. Tu redescends par un chemin qui passe et repasse sous une grande cascade intérieure."
         },
         {
           "name": "Le Merlion et la promenade de Marina Bay",
-          "note": "Le soir, place au spectacle de lumière et de son au bord de l'eau."
+          "note": "La statue mi-lion mi-poisson, emblème de la ville, crache son eau face à la baie. Le soir, Spectra, un spectacle de lumière et d'eau, se joue devant Marina Bay Sands."
+        },
+        {
+          "name": "Le pont Helix",
+          "note": "Une passerelle piétonne en double hélice, inspirée de l'ADN, qui boucle la promenade autour de la baie. Ses belvédères donnent sur les gratte-ciel, et elle s'éclaire la nuit."
         }
       ],
       "hidden": [
         {
           "name": "Les Southern Ridges",
-          "note": "Un sentier suspendu dans la canopée, jusqu'au pont Henderson Waves. Une balade perchée entre les arbres."
+          "note": "Des sentiers qui relient trois parcs du sud de l'île, entre forêt et passerelles, jusqu'au pont Henderson Waves et ses nervures de bois ondulées, éclairées la nuit."
+        },
+        {
+          "name": "Fort Canning Hill",
+          "note": "Une colline verte en bordure du centre, chargée d'histoire : Raffles y avait sa résidence, puis un fort y fut bâti. On y vient pour se promener, voir une expo ou écouter un concert."
         }
       ],
-      "eat": "Le crabe au piment et le poulet Hainan.",
-      "getAround": "Métro (MRT) et marche ; paiement par carte bancaire sans contact.",
-      "tip": "Même en simple transit, file voir le Jewel de l'aéroport de Changi et sa cascade intérieure.",
+      "eat": "Le riz au poulet Hainan, l'un des plats nationaux, servi dans presque tous les hawker centres, et le chili crab, crabe sauté dans une sauce sucrée-salée à la tomate et au piment.",
+      "getAround": "Métro (MRT) et marche : la promenade fait le tour de la baie à pied, en passant par le pont Helix.",
+      "tip": "En transit sans quitter la zone internationale, tu aperçois la cascade du Jewel depuis le Skytrain entre les terminaux de Changi. Pour la voir de près, garde du temps avant ton vol.",
       "photo": {
         "src": "/images/destinations/singapour/marina-bay.jpg",
         "alt": "Les Supertrees des Gardens by the Bay, à Singapour",
@@ -197,45 +207,51 @@
     },
     {
       "slug": "quartiers",
+      "index": true,
       "name": "Chinatown, Little India et Kampong Glam",
       "nights": "1 à 2 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Trois quartiers, trois cultures : temples chinois et hindous, mosquée du Sultan, et des parfums de street-food à chaque coin de rue. Le Singapour le plus vivant, à parcourir le ventre vide.",
+      "summary": "Trois quartiers, trois cultures : temples chinois et hindous, mosquée du Sultan, et des hawker centres pour goûter la cuisine de rue. Le Singapour de l'histoire, à parcourir à pied et le ventre vide.",
       "story": [
-        "Trois quartiers, trois cultures, et des parfums de street-food à chaque coin de rue : c'est le Singapour le plus vivant, à parcourir le ventre vide. Au cœur de Chinatown, le temple de la Dent de Bouddha offre une halte apaisante. Change de monde à Little India, autour du temple Sri Veeramakaliamman. Puis rejoins Kampong Glam et la mosquée du Sultan, avec juste à côté la rue Haji Lane.",
-        "Pour manger, le hawker centre de Maxwell compte parmi les food courts les plus célèbres : viens avec l'appétit. Et pour une pause, Tiong Bahru, quartier Art déco rempli de cafés, est idéal."
+        "Trois quartiers, trois cultures, et tout se fait à pied, le ventre vide. Au cœur de Chinatown, le temple de la Dent de Bouddha, de style Tang, abrite une relique présentée comme une dent du Bouddha, visible au quatrième étage. Sur Telok Ayer Street, le temple Thian Hock Keng honore Mazu, déesse de la mer, que marins et immigrés venaient remercier à leur arrivée. Il est classé monument national.",
+        "Change d'univers à Little India avec le temple Sri Veeramakaliamman, dédié à Kali et fondé au XIXe siècle par des ouvriers bengalis, dans le style des temples tamouls du sud de l'Inde. Puis rejoins Kampong Glam et la mosquée du Sultan, elle aussi monument national. Dans le même quartier, Haji Lane aligne boutiques indépendantes et cafés dans ses maisons-boutiques.",
+        "Pour la pause gourmande, le hawker centre de Maxwell, à Tanjong Pagar, compte parmi les plus populaires de Singapour, avec une centaine d'étals : viens avec l'appétit. Et pour souffler, Tiong Bahru, quartier de logements de l'époque coloniale, déroule ses immeubles Art déco de style Streamline Moderne, entre cafés et boutiques."
       ],
-      "sleep": "À Chinatown ou Kampong Glam, plus abordables.",
+      "sleep": "À Chinatown ou à Kampong Glam, pour tout faire à pied entre temples et hawker centres.",
       "see": [
         {
           "name": "Le temple de la Dent de Bouddha",
-          "note": "Au cœur de Chinatown, une halte apaisante."
+          "note": "Au cœur de Chinatown, un temple bouddhiste de style Tang, bâti pour abriter une relique présentée comme une dent du Bouddha, visible au quatrième étage."
         },
         {
           "name": "Le temple Sri Veeramakaliamman",
-          "note": "Au cœur de Little India."
+          "note": "Au cœur de Little India, un temple dédié à Kali, fondé au XIXe siècle par des ouvriers bengalis dans le style des temples tamouls du sud de l'Inde."
         },
         {
           "name": "La mosquée du Sultan",
-          "note": "Avec, juste à côté, la rue Haji Lane, à Kampong Glam."
+          "note": "La mosquée historique de Kampong Glam, classée monument national. Dans le même quartier, Haji Lane aligne boutiques indépendantes et cafés dans ses maisons-boutiques."
+        },
+        {
+          "name": "Le temple Thian Hock Keng",
+          "note": "Sur Telok Ayer Street, un temple hokkien dédié à Mazu, déesse de la mer, que marins et immigrés venaient remercier à leur arrivée. Il est classé monument national."
         }
       ],
       "hidden": [
         {
           "name": "Le hawker centre de Maxwell",
-          "note": "L'un des food courts les plus célèbres. Viens avec l'appétit."
+          "note": "L'un des hawker centres les plus populaires de Singapour, à Tanjong Pagar, avec une centaine d'étals. Viens avec l'appétit."
         },
         {
           "name": "Tiong Bahru",
-          "note": "Un quartier Art déco rempli de cafés, idéal pour une pause."
+          "note": "Un quartier de logements de l'époque coloniale, aux immeubles Art déco de style Streamline Moderne. Cafés et boutiques indépendantes s'y sont installés."
         }
       ],
-      "eat": "Le laksa, le chili crab et le roti prata dans les hawker centres.",
-      "getAround": "MRT et à pied.",
-      "tip": "Dans les hawker centres, un paquet de mouchoirs posé sur une table veut dire qu'elle est prise. Ne t'y assieds pas !",
+      "eat": "Le laksa, soupe de nouilles épicée au lait de coco, et le roti prata, galette d'origine indienne, dans les hawker centres comme celui du Tekka Centre, à Little India.",
+      "getAround": "En MRT, puis à pied : le Tekka Centre jouxte la station Little India, et Tiong Bahru a sa propre station.",
+      "tip": "Dans les lieux très fréquentés, garde un œil sur tes affaires : la ville est sûre, mais des vols y sont signalés.",
       "photo": {
         "src": "/images/destinations/singapour/quartiers.jpg",
         "alt": "Le temple de la Dent de Bouddha au cœur de Chinatown, à Singapour",
@@ -248,6 +264,7 @@
     },
     {
       "slug": "sentosa-pulau-ubin",
+      "index": true,
       "name": "Sentosa et Pulau Ubin",
       "nights": "Excursions à la journée",
       "for": [
@@ -256,28 +273,42 @@
       ],
       "summary": "D'un côté, l'île des loisirs et des plages. De l'autre, une île restée rurale, ses passerelles et sa verdure à explorer à vélo : deux escapades pour souffler hors du centre.",
       "story": [
-        "Deux escapades pour souffler hors du centre, et deux ambiances opposées. D'un côté, Sentosa, l'île des loisirs et des plages : Siloso, Palawan, Tanjong, tu as le choix pour poser ta serviette.",
-        "De l'autre, Pulau Ubin, restée rurale, avec ses villages et ses mangroves à rejoindre en bateau-taxi, loin de l'agitation. Ses passerelles et sa verdure s'explorent à vélo, jusqu'à la réserve de Chek Jawa, une zone humide au calme de la nature."
+        "Quand le centre devient trop dense, deux îles t'offrent une respiration. Sur Sentosa, l'île des loisirs, les plages de Siloso, Palawan et Tanjong te laissent le choix pour poser ta serviette sur leur sable abrité. Entre deux baignades, le Fort Siloso, ancienne batterie d'artillerie côtière qui a combattu pendant la bataille de Singapour, raconte la guerre dans son musée militaire et ses salles de la Reddition.",
+        "Changement total d'ambiance au nord-est : un bumboat depuis Changi Point te dépose à Pulau Ubin, île restée rurale, avec ses maisons en bois, ses anciennes carrières de granit et ses pistes à vélo, loin de l'agitation. À sa pointe sud-est, la réserve de Chek Jawa réunit plage, lagune d'herbiers, mangrove et forêt côtière, à observer depuis une passerelle et une tour.",
+        "Plus confidentielle, l'île Kusu, au sud, abrite un temple chinois et un sanctuaire malais perché sur une butte ; au neuvième mois lunaire, des milliers de pèlerins y affluent. Et sans prendre le bateau, la réserve naturelle de Labrador, sur la côte sud, mêle falaise face à la mer, forêt littorale et vestiges d'un fort britannique, casemates et bunkers compris."
       ],
-      "sleep": "Depuis le centre.",
+      "sleep": "Dans le centre, d'où les deux îles se rejoignent à la journée. Sentosa compte aussi de nombreux hôtels.",
       "see": [
         {
           "name": "Les plages de Sentosa",
-          "note": "Siloso, Palawan, Tanjong : tu as le choix pour poser ta serviette."
+          "note": "Siloso, Palawan, Tanjong : des plages de sable abritées, sur l'île des loisirs. Tu as le choix pour poser ta serviette."
         },
         {
           "name": "Pulau Ubin",
-          "note": "Des villages et des mangroves, à rejoindre en bateau-taxi. Loin de l'agitation."
+          "note": "Une île restée rurale, avec ses maisons en bois, ses anciennes carrières de granit et ses pistes à vélo. On la rejoint en bumboat depuis Changi Point. Loin de l'agitation."
         },
         {
           "name": "La réserve de Chek Jawa",
-          "note": "Une zone humide sur Pulau Ubin, au calme de la nature."
+          "note": "Une zone humide à la pointe sud-est de Pulau Ubin : plage, lagune d'herbiers, mangrove et forêt côtière, à découvrir depuis une passerelle et une tour d'observation."
+        },
+        {
+          "name": "Le Fort Siloso",
+          "note": "Une ancienne batterie d'artillerie côtière de Sentosa, qui a combattu pendant la bataille de Singapour, devenue musée militaire avec ses salles de la Reddition."
         }
       ],
-      "hidden": [],
-      "eat": "Les fruits de mer des petits restaurants de Pulau Ubin.",
-      "getAround": "Monorail pour Sentosa ; bateau depuis Changi Village pour Pulau Ubin.",
-      "tip": "À Pulau Ubin, loue un vélo dès ton arrivée.",
+      "hidden": [
+        {
+          "name": "L'île Kusu",
+          "note": "Une petite île du sud, avec un temple chinois et un sanctuaire malais perché sur une butte. Au neuvième mois lunaire, des milliers de pèlerins y affluent."
+        },
+        {
+          "name": "La réserve naturelle de Labrador",
+          "note": "Sur la côte sud, une falaise rocheuse face à la mer, de la forêt littorale et les vestiges d'un fort britannique, avec ses casemates et ses bunkers."
+        }
+      ],
+      "eat": "Les petits restaurants d'Ubin Town, seul village de Pulau Ubin, près de la jetée. Pour Sentosa, la promenade couverte du Sentosa Boardwalk aligne boutiques et restaurants.",
+      "getAround": "Pour Sentosa, le monorail Sentosa Express depuis HarbourFront, le téléphérique depuis le mont Faber ou la promenade du Sentosa Boardwalk. Pour Pulau Ubin, un bumboat depuis Changi Point.",
+      "tip": "À Pulau Ubin, loue un vélo au village, près de la jetée : l'île n'a pas de transports publics.",
       "photo": {
         "src": "/images/destinations/singapour/sentosa-pulau-ubin.jpg",
         "alt": "Une passerelle en bois au-dessus d'un étang dans la verdure de Pulau Ubin",

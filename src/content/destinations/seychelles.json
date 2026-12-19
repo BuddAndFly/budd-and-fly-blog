@@ -23,7 +23,7 @@
   },
   "summary": "Les Seychelles, c'est toute l'année, mais si tu veux la mer la plus calme, vise avril-mai ou octobre-novembre, entre les deux alizés. Une autorisation de voyage payante se demande en ligne avant l'embarquement. Mahé, Praslin et La Digue, avec leurs rochers de granit et leurs plages, se relient en ferry, pour un saut d'île en île tout en douceur. Petit point sérieux : l'ambassade a des capacités d'aide limitées, alors vérifie ton assurance.",
   "intro": [
-    "Les Seychelles, ce sont des rochers de granit posés sur une eau turquoise, des plages et des collines couvertes de forêt. Mahé, l'île de la petite capitale Victoria, compte plus de 60 plages et des sentiers de randonnée dans la montagne. Praslin abrite la forêt du coco de mer, classée à l'Unesco. Et La Digue, presque sans voitures, se parcourt à vélo jusqu'aux rochers sculptés de l'Anse Source d'Argent. Les trois îles se relient en ferry, pour un saut d'île en île tout en douceur.",
+    "Les Seychelles, ce sont des rochers de granit posés sur une eau turquoise, des plages et des collines couvertes de forêt. Mahé, l'île de la petite capitale Victoria, aligne ses plages et ses sentiers de randonnée dans la montagne. Praslin abrite la forêt du coco de mer, classée à l'Unesco. Et La Digue, presque sans voitures, se parcourt à vélo jusqu'aux rochers sculptés de l'Anse Source d'Argent. Les trois îles se relient en ferry, pour un saut d'île en île tout en douceur.",
     "L'archipel se visite toute l'année, mais si tu veux la mer la plus calme, vise avril-mai ou octobre-novembre, entre les deux alizés. Avant l'embarquement, demande en ligne une autorisation de voyage payante : elle donne droit à un visa de court séjour à l'arrivée. Prévois une réservation d'hébergement pour tout le séjour et un billet retour. L'archipel est paisible, mais l'ambassade a des capacités d'aide limitées : vérifie que ton assurance couvre une hospitalisation ou une évacuation.",
     "Pour un premier voyage, dix jours permettent de faire les trois îles : trois jours à Mahé, quatre à Praslin, trois à La Digue avant de revenir par Mahé pour le vol. Avec une semaine, file directement à Praslin puis à La Digue. Ce guide te donne, île par île, les lieux à voir, les coins plus discrets et les infos pratiques pour dormir, manger et te déplacer."
   ],
@@ -142,41 +142,51 @@
   "cities": [
     {
       "slug": "mahe",
+      "index": true,
       "name": "Mahé",
       "nights": "3 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Des montagnes couvertes de forêt, des rochers de granit sur l'eau turquoise et plus de 60 plages autour de la petite capitale Victoria. Tu as de quoi faire pour bien commencer.",
+      "summary": "Des montagnes couvertes de forêt, des rochers de granit au bord de l'eau et la petite capitale, Victoria. C'est l'île de l'arrivée, et elle a de quoi bien lancer ton voyage.",
       "story": [
-        "Des montagnes couvertes de forêt, des rochers de granit sur l'eau turquoise et plus de 60 plages autour de la petite capitale Victoria : tu as de quoi faire pour bien commencer. Le marché de Victoria, avec ses poissons, ses épices et ses fruits, est l'endroit idéal pour te mettre dans l'ambiance. Puis prends de la hauteur dans le parc national du Morne Seychellois, où des randonnées comme Copolia ou Morne Blanc traversent la forêt.",
-        "Dans le sud de l'île, l'Anse Intendance et l'Anse Takamaka sont des plages sauvages, entre granit et eau turquoise : celles qu'on garde en fond d'écran. Et pour une plage qui se mérite, marche jusqu'à l'Anse Major, qu'on ne rejoint qu'à pied. L'effort fait partie du plaisir, et ça se sent."
+        "Sur l'île de l'arrivée, la forêt grimpe jusqu'aux sommets et la petite capitale tient dans quelques rues. Commence par le marché de Victoria, grand marché couvert de style victorien : fruits, poissons, épices et artisanat, avec le plus d'animation le samedi. Il est en rénovation et installé ailleurs pour un temps, alors renseigne-toi sur place.",
+        "Prends ensuite de la hauteur dans le parc national du Morne Seychellois. Il couvre plus d'un cinquième de Mahé autour du point culminant des Seychelles, et ses sentiers montent dans la forêt, vers le Morne Blanc notamment. Au sud-ouest, l'Anse Intendance t'attend au bout d'une petite route bétonnée, sur une plage où pondent les tortues imbriquées. Au large de Victoria, le parc marin de Sainte-Anne protège huit petites îles : snorkeling, plongée et bateau à fond de verre au-dessus des coraux.",
+        "Pour une plage qui se mérite, vise l'Anse Major, au nord-ouest : aucune route, seulement un sentier depuis Bel Ombre, près de Beau Vallon, à travers le parc national, ou un bateau. Et dans le parc marin, l'île Moyenne, devenue parc national à part entière, laisse ses tortues géantes d'Aldabra se promener en liberté, le temps d'une excursion organisée."
       ],
-      "sleep": "Sur la côte ouest (Beau Vallon, Anse Boileau) ou au sud.",
+      "sleep": "À Beau Vallon, la grande baie du nord-ouest où se regroupent hôtels et restaurants, ou près de Victoria pour rayonner en bus.",
       "see": [
         {
-          "name": "Le Morne Seychellois",
-          "note": "Des randos dans le parc national, comme Copolia ou Morne Blanc, à travers la forêt."
+          "name": "Le parc national du Morne Seychellois",
+          "note": "Il couvre plus d'un cinquième de Mahé, autour du point culminant des Seychelles. Ses sentiers montent dans la forêt, vers le Morne Blanc notamment."
         },
         {
-          "name": "L'Anse Intendance et l'Anse Takamaka",
-          "note": "Les plages sauvages du sud, entre granit et eau turquoise. Celles qu'on garde en fond d'écran."
+          "name": "L'Anse Intendance",
+          "note": "Une plage du sud-ouest, dans le district de Takamaka, au bout d'une petite route bétonnée. C'est aussi un site de ponte important pour les tortues imbriquées."
         },
         {
           "name": "Le marché de Victoria",
-          "note": "Poissons, épices et fruits, pour se mettre dans l'ambiance."
+          "note": "Le grand marché couvert de la capitale, de style victorien : fruits, poissons, épices et artisanat, avec le plus d'animation le samedi. En rénovation, il est installé ailleurs pour un temps."
+        },
+        {
+          "name": "Le parc marin de Sainte-Anne",
+          "note": "Huit petites îles au large de Victoria, protégées depuis 1973 : snorkeling, plongée et sorties en bateau à fond de verre au-dessus des coraux, en excursion à la journée."
         }
       ],
       "hidden": [
         {
           "name": "L'Anse Major",
-          "note": "Une plage qu'on ne rejoint qu'à pied. Ça se mérite, et ça se sent."
+          "note": "Une petite plage du nord-ouest sans route : on y va par un sentier depuis Bel Ombre, près de Beau Vallon, qui traverse le parc national, ou par la mer."
+        },
+        {
+          "name": "L'île Moyenne",
+          "note": "Une petite île du parc marin de Sainte-Anne, devenue parc national, où des tortues géantes d'Aldabra vivent en liberté. Elle se visite lors d'excursions organisées."
         }
       ],
-      "eat": "Le cari coco de poisson et le poisson grillé créole.",
-      "getAround": "Bus bon marché ou voiture (conduite à gauche).",
-      "tip": "Pendant la mousson du sud-est, file vers les plages du sud-est, plus abritées.",
+      "eat": "La cuisine créole, où le poisson tient la vedette : grillé, cuit en feuille de bananier ou en cari au lait de coco. Goûte aussi le cari de poulpe et le fruit à pain.",
+      "getAround": "Bus publics sur les grandes routes de l'île, ou voiture de location (conduite à gauche). Pour le bus, fais signe au chauffeur, et sache qu'il circule peu le dimanche.",
+      "tip": "En rando, pars en forme, avec un téléphone, et laisse ton itinéraire à ta réception : chaque année, des marcheurs s'égarent sur des sentiers mal balisés.",
       "photo": {
         "src": "/images/destinations/seychelles/mahe.jpg",
         "alt": "Rochers de granit et eau turquoise à l'Anse Intendance, sur l'île de Mahé",
@@ -189,41 +199,51 @@
     },
     {
       "slug": "praslin",
+      "index": true,
       "name": "Praslin",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "La forêt du coco de mer et deux des plus belles plages de l'océan Indien, bordées de collines boisées. Rien que ça.",
+      "summary": "La forêt du coco de mer, classée à l'Unesco, et des plages bordées de rochers de granit et de takamakas. La deuxième île de l'archipel se rejoint en ferry ou en petit avion depuis Mahé.",
       "story": [
-        "La forêt du coco de mer et deux des plus belles plages de l'océan Indien, bordées de collines boisées : rien que ça. La Vallée de Mai, forêt de cocos de mer classée à l'Unesco, est un endroit à part, presque irréel. Côté mer, l'Anse Lazio aligne sable blanc et rochers de granit. La carte postale, en vrai.",
-        "Pour une excursion, l'île Curieuse se découvre au fil d'une balade, entre tortues géantes et mangrove. Et si tu veux une crique superbe, l'Anse Georgette demande une autorisation d'accès, mais le jeu en vaut la chandelle."
+        "Ici, la forêt compte autant que la mer. Commence par la Vallée de Mai, forêt de palmiers classée à l'Unesco : c'est le royaume du coco de mer et de cinq autres palmiers endémiques, et le perroquet noir, oiseau national des Seychelles, y niche. Alors avance doucement et ouvre l'œil.",
+        "Côté plages, l'Anse Lazio aligne sable blanc et gros rochers de granit au nord-ouest de l'île. Aucun récif ne l'abrite : suis les consignes de baignade. Juste au nord, l'île Curieuse et sa terre rouge accueillent des centaines de tortues géantes d'Aldabra ; une passerelle traverse la mangrove, et l'ancienne maison du médecin abrite un musée. À l'ouest, la petite réserve de l'île Cousin protège des oiseaux rares et des plages de ponte de tortues imbriquées, à visiter en semaine.",
+        "Hors des foules, l'Anse Georgette, crique sauvage bordée de takamakas et de granit, se trouve sur le domaine d'un hôtel : on y vient avec une autorisation, à pied depuis l'Anse Lazio ou en bateau. Plus au nord, l'île Aride abrite l'une des grandes colonies d'oiseaux marins de l'océan Indien ; on n'y débarque qu'avec les bateaux de la réserve, en dehors de la saison des alizés du sud-est."
       ],
-      "sleep": "Près de l'Anse Volbert ou de Grand Anse.",
+      "sleep": "À l'Anse Volbert ou à Grand Anse, deux des principaux villages de l'île, ou à Baie Sainte-Anne, près du port.",
       "see": [
         {
           "name": "La Vallée de Mai",
-          "note": "Une forêt de cocos de mer classée à l'Unesco. Un endroit à part, presque irréel."
+          "note": "Une forêt de palmiers classée à l'Unesco, royaume du coco de mer et de cinq autres palmiers endémiques. Ouvre l'œil : le perroquet noir, oiseau national, y niche."
         },
         {
           "name": "L'Anse Lazio",
-          "note": "Sable blanc et rochers de granit. La carte postale, en vrai."
+          "note": "Sable blanc et gros rochers de granit, au nord-ouest de l'île. Aucun récif de corail ne l'abrite : respecte les consignes de baignade."
         },
         {
           "name": "L'île Curieuse",
-          "note": "Des tortues géantes et de la mangrove, au fil d'une balade."
+          "note": "Juste au nord de Praslin, une île à la terre rouge où vivent des centaines de tortues géantes d'Aldabra. Une passerelle traverse la mangrove, et l'ancienne maison du médecin abrite un musée."
+        },
+        {
+          "name": "L'île Cousin",
+          "note": "Une petite réserve spéciale à l'ouest de Praslin, où nichent des oiseaux rares et où pondent les tortues imbriquées. On y accède en bateau, et elle ne se visite qu'en semaine."
         }
       ],
       "hidden": [
         {
           "name": "L'Anse Georgette",
-          "note": "Une crique superbe. L'accès se demande, mais le jeu en vaut la chandelle."
+          "note": "Une crique sauvage bordée de takamakas et de granit, sur le domaine d'un hôtel. On y vient avec une autorisation, à pied depuis l'Anse Lazio ou en bateau."
+        },
+        {
+          "name": "L'île Aride",
+          "note": "Une réserve au nord de Praslin, l'une des grandes colonies d'oiseaux marins de l'océan Indien. On n'y débarque qu'avec les bateaux de la réserve, hors saison des alizés du sud-est."
         }
       ],
-      "eat": "Les fruits à pain et les caris de la cuisine créole.",
-      "getAround": "Ferry depuis Mahé, puis bus ou voiture.",
-      "tip": "Va à la Vallée de Mai tôt le matin : c'est le moment pour entendre le perroquet noir, une espèce endémique.",
+      "eat": "La cuisine créole : caris de poisson ou de poulpe au lait de coco, poisson grillé et fruit à pain.",
+      "getAround": "Ferry depuis Mahé, ou petit avion : Praslin a son aéroport. Sur place, bus ou voiture de location, avec conduite à gauche.",
+      "tip": "Baigne-toi près du bord et respecte les interdictions affichées : plusieurs attaques de requins ont eu lieu à Praslin ces dernières années.",
       "photo": {
         "src": "/images/destinations/seychelles/praslin.jpg",
         "alt": "La plage de l'Anse Lazio et ses collines boisées vues d'en haut, à Praslin",
@@ -236,6 +256,7 @@
     },
     {
       "slug": "la-digue",
+      "index": true,
       "name": "La Digue",
       "nights": "2 nuits",
       "for": [
@@ -244,33 +265,42 @@
       ],
       "summary": "Une petite île presque sans voitures, qu'on parcourt à vélo jusqu'aux rochers sculptés de l'Anse Source d'Argent. On adore ce rythme, cheveux au vent.",
       "story": [
-        "Une petite île presque sans voitures, qu'on parcourt à vélo, cheveux au vent. On adore ce rythme. Direction d'abord l'Anse Source d'Argent et ses fameux rochers de granit roses, sculptés par le temps. L'entrée est payante, par le domaine de l'Union. Puis pousse jusqu'à Grand Anse et Petite Anse, spectaculaires, mais la baignade y est dangereuse en saison de vent : on admire depuis le sable.",
-        "Pour la vue, grimpe à pied au Nid d'Aigle, le point culminant de l'île : le panorama récompense l'effort. Et pour une parenthèse sous l'eau, pars en excursion vers l'île Coco, faire du snorkeling dans une eau claire."
+        "Sur La Digue, le vélo donne le tempo : l'île est petite, presque sans voitures, et on adore ce rythme, cheveux au vent. Direction le sud-ouest et l'Anse Source d'Argent, ses fameux rochers de granit posés au bord d'un lagon turquoise peu profond. On y entre par le domaine de L'Union, avec un droit d'entrée.",
+        "Prends le temps de flâner dans le domaine de L'Union lui-même : cette ancienne plantation de cocotiers et de vanille, devenue monument national, garde sa maison de maître créole, son four à coprah, un vieux cimetière, des tortues géantes et un énorme monolithe de granit. Ailleurs sur l'île, la réserve de la Veuve protège le gobe-mouche de paradis des Seychelles, oiseau rare dont le mâle, noir à reflets bleus, porte une très longue queue. Tu le croiseras aussi dans les jardins.",
+        "En bateau, cap au nord sur Grande Sœur et Petite Sœur, deux îles de granit couvertes de forêt tropicale ; Grande Sœur est privée. Plus discrète, l'île Cocos, îlot minuscule au nord de Félicité, est protégée dans un parc marin et souvent au programme des sorties. Les plongeurs, eux, filent vers l'île Marianne, inhabitée, avec sa longue plage à l'ouest et sa pointe sud réputée pour la plongée."
       ],
-      "sleep": "À La Passe, près du port.",
+      "sleep": "À La Passe, le village du port où arrivent les ferries, ou à Anse Réunion, l'autre grand village de la côte ouest.",
       "see": [
         {
           "name": "L'Anse Source d'Argent",
-          "note": "Les fameux rochers de granit roses, sculptés par le temps. L'entrée est payante, par le domaine de l'Union."
+          "note": "Les fameux rochers de granit du sud-ouest, au bord d'un lagon turquoise peu profond. On y entre par le domaine de L'Union, avec un droit d'entrée."
         },
         {
-          "name": "Grand Anse et Petite Anse",
-          "note": "Spectaculaires, mais la baignade y est dangereuse en saison de vent. On admire depuis le sable."
+          "name": "Le domaine de L'Union",
+          "note": "Une ancienne plantation de cocotiers et de vanille, devenue monument national : maison de maître créole, four à coprah, vieux cimetière, tortues géantes et énorme monolithe de granit."
         },
         {
-          "name": "Le Nid d'Aigle",
-          "note": "Le point culminant de l'île, à atteindre à pied pour une vue qui récompense l'effort."
+          "name": "La réserve de la Veuve",
+          "note": "Elle protège le gobe-mouche de paradis des Seychelles, oiseau rare : le mâle est noir à reflets bleus, avec une très longue queue. On le croise aussi dans les jardins de l'île."
+        },
+        {
+          "name": "Grande Sœur et Petite Sœur",
+          "note": "Deux îles de granit couvertes de forêt tropicale, au nord de La Digue, souvent visitées en excursion. Grande Sœur est une propriété privée."
         }
       ],
       "hidden": [
         {
-          "name": "L'île Coco",
-          "note": "Du snorkeling, en excursion, dans une eau claire."
+          "name": "L'île Cocos",
+          "note": "Un îlot minuscule au nord de Félicité, à l'est de La Digue, protégé dans un parc marin et souvent au programme des sorties en bateau."
+        },
+        {
+          "name": "L'île Marianne",
+          "note": "Une île granitique inhabitée, à l'est de Félicité, avec une longue plage à l'ouest. Sa pointe sud est réputée pour la plongée."
         }
       ],
-      "eat": "Les jus de fruits frais et le poisson grillé des petites gargotes.",
-      "getAround": "Vélo.",
-      "tip": "Va à l'Anse Source d'Argent à marée basse, pour profiter des bassins.",
+      "eat": "Poisson grillé ou en cari au lait de coco, et fruits de l'île : mangue, fruit à pain, noix de coco.",
+      "getAround": "Pas d'aéroport : on arrive en ferry depuis Praslin ou Mahé. Sur place, le vélo est roi, et l'île, petite, se parcourt aussi à pied.",
+      "tip": "Les plages des grands hôtels sont surveillées, les autres non : respecte les interdictions de baignade, signalées sur place ou sur les cartes.",
       "photo": {
         "src": "/images/destinations/seychelles/la-digue.jpg",
         "alt": "Les rochers de granit sculptés de l'Anse Source d'Argent, à La Digue",
