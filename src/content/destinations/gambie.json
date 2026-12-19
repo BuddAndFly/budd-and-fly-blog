@@ -138,6 +138,7 @@
   "cities": [
     {
       "slug": "cote",
+      "index": true,
       "name": "La côte et Banjul",
       "nights": "4 nuits",
       "for": [
@@ -146,34 +147,42 @@
       ],
       "summary": "Des parasols de paille, des cocotiers et l'océan à perte de vue, à deux pas de la capitale. Pour commencer le voyage les pieds dans le sable.",
       "story": [
-        "Des parasols de paille, des cocotiers et l'océan à perte de vue, à deux pas de la capitale : le voyage commence les pieds dans le sable. Sur les plages de Kololi et Kotu, pose ta serviette sous les cocotiers de la côte atlantique et écoute les vagues.",
-        "Quand l'envie de bouger revient, file à la réserve d'Abuko, une petite forêt où singes et oiseaux te tiennent compagnie au fil du sentier. À Banjul, le marché d'Albert, le grand marché de la capitale, se parcourt sans te presser, au milieu des couleurs.",
-        "Pour ce rendez-vous-là, l'heure compte autant que le lieu : viens en fin de journée au site de pêche de Tanji, et regarde les pirogues rentrer sur la plage. Un spectacle qu'on adore."
+        "Des parasols de paille, des cocotiers et l'océan à perte de vue, à deux pas de la capitale : le voyage commence les pieds dans le sable. Sur les plages de Kololi et Kotu, pose ta serviette sous les cocotiers de la côte atlantique, mais baigne-toi avec prudence, car les courants y sont puissants et les vagues violentes.",
+        "Quand l'envie de bouger revient, file à la réserve d'Abuko, petite mosaïque de savane et de forêt-galerie où vivent singes verts, colobes bais et patas, et plus de 270 espèces d'oiseaux. À Banjul, le marché d'Albert, bâti au milieu du XIXe siècle sur Liberation Avenue, se parcourt sans te presser. Au centre de la capitale, le musée national raconte le pays sur trois niveaux, des instruments de musique à l'archéologie.",
+        "Plus à l'écart, le site de pêche de Tanji vit au rythme des pirogues qui débarquent le poisson sur la plage, avant qu'il soit fumé sur place, et le village a son musée d'artisanat. À Bakau, la mare aux crocodiles de Kachikally est sacrée : selon la tradition locale, la ville serait née autour d'elle, et un petit musée l'accompagne."
       ],
       "sleep": "À Kololi, Kotu ou Cape Point, près de la plage.",
       "see": [
         {
           "name": "Les plages de Kololi et Kotu",
-          "note": "La côte atlantique, sous les cocotiers, pour poser ta serviette et écouter les vagues."
+          "note": "La côte atlantique, sous les cocotiers, pour poser ta serviette. Baigne-toi avec prudence : France Diplomatie signale des courants puissants et des vagues violentes."
         },
         {
           "name": "La réserve d'Abuko",
-          "note": "Une petite forêt où singes et oiseaux te tiennent compagnie au fil du sentier."
+          "note": "Une petite réserve de savane et de forêt-galerie, où vivent singes verts, colobes bais et patas, avec plus de 270 espèces d'oiseaux."
         },
         {
           "name": "Le marché d'Albert à Banjul",
-          "note": "Le grand marché de la capitale, plein de couleurs, à arpenter sans te presser."
+          "note": "Le grand marché de rue de la capitale, sur Liberation Avenue, bâti au milieu du XIXe siècle et nommé d'après le prince Albert. À arpenter sans te presser."
+        },
+        {
+          "name": "Le musée national de Banjul",
+          "note": "Au centre de Banjul, l'histoire du pays sur trois niveaux : instruments de musique au sous-sol, archéologie et histoire politique à l'étage."
         }
       ],
       "hidden": [
         {
           "name": "Le site de pêche de Tanji",
-          "note": "Viens en fin de journée pour voir les pirogues rentrer sur la plage. Un spectacle qu'on adore."
+          "note": "Un grand village de pêche de la côte atlantique : les pirogues débarquent le poisson sur la plage, puis il est fumé sur place. Le village a aussi son musée d'artisanat."
+        },
+        {
+          "name": "La mare aux crocodiles de Kachikally",
+          "note": "À Bakau, une mare sacrée autour de laquelle la ville serait née, selon la tradition locale. Un petit musée l'accompagne."
         }
       ],
-      "eat": "Le domoda, ragoût à l'arachide, et le benachin.",
-      "getAround": "Taxis jaunes et verts.",
-      "tip": "Fixe toujours le prix du taxi avant de monter. Ça évite les discussions à l'arrivée.",
+      "eat": "Le domoda, ragoût à la pâte d'arachide et plat national, le benachin, plat unique au poisson ou à la viande, et le yassa, poulet ou poisson au citron et aux oignons.",
+      "getAround": "Taxis jaunes et verts : les verts sont les taxis touristiques des stations balnéaires. Comme le recommande France Diplomatie, évite de circuler la nuit.",
+      "tip": "Fixe toujours le prix du taxi avant de monter. En voiture, garde les portières verrouillées et les fenêtres fermées, comme le conseille France Diplomatie.",
       "photo": {
         "src": "/images/destinations/gambie/cote.jpg",
         "alt": "Parasols de paille et cocotiers sur la plage de Kotu, sur la côte gambienne",
@@ -186,42 +195,51 @@
     },
     {
       "slug": "fleuve",
+      "index": true,
       "name": "Le fleuve Gambie",
       "nights": "2 à 3 nuits",
       "for": [
         "avantgardiste",
         "technofluenceur"
       ],
-      "summary": "On remonte le fleuve au fil de l'eau, entre oiseaux, hippopotames et lieux de mémoire. Le cœur du voyage, intense et paisible à la fois.",
+      "summary": "On remonte le fleuve au fil de l'eau, entre oiseaux, mangroves et lieux de mémoire. Le cœur du voyage, intense et paisible à la fois.",
       "story": [
-        "Changement de rythme : ici, on remonte le fleuve au fil de l'eau, entre oiseaux, hippopotames et lieux de mémoire. C'est le cœur du voyage, intense et paisible à la fois. Première halte, l'île de Kunta Kinteh, site de mémoire de la traite classé à l'Unesco. Un moment fort, et grave.",
-        "Autre île, autre ambiance : Janjanbureh est une ville posée sur une île au milieu du fleuve. Entre deux haltes, glisse en pirogue au ras de l'eau, entre oiseaux et hippopotames. Les sorties en pirogue te font vivre le fleuve de tout près.",
-        "Pour finir, fais le détour par les cercles de pierres de Wassu, un site mégalithique classé à l'Unesco. Les pierres dressées y gardent tout leur mystère : un autre visage du pays, bien différent de la côte."
+        "Changement de rythme : ici, on remonte le fleuve au fil de l'eau, entre oiseaux, mangroves et lieux de mémoire. Première halte, l'île de Kunta Kinteh, site de mémoire de la traite classé à l'Unesco, à une trentaine de kilomètres de l'embouchure. Rongée par l'érosion, elle garde les ruines du fort James. Un moment fort, et grave.",
+        "Face à l'île, sur la rive nord, Juffureh est le village que le roman Racines donne pour celui de Kunta Kinte, et la chapelle portugaise en ruine d'Albreda fait partie du même site Unesco. Plus en amont, Janjanbureh est une ville posée sur une île, fondée en 1823 pour accueillir des esclaves libérés. Sur la rive sud, le parc national de Kiang West mêle savane et mangroves, avec plus de 300 espèces d'oiseaux, et lamantins et dauphins s'y montrent parfois.",
+        "Au nord de Janjanbureh, fais le détour par les cercles de pierres de Wassu, un site mégalithique classé à l'Unesco où les pierres dressées gardent tout leur mystère. Et à l'embouchure, face à Banjul, le fort Bullen de Barra, bâti par les Britanniques contre la traite devenue illégale, complète le site de l'île de Kunta Kinteh."
       ],
-      "sleep": "En lodge au bord du fleuve, bercé par ses bruits.",
+      "sleep": "À Janjanbureh, sur son île, ou près du parc de Kiang West, qui a ses bungalows à Dumbutu.",
       "see": [
         {
           "name": "L'île de Kunta Kinteh",
-          "note": "Un site de mémoire de la traite, classé à l'Unesco. Un moment fort, et grave."
+          "note": "Un site de mémoire de la traite, classé à l'Unesco, à une trentaine de kilomètres de l'embouchure. Rongée par l'érosion, l'île garde les ruines du fort James."
+        },
+        {
+          "name": "Juffureh et Albreda",
+          "note": "Face à l'île, sur la rive nord : Juffureh, que le roman Racines donne pour le village de Kunta Kinte, et Albreda, dont la chapelle portugaise en ruine fait partie du site Unesco."
         },
         {
           "name": "Janjanbureh",
-          "note": "Une ville posée sur une île au milieu du fleuve."
+          "note": "Une ville posée sur une île au milieu du fleuve, fondée en 1823 pour accueillir des esclaves libérés. Un pont la relie à la rive sud."
         },
         {
-          "name": "Les sorties en pirogue",
-          "note": "Glisse en pirogue au ras de l'eau, entre oiseaux et hippopotames."
+          "name": "Le parc national de Kiang West",
+          "note": "Sur la rive sud, savane, mangroves et bras du fleuve, avec plus de 300 espèces d'oiseaux. Lamantins et dauphins s'y montrent parfois."
         }
       ],
       "hidden": [
         {
           "name": "Les cercles de pierres de Wassu",
-          "note": "Un site mégalithique classé à l'Unesco, où les pierres dressées gardent tout leur mystère."
+          "note": "Au nord de Janjanbureh, un site mégalithique classé à l'Unesco avec les cercles de pierres de Sénégambie. Les pierres dressées y gardent tout leur mystère."
+        },
+        {
+          "name": "Le fort Bullen à Barra",
+          "note": "Face à Banjul, sur la rive nord de l'embouchure, un fort britannique bâti à partir de 1826 contre la traite devenue illégale. Il est classé avec l'île de Kunta Kinteh."
         }
       ],
-      "eat": "Le poisson du fleuve.",
-      "getAround": "Voiture avec chauffeur et bateau.",
-      "tip": "Pour les oiseaux, pars tôt le matin. Ils ne t'attendront pas."
+      "eat": "Le poisson du fleuve, et les huîtres que les femmes récoltent dans le fleuve pour en faire un ragoût.",
+      "getAround": "Voiture avec chauffeur et bateau. Un bac relie Banjul à Barra, sur la rive nord, et le pont de Sénégambie permet aussi de franchir le fleuve.",
+      "tip": "Évite de rouler de nuit, comme le recommande France Diplomatie. Et de juin à octobre, pendant la saison des pluies, des inondations peuvent survenir."
     }
   ],
   "itineraries": [

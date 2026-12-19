@@ -154,6 +154,7 @@
   "cities": [
     {
       "slug": "tbilissi",
+      "index": true,
       "name": "Tbilissi",
       "nights": "3 nuits",
       "for": [
@@ -163,38 +164,42 @@
       ],
       "summary": "Des balcons de bois sculpté, des bains de soufre sous les coupoles et des églises anciennes, dans une capitale qui sait aussi faire la fête le soir. On a très vite envie d'y rester.",
       "story": [
-        "Des balcons de bois sculpté, des bains de soufre sous les coupoles, des églises anciennes, et le soir venu, une ville qui sait faire la fête. On a très vite envie d'y rester. Commence par la forteresse de Narikala : monte en téléphérique et laisse la ville se dévoiler sous tes pieds, toits et clochers à perte de vue.",
-        "Redescends ensuite vers les bains de soufre d'Abanotubani. Sous les coupoles de briques, en cabine privée, tu te laisses aller dans l'eau chaude : le petit luxe à ne pas rater. Puis perds-toi dans la vieille ville, entre balcons de bois, cours intérieures et églises, une flânerie à faire le nez en l'air.",
-        "Pour souffler, file à Fabrika, une ancienne usine devenue lieu de vie, avec cafés et ateliers, où il fait bon traîner. Et à 30 minutes seulement, Mtskheta, l'ancienne capitale religieuse classée à l'Unesco, se prête à une belle échappée."
+        "Des balcons de bois sculpté, des bains de soufre sous les coupoles, des églises anciennes, et le soir venu, une ville qui sait faire la fête. On a très vite envie d'y rester. Commence par la forteresse de Narikala, fondée au IVe siècle : monte en téléphérique depuis le parc Rike et laisse la ville se dévoiler sous tes pieds.",
+        "Redescends vers les bains de soufre d'Abanotubani, au pied de la forteresse, alimentés par des sources chaudes : leurs coupoles de briques coiffent des salles creusées sous terre. Perds-toi ensuite dans la vieille ville, entre maisons aux balcons de bois sculpté et églises, le nez en l'air. Sur la rive gauche de la Koura, la cathédrale de la Sainte-Trinité, consacrée en 2004 sur la colline d'Elia, compte parmi les plus hautes cathédrales orthodoxes du monde.",
+        "Pour souffler, glisse-toi dans le jardin botanique national, caché derrière Narikala, avec son pont en arc au-dessus de la cascade. Et à une vingtaine de kilomètres au nord, Mtskheta, ancienne capitale et siège de l'Église orthodoxe géorgienne, se prête à une belle échappée : ses monuments sont classés à l'Unesco."
       ],
       "sleep": "Dans la vieille ville, à Abanotubani ou Sololaki, au milieu des ruelles.",
       "see": [
         {
           "name": "La forteresse de Narikala",
-          "note": "Monte en téléphérique et laisse la ville se dévoiler sous tes pieds, toits et clochers à perte de vue."
+          "note": "Une forteresse fondée au IVe siècle, dont l'essentiel des remparts date des XVIe et XVIIe siècles. Monte en téléphérique depuis le parc Rike, et la ville se dévoile sous tes pieds."
         },
         {
           "name": "Les bains de soufre d'Abanotubani",
-          "note": "Sous les coupoles de briques, en cabine privée, tu te laisses aller dans l'eau chaude. Le petit luxe à ne pas rater."
+          "note": "Au pied de Narikala, des bains publics alimentés par des sources chaudes sulfureuses. Leurs coupoles de briques coiffent des salles creusées sous terre."
         },
         {
           "name": "La vieille ville",
-          "note": "Balcons de bois, cours intérieures et églises : une flânerie à faire le nez en l'air."
+          "note": "Maisons aux balcons de bois sculpté, églises et bains de soufre, sur les deux rives de la Koura : une flânerie à faire le nez en l'air."
+        },
+        {
+          "name": "La cathédrale de la Sainte-Trinité",
+          "note": "Sur la colline d'Elia, à Avlabari, sur la rive gauche de la Koura. Consacrée en 2004, elle compte parmi les plus hautes cathédrales orthodoxes du monde."
         }
       ],
       "hidden": [
         {
-          "name": "Fabrika",
-          "note": "Une ancienne usine devenue lieu de vie, avec cafés et ateliers, où il fait bon traîner."
+          "name": "Le jardin botanique national",
+          "note": "Caché derrière la forteresse de Narikala, dans une gorge, un vaste jardin aux origines royales. Son pont en arc au-dessus de la cascade est un coin très photographié."
         },
         {
           "name": "Mtskheta",
-          "note": "L'ancienne capitale religieuse, classée à l'Unesco, à 30 minutes seulement."
+          "note": "L'ancienne capitale, à une vingtaine de kilomètres au nord, siège de l'Église orthodoxe géorgienne. Ses monuments, dont la cathédrale de Svétitskhovéli, sont classés à l'Unesco."
         }
       ],
       "eat": "Le khatchapouri (pain au fromage) tout chaud, les khinkali (raviolis) et le vin en jarre (qvevri).",
-      "getAround": "Métro, VTC par application et marche.",
-      "tip": "Les khinkali se mangent à la main : tu les tiens par le nœud, et tu laisses le nœud dans l'assiette.",
+      "getAround": "Métro, VTC par application et marche. Le téléphérique relie le parc Rike à la forteresse de Narikala.",
+      "tip": "Les khinkali se mangent à la main : tu les tiens par le nœud, et tu laisses le nœud dans l'assiette. Et reste à l'écart des manifestations.",
       "photo": {
         "src": "/images/destinations/georgie/tbilissi.jpg",
         "alt": "Les toits de la vieille ville de Tbilissi et la statue de la Mère de Géorgie",
@@ -207,6 +212,7 @@
     },
     {
       "slug": "kazbegi",
+      "index": true,
       "name": "Kazbegi (Stepantsminda)",
       "nights": "2 nuits",
       "for": [
@@ -215,33 +221,42 @@
       ],
       "summary": "Une église perchée sur sa colline face au mont Kazbek (5 054 m), au bout de la spectaculaire route militaire géorgienne. Le genre d'image qui reste gravée.",
       "story": [
-        "Au bout de la spectaculaire route militaire géorgienne, une église perchée sur sa colline fait face au mont Kazbek, à 5 054 m. Le genre d'image qui reste gravée. La route elle-même fait partie du voyage : en chemin, la forteresse d'Ananouri et le monument de l'Amitié méritent un arrêt.",
-        "L'église de la Trinité de Guergueti, à 2 170 m, se rejoint à pied ou en 4x4. Une silhouette solitaire face aux sommets. Pour marcher davantage, la vallée de Juta offre une randonnée grandiose vers des sommets et un lac glaciaire. Plus confidentielle, la vallée de Truso réunit des sources minérales et des villages abandonnés, dans un silence qui saisit."
+        "Au bout de la route militaire géorgienne, une église perchée fait face au mont Kazbek. Le genre d'image qui reste gravée. La route elle-même fait partie du voyage : entre Tbilissi et Vladikavkaz, elle culmine au col de Jvari, à 2 379 m, puis passe devant le monument de l'Amitié. En chemin, au bord de l'Aragvi, la forteresse d'Ananouri, ancien fief des ducs d'Aragvi, garde une église au portail sculpté.",
+        "Au-dessus de Stepantsminda, l'église de la Trinité de Guergueti, du XIVe siècle, se dresse à 2 170 m sous le Kazbek : une silhouette solitaire face aux sommets. Pour marcher, la vallée de Juta offre une randonnée depuis son petit village jusqu'à un lac, au pied des sommets du massif de Chaukhi.",
+        "Moins connu, le village de Sno, où est né le patriarche Ilia II, aligne les grandes têtes de pierre d'écrivains géorgiens sculptées par Merab Piranishvili, près de son château en partie ruiné. Et lève les yeux vers le mont Kazbek, à 5 054 m : la légende géorgienne y enchaîne Amirani, le Prométhée local, puni pour avoir volé le feu aux dieux."
       ],
       "sleep": "Dans une maison d'hôtes du village, avec le Kazbek en face de ta fenêtre.",
       "see": [
         {
           "name": "L'église de la Trinité de Guergueti",
-          "note": "À 2 170 m, à rejoindre à pied ou en 4x4, pour une silhouette solitaire face aux sommets."
+          "note": "Une église du XIVe siècle à 2 170 m, au-dessus de Stepantsminda, sous le mont Kazbek : une silhouette solitaire face aux sommets."
         },
         {
           "name": "La route militaire géorgienne",
-          "note": "Une route spectaculaire avec, en chemin, la forteresse d'Ananouri et le monument de l'Amitié."
+          "note": "La route historique entre Tbilissi et Vladikavkaz. Elle culmine au col de Jvari, à 2 379 m, et passe juste après devant le monument de l'Amitié, bâti en 1983."
+        },
+        {
+          "name": "La forteresse d'Ananouri",
+          "note": "Au bord de l'Aragvi, sur la route militaire, l'ancien fief des ducs d'Aragvi. Son église de la Mère-de-Dieu garde un portail sculpté et une croix en forme de vigne."
         },
         {
           "name": "La vallée de Juta",
-          "note": "Une randonnée grandiose vers des sommets et un lac glaciaire."
+          "note": "Au départ du petit village de Juta, une randonnée mène à un lac, au pied des sommets du massif de Chaukhi."
         }
       ],
       "hidden": [
         {
-          "name": "La vallée de Truso",
-          "note": "Des sources minérales et des villages abandonnés, dans un silence qui saisit."
+          "name": "Sno",
+          "note": "Le village natal du patriarche Ilia II, avec son château en partie ruiné et les grandes têtes de pierre d'écrivains géorgiens sculptées par Merab Piranishvili."
+        },
+        {
+          "name": "Le mont Kazbek",
+          "note": "À 5 054 m, il domine la vallée. La légende géorgienne y enchaîne Amirani, le Prométhée local, puni pour avoir volé le feu aux dieux."
         }
       ],
       "eat": "Les plats de montagne des maisons d'hôtes, généreux et réconfortants.",
-      "getAround": "Marchroutka ou taxi partagé depuis Tbilissi (3 h environ).",
-      "tip": "Le poste-frontière russe de Lars est tout proche : ne t'en approche pas, la Russie est formellement déconseillée.",
+      "getAround": "Marchroutka ou taxi partagé depuis Tbilissi, à environ 157 km au sud, par la route militaire géorgienne.",
+      "tip": "Ne t'approche pas du poste-frontière de Lars : la Russie est formellement déconseillée. En montagne, évite de rouler sous la pluie et prends un guide pour les courses.",
       "photo": {
         "src": "/images/destinations/georgie/kazbegi.jpg",
         "alt": "L'église de la Trinité de Guergueti sur sa colline, près de Kazbegi",
@@ -254,6 +269,7 @@
     },
     {
       "slug": "kakhetie",
+      "index": true,
       "name": "La Kakhétie (Sighnaghi)",
       "nights": "2 nuits",
       "for": [
@@ -261,32 +277,40 @@
       ],
       "summary": "Des vignes, des monastères et le village perché de Sighnaghi, dans le berceau de 8 000 ans de viticulture. Ici, on prend le temps et on trinque beaucoup.",
       "story": [
-        "Ici, on prend le temps, et on trinque beaucoup. Des vignes, des monastères et un village perché dans le berceau de 8 000 ans de viticulture. Sighnaghi, c'est des remparts, des toits serrés autour du clocher et une vue immense sur la vallée de l'Alazani et le Caucase.",
-        "Juste à côté, le monastère de Bodbe offre une parenthèse de calme et de recueillement. Et impossible de repartir sans une dégustation de vin en qvevri, élaboré dans de grandes jarres enterrées, au goût unique. À goûter absolument.",
-        "Hors des foules, le monastère de David Gareja aligne ses grottes monastiques dans un paysage semi-désertique, près de la frontière azerbaïdjanaise. Saisissant."
+        "Ici, on prend le temps, et on trinque beaucoup. Des vignes, des monastères et une ville perchée, dans le berceau de 8 000 ans de viticulture. Sighnaghi garde ses remparts du XVIIIe siècle et regarde la vallée de l'Alazani, avec le Caucase au loin. À 2 km, le monastère de Bodbe, couvent bâti sur la tombe de sainte Nino, offre une parenthèse de calme.",
+        "Impossible de repartir sans une dégustation de vin en qvevri : il fermente dans de grandes jarres de terre enterrées, une méthode inscrite par l'Unesco au patrimoine immatériel, qui donne en blanc des vins ambrés. Autre étape, la cathédrale d'Alaverdi, du XIe siècle, a longtemps été l'édifice religieux le plus haut du pays, et ses moines y font leur propre vin.",
+        "Hors des foules, le monastère de David Gareja aligne des centaines de cellules et de chapelles creusées dans la roche, sur des pentes semi-désertiques, à cheval sur la frontière azerbaïdjanaise. Et à Gremi, ancienne capitale du royaume de Kakhétie, l'église des Archanges domine la colline."
       ],
       "sleep": "À Sighnaghi, ou dans une maison de vigneron pour partager la vie du domaine.",
       "see": [
         {
           "name": "Sighnaghi",
-          "note": "Des remparts, des toits serrés autour du clocher et une vue immense sur la vallée de l'Alazani et le Caucase."
+          "note": "Une petite ville perchée, ceinte de remparts du XVIIIe siècle, avec la vallée de l'Alazani à ses pieds et le Caucase au loin."
         },
         {
           "name": "Le monastère de Bodbe",
-          "note": "Juste à côté de Sighnaghi, pour une parenthèse de calme et de recueillement."
+          "note": "À 2 km de Sighnaghi, un couvent bâti sur la tombe de sainte Nino, l'apôtre de la Géorgie. Une parenthèse de calme au-dessus de la vallée de l'Alazani."
         },
         {
           "name": "Une dégustation de vin en qvevri",
-          "note": "Un vin élaboré dans de grandes jarres enterrées, au goût unique. À goûter absolument."
+          "note": "Le vin fermente dans de grandes jarres de terre enterrées, une méthode inscrite par l'Unesco au patrimoine immatériel. En blanc, elle donne des vins ambrés."
+        },
+        {
+          "name": "La cathédrale d'Alaverdi",
+          "note": "Une cathédrale Saint-Georges du XIe siècle, longtemps l'édifice religieux le plus haut du pays. Les moines y font leur propre vin."
         }
       ],
       "hidden": [
         {
           "name": "Le monastère de David Gareja",
-          "note": "Des grottes monastiques dans un paysage semi-désertique, près de la frontière azerbaïdjanaise. Saisissant."
+          "note": "Des centaines de cellules et de chapelles creusées dans la roche, sur des pentes semi-désertiques. Une partie du site est à cheval sur la frontière azerbaïdjanaise."
+        },
+        {
+          "name": "Gremi",
+          "note": "L'ancienne capitale du royaume de Kakhétie, aux XVIe et XVIIe siècles. Son église des Archanges domine la colline, et le clocher abrite un petit musée."
         }
       ],
-      "eat": "Le mtsvadi (brochettes) grillé sur le feu et le churchkhela (noix enrobées de jus de raisin).",
+      "eat": "Le mtsvadi (brochettes) grillé sur le feu et le churchkhela, des noix enfilées sur un fil et trempées dans du jus de raisin épaissi.",
       "getAround": "Marchroutka ou chauffeur depuis Tbilissi.",
       "tip": "Le « supra », le banquet géorgien, avance au rythme des toasts du tamada. Prends ton temps, c'est le principe.",
       "photo": {
@@ -301,35 +325,50 @@
     },
     {
       "slug": "svanetie",
+      "index": true,
       "name": "La Svanétie (Mestia)",
       "nights": "3 à 4 nuits",
       "for": [
         "avantgardiste"
       ],
-      "summary": "Une haute vallée du Caucase, avec ses villages hérissés de tours médiévales et quelques-unes des plus belles randonnées d'Europe. Pour les marcheurs, c'est le terrain idéal.",
+      "summary": "Une haute vallée du Caucase classée à l'Unesco, avec ses villages hérissés de tours médiévales. Pour les marcheurs, c'est le terrain idéal.",
       "story": [
-        "Une haute vallée du Caucase, des villages hérissés de tours médiévales et quelques-unes des plus belles randonnées d'Europe. Pour les marcheurs, c'est l'étape rêvée. Tout au bout, Ushguli compte parmi les villages habités les plus hauts d'Europe, avec ses tours dressées au pied du Shkhara.",
-        "Pour l'atteindre à pied, le trek Mestia-Ushguli demande 4 jours, de village en village, de juin à septembre, au cœur de la montagne. Pour une sortie plus courte, le glacier de Chalaadi se rejoint par une randonnée facile au départ de Mestia, jusqu'au pied de la glace."
+        "Une haute vallée du Caucase classée à l'Unesco, et des villages hérissés de tours médiévales. Pour les marcheurs, c'est le terrain idéal. Tout au bout, Ushguli, vers 2 100 m, compte parmi les plus hauts villages habités en permanence d'Europe, avec ses tours défensives dressées au pied du Shkhara.",
+        "Pour l'atteindre à pied, le trek Mestia-Ushguli demande trois à quatre jours, avec des nuits à Zhabeshi, Adishi et Iprari. Plus court, le glacier de Chalaadi se rejoint par une randonnée facile d'une demi-journée au départ de Mestia. Un jour de repos ? Le musée d'histoire et d'ethnographie de Svanétie expose à Mestia des icônes et des manuscrits anciens venus des églises de la vallée.",
+        "Plus haut, vers 2 750 m, les lacs de Koruldi ouvrent la vue sur l'Ushba et le Tetnuldi, à pied, à cheval ou en 4x4. Et pour entrer dans l'intimité svane, la maison-musée Margiani, tour familiale de Mestia, montre l'intérieur d'une maison traditionnelle."
       ],
       "sleep": "Dans les maisons d'hôtes de Mestia ou d'Ushguli, au pied des tours.",
       "see": [
         {
           "name": "Ushguli",
-          "note": "L'un des villages habités les plus hauts d'Europe, ses tours dressées au pied du Shkhara."
+          "note": "L'un des plus hauts villages habités en permanence d'Europe, vers 2 100 m, au pied du Shkhara. Ses tours défensives datent pour la plupart des IXe au XIIe siècles."
         },
         {
           "name": "Le trek Mestia-Ushguli",
-          "note": "4 jours de marche de village en village, de juin à septembre, au cœur de la montagne."
+          "note": "Trois à quatre jours de marche de village en village, avec des nuits à Zhabeshi, Adishi et Iprari, au cœur de la montagne."
         },
         {
           "name": "Le glacier de Chalaadi",
-          "note": "Une randonnée facile au départ de Mestia, jusqu'au pied de la glace."
+          "note": "Une randonnée facile d'une demi-journée au départ de Mestia, jusqu'au pied de la glace."
+        },
+        {
+          "name": "Le musée d'histoire et d'ethnographie de Svanétie",
+          "note": "À Mestia, des icônes peintes ou en argent et des manuscrits anciens venus des églises de la vallée."
         }
       ],
-      "hidden": [],
-      "eat": "Le kubdari, pain fourré à la viande épicée, parfait pour reprendre des forces.",
-      "getAround": "Marchroutka depuis Zougdidi, ou vol depuis Tbilissi selon la météo.",
-      "tip": "La route est longue et sinueuse : prévois au moins quatre nuits sur place pour que ça vaille le coup.",
+      "hidden": [
+        {
+          "name": "Les lacs de Koruldi",
+          "note": "Au-dessus de Mestia, vers 2 750 m, avec vue sur l'Ushba et le Tetnuldi. On y monte à pied, à cheval ou en 4x4."
+        },
+        {
+          "name": "La maison-musée Margiani",
+          "note": "À Mestia, une tour familiale qui montre l'intérieur d'une maison traditionnelle svane."
+        }
+      ],
+      "eat": "Le kubdari, pain levé fourré de viande et d'épices, plat national des Svanes, parfait pour reprendre des forces.",
+      "getAround": "Marchroutka depuis Zougdidi, à environ 128 km, ou vol vers l'aéroport Reine-Tamar de Mestia.",
+      "tip": "La neige couvre la haute vallée environ six mois par an. Pour les courses en montagne, prends un guide et une assurance : les secours sont à ta charge.",
       "photo": {
         "src": "/images/destinations/georgie/svanetie.jpg",
         "alt": "Une rivière près d'Ushguli et ses tours, en Svanétie",
@@ -342,37 +381,46 @@
     },
     {
       "slug": "batoumi-adjarie",
+      "index": true,
       "name": "Batoumi et l'Adjarie",
       "nights": "2 à 3 nuits",
       "for": [
         "experimentateur",
         "tous"
       ],
-      "summary": "Une ville au climat subtropical sur la mer Noire, entre façades restaurées du XIXe siècle et tours modernes, avec des collines vertes en toile de fond. Parfait pour finir un voyage géorgien au bord de l'eau.",
+      "summary": "Une ville au climat subtropical sur la mer Noire, entre façades restaurées du XIXe siècle et tours modernes. Parfait pour finir un voyage géorgien au bord de l'eau.",
       "story": [
-        "Changement de décor au bord de la mer Noire. Batoumi a un climat subtropical, des façades restaurées du XIXe siècle, des tours modernes et des collines vertes en toile de fond. Parfait pour finir un voyage géorgien au bord de l'eau. Le boulevard longe la plage, et tu y croises la sculpture Ali et Nino : deux silhouettes qui se rejoignent puis s'éloignent chaque jour, sans jamais rester ensemble.",
-        "Au nord de la ville, au cap Vert, le jardin botanique de Batoumi s'étale à flanc de colline face à la mer, divisé en sections qui représentent différentes régions du monde. Dans la vieille ville, les bâtiments du XIXe siècle restaurés entourent la place de l'Europe, et non loin se dresse la tour de l'Alphabet, dédiée à l'écriture géorgienne.",
-        "À une quinzaine de kilomètres au sud, la forteresse de Gonio garde ses remparts romains flanqués de tours. La tradition y place le tombeau de l'apôtre Matthias."
+        "Changement de décor au bord de la mer Noire. Batoumi a un climat subtropical, des façades restaurées du XIXe siècle et des tours modernes. Parfait pour finir un voyage géorgien au bord de l'eau. Le boulevard de Batoumi longe la mer, et au parc des Merveilles, les statues d'Ali et Nino glissent chaque soir l'une vers l'autre, puis se traversent sans se toucher.",
+        "Au cap Vert, à environ 9 km au nord, le jardin botanique de Batoumi s'étale face à la mer, divisé en sections qui représentent différentes régions du monde. Au cœur de la vieille ville, la place de l'Europe, entourée de bâtiments des XIXe et XXe siècles, accueille la statue de Médée tenant la Toison d'or. Au sud, la forteresse de Gonio, romaine, aligne encore 18 tours sur ses remparts, et la tradition y place le tombeau de l'apôtre Matthias.",
+        "Pour prendre l'air, file vers le parc national de Mtirala, une forêt de Colchide classée à l'Unesco qui reçoit plus de 4 m de pluie par an. Sur la route de Keda, le pont de la reine Tamar enjambe l'Adjaristsqali, avec la cascade de Makhountseti toute proche."
       ],
       "sleep": "Dans la vieille ville de Batoumi ou près du boulevard, à deux pas de la plage.",
       "see": [
         {
           "name": "Le boulevard de Batoumi",
-          "note": "La promenade du bord de mer longe la plage. On y croise la sculpture Ali et Nino, deux silhouettes qui se rejoignent puis s'éloignent chaque jour, sans jamais rester ensemble."
+          "note": "La promenade du bord de mer. Au parc des Merveilles, les statues d'Ali et Nino glissent chaque soir l'une vers l'autre, puis se traversent sans se toucher."
         },
         {
           "name": "Le jardin botanique de Batoumi",
-          "note": "Au cap Vert, au nord de la ville, un vaste jardin à flanc de colline face à la mer, divisé en sections qui représentent différentes régions du monde."
+          "note": "Au cap Vert, à environ 9 km au nord de la ville, un vaste jardin face à la mer, divisé en sections qui représentent différentes régions du monde."
         },
         {
-          "name": "La vieille ville",
-          "note": "Ses bâtiments du XIXe siècle restaurés, la place de l'Europe et, non loin, la tour de l'Alphabet, dédiée à l'écriture géorgienne."
+          "name": "La place de l'Europe",
+          "note": "Au cœur de la vieille ville, entourée de bâtiments des XIXe et XXe siècles, avec la statue de Médée tenant la Toison d'or."
+        },
+        {
+          "name": "La forteresse de Gonio",
+          "note": "À une quinzaine de kilomètres au sud, une forteresse romaine dont 18 tours ponctuent encore les remparts. La tradition y place le tombeau de l'apôtre Matthias."
         }
       ],
       "hidden": [
         {
-          "name": "La forteresse de Gonio",
-          "note": "À une quinzaine de kilomètres au sud de Batoumi, une forteresse romaine aux remparts flanqués de tours. La tradition y place le tombeau de l'apôtre Matthias."
+          "name": "Le parc national de Mtirala",
+          "note": "Dans les montagnes d'Adjarie, une forêt de Colchide classée à l'Unesco, qui reçoit plus de 4 m de pluie par an."
+        },
+        {
+          "name": "Le pont de la reine Tamar",
+          "note": "Sur la route de Keda, un pont de pierre en arc au-dessus de l'Adjaristsqali, attribué à l'époque de la reine Tamar, avec la cascade de Makhountseti toute proche."
         }
       ],
       "eat": "Le khatchapouri adjare, en forme de barque, garni de fromage, de beurre et d'un jaune d'œuf au milieu.",
@@ -381,6 +429,7 @@
     },
     {
       "slug": "koutaissi-imeretie",
+      "index": true,
       "name": "Koutaïssi et l'Imérétie",
       "nights": "2 nuits",
       "for": [
@@ -389,38 +438,42 @@
       ],
       "summary": "Le monastère de Guélati, classé par l'UNESCO, des grottes et des empreintes de dinosaures autour d'une ville à taille humaine. Avec son aéroport international, Koutaïssi est aussi une porte d'entrée pratique en Géorgie.",
       "story": [
-        "Une ville à taille humaine, avec autour d'elle un monastère classé, des grottes et des empreintes de dinosaures. Grâce à son aéroport international, Koutaïssi est aussi une porte d'entrée pratique en Géorgie. Le monastère de Guélati a été fondé au XIIe siècle par le roi David le Bâtisseur, qui y est enterré. Dans l'abside, une mosaïque de style byzantin représente la Vierge à l'Enfant.",
-        "En ville, la cathédrale de Bagrati, construite au début du XIe siècle par le roi Bagrat III, est l'emblème de Koutaïssi. Près de Tsqaltubo, la grotte de Prométhée, une grotte karstique, se parcourt à pied sur un sentier aménagé, de salle en salle.",
-        "Moins courus, deux arrêts complètent l'étape. À la grotte de Sataplia, près de Koutaïssi, on observe des empreintes de dinosaures. Le monastère de Motsameta est dédié à deux frères, ducs du Margveti, martyrisés par des envahisseurs arabes au VIIIe siècle."
+        "Une ville à taille humaine, avec autour d'elle un monastère classé, des grottes et des empreintes de dinosaures. Grâce à son aéroport international, Koutaïssi est aussi une porte d'entrée pratique en Géorgie. Le monastère de Guélati a été fondé au XIIe siècle par le roi David le Bâtisseur, qui y est enterré. Dans l'abside, une mosaïque représente la Vierge à l'Enfant.",
+        "En ville, la cathédrale de Bagrati, construite au début du XIe siècle sous le règne de Bagrat III, est l'emblème de Koutaïssi. Près de Tsqaltoubo, la grotte de Prométhée se parcourt de salle en salle sur un sentier aménagé, et une partie du trajet peut se faire en bateau. Dans la commune de Khoni, le canyon d'Okatse se longe sur une passerelle suspendue au-dessus de la rivière.",
+        "Moins courus, deux arrêts complètent l'étape. La réserve de Sataplia, sur les pentes d'un ancien volcan, garde des empreintes de dinosaures, une grotte et un belvédère vitré au-dessus de la falaise. Le monastère de Motsameta, sur un promontoire dans une boucle de la Tskaltsitela, est dédié à deux frères martyrisés après leur révolte contre l'occupant arabe, au VIIIe siècle."
       ],
       "sleep": "Dans le centre de Koutaïssi, d'où l'on rejoint les monastères et les grottes en voiture ou avec un chauffeur.",
       "see": [
         {
           "name": "Le monastère de Guélati",
-          "note": "Fondé au XIIe siècle par le roi David le Bâtisseur, qui y est enterré. Dans l'abside, une mosaïque de style byzantin représente la Vierge à l'Enfant."
+          "note": "Fondé au XIIe siècle par le roi David le Bâtisseur, qui y est enterré. Dans l'abside, une mosaïque représente la Vierge à l'Enfant."
         },
         {
           "name": "La cathédrale de Bagrati",
-          "note": "Construite au début du XIe siècle par le roi Bagrat III, c'est l'emblème de Koutaïssi."
+          "note": "Construite au début du XIe siècle, sous le règne de Bagrat III, sur la colline d'Ukimerioni : c'est l'emblème de Koutaïssi."
         },
         {
           "name": "La grotte de Prométhée",
-          "note": "Près de Tsqaltubo, une grotte karstique dont plusieurs salles se visitent à pied, sur un sentier aménagé."
+          "note": "Près de Tsqaltoubo, une grotte karstique dont six salles se visitent à pied, sur un sentier aménagé. Une partie du parcours peut se faire en bateau."
+        },
+        {
+          "name": "Le canyon d'Okatse",
+          "note": "Près du village de Gordi, dans la commune de Khoni, une passerelle suspendue longe le bord du canyon, au-dessus de la rivière Okatse."
         }
       ],
       "hidden": [
         {
           "name": "Sataplia",
-          "note": "Une grotte près de Koutaïssi, où l'on observe des empreintes de dinosaures."
+          "note": "Sur les pentes d'un ancien volcan, une réserve de forêt où l'on observe des empreintes de dinosaures, avec une grotte et un belvédère vitré au-dessus de la falaise."
         },
         {
           "name": "Le monastère de Motsameta",
-          "note": "Dédié à deux frères, ducs du Margveti, martyrisés par des envahisseurs arabes au VIIIe siècle."
+          "note": "Sur un promontoire, dans une boucle de la Tskaltsitela, un monastère dédié à deux frères martyrisés après leur révolte contre l'occupant arabe, au VIIIe siècle."
         }
       ],
       "eat": "Le khatchapouri imérétien, le plus répandu en Géorgie : une pâte levée fourrée de fromage blanc salé d'Imérétie.",
       "getAround": "Vol direct vers l'aéroport international de Koutaïssi, ou train depuis Tbilissi. Une voiture ou un chauffeur facilite les visites autour de la ville.",
-      "tip": "Sur la route, prudence : l'insécurité routière est élevée et le bétail divague souvent. Évite de rouler de nuit et sous la pluie en montagne."
+      "tip": "Sur la route, prudence : l'insécurité routière est élevée et le bétail divague souvent. Redouble de vigilance la nuit, et évite de rouler sous la pluie en montagne."
     }
   ],
   "itineraries": [

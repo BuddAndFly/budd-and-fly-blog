@@ -145,6 +145,7 @@
   "cities": [
     {
       "slug": "libreville",
+      "index": true,
       "name": "Libreville et la Pointe Denis",
       "nights": "2 nuits",
       "for": [
@@ -153,36 +154,46 @@
       ],
       "summary": "Une capitale ouverte sur l'estuaire et, juste en face, les plages de la Pointe Denis pour souffler. L'entrée en matière idéale avant de filer vers les grands parcs.",
       "story": [
-        "Une capitale ouverte sur l'estuaire, et l'entrée en matière idéale avant de filer vers les grands parcs. Plonge dans le marché de Mont-Bouët, le grand marché de la ville, foisonnant et animé : garde l'œil ouvert. Puis va admirer de près la cathédrale Saint-Michel de Nkembo, pour ses colonnes sculptées, un travail d'artisans.",
-        "Juste en face, les plages de la Pointe Denis se rejoignent en bateau depuis Libreville : c'est là qu'on vient se poser et souffler. Et en saison, le parc national de Pongara offre un spectacle rare et émouvant, quand les tortues luth viennent y pondre."
+        "Une capitale ouverte sur l'estuaire, et l'entrée en matière idéale avant de filer vers les grands parcs. Commence par le marché de Mont-Bouët, le plus grand du pays, où s'activent des centaines de commerçants : le quartier demande une vigilance accrue, alors garde l'œil ouvert. Va ensuite admirer de près l'église Saint-Michel de Nkembo et ses colonnes sculptées de scènes bibliques par l'artiste gabonais Zéphirin Lendogno.",
+        "Sur le boulevard du bord de mer, le musée national des arts et traditions occupe l'un des rares bâtiments coloniaux encore debout au centre-ville. Puis traverse l'estuaire du Komo en bateau jusqu'à la Pointe Denis, une presqu'île de plages juste en face de Libreville. Au large, des baleines à bosse se laissent parfois voir.",
+        "Pour souffler, le parc national de Pongara déroule mangroves, forêts et savanes sur la rive gauche de l'estuaire, et ses plages sont un site de ponte important pour les tortues luth. Au nord de la ville, vers le cap Estérias, l'arboretum Raponda-Walker, qui porte le nom du premier prêtre et naturaliste gabonais, cache des sentiers en forêt, dont un qui file jusqu'à la plage."
       ],
-      "sleep": "Dans un hôtel du bord de mer, face à l'eau.",
+      "sleep": "Au centre, près du boulevard du bord de mer qui longe l'estuaire, ou à la Pointe Denis, pour dormir côté plages.",
       "see": [
         {
           "name": "Le marché de Mont-Bouët",
-          "note": "Le grand marché de la ville, foisonnant et animé. Garde l'œil ouvert, on reste vigilant."
+          "note": "Le plus grand marché du pays, avec des centaines de commerçants. France Diplomatie demande une vigilance accrue dans ce quartier : garde l'œil ouvert."
         },
         {
-          "name": "La cathédrale Saint-Michel de Nkembo",
-          "note": "On y va pour ses colonnes sculptées, un travail d'artisans à admirer de près."
+          "name": "L'église Saint-Michel de Nkembo",
+          "note": "On y va pour ses colonnes sculptées de scènes bibliques, l'œuvre de l'artiste gabonais Zéphirin Lendogno, à admirer de près."
         },
         {
           "name": "La Pointe Denis",
-          "note": "Des plages pour se poser, à rejoindre en bateau depuis Libreville."
+          "note": "Juste en face de Libreville, de l'autre côté de l'estuaire du Komo, une presqu'île de plages qu'on rejoint en bateau. Au large, on peut y voir des baleines à bosse."
+        },
+        {
+          "name": "Le musée national des arts et traditions",
+          "note": "Sur le boulevard du bord de mer, dans l'un des rares bâtiments de l'époque coloniale encore debout au centre-ville."
         }
       ],
       "hidden": [
         {
           "name": "Le parc national de Pongara",
-          "note": "En saison, c'est ici que les tortues luth viennent pondre. Un spectacle rare et émouvant."
+          "note": "Mangroves, forêts et savanes sur la rive gauche de l'estuaire du Komo. Ses plages sont un site de ponte important pour les tortues luth."
+        },
+        {
+          "name": "L'arboretum Raponda-Walker",
+          "note": "Au nord de Libreville, vers le cap Estérias, une forêt protégée qui porte le nom du premier prêtre et naturaliste gabonais. Un de ses sentiers mène à la plage."
         }
       ],
-      "eat": "Le poulet nyembwe, mijoté dans une sauce à la noix de palme.",
-      "getAround": "Taxi ; bateau pour la Pointe Denis.",
-      "tip": "Évite de te promener seul sur les plages isolées."
+      "eat": "Le poulet nyembwe, cuit avec la noix de palme, les brochettes, et le poisson fumé, courant sur la côte. En accompagnement, le manioc ou la banane plantain.",
+      "getAround": "Taxi en ville ; bateau à travers l'estuaire pour la Pointe Denis. L'aéroport Léon-Mba est le principal du pays, et la gare d'Owendo est le terminus du Transgabonais.",
+      "tip": "Prudence sur les plages hors des sites fréquentés, et vigilance la nuit. Hors de la capitale, France Diplomatie déconseille formellement de rouler de nuit."
     },
     {
       "slug": "loango",
+      "index": true,
       "name": "Le parc national de Loango",
       "nights": "3 nuits",
       "for": [
@@ -191,33 +202,42 @@
       ],
       "summary": "Un parc où la forêt vient toucher l'océan, avec des éléphants, des hippopotames et des baleines. On a du mal à y croire, et pourtant c'est le moment fort du voyage.",
       "story": [
-        "Ici, la forêt vient toucher l'océan. On a du mal à y croire, et pourtant c'est le moment fort du voyage. Sur les plages du parc, des animaux sauvages se baladent sur le sable, face à l'océan : l'image qui reste. Embarque ensuite pour glisser sur les lagunes en bateau, à la rencontre des hippopotames et des oiseaux.",
-        "Pendant la saison sèche, guette les souffles au large : l'observation des baleines fait partie du séjour. Et pour une rencontre qui marque, inscris-toi au programme d'observation des gorilles, sur réservation."
+        "Ici, la forêt vient toucher l'océan. On a du mal à y croire, et pourtant c'est le moment fort du voyage. Les plages du parc déroulent plus de 100 km de côte sauvage, où éléphants, buffles et hippopotames s'aventurent parfois sur le sable blanc. Côté eau, une sortie en bateau sur la lagune d'Iguéla te fait découvrir l'une des seules lagunes d'Afrique centrale situées entièrement dans une aire protégée.",
+        "Au large, l'observation des baleines suit le passage des baleines à bosse, présentes de juin à novembre et surtout en août, et les orques fréquentent aussi cette côte. Côté forêt, les gorilles d'un groupe habitué à l'homme par l'institut Max Planck, avec les parcs nationaux gabonais, s'observent sur réservation : une rencontre qui marque.",
+        "Loin des grands animaux vedettes, garde un œil sur les tortues marines, qui comptent parmi les habitants du parc avec les buffles rouges et les antilopes. Et sur la route, fais halte à Omboué, petite ville au bord de la lagune Fernan-Vaz qui ravitaille les hameaux dispersés sur ses rives."
       ],
-      "sleep": "En lodge, dans le parc ou tout près, au plus proche de la nature.",
+      "sleep": "Dans l'un des petits camps installés dans le parc ou tout près, comme les bungalows bâtis au bord de la lagune d'Iguéla.",
       "see": [
         {
           "name": "Les plages du parc",
-          "note": "Des animaux sauvages qui se baladent sur le sable, face à l'océan : l'image qui reste."
+          "note": "Plus de 100 km de côte sauvage, où éléphants, buffles et hippopotames s'aventurent parfois sur le sable blanc, face à l'océan : l'image qui reste."
         },
         {
-          "name": "Les lagunes en bateau",
-          "note": "Glisse en bateau sur les lagunes, à la rencontre des hippopotames et des oiseaux."
+          "name": "La lagune d'Iguéla en bateau",
+          "note": "L'une des seules lagunes d'Afrique centrale situées entièrement dans une aire protégée. Une sortie en bateau pour découvrir le parc côté eau."
         },
         {
           "name": "L'observation des baleines",
-          "note": "Pendant la saison sèche, guette les souffles au large."
+          "note": "Les baleines à bosse passent au large du Gabon de juin à novembre, surtout en août. Les orques fréquentent aussi cette côte."
+        },
+        {
+          "name": "Les gorilles",
+          "note": "Un groupe de gorilles habitué à l'homme par l'institut Max Planck, avec les parcs nationaux gabonais. Une rencontre qui marque, sur réservation."
         }
       ],
       "hidden": [
         {
-          "name": "Les gorilles",
-          "note": "Un programme d'observation, sur réservation, pour une rencontre qui marque."
+          "name": "Les tortues marines",
+          "note": "Elles comptent parmi les habitants du parc, avec les buffles rouges et les antilopes. Une autre facette de Loango, loin des grands animaux vedettes."
+        },
+        {
+          "name": "Omboué et la lagune Fernan-Vaz",
+          "note": "Une petite ville au bord de la lagune Fernan-Vaz, qui ravitaille les hameaux dispersés sur ses rives. Une halte sur la route du parc."
         }
       ],
       "eat": "Les repas en lodge, après une journée d'observation.",
-      "getAround": "Vol intérieur, ou route et bateau via Omboué.",
-      "tip": "Réserve à l'avance auprès d'un opérateur.",
+      "getAround": "Route puis bateau via Omboué, au bord de la lagune Fernan-Vaz. Les camps sont petits et peu nombreux : réserve tôt ou passe par un opérateur.",
+      "tip": "Réserve à l'avance auprès d'un opérateur. Pas de sortie en mer par forte houle ni à la tombée de la nuit : France Diplomatie le déconseille fortement.",
       "photo": {
         "src": "/images/destinations/gabon/loango.jpg",
         "alt": "Un buffle de forêt dans une clairière du parc national de Loango",
@@ -230,6 +250,7 @@
     },
     {
       "slug": "lope",
+      "index": true,
       "name": "Le parc national de la Lopé",
       "nights": "2 à 3 nuits",
       "for": [
@@ -238,33 +259,42 @@
       ],
       "summary": "Un parc classé à l'Unesco, entre savane vallonnée et forêt, qu'on rejoint en train. L'aventure commence dès le voyage.",
       "story": [
-        "Classé à l'Unesco, ce parc mêle savane vallonnée et forêt, et l'aventure commence dès le trajet, puisqu'on le rejoint en train. Les savanes de la Lopé déroulent des paysages vallonnés à perte de vue, où le regard porte loin. En saison, pars avec un guide observer les mandrills au cœur de leur territoire.",
-        "Le parc garde aussi des gravures rupestres, un patrimoine très ancien gravé dans la pierre, qui laisse songeur. Et tout au long de la visite, le fleuve Ogooué longe le parc et accompagne ses paysages."
+        "Classé à l'Unesco, ce parc mêle savane vallonnée et forêt, et l'aventure commence dès le trajet, puisqu'on le rejoint en train. Les savanes de la Lopé sont des vestiges des prairies de la dernière glaciation, et comme la forêt y gagne du terrain, le parc pratique des feux contrôlés chaque année. Avec un guide, pars à la recherche des mandrills, qui vivent ici en immenses hordes de plusieurs centaines d'individus.",
+        "Le parc garde aussi des gravures rupestres : plus de 1 600, datées des débuts du travail du fer, il y a environ 2 000 ans. Elles ont pesé lourd dans le classement à l'Unesco. Dans le nord, les éléphants de forêt sont très nombreux à certaines saisons, et gorilles, chimpanzés et buffles complètent le tableau.",
+        "Au nord, le fleuve Ogooué borde le parc. Sa vallée, moins boisée, a servi de couloir entre la côte et l'intérieur, et des outils de l'âge de pierre ont été trouvés à Elarmékora. Garde aussi les jumelles à portée de main pour les oiseaux de la Lopé : plus de 300 espèces recensées, dont le picatharte."
       ],
-      "sleep": "En lodge près du parc.",
+      "sleep": "Près de la gare de Lopé et de l'entrée du parc, ou à Mikongo, station de recherche avec des chalets en lisière de forêt.",
       "see": [
         {
           "name": "Les savanes de la Lopé",
-          "note": "Des paysages vallonnés à perte de vue, où le regard porte loin."
+          "note": "Des savanes vallonnées, vestiges des prairies de la dernière glaciation. La forêt y gagne du terrain, alors le parc pratique des feux contrôlés chaque année."
         },
         {
           "name": "Les mandrills",
-          "note": "À observer en saison, avec un guide, au cœur de leur territoire."
+          "note": "Le parc abrite d'immenses hordes de mandrills, de plusieurs centaines d'individus. À chercher avec un guide, en bordure de forêt et de savane."
         },
         {
           "name": "Les gravures rupestres",
-          "note": "Un patrimoine très ancien gravé dans la pierre, qui laisse songeur."
+          "note": "Plus de 1 600 gravures, datées des débuts du travail du fer, il y a environ 2 000 ans. Elles ont pesé lourd dans le classement à l'Unesco."
+        },
+        {
+          "name": "Les éléphants de forêt",
+          "note": "Dans le nord du parc, ils sont très nombreux à certaines saisons. Gorilles, chimpanzés et buffles vivent aussi dans le parc."
         }
       ],
       "hidden": [
         {
           "name": "Le fleuve Ogooué",
-          "note": "Le fleuve qui longe le parc et accompagne ses paysages."
+          "note": "Il borde le parc au nord. Sa vallée, moins boisée, a servi de couloir entre la côte et l'intérieur, et des outils de l'âge de pierre y ont été trouvés à Elarmékora."
+        },
+        {
+          "name": "Les oiseaux de la Lopé",
+          "note": "Plus de 300 espèces recensées, dont le picatharte. BirdLife International a classé le parc zone importante pour la conservation des oiseaux."
         }
       ],
       "eat": "Les repas en lodge.",
-      "getAround": "Train Transgabonais depuis Libreville.",
-      "tip": "Prends un guide agréé par le parc."
+      "getAround": "Train Transgabonais depuis la gare d'Owendo, à Libreville : la gare de Lopé est la porte d'entrée du parc. Les trains circulent souvent de nuit.",
+      "tip": "Prends un guide pour les sorties dans le parc. Hors de la capitale, France Diplomatie déconseille formellement de rouler de nuit."
     }
   ],
   "itineraries": [
