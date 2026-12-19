@@ -177,37 +177,46 @@
     },
     {
       "slug": "abou-dabi",
+      "index": true,
       "name": "Abou Dabi",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "souvenirs"
       ],
-      "summary": "Une grande mosquée blanche qui rayonne au coucher du soleil, et le Louvre Abou Dabi sous son dôme de lumière. La capitale, pour une journée placée sous le signe de la beauté.",
-      "sleep": "Sur la corniche ou sur l'île de Saadiyat.",
+      "summary": "Une grande mosquée de marbre blanc, le Louvre Abou Dabi sous son dôme de lumière et un palais présidentiel ouvert au public. La capitale se rejoint depuis Dubaï en bus ou en voiture.",
+      "sleep": "Près de la corniche, au cœur de l'île d'Abou Dabi, ou sur l'île de Saadiyat, à deux pas du Louvre et du quartier culturel.",
       "see": [
         {
           "name": "La grande mosquée Cheikh Zayed",
-          "note": "Tenue couvrante de rigueur ; l'entrée est gratuite, sur réservation."
+          "note": "Du marbre blanc incrusté de pierres, des dizaines de coupoles et, dans la salle de prière, un immense tapis noué main. La nuit, l'éclairage des murs suit les phases de la lune."
         },
         {
           "name": "Le Louvre Abou Dabi",
-          "note": "Lève les yeux : son dôme laisse tomber une « pluie de lumière ». Magique."
+          "note": "Sur l'île de Saadiyat, le musée de Jean Nouvel. Sous son dôme ajouré tombe une « pluie de lumière » sur des œuvres du monde entier, dont des prêts des grands musées français."
         },
         {
           "name": "Qasr Al Watan",
-          "note": "Le palais présidentiel, ouvert au public : profite de l'occasion."
+          "note": "Le palais présidentiel, toujours utilisé pour les réceptions officielles, est ouvert au public. Lève les yeux sous le dôme du Grand Hall, puis parcours sa grande bibliothèque."
+        },
+        {
+          "name": "Qasr Al Hosn",
+          "note": "Le fort blanc, plus ancien bâtiment en pierre de la ville, né d'une tour de guet qui gardait le puits de l'île. Longtemps palais des dirigeants, il est devenu un musée."
         }
       ],
       "hidden": [
         {
           "name": "La mangrove d'Abou Dabi",
-          "note": "À explorer en kayak, au ras de l'eau, dans le calme."
+          "note": "À l'est de l'île, le parc national de la mangrove se découvre en kayak, au ras de l'eau, avec un guide. Une autre facette de la capitale, loin des tours."
+        },
+        {
+          "name": "La Maison de la famille abrahamique",
+          "note": "Sur Saadiyat, une mosquée, une église et une synagogue réunies sur un même site, dessinées par l'architecte David Adjaye. Le lieu est ouvert à tous."
         }
       ],
-      "eat": "Des luqaimat, petits beignets au sirop de dattes.",
-      "getAround": "Taxi ou bus depuis Dubaï (environ 1 h 30).",
-      "tip": "Va à la grande mosquée en fin d'après-midi : la lumière y est superbe.",
+      "eat": "Des luqaimat, beignets roulés dans le sésame et nappés de miel de datte, le harees, blé concassé mijoté avec de la viande, surtout servi pendant le ramadan, et le café arabe offert avec des dattes.",
+      "getAround": "Bus interurbain depuis la gare routière d'Ibn Battuta, à Dubaï, jusqu'à la gare routière centrale d'Abou Dabi, ou voiture. Sur place, taxis et bus urbains.",
+      "tip": "À la grande mosquée, épaules et genoux couverts, et cheveux couverts pour les femmes. Les conditions de visite ont changé : vérifie-les sur le site officiel avant d'y aller.",
       "photo": {
         "src": "/images/destinations/emirats-arabes-unis/abou-dabi.jpg",
         "alt": "La grande mosquée Cheikh Zayed au coucher du soleil, à Abou Dabi",
@@ -220,32 +229,46 @@
     },
     {
       "slug": "desert",
+      "index": true,
       "name": "Le désert",
       "nights": "1 nuit",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Des dunes orange ridées par le vent, un camp sous les étoiles et le silence, à une heure seulement des tours. Le contraste parfait avec la ville.",
-      "sleep": "Dans un camp ou un hôtel du désert.",
+      "summary": "Des dunes à perte de vue, des oryx en liberté et, plus au sud, les dunes géantes de Liwa au bord du Rub al-Khali. Une nuit au désert, c'est le contraste parfait avec les tours de Dubaï.",
+      "sleep": "Dans un camp ou un hôtel du désert, dans la réserve de conservation du désert de Dubaï ou près de l'oasis de Liwa.",
       "see": [
         {
-          "name": "Le coucher du soleil sur les dunes",
-          "note": "À regarder depuis une crête, quand les dunes changent de couleur."
+          "name": "La réserve de conservation du désert de Dubaï",
+          "note": "Une réserve protégée de dunes où vit un grand troupeau d'oryx d'Arabie en liberté, avec des gazelles. Ouvre l'œil."
         },
         {
-          "name": "La réserve de Dubai Desert Conservation",
-          "note": "Avec un peu de chance, oryx et gazelles seront de la partie. Ouvre l'œil."
+          "name": "L'oasis de Liwa",
+          "note": "Au sud-ouest d'Abou Dabi, un chapelet de palmeraies au bord du Rub al-Khali, le grand désert de sable d'Arabie. Des dunes à perte de vue."
         },
         {
-          "name": "Le désert de Liwa",
-          "note": "Des dunes géantes, au sud d'Abou Dabi, à perte de vue."
+          "name": "La dune de Moreeb",
+          "note": "Près de Liwa, une dune géante, théâtre du festival de Moreeb : courses tout-terrain et courses de chameaux."
+        },
+        {
+          "name": "Les lacs d'Al Qudra",
+          "note": "Dans la réserve d'Al Marmoom, au sud de Dubaï, des lacs créés en plein désert où viennent les flamants et des centaines d'espèces d'oiseaux. Une longue piste cyclable la traverse."
         }
       ],
-      "hidden": [],
-      "eat": "Le dîner au camp, sous les étoiles.",
-      "getAround": "Excursion organisée en 4x4.",
-      "tip": "Choisis une excursion qui respecte la réserve plutôt qu'un programme centré sur le « dune bashing ».",
+      "hidden": [
+        {
+          "name": "La réserve d'Al Wathba",
+          "note": "Une zone humide protégée près d'Abou Dabi, inscrite à la convention de Ramsar, où l'on observe les flamants roses."
+        },
+        {
+          "name": "L'oasis d'Al Aïn",
+          "note": "À l'est d'Abou Dabi, une immense palmeraie irriguée par les falaj, canaux souterrains ancestraux. Elle fait partie des sites culturels d'Al Aïn, classés à l'Unesco."
+        }
+      ],
+      "eat": "Le café arabe servi avec des dattes, geste d'accueil de l'hospitalité émiratie. À Liwa, les palmeraies vivent de la culture des dattes.",
+      "getAround": "Excursion organisée en 4x4 depuis Dubaï ou Abou Dabi. Liwa se rejoint par la route au sud-ouest d'Abou Dabi, Al Aïn à l'est.",
+      "tip": "Dans le désert, pars en 4x4, jamais seul et avec un téléphone. Vérifie que l'agence est assurée pour l'excursion : beaucoup ne le sont pas.",
       "photo": {
         "src": "/images/destinations/emirats-arabes-unis/desert.jpg",
         "alt": "Rides dessinées par le vent sur une dune de sable doré, dans le désert émirien",
@@ -258,6 +281,7 @@
     },
     {
       "slug": "emirats-du-nord",
+      "index": true,
       "name": "Les émirats du Nord (Charjah, Ras al-Khaïmah, Fujaïrah)",
       "nights": "2 nuits",
       "for": [
@@ -277,13 +301,21 @@
         },
         {
           "name": "La mosquée d'Al Badiyah",
-          "note": "Sur la côte de Fujaïrah, une petite mosquée de pierre et de terre aux quatre coupoles, vieille de plusieurs siècles. Elle accueille toujours la prière."
+          "note": "Sur la côte de Fujaïrah, une petite mosquée de pierre et de briques de terre aux quatre coupoles, vieille de plusieurs siècles. Deux tours de guet la dominent, et elle accueille toujours la prière."
+        },
+        {
+          "name": "Le fort de Dhayah",
+          "note": "À Ras al-Khaïmah, un fort du XVIIIe siècle perché au sommet d'une colline, pris par les Britanniques puis restauré. La vue file sur les wadis et la plaine."
         }
       ],
       "hidden": [
         {
           "name": "Le fort de Fujaïrah",
-          "note": "Un fort restauré dans la ville de Fujaïrah, au pied des monts Hajar, à côté du musée de Fujaïrah."
+          "note": "Un fort du XVIe siècle sur une petite colline rocheuse, près de la ville et de la côte, au pied des monts Hajar. Il a été restauré avec ses matériaux d'origine."
+        },
+        {
+          "name": "Mleiha",
+          "note": "Dans le désert intérieur de Charjah, un site archéologique classé à l'Unesco : outils de pierre très anciens et tombe de l'âge du bronze, autour d'un centre archéologique."
         }
       ],
       "eat": "Le machboos, riz épicé du quotidien émirati, et les luqaimat, petits beignets roulés dans le sésame et nappés de miel de datte, servis avec le café arabe.",

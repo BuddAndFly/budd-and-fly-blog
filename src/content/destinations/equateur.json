@@ -124,37 +124,46 @@
   "cities": [
     {
       "slug": "quito",
+      "index": true,
       "name": "Quito",
       "nights": "3 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Des maisons colorées accrochées aux collines et un centre colonial parmi les mieux conservés d'Amérique, à 2 850 m d'altitude, sur la ligne de l'équateur. Ça commence fort.",
-      "sleep": "Dans le centre historique ou à La Floresta.",
+      "summary": "Des maisons colorées accrochées aux collines et un centre colonial parmi les tout premiers classés par l'Unesco, avec Cracovie. Commence par Quito pour t'habituer peu à peu à l'altitude.",
+      "sleep": "À La Floresta, quartier de cafés, de restaurants et de petits théâtres, ou près du centre historique. Autour du centre et à La Mariscal, reste prudent la nuit.",
       "see": [
         {
           "name": "Le centre historique",
-          "note": "Le tout premier classé à l'Unesco, avec l'église de la Compañía. Lève les yeux à chaque coin de rue."
+          "note": "Classé par l'Unesco parmi les tout premiers sites du patrimoine mondial. Entre ses places coloniales, entre à la Compañía, église baroque à la nef couverte de feuilles d'or."
+        },
+        {
+          "name": "La basilique du Vœu national",
+          "note": "Une grande basilique néogothique dans la vieille ville. Grimpe jusqu'à sa plateforme d'observation, au sommet, pour voir Quito d'en haut."
         },
         {
           "name": "Le TelefériQo",
-          "note": "Jusqu'à 3 950 m sur les flancs du Pichincha, avec la ville à tes pieds."
+          "note": "Le téléphérique part de la ville et monte jusqu'à Cruz Loma, sur le flanc est du volcan Pichincha. En haut, il fait bien plus frais et des sentiers de randonnée t'attendent."
         },
         {
           "name": "La Mitad del Mundo",
-          "note": "Le monument qui marque la ligne de l'équateur. Un pied dans chaque hémisphère ?"
+          "note": "Au nord de Quito, un monument célèbre l'expédition géodésique française qui a situé l'équateur, avec un musée ethnographique. La vraie ligne passe en fait un peu plus au nord."
         }
       ],
       "hidden": [
         {
           "name": "Le marché d'Otavalo",
-          "note": "Le grand marché artisanal, à 2 h au nord, pour faire le plein de couleurs."
+          "note": "Dans la province d'Imbabura, entre les volcans Imbabura, Cotacachi et Mojanda. Le grand marché, place des Ponchos, s'anime surtout le samedi, avec les tissages des Otavalos."
+        },
+        {
+          "name": "Mindo",
+          "note": "Une vallée du versant ouest des Andes, au nord-ouest de Quito, entre forêt de nuages et rivières. On y observe les oiseaux, on y fait du rafting ou du canyoning, et on y découvre le chocolat."
         }
       ],
-      "eat": "Un locro de papa, soupe de pommes de terre au fromage, bien réconfortante.",
-      "getAround": "VTC ou taxis appelés par application.",
-      "tip": "Ne hèle pas de taxi dans la rue : commande-le par application.",
+      "eat": "Un locro, le ragoût de pommes de terre des Andes, des llapingachos, galettes de pommes de terre au fromage, et un canelazo, boisson chaude à la cannelle et à l'eau-de-vie, contre le froid.",
+      "getAround": "Le métro de Quito et les bus en site propre (Trole, Ecovía), en gardant un œil sur tes affaires. Le soir, taxi enregistré ou VTC réservé par application.",
+      "tip": "Ne hèle pas de taxi dans la rue : prends un taxi enregistré ou un VTC. Ne traverse pas les parcs la nuit et évite le Panecillo, déconseillé de jour comme de nuit.",
       "photo": {
         "src": "/images/destinations/equateur/quito.jpg",
         "alt": "Maisons colorées accrochées aux collines du centre historique de Quito",
@@ -167,32 +176,46 @@
     },
     {
       "slug": "cotopaxi-quilotoa",
+      "index": true,
       "name": "Le Cotopaxi et le Quilotoa",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Bienvenue sur l'avenue des volcans : le Cotopaxi enneigé et le lac turquoise au fond du cratère de Quilotoa. Des paysages d'altitude à parcourir de village en village.",
-      "sleep": "Dans une hacienda près du Cotopaxi et dans les villages de la boucle du Quilotoa.",
+      "summary": "Le Cotopaxi coiffé de son glacier et le lac vert au fond du cratère du Quilotoa : bienvenue chez les volcans. Des paysages d'altitude à parcourir de village en village, au sud de Quito.",
+      "sleep": "À Latacunga, capitale de la province, ou dans les villages de la boucle du Quilotoa, où des auberges simples t'attendent, jusque sur le bord du cratère.",
       "see": [
         {
           "name": "Le parc national du Cotopaxi",
-          "note": "La lagune de Limpiopungo et le refuge, face au volcan enneigé."
+          "note": "Au sud de Quito, le parc entoure le Cotopaxi, volcan actif coiffé d'un glacier, et le Rumiñahui. Une piste monte jusqu'au parking, sous le refuge José Ribas."
         },
         {
           "name": "La lagune de Quilotoa",
-          "note": "La descente dans le cratère, jusqu'au lac, à faire au moins une fois."
+          "note": "Un lac vert, coloré par les minéraux, au fond d'une caldeira. Un sentier descend jusqu'à l'eau, mais la remontée, en altitude, est bien plus rude."
         },
         {
           "name": "La boucle du Quilotoa",
-          "note": "3 jours de randonnée, de village en village, au rythme de tes pas."
+          "note": "Une randonnée de plusieurs jours, de village en village. Le tour du cratère, sableux et raide par endroits, demande des efforts, surtout par temps de brouillard."
+        },
+        {
+          "name": "Les Illinizas",
+          "note": "Deux sommets jumeaux au nord de Latacunga, dans leur réserve écologique. L'Illiniza Nord se fait en trek avec un guide, l'Illiniza Sud, glaciaire, est une vraie ascension."
         }
       ],
-      "hidden": [],
-      "eat": "Les plats des haciendas, parfaits après une journée au grand air.",
-      "getAround": "Bus ou chauffeur depuis Quito ou Latacunga.",
-      "tip": "Les nuits sont froides : glisse plusieurs couches chaudes dans ton sac.",
+      "hidden": [
+        {
+          "name": "Latacunga",
+          "note": "La capitale de la province de Cotopaxi, avec son centre historique et sa Mama Negra, une fête qui mêle traditions indigènes, espagnoles et africaines."
+        },
+        {
+          "name": "Les peintres de Tigua",
+          "note": "Près du Quilotoa, les peintres de Tigua racontent sur peau de mouton la vie des Andes : travaux des champs, fêtes, troupeaux et volcans."
+        }
+      ],
+      "eat": "Les chugchucaras de Latacunga : porc frit, mote (maïs bouilli), pommes de terre, bananes plantains, empanadas et couenne croustillante, avec de l'ají, la sauce pimentée.",
+      "getAround": "Avec un chauffeur ou une agence depuis Quito ou Latacunga. Le bord du cratère se rejoint aussi depuis Zumbahua, en camionnette.",
+      "tip": "Le Cotopaxi connaît des périodes d'activité et son accès peut être restreint. Pour la haute montagne, prends un guide et monte en altitude progressivement.",
       "photo": {
         "src": "/images/destinations/equateur/cotopaxi-quilotoa.jpg",
         "alt": "Le lac vert de la caldeira de Quilotoa",
@@ -205,37 +228,46 @@
     },
     {
       "slug": "banos-cuenca",
+      "index": true,
       "name": "Baños et Cuenca",
       "nights": "4 nuits",
       "for": [
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "D'abord Baños, porte de l'Amazonie, et ses cascades qui grondent. Puis Cuenca et ses coupoles bleues, la plus belle ville coloniale du sud des Andes.",
-      "sleep": "Dans le centre de Baños et de Cuenca.",
+      "summary": "D'abord Baños, au pied du volcan Tungurahua, ses cascades et ses sources chaudes. Puis Cuenca, plus au sud, ses coupoles bleues et son centre classé à l'Unesco.",
+      "sleep": "Dans le centre de Baños, au pied du volcan, puis dans le centre historique de Cuenca, près du río Tomebamba.",
       "see": [
         {
           "name": "La route des cascades de Baños",
-          "note": "À vélo, de chute en chute, jusqu'au Pailón del Diablo."
+          "note": "Baños, dernière ville des montagnes avant l'Amazonie, est entourée de dizaines de cascades. La route descend jusqu'au Pailón del Diablo, à admirer depuis ses ponts suspendus."
         },
         {
           "name": "La Casa del Árbol",
-          "note": "La balançoire face au Tungurahua, pour la photo qui donne des frissons."
+          "note": "Au-dessus de Baños, une cabane perchée dans un arbre et sa balançoire, face au volcan Tungurahua. La photo qui donne des frissons."
         },
         {
           "name": "Le centre historique de Cuenca",
-          "note": "Classé à l'Unesco, avec ses coupoles bleues."
+          "note": "Classé à l'Unesco, il est dominé par les coupoles bleu et blanc de la nouvelle cathédrale, symbole de la ville."
+        },
+        {
+          "name": "Ingapirca",
+          "note": "Au nord de Cuenca, dans la province de Cañar, des ruines d'origine cañari et inca. Au centre, le temple du Soleil, un édifice ovale bâti autour d'un gros rocher."
         }
       ],
       "hidden": [
         {
           "name": "Le parc national El Cajas",
-          "note": "Des lagunes et du páramo, près de Cuenca, pour respirer en altitude."
+          "note": "À l'ouest de Cuenca, un páramo semé de centaines de lacs et lagunes, avec des forêts de polylepis. Le parc est inscrit à la convention de Ramsar."
+        },
+        {
+          "name": "Pumapungo",
+          "note": "À Cuenca, les vestiges de Tomebamba, l'ancienne cité inca, avec un musée sur le site."
         }
       ],
-      "eat": "Le cuy (cochon d'Inde) pour les curieux, et les tablettes de chocolat équatorien.",
-      "getAround": "Bus entre les villes des Andes.",
-      "tip": "C'est à Cuenca qu'il faut acheter ton vrai « panama », fabriqué en Équateur.",
+      "eat": "Le cuy (cochon d'Inde) pour les curieux, l'hornado, porc rôti, les llapingachos, galettes de pommes de terre, et à Baños la melcocha, pâte de sucre de canne.",
+      "getAround": "Entre Baños et Cuenca, la route est longue : prends un chauffeur, ou l'avion entre Quito et Cuenca. France Diplomatie déconseille les bus interurbains.",
+      "tip": "C'est à Cuenca que des artisans tissent à la main le vrai « panama », en paille toquilla, un savoir-faire inscrit par l'Unesco. Près du Tungurahua, suis les consignes locales.",
       "photo": {
         "src": "/images/destinations/equateur/banos-cuenca.jpg",
         "alt": "Les coupoles bleues de la nouvelle cathédrale de Cuenca",
@@ -248,37 +280,46 @@
     },
     {
       "slug": "galapagos",
+      "index": true,
       "name": "Les Galápagos",
       "nights": "5 à 7 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "Un archipel volcanique où les animaux n'ont pas peur de l'homme : tortues géantes, otaries, iguanes marins. Un rêve de gosse, à vivre les yeux grands ouverts.",
-      "sleep": "Sur Santa Cruz, San Cristóbal ou Isabela, ou en croisière.",
+      "summary": "Un archipel volcanique au large de l'Équateur, peuplé de tortues géantes, d'iguanes marins, d'otaries et de manchots. Classé à l'Unesco, c'est le grand final de ton voyage.",
+      "sleep": "À Puerto Ayora sur Santa Cruz, à Puerto Baquerizo Moreno sur San Cristóbal, à Puerto Villamil sur Isabela, ou à bord d'un bateau de croisière.",
       "see": [
         {
           "name": "Les tortues géantes de Santa Cruz",
-          "note": "Dans les hautes terres, où elles avancent sans se presser."
+          "note": "Dans les hautes terres, la réserve d'El Chato accueille les tortues géantes qui ont donné leur nom aux îles. Tout près, Los Gemelos, deux grands effondrements volcaniques."
         },
         {
-          "name": "Le snorkeling à Kicker Rock",
-          "note": "Requins, raies et tortues marines sous ton masque. Inoubliable."
+          "name": "Kicker Rock",
+          "note": "Le León Dormido, cône volcanique fendu en deux au large de San Cristóbal, se rejoint en bateau. On y fait du snorkeling et de la plongée, parmi poissons, tortues et requins."
         },
         {
           "name": "Isabela",
-          "note": "Volcans, manchots et flamants : un concentré de l'archipel."
+          "note": "Une île née de six volcans, dont plusieurs encore actifs. Manchots, iguanes marins, tortues sauvages et flamants roses dans sa lagune."
+        },
+        {
+          "name": "La station Charles Darwin",
+          "note": "À Puerto Ayora, au bord de la baie Academy, le centre de recherche de l'archipel, avec son centre d'interprétation et son programme d'élevage de tortues géantes."
         }
       ],
       "hidden": [
         {
           "name": "Las Grietas",
-          "note": "Une crevasse d'eau claire sur Santa Cruz, étonnante."
+          "note": "Près de Puerto Ayora, une faille dans la lave remplie d'eau, où l'on se baigne. Renseigne-toi sur place sur les conditions d'accès."
+        },
+        {
+          "name": "Tortuga Bay",
+          "note": "Près de Puerto Ayora, une plage où se croisent iguanes marins, oiseaux et crabes. Dans la mangrove, requins à pointe blanche et tortues géantes."
         }
       ],
-      "eat": "Un ceviche de poisson frais.",
-      "getAround": "Vol depuis Quito (via Guayaquil sans sortir de l'aéroport), puis bateaux entre les îles.",
-      "tip": "Garde 2 mètres entre toi et les animaux, même quand ils s'approchent : c'est la règle du parc.",
+      "eat": "La cuisine de la côte équatorienne : ceviche, poisson ou crustacés marinés au citron, et encebollado, poisson cuit avec du manioc, des oignons rouges et du citron.",
+      "getAround": "Vols depuis le continent vers Baltra, à côté de Santa Cruz, ou vers San Cristóbal, reliée à Quito et Guayaquil. Entre les îles, bateaux ou croisière.",
+      "tip": "Dans les sites du parc national, les visites se font avec un guide naturaliste agréé. Ne touche pas les animaux et garde tes distances, même s'ils s'approchent.",
       "photo": {
         "src": "/images/destinations/equateur/galapagos.jpg",
         "alt": "Une tortue géante des Galápagos",
@@ -291,18 +332,19 @@
     },
     {
       "slug": "amazonie",
+      "index": true,
       "name": "L'Amazonie (Cuyabeno, Yasuní)",
       "nights": "3 à 4 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des lagunes, une forêt qui se noie à la saison des pluies et des perroquets en nombre : l'Amazonie équatorienne se vit au fil de l'eau. Quelques nuits en lodge suffisent pour compléter les Andes et les Galápagos.",
+      "summary": "Des lagunes, une forêt qui se noie à la saison des pluies et des perroquets en nombre : l'Amazonie équatorienne se vit au fil de l'eau. Quelques nuits en lodge relient les Andes et les Galápagos.",
       "sleep": "Dans un lodge en pleine forêt, au bord des lagunes de Cuyabeno ou le long du río Napo, près de Yasuní.",
       "see": [
         {
           "name": "La réserve de Cuyabeno",
-          "note": "Une forêt inondée chaque saison des pluies, des lacs, des caïmans, des anacondas et deux espèces de dauphins. Les lodges se rejoignent en pirogue à moteur."
+          "note": "Une forêt inondée chaque saison des pluies, des lacs, des caïmans, des anacondas et deux espèces de dauphins. Les Siona et les Cofán y vivent, et les lodges se rejoignent en pirogue à moteur."
         },
         {
           "name": "Le parc national Yasuní",
@@ -310,16 +352,24 @@
         },
         {
           "name": "Les pierres à lécher des perroquets",
-          "note": "À Yasuní, des parois d'argile riche en minéraux attirent les perroquets en grand nombre. Un spectacle de couleurs et de cris."
+          "note": "À Yasuní, des dépôts d'argile riche en minéraux attirent les animaux, et les perroquets s'y rassemblent. Un spectacle de couleurs et de cris."
+        },
+        {
+          "name": "Le río Napo",
+          "note": "Né sur les flancs des volcans des Andes, ce grand affluent de l'Amazone traverse la forêt équatorienne jusqu'au Pérou. Le parc Yasuní s'étend entre le Napo et le Curaray."
         }
       ],
       "hidden": [
         {
           "name": "Tena",
           "note": "Une ville entourée de rivières et de forêt, point de départ des sorties en rafting, en kayak et dans la jungle."
+        },
+        {
+          "name": "Puyo",
+          "note": "La capitale de la province de Pastaza, entre Baños et les villes amazoniennes de Tena et Macas. Un monument aux peuples indigènes et un musée ethno-archéologique."
         }
       ],
-      "eat": "La yuca, base de l'alimentation en forêt, bouillie ou frite, et les fruits de la région : bananes et fruits du palmier pêche.",
+      "eat": "La yuca, base de l'alimentation en forêt, bouillie ou frite, le maito, poisson cuit en papillote dans des feuilles, et les fruits de la région, comme ceux du palmier pêche.",
       "getAround": "Vol de Quito vers Coca pour Yasuní, ou route depuis Quito pour Cuyabeno, puis bateau jusqu'au lodge.",
       "tip": "Passe par un tour-opérateur : Nueva Loja, porte d'entrée de Cuyabeno, est déconseillée sauf pour un transit organisé vers les parcs."
     }
