@@ -180,32 +180,46 @@
     },
     {
       "slug": "iguacu",
+      "index": true,
       "name": "Les chutes d'Iguaçu",
       "nights": "2 nuits",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "Plus de 250 cascades qui grondent en pleine forêt atlantique, à la frontière de l'Argentine. Franchement, ça laisse sans voix.",
-      "sleep": "À Foz do Iguaçu.",
+      "summary": "Des cascades par centaines qui grondent en pleine forêt, à la frontière entre le Brésil et l'Argentine. Prévois deux jours pour les voir des deux côtés, chacun dans un parc national classé à l'Unesco.",
+      "sleep": "À Foz do Iguaçu, côté brésilien, ou à Puerto Iguazú, côté argentin. Les deux villes ont un aéroport et servent de base pour les deux parcs.",
       "see": [
         {
           "name": "Le côté brésilien",
-          "note": "Pour la vue panoramique sur l'ensemble des chutes, à couper le souffle."
+          "note": "Une passerelle longe le canyon et offre la vue panoramique sur l'ensemble des chutes, avec une avancée jusqu'au pied de la Gorge du Diable."
         },
         {
           "name": "Le côté argentin",
-          "note": "La Gorge du Diable, au plus près. Prends ton passeport."
+          "note": "Un train traverse la forêt du parc, puis un sentier te mène juste au-dessus de la Gorge du Diable, là où passe la frontière."
         },
         {
           "name": "Le parc des oiseaux",
-          "note": "Toucans et aras tout en couleurs, à quelques mètres de toi."
+          "note": "Juste à côté du parc national, des volières où toucans, aras et autres oiseaux de la forêt atlantique passent tout près de toi."
+        },
+        {
+          "name": "Le barrage d'Itaipu",
+          "note": "Sur le fleuve Paraná, entre le Brésil et le Paraguay, cette immense centrale hydroélectrique se visite, tout comme sa réserve biologique."
         }
       ],
-      "hidden": [],
-      "eat": "La churrascaria, des grillades à volonté.",
-      "getAround": "Bus et taxis jusqu'aux parcs.",
-      "tip": "Prévois un poncho : près des chutes, tu es trempé en deux secondes.",
+      "hidden": [
+        {
+          "name": "Le Marco das Três Fronteiras",
+          "note": "Le point où le Brésil, l'Argentine et le Paraguay se rejoignent, là où l'Iguaçu se jette dans le Paraná. Chaque pays y a son propre repère."
+        },
+        {
+          "name": "La cascade du Macuco",
+          "note": "Une autre cascade du parc national côté brésilien, à ajouter à ta visite si tu as du temps après les grandes chutes."
+        }
+      ],
+      "eat": "La churrascaria et son service rodízio : les serveurs passent de table en table et découpent les viandes grillées sur de grandes broches, directement dans ton assiette.",
+      "getAround": "Bus et taxis jusqu'aux parcs depuis Foz do Iguaçu, qui a son aéroport international. Pour le côté argentin, tu passes la frontière : prends ton passeport.",
+      "tip": "Le débit est en général au plus fort de décembre à février, en saison des pluies. Prévois un poncho pour les passerelles proches des chutes.",
       "photo": {
         "src": "/images/destinations/bresil/iguacu.jpg",
         "alt": "Les chutes d'Iguaçu dans la forêt, côté brésilien",
@@ -218,66 +232,89 @@
     },
     {
       "slug": "salvador-bahia",
+      "index": true,
       "name": "Salvador de Bahia",
       "nights": "3 nuits",
       "for": [
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "Le cœur afro-brésilien du pays, entre le Pelourinho coloré, la capoeira et les rythmes de percussions. Laisse-toi porter par sa musique et son énergie.",
-      "sleep": "Près du Pelourinho ou à Barra.",
+      "summary": "La ville où l'héritage africain du Brésil se sent partout, des baianas en blanc qui vendent l'acarajé aux églises baroques du centre historique. Trois jours pour t'imprégner de Bahia, en restant vigilant.",
+      "sleep": "À Barra, quartier de bord de mer près du phare. Le Pelourinho se découvre de jour : France Diplomatie conseille de n'y circuler à pied qu'en journée.",
       "see": [
         {
           "name": "Le Pelourinho",
-          "note": "Le centre historique coloré, classé à l'Unesco."
+          "note": "Le cœur du centre historique classé à l'Unesco, avec ses façades coloniales et ses églises. Parcours-le à pied en journée, en restant dans les zones surveillées."
         },
         {
           "name": "L'église São Francisco",
-          "note": "Un intérieur entièrement couvert d'or, éblouissant."
+          "note": "Dans le Pelourinho, un intérieur baroque couvert de boiseries dorées, et un cloître tapissé d'azulejos bleu et blanc venus du Portugal."
         },
         {
           "name": "L'ascenseur Lacerda",
-          "note": "Il relie la ville haute à la ville basse en un clin d'œil."
+          "note": "Il relie la ville haute à la ville basse depuis le XIXe siècle. En bas, le Mercado Modelo est juste à côté."
+        },
+        {
+          "name": "L'église du Bonfim",
+          "note": "Le sanctuaire des célèbres rubans du Bonfim, porte-bonheur noués au poignet. En janvier, des baianas lavent son parvis à grande eau lors de la Lavagem."
         }
       ],
       "hidden": [
         {
-          "name": "La presqu'île de Maraú ou Boipeba",
-          "note": "Des plages paradisiaques au sud de Salvador, pour finir les pieds dans le sable."
+          "name": "Le fort de Santo Antônio da Barra",
+          "note": "À l'entrée de la baie de Tous-les-Saints, ce fort abrite le phare de Barra, à bandes noires et blanches, et le musée nautique de Bahia."
+        },
+        {
+          "name": "L'île d'Itaparica",
+          "note": "La grande île de la baie de Tous-les-Saints, rejointe en ferry. Le bateau pour piétons part près du Mercado Modelo."
         }
       ],
-      "eat": "L'acarajé (beignet de haricots) et la moqueca (ragoût de poisson au lait de coco).",
-      "getAround": "VTC, surtout le soir.",
-      "tip": "Le soir, reste dans les rues animées du Pelourinho, et rentre en VTC."
+      "eat": "L'acarajé, beignet de haricots frit dans l'huile de dendê et garni de vatapá, vendu par les baianas, et la moqueca baiana, ragoût de poisson au lait de coco et au dendê.",
+      "getAround": "VTC ou taxis de station : dans le Nordeste, France Diplomatie conseille d'éviter de marcher, surtout seul. L'ascenseur Lacerda relie ville haute et ville basse.",
+      "tip": "France Diplomatie signale une forte insécurité dans presque toute la ville : pas de balade le soir au Pelourinho, rentre en VTC et ne reste pas isolé sur les plages."
     },
     {
       "slug": "paraty-ilha-grande",
+      "index": true,
       "name": "Paraty et Ilha Grande",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une petite ville coloniale pavée au bord de la baie d'un côté, une île sans voitures couverte de forêt de l'autre. Le duo parfait pour souffler.",
-      "sleep": "Dans le centre historique de Paraty, puis au village d'Abraão sur l'île.",
+      "summary": "Une ville coloniale pavée au bord de la baie d'un côté, une île sans voitures couverte de forêt de l'autre, réunies dans un même site Unesco. Le duo parfait pour souffler entre Rio et São Paulo.",
+      "sleep": "Dans le centre historique de Paraty, puis à Vila do Abraão, sur Ilha Grande, où se trouvent la plupart des hébergements de l'île.",
       "see": [
         {
           "name": "Le centre historique de Paraty",
-          "note": "Classé à l'Unesco, avec ses rues pavées à parcourir sans te presser."
+          "note": "Classé à l'Unesco et fermé aux voitures, avec ses pavés et ses églises baroques comme Santa Rita. Aux grandes marées de pleine lune, la mer s'invite un moment dans les rues."
         },
         {
           "name": "La plage de Lopes Mendes",
-          "note": "Sur Ilha Grande, on y va à pied ou en bateau. Le chemin fait partie du plaisir."
+          "note": "Sur Ilha Grande, une des randonnées les plus courues de l'île mène à cette plage. Le chemin fait partie du plaisir."
         },
         {
           "name": "Les sorties en bateau",
-          "note": "Entre criques et îlots de la baie, au fil de l'eau."
+          "note": "Autour de Paraty, la baie est semée d'îles et de plages, à découvrir au fil de l'eau."
+        },
+        {
+          "name": "Les sentiers d'Ilha Grande",
+          "note": "Pas de voitures sur l'île : un vaste réseau de sentiers relie ses villages à travers une forêt en grande partie protégée."
         }
       ],
-      "hidden": [],
-      "eat": "La cachaça artisanale de Paraty, à déguster.",
-      "getAround": "Bus depuis Rio, puis bateau pour l'île.",
-      "tip": "Fais les deux d'un coup, sur la route entre Rio et São Paulo.",
+      "hidden": [
+        {
+          "name": "Le Caminho do Ouro",
+          "note": "Le chemin de l'or de l'époque coloniale, dont des tronçons pavés ont été dégagés près de Paraty. Ils se parcourent à pied, au départ de l'église Nossa Senhora da Penha."
+        },
+        {
+          "name": "Dois Rios",
+          "note": "Une randonnée depuis Abraão mène à ce village de bord de plage, où le Museu do Cárcere raconte l'ancien bagne de l'île."
+        }
+      ],
+      "eat": "La cachaça, toujours produite autour de Paraty depuis l'époque coloniale, à déguster avec modération.",
+      "getAround": "Bus climatisés depuis Rio par la route côtière BR-101 jusqu'à Paraty. Pour Ilha Grande, ferry depuis Angra dos Reis jusqu'à Abraão, puis à pied : l'île n'a pas de voitures.",
+      "tip": "Fais les deux d'un coup, sur la route côtière entre Rio et São Paulo. France Diplomatie conseille d'éviter de conduire de nuit sur ces longs trajets.",
       "photo": {
         "src": "/images/destinations/bresil/paraty-ilha-grande.jpg",
         "alt": "L'église Santa Rita et les maisons coloniales au bord de la baie, à Paraty",
@@ -290,6 +327,7 @@
     },
     {
       "slug": "amazonie-manaus",
+      "index": true,
       "name": "L'Amazonie (Manaus, Anavilhanas)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -297,7 +335,7 @@
         "experimentateur"
       ],
       "summary": "Un opéra du temps du caoutchouc au milieu de la forêt, puis deux fleuves qui coulent côte à côte sans se mélanger. Manaus est la porte d'entrée vers l'Amazonie brésilienne, à placer entre deux étapes de plage.",
-      "sleep": "À Manaus pour la ville et l'opéra, puis dans un lodge en forêt, au bord du rio Negro.",
+      "sleep": "À Manaus pour la ville et l'opéra, puis dans un lodge au bord du rio Negro, loin des zones frontalières déconseillées par France Diplomatie.",
       "see": [
         {
           "name": "Le Teatro Amazonas",
@@ -310,12 +348,20 @@
         {
           "name": "Le parc national d'Anavilhanas",
           "note": "Un immense archipel fluvial sur le rio Negro, avec des centaines d'îles. Jaguars, loutres géantes, lamantins et dauphins de l'Amazone y sont protégés."
+        },
+        {
+          "name": "Le Museu da Amazônia",
+          "note": "Dans la réserve forestière Adolpho Ducke, à Manaus, une haute tour d'observation domine la forêt. Les visites au lever ou au coucher du soleil se réservent."
         }
       ],
       "hidden": [
         {
           "name": "Le marché Adolpho Lisboa",
-          "note": "Le marché municipal de Manaus, au bord du fleuve, pour les poissons et les fruits de l'Amazonie."
+          "note": "Le plus ancien marché de Manaus, inspiré des Halles de Paris, pour les fruits, les légumes et surtout les poissons de l'Amazonie."
+        },
+        {
+          "name": "Le Palácio Rio Negro",
+          "note": "L'ancienne demeure d'un riche marchand de caoutchouc allemand, devenue centre culturel : concerts, expositions et spectacles dans un palais de style éclectique."
         }
       ],
       "eat": "Le tacacá, une soupe brûlante au tucupi, un bouillon de manioc, avec du jambu et des crevettes séchées, servie dans une calebasse.",
@@ -324,18 +370,19 @@
     },
     {
       "slug": "pantanal-bonito",
+      "index": true,
       "name": "Le Pantanal et Bonito",
       "nights": "4 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Une immense plaine inondable où caïmans, capybaras et aras hyacinthe se montrent sans se cacher. Ajoute les rivières transparentes de Bonito, et tu tiens le grand safari du Brésil.",
-      "sleep": "Dans une fazenda ou un lodge du Pantanal pour la faune, puis à Bonito pour les rivières.",
+      "summary": "Une immense plaine inondable où abondent caïmans et capybaras, et où vole l'ara hyacinthe. Ajoute les rivières transparentes de Bonito, et tu tiens le grand safari du Brésil.",
+      "sleep": "Dans un écolodge du Pantanal pour la faune, puis à Bonito pour les rivières et les grottes.",
       "see": [
         {
           "name": "La faune du Pantanal",
-          "note": "Plus grande zone humide tropicale du monde, classée par l'UNESCO côté brésilien. Caïmans, capybaras, aras hyacinthe, et avec de la chance un jaguar."
+          "note": "Une immense zone humide classée à l'Unesco côté brésilien. Caïmans, capybaras, aras hyacinthe, jabirus, et avec de la chance un jaguar."
         },
         {
           "name": "Le Rio da Prata",
@@ -343,21 +390,30 @@
         },
         {
           "name": "La Gruta do Lago Azul",
-          "note": "Une grotte près de Bonito : on descend les marches jusqu'à un lac d'un bleu intense."
+          "note": "Une grotte inondée près de Bonito : on y descend jusqu'à un lac souterrain d'un bleu intense, qui lui donne son nom."
+        },
+        {
+          "name": "L'Abismo Anhumas",
+          "note": "Près de Bonito, une descente en rappel dans une cavité jusqu'à un lac souterrain, à explorer en masque et tuba ou en plongée."
         }
       ],
       "hidden": [
         {
           "name": "La Transpantaneira",
           "note": "Au nord, une piste qui part de Poconé et traverse le Pantanal sur des ponts de bois. On y observe la faune, surtout en saison sèche."
+        },
+        {
+          "name": "Le Buraco das Araras",
+          "note": "À Jardim, non loin de Bonito, une immense doline où vivent des aras rouges et verts. Un court sentier mène à deux points d'observation."
         }
       ],
-      "eat": "Les poissons de rivière du Pantanal, grillés ou en ragoût, et le tacacá si tu passes par le nord du pays.",
+      "eat": "Le pintado et le pacu, poissons de rivière servis en ragoût ou grillés, la sopa paraguaia, gâteau salé au maïs et au fromage, et le tereré, maté servi à l'eau glacée.",
       "getAround": "Vol vers Campo Grande, puis route vers Bonito et le Pantanal sud. Pour la Transpantaneira, vol vers Cuiabá. À Bonito, les sorties se réservent via une agence avec un guide agréé.",
-      "tip": "Les pluies tombent surtout de novembre à mars, quand la plaine est inondée. En saison sèche, attention aux incendies, nombreux dans le Pantanal."
+      "tip": "De mai à octobre, en saison sèche, France Diplomatie signale des incendies dans le Pantanal. Les zones frontalières, elles, sont déconseillées."
     },
     {
       "slug": "lencois-maranhenses",
+      "index": true,
       "name": "Les Lençóis Maranhenses (São Luís, Barreirinhas)",
       "nights": "3 nuits",
       "for": [
@@ -365,33 +421,42 @@
         "souvenirs"
       ],
       "summary": "Des dunes blanches à perte de vue et, entre elles, des lagunes d'eau de pluie où l'on se baigne. Un paysage inscrit à l'Unesco, à rejoindre depuis São Luís pour un détour hors du commun dans le Nordeste.",
-      "sleep": "À Barreirinhas, la base la mieux équipée, ou à Atins, entre la rivière Preguiças et la mer, pour plus de calme. Une nuit à São Luís pour sa vieille ville.",
+      "sleep": "À Barreirinhas, point de départ de la plupart des excursions, ou à Atins, village de pêcheurs à l'embouchure du Preguiças. Une nuit à São Luís pour sa vieille ville.",
       "see": [
         {
           "name": "Les lagunes entre les dunes",
-          "note": "Les pluies remplissent les creux entre les dunes de lagunes d'eau douce, qui se vident peu à peu à la saison sèche. Plonger dans l'une d'elles, au milieu du sable, reste un souvenir à part."
+          "note": "De janvier à juin, les pluies remplissent les creux entre les dunes de lagunes d'eau douce, qui s'évaporent à la saison sèche. Plonger dans l'une d'elles reste un souvenir à part."
         },
         {
           "name": "La Lagoa Azul et la Lagoa Bonita",
-          "note": "Les deux circuits les plus courus depuis Barreirinhas. Pour la Lagoa Bonita, il faut d'abord grimper une grande dune avant de découvrir l'eau."
+          "note": "Les deux lagunes les plus connues des Lençóis, à rejoindre en excursion depuis Barreirinhas."
         },
         {
           "name": "Le centre historique de São Luís",
           "note": "Classé à l'Unesco, il est connu pour ses façades couvertes d'azulejos. La ville, fondée par des Français, se dit aussi capitale brésilienne du reggae."
+        },
+        {
+          "name": "La descente du rio Preguiças",
+          "note": "Depuis Barreirinhas, des bateaux descendent la rivière jusqu'à la mer, par Vassouras et ses petites dunes, puis Mandacaru, au pied de son phare."
         }
       ],
       "hidden": [
         {
           "name": "Atins",
-          "note": "Un village posé entre la rivière Preguiças et l'océan, au bord des dunes. Son vent fort attire les kitesurfeurs."
+          "note": "Un village de pêcheurs à l'embouchure du Preguiças, vu comme une porte d'entrée du parc. On le rejoint en bateau ou en 4x4 depuis Barreirinhas."
+        },
+        {
+          "name": "Alcântara",
+          "note": "En face de São Luís, de l'autre côté de la baie, une ancienne ville coloniale aux églises, demeures et ruines des XVIIIe et XIXe siècles. On y va en ferry."
         }
       ],
       "eat": "L'arroz de cuxá, le riz du Maranhão servi avec une sauce aux feuilles de vinagreira (oseille de Guinée), au sésame et aux crevettes séchées.",
-      "getAround": "Par la route depuis São Luís jusqu'à Barreirinhas. Les excursions vers les lagunes partent de là, en 4x4 avec un guide, et se finissent à pied dans les dunes.",
-      "tip": "Viens pendant ou juste après la saison des pluies, quand les lagunes sont pleines : en fin de saison sèche, beaucoup se sont vidées."
+      "getAround": "Par la route depuis São Luís jusqu'à Barreirinhas, d'où partent la plupart des excursions dans le parc. Atins se rejoint en bateau ou en 4x4.",
+      "tip": "Viens de janvier à juin, quand les pluies remplissent les lagunes, ou juste après : à la saison sèche, elles s'évaporent vite."
     },
     {
       "slug": "fernando-de-noronha",
+      "index": true,
       "name": "Fernando de Noronha",
       "nights": "3 à 4 nuits",
       "for": [
@@ -412,12 +477,20 @@
         {
           "name": "La plongée",
           "note": "L'eau chaude permet de plonger sans combinaison. Tortues marines, requins citrons et bancs de poissons peuvent croiser ta route."
+        },
+        {
+          "name": "Le Morro Dois Irmãos",
+          "note": "Deux pitons rocheux jaillis de la mer, une silhouette bien connue de l'archipel."
         }
       ],
       "hidden": [
         {
           "name": "La plage du Leão",
-          "note": "Sur la façade de l'île tournée vers le large, comme les plages du Sueste et d'Atalaia. L'autre visage de Noronha, à découvrir après les baies."
+          "note": "Sur la façade de l'île tournée vers le large, l'une des trois seules plages de ce côté, avec Sueste et Atalaia. Les tortues vertes viennent pondre sur l'île."
+        },
+        {
+          "name": "Vila dos Remédios",
+          "note": "Le village de l'île, dominé par le fort Nossa Senhora dos Remédios, pour une balade côté histoire après les plages."
         }
       ],
       "eat": "Le bolo de rolo, un fin gâteau roulé fourré à la pâte de goyave, spécialité du Pernambouc, l'État dont dépend l'archipel.",
@@ -426,6 +499,7 @@
     },
     {
       "slug": "sao-paulo",
+      "index": true,
       "name": "São Paulo",
       "nights": "2 à 3 nuits",
       "for": [
@@ -446,17 +520,25 @@
         {
           "name": "Le Mercado Municipal",
           "note": "La grande halle du centre historique, avec ses vitraux qui racontent la production agricole autour de São Paulo. Fruits, épices, viandes : viens-y le ventre vide."
+        },
+        {
+          "name": "La Pinacoteca",
+          "note": "Le plus ancien musée d'art de la ville, consacré à l'art brésilien, au bord du jardin da Luz, dans un bâtiment rénové par Paulo Mendes da Rocha. Vas-y de jour."
         }
       ],
       "hidden": [
         {
           "name": "Liberdade",
           "note": "Le quartier japonais historique, marqué par un grand torii rouge. Le week-end, sa place s'anime d'un marché d'artisanat."
+        },
+        {
+          "name": "Le musée de l'Ipiranga",
+          "note": "Près du ruisseau où Pierre Ier aurait proclamé l'indépendance, ce musée rouvert après de longs travaux expose le tableau Indépendance ou la mort."
         }
       ],
-      "eat": "Le pastel de feira, chausson frit des marchés, la coxinha, croquette au poulet, et le bauru, un sandwich chaud au fromage fondu.",
+      "eat": "Le pastel, chausson frit vendu sur les marchés en plein air, la coxinha, croquette au poulet en forme de goutte, et le bauru, sandwich chaud au fromage fondu et au rosbif.",
       "getAround": "Le métro dessert les quartiers centraux. Le soir, préfère un VTC.",
-      "tip": "Évite le centre historique le soir et garde ton téléphone à l'abri sur l'avenue Paulista, où les vols à la tire sont fréquents."
+      "tip": "Évite le centre historique le soir et Vila Madalena la nuit en fin de semaine. Sur l'avenue Paulista, garde ton téléphone à l'abri des vols à la tire."
     }
   ],
   "itineraries": [

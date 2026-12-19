@@ -125,6 +125,7 @@
   "cities": [
     {
       "slug": "bandar-seri-begawan",
+      "index": true,
       "name": "Bandar Seri Begawan",
       "nights": "2 nuits",
       "for": [
@@ -132,30 +133,38 @@
         "technofluenceur"
       ],
       "summary": "Des dômes dorés qui se reflètent dans l'eau et un village entier posé sur pilotis, que tu explores en bateau-taxi. Une capitale pleine de charme pour entrer dans le pays.",
-      "sleep": "Dans le centre, idéal pour rayonner.",
+      "sleep": "Dans le centre-ville, près du fleuve Brunei : la mosquée Omar Ali Saifuddien, le musée des Regalia et les bateaux-taxis pour Kampong Ayer sont tout près.",
       "see": [
         {
           "name": "La mosquée Omar Ali Saifuddien",
-          "note": "Son dôme doré se reflète au bord d'un lagon, une image si belle qu'elle est devenue la carte postale du pays."
+          "note": "Son dôme doré domine un lagon artificiel où flotte la réplique d'une barge royale du XVIe siècle. Une image devenue la carte postale du pays."
         },
         {
           "name": "Kampong Ayer",
-          "note": "Le village sur pilotis, que tu rejoins en bateau-taxi en glissant sur l'eau."
+          "note": "Le village sur pilotis du fleuve Brunei, avec ses maisons de bois reliées par des passerelles. Tu le rejoins en bateau-taxi, et une galerie culturelle raconte son histoire."
         },
         {
           "name": "La mosquée Jame' Asr Hassanil Bolkiah",
-          "note": "La plus grande mosquée du pays, à admirer sans te presser."
+          "note": "L'autre mosquée nationale, à Kiarong, qui porte le nom du sultan actuel, avec ses dômes dorés et ses quatre minarets."
+        },
+        {
+          "name": "Le musée des Regalia royales",
+          "note": "En plein centre, les objets du couronnement de 1968, couronnes, armes d'apparat et chars royaux, dans un bâtiment lié au jubilé d'argent du sultan."
         }
       ],
       "hidden": [
         {
           "name": "Le marché de nuit de Gadong",
-          "note": "Le soir, faufile-toi entre les étals pour goûter les spécialités locales."
+          "note": "Le soir, faufile-toi entre les étals pour goûter roti john, ambuyat ou satay."
+        },
+        {
+          "name": "Le parc de Tasek Lama",
+          "note": "Un coin de verdure en pleine ville, avec une cascade et des sentiers qui grimpent vers une tour d'observation. Les amateurs d'oiseaux l'adorent."
         }
       ],
-      "eat": "L'ambuyat, le plat traditionnel à base de sagou, à goûter au moins une fois.",
-      "getAround": "Bateau-taxi et taxi.",
-      "tip": "Pour visiter les mosquées, couvre bras et jambes.",
+      "eat": "L'ambuyat, plat national à base d'amidon de sagou, que tu enroules sur des baguettes de bambou avant de le tremper dans une sauce, par exemple au durian fermenté ou à la mangue sauvage.",
+      "getAround": "Bateaux-taxis sur le fleuve Brunei pour Kampong Ayer, taxis, et un réseau de bus qui dessert la ville et ses environs.",
+      "tip": "Privilégie des vêtements amples et couvrants. Pendant le ramadan, manger, boire ou fumer en public est interdit, et boire de l'alcool en public est lourdement puni.",
       "photo": {
         "src": "/images/destinations/brunei/bandar-seri-begawan.jpg",
         "alt": "La mosquée Omar Ali Saifuddien et sa barque royale de pierre, à Bandar Seri Begawan",
@@ -168,37 +177,46 @@
     },
     {
       "slug": "ulu-temburong",
+      "index": true,
       "name": "Le parc national d'Ulu Temburong",
       "nights": "1 à 2 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Une forêt tropicale primaire que tu survoles sur une passerelle perchée au-dessus de la canopée. Une vraie parenthèse d'aventure, que tu rejoins par la route puis en pirogue depuis la capitale.",
-      "sleep": "En lodge, au cœur de la forêt, avec ses bruits pour seule musique la nuit.",
+      "summary": "Une forêt tropicale primaire que tu survoles sur une passerelle perchée au-dessus de la canopée. Le premier parc national du pays, à rejoindre par la route puis en pirogue depuis la capitale.",
+      "sleep": "Dans un lodge du district de Temburong, en formule réservée avec ta sortie, ou à Bandar Seri Begawan, désormais reliée au district par un pont.",
       "see": [
         {
           "name": "La passerelle de la canopée",
-          "note": "La forêt vue d'en haut, à perte de vue sous tes pieds. De quoi avoir un peu le vertige."
+          "note": "Hissée au-dessus des plus hauts arbres, elle te met la forêt de Bornéo à perte de vue sous les pieds. De quoi avoir un peu le vertige."
         },
         {
           "name": "La remontée de la rivière",
-          "note": "Tu remontes la rivière en pirogue, la forêt de chaque côté."
+          "note": "Depuis Batang Duri, des bateliers iban te font remonter la rivière Temburong en pirogue, la forêt de chaque côté."
         },
         {
           "name": "Les sentiers de la forêt",
-          "note": "Tu les parcours avec un guide, au cœur de la forêt."
+          "note": "Un réseau de passerelles, de ponts et d'escaliers parcourt le parc, avec des panneaux d'explication. Pars avec un guide."
+        },
+        {
+          "name": "La faune du parc",
+          "note": "Calaos, gibbons, loutres sur la rivière Temburong et papillons comme l'ornithoptère de Rajah Brooke : garde l'œil ouvert."
         }
       ],
       "hidden": [
         {
-          "name": "La baignade en rivière",
-          "note": "Le petit plaisir du retour de randonnée : une baignade fraîche dans la rivière."
+          "name": "Bukit Patoi",
+          "note": "Dans l'est du district, une passerelle en bois grimpe jusqu'au sommet d'une colline, avec vue sur le bassin de Lawas."
+        },
+        {
+          "name": "L'île de Selirong",
+          "note": "Une île couverte de mangrove, accessible seulement en bateau rapide depuis la capitale. Une passerelle et une tour d'observation pour guetter les nasiques."
         }
       ],
-      "eat": "Les repas du lodge, pris en pleine forêt.",
-      "getAround": "Route depuis la capitale, puis pirogue ; le parc se visite avec un opérateur.",
-      "tip": "Réserve ta visite à l'avance : on n'y entre qu'avec un guide.",
+      "eat": "Le nasi katok, riz nature servi avec du poulet frit et du sambal, emballé dans du papier brun : le repas brunéien simple à emporter avant de partir en forêt.",
+      "getAround": "Par la route depuis la capitale grâce au pont qui traverse la baie de Brunei, jusqu'à Bangar puis Batang Duri, et enfin en pirogue sur la rivière Temburong.",
+      "tip": "France Diplomatie recommande un guide officiel pour la jungle de Bornéo : réserve ta sortie à l'avance auprès d'un opérateur.",
       "photo": {
         "src": "/images/destinations/brunei/ulu-temburong.jpg",
         "alt": "La passerelle de la canopée au-dessus de la forêt tropicale d'Ulu Temburong",
