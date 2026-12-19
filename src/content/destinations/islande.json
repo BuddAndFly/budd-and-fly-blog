@@ -154,6 +154,7 @@
   "cities": [
     {
       "slug": "reykjavik",
+      "index": true,
       "name": "Reykjavik",
       "nights": "2 nuits",
       "for": [
@@ -162,33 +163,42 @@
       ],
       "summary": "Une petite capitale colorée et créative, aux toits bariolés vus depuis le clocher de la Hallgrímskirkja. C'est d'ici que partent tous les road trips : prends-y tes marques avant la grande aventure.",
       "story": [
-        "Petite capitale colorée et créative, Reykjavik est le point de départ de tous les road trips : prends-y tes marques avant la grande aventure. Commence par l'église Hallgrímskirkja et monte dans sa tour pour contempler la mosaïque des toits colorés à tes pieds. Sur le port, Harpa, la salle de concert aux façades de verre, scintille.",
-        "Puis fais comme les Islandais : direction les piscines municipales, pour un bain chaud en plein air. Un pur bonheur. Le soir, à deux pas de la ville, le phare de Grótta est un spot à aurores. Lève les yeux et croise les doigts."
+        "Pour démarrer, une petite capitale colorée et créative, d'où partent tous les road trips. Grimpe d'abord sur la colline de Skólavörðuholt : la Hallgrímskirkja, église inspirée des orgues basaltiques, cache dans sa tour un ascenseur qui te hisse face aux toits de la ville et aux montagnes. Descends ensuite vers le port, où Harpa, la salle de concert, habille sa façade de verre coloré comme un paysage de basalte.",
+        "Le long de la Sæbraut, au bord de l'eau, le Sólfar de Jón Gunnar Árnason dresse sa coque d'acier, un bateau de rêve en ode au soleil. Puis fais comme les Islandais et file aux piscines municipales, pour un bain chaud en plein air. Une règle à ne pas oublier : douche complète, sans maillot, avant d'entrer dans l'eau.",
+        "Pour souffler, prends le ferry jusqu'à l'île de Viðey, juste au large : des sentiers, des macareux sur la côte, les colonnes de basalte de Richard Serra et la tour de lumière Imagine Peace de Yoko Ono. Le soir, au bout de Seltjarnarnes, le phare de Grótta se dresse sur une île reliée à la terre à marée basse. Loin des lumières, c'est un spot à aurores, mais l'îlot est fermé aux visiteurs du 1er mai au 15 juillet, le temps de la nidification."
       ],
-      "sleep": "Dans le centre, autour de Laugavegur : tout se fait à pied.",
+      "sleep": "Dans le centre, autour de Laugavegur et du vieux port : tout se fait à pied, de la Hallgrímskirkja à Harpa.",
       "see": [
         {
           "name": "L'église Hallgrímskirkja",
-          "note": "Monte dans sa tour et contemple la mosaïque des toits colorés à tes pieds."
+          "note": "Sur la colline de Skólavörðuholt, une église inspirée des orgues basaltiques. Un ascenseur monte dans sa tour, face aux toits de la ville et aux montagnes."
         },
         {
           "name": "Harpa",
-          "note": "La salle de concert aux façades de verre, qui scintille sur le port."
+          "note": "La salle de concert du port, dont la façade de verre coloré s'inspire des paysages de basalte islandais. On y entre aussi pour flâner."
         },
         {
           "name": "Les piscines municipales",
-          "note": "Fais comme les Islandais : un bain chaud en plein air, pour quelques euros. Un pur bonheur."
+          "note": "Fais comme les Islandais : un bain chaud en plein air. Règle stricte, douche complète sans maillot avant d'entrer dans l'eau."
+        },
+        {
+          "name": "Le Sólfar (Sun Voyager)",
+          "note": "Le long de la Sæbraut, au bord de la mer, la sculpture d'acier de Jón Gunnar Árnason : un bateau de rêve, en ode au soleil."
         }
       ],
       "hidden": [
         {
           "name": "Le phare de Grótta",
-          "note": "Un spot à aurores, à deux pas de la ville. Lève les yeux et croise les doigts."
+          "note": "Au bout de Seltjarnarnes, un phare sur une île reliée à la terre à marée basse. Un spot à aurores loin des lumières ; l'îlot est fermé du 1er mai au 15 juillet, pour les oiseaux."
+        },
+        {
+          "name": "L'île de Viðey",
+          "note": "Juste au large, en ferry : des sentiers, des macareux sur la côte, les colonnes de basalte de Richard Serra et la tour de lumière Imagine Peace de Yoko Ono."
         }
       ],
-      "eat": "Le hot-dog islandais, la soupe d'agneau qui réchauffe et le skyr.",
-      "getAround": "À pied ; bus Flybus depuis l'aéroport de Keflavík (45 minutes).",
-      "tip": "Garde ta dernière nuit à Reykjavik : les vols tôt le matin sont fréquents, et l'aéroport est loin.",
+      "eat": "Le hot-dog islandais, au mélange d'agneau, de porc et de bœuf, servi avec oignons crus et frits, moutarde douce et rémoulade. Et le skyr, fromage frais qui se mange à la cuillère.",
+      "getAround": "À pied dans le centre. L'aéroport de Keflavík est à une cinquantaine de kilomètres : navettes express vers le centre, ou bus public (ligne 55) jusqu'à la gare routière BSÍ.",
+      "tip": "L'aéroport de Keflavík est à une cinquantaine de kilomètres : pour un vol tôt le matin, dors à Reykjavik la veille et prévois le trajet.",
       "photo": {
         "src": "/images/destinations/islande/reykjavik.jpg",
         "alt": "Reykjavik vue du clocher de la Hallgrímskirkja",
@@ -201,6 +211,7 @@
     },
     {
       "slug": "cercle-d-or",
+      "index": true,
       "name": "Le Cercle d'or",
       "nights": "1 nuit",
       "for": [
@@ -208,37 +219,42 @@
       ],
       "summary": "Le circuit le plus célèbre du pays : une faille entre deux plaques tectoniques, un geyser qui jaillit et une cascade spectaculaire. Tout ça dans la même journée, la nature islandaise en version concentrée.",
       "story": [
-        "Le circuit le plus célèbre du pays tient en une journée. À Þingvellir, tu marches dans la faille entre les plaques américaine et eurasienne, sur le site du premier parlement. Puis Geysir et Strokkur : ce dernier jaillit toutes les 5 à 10 minutes dans un nuage de vapeur, alors prépare ton appareil. Gullfoss, la « chute d'or », dégringole ensuite en deux paliers. Avec un arc-en-ciel, c'est le jackpot.",
-        "Pour sortir du circuit classique, Silfra te propose la plongée ou le snorkeling dans l'eau glaciale et cristalline de la faille. Frissons garantis. Et le cratère de Kerið cache un lac bleu au fond d'un cratère rouge, un contraste de couleurs saisissant."
+        "Le circuit le plus célèbre du pays tient en une journée. Commence par Þingvellir, parc national classé à l'Unesco : tu y marches entre les plaques nord-américaine et eurasienne, là où l'Althing, le premier parlement islandais, s'est réuni à partir de 930. Cap ensuite sur Geysir et Strokkur. Le Grand Geysir, qui a donné son nom à tous les geysers, ne jaillit plus que rarement, mais Strokkur s'élance toutes les 6 à 10 minutes. Prépare ton appareil.",
+        "Gullfoss, la « chute d'or », t'attend plus loin : la Hvítá dévale un escalier de roche puis plonge en deux paliers dans une gorge étroite. Ça gronde, et ça mouille. Fais aussi une halte à Skálholt, l'un des deux sièges épiscopaux d'Islande pendant des siècles, grand centre religieux et culturel dont la cathédrale accueille aujourd'hui des concerts.",
+        "Pour sortir du circuit classique, Silfra te propose une plongée ou du snorkeling, en combinaison étanche, dans une faille remplie d'eau glaciale et limpide au bord du lac de Þingvellir. Et le cratère de Kerið cache un lac couleur aigue-marine. Une de ses parois, en pente douce et couverte de mousse, se descend facilement. Le site est privé, et l'entrée payante."
       ],
-      "sleep": "Dans une guesthouse de la région, pour visiter avant les cars d'excursion.",
+      "sleep": "Dans une guesthouse ou une ferme de la région, entre Þingvellir et Gullfoss, pour commencer les visites avant les excursions parties de Reykjavik.",
       "see": [
         {
           "name": "Þingvellir",
-          "note": "Marche dans la faille entre les plaques américaine et eurasienne, sur le site du premier parlement."
+          "note": "Dans ce parc national classé à l'Unesco, marche entre les plaques nord-américaine et eurasienne, là où s'est réuni l'Althing, le premier parlement islandais, à partir de 930."
         },
         {
           "name": "Geysir et Strokkur",
-          "note": "Strokkur jaillit toutes les 5 à 10 minutes dans un nuage de vapeur. Prépare ton appareil."
+          "note": "Le Grand Geysir, qui a donné son nom à tous les geysers, ne jaillit plus que rarement. Son voisin Strokkur, lui, s'élance toutes les 6 à 10 minutes : prépare ton appareil."
         },
         {
           "name": "Gullfoss",
-          "note": "La « chute d'or », qui dégringole en deux paliers. Avec un arc-en-ciel, c'est le jackpot."
+          "note": "La « chute d'or » : la Hvítá dévale un escalier de roche puis plonge en deux paliers dans une gorge étroite. Ça gronde, et ça mouille."
+        },
+        {
+          "name": "Skálholt",
+          "note": "Pendant des siècles l'un des deux sièges épiscopaux d'Islande, et un grand centre religieux et culturel. Sa cathédrale accueille aujourd'hui des concerts."
         }
       ],
       "hidden": [
         {
           "name": "Silfra",
-          "note": "Plongée ou snorkeling dans l'eau glaciale et cristalline de la faille. Frissons garantis."
+          "note": "Une faille remplie d'une eau glaciale et limpide, au bord du lac de Þingvellir. On y plonge ou on y fait du snorkeling, en combinaison étanche."
         },
         {
           "name": "Le cratère de Kerið",
-          "note": "Un lac bleu au fond d'un cratère rouge : un contraste de couleurs saisissant."
+          "note": "Un lac couleur aigue-marine au fond d'un cratère volcanique. Une paroi en pente douce, couverte de mousse, se descend facilement. Site privé, entrée payante."
         }
       ],
-      "eat": "Les fermes-restaurants de la région, avec leurs tomates de serre géothermique.",
-      "getAround": "En voiture, depuis Reykjavik. Faisable en une journée.",
-      "tip": "Commence par Þingvellir très tôt le matin : tu auras le site presque pour toi.",
+      "eat": "Les tomates et légumes des serres chauffées à l'eau des sources chaudes, à Hveragerði notamment. Et l'agneau islandais, fierté de la cuisine locale.",
+      "getAround": "En voiture depuis Reykjavik, en boucle sur une journée. Sinon, en excursion en car ou en minibus depuis la capitale.",
+      "tip": "Commence par Þingvellir tôt le matin, avant l'arrivée des excursions parties de Reykjavik. À Silfra, plongée et snorkeling se font avec un prestataire encadré.",
       "photo": {
         "src": "/images/destinations/islande/cercle-d-or.jpg",
         "alt": "La cascade de Gullfoss et son arc-en-ciel",
@@ -251,6 +267,7 @@
     },
     {
       "slug": "cote-sud",
+      "index": true,
       "name": "La côte sud (Vík)",
       "nights": "2 nuits",
       "for": [
@@ -259,33 +276,42 @@
       ],
       "summary": "Des cascades, des plages de sable noir et des glaciers, tout le long de la route 1. Une succession de paysages grandioses qui donne envie de s'arrêter tous les kilomètres.",
       "story": [
-        "Tout le long de la route 1, les paysages s'enchaînent au point de donner envie de s'arrêter tous les kilomètres. Seljalandsfoss et Skógafoss ouvrent le bal : deux cascades, et derrière la première, tu peux passer sous le rideau d'eau. Plus loin, la plage de Reynisfjara aligne orgues basaltiques et sable noir, superbes au lever du soleil. Reste bien loin des vagues.",
-        "Au glacier de Sólheimajökull, une randonnée avec un guide équipé te fait sentir la glace sous tes pas. Et pour un détour, le canyon de Fjaðrárgljúfur, vert et sinueux, est d'une beauté presque irréelle. Il est parfois fermé pour protéger la végétation."
+        "Ici, les paysages s'enchaînent au point de donner envie de s'arrêter tous les kilomètres. Seljalandsfoss et Skógafoss ouvrent le bal, au bord de la route 1. Derrière la première, tu passes sous le rideau d'eau. Devant la seconde, un arc-en-ciel se forme souvent par beau temps, et un escalier grimpe jusqu'au sommet. Au village de Skógar, le musée d'art populaire, Skógasafn, et un musée des transports en Islande offrent une pause culturelle entre deux cascades.",
+        "Près de Vík, Dyrhólaey, promontoire coiffé d'un phare, plante une immense arche de lave dans la mer, et des macareux nichent sur ses falaises en été. Juste à côté, la plage de Reynisfjara aligne sable noir, orgues basaltiques et aiguilles de Reynisdrangar. Des vagues traîtresses y surgissent sans prévenir : reste loin de l'eau et respecte les alertes. Au glacier de Sólheimajökull, langue du Mýrdalsjökull entre les volcans Katla et Eyjafjallajökull, avance avec un guide équipé, et renseigne-toi sur les conditions, car il fond vite.",
+        "Pour un détour, le canyon de Fjaðrárgljúfur, près de Kirkjubæjarklaustur, déroule ses parois abruptes où serpente la Fjaðrá. Il a déjà été fermé pour protéger le site de l'afflux de visiteurs, alors respecte les sentiers."
       ],
-      "sleep": "Autour de Vík ou de Skógar.",
+      "sleep": "Autour de Vík, ou à Skógar, le petit village au pied de la cascade de Skógafoss.",
       "see": [
         {
           "name": "Seljalandsfoss et Skógafoss",
-          "note": "Deux cascades, et derrière la première, tu peux passer sous le rideau d'eau."
+          "note": "Deux chutes au bord de la route 1. Derrière Seljalandsfoss, on passe sous le rideau d'eau ; à Skógafoss, un arc-en-ciel se forme souvent par beau temps, et un escalier grimpe au sommet."
         },
         {
           "name": "La plage de Reynisfjara",
-          "note": "Des orgues basaltiques et du sable noir, superbes au lever du soleil. Reste bien loin des vagues."
+          "note": "Sable noir, orgues basaltiques et aiguilles de Reynisdrangar, près de Vík. Des vagues traîtresses surgissent sans prévenir : reste loin de l'eau et respecte les alertes."
         },
         {
           "name": "Le glacier de Sólheimajökull",
-          "note": "Une randonnée sur la glace, avec un guide équipé, pour sentir le glacier sous tes pas."
+          "note": "Une langue du Mýrdalsjökull, entre les volcans Katla et Eyjafjallajökull, à parcourir avec un guide équipé. Il fond vite : renseigne-toi sur les conditions."
+        },
+        {
+          "name": "Dyrhólaey",
+          "note": "Un promontoire près de Vík, coiffé d'un phare, avec une immense arche de lave plantée dans la mer. En été, des macareux nichent sur ses falaises."
         }
       ],
       "hidden": [
         {
           "name": "Le canyon de Fjaðrárgljúfur",
-          "note": "Un canyon vert et sinueux, d'une beauté presque irréelle. Il est parfois fermé pour protéger la végétation."
+          "note": "Un canyon aux parois abruptes où serpente la Fjaðrá, près de Kirkjubæjarklaustur. Il a déjà été fermé pour protéger le site de l'afflux de visiteurs."
+        },
+        {
+          "name": "Le musée de Skógar",
+          "note": "Au village de Skógar, un musée d'art populaire, Skógasafn, et un musée consacré aux transports en Islande. Une pause culturelle entre deux cascades."
         }
       ],
-      "eat": "Dans les rares restaurants de Vík ; prévois des courses.",
-      "getAround": "En voiture par la route 1, très fréquentée en été.",
-      "tip": "Ne pars jamais en solo sur un glacier : les crevasses ne se voient pas.",
+      "eat": "L'agneau et le poisson, piliers de la cuisine islandaise, à Vík ou à Skógar. Entre les villages, les arrêts sont espacés : prévois des courses.",
+      "getAround": "En voiture par la route 1, de Seljalandsfoss à Vík puis vers Kirkjubæjarklaustur. Elle est très fréquentée en été, et peut fermer en quelques heures par mauvais temps.",
+      "tip": "Ne pars jamais en solo sur un glacier : les crevasses ne se voient pas. À Reynisfjara, ne tourne jamais le dos aux vagues.",
       "photo": {
         "src": "/images/destinations/islande/cote-sud.jpg",
         "alt": "Lever du soleil sur la plage noire de Reynisfjara",
@@ -298,6 +324,7 @@
     },
     {
       "slug": "jokulsarlon",
+      "index": true,
       "name": "Jökulsárlón et le Vatnajökull",
       "nights": "1 à 2 nuits",
       "for": [
@@ -306,33 +333,42 @@
       ],
       "summary": "Un lagon glaciaire où dérivent des icebergs, et la plage de diamants où ils viennent s'échouer sur le sable noir. On en reste bouche bée, longtemps.",
       "story": [
-        "On en reste bouche bée, longtemps. Sur le lagon de Jökulsárlón, des icebergs dérivent en silence, et des phoques s'y montrent. En été, on s'en approche en bateau. Juste à côté, sur la plage de diamants, les blocs de glace viennent s'échouer et scintiller sur le sable noir, à voir au lever du soleil.",
-        "Pour te dégourdir les jambes, Skaftafell propose des randonnées vers le glacier et la cascade de Svartifoss. Et si tu cherches le calme, le lagon voisin de Fjallsárlón, plus petit, est aussi plus tranquille. Tu y entendras presque la glace craquer."
+        "On en reste bouche bée, longtemps. Au pied du glacier Breiðamerkurjökull, le lagon de Jökulsárlón voit dériver des icebergs bleutés, et des phoques se reposent sur la glace. Bateaux et kayaks permettent de s'en approcher. À la sortie du lagon, les blocs de glace roulent jusqu'à la mer puis s'échouent sur le sable noir de la plage de diamants, de son vrai nom Eystri-Fellsfjara.",
+        "Pour te dégourdir les jambes, Skaftafell, dans le parc national du Vatnajökull, multiplie les sentiers de randonnée, dont celui de la cascade de Svartifoss, encadrée de colonnes de basalte noir. À l'est, Höfn, port de pêche sur une presqu'île face au Vatnajökull, fait du homard son roi, avec une fête qui lui est consacrée chaque été.",
+        "Si tu cherches plus petit, le lagon voisin de Fjallsárlón voit le glacier Fjallsjökull plonger dans l'eau, sous le volcan Öræfajökull. En été, gare aux labbes qui nichent au sol sur ses rives. Près de Höfn, le cap de Stokksnes s'avance au pied de la montagne de Vestrahorn, en bord de mer, avec une station radar à sa pointe."
       ],
-      "sleep": "À Höfn ou dans les fermes autour de Skaftafell.",
+      "sleep": "À Höfn, le port de la région, ou dans les fermes autour de Skaftafell, qui vivent aujourd'hui du tourisme.",
       "see": [
         {
           "name": "Le lagon de Jökulsárlón",
-          "note": "Des icebergs qui dérivent en silence, et des phoques. En été, on s'en approche en bateau."
+          "note": "Au pied du glacier Breiðamerkurjökull, des icebergs bleutés dérivent sur le lac, et des phoques se reposent sur la glace. Bateaux et kayaks permettent de s'en approcher."
         },
         {
           "name": "La plage de diamants",
-          "note": "Des blocs de glace qui scintillent sur le sable noir, à voir au lever du soleil."
+          "note": "À la sortie du lagon, les blocs de glace roulent jusqu'à la mer puis s'échouent sur le sable noir. Son vrai nom est Eystri-Fellsfjara."
         },
         {
           "name": "Skaftafell",
-          "note": "Des randonnées vers le glacier et la cascade de Svartifoss, pour se dégourdir les jambes."
+          "note": "Une partie du parc national du Vatnajökull, avec ses sentiers de randonnée et la cascade de Svartifoss, encadrée de colonnes de basalte noir."
+        },
+        {
+          "name": "Höfn",
+          "note": "Le port de pêche de la région, sur une presqu'île face au Vatnajökull. Le homard y est roi, avec une fête qui lui est consacrée chaque été."
         }
       ],
       "hidden": [
         {
           "name": "Fjallsárlón",
-          "note": "Le lagon voisin, plus petit et plus calme. Tu y entendras presque la glace craquer."
+          "note": "Le lagon voisin, plus petit, où le glacier Fjallsjökull plonge dans l'eau sous le volcan Öræfajökull. En été, gare aux labbes qui nichent au sol sur ses rives."
+        },
+        {
+          "name": "Stokksnes et le Vestrahorn",
+          "note": "Un cap près de Höfn, au pied de la montagne de Vestrahorn, en bord de mer. Une station radar en occupe la pointe."
         }
       ],
-      "eat": "Le homard de Höfn, la spécialité locale.",
-      "getAround": "En voiture, à environ 5 h de Reykjavik.",
-      "tip": "Les grottes de glace, c'est seulement l'hiver, et toujours avec un guide.",
+      "eat": "Le homard de Höfn, pêché et préparé sur place : c'est l'une des grandes productions du port, avec le poisson salé.",
+      "getAround": "En voiture par la route 1, qui passe au bord du lagon, entre Skaftafell et Höfn. Le trajet depuis Reykjavik est long : dors sur place.",
+      "tip": "Les grottes de glace se visitent seulement l'hiver, avec un guide : les excursions partent du parking du lagon.",
       "photo": {
         "src": "/images/destinations/islande/jokulsarlon.jpg",
         "alt": "Un iceberg sur la lagune glaciaire de Jökulsárlón",
@@ -345,41 +381,51 @@
     },
     {
       "slug": "myvatn",
+      "index": true,
       "name": "Mývatn et le nord",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Des paysages volcaniques, des bains naturels fumants et la cascade la plus puissante d'Europe. Le nord a de quoi faire, et de quoi te surprendre.",
+      "summary": "Des paysages volcaniques, des bains géothermaux et une chute parmi les plus puissantes d'Europe. Le nord a de quoi faire, et de quoi te surprendre.",
       "story": [
-        "Le nord a de quoi faire, et de quoi te surprendre. Dettifoss, la chute la plus puissante d'Europe, gronde, vibre et éclabousse. À Hverir, fumerolles et mares de boue bouillonnent : on se croirait sur une autre planète.",
-        "Pour la détente, les bains naturels de Mývatn sont plus calmes et moins chers que le Blue Lagoon. On préfère, et de loin. Puis file à Húsavík, le port d'où l'on part observer les baleines, le regard rivé sur l'horizon."
+        "Le nord a de quoi faire, et de quoi te surprendre. Sur la Jökulsá á Fjöllum, Dettifoss, réputée parmi les chutes les plus puissantes d'Europe, roule des eaux gris-blanc : ça gronde, ça vibre, ça éclabousse. Au pied de la Námafjall, Hverir, le site de Hverarönd, aligne fumerolles, dépôts de soufre et mares de boue qui bouillonnent. Reste sur les sentiers balisés.",
+        "À l'est du lac, Dimmuborgir dresse un chaos de piliers et de cavités de lave, comme une citadelle effondrée, qui a servi de décor à Game of Thrones. Pour la détente, les bains géothermaux de Mývatn, Jarðböðin, offrent une eau bleu laiteux et riche en minéraux. Ils ont été rénovés et rebaptisés, alors vérifie qu'ils sont ouverts avant d'y aller.",
+        "Hors des foules, les pseudo-cratères de Skútustaðagígar, au bord du lac, sont nés d'explosions de vapeur quand la lave a touché l'eau, il y a plus de 2 000 ans. Puis file à Húsavík, port sur une baie où entrent souvent des baleines : c'est un centre de l'observation des baleines en Islande, avec son musée près du port."
       ],
-      "sleep": "Autour du lac Mývatn ou à Akureyri.",
+      "sleep": "Autour du lac Mývatn, à Reykjahlíð sur sa rive, ou à Akureyri.",
       "see": [
         {
           "name": "Dettifoss",
-          "note": "La chute la plus puissante d'Europe. Ça gronde, ça vibre, ça éclabousse."
+          "note": "Sur la Jökulsá á Fjöllum, une chute réputée parmi les plus puissantes d'Europe, aux eaux gris-blanc. Ça gronde, ça vibre, ça éclabousse."
         },
         {
           "name": "Hverir",
-          "note": "Des fumerolles et des mares de boue qui bouillonnent : on se croirait sur une autre planète."
+          "note": "Au pied de la Námafjall, le site de Hverarönd : fumerolles, dépôts de soufre et mares de boue qui bouillonnent. Reste sur les sentiers balisés."
         },
         {
-          "name": "Les bains naturels de Mývatn",
-          "note": "Plus calmes et moins chers que le Blue Lagoon. On préfère, et de loin."
+          "name": "Les bains géothermaux de Mývatn",
+          "note": "Jarðböðin, une eau bleu laiteux et riche en minéraux. Ils ont été rénovés et rebaptisés : vérifie qu'ils sont ouverts avant d'y aller."
+        },
+        {
+          "name": "Dimmuborgir",
+          "note": "À l'est du lac, un chaos de piliers et de cavités de lave, comme une citadelle effondrée. Il a servi de décor à Game of Thrones."
         }
       ],
       "hidden": [
         {
           "name": "Húsavík",
-          "note": "Le port d'où l'on part observer les baleines, le regard rivé sur l'horizon."
+          "note": "Un port sur une baie où entrent souvent des baleines : c'est un centre de l'observation des baleines en Islande, avec son musée près du port."
+        },
+        {
+          "name": "Les pseudo-cratères de Skútustaðagígar",
+          "note": "Au bord du lac, des cratères nés d'explosions de vapeur quand la lave a touché l'eau, il y a plus de 2 000 ans."
         }
       ],
-      "eat": "Le pain de seigle cuit dans le sol chaud, et la truite fumée.",
-      "getAround": "En voiture par la route 1, ou vol intérieur vers Akureyri.",
-      "tip": "En été, les moucherons de Mývatn sont légion. Prends une moustiquaire de tête, et tu nous diras merci.",
+      "eat": "Le rúgbrauð, pain de seigle dense, traditionnellement cuit dans le sol près des sources chaudes, et la truite, pêchée dans la Laxá, la rivière qui sort du lac.",
+      "getAround": "En voiture par la route 1, ou vol intérieur Reykjavik-Akureyri. Pour Dettifoss, la route 862, côté ouest, est la plus praticable.",
+      "tip": "Mývatn veut dire « le lac des mouches » : en été, les moucherons sont légion. Prends une moustiquaire de tête, et tu nous diras merci.",
       "photo": {
         "src": "/images/destinations/islande/myvatn.jpg",
         "alt": "Les pseudo-cratères du lac Mývatn",
@@ -392,6 +438,7 @@
     },
     {
       "slug": "snaefellsnes",
+      "index": true,
       "name": "La péninsule de Snæfellsnes",
       "nights": "1 à 2 nuits",
       "for": [
@@ -401,7 +448,7 @@
       "summary": "Un volcan coiffé d'un glacier, celui du Voyage au centre de la Terre de Jules Verne, des villages de pêcheurs et des plages de galets noirs. Une belle échappée à l'ouest, à quelques heures de route de Reykjavik.",
       "story": [
         "Une belle échappée à l'ouest, à quelques heures de route de Reykjavik. Au cœur d'un parc national, le Snæfellsjökull, volcan coiffé d'un glacier, est celui du Voyage au centre de la Terre de Jules Verne. Par temps clair, on le voit même depuis Reykjavik. Près de Grundarfjörður, le mont Kirkjufell dresse sa silhouette en pointe de flèche, décor de Game of Thrones.",
-        "Sur la plage de Djúpalónssandur, les galets noirs sont polis par les vagues. On y voit les débris rouillés d'un chalutier et les pierres que les futurs pêcheurs devaient soulever pour être embauchés.",
+        "Sur la plage de Djúpalónssandur, les galets noirs sont polis par les vagues. On y voit les débris rouillés d'un chalutier et les pierres que les futurs pêcheurs devaient soulever pour être embauchés. Un peu plus loin sur la côte sud, les pitons de Lóndrangar, deux colonnes de basalte, vestiges d'un ancien cratère, se dressent face à la mer. Macareux, fulmars et mouettes tridactyles nichent sur leurs pentes.",
         "Pour marcher hors des foules, le sentier d'Arnarstapi à Hellnar suit un ancien chemin à cheval, à travers la lave et le long du rivage, environ une heure entre deux villages. Et Stykkishólmur, port aux jolies maisons de bois, est le point de départ d'un ferry qui traverse le Breiðafjörður vers les fjords de l'Ouest."
       ],
       "sleep": "À Stykkishólmur, Grundarfjörður ou Arnarstapi.",
@@ -417,6 +464,10 @@
         {
           "name": "La plage de Djúpalónssandur",
           "note": "Des galets noirs polis par les vagues, les débris rouillés d'un chalutier, et les pierres que les futurs pêcheurs devaient soulever pour être embauchés."
+        },
+        {
+          "name": "Les pitons de Lóndrangar",
+          "note": "Sur la côte sud, deux pitons de basalte dressés face à la mer, vestiges d'un ancien cratère. Macareux, fulmars et mouettes tridactyles nichent sur leurs pentes."
         }
       ],
       "hidden": [
