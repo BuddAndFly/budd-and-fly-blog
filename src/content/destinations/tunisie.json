@@ -153,41 +153,51 @@
   "cities": [
     {
       "slug": "tunis",
+      "index": true,
       "name": "Tunis, Carthage et Sidi Bou Saïd",
       "nights": "3 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Une médina classée, les ruines de Carthage et les maisons blanches de Sidi Bou Saïd suspendues au-dessus de la mer. Le trio parfait pour démarrer ton voyage.",
+      "summary": "Une médina classée, les ruines de Carthage et les maisons blanches et bleues de Sidi Bou Saïd au-dessus de la mer. Le trio parfait pour démarrer ton voyage.",
       "story": [
-        "Le trio parfait pour démarrer ton voyage. Commence par la médina de Tunis, classée à l'Unesco, un dédale de souks animés autour de la mosquée Zitouna. Pousse ensuite la porte du musée du Bardo, qui abrite l'une des plus grandes collections de mosaïques romaines. Impressionnant.",
-        "Pour Carthage et Sidi Bou Saïd, monte dans le train TGM depuis Tunis : tu passes des vestiges antiques aux ruelles blanches et bleues, et aux maisons suspendues au-dessus de la mer. À Sidi Bou Saïd, fais une pause au café des Nattes, pour un thé aux pignons face à la mer."
+        "Pour démarrer ton voyage, rien de tel que ce trio. Plonge d'abord dans la médina de Tunis, classée à l'Unesco, un dédale de souks autour de la mosquée Zitouna : les parfums au souk El Attarine, les chéchias au souk Ech-Chaouachine. Pousse ensuite la porte du musée du Bardo, installé dans un ancien palais beylical. Il abrite l'une des plus belles et des plus grandes collections de mosaïques romaines du monde, dont la mosaïque dite de Virgile.",
+        "Monte ensuite dans le TGM. Plusieurs de ses gares portent le nom de Carthage, dont le site archéologique, classé à l'Unesco, aligne les thermes d'Antonin, la colline de Byrsa et ses maisons puniques, et les ports puniques. Quelques arrêts plus loin, Sidi Bou Saïd se perche sur une falaise au-dessus du golfe de Tunis, avec ses ruelles blanches et bleues, protégées dès 1915.",
+        "Au village, pousse jusqu'à Ennejma Ezzahra, le palais du baron d'Erlanger, peintre et musicologue, qui abrite aujourd'hui le Centre des musiques arabes et méditerranéennes. De retour dans la médina, cherche Tourbet El Bey, le mausolée des souverains husseinites depuis Ali II Bey, à l'écart de l'agitation des souks."
       ],
-      "sleep": "Dans une maison d'hôtes de la médina, ou à Sidi Bou Saïd.",
+      "sleep": "Dans une maison d'hôtes de la médina, ou le long de la ligne du TGM, à Sidi Bou Saïd ou à La Marsa.",
       "see": [
         {
           "name": "La médina de Tunis",
-          "note": "Classée à l'Unesco, un dédale de souks animés autour de la mosquée Zitouna."
+          "note": "Classée à l'Unesco, un dédale de souks autour de la mosquée Zitouna : parfums au souk El Attarine, chéchias au souk Ech-Chaouachine."
         },
         {
           "name": "Le musée du Bardo",
-          "note": "L'une des plus grandes collections de mosaïques romaines. Impressionnant."
+          "note": "Dans un ancien palais beylical, l'une des plus belles et des plus grandes collections de mosaïques romaines du monde, dont la mosaïque dite de Virgile."
         },
         {
-          "name": "Carthage et Sidi Bou Saïd",
-          "note": "On y va en train TGM depuis Tunis, pour passer des vestiges antiques aux ruelles blanches et bleues."
+          "name": "Le site archéologique de Carthage",
+          "note": "Classé à l'Unesco : les thermes d'Antonin, la colline de Byrsa et ses maisons puniques, les ports puniques. Plusieurs gares du TGM portent son nom."
+        },
+        {
+          "name": "Sidi Bou Saïd",
+          "note": "Le village perché sur une falaise au-dessus du golfe de Tunis, protégé dès 1915, avec ses ruelles blanches et bleues. On y va en TGM."
         }
       ],
       "hidden": [
         {
-          "name": "Le café des Nattes",
-          "note": "Un thé aux pignons à Sidi Bou Saïd, face à la mer."
+          "name": "Ennejma Ezzahra",
+          "note": "À Sidi Bou Saïd, le palais du baron d'Erlanger, peintre et musicologue. Il abrite le Centre des musiques arabes et méditerranéennes, ouvert au public."
+        },
+        {
+          "name": "Tourbet El Bey",
+          "note": "Dans la médina, le mausolée des souverains husseinites, depuis Ali II Bey. Un monument à part, à l'écart des souks."
         }
       ],
-      "eat": "Le couscous au poisson, le brik à l'œuf et le thé aux pignons.",
-      "getAround": "Train TGM, taxis jaunes au compteur.",
-      "tip": "Vérifie les horaires du Bardo avant d'y aller.",
+      "eat": "La brik, une feuille croustillante garnie d'un œuf mollet, de thon et de persil, le lablabi, soupe de pois chiches vendue dans la rue, et le thé aux pignons.",
+      "getAround": "Le TGM relie Tunis Marine à La Marsa par La Goulette, Carthage et Sidi Bou Saïd. En ville, la marche dans la médina, et le taxi.",
+      "tip": "Vérifie les horaires du Bardo avant d'y aller. Tiens-toi à l'écart des manifestations, et veille à tes sacs dans les lieux touristiques.",
       "photo": {
         "src": "/images/destinations/tunisie/tunis.jpg",
         "alt": "Le minaret et les maisons blanches de Sidi Bou Saïd au-dessus de la mer",
@@ -200,41 +210,51 @@
     },
     {
       "slug": "kairouan-el-jem",
+      "index": true,
       "name": "Kairouan et El Jem",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "avantgardiste"
       ],
-      "summary": "La ville sainte et sa grande mosquée, puis un amphithéâtre romain colossal dressé sous le ciel bleu. Un voyage dans le temps au cœur du pays.",
+      "summary": "La ville sainte et sa grande mosquée, puis un amphithéâtre romain colossal, le mieux conservé d'Afrique du Nord. Un voyage dans le temps au cœur du pays.",
       "story": [
-        "Un voyage dans le temps au cœur du pays. À Kairouan, la ville sainte, la grande mosquée compte parmi les plus anciennes d'Afrique du Nord, un lieu qui impose le respect. Les bassins des Aghlabides, d'immenses réservoirs du IXe siècle, témoignent d'un savoir-faire ancien.",
-        "Direction El Jem ensuite, pour son amphithéâtre colossal dressé sous le ciel bleu, parmi les mieux conservés du monde romain. On en reste baba. Si tu as un peu de temps, la médina de Sousse se découvre au détour des ruelles, avec son ribat fortifié."
+        "Cap sur le cœur du pays, pour un voyage dans le temps. À Kairouan, la ville sainte, la grande mosquée, élevée à partir de 670, passe pour l'ancêtre des mosquées du Maghreb : un lieu qui impose le respect. Tout autour, la médina de Kairouan, classée à l'Unesco, est le grand centre du tapis tunisien, noué en laine, comme le zarbia et sa couleur brun-rouge.",
+        "Les bassins des Aghlabides, deux immenses citernes circulaires du IXe siècle, témoignent d'un savoir-faire ancien. Direction El Jem ensuite : son amphithéâtre colossal, bâti au IIIe siècle et classé à l'Unesco, est le mieux conservé d'Afrique du Nord. On en reste baba. Chaque été, un festival de musique symphonique s'y installe.",
+        "Avant de quitter Kairouan, sors des remparts pour la zaouïa de Sidi Sahab, qu'on appelle aussi la mosquée du Barbier : cet ensemble du XVIIe siècle abrite le tombeau d'Abou Zamaa el-Balaoui, compagnon du Prophète. Si tu as un peu de temps, la médina de Sousse, classée elle aussi, garde son ribat du VIIIe siècle, dont la tour de guet servait de minaret à la Grande Mosquée voisine."
       ],
-      "sleep": "À Kairouan ou Sousse.",
+      "sleep": "À Kairouan, près de la médina, ou à Sousse, pour rayonner.",
       "see": [
         {
           "name": "La grande mosquée de Kairouan",
-          "note": "L'une des plus anciennes d'Afrique du Nord, un lieu qui impose le respect."
+          "note": "Élevée à partir de 670, considérée comme l'ancêtre des mosquées du Maghreb. Un lieu qui impose le respect."
+        },
+        {
+          "name": "La médina de Kairouan",
+          "note": "Classée à l'Unesco. La ville est le grand centre du tapis tunisien, noué en laine, comme le zarbia, reconnaissable à sa couleur brun-rouge."
         },
         {
           "name": "Les bassins des Aghlabides",
-          "note": "D'immenses réservoirs du IXe siècle, témoins d'un savoir-faire ancien."
+          "note": "Deux immenses citernes circulaires bâties au IXe siècle, témoins d'un savoir-faire ancien."
         },
         {
           "name": "L'amphithéâtre d'El Jem",
-          "note": "Parmi les mieux conservés du monde romain. On en reste baba."
+          "note": "Bâti au IIIe siècle, classé à l'Unesco, le mieux conservé d'Afrique du Nord. Chaque été, il accueille un festival de musique symphonique."
         }
       ],
       "hidden": [
         {
           "name": "La médina de Sousse",
-          "note": "Avec son ribat fortifié, à découvrir au détour des ruelles."
+          "note": "Classée à l'Unesco, avec son ribat du VIIIe siècle, dont la tour de guet servait aussi de minaret à la Grande Mosquée voisine."
+        },
+        {
+          "name": "La zaouïa de Sidi Sahab",
+          "note": "Hors des remparts de Kairouan, un ensemble du XVIIe siècle qui abrite le tombeau d'Abou Zamaa el-Balaoui, compagnon du Prophète. On l'appelle aussi la mosquée du Barbier."
         }
       ],
-      "eat": "Les makrouds de Kairouan (gâteaux de semoule aux dattes).",
-      "getAround": "Louages (taxis collectifs) et train.",
-      "tip": "Tenue couvrante pour les mosquées. Pour les non-musulmans, l'accès peut se limiter à la cour.",
+      "eat": "Les makrouds de Kairouan, des gâteaux de semoule fourrés de pâte de dattes et trempés dans le miel ou le sirop. Kairouan est célèbre pour cette pâtisserie.",
+      "getAround": "Louages (taxis collectifs) entre Kairouan, Sousse et El Jem. Sousse et El Jem sont aussi desservies par le train de la ligne Tunis-Gabès.",
+      "tip": "Tenue couvrante pour les mosquées. Et, comme partout dans le pays, veille à tes sacs et à tes effets personnels sur les sites touristiques.",
       "photo": {
         "src": "/images/destinations/tunisie/kairouan-el-jem.jpg",
         "alt": "L'amphithéâtre romain d'El Jem sous un ciel bleu",
@@ -247,40 +267,50 @@
     },
     {
       "slug": "djerba",
+      "index": true,
       "name": "Djerba",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une île de plages, de menzels blancs et de street art, qui abrite la plus ancienne synagogue d'Afrique. Le moment de souffler, entre mer et ruelles colorées.",
+      "summary": "Une île de plages de sable doré, de street art et de mosquées anciennes, classée à l'Unesco. Le moment de souffler, entre mer et ruelles colorées.",
       "story": [
-        "Le moment de souffler, entre mer et ruelles colorées, sur une île de plages et de menzels blancs. Djerbahood en donne le ton : un village couvert de fresques signées par des artistes du monde entier, une galerie à ciel ouvert. La synagogue de la Ghriba, la plus ancienne d'Afrique, est un lieu de pèlerinage empreint de recueillement.",
-        "À Houmt Souk, le marché et le port te font sentir battre le cœur de l'île. Et chez les potiers de Guellala, village d'artisans, l'argile prend forme sous tes yeux."
+        "Le moment de souffler est venu, entre mer et ruelles colorées. Au village d'Erriadh, Djerbahood donne le ton : en 2014, une centaine d'artistes de 30 nationalités en ont couvert les murs, un musée de street art à ciel ouvert. À la sortie du village, la synagogue de la Ghriba réunit chaque année, pour la fête de Lag Ba'omer, des pèlerins juifs de toute l'Afrique du Nord.",
+        "À Houmt Souk, la ville principale, le fort Borj El Kebir, élevé sur ordre d'un sultan hafside, veille sur l'ancien quartier maltais et ses fondouks. Puis file vers les plages de Sidi Mahrez et leur sable fin : Flaubert surnommait Djerba « l'île aux sables d'or ».",
+        "Sur la côte sud, Guellala est le village des potiers et de leurs grandes jarres. Monte jusqu'au musée, sur la colline, au point culminant de l'île, pour ses traditions populaires. Enfin, la mosquée Fadhloun, fortifiée et de rite ibadite, réunit école, moulin et four à pain, l'une des plus de 300 mosquées de l'île."
       ],
-      "sleep": "À Houmt Souk ou dans un menzel.",
+      "sleep": "À Houmt Souk, où d'anciens fondouks du quartier maltais sont devenus de petits hôtels, ou dans la zone touristique des plages, vers Sidi Mahrez.",
       "see": [
         {
           "name": "Djerbahood",
-          "note": "Un village couvert de fresques signées par des artistes du monde entier. Une galerie à ciel ouvert."
+          "note": "Au village d'Erriadh, des œuvres signées en 2014 par une centaine d'artistes de 30 nationalités. Un musée de street art à ciel ouvert."
         },
         {
           "name": "La synagogue de la Ghriba",
-          "note": "Un lieu de pèlerinage empreint de recueillement."
+          "note": "À la sortie d'Erriadh, un lieu de pèlerinage qui réunit chaque année, pour la fête de Lag Ba'omer, des Juifs de toute l'Afrique du Nord."
         },
         {
           "name": "Houmt Souk",
-          "note": "Le marché et le port, pour sentir battre le cœur de l'île."
+          "note": "La ville principale de l'île, avec le fort Borj El Kebir, élevé sur ordre d'un sultan hafside, et les fondouks de l'ancien quartier maltais."
+        },
+        {
+          "name": "Les plages de Sidi Mahrez",
+          "note": "Les plages de sable fin de la zone touristique. Flaubert surnommait Djerba « l'île aux sables d'or »."
         }
       ],
       "hidden": [
         {
-          "name": "Les potiers de Guellala",
-          "note": "Un village d'artisans où l'argile prend forme sous tes yeux."
+          "name": "Guellala",
+          "note": "Sur la côte sud, le village des potiers et de leurs grandes jarres. Sur la colline, point culminant de l'île, un musée raconte les traditions populaires de Djerba."
+        },
+        {
+          "name": "La mosquée Fadhloun",
+          "note": "Une mosquée fortifiée de rite ibadite, avec son école, son moulin et son four à pain. L'île compte plus de 300 mosquées."
         }
       ],
-      "eat": "Le riz djerbien à la vapeur.",
-      "getAround": "Vélo, scooter ou taxi.",
+      "eat": "Le riz djerbien, cuit à la vapeur avec de la viande, du foie et des légumes épicés, et le couscous au poisson, spécialité des côtes et de Djerba.",
+      "getAround": "On rejoint l'île par le bac entre Jorf et Ajim, ou par la chaussée d'El Kantara, depuis la presqu'île de Zarzis. Sur place, taxi ou voiture.",
       "tip": "Djerba est en vigilance renforcée, mais Ben Guerdane, sur le continent au sud-est, est formellement déconseillée.",
       "photo": {
         "src": "/images/destinations/tunisie/djerba.jpg",
@@ -294,41 +324,51 @@
     },
     {
       "slug": "tozeur-douz",
+      "index": true,
       "name": "Tozeur, Douz et le Sahara",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Des oasis de palmiers, le chott el-Jérid et ses reflets de sel, puis les premières dunes du Grand Erg oriental. Le Sahara commence ici, pour un final grandiose.",
+      "summary": "Des palmeraies, le chott el-Jérid et sa croûte de sel, puis les premières dunes du Grand Erg oriental. Le Sahara commence ici, pour un final grandiose.",
       "story": [
-        "Le Sahara commence ici, pour un final grandiose. Au chott el-Jérid, le lac salé offre ses mirages au lever du soleil, quand le ciel se reflète dans l'eau. Dans les montagnes, les oasis de Chebika, Tamerza et Mides forment des îlots de verdure.",
-        "Les dunes de Douz, premières du Grand Erg oriental, se parcourent en méhari ou en 4x4, avec un guide, à travers les vagues de sable. Pour finir, va voir Matmata et ses habitations troglodytes, creusées dans la terre."
+        "Le Sahara commence ici, pour un final grandiose. Le chott el-Jérid, immense lac salé, se traverse par une route sur digue entre Tozeur et Kébili : l'hiver, une fine nappe d'eau le recouvre, l'été, il ne reste qu'une pellicule de sel. À Tozeur, la palmeraie et la médina se touchent, quelque 400 000 arbres d'un côté, le quartier d'Ouled El Hadef, tout en briques d'argile, de l'autre.",
+        "Plus loin dans le Jérid, Nefta, grand centre soufi, cache sa Corbeille, une dépression creusée dans la roche entre le chott et les dunes. Puis Douz, la « porte du Sahara », ouvre sur les dunes du Grand Erg oriental, à parcourir en méhari ou en 4x4, avec un guide, à travers les vagues de sable.",
+        "Si tu es à Douz un jeudi, ne manque pas le marché, réputé, où se vendent notamment des ânes et des dromadaires, dans l'ancienne étape des caravanes. Pour finir, mets le cap sur Matmata, dans le gouvernorat de Gabès, et ses habitations troglodytes creusées autour d'une cour circulaire, qui restent fraîches en été."
       ],
-      "sleep": "À Tozeur et Douz.",
+      "sleep": "À Tozeur, près de la médina ou de la palmeraie, et à Douz, la « porte du Sahara », au bord des dunes.",
       "see": [
         {
           "name": "Le chott el-Jérid",
-          "note": "Un lac salé et ses mirages au lever du soleil, quand le ciel se reflète dans l'eau."
+          "note": "Un immense lac salé, traversé par une route sur digue entre Tozeur et Kébili. L'hiver, une fine nappe d'eau le couvre ; l'été, il ne reste qu'une pellicule de sel."
         },
         {
-          "name": "Les oasis de montagne",
-          "note": "Chebika, Tamerza, Mides : des îlots de verdure au cœur des montagnes."
+          "name": "La palmeraie et la médina de Tozeur",
+          "note": "Une palmeraie de quelque 400 000 arbres, collée à la ville, et le quartier d'Ouled El Hadef, cœur de la médina, entièrement bâti de briques d'argile."
         },
         {
           "name": "Les dunes de Douz",
-          "note": "En méhari ou en 4x4, avec un guide, à travers les vagues de sable."
+          "note": "La « porte du Sahara » ouvre sur les dunes du Grand Erg oriental. En méhari ou en 4x4, avec un guide, à travers les vagues de sable."
+        },
+        {
+          "name": "Nefta et sa Corbeille",
+          "note": "Une oasis du Jérid, grand centre soufi, avec la Corbeille, une dépression creusée dans la roche entre le chott et les dunes."
         }
       ],
       "hidden": [
         {
           "name": "Matmata",
-          "note": "Des habitations troglodytes, creusées dans la terre."
+          "note": "Dans le gouvernorat de Gabès, des habitations troglodytes creusées autour d'une cour circulaire, qui restent fraîches en été."
+        },
+        {
+          "name": "Le marché du jeudi à Douz",
+          "note": "Un marché réputé, où se vendent notamment des ânes et des dromadaires, dans l'ancienne étape des caravanes du Sahara."
         }
       ],
-      "eat": "Les dattes deglet nour et la galette cuite dans le sable.",
-      "getAround": "Voiture avec chauffeur ou circuit organisé.",
-      "tip": "Vérifie sur la carte de France Diplomatie que ton circuit reste bien au nord de la zone désertique déconseillée.",
+      "eat": "Les dattes deglet nour, la grande variété des palmeraies du Jérid, et la kesra, une galette sans levain.",
+      "getAround": "Vol vers l'aéroport international de Tozeur-Nefta, comme le conseille France Diplomatie, ou grands axes routiers. Sur place, voiture avec chauffeur ou circuit organisé.",
+      "tip": "Ne t'écarte pas des pistes aménagées, surtout après la pluie. Et vérifie que ton circuit reste au nord de la zone désertique déconseillée et loin de la frontière.",
       "photo": {
         "src": "/images/destinations/tunisie/tozeur-douz.jpg",
         "alt": "Un amas de sel se reflétant dans l'eau du chott el-Jérid",
@@ -341,39 +381,49 @@
     },
     {
       "slug": "hammamet-cap-bon",
+      "index": true,
       "name": "Hammamet et le cap Bon (Nabeul, Kélibia)",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une médina blanche au bord de l'eau, des plages de sable fin et une péninsule de ports de pêche et de vignes. Le cap Bon, c'est la Tunisie balnéaire, tout près de Tunis.",
+      "summary": "Une médina fortifiée au bord de l'eau, des kilomètres de plages et une péninsule de ports de pêche et de vignes. Le cap Bon, c'est la Tunisie balnéaire, tout près de Tunis.",
       "story": [
-        "Tout près de Tunis, voici la Tunisie balnéaire. À Hammamet, une médina du XVe siècle se dresse au bord de l'eau, et les plages se prêtent à la baignade et aux sports nautiques. Le jasmin y est partout. Nabeul, la capitale de la poterie tunisienne, aligne plats peints et carreaux, et son grand marché du vendredi attire locaux et visiteurs.",
-        "Sur cette péninsule de ports de pêche et de vignes, Kélibia est dominée par son fort restauré, au bord de belles plages de sable. Ne manque pas Kerkouane, cité punique classée par l'Unesco, abandonnée avant l'arrivée des Romains et jamais reconstruite : un témoin unique de son époque."
+        "Tout près de Tunis, voici la Tunisie balnéaire. À Hammamet, l'une des grandes stations du pays, une petite médina fortifiée se dresse au bord de l'eau, face à une vingtaine de kilomètres de plages de sable. Juste à côté, Nabeul est réputée pour ses poteries, assiettes peintes et faïences, et son marché du vendredi matin attire visiteurs et habitants du cap Bon.",
+        "Plus au nord, sur cette péninsule de ports de pêche et de vignes, Kélibia vit de la pêche sous sa citadelle, qui garde des fortifications romaines. Parmi ses plages, La Mansoura. À la pointe du cap Bon, El Haouaria cache les grottes de Ghar El Kebir, d'anciennes carrières dont la pierre a bâti Carthage. Au printemps, des milliers de rapaces y font halte avant de traverser la Méditerranée.",
+        "Ne manque pas Kerkouane, cité punique classée par l'UNESCO, abandonnée avant l'arrivée des Romains et jamais reconstruite : ses maisons gardent leurs baignoires rouges, faites de céramique pilée. Et pour compléter, le musée archéologique de Nabeul réunit céramiques, statues puniques et mosaïques romaines du cap Bon."
       ],
-      "sleep": "À Hammamet, près de la médina ou à Yasmine Hammamet, ou à Kélibia pour une ambiance plus tranquille.",
+      "sleep": "À Hammamet, près de la médina ou à Yasmine Hammamet, autour de la marina, ou à Kélibia pour une ambiance plus tranquille.",
       "see": [
         {
           "name": "La médina et les plages de Hammamet",
-          "note": "Une médina du XVe siècle et des plages pour la baignade et les sports nautiques. Le jasmin y est partout."
+          "note": "Une petite médina fortifiée au bord de l'eau, et une vingtaine de kilomètres de plages de sable. L'une des grandes stations balnéaires du pays."
         },
         {
           "name": "Nabeul",
-          "note": "La capitale de la poterie tunisienne, avec ses plats peints et ses carreaux. Le vendredi, son grand marché attire locaux et visiteurs."
+          "note": "Réputée pour ses poteries, assiettes peintes et faïences. Le vendredi matin, son marché hebdomadaire attire visiteurs et habitants du cap Bon."
         },
         {
           "name": "Kélibia",
-          "note": "Un port de pêche dominé par son fort restauré, au bord de belles plages de sable."
+          "note": "Un important port de pêche dominé par sa citadelle, au sommet de la colline, qui garde des fortifications romaines. Parmi ses plages, La Mansoura."
+        },
+        {
+          "name": "El Haouaria",
+          "note": "À la pointe du cap Bon, les grottes de Ghar El Kebir, d'anciennes carrières dont la pierre a bâti Carthage. Au printemps, des milliers de rapaces y font halte."
         }
       ],
       "hidden": [
         {
           "name": "Kerkouane",
-          "note": "Une cité punique classée par l'UNESCO, abandonnée avant l'arrivée des Romains et jamais reconstruite : un témoin unique de son époque."
+          "note": "Une cité punique classée par l'UNESCO, abandonnée avant l'arrivée des Romains et jamais reconstruite. Ses maisons gardent leurs baignoires rouges, faites de céramique pilée."
+        },
+        {
+          "name": "Le musée archéologique de Nabeul",
+          "note": "Céramiques, statues puniques et mosaïques romaines du cap Bon. Le site romain de Néapolis est à environ deux kilomètres du centre."
         }
       ],
-      "eat": "La harissa de Nabeul, célèbre depuis des siècles, le poisson du port de Kélibia et un verre de muscat de Kélibia, un vin blanc fruité.",
+      "eat": "La harissa, dont Nabeul est connue, le poisson du port de Kélibia et un verre de muscat de Kélibia, un vin fruité et sec, réputé dans tout le pays.",
       "getAround": "Vol vers Enfidha-Hammamet ou Tunis-Carthage, puis voiture ou louage pour faire le tour de la péninsule.",
       "tip": "L'été, Hammamet accueille son festival international. Tout le cap Bon est en vigilance renforcée, comme le reste du nord du pays."
     }

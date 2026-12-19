@@ -141,6 +141,7 @@
   "cities": [
     {
       "slug": "achgabat",
+      "index": true,
       "name": "Achgabat",
       "nights": "2 nuits",
       "for": [
@@ -149,33 +150,42 @@
       ],
       "summary": "Une capitale célèbre pour ses immeubles de marbre blanc, ses fontaines et ses statues. Un décor qui ne ressemble à aucun autre, pour un début de voyage étonnant.",
       "story": [
-        "Célèbre pour ses immeubles de marbre blanc, ses fontaines et ses statues, la capitale offre un début de voyage étonnant. Ses monuments de marbre déploient une architecture monumentale et immaculée, à voir pour y croire. Pour comprendre l'histoire du pays, passe par le musée national.",
-        "Le week-end, le marché Tolkoutchka déborde de tapis et d'artisanat, dans un joyeux foisonnement. Garde un peu de place dans ta valise. Puis file tout près d'Achgabat, sur le site de Nisa, ancienne capitale parthe, pour remonter plus loin dans le temps."
+        "Pour un début de voyage étonnant, la capitale aligne ses immeubles de marbre blanc, ses fontaines et ses statues. Depuis 1991, presque toutes les constructions neuves sont parées de marbre, au point d'entrer en 2013 au Livre Guinness des records : ces monuments de marbre sont à voir pour y croire. Le week-end, le marché Tolkoutchka, déplacé en 2010 au nord de la ville sous le nom d'Altyn Asyr, déborde de tapis et d'artisanat. Il y a foule, alors surveille tes affaires.",
+        "Pour comprendre l'histoire du pays, passe par le musée national, ouvert en 1998, avec ses pièces archéologiques et ethnographiques, dont des statuettes de déesses parthes. Le musée du tapis turkmène, lui, garde la plus grande collection de tapis turkmènes, et un tapis noué main reconnu comme le plus grand du monde.",
+        "Pour remonter plus loin dans le temps, file sur le site de Nisa, à 18 km à l'ouest du centre : ses forteresses parthes, classées à l'Unesco, ont livré des rhytons en ivoire. Plus près encore, à Gypjak, la mosquée Türkmenbaşy Ruhy voisine avec le mausolée de l'ancien président Niyazov."
       ],
-      "sleep": "Dans le centre.",
+      "sleep": "Dans un hôtel du centre, en passant par ton agence : le tourisme individuel et le logement chez l'habitant ne sont pas d'usage.",
       "see": [
         {
           "name": "Les monuments de marbre",
-          "note": "Une architecture monumentale et immaculée, à voir pour y croire."
+          "note": "Depuis 1991, presque toutes les constructions neuves sont parées de marbre blanc, au point d'entrer en 2013 au Livre Guinness des records. À voir pour y croire."
         },
         {
           "name": "Le marché Tolkoutchka",
-          "note": "Tapis et artisanat, le week-end, dans un joyeux foisonnement. Garde un peu de place dans ta valise."
+          "note": "Le grand bazar, déplacé en 2010 au nord de la ville sous le nom d'Altyn Asyr : tapis et artisanat. Le week-end, il y a foule, alors surveille tes affaires."
         },
         {
           "name": "Le musée national",
-          "note": "Pour comprendre l'histoire du pays."
+          "note": "Ouvert en 1998, plus d'un demi-million de pièces, surtout archéologiques et ethnographiques, dont des statuettes de déesses parthes."
+        },
+        {
+          "name": "Le musée du tapis turkmène",
+          "note": "La plus grande collection de tapis turkmènes, et un tapis noué main reconnu par le Guinness comme le plus grand du monde."
         }
       ],
       "hidden": [
         {
           "name": "Le site de Nisa",
-          "note": "Une ancienne capitale parthe, tout près d'Achgabat."
+          "note": "Les forteresses parthes de Nisa, classées à l'Unesco, à 18 km à l'ouest du centre, près du quartier de Bagyr. On y a mis au jour des rhytons en ivoire."
+        },
+        {
+          "name": "La mosquée de Gypjak",
+          "note": "À 7 km à l'ouest d'Achgabat, la mosquée Türkmenbaşy Ruhy, avec, juste à côté, le mausolée de l'ancien président Niyazov."
         }
       ],
-      "eat": "Le plov et les brochettes.",
-      "getAround": "Taxi.",
-      "tip": "Les photos de bâtiments officiels sont souvent interdites. Dans le doute, demande avant de dégainer ton téléphone.",
+      "eat": "Le plov, riz au mouton, aux carottes et à l'oignon, cuit dans un grand chaudron, les brochettes et le çörek, le pain cuit dans un four en terre.",
+      "getAround": "Taxi : les taxis officiels sont jaunes, avec compteur. France Diplomatie conseille de les préférer aux voitures ordinaires qui font le taxi.",
+      "tip": "Il est interdit de photographier les bâtiments stratégiques et leurs gardes. Dans le doute, demande aux policiers avant de dégainer ton téléphone.",
       "photo": {
         "src": "/images/destinations/turkmenistan/achgabat.jpg",
         "alt": "Une statue et des fontaines devant les immeubles blancs d'une avenue d'Achgabat",
@@ -196,33 +206,37 @@
       ],
       "summary": "Un cratère de gaz en feu au milieu du désert du Karakoum, dont les flammes illuminent la nuit. Oui, ça existe vraiment, et c'est le moment fort du voyage.",
       "story": [
-        "Un cratère de gaz en feu au milieu du désert du Karakoum, dont les flammes illuminent la nuit. Oui, ça existe vraiment. Le cratère se découvre la nuit, quand les flammes rugissent dans l'obscurité : c'est le moment fort du voyage. Tout autour, le désert déroule ses dunes et sa steppe à perte de vue, dans un silence immense.",
-        "Les autres cratères voisins réservent un tout autre spectacle : eux sont remplis d'eau et de boue. Puis vient la nuit sous les étoiles, loin de toute lumière, avec le ciel étoilé rien que pour toi."
+        "Oui, ça existe vraiment : un cratère de gaz en feu au milieu du désert du Karakoum. Le cratère se découvre la nuit, une soixantaine de mètres de large, en feu depuis des décennies. Le feu a faibli depuis que les autorités captent le gaz, mais c'est toujours le moment fort du voyage. Tout autour, le désert du Karakoum couvre environ 70 % du pays, terre des gazelles à goitre, des renards corsacs et des gerboises.",
+        "Les environs réservent d'autres surprises. À une vingtaine de kilomètres, le cratère d'eau laisse remonter des bulles de gaz. À une dizaine de kilomètres, le cratère de boue offre un tout autre spectacle. Puis vient la nuit sous les étoiles, en campement, dans une zone déclarée réserve naturelle en 2013."
       ],
-      "sleep": "En campement, avec une agence.",
+      "sleep": "En campement, avec une agence. Des yourtes ont été installées près du cratère.",
       "see": [
         {
           "name": "Le cratère la nuit",
-          "note": "Les flammes qui rugissent dans l'obscurité. Le moment fort du voyage."
+          "note": "Une soixantaine de mètres de large, en feu depuis des décennies. Le feu a faibli depuis que les autorités captent le gaz, mais le spectacle reste le moment fort du voyage."
         },
         {
           "name": "Le désert du Karakoum",
-          "note": "Des dunes et de la steppe, à perte de vue, dans un silence immense."
+          "note": "Il couvre environ 70 % du pays. Gazelles à goitre, renards corsacs et gerboises y vivent."
         },
         {
-          "name": "Les autres cratères voisins",
-          "note": "Eux sont remplis d'eau et de boue, un tout autre spectacle."
+          "name": "Le cratère d'eau",
+          "note": "À une vingtaine de kilomètres, un cratère rempli d'eau où remontent des bulles de gaz."
+        },
+        {
+          "name": "Le cratère de boue",
+          "note": "À une dizaine de kilomètres, un autre effondrement, rempli de boue cette fois. Un tout autre spectacle."
         }
       ],
       "hidden": [
         {
           "name": "La nuit sous les étoiles",
-          "note": "Loin de toute lumière, avec le ciel étoilé rien que pour toi."
+          "note": "Une nuit en campement en plein désert, dans une zone déclarée réserve naturelle en 2013."
         }
       ],
-      "eat": "Le repas du campement, sous le ciel du désert.",
-      "getAround": "4x4 avec une agence.",
-      "tip": "Reste à bonne distance du bord du cratère. Pas de selfie risqué.",
+      "eat": "Le repas du campement et, pour la route, un içlekli, tourte frite à la viande vendue au bord des routes.",
+      "getAround": "4x4 avec une agence : environ quatre heures de route depuis Achgabat, sur une route sans panneaux.",
+      "tip": "Reste à bonne distance du bord du cratère. Et ne roule pas de nuit hors des villes : France Diplomatie le déconseille.",
       "photo": {
         "src": "/images/destinations/turkmenistan/darvaza.jpg",
         "alt": "Les flammes du cratère de gaz de Darvaza dans la nuit",
@@ -235,6 +249,7 @@
     },
     {
       "slug": "merv",
+      "index": true,
       "name": "Merv et Konye-Urgench",
       "nights": "2 nuits",
       "for": [
@@ -243,33 +258,42 @@
       ],
       "summary": "Deux cités anciennes de la Route de la soie, classées à l'Unesco, où coupoles, remparts et minarets racontent un passé glorieux. Pour les amoureux d'histoire, une plongée dans le passé.",
       "story": [
-        "Deux cités anciennes de la Route de la soie, classées à l'Unesco, où coupoles, remparts et minarets racontent un passé glorieux. Pour les amoureux d'histoire, une plongée dans le passé. Le site de Merv se parcourt sans te presser, entre remparts et mausolées, en imaginant les caravanes d'autrefois. Le mausolée du sultan Sanjar, coiffé de sa coupole, est l'un de ses trésors.",
-        "Au nord du pays, Konye-Urgench, la seconde cité ancienne de l'étape, aligne à son tour minarets et mausolées. Sur place, garde du temps pour le minaret de Kutlug-Timur : à ne surtout pas manquer."
+        "Deux cités anciennes de la Route de la soie, classées à l'Unesco, où coupoles, remparts et minarets racontent un passé glorieux. À une trentaine de kilomètres à l'est de Mary, le site de Merv aligne ses villes fortifiées successives, d'Erk Kala, la plus ancienne, à Sultan Kala, le cœur médiéval. Les caravanes y changeaient de chevaux et de chameaux. Le mausolée du sultan Sanjar, carré et coiffé d'une grande coupole, est le monument le mieux conservé du site.",
+        "Au nord du pays, près de la frontière ouzbèke, Konye-Urgench fut la capitale du Khwarezm, rasée par Gengis Khan puis par Tamerlan. Le mausolée de Turabek Khanum, le plus grand monument conservé, cache sous sa coupole une mosaïque de fleurs et d'étoiles presque intacte.",
+        "Lève ensuite les yeux vers le minaret de Kutlug-Timur, une soixantaine de mètres de briques, restauré vers 1330 : la plus haute construction de Konye-Urgench. De retour à Merv, garde un moment pour les Kyz Kala, deux résidences fortifiées d'époque abbasside, dont la plus petite garde des murs épais creusés de profondes cannelures."
       ],
-      "sleep": "À Mary ou Dachoguz.",
+      "sleep": "À Mary pour Merv, à Dachoguz pour Konye-Urgench.",
       "see": [
         {
           "name": "Le site de Merv",
-          "note": "Des remparts et des mausolées, à parcourir sans te presser en imaginant les caravanes d'autrefois."
+          "note": "À une trentaine de km à l'est de Mary, des villes fortifiées successives, d'Erk Kala, la plus ancienne, à Sultan Kala, le cœur médiéval. Les caravanes y changeaient de chevaux et de chameaux."
         },
         {
           "name": "Le mausolée du sultan Sanjar",
-          "note": "L'un des trésors de Merv, coiffé de sa coupole."
+          "note": "Un mausolée carré du XIIe siècle, coiffé d'une grande coupole. Le monument le mieux conservé de Merv."
         },
         {
           "name": "Konye-Urgench",
-          "note": "Minarets et mausolées, au nord du pays."
+          "note": "Au nord, près de la frontière ouzbèke, l'ancienne capitale du Khwarezm, rasée par Gengis Khan puis par Tamerlan. Ses ruines sont classées à l'Unesco."
+        },
+        {
+          "name": "Le mausolée de Turabek Khanum",
+          "note": "Le plus grand monument conservé de Konye-Urgench. Sous sa coupole, une mosaïque de fleurs et d'étoiles presque intacte."
         }
       ],
       "hidden": [
         {
           "name": "Le minaret de Kutlug-Timur",
-          "note": "À Konye-Urgench, à ne surtout pas manquer."
+          "note": "Une soixantaine de mètres de briques, la plus haute construction de Konye-Urgench, restaurée vers 1330."
+        },
+        {
+          "name": "Les Kyz Kala",
+          "note": "Près de Merv, deux résidences fortifiées de l'époque abbasside. La plus petite garde des murs épais, creusés de profondes cannelures."
         }
       ],
-      "eat": "Le pain cuit au four en terre.",
-      "getAround": "Avion ou voiture avec chauffeur.",
-      "tip": "Profites-en pour combiner avec l'Ouzbékistan voisin.",
+      "eat": "Le çörek, le pain cuit dans un four en terre, servi à presque tous les repas, et le plov des grandes occasions.",
+      "getAround": "Avion ou voiture avec chauffeur, avec ton agence. Les trains sont lents et roulent surtout la nuit. Hors des villes, ne circule pas de nuit.",
+      "tip": "Konye-Urgench est tout près de la frontière ouzbèke : de quoi combiner avec l'Ouzbékistan voisin. Renonce en revanche à tout passage vers l'Iran.",
       "photo": {
         "src": "/images/destinations/turkmenistan/merv.jpg",
         "alt": "Le mausolée du sultan Sanjar et sa coupole, sur le site de Merv",

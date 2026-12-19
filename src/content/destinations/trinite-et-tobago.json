@@ -139,41 +139,51 @@
   "cities": [
     {
       "slug": "tobago",
+      "index": true,
       "name": "Tobago",
       "nights": "4 à 5 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "La petite île de l'archipel, avec ses plages bordées de palmiers, son eau turquoise, ses récifs et sa forêt protégée. De quoi ralentir pour de bon.",
+      "summary": "La petite île de l'archipel, avec ses plages, ses récifs de corail et l'une des plus anciennes forêts protégées au monde. De quoi ralentir pour de bon.",
       "story": [
-        "La petite île de l'archipel invite à ralentir pour de bon, entre plages bordées de palmiers, eau turquoise, récifs et forêt protégée. Pigeon Point, la plage la plus célèbre de l'île, coche toutes les cases, entre eau turquoise et palmiers. Le récif de Buccoo, lui, se découvre en bateau à fond de verre, le récif défilant sous tes pieds.",
-        "Côté nature, la réserve forestière de Main Ridge, une forêt protégée, se parcourt à l'écoute de ses oiseaux. Et pour plonger, file à Speyside, au nord-est de l'île."
+        "Sur la petite île de l'archipel, tout invite à ralentir pour de bon, entre plages, récifs de corail et forêt protégée. Au sud-ouest, Pigeon Point déroule ses grandes étendues de sable, au cœur d'une zone que France Diplomatie juge sûre et bien encadrée, jusqu'à Mount Irvine. Tout près, le récif de Buccoo, protégé en parc marin, se découvre en bateau à fond de verre, ou en masque et tuba, sans équipement de plongée.",
+        "Dans les terres, la réserve forestière de Main Ridge est protégée depuis 1776, l'une des plus anciennes aires protégées au monde. Environ 210 espèces d'oiseaux y ont été observées, le long de sentiers comme Gilpin Trace. Côté plages de rêve, Castara et Englishman's Bay, avec Bloody Bay, n'attendent que toi : n'y va pas seul, et sois prudent à la nuit tombée.",
+        "Pour plonger, cap au nord-est, sur Speyside, le grand centre de la plongée, au bord de l'un des trois plus grands récifs de l'île. Au large, Little Tobago est devenue un sanctuaire d'oiseaux où nichent les phaétons à bec rouge. Les bateaux à fond de verre qui traversent dévoilent coraux et poissons."
       ],
-      "sleep": "À Crown Point ou dans les villages de la côte.",
+      "sleep": "Dans la zone touristique du sud-ouest, de Crown Point et Store Bay à Pigeon Point et Mount Irvine, jugée sûre par France Diplomatie. Ou dans les villages de la côte.",
       "see": [
         {
           "name": "Pigeon Point",
-          "note": "La plage la plus célèbre de l'île, entre eau turquoise et palmiers."
+          "note": "Au sud-ouest, de grandes étendues de sable bordées de complexes hôteliers. Jusqu'à Mount Irvine, une zone jugée sûre et bien encadrée par France Diplomatie."
         },
         {
           "name": "Le récif de Buccoo",
-          "note": "À découvrir en bateau à fond de verre, le récif défilant sous tes pieds."
+          "note": "Un récif de corail protégé en parc marin, à découvrir en bateau à fond de verre ou en masque et tuba, sans équipement de plongée."
         },
         {
           "name": "La réserve forestière de Main Ridge",
-          "note": "Une forêt protégée, à parcourir à l'écoute de ses oiseaux."
+          "note": "Protégée depuis 1776, l'une des plus anciennes aires protégées au monde. Environ 210 espèces d'oiseaux y ont été observées, le long de sentiers comme Gilpin Trace."
+        },
+        {
+          "name": "Castara et Englishman's Bay",
+          "note": "Avec Bloody Bay, deux des plages de rêve de Tobago. Comme sur toute plage isolée, ne t'y rends pas seul, et prudence une fois la nuit tombée."
         }
       ],
       "hidden": [
         {
           "name": "Speyside",
-          "note": "Pour plonger au nord-est de l'île."
+          "note": "Au nord-est, le grand centre de la plongée de l'île, avec l'un de ses trois plus grands récifs coralliens."
+        },
+        {
+          "name": "Little Tobago",
+          "note": "Au large de la côte nord-est, une île devenue sanctuaire d'oiseaux, où nichent les phaétons à bec rouge. Des bateaux à fond de verre traversent pour voir coraux et poissons."
         }
       ],
-      "eat": "Le curry crab and dumpling, spécialité de Tobago.",
-      "getAround": "Location de voiture ou taxi ; ferry ou avion depuis la Trinité.",
-      "tip": "Sur les plages, garde un œil sur tes affaires.",
+      "eat": "Le crabe au curry et ses dumplings, la grande spécialité de Tobago, où la cuisine fait la part belle aux produits de la mer.",
+      "getAround": "Ferry rapide quotidien entre Port-d'Espagne et Scarborough, ou avion. Sur place, taxi ou voiture de location : on roule à gauche, et les routes de montagne sont étroites.",
+      "tip": "Ne t'abrite jamais sous un mancenillier, qui borde plusieurs plages : son écorce, sa sève et ses fruits sont très toxiques. Garde tes objets de valeur en lieu sûr.",
       "photo": {
         "src": "/images/destinations/trinite-et-tobago/tobago.jpg",
         "alt": "L'eau turquoise et la plage bordée de palmiers de Pigeon Point, à Tobago",
@@ -186,41 +196,51 @@
     },
     {
       "slug": "port-d-espagne",
+      "index": true,
       "name": "Port-d'Espagne",
       "nights": "1 à 2 nuits",
       "for": [
         "experimentateur",
         "technofluenceur"
       ],
-      "summary": "La capitale de la Trinité, qui vibre au son du steelpan et vit pour son carnaval. L'étape pour sentir le pouls festif de l'archipel.",
+      "summary": "La capitale de la Trinité, qui vibre au son du steelpan et vit pour son carnaval. L'étape pour sentir le pouls festif de l'archipel, en restant prudent.",
       "story": [
-        "La capitale de la Trinité vibre au son du steelpan et vit pour son carnaval : l'étape pour sentir le pouls festif de l'archipel. Le carnaval a lieu juste avant le Carême, une explosion de musique et de couleurs. Le reste de l'année, Queen's Park Savannah, le grand parc en plein cœur de la ville, offre ses pelouses et ses grands arbres.",
-        "Juste à côté de la Savannah, les jardins botaniques invitent à une pause à l'ombre. Et avant le carnaval, glisse-toi avec un guide dans les « panyards » pour assister aux répétitions de steelpan : laisse-toi porter par le rythme."
+        "Ici, le steelpan donne le tempo et toute la ville vit pour son carnaval. Le grand moment tombe le lundi et le mardi qui précèdent le mercredi des Cendres, ouverts à l'aube par le J'ouvert : une explosion de musique et de couleurs. Le reste de l'année, le jardin botanique royal, fondé en 1818 juste au nord de la Savannah, aligne des arbres venus de tous les continents. C'est l'un des plus anciens jardins botaniques au monde.",
+        "À l'ouest de la Savannah, le long de Maraval Road, les Magnificent Seven déploient leurs styles excentriques, sept bâtiments de la fin des époques victorienne et édouardienne. Pour la mer, file à Maracas Bay, une plage sans grand risque pour la baignade selon France Diplomatie. Le week-end, on y vient pour le bake and shark, au petit déjeuner.",
+        "Avant le carnaval, glisse-toi avec un guide dans les « panyards », où les steelbands répètent pour le Panorama, dont la finale se joue à la Savannah. Laisse-toi porter par le rythme, mais jamais à Laventille. De jour, passe par Woodford Square, bordé par la Red House et la cathédrale de la Trinité, surnommé « l'université de Woodford Square » pour ses orateurs."
       ],
-      "sleep": "Dans un hôtel sécurisé du centre ou de l'ouest de la ville.",
+      "sleep": "Dans un hôtel sécurisé, placé sous la surveillance de gardes, du centre ou de l'ouest de la ville. France Diplomatie recommande de ne pas séjourner dans le quartier de Carénage.",
       "see": [
         {
-          "name": "Queen's Park Savannah",
-          "note": "Le grand parc en plein cœur de la ville, ses pelouses et ses grands arbres."
-        },
-        {
           "name": "Le carnaval",
-          "note": "Il a lieu juste avant le Carême. Une explosion de musique et de couleurs."
+          "note": "Le lundi et le mardi qui précèdent le mercredi des Cendres, ouverts à l'aube par le J'ouvert. Une explosion de musique et de couleurs."
         },
         {
-          "name": "Les jardins botaniques",
-          "note": "Juste à côté de la Savannah, pour une pause à l'ombre."
+          "name": "Le jardin botanique royal",
+          "note": "Fondé en 1818 juste au nord de la Savannah, l'un des plus anciens jardins botaniques au monde, avec des arbres venus de tous les continents."
+        },
+        {
+          "name": "Les Magnificent Seven",
+          "note": "Sept bâtiments de la fin des époques victorienne et édouardienne, aux styles excentriques, alignées le long de Maraval Road, à l'ouest de la Savannah."
+        },
+        {
+          "name": "Maracas Bay",
+          "note": "Une plage de la Trinité sans grand risque pour la baignade, selon France Diplomatie. Le week-end, on y vient pour le bake and shark au petit déjeuner."
         }
       ],
       "hidden": [
         {
           "name": "Les répétitions de steelpan",
-          "note": "Dans les « panyards », avant le carnaval, avec un guide. Laisse-toi porter par le rythme."
+          "note": "Avant le carnaval, les steelbands répètent dans leurs « panyards » pour le Panorama, dont la finale se joue à la Savannah. Vas-y avec un guide, jamais à Laventille."
+        },
+        {
+          "name": "Woodford Square",
+          "note": "Bordé par la Red House et la cathédrale de la Trinité, ce square où l'on vient haranguer la foule est surnommé « l'université de Woodford Square ». À voir de jour."
         }
       ],
-      "eat": "Le doubles (beignets aux pois chiches) et le roti.",
-      "getAround": "Taxi, de préférence réservé par l'hôtel.",
-      "tip": "Une fois la nuit tombée, ne te déplace qu'en voiture.",
+      "eat": "Les doubles, des pois chiches au curry servis sur deux galettes frites, souvent au petit déjeuner, le roti, et le bake and shark, plat frit qu'on mange sur les plages comme Maracas.",
+      "getAround": "Taxi, de préférence réservé par l'hôtel ; une fois la nuit tombée, ne te déplace qu'en taxi. On roule à gauche, et les routes de montagne sont étroites et sinueuses.",
+      "tip": "Évite Laventille, Morvant, Beetham et Sealots, de jour comme de nuit. France Diplomatie déconseille aussi le belvédère de Fort George et l'intérieur de la Savannah.",
       "photo": {
         "src": "/images/destinations/trinite-et-tobago/port-d-espagne.jpg",
         "alt": "Les grands arbres et les pelouses de la Queen's Park Savannah, à Port-d'Espagne",

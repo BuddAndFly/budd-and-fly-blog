@@ -23,7 +23,7 @@
   },
   "summary": "Les Tonga se visitent de mai à octobre, en saison sèche, et de juillet à octobre, les baleines à bosse s'invitent dans les eaux de Vava'u. Le visa est gratuit et délivré à l'arrivée. L'archipel est en vigilance renforcée, avec une situation globalement bonne. Petit détail qui a son importance : le dimanche est consacré au repos et à l'église.",
   "intro": [
-    "Les Tonga, c'est d'abord Tongatapu, l'île principale, avec Nuku'alofa, la capitale, et ses plages bordées de falaises où les souffleurs projettent leurs jets d'eau dans le fracas des vagues. Puis Vava'u, un archipel de collines boisées et de baies abritées, réputé pour la voile et pour les baleines à bosse qui s'y invitent de juillet à octobre.",
+    "Les Tonga, c'est d'abord Tongatapu, l'île principale, avec Nuku'alofa, la capitale, et ses côtes où les souffleurs projettent leurs jets d'eau dans le fracas des vagues. Puis Vava'u, un archipel de falaises et de baies abritées, réputé pour la voile et pour les baleines à bosse qui s'y invitent de juillet à octobre.",
     "Pars de mai à octobre, pendant la saison sèche. Le visa de tourisme est gratuit et délivré à l'arrivée, sur présentation d'un passeport valable 6 mois après la fin du séjour et d'un billet retour. L'archipel est en vigilance renforcée, avec une situation globalement bonne : évite de te déplacer en solo la nuit. Depuis le 19 novembre 2026, une sécheresse liée à El Niño a entraîné l'état d'urgence, et Vava'u est particulièrement touchée.",
     "En huit jours, compte deux jours à Tongatapu pour les souffleurs et le trilithe, puis six jours à Vava'u pour les baleines et la voile. Et garde en tête que le dimanche est consacré au repos et à l'église. Ce guide te donne, île par île, les lieux à voir, les coins plus secrets et les infos pratiques pour passer d'une île à l'autre."
   ],
@@ -141,41 +141,51 @@
   "cities": [
     {
       "slug": "tongatapu",
+      "index": true,
       "name": "Tongatapu",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "L'île principale, avec Nuku'alofa, la capitale, et ses plages bordées de falaises. Le point de départ de tout ton voyage.",
+      "summary": "L'île principale, avec Nuku'alofa, la capitale, une côte sud escarpée et les tombeaux des anciens rois. Le point de départ de tout ton voyage.",
       "story": [
-        "L'île principale est le point de départ de tout ton voyage, avec Nuku'alofa, la capitale, et ses plages bordées de falaises. Le long de ces falaises, les souffleurs de Mapu'a 'a Vaea font jaillir leurs jets d'eau dans le fracas des vagues. Autre arrêt, le trilithe de Ha'amonga : un monument de pierre ancien, mystérieux et imposant.",
-        "Le palais royal, lui, s'admire de l'extérieur. Pour plonger dans la vie de l'île, file plutôt au marché de Talamahu, entre fruits et artisanat. Et souviens-toi que le dimanche est consacré au repos et à l'église."
+        "Tout commence ici, sur l'île principale, avec Nuku'alofa, la capitale, une côte sud escarpée et les tombeaux des anciens rois. Près de Houma, sur la côte sud-ouest, les souffleurs de Mapu'a 'a Vaea font jaillir des centaines de jets d'eau du récif corallien, chaque fois que les vagues s'y engouffrent. À l'autre bout de l'île, à Niutōua, le trilithe de Ha'amonga dresse ses deux blocs de calcaire corallien coiffés d'un linteau, vers le XIIIe siècle. La tradition l'attribue au héros Maui.",
+        "En ville, le palais royal, un palais de bois bâti en 1867 et résidence officielle du roi, ne se visite pas, mais se voit bien depuis le front de mer. Pour remonter plus loin dans l'histoire, file à Mu'a, sur la rive est du lagon : l'ancienne capitale des Tu'i Tonga est connue pour ses langi, les tombeaux royaux.",
+        "Pour plonger dans la vie de l'île, passe au marché de Talamahu, à Nuku'alofa, entre fruits et artisanat. Puis cap sur la côte sud-est et l'arche de Hufangalupe, un pont naturel né de l'effondrement du toit d'une grotte marine. Son nom signifie « la porte du pigeon », et une plage du même nom l'attend tout près."
       ],
-      "sleep": "À Nuku'alofa ou sur la côte.",
+      "sleep": "À Nuku'alofa, la capitale, ou sur la côte. Pangaimotu, petite île toute proche de Nuku'alofa, accueille un resort.",
       "see": [
         {
           "name": "Les souffleurs de Mapu'a 'a Vaea",
-          "note": "Des jets d'eau qui jaillissent le long des falaises, dans le fracas des vagues."
+          "note": "Près de Houma, sur la côte sud-ouest, des centaines de jets d'eau jaillissent du récif corallien quand les vagues s'y engouffrent."
         },
         {
           "name": "Le trilithe de Ha'amonga",
-          "note": "Un monument de pierre ancien, mystérieux et imposant."
+          "note": "À l'est de l'île, à Niutōua, deux blocs de calcaire corallien coiffés d'un linteau, dressés vers le XIIIe siècle. La tradition l'attribue au héros Maui."
         },
         {
           "name": "Le palais royal",
-          "note": "À admirer de l'extérieur."
+          "note": "Un palais de bois bâti en 1867, résidence officielle du roi, à Nuku'alofa. Il ne se visite pas, mais se voit bien depuis le front de mer."
+        },
+        {
+          "name": "Les tombeaux royaux de Mu'a",
+          "note": "Sur la rive est du lagon, l'ancienne capitale des Tu'i Tonga est connue pour ses langi, les tombeaux des anciens rois."
         }
       ],
       "hidden": [
         {
           "name": "Le marché de Talamahu",
-          "note": "Fruits et artisanat, pour plonger dans la vie de l'île."
+          "note": "Le marché de Nuku'alofa, entre fruits et artisanat, pour plonger dans la vie de l'île."
+        },
+        {
+          "name": "L'arche de Hufangalupe",
+          "note": "Sur la côte sud-est, un pont naturel né de l'effondrement du toit d'une grotte marine. Son nom signifie « la porte du pigeon », et une plage du même nom est toute proche."
         }
       ],
-      "eat": "L'ota 'ika (poisson cru mariné) et le cochon de lait.",
-      "getAround": "Location de voiture ou taxi.",
-      "tip": "Le dimanche, presque tout est fermé : anticipe tes repas.",
+      "eat": "L''ota 'ika, plat national, du poisson cru mariné dans le jus d'agrumes et le lait de coco, et le lu, des feuilles de taro garnies de viande ou de poisson. Le cochon, lui, se réserve aux grandes occasions.",
+      "getAround": "Location de voiture, avec le permis tongien temporaire exigé même en location : on roule à gauche. Sinon, le taxi. La gare routière centrale est sur Vuna Road, le front de mer de Nuku'alofa.",
+      "tip": "Le dimanche, toute activité commerciale est interdite, sauf dans les resorts : anticipe tes repas. Et évite de te déplacer en solo la nuit.",
       "photo": {
         "src": "/images/destinations/tonga/tongatapu.jpg",
         "alt": "Une plage de sable bordée de falaises dans le sud de Tongatapu",
@@ -188,19 +198,20 @@
     },
     {
       "slug": "vavau",
+      "index": true,
       "name": "Vava'u",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Un archipel de collines boisées et de baies abritées, réputé pour ses baleines et la voile. Le rêve des amoureux de l'océan.",
+      "summary": "Une île principale, une quarantaine d'îlots, des falaises au nord et un dédale d'îles et de chenaux au sud. Réputé pour ses baleines et la voile, le rêve des amoureux de l'océan.",
       "story": [
-        "Collines boisées, baies abritées : cet archipel est réputé pour ses baleines et la voile, le rêve des amoureux de l'océan. De juillet à octobre, les baleines à bosse sont au rendez-vous : pars avec un opérateur agréé, pour une rencontre qui marque une vie.",
-        "Entre deux sorties, la voile entre les îles te mène d'un mouillage abrité à l'autre, d'île en île, au gré du vent. En chemin, les grottes marines, Swallows Cave et Mariner's Cave, se creusent dans les falaises boisées.",
-        "Pour un bout de sable rien qu'à toi, rejoins en bateau les plages des îlots. Avant de partir, renseigne-toi auprès de ton hébergement : Vava'u est particulièrement touchée par la sécheresse liée à El Niño."
+        "Ici, l'océan donne le rythme. Une île principale, une quarantaine d'îlots, des falaises au nord et, au sud, un dédale d'îles et de chenaux : le rêve des amoureux de l'océan. De juillet à octobre, les baleines à bosse sont au rendez-vous. Pars avec un opérateur agréé, pour une rencontre qui marque une vie.",
+        "Le paysage attire les voiliers du monde entier, et la voile entre les îles te mène d'un mouillage abrité à l'autre. Beaucoup jettent l'ancre à Neiafu, la deuxième ville du pays, au bord de Port of Refuge, l'un des ports naturels les mieux protégés du Pacifique, sous le sommet plat du mont Talau. Depuis la mer, pars aussi à la découverte des grottes marines, Swallows Cave et Mariner's Cave : ici, on explore même des grottes sous l'eau.",
+        "Pour un bout de sable rien qu'à toi, rejoins en bateau les plages des îlots. Et pour une pause verte entre deux sorties en mer, le jardin botanique 'Ene'io, sur l'île principale, est le seul des Tonga."
       ],
-      "sleep": "À Neiafu ou sur une île.",
+      "sleep": "À Neiafu, la ville principale, au bord du port de Port of Refuge, ou sur l'une des îles.",
       "see": [
         {
           "name": "Les baleines à bosse",
@@ -208,22 +219,30 @@
         },
         {
           "name": "La voile entre les îles",
-          "note": "Des mouillages abrités, d'île en île, au gré du vent."
+          "note": "Le paysage attire les voiliers du monde entier. Au sud, l'archipel s'éparpille en petites îles et chenaux : des mouillages abrités, d'île en île."
         },
         {
           "name": "Les grottes marines",
-          "note": "Swallows Cave et Mariner's Cave, creusées dans les falaises boisées."
+          "note": "Swallows Cave et Mariner's Cave, deux grottes à découvrir depuis la mer. Ici, on explore aussi des grottes sous l'eau."
+        },
+        {
+          "name": "Neiafu et Port of Refuge",
+          "note": "La deuxième ville du pays, au bord d'un port en eau profonde, l'un des ports naturels les mieux protégés du Pacifique. Au nord-ouest, le mont Talau dresse son sommet plat."
         }
       ],
       "hidden": [
         {
           "name": "Les plages des îlots",
           "note": "À rejoindre en bateau, pour un bout de sable rien qu'à toi."
+        },
+        {
+          "name": "Le jardin botanique 'Ene'io",
+          "note": "Sur l'île principale, le seul jardin botanique des Tonga. Une pause verte entre deux sorties en mer."
         }
       ],
-      "eat": "Le poisson et les fruits tropicaux.",
-      "getAround": "Avion ou ferry depuis Tongatapu.",
-      "tip": "Choisis un opérateur qui respecte les règles d'approche des baleines, c'est non négociable.",
+      "eat": "Le poisson, à goûter en 'ota 'ika, mariné dans le jus d'agrumes et le lait de coco, et les fruits tropicaux. Vava'u est aussi une destination de pêche sportive, notamment à l'espadon voilier.",
+      "getAround": "Avion depuis Tongatapu jusqu'à l'aéroport international de Vava'u, ou ferry, plus lent. Sur place, le bateau pour les îles et les sorties en mer.",
+      "tip": "Choisis un opérateur qui respecte les règles d'approche des baleines. Vava'u est touchée par la sécheresse liée à El Niño : renseigne-toi auprès de ton hébergement.",
       "photo": {
         "src": "/images/destinations/tonga/vavau.jpg",
         "alt": "Falaises boisées de l'île de Kapa, près de la grotte Swallows Cave, à Vava'u",
