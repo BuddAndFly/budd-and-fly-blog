@@ -39,7 +39,7 @@
     },
     {
       "title": "La fin de la saison sèche, de septembre à novembre",
-      "text": "Septembre est excellent partout. En octobre, les jacarandas fleurissent et c'est le moment des bébés lémuriens. Novembre est chaud et clôt la saison sèche. Bon à savoir : la piste vers les Tsingy n'est praticable qu'à peu près de mai à novembre."
+      "text": "Septembre est excellent partout. En octobre, les jacarandas fleurissent et c'est le moment des bébés lémuriens. Novembre est chaud et clôt la saison sèche. Bon à savoir : le parc des Tsingy ferme pendant la saison des pluies, et la période la plus favorable pour y aller va de mai à octobre."
     }
   ],
   "stepsIntro": "Sept étapes, de la capitale aux plages du nord et de l'est : la RN7, Andasibe, Morondava et les Tsingy, Nosy Be, Antananarivo, Sainte-Marie et le grand nord. Choisis selon ton temps et la saison.",
@@ -146,6 +146,7 @@
   "cities": [
     {
       "slug": "rn7",
+      "index": true,
       "name": "La RN7 (des hauts plateaux à Tuléar)",
       "nights": "8 à 10 nuits",
       "for": [
@@ -154,36 +155,45 @@
       ],
       "summary": "La route mythique, qui file des rizières jusqu'à la mer en passant par des villes d'artisans, des parcs à lémuriens et des canyons dorés. Un voyage dans le voyage.",
       "story": [
-        "Un voyage dans le voyage : la route mythique file des rizières jusqu'à la mer, en passant par des villes d'artisans, des parcs à lémuriens et des canyons dorés. Côté forêt, le parc de Ranomafana est une forêt humide et luxuriante, où l'on guette les lémuriens bambous. Dans la réserve d'Anja, gérée par la communauté, ce sont les lémuriens catta qui t'attendent : une belle rencontre.",
-        "Le parc de l'Isalo, lui, change complètement de décor, avec ses canyons de grès et ses piscines naturelles où piquer une tête, au milieu de la savane dorée. Et pour une immersion dans la vie locale, fais halte à Ambalavao : on y découvre le papier antaimoro, et on y flâne au marché aux zébus."
+        "Un voyage dans le voyage : la route file des rizières jusqu'à la mer, de ville d'artisans en parc à lémuriens. Premier arrêt à Antsirabe, la « Vichy malgache », ville d'eau fondée pour son climat frais, avec ses thermes et sa gare de l'époque coloniale, et les lacs volcaniques d'Andraikiba et de Tritriva tout près. Plus loin, Ranomafana t'ouvre sa forêt humide classée à l'Unesco : on y guette les lémuriens bambous, des sentiers mènent à des cascades, et le village voisin a ses sources chaudes.",
+        "Au bord de la RN7, au sud d'Ambalavao, la réserve d'Anja est gérée par une association villageoise. Ses lémuriens catta sont habitués aux visiteurs, mais pas question de les nourrir. Puis le décor change complètement à l'Isalo : canyons de grès, piscines naturelles où piquer une tête et savane, au départ de Ranohira. En saison des pluies, oublie les canyons l'après-midi, à cause des crues subites.",
+        "Pour une immersion dans la vie locale, fais halte à Ambalavao : papier antaimoro fait d'écorce, soie tissée à partir de vers nourris au tapia, et marché aux zébus deux fois par semaine. Ambositra, elle, est la capitale malgache du travail du bois, héritière de l'art zafimaniry, avec ses ateliers de marqueterie et ses maisons coloniales aux balcons sculptés."
       ],
-      "sleep": "À Antsirabe, Ranomafana, Isalo, puis Ifaty.",
+      "sleep": "À Antsirabe, à Ranomafana, où des écolodges bordent l'entrée du parc, à Ranohira, porte de l'Isalo, puis à Ifaty, villages de pêcheurs vezo au nord de Tuléar.",
       "see": [
         {
           "name": "Le parc de Ranomafana",
-          "note": "Une forêt humide et luxuriante, où l'on guette les lémuriens bambous."
+          "note": "Une forêt tropicale humide classée à l'Unesco, où l'on guette les lémuriens bambous. Des sentiers mènent à des cascades, et le village voisin a ses sources chaudes."
         },
         {
           "name": "Le parc de l'Isalo",
-          "note": "Des canyons de grès et des piscines naturelles où piquer une tête, au milieu de la savane dorée."
+          "note": "Des canyons de grès, des piscines naturelles où piquer une tête et une savane, au départ de Ranohira. En saison des pluies, évite les canyons l'après-midi : gare aux crues subites."
         },
         {
           "name": "La réserve d'Anja",
-          "note": "Des lémuriens catta, dans une réserve gérée par la communauté. Une belle rencontre."
+          "note": "Au bord de la RN7, au sud d'Ambalavao, une réserve gérée par une association villageoise. Ses lémuriens catta sont habitués aux visiteurs, mais il est interdit de les nourrir."
+        },
+        {
+          "name": "Antsirabe",
+          "note": "La « Vichy malgache », ville d'eau fondée pour son climat frais. Thermes et gare datent de l'époque coloniale, et les lacs volcaniques d'Andraikiba et de Tritriva sont tout près."
         }
       ],
       "hidden": [
         {
           "name": "Ambalavao",
-          "note": "Le papier antaimoro et le marché aux zébus, pour une immersion dans la vie locale."
+          "note": "Le papier antaimoro, fait d'écorce, la soie tissée à partir de vers nourris au tapia, et un marché aux zébus deux fois par semaine, pour une immersion dans la vie locale."
+        },
+        {
+          "name": "Ambositra",
+          "note": "La capitale malgache du travail du bois, héritière de l'art zafimaniry. Ateliers de marqueterie et de sculpture, et maisons coloniales aux balcons de bois sculpté."
         }
       ],
-      "eat": "Le romazava (bouillon de zébu aux brèdes) et le riz à chaque repas.",
-      "getAround": "Voiture avec chauffeur.",
-      "tip": "Dans les parcs, les guides locaux sont obligatoires, et c'est aussi un revenu pour les villages. Tout le monde y gagne.",
+      "eat": "Le romazava, bouillon de zébu aux brèdes et plat national, toujours avec du riz, qui accompagne presque chaque repas. Et le sakay, condiment pimenté servi à part.",
+      "getAround": "Voiture avec chauffeur, conseillée par France Diplomatie. La RN7 relie Antananarivo à Tuléar par Antsirabe, Ambositra, Fianarantsoa, Ambalavao, Ihosy et Ranohira.",
+      "tip": "Dans les parcs nationaux, un guide local est obligatoire. Et ne roule jamais de nuit : France Diplomatie le déconseille instamment sur les routes nationales.",
       "photo": {
         "src": "/images/destinations/madagascar/rn7.jpg",
-        "alt": "Les falaises et la savane dorée du parc de l'Isalo",
+        "alt": "Les falaises et la savane du parc de l'Isalo",
         "credit": {
           "author": "No machine-readable author provided. Moongateclimber assumed (based on copyright",
           "license": "CC BY-SA 3.0",
@@ -193,6 +203,7 @@
     },
     {
       "slug": "andasibe",
+      "index": true,
       "name": "Andasibe",
       "nights": "2 nuits",
       "for": [
@@ -201,28 +212,42 @@
       ],
       "summary": "Une forêt humide où résonne le chant de l'indri, le plus grand des lémuriens, perché dans les arbres. Ce son-là, tu ne l'oublieras pas.",
       "story": [
-        "Ici, une forêt humide où résonne le chant de l'indri, le plus grand des lémuriens, perché dans les arbres. Dans le parc national d'Andasibe-Mantadia, c'est le matin qu'il faut être là, quand leur chant emplit la forêt. Ce son-là, tu ne l'oublieras pas.",
-        "À la nuit tombée, une visite nocturne te fait découvrir caméléons et micro-cèbes, à la lueur de la lampe. Et pour voir des lémuriens de tout près, la réserve de Vakona accueille des animaux habitués à l'homme."
+        "Ici, une forêt humide où résonne le chant de l'indri, l'un des plus grands lémuriens, perché dans les arbres. Ce son-là, tu ne l'oublieras pas. Pour l'entendre, file à la réserve d'Analamazaotra, l'ancienne réserve du Périnet, à deux pas de la RN2 : ses groupes chantent surtout le matin, du haut des arbres. Plus vaste et en forêt primaire, le parc national de Mantadia demande d'organiser son transport auprès des hôtels, puis de marcher avec un guide local.",
+        "Juste à côté, la station forestière d'Analamazaotra est gérée par l'association villageoise Mitsinjo et se reboise peu à peu. Des indris y sont habitués aux visiteurs, avec des tenrecs et des caméléons, dont le caméléon de Parson. Ouvre aussi l'œil pour les propithèques à diadème, réintroduits dans la réserve avec des lémuriens vari noir et blanc : des petits y sont nés, sous les yeux des visiteurs.",
+        "Plus discret, le marais de Torotorofotsy, au nord-ouest d'Andasibe, est l'un des rares refuges de la mantelle dorée, une petite grenouille menacée. Et entre deux marches, le parc à orchidées ouvert au public rappelle que ces fleurs font partie de la flore de cette forêt dense."
       ],
-      "sleep": "En lodge près du parc.",
+      "sleep": "Dans les hôtels installés en périphérie du parc, ou sous la tente dans l'un des deux campings du parc, Indri et Tanafisaka.",
       "see": [
         {
-          "name": "Le parc national d'Andasibe-Mantadia",
-          "note": "Les indris, le matin, quand leur chant résonne dans la forêt."
+          "name": "La réserve d'Analamazaotra",
+          "note": "L'ancienne réserve du Périnet, à deux pas de la RN2 : c'est là que vit l'indri, l'un des deux plus grands lémuriens. Ses groupes chantent surtout le matin, perchés en haut des arbres."
         },
         {
-          "name": "Une visite nocturne",
-          "note": "Caméléons et micro-cèbes, à la lueur de la lampe, à la nuit tombée."
+          "name": "Le parc national de Mantadia",
+          "note": "L'autre partie du parc, plus vaste, en forêt primaire. Organise ton transport auprès des hôtels pour y aller, puis marche avec un guide local, obligatoire."
         },
         {
-          "name": "La réserve de Vakona",
-          "note": "Des lémuriens habitués à l'homme, pour les voir de tout près."
+          "name": "La station forestière d'Analamazaotra",
+          "note": "Une forêt gérée par l'association villageoise Mitsinjo et en cours de reboisement. Des indris habitués aux visiteurs, des tenrecs et des caméléons, dont le caméléon de Parson."
+        },
+        {
+          "name": "Les propithèques à diadème",
+          "note": "Des lémuriens réintroduits dans la réserve par un programme de conservation, avec des lémuriens vari noir et blanc. Des petits y sont nés, sous les yeux des visiteurs."
         }
       ],
-      "hidden": [],
-      "eat": "Les repas du lodge.",
-      "getAround": "Voiture depuis Antananarivo (environ 4 h).",
-      "tip": "Mets ton réveil : les indris chantent surtout tôt le matin.",
+      "hidden": [
+        {
+          "name": "Le marais de Torotorofotsy",
+          "note": "Une zone humide au nord-ouest d'Andasibe, l'un des rares refuges de la mantelle dorée, une petite grenouille menacée."
+        },
+        {
+          "name": "Le parc à orchidées",
+          "note": "Un jardin d'orchidées ouvert au public, à combiner avec la visite du parc : les orchidées font partie de la flore de cette forêt dense."
+        }
+      ],
+      "eat": "Le riz avec son laoka, l'accompagnement en sauce, souvent à base de tomate sur les hauts plateaux, et le sakay, condiment au piment, gingembre et ail, à ajouter selon ton goût.",
+      "getAround": "Voiture avec chauffeur depuis Antananarivo, vers l'est, par la RN2, une route goudronnée : moins de trois heures de route. Pour Mantadia, le transport s'organise sur place, auprès des hôtels.",
+      "tip": "Mets ton réveil : les indris chantent surtout le matin. Dans les deux secteurs du parc, la visite se fait avec un guide local, obligatoire.",
       "photo": {
         "src": "/images/destinations/madagascar/andasibe.jpg",
         "alt": "Un indri dans les arbres de la forêt d'Andasibe",
@@ -235,6 +260,7 @@
     },
     {
       "slug": "morondava",
+      "index": true,
       "name": "Morondava et les Tsingy",
       "nights": "3 nuits",
       "for": [
@@ -243,34 +269,42 @@
       ],
       "summary": "L'allée des Baobabs embrasée par le coucher du soleil, puis les forêts de pierre des Tsingy de Bemaraha. Deux décors qu'on croirait sortis d'un autre monde.",
       "story": [
-        "Deux décors qu'on croirait sortis d'un autre monde. D'abord l'allée des Baobabs, à voir au coucher et au lever du soleil, quand les géants se découpent dans les plus belles lumières. Autre curiosité, le baobab amoureux réunit deux arbres tendrement entrelacés. Oui, c'est mignon.",
-        "Puis cap sur les Tsingy de Bemaraha, classés à l'Unesco. Passerelles et via ferrata t'emmènent au cœur de cette forêt de pierre, l'autre grand décor de l'étape.",
-        "Plus confidentielle, la forêt de Kirindy est l'endroit où tenter d'apercevoir le fossa, un prédateur endémique. Avance en toute discrétion et ouvre l'œil."
+        "Deux décors qu'on croirait sortis d'un autre monde. Le premier, c'est l'allée des Baobabs : des baobabs de Grandidier, les renala, « mères de la forêt », bordent la piste entre Morondava et Belo-sur-Tsiribihina. Monument naturel protégé, ils sont les vestiges d'une ancienne forêt dense. Un peu plus loin, le baobab amoureux réunit deux arbres d'une autre espèce endémique, enroulés l'un autour de l'autre. Oui, c'est mignon.",
+        "Le second décor t'attend au nord : les Tsingy de Bemaraha, classés à l'Unesco, où le Grand et le Petit Tsingy dressent leurs forêts d'aiguilles calcaires. En malgache, tsingy désigne un lieu où l'on ne peut pas marcher pieds nus. La Manambolo traverse le parc et y creuse ses gorges profondes, au pied de Bekopaka, porte d'entrée des Tsingy.",
+        "Hors des sentiers battus, la forêt de Kirindy, réserve privée de forêt sèche, se visite de jour ou de nuit : c'est là qu'on tente d'apercevoir le fossa, prédateur endémique, et des lémuriens nocturnes. Sur le littoral, Belo-sur-Mer vit au rythme de ses charpentiers de boutres, ces voiliers traditionnels en bois, et de ses marais salants. Le village est aussi la porte du parc national de Kirindy Mitea."
       ],
-      "sleep": "À Morondava et à Bekopaka.",
+      "sleep": "À Morondava, puis à Bekopaka, le village à l'entrée sud du parc des Tsingy.",
       "see": [
         {
           "name": "L'allée des Baobabs",
-          "note": "Au coucher et au lever du soleil, quand les géants se découpent dans les plus belles lumières."
-        },
-        {
-          "name": "Les Tsingy de Bemaraha",
-          "note": "Classés à l'Unesco : passerelles et via ferrata au cœur d'une forêt de pierre."
+          "note": "Des baobabs de Grandidier, les renala, « mères de la forêt », bordent la piste entre Morondava et Belo-sur-Tsiribihina. Un monument naturel protégé, vestige d'une ancienne forêt dense."
         },
         {
           "name": "Le baobab amoureux",
-          "note": "Deux arbres tendrement entrelacés. Oui, c'est mignon."
+          "note": "Un peu plus loin, deux baobabs d'une autre espèce endémique ont poussé en s'enroulant l'un autour de l'autre. Oui, c'est mignon."
+        },
+        {
+          "name": "Les Tsingy de Bemaraha",
+          "note": "Classés à l'Unesco, le Grand et le Petit Tsingy dressent leurs forêts d'aiguilles calcaires. Tsingy désigne en malgache un lieu où l'on ne peut pas marcher pieds nus."
+        },
+        {
+          "name": "Les gorges de la Manambolo",
+          "note": "La rivière traverse le parc des Tsingy et y creuse une gorge profonde. Bekopaka, porte d'entrée du parc, est posé sur ses rives."
         }
       ],
       "hidden": [
         {
           "name": "La forêt de Kirindy",
-          "note": "Pour tenter d'apercevoir le fossa, un prédateur endémique, en toute discrétion."
+          "note": "Une réserve privée de forêt sèche, à visiter de jour ou de nuit, pour tenter d'apercevoir le fossa, un prédateur endémique, et des lémuriens nocturnes."
+        },
+        {
+          "name": "Belo-sur-Mer",
+          "note": "Un village du littoral connu pour ses charpentiers de boutres, voiliers traditionnels en bois, et pour ses marais salants. C'est aussi la porte du parc national de Kirindy Mitea."
         }
       ],
-      "eat": "Les fruits de mer de Morondava.",
-      "getAround": "Vol vers Morondava, puis 4x4 (piste ouverte en saison sèche seulement).",
-      "tip": "La piste vers les Tsingy n'est praticable qu'à peu près de mai à novembre : cale ton voyage en conséquence.",
+      "eat": "Les fruits de mer, plus faciles à trouver sur la côte, et les plats en sauce au lait de coco des régions côtières, toujours servis avec du riz.",
+      "getAround": "Vol vers Morondava, puis 4x4 : piste jusqu'à Belo-sur-Tsiribihina, bac sur le fleuve Tsiribihina, puis piste jusqu'à Bekopaka. Praticable en saison sèche seulement.",
+      "tip": "Le parc des Tsingy ferme pendant la saison des pluies, quand les pistes deviennent impraticables. Vise la saison sèche, de mai à octobre, la période la plus favorable.",
       "photo": {
         "src": "/images/destinations/madagascar/morondava.jpg",
         "alt": "L'allée des Baobabs près de Morondava",
@@ -283,6 +317,7 @@
     },
     {
       "slug": "nosy-be",
+      "index": true,
       "name": "Nosy Be",
       "nights": "4 nuits",
       "for": [
@@ -291,33 +326,42 @@
       ],
       "summary": "L'île aux parfums, avec ses plages, ses îlots et ses fonds marins, sans oublier ses caméléons aux couleurs vives. L'étape farniente bien méritée après les pistes.",
       "story": [
-        "Après les pistes, voici l'étape farniente bien méritée. L'île aux parfums aligne plages, îlots et fonds marins, sans oublier ses caméléons aux couleurs vives. Cap sur Nosy Iranja, deux îles reliées par un banc de sable, comme un trait de pinceau sur la mer.",
-        "Dans la réserve de Lokobe, lémuriens et caméléons vivent dans une forêt préservée. Et pour finir la journée, monte au mont Passot admirer le coucher du soleil sur les lacs : un pur moment de magie. Pour souffler, file à Nosy Tanikely : on y fait du snorkeling avec les tortues, dans une eau limpide."
+        "Après les pistes, voici l'étape farniente bien méritée. L'île aux parfums aligne plages, îlots et fonds marins, sans oublier ses caméléons aux couleurs vives. Au sud-est, la réserve de Lokobe protège une forêt où vivent lémurs noirs, lémuriens nocturnes et le caméléon panthère de Nosy Be. Au centre, une route goudronnée grimpe au mont Passot, colline volcanique, en passant près des lacs sacrés nés d'anciens volcans : du sommet, la vue plonge sur l'un d'eux.",
+        "Puis on prend la mer. Les excursions partent de la plage d'Ambatoloaka vers les îles alentour, comme Nosy Iranja, l'une des petites îles de l'archipel. Au sud de Nosy Be, l'île volcanique de Nosy Komba abrite une forte concentration de lémurs à fourrure noire, et plusieurs espèces de caméléons.",
+        "Pour souffler, cap sur Nosy Tanikely, parc national marin surnommé « l'aquarium naturel » : coraux, poissons colorés, tortues vertes et tortues imbriquées. Tout prélèvement d'animaux y est interdit. De retour sur l'île, flâne à Hell-Ville, Andoany en malgache, chef-lieu et port principal né d'un poste militaire français, avec ses constructions coloniales et ses vieux canons pointés vers le large."
       ],
-      "sleep": "À Ambatoloaka ou sur les îlots voisins.",
+      "sleep": "À Ambatoloaka, ancien village de pêcheurs devenu le point de départ des excursions, ou sur la côte sud-est, dans les villages préservés proches de Lokobe.",
       "see": [
         {
           "name": "Nosy Iranja",
-          "note": "Deux îles reliées par un banc de sable, comme un trait de pinceau sur la mer."
+          "note": "L'une des petites îles de l'archipel de Nosy Be, à rejoindre en excursion en bateau : les sorties vers les îles alentour partent de la plage d'Ambatoloaka."
         },
         {
           "name": "La réserve de Lokobe",
-          "note": "Des lémuriens et des caméléons, dans une forêt préservée."
+          "note": "Au sud-est de l'île, une forêt préservée où vivent lémurs noirs et lémuriens nocturnes, ainsi que le caméléon panthère de Nosy Be, aux couleurs vives."
         },
         {
           "name": "Le mont Passot",
-          "note": "Le coucher du soleil sur les lacs, un pur moment de magie."
+          "note": "Une colline volcanique au centre de l'île, accessible par une route goudronnée qui passe près des lacs sacrés, nés d'anciens volcans. Du sommet, la vue plonge sur l'un d'eux."
+        },
+        {
+          "name": "Nosy Komba",
+          "note": "Une île volcanique au sud de Nosy Be, où vit une forte concentration de lémurs à fourrure noire. Elle abrite aussi plusieurs espèces de caméléons."
         }
       ],
       "hidden": [
         {
           "name": "Nosy Tanikely",
-          "note": "Du snorkeling avec les tortues, dans une eau limpide."
+          "note": "Un parc national marin surnommé « l'aquarium naturel » : coraux, poissons colorés, tortues vertes et tortues imbriquées. Tout prélèvement d'animaux y est interdit."
+        },
+        {
+          "name": "Hell-Ville",
+          "note": "Andoany de son nom malgache, le chef-lieu et port principal de l'île, né d'un poste militaire français. Constructions coloniales et vieux canons pointés vers le large."
         }
       ],
-      "eat": "Le poisson coco et l'ylang-ylang… à respirer.",
-      "getAround": "Vol depuis Antananarivo, puis bateaux.",
-      "tip": "Choisis des opérateurs qui respectent la faune marine : pas de contact avec les tortues.",
+      "eat": "Le riz et son laoka, souvent cuisiné au lait de coco sur la côte, les achards de mangue ou de citron qui accompagnent les repas du nord-ouest, et l'ylang-ylang… à respirer.",
+      "getAround": "Vol jusqu'à l'aéroport de Fascène, ou bateau depuis le port d'Ankify jusqu'à Hell-Ville. Une route fait le tour de l'île, avec taxis et tuk-tuks. Les excursions en bateau partent d'Ambatoloaka.",
+      "tip": "France Diplomatie appelle à rester vigilant à Nosy Be. Évite les plages et les lieux isolés à la nuit tombée.",
       "photo": {
         "src": "/images/destinations/madagascar/nosy-be.jpg",
         "alt": "Un caméléon panthère mâle aux couleurs vives, à Nosy Be",
@@ -330,6 +374,7 @@
     },
     {
       "slug": "antananarivo",
+      "index": true,
       "name": "Antananarivo et Ambohimanga",
       "nights": "1 à 2 nuits",
       "for": [
@@ -338,11 +383,11 @@
       ],
       "summary": "Une capitale étagée sur ses collines, dominée par le palais de la Reine, et la colline royale d'Ambohimanga à deux pas : Tana raconte l'histoire du royaume merina. Une étape d'arrivée ou de départ, à ne pas zapper.",
       "story": [
-        "Étagée sur ses collines, Tana raconte l'histoire du royaume merina. À l'arrivée ou au départ, ne la zappe pas. Le Rova, le palais de la Reine, coiffe la colline d'Analamanga, au-dessus de la ville. Ravagé par un incendie en 1995, il a été longuement restauré. Tout près, le palais d'Andafiavaratra fut la demeure du Premier ministre Rainilaiarivony, figure du XIXe siècle malgache.",
-        "À une vingtaine de kilomètres de la capitale, la colline royale d'Ambohimanga est inscrite à l'Unesco. Tombeaux royaux, maison du roi Andrianampoinimerina et palais d'été d'une reine s'y trouvent, sur un lieu de pèlerinage toujours vivant.",
-        "Avant de partir dans les parcs, fais un tour au parc de Tsimbazaza, le zoo et jardin botanique de la capitale : de quoi découvrir une partie de la faune unique de l'île."
+        "Étagée sur ses collines, Tana raconte l'histoire du royaume merina. À l'arrivée ou au départ, ne la zappe pas. Le Rova, le palais de la Reine, coiffe la colline d'Analamanga, au-dessus de la ville. Ravagé par un incendie en 1995, il a été longuement restauré. Sur les hauteurs, le palais d'Andafiavaratra, ancienne demeure du Premier ministre Rainilaiarivony, est devenu un musée qui abrite les objets sauvés de l'incendie.",
+        "Plus bas, au sud de la Haute-Ville, le lac Anosy dessine un cœur. Sur son îlot se dresse le monument aux morts de l'Ange noir, et en octobre, les jacarandas fleurissent sur ses rives. À une vingtaine de kilomètres au nord-est, la colline royale d'Ambohimanga, inscrite à l'Unesco, garde tombeaux royaux, maison du roi Andrianampoinimerina et palais d'été d'une reine, sur un lieu de pèlerinage toujours vivant.",
+        "Avant de partir dans les parcs, fais un tour au parc de Tsimbazaza, zoo et jardin botanique de la capitale : la faune unique de l'île, et un musée avec des squelettes d'animaux disparus, comme l'oiseau-éléphant. Au sud-ouest, le long de la RN1, le Lemurs' Park accueille en liberté des lémuriens, souvent d'anciens animaux de compagnie saisis, avant leur réintroduction."
       ],
-      "sleep": "Près du centre et du Rova, pour limiter les trajets dans une ville souvent embouteillée.",
+      "sleep": "Dans le centre, près des sites historiques, pour limiter les trajets : les rues de Tana sont fortement embouteillées.",
       "see": [
         {
           "name": "Le Rova (palais de la Reine)",
@@ -350,25 +395,34 @@
         },
         {
           "name": "La colline royale d'Ambohimanga",
-          "note": "Inscrite à l'Unesco, à une vingtaine de kilomètres de la capitale. Tombeaux royaux, maison du roi Andrianampoinimerina et palais d'été d'une reine, sur un lieu de pèlerinage toujours vivant."
+          "note": "Inscrite à l'Unesco, à une vingtaine de kilomètres au nord-est. Tombeaux royaux, maison du roi Andrianampoinimerina et palais d'été d'une reine, sur un lieu de pèlerinage toujours vivant."
         },
         {
           "name": "Le palais d'Andafiavaratra",
-          "note": "Tout près du Rova, l'ancienne demeure du Premier ministre Rainilaiarivony, figure du XIXe siècle malgache."
+          "note": "Sur les hauteurs de la ville, l'ancienne demeure du Premier ministre Rainilaiarivony, devenue musée. Elle abrite les objets sauvés de l'incendie du Rova."
+        },
+        {
+          "name": "Le lac Anosy",
+          "note": "Un lac artificiel en forme de cœur, au sud de la Haute-Ville. Sur son îlot se dresse le monument aux morts de l'Ange noir, et en octobre, les jacarandas fleurissent sur ses rives."
         }
       ],
       "hidden": [
         {
           "name": "Le parc de Tsimbazaza",
-          "note": "Le zoo et jardin botanique de la capitale, pour découvrir une partie de la faune unique de l'île avant de partir dans les parcs."
+          "note": "Le zoo et jardin botanique de la capitale, avec la faune unique de l'île et un musée où l'on voit des squelettes d'animaux disparus, comme l'oiseau-éléphant et des lémuriens géants."
+        },
+        {
+          "name": "Le Lemurs' Park",
+          "note": "Un petit parc botanique au sud-ouest de la capitale, le long de la RN1 : des lémuriens, souvent d'anciens animaux de compagnie saisis, y vivent en liberté avant d'être réintroduits."
         }
       ],
-      "eat": "Le romazava, le ravitoto aux feuilles de manioc pilées, et au petit-déjeuner les mofo gasy, petits gâteaux de riz cuits sur le charbon.",
-      "getAround": "Taxis officiels en ville. Pour Ambohimanga et la suite du voyage, voiture avec chauffeur.",
-      "tip": "France Diplomatie déconseille fortement de marcher la nuit à Tana : balade-toi en journée et rentre avant la nuit. Reste discret avec tes affaires près des sites touristiques."
+      "eat": "Le romazava, le ravitoto aux feuilles de manioc pilées, et au petit-déjeuner les mofo gasy, petits gâteaux de riz cuits sur le charbon et vendus dans les kiosques.",
+      "getAround": "Taxis officiels en ville, portes verrouillées et vitres fermées, comme le conseille France Diplomatie. Pour Ambohimanga et la suite du voyage, voiture avec chauffeur.",
+      "tip": "France Diplomatie déconseille formellement de circuler à pied la nuit à Tana. Le jour, reste discret : escaliers du Rova et marché d'Analakely sont visés par les voleurs."
     },
     {
       "slug": "sainte-marie",
+      "index": true,
       "name": "L'île Sainte-Marie",
       "nights": "3 à 4 nuits",
       "for": [
@@ -377,15 +431,15 @@
       ],
       "summary": "Un lagon bordé de cocotiers, des tombes de pirates et des baleines qui sautent au large : Sainte-Marie, c'est la carte postale de la côte est. À caler pendant l'hiver austral pour voir les baleines à bosse.",
       "story": [
-        "Un lagon bordé de cocotiers, des tombes de pirates et des baleines qui sautent au large : voici la carte postale de la côte est. Chaque hiver austral, les baleines à bosse viennent au large de l'île, et une sortie en bateau pour les observer, c'est un souvenir pour la vie.",
-        "Près d'Ambodifotatra, le cimetière des pirates aligne des tombes de forbans face à la baie où séjournèrent de célèbres pirates : l'île fut l'un de leurs repaires. Au sud, l'île aux Nattes n'est séparée de Sainte-Marie que par un étroit bras de mer. Sable corallien, cocotiers et lagon.",
-        "Sous l'eau, l'aventure continue : le lagon qui entoure l'île est un très bon site de plongée de l'océan Indien, avec des épaves au fond de la baie des Forbans."
+        "Un lagon bordé de cocotiers, des tombes de pirates et des baleines qui sautent au large : voilà la carte postale de la côte est. Chaque hiver austral, des groupes de baleines à bosse viennent dans le canal de Sainte-Marie pour s'y reproduire, et une sortie en bateau pour les observer, c'est un souvenir pour la vie.",
+        "À terre, l'histoire est partout. Près d'Ambodifotatra, le cimetière des pirates aligne des tombes de forbans face à la baie où séjournèrent de célèbres pirates : l'île fut l'un de leurs repaires. À la sortie sud du village, l'église catholique du XIXe siècle abrite la tombe de Pierre Dalmond, premier évêque de Madagascar. Au sud, l'île aux Nattes n'est séparée de Sainte-Marie que par un étroit bras de mer : sable corallien, cocotiers et une orchidée qui ne pousse que là, en fleur en novembre.",
+        "Sous l'eau, l'aventure continue : le lagon est un très bon site de plongée de l'océan Indien, avec des épaves de navires pirates au fond de la baie des Forbans. Les trouvailles de ces fouilles sont exposées sur l'îlot Madame, à l'entrée de la baie, au musée de la Reine Betty, avec des objets de la vie des Saint-Mariens et des os de baleine."
       ],
-      "sleep": "Autour d'Ambodifotatra, le village principal, le long des plages de sable corallien, ou sur l'île aux Nattes pour encore plus de calme.",
+      "sleep": "Le long des plages de sable corallien, entre l'aérodrome et Ambodifotatra, le village principal : c'est là que se trouvent la plupart des hôtels.",
       "see": [
         {
           "name": "Les baleines à bosse",
-          "note": "Chaque hiver austral, elles viennent au large de l'île. Une sortie en bateau pour les observer, c'est un souvenir pour la vie."
+          "note": "Chaque hiver austral, des groupes de baleines à bosse viennent dans le canal de Sainte-Marie pour s'y reproduire. Une sortie en bateau pour les observer, c'est un souvenir pour la vie."
         },
         {
           "name": "Le cimetière des pirates",
@@ -393,21 +447,30 @@
         },
         {
           "name": "L'île aux Nattes",
-          "note": "Une petite île au sud de Sainte-Marie, séparée d'elle par un étroit bras de mer. Sable corallien, cocotiers et lagon."
+          "note": "Une petite île au sud de Sainte-Marie, séparée d'elle par un étroit bras de mer. Sable corallien, cocotiers, et une orchidée qui ne pousse que là, en fleur en novembre."
+        },
+        {
+          "name": "L'église d'Ambodifotatra",
+          "note": "À la sortie sud du village, une église catholique du XIXe siècle, où repose Pierre Dalmond, missionnaire et premier évêque de Madagascar."
         }
       ],
       "hidden": [
         {
           "name": "La plongée dans le lagon",
-          "note": "Le lagon qui entoure l'île est un très bon site de plongée de l'océan Indien, avec des épaves au fond de la baie des Forbans."
+          "note": "Le lagon qui entoure l'île est un très bon site de plongée de l'océan Indien, avec des épaves de navires pirates au fond de la baie des Forbans."
+        },
+        {
+          "name": "L'îlot Madame",
+          "note": "À l'entrée de la baie d'Ambodifotatra, le musée de la Reine Betty : objets de la vie des Saint-Mariens, os de baleine et pièces des fouilles de la baie des Forbans."
         }
       ],
-      "eat": "Le poisson et les fruits de mer, cuisinés au coco, qui est ici de tous les plats, de l'entrée au dessert.",
-      "getAround": "En avion depuis Antananarivo ou Toamasina, ou en vedette rapide depuis Soanierana Ivongo. Une courte traversée en bateau mène à l'île aux Nattes.",
+      "eat": "Poissons et fruits de mer, avec le coco de l'entrée au dessert : sauce coco, gâteau et flan coco, punch coco. Le carpaccio de thon frais s'est fait une place en entrée.",
+      "getAround": "En avion depuis Antananarivo ou Toamasina jusqu'à l'aérodrome, à la pointe sud, ou en vedette rapide depuis Soanierana Ivongo. Une courte traversée en bateau mène à l'île aux Nattes.",
       "tip": "Évite la période de janvier à avril : c'est la saison où de violents cyclones peuvent frapper, surtout la côte est."
     },
     {
       "slug": "diego-suarez",
+      "index": true,
       "name": "Diego-Suarez et le nord (Montagne d'Ambre, Ankarana)",
       "nights": "3 à 4 nuits",
       "for": [
@@ -416,32 +479,40 @@
       ],
       "summary": "Une immense baie, un lagon turquoise et des forêts humides où vivent lémuriens et caméléons minuscules. Le grand nord malgache, à placer avant ou après Nosy Be, l'autre étape du nord.",
       "story": [
-        "Le grand nord malgache, c'est une immense baie, un lagon turquoise et des forêts humides où vivent lémuriens et caméléons minuscules. À l'entrée de la baie, la mer d'Émeraude est un lagon turquoise protégé par une barrière de corail : on y va en bateau de pêcheur depuis le village de Ramena.",
-        "Près de Joffreville, le parc national de la Montagne d'Ambre abrite une forêt humide, des cascades et des lacs de cratère. Sept espèces de lémuriens y vivent, ainsi que le Brookesia, l'un des plus petits caméléons du monde. Sur la RN6, la réserve de l'Ankarana est un plateau calcaire hérissé de tsingy, creusé de grottes et de rivières souterraines, où les lémuriens couronnés trouvent refuge.",
-        "Plus discrète, la Montagne des Français domine la baie et garde des vestiges de la période coloniale. Comme pour la Montagne d'Ambre, pars avec un guide officiel."
+        "Le grand nord malgache, c'est une immense baie, un lagon turquoise et des forêts humides où vivent lémuriens et caméléons minuscules. À l'entrée de la baie, la mer d'Émeraude est un lagon turquoise protégé par une barrière de corail et des îlots : on y va en barque de pêcheur depuis le village de Ramena.",
+        "Au-dessus de Joffreville, le parc national de la Montagne d'Ambre couvre un massif volcanique de forêt humide, avec cascades et lacs de cratère. Des lémuriens y vivent, ainsi que le Brookesia, un caméléon feuille minuscule. Sur la RN6, la réserve de l'Ankarana est un plateau calcaire hérissé de tsingy, creusé de grottes et de rivières souterraines, où les lémuriens couronnés trouvent refuge. Au sud de la ville, près de Sadjoavato, les Tsingy rouges doivent leur couleur à l'oxyde de fer, sculptés par l'érosion de la rivière Irodo.",
+        "Plus discrète, la Montagne des Français domine la baie, qu'on embrasse depuis son sommet, et garde des vestiges du passé colonial. Comme pour la Montagne d'Ambre, pars avec un guide officiel. Depuis Ramena, à pied ou en bateau, file ensuite vers les Trois Baies, des Sakalava, des Pigeons et des Dunes, avec du surf dans la baie des Sakalava."
       ],
-      "sleep": "À Diego-Suarez, ou à Joffreville, au pied de la Montagne d'Ambre. Pour l'Ankarana, près de l'entrée de Mahamasina.",
+      "sleep": "À Diego-Suarez, à Ramena, village de pêcheurs au bord de la plage, ou à Joffreville, au pied de la Montagne d'Ambre. Pour l'Ankarana, près de l'entrée de Mahamasina.",
       "see": [
         {
           "name": "La mer d'Émeraude",
-          "note": "Un lagon turquoise à l'entrée de la baie, protégé par une barrière de corail. On y va en bateau de pêcheur depuis le village de Ramena."
+          "note": "Un lagon turquoise à l'entrée de la baie, protégé par une barrière de corail et des îlots. On y va en barque de pêcheur depuis le village de Ramena."
         },
         {
           "name": "Le parc national de la Montagne d'Ambre",
-          "note": "Une forêt humide près de Joffreville, avec cascades et lacs de cratère. Sept espèces de lémuriens, et le Brookesia, l'un des plus petits caméléons du monde."
+          "note": "Un massif volcanique couvert de forêt humide, avec cascades et lacs de cratère, au-dessus de Joffreville. Des lémuriens, et un caméléon feuille minuscule, le Brookesia."
         },
         {
           "name": "La réserve de l'Ankarana",
           "note": "Sur la RN6, un plateau calcaire hérissé de tsingy, creusé de grottes et de rivières souterraines. Les lémuriens couronnés y trouvent refuge."
+        },
+        {
+          "name": "Les Tsingy rouges",
+          "note": "Au sud de Diego-Suarez, près de Sadjoavato, des formations de latérite sculptées par l'érosion de la rivière Irodo. L'oxyde de fer leur donne leur couleur rouge orangé."
         }
       ],
       "hidden": [
         {
           "name": "La Montagne des Français",
-          "note": "Elle domine la baie et garde des vestiges de la période coloniale. Comme pour la Montagne d'Ambre, pars avec un guide officiel."
+          "note": "Elle domine la baie, qu'on embrasse depuis son sommet, et garde des vestiges du passé colonial. France Diplomatie conseille d'y aller avec un guide officiel."
+        },
+        {
+          "name": "Les Trois Baies",
+          "note": "Les baies des Sakalava, des Pigeons et des Dunes, accessibles à pied ou en bateau depuis Ramena. On fait du surf dans la baie des Sakalava."
         }
       ],
-      "eat": "Le riz au coco, associé à Ramena, les fruits de mer de la côte, et le sakay, un condiment au piment servi à part.",
+      "eat": "Poissons et crustacés pêchés chaque jour à Ramena, les plats au lait de coco de la côte, et le sakay, un condiment au piment servi à part.",
       "getAround": "En avion jusqu'à l'aérodrome d'Arrachart, car la route depuis Antananarivo est très longue. Puis voiture avec chauffeur sur la RN6, de jour uniquement.",
       "tip": "France Diplomatie conseille un guide officiel pour la Montagne d'Ambre et la Montagne des Français, et déconseille de rouler la nuit sur les routes nationales."
     }

@@ -214,6 +214,7 @@
     },
     {
       "slug": "penang-malacca",
+      "index": true,
       "name": "Penang et Malacca",
       "nights": "4 nuits",
       "for": [
@@ -222,33 +223,42 @@
       ],
       "summary": "Deux villes coloniales classées à l'Unesco, aux murs colorés et aux ruelles pleines de fresques. Deux capitales de la street-food et du street art, à croquer.",
       "story": [
-        "Deux villes coloniales classées à l'Unesco, aux murs colorés et aux ruelles pleines de fresques, et deux capitales de la street-food et du street art. À George Town, le street art se déniche au fil des ruelles, comme une chasse au trésor.",
-        "Toujours à Penang, le temple Kek Lok Si est le plus grand temple bouddhiste du pays. Grandiose. À Malacca, le centre historique, avec la place rouge hollandaise et la rue Jonker, s'arpente sans te presser. Hors des foules, les jetées des clans de Penang sont des villages chinois sur pilotis, suspendus au-dessus de l'eau."
+        "Deux villes coloniales classées ensemble à l'Unesco, aux murs colorés et aux ruelles pleines de fresques. À George Town, sur l'île de Penang, le street art se déniche comme une chasse au trésor : depuis les fresques d'Ernest Zacharevic, les murs racontent la vie locale, et des caricatures en fer forgé retracent l'histoire de la ville. Au cœur du vieux quartier, le Khoo Kongsi, temple de clan hokkien richement sculpté, réunit théâtre et maisons du clan autour d'une place pavée de granit.",
+        "Plus haut, à Ayer Itam, le temple Kek Lok Si déploie un vaste ensemble bouddhiste, avec sa pagode des Dix Mille Bouddhas et une immense statue de bronze de Guanyin. Grandiose. À Malacca, tout se joue autour de la place Rouge : le Stadthuys, ancien hôtel de ville hollandais aux murs rouges, la porte de Santiago, vestige du fort portugais A Famosa, puis Jonker Walk.",
+        "Hors des foules, longe Weld Quay jusqu'aux jetées des clans de Penang : sept villages de bois sur l'eau, chacun tenu par un clan chinois, nés des jetées où débarquaient les immigrants du Fujian. À Malacca, le musée Baba Nyonya ouvre la grande maison d'une famille peranakan, avec ses boiseries, son mobilier et sa porcelaine, dans la « rue des Millionnaires »."
       ],
-      "sleep": "À George Town (Penang) et dans le centre de Malacca.",
+      "sleep": "À George Town, dans le centre classé à l'Unesco, et à Malacca, dans le vieux centre, près de la place Rouge et de Jonker Walk.",
       "see": [
         {
           "name": "Le street art de George Town",
-          "note": "Des fresques à dénicher au fil des ruelles, comme une chasse au trésor."
+          "note": "Depuis les fresques de l'artiste Ernest Zacharevic, les murs racontent la vie locale, et des caricatures en fer forgé retracent l'histoire de la ville. Une chasse au trésor dans les ruelles."
         },
         {
           "name": "Le temple Kek Lok Si",
-          "note": "À Penang, le plus grand temple bouddhiste du pays. Grandiose."
+          "note": "À Ayer Itam, sur l'île de Penang, un vaste ensemble de temples bouddhistes, avec sa pagode des Dix Mille Bouddhas et une immense statue de bronze de Guanyin. Grandiose."
         },
         {
           "name": "Le centre historique de Malacca",
-          "note": "La place rouge hollandaise et la rue Jonker, à arpenter sans te presser."
+          "note": "Autour de la place Rouge : le Stadthuys, ancien hôtel de ville hollandais aux murs rouges, la porte de Santiago, vestige du fort portugais A Famosa, et Jonker Walk."
+        },
+        {
+          "name": "Le Khoo Kongsi",
+          "note": "Au cœur du vieux George Town, un temple de clan hokkien richement sculpté, avec son théâtre et les maisons du clan autour d'une place pavée de granit."
         }
       ],
       "hidden": [
         {
           "name": "Les jetées des clans de Penang",
-          "note": "Des villages chinois sur pilotis, suspendus au-dessus de l'eau."
+          "note": "Le long de Weld Quay, sept villages de bois sur l'eau, chacun tenu par un clan chinois. Ils sont nés des jetées où débarquaient les immigrants du Fujian."
+        },
+        {
+          "name": "Le musée Baba Nyonya de Malacca",
+          "note": "La grande maison d'une famille peranakan, devenue musée : boiseries, mobilier et porcelaine, dans une rue surnommée la « rue des Millionnaires »."
         }
       ],
-      "eat": "Le char kway teow, l'assam laksa de Penang et la cuisine peranakan (nyonya).",
-      "getAround": "À pied ou à vélo ; bus et train depuis Kuala Lumpur.",
-      "tip": "George Town est la capitale gastronomique du pays : prévois large, et pas seulement côté estomac.",
+      "eat": "Le char kway teow, servi à Penang sur une feuille de bananier, l'assam laksa de Penang, soupe de poisson aigre au tamarin, et la cuisine peranakan (nyonya).",
+      "getAround": "Penang : aéroport international, ferry ou ponts depuis le continent, bus Rapid Penang. Malacca : bus jusqu'à Melaka Sentral, puis le centre à pied ou en trishaw depuis la place Rouge.",
+      "tip": "George Town a la réputation d'être la capitale gastronomique du pays : prévois large, et pas seulement côté estomac.",
       "photo": {
         "src": "/images/destinations/malaisie/penang-malacca.jpg",
         "alt": "L'église Christ Church et ses murs rouges, sur la place hollandaise de Malacca",
@@ -261,6 +271,7 @@
     },
     {
       "slug": "cameron-highlands",
+      "index": true,
       "name": "Les Cameron Highlands",
       "nights": "2 nuits",
       "for": [
@@ -269,27 +280,41 @@
       ],
       "summary": "La fraîcheur des montagnes, des plantations de thé à perte de vue et une forêt moussue noyée dans la brume. Une bouffée d'air qui fait du bien.",
       "story": [
-        "La fraîcheur des montagnes, des plantations de thé à perte de vue et une forêt moussue noyée dans la brume : une bouffée d'air qui fait du bien. Aux plantations de thé BOH, les collines verdoyantes s'étendent à perte de vue, et un salon de thé t'attend pour une pause face au paysage.",
-        "Dans la forêt moussue, une passerelle serpente dans la brume, au milieu des mousses. Et les fraises sont une spécialité du coin : on ne repart pas sans faire un tour aux marchés aux fraises."
+        "La fraîcheur des montagnes, des plantations de thé à perte de vue et une forêt moussue noyée dans la brume : une bouffée d'air qui fait du bien. Aux plantations de thé BOH, domaine fondé à l'époque coloniale britannique, les collines de théiers s'étendent à perte de vue, et la compagnie propose des visites. Depuis son domaine de Sungai Palas part le sentier de la forêt moussue, sur le mont Irau, froide, brumeuse et couverte de mousses.",
+        "Les fraises sont la star du coin : à Kea Farm, entre étals de produits locaux, fleurs et fermes à papillons, tu peux cueillir les tiennes. Et pour marcher, plus de dix sentiers de la jungle, la plupart au départ de Tanah Rata, mènent à des cascades et à des villages orang asli, dans une forêt qui couvre encore une grande partie du plateau.",
+        "Pour prendre de la hauteur, une route goudronnée grimpe de Brinchang jusqu'au sommet du Gunung Brinchang, où une tour d'observation ouvre la vue sur les hauts plateaux. Un sentier en forêt y monte aussi. Le soir, le week-end ou pendant les vacances scolaires, le marché de nuit de Brinchang réunit street-food, souvenirs et fraises fraîches."
       ],
-      "sleep": "À Tanah Rata.",
+      "sleep": "À Tanah Rata, la ville principale, avec auberges et hôtels pour tous les budgets, à Brinchang ou du côté de Kea Farm.",
       "see": [
         {
           "name": "Les plantations de thé BOH",
-          "note": "Des collines verdoyantes à perte de vue, et un salon de thé pour une pause face au paysage."
+          "note": "Des collines de théiers à perte de vue, sur un domaine fondé à l'époque coloniale britannique. La compagnie propose des visites."
         },
         {
           "name": "La forêt moussue",
-          "note": "Une passerelle qui serpente dans la brume, au milieu des mousses."
+          "note": "Sur le mont Irau, une forêt froide et brumeuse, couverte de mousses. Le sentier qui y mène part du domaine de thé de Sungai Palas."
         },
         {
-          "name": "Les marchés aux fraises",
-          "note": "Une spécialité du coin : on ne repart pas sans y faire un tour."
+          "name": "Kea Farm et ses fraises",
+          "note": "Des étals de produits locaux, de fleurs et de plantes, des fermes à papillons et des fermes où cueillir soi-même ses fraises."
+        },
+        {
+          "name": "Les sentiers de la jungle",
+          "note": "Plus de dix sentiers, la plupart au départ de Tanah Rata, mènent à des cascades et à des villages orang asli. La forêt couvre encore une grande partie du plateau."
         }
       ],
-      "hidden": [],
-      "eat": "Les scones et le thé local.",
-      "getAround": "Bus depuis Kuala Lumpur ou Penang, puis excursions.",
+      "hidden": [
+        {
+          "name": "Le Gunung Brinchang",
+          "note": "Une route goudronnée grimpe depuis Brinchang jusqu'au sommet, où une tour d'observation ouvre la vue sur les hauts plateaux. Un sentier en forêt y monte aussi."
+        },
+        {
+          "name": "Le marché de nuit de Brinchang",
+          "note": "Street-food, souvenirs et fraises fraîches, le week-end et pendant les vacances scolaires malaisiennes."
+        }
+      ],
+      "eat": "Le cream tea, thé local et scones, une tradition des hauts plateaux, les fraises, et la street-food du marché de nuit de Brinchang.",
+      "getAround": "Bus depuis Kuala Lumpur, Ipoh, Penang ou Tapah, mais pas de train. Sur place, bus et taxis partent de la gare routière de Tanah Rata.",
       "tip": "Glisse un pull dans ton sac : le soir, il fait frais.",
       "photo": {
         "src": "/images/destinations/malaisie/cameron-highlands.jpg",
@@ -303,6 +328,7 @@
     },
     {
       "slug": "borneo",
+      "index": true,
       "name": "Bornéo (Sabah ouest, Sarawak)",
       "nights": "4 à 5 nuits",
       "for": [
@@ -311,32 +337,41 @@
       ],
       "summary": "De la forêt primaire, des orangs-outans, le mont Kinabalu qui domine la canopée et les longues maisons du Sarawak. Bornéo, c'est l'aventure à l'état pur.",
       "story": [
-        "De la forêt primaire, des orangs-outans, le mont Kinabalu qui domine la canopée et les longues maisons du Sarawak : Bornéo, c'est l'aventure à l'état pur. L'ascension du mont Kinabalu se fait en 2 jours, au-dessus de la forêt, avec permis et guide obligatoires.",
-        "Près de Kuching, le centre de Semenggoh accueille des orangs-outans semi-sauvages, pour une rencontre émouvante. Le parc national de Bako promet des nasiques et des plages sauvages, une nature intacte. Plus loin, un monde à part t'attend au parc de Gunung Mulu, avec ses grottes géantes qu'on rejoint en avion. Reste dans l'ouest du Sabah et au Sarawak : l'est du Sabah est formellement déconseillé."
+        "De la forêt primaire, des orangs-outans, le mont Kinabalu qui domine la canopée et les longues maisons du Sarawak : Bornéo, c'est l'aventure à l'état pur. Côté Sabah, le mont Kinabalu se gravit avec un guide agréé, obligatoire, et une nuit au refuge de Laban Rata, au cœur d'un parc classé à l'Unesco. Au large de Kota Kinabalu, les bateaux du centre-ville filent vers le parc Tunku Abdul Rahman, cinq îles dont Gaya, Sapi et Manukan, avec falaises et grottes de grès.",
+        "Côté Sarawak, près de Kuching, le centre de Semenggoh protège des orangs-outans semi-sauvages : viens à l'heure des repas, le matin ou l'après-midi, un bus de la ville s'y rend. En bateau depuis Kampung Bako, le parc national de Bako promet nasiques, plages et falaises sculptées en arches par la mer, avec ses sentiers balisés.",
+        "Plus loin, un monde à part : le parc de Gunung Mulu, classé à l'Unesco, avec ses grottes et ses pics calcaires en pleine forêt, desservi par un aérodrome. Le soir, des millions de chauves-souris s'envolent de Deer Cave. Et entre deux parcs, Kuching, capitale du Sarawak, a fait du chat son symbole, entre statues, musée du Chat et fort Margherita, dans une ville réputée pour sa cuisine. Reste dans l'ouest du Sabah et au Sarawak : l'est du Sabah est formellement déconseillé."
       ],
-      "sleep": "À Kota Kinabalu ou à Kuching.",
+      "sleep": "À Kuching ou à Kota Kinabalu. Dans le parc du Kinabalu, chalets autour du siège du parc, et à Bako, camping et bungalows.",
       "see": [
         {
           "name": "Le mont Kinabalu",
-          "note": "Une ascension en 2 jours, au-dessus de la forêt ; permis et guide obligatoires."
+          "note": "Le sommet du Sabah, au cœur d'un parc classé à l'Unesco. L'ascension se fait avec un guide agréé, obligatoire, et une nuit au refuge de Laban Rata."
         },
         {
           "name": "Le centre de Semenggoh",
-          "note": "Des orangs-outans semi-sauvages, près de Kuching. Une rencontre émouvante."
+          "note": "Près de Kuching, un centre qui protège des orangs-outans semi-sauvages. Viens à l'heure des repas, le matin ou l'après-midi : un bus de la ville s'y rend."
         },
         {
           "name": "Le parc national de Bako",
-          "note": "Des nasiques et des plages sauvages, pour une nature intacte."
+          "note": "Des nasiques, des plages et des falaises que la mer a sculptées en arches, avec un réseau de sentiers balisés. On y va en bateau depuis le village de Kampung Bako."
+        },
+        {
+          "name": "Le parc Tunku Abdul Rahman",
+          "note": "Cinq îles au large de Kota Kinabalu, dont Gaya, Sapi et Manukan, avec leurs falaises et leurs grottes de grès. Les bateaux partent du centre-ville."
         }
       ],
       "hidden": [
         {
           "name": "Le parc de Gunung Mulu",
-          "note": "Des grottes géantes, qu'on rejoint en avion. Un monde à part."
+          "note": "Classé à l'Unesco, un monde de grottes et de pics calcaires en pleine forêt, desservi par un aérodrome. Le soir, des millions de chauves-souris s'envolent de Deer Cave."
+        },
+        {
+          "name": "Kuching, la ville du chat",
+          "note": "La capitale du Sarawak a fait du chat son symbole : statues, musée du Chat, et le fort Margherita. Une ville réputée pour sa cuisine, reconnue par l'Unesco."
         }
       ],
-      "eat": "Le laksa de Sarawak.",
-      "getAround": "Vols intérieurs depuis Kuala Lumpur.",
+      "eat": "Le laksa de Sarawak, plat emblématique de l'État, le kolo mee, le poulet cuit dans le bambou des Iban, et le midin, une fougère sautée à l'ail ou au belacan.",
+      "getAround": "Vols intérieurs depuis Kuala Lumpur vers Kuching ou Kota Kinabalu. Routes goudronnées jusqu'au siège du parc du Kinabalu, bateau pour Bako, avion pour Mulu.",
       "tip": "Reste dans l'ouest du Sabah et au Sarawak : l'est du Sabah est formellement déconseillé.",
       "photo": {
         "src": "/images/destinations/malaisie/borneo.jpg",
@@ -350,6 +385,7 @@
     },
     {
       "slug": "langkawi",
+      "index": true,
       "name": "Langkawi",
       "nights": "3 nuits",
       "for": [
@@ -358,36 +394,46 @@
       ],
       "summary": "Un archipel de 99 îles, des plages de sable, des mangroves et une passerelle suspendue au-dessus de la forêt. Langkawi, géoparc mondial de l'Unesco, c'est la pause plage du voyage.",
       "story": [
-        "Un archipel de 99 îles, des plages de sable, des mangroves et une passerelle suspendue au-dessus de la forêt : Langkawi, géoparc mondial de l'Unesco, c'est la pause plage du voyage. Le téléphérique grimpe au sommet du Gunung Mat Cincang, où le Sky Bridge, une passerelle courbe, est suspendu au-dessus de la forêt tropicale.",
-        "Dans le géoparc de Kilim, une balade en bateau file entre mangroves, falaises calcaires et grottes, où l'on croise aigles, loutres et varans. Pantai Cenang, la plage la plus populaire de l'île, sur la côte ouest, est faite pour la baignade et les couchers de soleil. Pour souffler, les Seven Wells, au nord de l'Oriental Village, offrent une cascade et ses vasques naturelles en pleine forêt."
+        "Un archipel de 99 îles, des plages de sable, des mangroves et une passerelle suspendue au-dessus de la forêt : Langkawi, géoparc mondial de l'Unesco, c'est la pause plage du voyage. Depuis l'Oriental Village, le téléphérique grimpe au sommet du Gunung Mat Chinchang, où le Sky Bridge est suspendu au-dessus de la forêt tropicale.",
+        "Dans le géoparc de Kilim, mangroves, grottes calcaires et trois estuaires reliés filent jusqu'à Tanjung Rhu, entre chauves-souris, aigles, loutres, varans, macaques et crocodiles. Pantai Cenang, la plage phare, est le cœur du principal quartier touristique de l'île. Sur l'île de Dayang Bunting, l'une des quatre îles habitées de l'archipel, le lac de la Femme enceinte se trouve au cœur d'un des trois grands parcs du géoparc.",
+        "Pour souffler, les Seven Wells, au nord de l'Oriental Village, coulent de vasque en vasque sur les falaises du Gunung Mat Chinchang : un escalier raide mène en haut. À Kuah, la place de l'Aigle, Dataran Helang, montre la sculpture d'aigle devenue symbole de Langkawi, dont le nom viendrait du mot malais pour l'aigle."
       ],
-      "sleep": "À Pantai Cenang, la plage la plus populaire, ou à Kuah, la ville principale.",
+      "sleep": "À Pantai Cenang, le principal quartier touristique, ou à Kuah, la ville principale.",
       "see": [
         {
           "name": "Le téléphérique et le Sky Bridge",
-          "note": "Le téléphérique grimpe au sommet du Gunung Mat Cincang, où une passerelle courbe est suspendue au-dessus de la forêt tropicale."
+          "note": "Depuis l'Oriental Village, le téléphérique grimpe au sommet du Gunung Mat Chinchang, où le Sky Bridge est suspendu au-dessus de la forêt tropicale."
         },
         {
           "name": "Le géoparc de Kilim",
-          "note": "Une balade en bateau entre mangroves, falaises calcaires et grottes, où l'on croise aigles, loutres et varans."
+          "note": "Des mangroves, des grottes calcaires et trois estuaires reliés, jusqu'à Tanjung Rhu. Chauves-souris, aigles, loutres, varans, macaques et crocodiles y vivent."
         },
         {
           "name": "Pantai Cenang",
-          "note": "La plage la plus populaire de l'île, sur la côte ouest, pour la baignade et les couchers de soleil."
+          "note": "La plage phare de l'île, au cœur de son principal quartier touristique."
+        },
+        {
+          "name": "Le lac de Dayang Bunting",
+          "note": "Sur l'île de Dayang Bunting, l'une des quatre îles habitées de l'archipel, le lac de la Femme enceinte, au cœur d'un des trois grands parcs du géoparc."
         }
       ],
       "hidden": [
         {
           "name": "Les Seven Wells",
-          "note": "Une cascade et ses vasques naturelles en pleine forêt, au nord de l'Oriental Village."
+          "note": "Des cascades qui coulent de vasque en vasque sur les falaises du Gunung Mat Chinchang, au nord de l'Oriental Village. Un escalier raide mène en haut."
+        },
+        {
+          "name": "La place de l'Aigle",
+          "note": "À Kuah, Dataran Helang et sa sculpture d'aigle, symbole de Langkawi, dont le nom viendrait du mot malais pour l'aigle."
         }
       ],
-      "eat": "Le nasi lemak au petit-déjeuner et les fruits de mer grillés.",
-      "getAround": "Vol depuis Kuala Lumpur ou Penang, ou ferry depuis Kuala Perlis et Kuala Kedah. Sur place, voiture de location, taxi ou VTC par application.",
-      "tip": "Au Sky Bridge, la descente depuis le téléphérique se fait à pied par un sentier raide, ou en funiculaire SkyGlide, payant à part."
+      "eat": "Le nasi lemak, riz cuit au lait de coco et aux feuilles de pandan, pilier du petit-déjeuner malais, inscrit au patrimoine immatériel de l'Unesco.",
+      "getAround": "Vol jusqu'à l'aéroport international de Langkawi, ou ferry depuis Kuala Perlis et Kuala Kedah. Sur place, voiture, moto ou taxi.",
+      "tip": "Méduses : France Diplomatie appelle à la vigilance lors des baignades. Renseigne-toi auprès de ton hébergement et respecte les panneaux."
     },
     {
       "slug": "perhentian",
+      "index": true,
       "name": "Les îles Perhentian",
       "nights": "3 nuits",
       "for": [
@@ -396,8 +442,8 @@
       ],
       "summary": "Deux îles sans routes ni voitures au large du Terengganu, avec plages de sable blanc, eau turquoise et récifs où nagent les tortues. La parenthèse plage et snorkeling de la côte est de la péninsule.",
       "story": [
-        "Au large du Terengganu, deux îles sans routes ni voitures, avec plages de sable blanc, eau turquoise et récifs où nagent les tortues. C'est la parenthèse plage et snorkeling de la côte est. Sur les récifs, dans les eaux peu profondes, tu croises raies, seiches et poissons perroquets : les îles forment un parc marin où pêche et prélèvement de corail sont interdits.",
-        "Pour la plongée, il y a des dizaines de sites, dont les îlots rocheux au nord-ouest de Perhentian Kecil, considérés comme le meilleur spot des îles. Tortues vertes et tortues imbriquées viennent pondre sur les plages, et une écloserie gouvernementale veille sur les nids.",
+        "Au large du Terengganu, deux îles sans routes ni voitures, avec plages de sable blanc, eau turquoise et récifs où nagent les tortues. C'est la parenthèse plage et snorkeling de la côte est. Dans les eaux peu profondes, le snorkeling sur les récifs te fait croiser raies, seiches et poissons perroquets : les îles forment un parc marin où pêche et prélèvement de corail sont interdits.",
+        "Pour la plongée, il y a des dizaines de sites, dont les îlots rocheux au nord-ouest de Perhentian Kecil, considérés comme le meilleur spot. En face de Kecil, les îlots inhabités de Susu Dara, Serenggeh et Rawa se rejoignent en bateau et servent parfois de sites de snorkeling et de plongée. Sur les plages, les tortues de mer, vertes et imbriquées, viennent pondre, et une écloserie gouvernementale veille sur les nids.",
         "Faute de route, des sentiers de la jungle relient les plages à travers la forêt, à parcourir à pied entre deux baignades. Et à l'écart des plages touristiques, le village de pêcheurs de Perhentian Kecil est là où vivent les habitants à l'année."
       ],
       "sleep": "Sur Perhentian Besar, qui concentre la plupart des hébergements, ou sur Perhentian Kecil. Pas de route : on rejoint son logement en bateau.",
@@ -413,6 +459,10 @@
         {
           "name": "Les tortues de mer",
           "note": "Tortues vertes et tortues imbriquées viennent pondre sur les plages, et une écloserie gouvernementale veille sur les nids."
+        },
+        {
+          "name": "Les îlots inhabités",
+          "note": "En face de Perhentian Kecil, les petites îles de Susu Dara, Serenggeh et Rawa se rejoignent en bateau et servent parfois de sites de snorkeling et de plongée."
         }
       ],
       "hidden": [
@@ -425,9 +475,9 @@
           "note": "Là où vivent les habitants à l'année, à l'écart des plages touristiques."
         }
       ],
-      "eat": "Poissons et fruits de mer grillés et, en passant par le Terengganu, le keropok lekor, bâtonnet de poisson frit, et le nasi dagang, riz au lait de coco du matin.",
-      "getAround": "Vedettes rapides depuis la jetée de Kuala Besut, puis bateaux-taxis et sentiers entre les plages. Les îles n'ont ni route ni aérodrome.",
-      "tip": "Pendant la mousson, de novembre à février, la plupart des hébergements et des bateaux s'arrêtent. Méduses fréquentes : suis les consignes locales."
+      "eat": "Le keropok lekor, bâtonnet de poisson et de farine de sagou frit, né chez les pêcheurs du Terengganu, et le nasi dagang, riz au lait de coco du petit-déjeuner, avec un curry de poisson.",
+      "getAround": "Vedettes rapides depuis la jetée de Kuala Besut, ou bateau depuis Tok Bali. Sur place, bateaux-taxis et sentiers entre les plages : les îles n'ont ni route ni aérodrome.",
+      "tip": "Pendant la mousson, de novembre à février, la plupart des hébergements et des bateaux s'arrêtent. Méduses en recrudescence : suis les consignes locales."
     }
   ],
   "itineraries": [
