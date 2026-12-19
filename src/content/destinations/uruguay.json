@@ -151,41 +151,51 @@
   "cities": [
     {
       "slug": "montevideo",
+      "index": true,
       "name": "Montevideo",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Une capitale tranquille qui s'étire le long d'une immense rambla, entre façades Art déco et fumets de parrilla. Une entrée en douceur, idéale au crépuscule face au fleuve.",
+      "summary": "Une capitale tranquille qui s'étire le long d'une rambla de plus de vingt-deux kilomètres, entre vieille ville et fumets de parrilla. Une entrée en douceur, au bord du fleuve.",
       "story": [
-        "Une capitale tranquille, des façades Art déco et des fumets de parrilla : Montevideo offre une entrée en douceur. Sa Rambla déroule 22 km de promenade au bord du Río de la Plata, à savourer quand le jour décline, face au fleuve. Au cœur de la vieille ville, le Mercado del Puerto fait crépiter ses grills à midi. Prévois l'appétit.",
-        "Lève les yeux vers le palais Salvo, le gratte-ciel Art déco emblématique de la ville. Et si tu es là un dimanche, file au marché de Tristán Narvaja, la grande brocante où l'on chine au hasard des étals."
+        "Une capitale tranquille, une vieille ville et des fumets de parrilla : voilà une entrée en douceur, au bord du fleuve. La Rambla déroule plus de vingt-deux kilomètres de promenade sans interruption le long du Río de la Plata, où l'on court, pédale, pêche ou boit le maté. Dans la vieille ville, le Mercado del Puerto, ancienne halle de fer de 1868 aux pièces venues de Liverpool, a remplacé ses étals par des restaurants d'asado grillé au feu de bois sur la parrilla. Prévois l'appétit.",
+        "Entre la vieille ville et le centre, la place de l'Indépendance réunit le mausolée d'Artigas, veillé par une garde d'honneur, la porte de la Citadelle et, juste à côté, le théâtre Solís, inauguré en 1856. Le palais Salvo, gratte-ciel éclectique de 1928, domine la place : il abrite un musée du tango, là où fut jouée pour la première fois La Cumparsita.",
+        "Le dimanche, le marché de Tristán Narvaja, grande brocante du quartier de Cordón depuis 1870, se chine au hasard des étals. Pour souffler, le parc Rodó, parc à la française près de Punta Carretas, réunit un lac, un théâtre d'été en plein air et un parc d'attractions."
       ],
-      "sleep": "À Pocitos ou Punta Carretas.",
+      "sleep": "À Pocitos ou Punta Carretas, deux quartiers côtiers au bord de la Rambla. Le soir, la vieille ville et le centre demandent plus de prudence.",
       "see": [
         {
           "name": "La Rambla",
-          "note": "22 km de promenade au bord du Rio de la Plata, à savourer quand le jour décline."
+          "note": "Plus de vingt-deux kilomètres de promenade sans interruption au bord du Río de la Plata. On y court, on y pédale, on y pêche et on y boit le maté."
         },
         {
           "name": "Le Mercado del Puerto",
-          "note": "Les grills de la vieille ville crépitent à midi. Prévois l'appétit."
+          "note": "Une ancienne halle de fer de 1868, dans la vieille ville, aux pièces venues de Liverpool. Ses étals ont laissé place à des restaurants d'asado grillé au feu de bois sur la parrilla. Prévois l'appétit."
         },
         {
           "name": "Le palais Salvo",
-          "note": "Le gratte-ciel Art déco emblématique de la ville."
+          "note": "Le gratte-ciel éclectique de 1928 qui domine la place de l'Indépendance. Il abrite un musée du tango, sur le lieu où fut jouée pour la première fois La Cumparsita."
+        },
+        {
+          "name": "La place de l'Indépendance et le théâtre Solís",
+          "note": "La grande place entre vieille ville et centre, avec le mausolée d'Artigas, veillé par une garde d'honneur, et la porte de la Citadelle. Juste à côté, le théâtre Solís, inauguré en 1856."
         }
       ],
       "hidden": [
         {
           "name": "Le marché de Tristán Narvaja",
-          "note": "La grande brocante du dimanche, où l'on chine au hasard des étals."
+          "note": "La grande brocante du dimanche, dans le quartier de Cordón, où l'on chine au hasard des étals depuis 1870."
+        },
+        {
+          "name": "Le parc Rodó",
+          "note": "Un parc à la française près de Punta Carretas, avec son lac, son théâtre d'été en plein air et un parc d'attractions."
         }
       ],
-      "eat": "Le chivito (sandwich géant) et l'asado.",
-      "getAround": "Bus et VTC.",
-      "tip": "Le soir, dans la vieille ville et le centre, rentre plutôt en VTC.",
+      "eat": "Le chivito, plat national : un sandwich de bœuf, jambon, mozzarella, tomate et olives, souvent avec œuf et bacon. L'asado, grillé sur la parrilla. Et au petit déjeuner, les medialunas, petits croissants au beurre ou au saindoux.",
+      "getAround": "Bus, taxi ou VTC. La vieille ville et la place de l'Indépendance se touchent : elles se visitent à pied.",
+      "tip": "Le soir, dans la vieille ville, le port et le centre, rentre plutôt en VTC. Évite le quartier du Cerro et ceux au nord de l'avenue Italia et du boulevard Artigas.",
       "photo": {
         "src": "/images/destinations/uruguay/montevideo.jpg",
         "alt": "Rochers au bord de la Rambla de Montevideo au crépuscule",
@@ -198,41 +208,51 @@
     },
     {
       "slug": "colonia",
+      "index": true,
       "name": "Colonia del Sacramento",
       "nights": "1 à 2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Un quartier historique pavé, portugais et espagnol, dont les ruelles descendent vers le fleuve, juste en face de Buenos Aires. Classé à l'Unesco, il se savoure lentement, une nuit au moins.",
+      "summary": "Un quartier historique pavé, portugais et espagnol, sur une presqu'île du Río de la Plata, juste en face de Buenos Aires. Classé à l'Unesco, il se savoure lentement, une nuit au moins.",
       "story": [
-        "Juste en face de Buenos Aires, Colonia del Sacramento garde un quartier historique pavé, portugais et espagnol, classé à l'Unesco, qui se savoure lentement, une nuit au moins. Commence par la Calle de los Suspiros, la ruelle pavée la plus photographiée de la ville, qui file vers le fleuve. Puis grimpe au phare pour la vue sur la vieille ville et le fleuve.",
-        "En fin de journée, depuis les remparts, attends le coucher du soleil sur le Río de la Plata, et regarde le ciel s'embraser au-dessus de l'eau. À 1 h de là, les caves de Carmelo te font goûter le vin tannat."
+        "Juste en face de Buenos Aires, sur une presqu'île du Río de la Plata, Colonia del Sacramento garde un quartier historique pavé, portugais et espagnol, classé à l'Unesco. On y entre par le Portón de Campo, l'ancienne porte de la ville et son pont-levis de bois, vestige des remparts portugais qui fermaient la presqu'île. Flâne ensuite dans la Calle de los Suspiros, rue historique du quartier portugais.",
+        "Le phare se dresse au milieu des ruines du couvent de San Francisco, du XVIIe siècle : grimpe pour la vue sur la vieille ville et le fleuve. Autour de la Plaza Mayor bordée d'arbres, la basilique du Saint-Sacrement a été bâtie en pierre par les Portugais, et le musée portugais expose mobilier, bijoux et cartes anciennes. Le quartier se savoure lentement, une nuit au moins.",
+        "Un peu plus loin, le Real de San Carlos, ancienne arène de corrida à l'abandon puis rénovée, accueille aujourd'hui des courses et des spectacles. Et par la route 21, au nord-ouest, les caves de Carmelo, ville fondée par Artigas en 1816, te font goûter le tannat, le cépage national de l'Uruguay."
       ],
-      "sleep": "Dans le barrio histórico.",
+      "sleep": "Dans le barrio histórico, à deux pas des ruelles pavées, ou juste à côté, dans la partie espagnole de la ville, au plan en damier.",
       "see": [
         {
           "name": "La Calle de los Suspiros",
-          "note": "La ruelle pavée la plus photographiée de Colonia, qui file vers le fleuve."
+          "note": "Une rue historique du quartier portugais. Certaines rues de la vieille ville gardent leurs pavés du XVIIe siècle."
         },
         {
           "name": "Le phare",
-          "note": "Grimpe pour la vue sur la vieille ville et le fleuve."
+          "note": "Planté au milieu des ruines du couvent de San Francisco, du XVIIe siècle. Grimpe pour la vue sur la vieille ville et le fleuve."
         },
         {
-          "name": "Le coucher du soleil sur le Rio de la Plata",
-          "note": "Depuis les remparts, regarde le ciel s'embraser au-dessus de l'eau."
+          "name": "Le Portón de Campo",
+          "note": "L'ancienne porte de la ville et son pont-levis de bois, vestige des remparts portugais qui fermaient la presqu'île. On entre par là dans le quartier historique."
+        },
+        {
+          "name": "La basilique du Saint-Sacrement",
+          "note": "Bâtie en pierre par les Portugais, au bord de la place principale, la Plaza Mayor bordée d'arbres. Tout près, le musée portugais expose mobilier, bijoux et cartes anciennes."
         }
       ],
       "hidden": [
         {
           "name": "Les caves de Carmelo",
-          "note": "Pour goûter le vin tannat, à 1 h."
+          "note": "Une ville connue pour ses caves, fondée par Artigas en 1816, au nord-ouest de Colonia par la route 21. L'occasion de goûter le tannat, le cépage national de l'Uruguay."
+        },
+        {
+          "name": "Le Real de San Carlos",
+          "note": "Une ancienne arène de corrida, à l'abandon puis rénovée, qui accueille aujourd'hui courses et spectacles."
         }
       ],
-      "eat": "Le dulce de leche et le vin tannat.",
-      "getAround": "Ferry depuis Buenos Aires ; bus depuis Montevideo (2 h 30).",
-      "tip": "Dors sur place : une fois les excursionnistes repartis, la ville devient magique.",
+      "eat": "Le dulce de leche, la confiture de lait qu'on retrouve dans les pâtisseries, le vin tannat et le fromage Colonia, d'origine uruguayenne, servi dans la picada avant l'asado.",
+      "getAround": "Ferry depuis Buenos Aires, en une heure et demie environ ; le quartier historique est à distance de marche du terminal. Depuis Montevideo, compte environ cent quatre-vingts kilomètres par la route 1, en bus ou en voiture.",
+      "tip": "Arrivée en ferry depuis l'Argentine ? Le quartier historique se rejoint à pied depuis le terminal : pas besoin de taxi.",
       "photo": {
         "src": "/images/destinations/uruguay/colonia.jpg",
         "alt": "La Calle de los Suspiros, ruelle pavée descendant vers le fleuve, à Colonia del Sacramento",
@@ -245,41 +265,51 @@
     },
     {
       "slug": "cote-rocha",
+      "index": true,
       "name": "La côte de Rocha (Cabo Polonio, Punta del Diablo)",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Des villages de pêcheurs, des dunes, et un hameau sans électricité ni route, au milieu des lions de mer. On décroche pour de bon.",
+      "summary": "Des villages de pêcheurs, des dunes, et un hameau sans route ni réseau électrique, face à la plus grande colonie de lions de mer du pays. On décroche pour de bon.",
       "story": [
-        "Villages de pêcheurs et dunes : sur la côte de Rocha, on décroche pour de bon. Cabo Polonio, hameau sans électricité ni route, se rejoint en camion tout-terrain à travers les dunes, jusqu'à ce que ses maisons colorées apparaissent au bout du sable. Autour du phare, une grande colonie de lions de mer est installée. Écoute-les.",
-        "Changement d'ambiance à Punta del Este, la station chic, avec sa sculpture de main qui sort du sable. Plus discret, le parc Santa Teresa réunit une forteresse et des plages sauvages."
+        "Villages de pêcheurs et dunes : sur la côte de Rocha, on décroche pour de bon. Cabo Polonio, hameau sans route à sept kilomètres environ de la grande route, se rejoint à pied par les dunes ou en 4x4. Ses maisons n'ont ni réseau électrique ni eau courante, seul le phare est raccordé. Sur les îlots au large du cap vivent les lions de mer, la plus grande population d'Uruguay, chassée ici pendant des siècles et toujours là. Écoute-les.",
+        "Autre village de pêcheurs et d'artisans né au milieu des dunes, Punta del Diablo voit sa population grimper en flèche en haute saison, avec les vacanciers argentins, brésiliens et européens. Changement d'ambiance dans le département voisin de Maldonado : Punta del Este, la station chic, a sa sculpture géante de main, La Mano, du sable blanc et fin côté Brava et plus doré côté Mansa.",
+        "Juste au nord de Punta del Diablo, le parc Santa Teresa, parc national boisé géré par l'armée, réunit plages de sable, réserve naturelle, serre et une forteresse portugaise du XVIIIe siècle en granit. Pour les oiseaux, la lagune de Rocha, protégée depuis 1977, accueille cygnes à cou noir, cygnes coscoroba et flamants du Chili."
       ],
-      "sleep": "À Cabo Polonio, José Ignacio ou Punta del Diablo.",
+      "sleep": "À Cabo Polonio pour vivre sans réseau électrique, à Punta del Diablo pour ses plages, ou plus à l'ouest à José Ignacio, petite station du département voisin de Maldonado, avec son phare.",
       "see": [
         {
           "name": "Cabo Polonio",
-          "note": "On y arrive en camion tout-terrain à travers les dunes, et ses maisons colorées apparaissent au bout du sable."
+          "note": "Un hameau sans route, à sept kilomètres environ de la grande route : on y arrive à pied dans les dunes ou en 4x4. Les maisons n'ont ni réseau électrique ni eau courante, seul le phare est raccordé."
         },
         {
           "name": "Les lions de mer",
-          "note": "Une grande colonie installée autour du phare. Écoute-les."
+          "note": "Sur les îlots au large du cap vit la plus grande population de lions de mer d'Uruguay, chassée ici pendant des siècles et toujours là. Écoute-les."
+        },
+        {
+          "name": "Punta del Diablo",
+          "note": "Un village de pêcheurs et d'artisans né au milieu des dunes, à l'est de la côte. En haute saison, sa population grimpe en flèche avec les vacanciers argentins, brésiliens et européens."
         },
         {
           "name": "Punta del Este",
-          "note": "La station chic, et sa sculpture de main qui sort du sable."
+          "note": "La station chic de la côte, dans le département voisin de Maldonado, et sa sculpture géante de main, La Mano. Côté Brava, le sable est blanc et fin ; côté Mansa, plus doré."
         }
       ],
       "hidden": [
         {
           "name": "Le parc Santa Teresa",
-          "note": "Une forteresse et des plages sauvages."
+          "note": "Un parc national boisé au bord de l'océan, juste au nord de Punta del Diablo, géré par l'armée : plages de sable, réserve naturelle, serre et forteresse portugaise du XVIIIe siècle en granit."
+        },
+        {
+          "name": "La lagune de Rocha",
+          "note": "Une lagune protégée depuis 1977 et classée zone importante pour les oiseaux : cygnes à cou noir, cygnes coscoroba et flamants du Chili y vivent."
         }
       ],
-      "eat": "Le poisson frais et les buñuelos d'algues.",
-      "getAround": "Bus le long de la côte, ou voiture.",
-      "tip": "En janvier, réserve tôt : la côte est prise d'assaut par les Argentins.",
+      "eat": "Le poisson des villages de pêcheurs comme Punta del Diablo, et la torta frita, une pâte de blé frite qu'on mange partout en Uruguay.",
+      "getAround": "Bus le long de la côte par la route 9, ou voiture. Cabo Polonio, sans route, se rejoint à pied par les dunes ou en 4x4.",
+      "tip": "L'été, réserve tôt : ces villages se remplissent. Baignade prudente : sur la côte océanique, les courants sont forts et les noyades fréquentes.",
       "photo": {
         "src": "/images/destinations/uruguay/cote-rocha.jpg",
         "alt": "Une maison jaune aux couleurs vives, la Posada Mariemar, à Cabo Polonio",

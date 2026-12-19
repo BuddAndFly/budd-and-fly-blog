@@ -211,6 +211,7 @@
     },
     {
       "slug": "cappadoce",
+      "index": true,
       "name": "La Cappadoce",
       "nights": "2 à 3 nuits",
       "for": [
@@ -218,40 +219,44 @@
         "avantgardiste",
         "tous"
       ],
-      "summary": "Des cheminées de fée, des vallées sculptées par le vent, des églises troglodytes et des montgolfières qui s'élèvent au lever du soleil. On a l'impression d'être dans un conte.",
+      "summary": "Des cheminées de fée, des vallées sculptées par l'érosion, des églises troglodytes et des montgolfières qui s'élèvent au lever du soleil. On a l'impression d'être dans un conte.",
       "story": [
-        "Cheminées de fée, vallées sculptées par le vent, églises troglodytes : en Cappadoce, on a l'impression d'être dans un conte. Le grand moment, ce sont les montgolfières au lever du soleil, à bord ou depuis un point de vue, quand le ciel se couvre de ballons. Tout dépend de la météo.",
-        "Au musée en plein air de Göreme, des églises rupestres couvertes de fresques byzantines se cachent dans la roche. En fin de journée, les vallées Rose et Rouge offrent une randonnée facile, superbe quand le coucher du soleil fait rougeoyer la pierre.",
-        "Sous terre, la ville souterraine de Derinkuyu s'explore en descendant d'étage en étage. Impressionnant. Plus loin, la vallée d'Ihlara est un canyon verdoyant, avec des églises creusées dans la falaise."
+        "Cheminées de fée, vallées sculptées par l'érosion, églises troglodytes : en Cappadoce, on a l'impression d'être dans un conte. Le grand moment, ce sont les montgolfières au lever du soleil. Les vols partent surtout autour de Göreme et survolent cheminées de fée et vallées. Tout dépend de la météo, et prends le temps de vérifier le sérieux de l'organisateur avant de réserver.",
+        "Au sol, le musée en plein air de Göreme réunit plus de trente églises et chapelles creusées dans la roche, certaines couvertes de fresques peintes entre le IXe et le XIe siècle : c'est le site monastique le plus visité de la région. Dans la vallée Rouge (Kızılçukur), près d'Ortahisar, l'église du stylite Nicétas garde des croix entourées de grappes de raisin, et la vallée de l'Amour aligne ses cheminées de fée. Pour la vue, grimpe au sommet du château d'Uçhisar, un piton d'une soixantaine de mètres percé de galeries, visible de très loin.",
+        "Sous terre, la ville de Derinkuyu descend sur plusieurs niveaux, jusqu'à quatre-vingt-cinq mètres environ, et de grosses portes de pierre roulantes fermaient chaque étage. Kaymaklı, à neuf kilomètres, est une autre cité souterraine. Au sud-ouest de la Cappadoce, la vallée d'Ihlara est un canyon creusé par la rivière Melendiz : un long escalier y descend depuis le village, vers une cinquantaine d'églises taillées dans la roche."
       ],
-      "sleep": "Dans un hôtel troglodyte à Göreme ou Uçhisar, pour dormir dans la roche.",
+      "sleep": "À Göreme, au cœur du parc national, où d'anciennes maisons troglodytes sont devenues des hôtels, ou à Uçhisar, dont les vieilles maisons de pierre accueillent aussi des voyageurs.",
       "see": [
         {
           "name": "Les montgolfières au lever du soleil",
-          "note": "À bord, ou depuis un point de vue, quand le ciel se couvre de ballons. Tout dépend de la météo."
+          "note": "Les vols partent surtout autour de Göreme, au-dessus des cheminées de fée et des vallées. Tout dépend de la météo, et vérifie le sérieux de l'organisateur avant de réserver."
         },
         {
           "name": "Le musée en plein air de Göreme",
-          "note": "Des églises rupestres couvertes de fresques byzantines, cachées dans la roche."
+          "note": "Plus de trente églises et chapelles creusées dans la roche, certaines couvertes de fresques peintes entre le IXe et le XIe siècle. C'est le site monastique le plus visité de Cappadoce."
         },
         {
-          "name": "Les vallées Rose et Rouge",
-          "note": "Une randonnée facile, superbe quand le coucher du soleil fait rougeoyer la pierre."
+          "name": "La vallée Rouge et la vallée de l'Amour",
+          "note": "Dans la vallée Rouge (Kızılçukur), près d'Ortahisar, l'église du stylite Nicétas garde des croix entourées de grappes de raisin. La vallée de l'Amour, elle, est connue pour ses cheminées de fée."
+        },
+        {
+          "name": "Le château d'Uçhisar",
+          "note": "Un piton rocheux d'une soixantaine de mètres, visible de très loin et percé de galeries et de pièces aujourd'hui en partie bouchées. Il se visite, et on grimpe jusqu'au sommet pour la vue."
         }
       ],
       "hidden": [
         {
           "name": "La ville souterraine de Derinkuyu",
-          "note": "Plusieurs étages creusés sous terre, à explorer en descendant d'étage en étage. Impressionnant."
+          "note": "Une cité creusée dans le tuf sur plusieurs niveaux, jusqu'à quatre-vingt-cinq mètres environ sous terre. De grosses portes de pierre roulantes fermaient chaque étage. Kaymaklı, à neuf kilomètres, en est une autre."
         },
         {
           "name": "La vallée d'Ihlara",
-          "note": "Un canyon verdoyant, avec des églises creusées dans la falaise."
+          "note": "Un canyon creusé par la rivière Melendiz, au sud-ouest de la Cappadoce, avec une cinquantaine d'églises taillées dans la roche. Un long escalier descend dans la gorge depuis le village d'Ihlara."
         }
       ],
-      "eat": "Le testi kebab, cuit dans une jarre en terre qu'on casse à table.",
-      "getAround": "Vol vers Kayseri ou Nevşehir, puis navette. Scooter, quad ou voiture pour les vallées.",
-      "tip": "Garde au moins deux matins sur place : à cause du vent, les vols en montgolfière sont souvent annulés.",
+      "eat": "Le testi kebab, spécialité de la Cappadoce : un kebab qui cuit dans une testi, une jarre en terre, comme on le prépare dans toute l'Anatolie centrale.",
+      "getAround": "Vol vers Kayseri ou vers l'aéroport de Nevşehir Kapadokya, les plus proches de Göreme. Des bus longue distance relient aussi Göreme à toute la Turquie. Sur place, voiture ou scooter pour les vallées ; en quad, sois prudent.",
+      "tip": "Garde au moins deux matins sur place : les vols dépendent de la météo. Choisis un organisateur sérieux : France Diplomatie rappelle que des chutes de montgolfières ont été mortelles.",
       "photo": {
         "src": "/images/destinations/turquie/cappadoce.jpg",
         "alt": "Montgolfières au-dessus du parc national de Göreme, en Cappadoce",
@@ -264,41 +269,51 @@
     },
     {
       "slug": "ephese",
+      "index": true,
       "name": "Éphèse et Selçuk",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "souvenirs"
       ],
-      "summary": "L'une des cités antiques les mieux conservées de Méditerranée, avec la façade majestueuse de sa bibliothèque de Celsus. On s'y voit vraiment remonter le temps.",
+      "summary": "L'un des plus grands sites romains de Méditerranée orientale, avec la façade de sa bibliothèque de Celsus. On s'y voit vraiment remonter le temps.",
       "story": [
-        "Éphèse est l'une des cités antiques les mieux conservées de Méditerranée, et on s'y voit vraiment remonter le temps. Arrive à l'ouverture pour parcourir le site : la façade majestueuse de la bibliothèque de Celsus, le grand théâtre, la voie des Courètes. Les maisons en terrasses, villas romaines à l'abri avec leurs mosaïques, donnent l'impression que leurs habitants viennent de partir.",
-        "Pour une pause, le village de Şirince, village de vignerons perché dans les collines, est parfait. Et si l'Antiquité t'a donné envie de plus, Priène et Milet, deux autres cités antiques presque désertes, sont rien que pour toi. Un luxe."
+        "On s'y voit vraiment remonter le temps. Éphèse compte parmi les plus grands sites romains de Méditerranée orientale : arrive à l'ouverture pour découvrir la façade de la bibliothèque de Celsus, remontée avec ses pièces d'origine, puis le grand théâtre, qui domine la rue du Port. Face au temple d'Hadrien, les maisons en terrasses réunissent six riches demeures romaines sur trois terrasses, avec leurs mosaïques et leurs fresques, aujourd'hui à l'abri sous un toit.",
+        "À Selçuk, sur la colline d'Ayasuluk, se dressent les ruines de la basilique Saint-Jean, bâtie par Justinien au VIe siècle là où l'apôtre Jean aurait été enterré, à côté de la mosquée d'İsa Bey. Monte ensuite à Şirince, village des collines à huit kilomètres environ de Selçuk, aux maisons surtout du XIXe siècle, qui vit de l'olive, des pêches, du vin et du tourisme.",
+        "Pour prolonger, file vers le sud et les cités ioniennes de Priène, étagée en terrasses au pied du mont Mycale et réputée pour son architecture hellénistique, et de Milet, patrie du philosophe Thalès. En bordure de Selçuk, le temple d'Artémis fut l'une des sept merveilles du monde antique. Il n'en reste que des fondations, des fragments et une seule colonne, relevée sur le site : à toi d'imaginer le reste."
       ],
-      "sleep": "À Selçuk, petite ville tranquille à 3 km du site.",
+      "sleep": "À Selçuk, petite ville à deux kilomètres du site, au pied de la colline d'Ayasuluk et de sa basilique Saint-Jean. Le village de Şirince, dans les collines, est une autre option.",
       "see": [
         {
           "name": "Le site d'Éphèse",
-          "note": "La bibliothèque de Celsus, le grand théâtre, la voie des Courètes : des pas dans ceux de l'Antiquité. Arrive à l'ouverture."
+          "note": "La façade de la bibliothèque de Celsus, remontée avec ses pièces d'origine, puis le grand théâtre, qui domine la rue du Port. Arrive à l'ouverture."
         },
         {
           "name": "Les maisons en terrasses",
-          "note": "Des villas romaines et leurs mosaïques, à l'abri, comme si leurs habitants venaient de partir."
+          "note": "Six riches demeures romaines sur trois terrasses, face au temple d'Hadrien, avec des mosaïques au sol et des fresques aux murs. Un toit les protège aujourd'hui."
         },
         {
           "name": "Le village de Şirince",
-          "note": "Un village de vignerons perché dans les collines, parfait pour une pause."
+          "note": "Un village des collines à huit kilomètres environ de Selçuk, aux maisons surtout du XIXe siècle, qui vit de l'olive, des pêches, du vin et du tourisme."
+        },
+        {
+          "name": "La basilique Saint-Jean",
+          "note": "Les ruines de la grande basilique bâtie par Justinien au VIe siècle, là où l'apôtre Jean aurait été enterré. Elle se dresse sur la colline d'Ayasuluk, à Selçuk, à côté de la mosquée d'İsa Bey."
         }
       ],
       "hidden": [
         {
           "name": "Priène et Milet",
-          "note": "Deux autres cités antiques, presque désertes, rien que pour toi. Un luxe."
+          "note": "Deux cités ioniennes au sud d'Éphèse. Priène s'étage en terrasses au pied du mont Mycale, réputée pour son architecture hellénistique. Milet, elle, fut la patrie du philosophe Thalès."
+        },
+        {
+          "name": "Le temple d'Artémis",
+          "note": "L'une des sept merveilles du monde antique, en bordure de Selçuk. Il n'en reste que des fondations, des fragments et une seule colonne, relevée sur le site."
         }
       ],
-      "eat": "Les gözleme (crêpes farcies) et le vin de fruits de Şirince.",
-      "getAround": "Minibus (dolmuş) et taxi. Aéroport d'Izmir à 1 h.",
-      "tip": "En été, le site est écrasé de chaleur dès 10 h. Eau, chapeau, et visite tôt.",
+      "eat": "Les gözleme, ces fines galettes farcies de viande, d'épinards ou de fromage, cuites sur une plaque. Et un verre de vin de Şirince, où la vigne fait vivre le village.",
+      "getAround": "Minibus (dolmuş) et taxi entre Selçuk, le site et Şirince. L'aéroport le plus proche est celui d'Izmir, à environ soixante-quinze kilomètres au nord.",
+      "tip": "En été, les sites antiques sont écrasés de chaleur : eau, chapeau, et visite tôt le matin.",
       "photo": {
         "src": "/images/destinations/turquie/ephese.jpg",
         "alt": "La façade de la bibliothèque de Celsus, à Éphèse",
@@ -311,35 +326,50 @@
     },
     {
       "slug": "pamukkale",
+      "index": true,
       "name": "Pamukkale",
       "nights": "1 nuit",
       "for": [
         "tous"
       ],
-      "summary": "Des vasques de calcaire blanc remplies d'eau chaude, qui dominent la cité antique de Hiérapolis. Ça ne ressemble à rien d'autre, surtout quand le soleil se couche.",
+      "summary": "Des terrasses de travertin blanc où ruisselle l'eau des sources chaudes, avec la cité antique de Hiérapolis bâtie tout en haut. Un ensemble classé à l'Unesco, à glisser entre Éphèse et la Cappadoce.",
       "story": [
-        "Des vasques de calcaire blanc remplies d'eau chaude, et une cité antique tout en haut : Pamukkale ne ressemble à rien d'autre. Sur les travertins, on marche pieds nus, c'est obligatoire, et l'eau chaude glisse sous tes pas.",
-        "Là-haut, Hiérapolis dévoile son théâtre et sa nécropole, avec la vue sur les terrasses blanches. Puis glisse-toi dans la piscine antique, pour nager au milieu de colonnes romaines (l'entrée est en supplément). Le meilleur moment arrive au coucher du soleil, quand les terrasses sont magiques."
+        "Des terrasses de travertin blanc où ruisselle l'eau des sources chaudes, une cité antique bâtie tout en haut, et le tout classé à l'Unesco. Sur les travertins, les bassins de calcaire se remplissent de l'eau des sources. Pour les préserver, on y marche sans chaussures, et certaines parties ferment à tour de rôle pour laisser le calcaire se reformer.",
+        "Au-dessus des terrasses, Hiérapolis, ancienne ville thermale, déploie un grand théâtre construit pour la visite de l'empereur Hadrien et une nécropole d'environ mille deux cents tombeaux le long de l'ancienne route. Dans la piscine antique, dite de Cléopâtre, tu nages au milieu de colonnes de marbre tombées dans l'eau (l'entrée est en supplément). Le musée de Hiérapolis, installé dans trois salles voûtées des anciens thermes, rassemble les trouvailles de la cité, de Laodicée et des villes voisines, dont des statues et des reliefs du théâtre.",
+        "À côté du temple d'Apollon, la porte de Pluton est une petite grotte sacrée d'où s'échappe un gaz suffocant : les Anciens y voyaient une porte des Enfers. À une dizaine de kilomètres au sud, Laodicée du Lycos, riche cité antique fouillée depuis 2002, aligne un stade, des thermes, des rues à colonnades et deux théâtres, dont l'un restauré."
       ],
-      "sleep": "Dans le village au pied des travertins, pour monter au lever ou au coucher du soleil.",
+      "sleep": "Dans le village de Pamukkale, au pied des travertins, pour monter tôt le matin ou en fin de journée. Denizli, la grande ville voisine, fait une autre base.",
       "see": [
         {
           "name": "Les travertins",
-          "note": "On y marche pieds nus, c'est obligatoire : sens l'eau chaude glisser sous tes pas."
+          "note": "Des bassins de calcaire blanc remplis par l'eau des sources chaudes. Pour les préserver, on y marche sans chaussures, et certaines parties ferment à tour de rôle pour se reformer."
         },
         {
           "name": "Hiérapolis",
-          "note": "Le théâtre et la nécropole, tout en haut, avec la vue sur les terrasses blanches."
+          "note": "L'ancienne ville thermale bâtie au-dessus des terrasses : un grand théâtre construit pour la visite de l'empereur Hadrien, et une nécropole d'environ mille deux cents tombeaux le long de l'ancienne route."
         },
         {
           "name": "La piscine antique",
-          "note": "Nage au milieu de colonnes romaines (l'entrée est en supplément)."
+          "note": "La piscine de Cléopâtre, où l'on nage au milieu de colonnes de marbre antiques tombées dans l'eau (l'entrée est en supplément)."
+        },
+        {
+          "name": "Le musée de Hiérapolis",
+          "note": "Installé dans trois salles voûtées des anciens thermes, il réunit les trouvailles de Hiérapolis, de Laodicée et des villes voisines, dont des statues et des reliefs du théâtre."
         }
       ],
-      "hidden": [],
-      "eat": "Les restaurants familiaux du village.",
-      "getAround": "Bus depuis Selçuk ou Denizli.",
-      "tip": "Reste pour le coucher du soleil : les terrasses sont magiques, et la foule des excursions est déjà repartie.",
+      "hidden": [
+        {
+          "name": "La porte de Pluton",
+          "note": "Une petite grotte sacrée à côté du temple d'Apollon, d'où s'échappe un gaz suffocant. Les Anciens y voyaient une porte des Enfers."
+        },
+        {
+          "name": "Laodicée du Lycos",
+          "note": "Une riche cité antique à une dizaine de kilomètres au sud de Hiérapolis, fouillée depuis 2002 : un stade, des thermes, des rues à colonnades et deux théâtres, dont l'un restauré."
+        }
+      ],
+      "eat": "Les classiques turcs, comme la gözleme, galette farcie cuite sur une plaque, avec un verre de thé (çay), servi partout.",
+      "getAround": "Rejoins Denizli, la grande ville voisine, en bus longue distance ou en avion, puis le village, à une vingtaine de kilomètres.",
+      "tip": "Sur les travertins, respecte les zones fermées : on les laisse au repos pour que le calcaire se reforme.",
       "photo": {
         "src": "/images/destinations/turquie/pamukkale.jpg",
         "alt": "Les vasques de travertin de Pamukkale",
@@ -352,40 +382,50 @@
     },
     {
       "slug": "cote-lycienne",
+      "index": true,
       "name": "La côte lycienne (Kaş, Fethiye)",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Des criques turquoise, des tombeaux lyciens taillés dans la falaise et l'un des plus beaux sentiers de randonnée côtière du monde. Une fin de voyage entre mer et montagne, on en redemande.",
+      "summary": "Des criques turquoise, des tombeaux lyciens taillés dans la falaise et un long sentier balisé au-dessus de la mer. Une fin de voyage entre mer et montagne, on en redemande.",
       "story": [
-        "Pour finir le voyage entre mer et montagne, la côte lycienne aligne criques turquoise et tombeaux lyciens taillés dans la falaise. Au lagon d'Ölüdeniz, l'eau est turquoise, et les plus audacieux s'élancent en parapente depuis le mont Babadağ. À Kekova, une ville antique engloutie se découvre en kayak ou en bateau, au-dessus des ruines.",
-        "La voie lycienne, l'un des plus beaux sentiers de randonnée côtière du monde, déroule plus de 500 km à parcourir par tronçons, la mer toujours en vue. Sur une colline, Kayaköy, village grec abandonné en 1923, est silencieux et émouvant. On en redemande."
+        "Pour finir le voyage entre mer et montagne, la côte lycienne aligne criques turquoise et tombeaux lyciens taillés dans la falaise. À une quinzaine de kilomètres au sud de Fethiye, le lagon protégé d'Ölüdeniz déroule son eau turquoise, et les parapentistes s'élancent du mont Babadağ, juste au-dessus. À Kekova, des ruines antiques en partie englouties se découvrent depuis un bateau ou en kayak de mer, sans baignade au-dessus. Le village de Kaleköy et son château ne s'atteignent que par la mer.",
+        "Pour marcher, la voie lycienne déroule plus de sept cent soixante kilomètres de sentier balisé en rouge et blanc, de Fethiye à Antalya, à parcourir par tronçons, de préférence au printemps ou à l'automne. Sur la côte, Patara, ancienne capitale de la Lycie et ville natale de saint Nicolas, montre l'hémicycle restauré de son assemblée et un phare romain dégagé d'une dune, puis remonté avec ses pierres d'origine.",
+        "À huit kilomètres au sud de Fethiye, Kayaköy est un village grec vidé de ses habitants en 1923 : des centaines de maisons et d'églises en ruine couvrent la colline, conservées comme un village-musée. À une cinquantaine de kilomètres de Fethiye, les gorges de Saklıkent creusent un canyon de trois cents mètres de profondeur. Après avril, une fois fondues les neiges du Taurus, on en parcourt les premiers kilomètres à pied. On en redemande."
       ],
-      "sleep": "À Kaş pour le charme, Fethiye pour les services.",
+      "sleep": "À Kaş, petit port de pêche et de plongée, pour le charme, à Fethiye pour les services. Ölüdeniz et Patara font d'autres bases, près de la mer et de la voie lycienne.",
       "see": [
         {
           "name": "Le lagon d'Ölüdeniz",
-          "note": "Une eau turquoise et, pour les plus audacieux, le parapente depuis le mont Babadağ."
+          "note": "Un lagon protégé, à une quinzaine de kilomètres au sud de Fethiye, à l'eau turquoise. Les parapentistes s'élancent du mont Babadağ, juste au-dessus."
         },
         {
           "name": "Kekova",
-          "note": "Une ville antique engloutie, à découvrir en kayak ou en bateau, au-dessus des ruines."
+          "note": "Des ruines antiques en partie englouties, à voir depuis un bateau ou en kayak de mer : la baignade reste interdite au-dessus. Le village de Kaleköy et son château ne s'atteignent que par la mer."
         },
         {
           "name": "La voie lycienne",
-          "note": "Plus de 500 km de sentier côtier, à parcourir par tronçons, la mer toujours en vue."
+          "note": "Plus de sept cent soixante kilomètres de sentier balisé en rouge et blanc, de Fethiye à Antalya, à parcourir par tronçons. Les meilleures saisons sont le printemps et l'automne."
+        },
+        {
+          "name": "Patara",
+          "note": "L'ancienne capitale de la Lycie et ville natale de saint Nicolas : l'hémicycle restauré de son assemblée et un phare romain dégagé d'une dune, puis remonté avec ses pierres d'origine."
         }
       ],
       "hidden": [
         {
           "name": "Kayaköy",
-          "note": "Un village grec abandonné en 1923, sur une colline. Silencieux et émouvant."
+          "note": "À huit kilomètres au sud de Fethiye, un village grec vidé de ses habitants en 1923. Des centaines de maisons et d'églises en ruine couvrent la colline, conservées comme un village-musée."
+        },
+        {
+          "name": "Les gorges de Saklıkent",
+          "note": "Un canyon profond de trois cents mètres, à une cinquantaine de kilomètres de Fethiye. Après avril, une fois les neiges du Taurus fondues, on en parcourt les premiers kilomètres à pied."
         }
       ],
-      "eat": "Poisson grillé et meze dans les ports.",
-      "getAround": "Minibus entre les villes ; voiture pour la liberté.",
+      "eat": "Le poisson des petits ports de pêche comme Kaş, les oranges et les citrons des plaines, et le miel des collines.",
+      "getAround": "Vol vers Dalaman ou Antalya, puis minibus (dolmuş) entre les villes de la côte, ou voiture pour la liberté. Depuis Kaş, un ferry rejoint chaque jour l'île grecque de Kastellorizo.",
       "tip": "Pour la voie lycienne, vise le printemps ou l'automne : en été, il fait trop chaud pour marcher.",
       "photo": {
         "src": "/images/destinations/turquie/cote-lycienne.jpg",
@@ -399,6 +439,7 @@
     },
     {
       "slug": "antalya",
+      "index": true,
       "name": "Antalya et sa côte",
       "nights": "2 à 3 nuits",
       "for": [
@@ -407,8 +448,8 @@
       ],
       "summary": "Une vieille ville ceinte de remparts au-dessus de son petit port, les monts Taurus en toile de fond et des cités antiques tout autour. Une étape facile, entre plages et ruines, à coupler avec la côte lycienne.",
       "story": [
-        "Antalya est une étape facile, entre plages et ruines, avec les monts Taurus en toile de fond. Dans Kaleiçi, la vieille ville ceinte de remparts, les ruelles pavées et les maisons ottomanes descendent vers le vieux port. Passe sous la porte d'Hadrien, arche romaine dédiée à l'empereur, et repère le minaret cannelé de Yivli.",
-        "Autour, les cités antiques se succèdent. Le théâtre d'Aspendos, théâtre romain remarquablement conservé, accueille encore un festival d'opéra et de ballet, et l'aqueduc antique est tout proche. Plus à l'est, Side pose ses ruines sur une presqu'île, avec le temple d'Apollon au bord de l'eau et un grand théâtre, au cœur d'une station balnéaire.",
+        "Une étape facile, entre plages et ruines, avec les monts Taurus en toile de fond. Dans Kaleiçi, la vieille ville ceinte de remparts, les ruelles pavées et les maisons ottomanes descendent vers le vieux port. Passe sous la porte d'Hadrien, arche romaine dédiée à l'empereur, et repère le minaret cannelé de Yivli.",
+        "Autour, les cités antiques se succèdent. Le théâtre d'Aspendos, théâtre romain remarquablement conservé, accueille encore un festival d'opéra et de ballet, et l'aqueduc antique est tout proche. À une quinzaine de kilomètres à l'est d'Antalya, Pergé, grande cité de Pamphylie, garde une porte flanquée de deux tours, un théâtre, un stade et une rue centrale parcourue d'un canal d'eau. Side, enfin, pose ses ruines sur une petite presqu'île, au cœur d'une station balnéaire, avec un théâtre colossal du IIe siècle et d'anciens thermes romains devenus musée.",
         "Plus à l'écart, Termessos se perche à flanc de montagne, dans un parc national : Alexandre le Grand n'a pas réussi à la prendre, et son théâtre domine la plaine. Côté nature, aux chutes de Düden, la rivière plonge directement dans la mer, au bord d'un parc. La chute supérieure, en amont, mérite aussi le détour."
       ],
       "sleep": "Dans Kaleiçi, la vieille ville, pour ses maisons ottomanes, ou près des plages de Konyaaltı et de Lara. Side fait une autre base, plus à l'est.",
@@ -423,7 +464,11 @@
         },
         {
           "name": "Side",
-          "note": "Des ruines antiques sur une presqu'île, avec le temple d'Apollon au bord de l'eau et un grand théâtre, au cœur d'une station balnéaire."
+          "note": "Des ruines antiques sur une petite presqu'île, au cœur d'une station balnéaire : un théâtre colossal du IIe siècle et d'anciens thermes romains devenus musée, avec statues et sarcophages."
+        },
+        {
+          "name": "Pergé",
+          "note": "Les ruines d'une grande cité de Pamphylie, à une quinzaine de kilomètres à l'est d'Antalya : une porte flanquée de deux tours, un théâtre, un stade et une rue centrale parcourue d'un canal d'eau."
         }
       ],
       "hidden": [
@@ -436,82 +481,100 @@
           "note": "La rivière plonge directement dans la mer, au bord d'un parc. La chute supérieure, en amont, mérite aussi le détour."
         }
       ],
-      "eat": "Le piyaz d'Antalya, salade de haricots à la tahiné, à l'ail et aux noix, le şiş köfte et la glace au lait brûlé (yanıksı dondurma).",
+      "eat": "Le piyaz d'Antalya, des haricots en sauce tarator à la tahiné : ici, ce n'est pas une salade mais un plat principal.",
       "getAround": "Tramway dans le centre et aéroport international. Voiture de location ou excursion organisée pour rejoindre les sites antiques.",
       "tip": "Les étés sont chauds et secs : visite Aspendos, Side ou Termessos tôt le matin, avec de l'eau et un chapeau."
     },
     {
       "slug": "bodrum",
+      "index": true,
       "name": "Bodrum et sa péninsule",
       "nights": "2 à 3 nuits",
       "for": [
         "souvenirs",
         "technofluenceur"
       ],
-      "summary": "Des maisons blanches aux volets bleus, un château des chevaliers au-dessus du port et des goélettes de bois au quai. Bodrum, l'antique Halicarnasse, est une belle halte sur la côte égéenne.",
+      "summary": "Un château des chevaliers au-dessus du port, les ruines d'une merveille du monde antique et des villages de pêcheurs sur la péninsule. Bodrum, l'antique Halicarnasse, est une belle halte sur la côte égéenne.",
       "story": [
-        "Des maisons blanches aux volets bleus et des goélettes de bois au quai : Bodrum, l'antique Halicarnasse, est une belle halte sur la côte égéenne. Au-dessus du port, le château Saint-Pierre a été bâti par les chevaliers Hospitaliers avec des pierres du Mausolée. Il abrite le musée d'archéologie sous-marine et la reconstitution de l'épave d'Uluburun.",
-        "Le Mausolée d'Halicarnasse, tombeau de Mausole, comptait parmi les sept merveilles du monde antique. Il n'en reste que les fondations et quelques sculptures. Le théâtre antique d'Halicarnasse, bâti au IVe siècle avant notre ère, a ensuite été agrandi.",
-        "Sur la péninsule, Gümüşlük est un village de pêcheurs posé sur le site de l'antique Myndos : des fondations se voient encore sous l'eau, à faible profondeur. On s'y attable pour du poisson et des mezze en bord de mer."
+        "Un château des chevaliers au-dessus du port, les ruines d'une merveille antique et des villages de pêcheurs : voilà une belle halte sur la côte égéenne. Le château Saint-Pierre a été bâti dès 1402 par les chevaliers Hospitaliers, avec des pierres du Mausolée, et garde ses tours anglaise, française, allemande et italienne. En travaux depuis 2017, il n'est ouvert qu'en partie. À l'intérieur, le musée d'archéologie sous-marine expose les trouvailles des épaves de l'Égée et deux navires reconstitués : celui d'Uluburun, du XIVe siècle avant notre ère, et un navire fatimide de 1077.",
+        "L'antique Halicarnasse garde aussi la trace du Mausolée, le tombeau de Mausole, compté parmi les sept merveilles du monde antique. Déjà en grande partie détruit au XIIe siècle, il n'en reste que des ruines. Le théâtre antique, bâti sous Mausole au IVe siècle avant notre ère puis agrandi à l'époque romaine, accueille aujourd'hui des concerts et un festival international de ballet.",
+        "Sur la péninsule, Gümüşlük est un village de pêcheurs posé sur le site de l'antique Myndos : des fondations se voient encore sous l'eau, à faible profondeur, et on s'attable pour du poisson et des mezze en bord de mer. De retour en ville, le musée Zeki Müren occupe depuis 2000 la maison où ce chanteur, grande voix de la musique classique turque, a passé ses dernières années."
       ],
       "sleep": "À Bodrum même, près du port et du château, ou dans un village plus calme de la péninsule, comme Gümüşlük.",
       "see": [
         {
           "name": "Le château Saint-Pierre",
-          "note": "Bâti par les chevaliers Hospitaliers avec des pierres du Mausolée, il abrite le musée d'archéologie sous-marine et la reconstitution de l'épave d'Uluburun."
+          "note": "Bâti dès 1402 par les chevaliers Hospitaliers avec des pierres du Mausolée, il garde ses tours anglaise, française, allemande et italienne. En travaux depuis 2017, il n'est ouvert qu'en partie."
+        },
+        {
+          "name": "Le musée d'archéologie sous-marine",
+          "note": "Installé dans le château depuis les années 1960, il expose les trouvailles des épaves de l'Égée et deux navires reconstitués : celui d'Uluburun, du XIVe siècle avant notre ère, et un navire fatimide de 1077."
         },
         {
           "name": "Le Mausolée d'Halicarnasse",
-          "note": "Le tombeau de Mausole, l'une des sept merveilles du monde antique. Il n'en reste que les fondations et quelques sculptures."
+          "note": "Le tombeau de Mausole, l'une des sept merveilles du monde antique. Déjà en grande partie détruit au XIIe siècle, il n'en reste que des ruines."
         },
         {
           "name": "Le théâtre antique",
-          "note": "Un théâtre d'Halicarnasse bâti au IVe siècle avant notre ère, puis agrandi."
+          "note": "Bâti sous Mausole au IVe siècle avant notre ère, puis agrandi à l'époque romaine, il accueille aujourd'hui des concerts et un festival international de ballet."
         }
       ],
       "hidden": [
         {
           "name": "Gümüşlük",
           "note": "Un village de pêcheurs de la péninsule, sur le site de l'antique Myndos : des fondations se voient encore sous l'eau, à faible profondeur. Poisson et mezze en bord de mer."
+        },
+        {
+          "name": "Le musée Zeki Müren",
+          "note": "La maison où le chanteur Zeki Müren, grande voix de la musique classique turque, a passé ses dernières années, devenue un musée d'art en 2000."
         }
       ],
       "eat": "Des mezze et du poisson grillé face à la mer, avec un verre de rakı, comme dans les restaurants de Gümüşlük.",
-      "getAround": "Vol vers l'aéroport de Milas-Bodrum, puis route. Minibus ou voiture pour la péninsule. Des ferries partent du port vers l'île grecque de Kos.",
+      "getAround": "Vol vers l'aéroport de Milas-Bodrum, à environ trente-six kilomètres au nord-est, puis route. Taxis collectifs et bus pour la péninsule. Des ferries partent du port vers l'île grecque de Kos.",
       "tip": "France Diplomatie signale des feux de forêt sur les côtes égéennes. En été, reste attentif aux consignes des autorités."
     },
     {
       "slug": "mer-noire",
+      "index": true,
       "name": "La mer Noire (Trabzon, Sumela)",
       "nights": "2 à 3 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Un monastère accroché à une falaise, des collines couvertes de thé et des lacs de montagne dans la brume. La côte de la mer Noire montre une Turquie verte et pluvieuse, loin des plages du sud.",
+      "summary": "Un monastère accroché à une falaise, des collines couvertes de thé et un lac de montagne. La côte de la mer Noire montre une Turquie verte et pluvieuse, loin des plages du sud.",
       "story": [
-        "Loin des plages du sud, la côte de la mer Noire montre une Turquie verte et pluvieuse. Près de Maçka, le monastère de Sumela s'accroche au pied d'une falaise qui domine la vallée d'Altındere. Restauré, il dévoile de nouveau ses fresques, longtemps cachées sous la chaux.",
-        "À Trabzon, Sainte-Sophie, église byzantine devenue mosquée, est le grand monument de la ville. Monte ensuite au parc de Boztepe, un jardin de thé avec vue sur Trabzon. Dans la province de Trabzon, Uzungöl est un lac né d'un glissement de terrain, entouré de hautes montagnes et de forêts, où la brume se pose parfois la nuit.",
-        "Sur cette côte aux collines couvertes de thé, Rize est la ville du thé de la mer Noire. Plus haut, le plateau d'Ayder est un plateau d'estive aux forêts denses, avec des cascades et des sources chaudes."
+        "Loin des plages du sud, la côte de la mer Noire montre une Turquie verte et pluvieuse. Près de Maçka, le monastère de Sumela s'accroche à une falaise abrupte face à la vallée d'Altındere. Fermé à cause des chutes de pierres, il a rouvert en 2019, et des fresques ornent toujours son église creusée dans la roche.",
+        "À Trabzon, Sainte-Sophie, église byzantine du XIIIe siècle, est redevenue mosquée en 2013. Ses fresques, longtemps cachées, ont été dégagées entre 1958 et 1964. Monte ensuite au parc de Boztepe pour la vue sur la ville. Toujours à Trabzon, le pavillon Atatürk est une villa bâtie en 1890 par un marchand grec, où Atatürk séjourna en 1924 et en 1937 : ses pièces d'époque en font un mémorial au fondateur de la République. Dans le district de Çaykara, Uzungöl est un lac né d'un glissement de terrain, entre hautes montagnes et forêts, où la brume se pose parfois la nuit.",
+        "Sur cette côte aux collines couvertes de thé, Rize est la ville du thé noir turc, cultivé ici depuis les années 1940. Plus haut, le plateau d'Ayder est un plateau d'estive aux forêts denses, avec des cascades et des sources chaudes. Dans le même district de Çamlıhemşin, le château médiéval de Zilkale se dresse au bord d'une falaise, au-dessus de la rivière Fırtına."
       ],
       "sleep": "À Trabzon pour la ville et Sumela, puis au bord du lac d'Uzungöl ou sur le plateau d'Ayder pour la montagne.",
       "see": [
         {
           "name": "Le monastère de Sumela",
-          "note": "Au pied d'une falaise qui domine la vallée d'Altındere, près de Maçka. Restauré, il dévoile de nouveau ses fresques, longtemps cachées sous la chaux."
+          "note": "Accroché à une falaise abrupte face à la vallée d'Altındere, près de Maçka. Fermé à cause des chutes de pierres, il a rouvert en 2019 : des fresques ornent son église creusée dans la roche."
         },
         {
           "name": "Sainte-Sophie de Trabzon",
-          "note": "Une église byzantine devenue mosquée, le grand monument de la ville. Monte ensuite au parc de Boztepe, un jardin de thé avec vue sur Trabzon."
+          "note": "Une église byzantine du XIIIe siècle, redevenue mosquée en 2013. Ses fresques, longtemps cachées, ont été dégagées entre 1958 et 1964. Monte ensuite au parc de Boztepe pour la vue sur Trabzon."
         },
         {
           "name": "Uzungöl",
-          "note": "Un lac né d'un glissement de terrain, dans la province de Trabzon, entouré de hautes montagnes et de forêts. La brume s'y pose parfois la nuit."
+          "note": "Un lac né d'un glissement de terrain, dans le district de Çaykara, entouré de hautes montagnes et de forêts. La brume s'y pose parfois la nuit."
+        },
+        {
+          "name": "Le pavillon Atatürk",
+          "note": "Une villa de Trabzon bâtie en 1890 par un marchand grec, où Atatürk séjourna en 1924 et en 1937. Ses pièces d'époque en font un mémorial au fondateur de la République."
         }
       ],
       "hidden": [
         {
           "name": "Rize et le plateau d'Ayder",
-          "note": "Rize est la ville du thé de la mer Noire. Plus haut, Ayder est un plateau d'estive aux forêts denses, avec des cascades et des sources chaudes."
+          "note": "Rize est la ville du thé noir turc, cultivé ici depuis les années 1940. Plus haut, Ayder est un plateau d'estive aux forêts denses, avec des cascades et des sources chaudes."
+        },
+        {
+          "name": "Le château de Zilkale",
+          "note": "Un château médiéval perché au bord d'une falaise, au-dessus de la rivière Fırtına, dans le district de Çamlıhemşin, le même que celui d'Ayder."
         }
       ],
       "eat": "Le hamsi, l'anchois de la mer Noire, le kuymak, un plat de semoule de maïs, de beurre et de fromage, et les köfte d'Akçaabat, servies avec de l'ail. Le tout avec un thé de Rize.",

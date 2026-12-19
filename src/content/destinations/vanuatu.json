@@ -137,41 +137,51 @@
   "cities": [
     {
       "slug": "port-vila",
+      "index": true,
       "name": "Port-Vila et Efate",
       "nights": "3 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "La capitale, sur l'île d'Efate, au fond d'une baie aux rives boisées, entre lagons et cascades. Une entrée en matière tout en douceur.",
+      "summary": "La capitale, sur l'île d'Efate, autour de son port et de son lagon, avec des cascades et des îlots à portée de route ou de bateau. Une entrée en matière tout en douceur.",
       "story": [
-        "Une entrée en matière tout en douceur. La capitale s'étend au fond d'une baie aux rives boisées, sur l'île d'Efate, entre lagons et cascades. Commence par le marché de Port-Vila : les fruits et légumes de tout l'archipel y forment un festival de couleurs.",
-        "Aux cascades de Mele, tu te baignes dans des bassins, au bruit de l'eau. Au nord-est de l'île, le Blue Lagoon, un lagon turquoise, donne envie de plonger sans hésiter. Et pour tout embrasser, fais le tour de l'île d'Efate : des villages et des plages, au fil de la route."
+        "Une entrée en matière tout en douceur. Sur l'île d'Efate, la capitale s'organise autour de son port et de son lagon, avec des cascades et des îlots à portée de route ou de bateau. Commence par le marché couvert de fruits et légumes du centre-ville, face au bâtiment administratif orné d'une grande fresque colorée, puis fais un tour au marché artisanal.",
+        "Face au Parlement, le Musée national du Vanuatu montre des objets traditionnels venus de plusieurs îles, dans le Centre culturel qui enregistre et fait vivre les cultures de l'archipel, des dessins sur le sable à la musique. Pour te baigner, file aux cascades de Mele et à leurs bassins, très fréquentés par les visiteurs. Le domaine du chef Roi Mata, inscrit à l'Unesco en 2008, réunit trois sites liés à ce chef qui vécut vers 1600 : sur Efate, sur l'île de Lelepa et sur l'îlot d'Eretoka, où fut trouvée sa sépulture.",
+        "Pour tout embrasser, fais le tour de l'île d'Efate, une boucle de presque cent cinquante kilomètres, avec en chemin les chutes plus tranquilles de Lololima et leurs vasques rocheuses, ou la plage d'Eton. En face de la baie de Mele, Hideaway Island, rejointe en bateau, cache une réserve marine riche en poissons et l'un des rares bureaux de poste sous-marins au monde."
       ],
-      "sleep": "À Port-Vila ou au bord d'un lagon.",
+      "sleep": "À Port-Vila, près du port et du lagon, ou sur l'îlot de Hideaway, face à la baie de Mele, qui propose aussi des chambres.",
       "see": [
         {
           "name": "Le marché de Port-Vila",
-          "note": "Les fruits et légumes de tout l'archipel, dans un festival de couleurs."
+          "note": "Le marché couvert de fruits et légumes du centre-ville, face au bâtiment administratif orné d'une grande fresque colorée. Un marché artisanal complète la balade."
         },
         {
           "name": "Les cascades de Mele",
-          "note": "Pour te baigner dans des bassins, avec le bruit de l'eau en fond."
+          "note": "Des chutes et leurs bassins, l'un des lieux de baignade et de détente très fréquentés par les visiteurs d'Efate."
         },
         {
-          "name": "Le Blue Lagoon",
-          "note": "Un lagon turquoise au nord-est de l'île, où l'on plonge sans hésiter."
+          "name": "Le Musée national du Vanuatu",
+          "note": "Face au Parlement, dans le Centre culturel qui enregistre et fait vivre les cultures de l'archipel, des dessins sur le sable à la musique. On y voit des objets traditionnels venus de plusieurs îles."
+        },
+        {
+          "name": "Le domaine du chef Roi Mata",
+          "note": "Trois sites liés au dernier chef Roi Mata, qui vécut vers 1600, inscrits à l'Unesco en 2008 : sur Efate, sur l'île de Lelepa et sur l'îlot d'Eretoka, où fut trouvée sa sépulture."
         }
       ],
       "hidden": [
         {
           "name": "Le tour de l'île d'Efate",
-          "note": "Des villages et des plages, au fil de la route."
+          "note": "Une boucle de presque cent cinquante kilomètres. En chemin, les chutes plus tranquilles de Lololima et leurs vasques rocheuses, ou la plage d'Eton."
+        },
+        {
+          "name": "Hideaway Island",
+          "note": "Un îlot face à la baie de Mele, relié par bateau, avec une réserve marine côté large, riche en poissons. Il abrite l'un des rares bureaux de poste sous-marins au monde."
         }
       ],
-      "eat": "Le lap-lap, plat traditionnel cuit au four de terre.",
-      "getAround": "Minibus (bus « B ») et taxi.",
-      "tip": "Les minibus prennent des passagers partout : tu montes, tu indiques ta destination, et c'est parti.",
+      "eat": "Le laplap, plat national : une pâte de taro, d'igname ou de manioc râpés, enveloppée de feuilles de bananier et cuite au four de pierres enterré, avec de la crème de coco. À Port-Vila, on trouve aussi des tables françaises et anglaises.",
+      "getAround": "L'aéroport international Bauerfield est en ville, avec des vols vers les autres îles. Sur Efate, bus, minibus et taxis.",
+      "tip": "Le soir, évite de circuler sans compagnie, à pied comme en minibus ou en taxi. Et ne te baigne pas dans un coin isolé : les plages ne sont pas surveillées.",
       "photo": {
         "src": "/images/destinations/vanuatu/port-vila.jpg",
         "alt": "La baie de Port-Vila et ses rives boisées vues depuis les hauteurs",
@@ -184,41 +194,51 @@
     },
     {
       "slug": "tanna",
+      "index": true,
       "name": "Tanna et le volcan Yasur",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "experimentateur"
       ],
-      "summary": "Une île où l'on peut approcher le cratère d'un volcan actif et voir la lave jaillir dans la nuit. Frissons garantis.",
+      "summary": "Une île où l'on peut approcher le cratère d'un volcan actif et voir la lave jaillir dans la nuit. Frissons garantis, au cœur d'une île restée très attachée à la coutume.",
       "story": [
-        "Sur Tanna, tu peux approcher le cratère d'un volcan actif et voir la lave jaillir dans la nuit. Frissons garantis. Monte au volcan Yasur au crépuscule, avec un guide, pour voir les gerbes de lave illuminer le ciel. Un spectacle fou.",
-        "Le jour, découvre les villages coutumiers, avec l'accord des habitants et dans le respect de leur coutume. Le long de la côte, les plages de sable noir étonnent. Et selon les villages, les sources chaudes offrent un bain chaud au naturel."
+        "Approcher le cratère d'un volcan actif et voir la lave jaillir dans la nuit : sur cette île, c'est possible. Frissons garantis. Le volcan Yasur est en éruption presque continue depuis des siècles, souvent plusieurs fois par heure, et reste pourtant approchable. Monte au cratère avec un guide, dans le respect du niveau d'alerte.",
+        "L'île reste très attachée à la coutume. Dans certains villages des hauteurs, on vit selon la kastom, avec peu d'inventions modernes, étuis péniens (nambas) et jupes d'herbe, et seuls des habitants de l'île peuvent servir de guides. Au sud-est, Port Resolution est la crique où James Cook débarqua en 1774, attiré par la lueur du Yasur ; il la baptisa du nom de son navire, la Resolution. Au pied du volcan, Sulphur Bay est le berceau du mouvement John Frum, qui attend le retour de ce messager : chaque 15 février, une parade célèbre le John Frum Day.",
+        "Sur la côte ouest, Lénakel, plus grande ville de l'île et port d'entrée, près du chef-lieu Isangel, abrite le centre culturel de Tafea, qui fait vivre les traditions de la province. Au sud-ouest, Green Point est la plage où, selon le récit des fidèles, John Frum apparut pour la première fois, la nuit, en esprit. Le mouvement y reste vivant."
       ],
-      "sleep": "En bungalow près du volcan.",
+      "sleep": "Près du Yasur, sur la côte sud-est, ou autour de Lénakel, sur la côte ouest. L'île propose plusieurs types d'hébergement.",
       "see": [
         {
           "name": "Le volcan Yasur",
-          "note": "Au crépuscule, avec un guide, pour voir les gerbes de lave illuminer le ciel. Un spectacle fou."
+          "note": "Un volcan actif en éruption presque continue depuis des siècles, souvent plusieurs fois par heure, et pourtant approchable. Monte au cratère avec un guide, dans le respect du niveau d'alerte."
         },
         {
           "name": "Les villages coutumiers",
-          "note": "À découvrir avec l'accord des habitants, dans le respect de leur coutume."
+          "note": "Dans certains villages des hauteurs, on vit selon la kastom : peu d'inventions modernes, étuis péniens (nambas) et jupes d'herbe. Seuls des habitants de l'île peuvent servir de guides."
         },
         {
-          "name": "Les plages de sable noir",
-          "note": "Le long de la côte, un sable noir étonnant."
+          "name": "Port Resolution",
+          "note": "La crique du sud-est où James Cook débarqua en 1774, attiré par la lueur du Yasur. Il la baptisa du nom de son navire, la Resolution."
+        },
+        {
+          "name": "Sulphur Bay",
+          "note": "Au pied du Yasur, le village berceau du mouvement John Frum, qui attend le retour de ce messager. Chaque 15 février, une parade célèbre le John Frum Day."
         }
       ],
       "hidden": [
         {
-          "name": "Les sources chaudes",
-          "note": "Selon les villages, pour un bain chaud au naturel."
+          "name": "Lénakel",
+          "note": "La plus grande ville de l'île et son port d'entrée, sur la côte ouest, près du chef-lieu Isangel. Le centre culturel de Tafea y fait vivre les traditions de la province."
+        },
+        {
+          "name": "Green Point",
+          "note": "Sur la côte sud-ouest, la plage où, selon le récit des fidèles, John Frum apparut pour la première fois, la nuit, en esprit. Le mouvement y reste vivant."
         }
       ],
-      "eat": "Les repas en bungalow.",
-      "getAround": "Vol intérieur depuis Port-Vila, puis 4x4.",
-      "tip": "Respecte toujours les consignes liées au niveau d'alerte du volcan, sans exception.",
+      "eat": "Les produits de l'une des îles les plus fertiles du Vanuatu : café, noix de coco, fruits et légumes. Et le kava, cultivé ici et bu lors des échanges coutumiers.",
+      "getAround": "Vol intérieur depuis Port-Vila jusqu'à l'aéroport de Whitegrass, puis transport sur place, avec un guide de l'île pour le volcan.",
+      "tip": "Avant de monter, vérifie le niveau d'alerte du Yasur auprès du service géologique du Vanuatu (VMGD) et suis les guides : un accident reste possible même en alerte basse.",
       "photo": {
         "src": "/images/destinations/vanuatu/tanna.jpg",
         "alt": "Gerbes de lave jaillissant du cratère du volcan Yasur, la nuit",
@@ -231,41 +251,51 @@
     },
     {
       "slug": "santo",
+      "index": true,
       "name": "Espiritu Santo",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "La plus grande île, avec ses plages de sable blanc, son eau turquoise et ses trous bleus. On a envie de tout essayer.",
+      "summary": "La plus grande île de l'archipel, entre plages de sable blanc, épaves de la Seconde Guerre mondiale et forêts protégées. On a envie de tout essayer.",
       "story": [
-        "Plages de sable blanc, eau turquoise et trous bleus : sur Espiritu Santo, la plus grande île, on a envie de tout essayer. Champagne Beach aligne son sable blanc au bord d'une eau turquoise. Les blue holes, des bassins d'eau douce turquoise, invitent à plonger avec délice.",
-        "Sous la surface, l'épave du SS President Coolidge est réservée aux plongeurs expérimentés. Et pour souffler à l'écart, mets le cap sur Port-Olry : un village et ses îlots, tout simplement."
+        "Plages de sable blanc, épaves de la Seconde Guerre mondiale et forêts protégées : sur Espiritu Santo, la plus grande île de l'archipel, on a envie de tout essayer. Champagne Beach, l'un de ses grands attraits, aligne son sable blanc au bord d'une eau claire. À Luganville, le marché du boulevard Higinson réunit ignames, patates douces, manioc, taro et autres produits des jardins de l'île, avec un peu d'artisanat.",
+        "Sous la surface, l'épave du SS President Coolidge, paquebot américain devenu transport de troupes et coulé par des mines en 1942, est accessible depuis la plage. Plonge avec prudence : la pente douce trompe sur la profondeur. Autre souvenir de la guerre, Million Dollar Point : l'armée américaine y a jeté à la mer, depuis une rampe près de Luganville, véhicules et matériel trop coûteux à rapatrier, et le site attire aujourd'hui les plongeurs.",
+        "Pour souffler, mets le cap sur Port-Olry, village de pêcheurs francophone au bout de la route de la côte est, aux plages de sable blanc : en kayak ou en pirogue à balancier, tu rejoins trois îlots bordés de récifs, parfaits pour le snorkeling. Sur la même côte, la réserve de Loru protège depuis 1993, à l'initiative d'un chef local, une forêt tropicale de plaine, ses oiseaux, ses chauves-souris et son récif frangeant."
       ],
-      "sleep": "À Luganville ou sur la côte est.",
+      "sleep": "À Luganville, la seule vraie ville de l'île, ou sur la côte est, vers Port-Olry, où des bungalows bordent la plage.",
       "see": [
         {
           "name": "Champagne Beach",
-          "note": "Une plage de sable blanc bordée d'une eau turquoise."
-        },
-        {
-          "name": "Les blue holes",
-          "note": "Des bassins d'eau douce turquoise, où l'on plonge avec délice."
+          "note": "Une plage de sable blanc aux eaux claires, l'un des grands attraits de l'île."
         },
         {
           "name": "L'épave du SS President Coolidge",
-          "note": "Réservée aux plongeurs expérimentés."
+          "note": "Un paquebot américain devenu transport de troupes, coulé par des mines en 1942. Accessible depuis la plage, il se plonge avec prudence : la pente douce trompe sur la profondeur."
+        },
+        {
+          "name": "Million Dollar Point",
+          "note": "Après la guerre, l'armée américaine a jeté à la mer, depuis une rampe près de Luganville, véhicules et matériel trop coûteux à rapatrier. Le site attire aujourd'hui les plongeurs."
+        },
+        {
+          "name": "Le marché de Luganville",
+          "note": "Le long du boulevard Higinson, les ignames, patates douces, manioc, taro et autres produits des jardins de l'île, avec un peu d'artisanat."
         }
       ],
       "hidden": [
         {
           "name": "Port-Olry",
-          "note": "Un village et ses îlots."
+          "note": "Un village de pêcheurs francophone au bout de la route de la côte est, aux plages de sable blanc. En kayak ou en pirogue à balancier, on rejoint trois îlots bordés de récifs, parfaits pour le snorkeling."
+        },
+        {
+          "name": "La réserve de Loru",
+          "note": "Une forêt tropicale de plaine protégée depuis 1993 sur la côte est, à l'initiative d'un chef local. Oiseaux, chauves-souris et récif frangeant y sont préservés."
         }
       ],
-      "eat": "Le bœuf de Santo et le poisson.",
-      "getAround": "Vol intérieur ; voiture ou taxi sur place.",
-      "tip": "Pour plonger, passe par un centre reconnu.",
+      "eat": "Le bœuf de Santo, élevé sur l'île et exporté jusqu'au Japon, le poisson, et les fruits locaux comme les ananas sucrés et les mangues.",
+      "getAround": "Vol intérieur vers l'aéroport international de Santo-Pekoa, à environ cinq kilomètres de Luganville. Sur place, taxis, bus et camions de transport public sur les trois routes qui partent de la ville.",
+      "tip": "Des requins fréquentent parfois les eaux de Santo : renseigne-toi sur place avant toute activité nautique, et plonge avec un centre reconnu.",
       "photo": {
         "src": "/images/destinations/vanuatu/santo.jpg",
         "alt": "Le sable blanc et l'eau turquoise de Champagne Beach, à Espiritu Santo",
