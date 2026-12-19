@@ -22,6 +22,27 @@
     }
   },
   "summary": "La Guadeloupe, c'est de décembre à avril, pendant la saison sèche. De juin à novembre, place à la saison des pluies et des cyclones. Pour un vol direct, une simple carte d'identité suffit. Volcan de la Soufrière, forêt tropicale de Basse-Terre, plages de Grande-Terre et petites îles : franchement, on ne s'ennuie pas dans cet archipel.",
+  "intro": [
+    "La Guadeloupe, c'est un archipel aux deux ailes qui ne se ressemblent pas. Basse-Terre, volcanique et sauvage, t'emmène sur la Soufrière et sous les fougères géantes de la forêt tropicale. Grande-Terre, calcaire, joue la carte postale avec ses plages de sable blanc, ses lagons et la pointe des Châteaux. Et autour, les petites îles, des Saintes à Marie-Galante, invitent à ralentir pour de bon. Franchement, on ne s'ennuie pas.",
+    "La bonne période va de décembre à avril, pendant la saison sèche. De juin à novembre, place à la saison des pluies et des cyclones. Côté papiers, une carte d'identité valide suffit pour un Français en vol direct. Un passeport devient nécessaire en cas d'escale hors Union européenne ou hors Schengen, et pour la partie néerlandaise de Saint-Martin. Il n'y a pas de paludisme, mais la dengue et le chikungunya peuvent circuler : protège-toi des piqûres.",
+    "En une semaine, tu combines Basse-Terre pour la Soufrière, les cascades et la réserve Cousteau, puis Grande-Terre pour les plages et la pointe des Châteaux. Avec dix jours, ajoute les Saintes ou Marie-Galante, en ferry. Ce guide te dit quoi voir sur chaque aile et sur les îles, où dormir, quoi goûter et comment te déplacer."
+  ],
+  "whenIntro": "Deux saisons rythment l'archipel : le carême, la saison sèche, de décembre à avril, puis la saison des pluies et des cyclones, de juin à novembre, avec mai en transition.",
+  "seasons": [
+    {
+      "title": "La saison sèche, de décembre à avril",
+      "text": "C'est la période conseillée. Le sec revient en décembre avec les fêtes de fin d'année. Janvier et février sont la saison du carnaval, et février est idéal. Mars reste sec et ensoleillé, et en avril, encore sec, les familles fêtent Pâques sur les plages."
+    },
+    {
+      "title": "La transition, de mai à juillet",
+      "text": "Mai est un mois de transition, avec les premières pluies. La saison cyclonique commence en juin, et juillet est chaud et humide. Ce n'est plus la saison sèche, et la saison cyclonique est lancée : ce n'est pas la période conseillée."
+    },
+    {
+      "title": "La saison des cyclones, d'août à novembre",
+      "text": "Août ouvre la période où les cyclones sont possibles, avec un pic de la saison cyclonique en septembre. En octobre, pluies et cyclones restent possibles. Novembre marque la fin de la saison des pluies, avant le retour du sec en décembre. C'est la période la moins favorable pour partir."
+    }
+  ],
+  "stepsIntro": "Trois étapes pour faire le tour de l'archipel : la nature brute de Basse-Terre, le farniente de Grande-Terre, puis les petites îles pour ralentir.",
   "essentials": {
     "bestPeriod": "Décembre à avril",
     "languages": "Français et créole guadeloupéen",
@@ -117,6 +138,10 @@
         "tous"
       ],
       "summary": "L'aile volcanique et sauvage de l'archipel : la Soufrière, des cascades entourées de fougères géantes et la forêt tropicale du parc national. Le côté nature brute de ton voyage.",
+      "story": [
+        "L'aile volcanique et sauvage de l'archipel, c'est le côté nature brute de ton voyage. La Soufrière se grimpe en randonnée, quand le ciel est dégagé : la vue récompense l'effort. Au cœur du parc national, les chutes du Carbet se cachent entre fougères arborescentes et forêt luxuriante.",
+        "Côté mer, la réserve Cousteau se découvre avec masque et tuba autour des îlets Pigeon, pour nager au milieu des poissons. Et pour finir la journée les pieds dans l'eau, file à Deshaies, sur la plage de Grande-Anse, une longue plage dorée."
+      ],
       "sleep": "À Deshaies ou Bouillante.",
       "see": [
         {
@@ -160,6 +185,10 @@
         "experimentateur"
       ],
       "summary": "L'aile calcaire, version carte postale : plages de sable blanc, lagons et vagues qui se brisent sur les rochers de la pointe des Châteaux. Le côté farniente du voyage.",
+      "story": [
+        "L'aile calcaire, version carte postale, c'est le côté farniente du voyage. À la pointe des Châteaux, le spectacle commence au lever du soleil, quand la lumière enflamme les rochers et les vagues qui s'y brisent. À Sainte-Anne, la plage de la Caravelle est idéale pour te prélasser au soleil.",
+        "À Pointe-à-Pitre, prends le temps du Mémorial ACTe, le centre consacré à l'histoire de l'esclavage. Une visite qui marque. Puis monte tout au nord de l'île, jusqu'à la Porte d'Enfer, un lagon pour une baignade loin de l'agitation."
+      ],
       "sleep": "À Sainte-Anne ou Saint-François.",
       "see": [
         {
@@ -203,6 +232,10 @@
         "tous"
       ],
       "summary": "Des îles hors du temps, entre la baie des Saintes et ses mornes verdoyants et les champs de canne de Marie-Galante. Pour ralentir pour de bon.",
+      "story": [
+        "Des îles hors du temps, pour ralentir pour de bon. Aux Saintes, monte jusqu'au fort Napoléon pour la vue sur la baie et ses mornes verdoyants. Superbe. Redescends ensuite vers la plage de Pompierre, pour une baignade en toute tranquillité.",
+        "À Marie-Galante, les distilleries t'attendent au milieu des champs de canne, entre rhum agricole et vieux moulins. Et si tu as envie de grands espaces, la Désirade est l'île la plus sauvage de l'archipel."
+      ],
       "sleep": "À Terre-de-Haut (Saintes) ou à Grand-Bourg (Marie-Galante).",
       "see": [
         {
