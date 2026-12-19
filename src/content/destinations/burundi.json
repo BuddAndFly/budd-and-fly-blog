@@ -119,37 +119,46 @@
   "cities": [
     {
       "slug": "bujumbura",
+      "index": true,
       "name": "Bujumbura et le lac Tanganyika",
       "nights": "3 nuits",
       "for": [
         "tous",
         "souvenirs"
       ],
-      "summary": "Une capitale économique qui vit au rythme du lac Tanganyika, entre plages et montagnes à l'horizon. Viens-y pour l'eau, les brochettes et les couchers de soleil face aux sommets.",
-      "sleep": "Près du lac, dans un hôtel gardé.",
+      "summary": "La capitale économique du pays s'étire sur la rive nord-est du lac Tanganyika. Viens-y pour le lac, le mukeke et les couchers de soleil sur l'eau.",
+      "sleep": "Près du lac, dans un hôtel bien gardé.",
       "see": [
         {
-          "name": "Les plages du lac Tanganyika",
-          "note": "Au nord de la ville, face aux montagnes."
+          "name": "Les rives du lac Tanganyika",
+          "note": "Des plages au nord de la ville, pour le paysage. Ne t'y baigne pas : France Diplomatie le déconseille près de Bujumbura, à cause des crocodiles et des hippopotames."
         },
         {
-          "name": "Le marché central",
-          "note": "Pour prendre le pouls de la vie locale, au milieu des étals."
+          "name": "Le musée vivant",
+          "note": "Fondé en 1977 au centre-ville, à la fois zoo et musée : crocodiles, serpents, aquarium et reconstitution d'une maison traditionnelle burundaise."
         },
         {
-          "name": "Les couchers de soleil sur le lac",
-          "note": "Le soleil descend sur le lac, avec les montagnes de la RDC en face. Un beau moment pour finir la journée."
+          "name": "La cathédrale Regina Mundi",
+          "note": "Le siège de l'archidiocèse métropolitain de Bujumbura, créé en 2006."
+        },
+        {
+          "name": "La place de l'Indépendance",
+          "note": "Avec le monument de l'Unité, un repère de l'histoire du pays, indépendant depuis 1962."
         }
       ],
       "hidden": [
         {
-          "name": "Le poisson du lac",
-          "note": "Goûte le mukeke, le poisson du lac et la spécialité locale."
+          "name": "Le mausolée de Louis Rwagasore",
+          "note": "À Vugizo, la tombe du prince Rwagasore, Premier ministre assassiné en 1961, quelques mois avant l'indépendance : un mausolée et trois arches surmontées d'une croix noire."
+        },
+        {
+          "name": "Les couchers de soleil sur le lac",
+          "note": "La ville borde la rive nord-est du lac : en fin de journée, le soleil descend sur l'eau. Un beau moment pour finir la journée."
         }
       ],
-      "eat": "Le mukeke, le poisson du lac, et des brochettes.",
-      "getAround": "Taxi uniquement.",
-      "tip": "En ville, évite de te déplacer à pied.",
+      "eat": "Le mukeke, poisson du lac Tanganyika qu'on ne trouve nulle part ailleurs, et des brochettes.",
+      "getAround": "Taxi, le moyen le plus sûr. Ne te déplace pas à pied, même dans le centre, surtout la nuit, comme le recommande France Diplomatie.",
+      "tip": "La nuit, évite les quartiers cités par France Diplomatie, comme Bwiza ou Kamenge. Et préfère les vols qui n'arrivent ni ne partent après 21 h.",
       "photo": {
         "src": "/images/destinations/burundi/bujumbura.jpg",
         "alt": "Une plage du lac Tanganyika à Bujumbura, face aux montagnes",
@@ -162,37 +171,46 @@
     },
     {
       "slug": "gitega",
+      "index": true,
       "name": "Gitega",
       "nights": "2 nuits",
       "for": [
         "technofluenceur",
         "souvenirs"
       ],
-      "summary": "Au cœur du pays, la capitale politique vibre encore au son des tambours royaux, entre collines et plantations de thé. L'étape pour toucher du doigt l'histoire et les traditions du royaume.",
-      "sleep": "Dans le centre.",
+      "summary": "Ancienne capitale royale devenue capitale politique, Gitega garde la mémoire des tambours sacrés du royaume. L'étape pour toucher du doigt l'histoire et les traditions du Burundi.",
+      "sleep": "Dans le centre, dans un hôtel bien gardé, comme le conseille France Diplomatie en province.",
       "see": [
         {
           "name": "Le musée national",
-          "note": "Pour comprendre l'histoire du royaume, avant d'aller écouter ses tambours."
+          "note": "Fondé en 1955, le grand musée public du pays : objets des cours royales, tambours, instruments de musique, vanneries et calebasses."
         },
         {
           "name": "Le sanctuaire des tambours de Gishora",
-          "note": "La danse rituelle des tambours, classée à l'Unesco. Un moment fort, qui résonne longtemps."
+          "note": "À 7 km au nord, on y garde les tambours sacrés. La danse rituelle au tambour royal, qui mêle tambours, chants et poésie, est inscrite à l'Unesco."
         },
         {
-          "name": "Les collines",
-          "note": "Des plantations de thé et des villages à perte de vue, au fil des collines."
+          "name": "La cathédrale du Christ-Roi",
+          "note": "Dans le quartier de Mushasha, le siège de l'archevêque catholique de Gitega."
+        },
+        {
+          "name": "Les chutes de Karera",
+          "note": "Plus au sud, une série de cascades sur plusieurs paliers, protégées depuis 1980, avec une grotte au pied de la première chute. Plus belles en saison des pluies."
         }
       ],
       "hidden": [
         {
           "name": "La source du Nil",
-          "note": "Au sud, un site discret, marqué par une pyramide."
+          "note": "Près de Rutovu, au sud, une pyramide érigée en 1938 marque la source la plus méridionale du Nil."
+        },
+        {
+          "name": "Le parc national de la Ruvubu",
+          "note": "À l'est du pays, un parc où vivent hippopotames, crocodiles du Nil, buffles et de nombreuses espèces d'oiseaux."
         }
       ],
       "eat": "Des haricots et de la banane plantain, pour un repas simple et généreux.",
-      "getAround": "Voiture avec chauffeur.",
-      "tip": "Entre les villes, roule de jour, jamais de nuit.",
+      "getAround": "Voiture avec chauffeur, par la RN2 depuis Bujumbura. Évite les minibus de province, jugés vétustes par France Diplomatie.",
+      "tip": "Ne roule jamais de nuit et fais le plein avant de partir : les pénuries de carburant peuvent durer plusieurs jours.",
       "photo": {
         "src": "/images/destinations/burundi/gitega.jpg",
         "alt": "Une piste rouge entre les cultures sur la route de Gitega à Bujumbura",

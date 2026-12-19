@@ -128,41 +128,46 @@
   "cities": [
     {
       "slug": "sofia",
+      "index": true,
       "name": "Sofia et le monastère de Rila",
       "nights": "2 à 3 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Des coupoles dorées et des ruines romaines au pied du mont Vitocha, puis, à 2 h de là, le plus célèbre monastère des Balkans perdu dans les montagnes. De quoi lancer ton voyage entre ville et sommets.",
-      "sleep": "Dans le centre, autour du boulevard Vitocha, pour tout avoir sous la main.",
+      "summary": "Des coupoles byzantines, des églises posées sur des ruines romaines et le mont Vitocha en toile de fond. Plus au sud, le monastère de Rila, classé à l'Unesco, t'attend dans la montagne pour lancer ton voyage entre ville et sommets.",
+      "sleep": "Dans le centre, entre la cathédrale Alexandre-Nevski et la mosquée Bania Bachi, pour tout avoir sous la main.",
       "see": [
         {
           "name": "La cathédrale Alexandre-Nevski",
-          "note": "Ses coupoles dorées dominent toute la ville et brillent au-dessus des toits. Impossible de la manquer."
+          "note": "Bâtie entre 1882 et 1912 dans le style byzantin, elle domine le centre de ses coupoles. Descends dans la crypte : elle abrite une collection d'icônes orthodoxes."
+        },
+        {
+          "name": "La rotonde Saint-Georges",
+          "note": "La plus ancienne église de Sofia, entourée de vestiges de la Serdica romaine. À l'intérieur, trois couches de fresques, dont la plus ancienne remonte au Xe siècle."
         },
         {
           "name": "L'église de Boyana",
-          "note": "Des fresques médiévales classées à l'Unesco, cachées dans une petite église discrète. Superbes."
+          "note": "Au pied du mont Vitocha, une petite église classée à l'Unesco, couverte de fresques du milieu du XIIIe siècle."
         },
         {
           "name": "Le monastère de Rila",
-          "note": "Classé à l'Unesco et perdu dans les montagnes, avec son église rayée et ses galeries. Il se fait très bien en excursion à la journée."
+          "note": "À un peu plus de 100 km au sud de Sofia, classé à l'Unesco. Son église à cinq coupoles est couverte de fresques d'artistes de Bansko et de Samokov, et sa cour est bordée de galeries rayées."
         }
       ],
       "hidden": [
         {
           "name": "Les Sept lacs de Rila",
-          "note": "Une rando en altitude, l'été, de lac en lac. Un télésiège t'aide au départ."
+          "note": "Une rando en altitude de lac en lac, dans le nord-ouest du massif. Vise juillet ou août : les lacs gèlent souvent d'octobre à juin. Une remontée mécanique évite le passage le plus raide."
         },
         {
-          "name": "Les bains minéraux publics",
-          "note": "Les habitants viennent remplir leurs bouteilles aux fontaines d'eau chaude. Une scène du quotidien qu'on adore."
+          "name": "Le musée d'histoire de Sofia",
+          "note": "Il occupe les anciens bains minéraux centraux, un bâtiment de style Sécession viennoise resté bains publics jusqu'en 1986. Les sources chaudes coulent toujours dans le centre."
         }
       ],
-      "eat": "Une banitsa (feuilleté au fromage) encore chaude, et une salade chopska.",
-      "getAround": "Métro et marche ; bus ou excursion pour rejoindre Rila.",
-      "tip": "Le quartier de la gare : réserve-le aux arrivées et aux départs, en journée.",
+      "eat": "Une banitsa, feuilleté de pâte phyllo aux œufs et au fromage, et une salade chopska : concombre, tomate, poivron, oignon et fromage blanc.",
+      "getAround": "Le métro traverse le centre et dessert l'aéroport, le tram complète le réseau. Pour Rila, prévois une voiture ou une excursion à la journée.",
+      "tip": "France Diplomatie conseille d'éviter le quartier de la gare de Sofia et de marcher la nuit hors du centre-ville. Prudence aussi aux distributeurs.",
       "photo": {
         "src": "/images/destinations/bulgarie/sofia.jpg",
         "alt": "L'église rayée et les galeries du monastère de Rila, au pied des montagnes",
@@ -175,37 +180,46 @@
     },
     {
       "slug": "plovdiv",
+      "index": true,
       "name": "Plovdiv",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Un théâtre romain, des maisons colorées et des ruelles où l'on traîne le soir : l'une des plus anciennes villes habitées d'Europe a un charme fou. Prends le temps de t'y attarder.",
-      "sleep": "Dans la vieille ville, ou à Kapana, le quartier artistique.",
+      "summary": "Un théâtre romain, des maisons de marchands restaurées et des ruelles d'artisans : Plovdiv compte parmi les plus anciennes villes habitées d'Europe. Capitale européenne de la culture en 2019, elle mérite qu'on s'y attarde.",
+      "sleep": "Dans la vieille ville, sur les collines du centre, ou à Kapana, le quartier des ateliers et des cafés.",
       "see": [
         {
           "name": "Le théâtre antique",
-          "note": "Il accueille encore des spectacles l'été. Pas mal, pour un théâtre antique qui a vu passer les siècles."
+          "note": "Les gradins romains servent toujours de scène : opéra, concerts de rock et festival international de folklore s'y installent."
         },
         {
           "name": "La vieille ville",
-          "note": "Des maisons de l'époque du Renouveau bulgare, colorées et pleines de caractère. Tu dégaines ton appareil à chaque coin de rue."
+          "note": "Sur trois collines du centre, les maisons des riches marchands de l'époque ottomane ont été restaurées dans les années 1970 et 1980. Tu dégaines ton appareil à chaque coin de rue."
         },
         {
           "name": "Kapana",
-          "note": "Des ruelles de bars, de cafés et d'ateliers. C'est ici qu'on traîne le soir, un verre à la main."
+          "note": "Surnommé « le Piège », ce dédale de petites rues du centre aligne cafés, ateliers d'artisans et boutiques de souvenirs."
+        },
+        {
+          "name": "Le stade romain",
+          "note": "Il dort sous le centre-ville : la plus grande partie se trouve sous la rue principale et les immeubles voisins, une portion reste visible."
         }
       ],
       "hidden": [
         {
           "name": "Le monastère de Batchkovo",
-          "note": "Le deuxième plus grand monastère du pays, à 30 minutes seulement. Une échappée facile."
+          "note": "À une trentaine de kilomètres au sud, un monastère fondé en 1083. Son ossuaire, seule partie d'origine, garde des fresques du XIVe siècle."
+        },
+        {
+          "name": "Nebet Tepe",
+          "note": "La colline où la ville est née. Il reste des murailles antiques en blocs de syénite, des tours et une poterne de l'époque de Justinien."
         }
       ],
-      "eat": "Un kavarma (ragoût en pot de terre) bien mijoté, et un verre de vin de Thrace pour l'accompagner.",
-      "getAround": "À pied.",
-      "tip": "Grimpe sur l'une des collines (tepe) au coucher du soleil et regarde la ville changer de couleur. Un moment à ne pas rater.",
+      "eat": "Une kavarma, ragoût mijoté dans un pot de terre, et un rouge de Thrace, comme le mavroud, cépage local réputé.",
+      "getAround": "À pied dans le centre et la vieille ville. Voiture ou excursion pour rejoindre Batchkovo.",
+      "tip": "Jette un œil au programme du théâtre antique avant de venir : opéras et concerts s'y donnent encore, dans les gradins romains.",
       "photo": {
         "src": "/images/destinations/bulgarie/plovdiv.jpg",
         "alt": "Maisons traditionnelles à encorbellement dans la vieille ville de Plovdiv",
@@ -218,37 +232,46 @@
     },
     {
       "slug": "veliko-tarnovo",
+      "index": true,
       "name": "Veliko Tarnovo",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "tous"
       ],
-      "summary": "L'ancienne capitale médiévale, accrochée aux méandres de la Yantra autour de la forteresse de Tsarevets. Un décor spectaculaire, à savourer depuis une chambre avec vue sur la rivière.",
+      "summary": "L'ancienne capitale du Second Empire bulgare, posée sur trois collines dans les méandres de la Yantra, autour de la forteresse de Tsarevets. Un décor spectaculaire, à savourer depuis une chambre avec vue sur la rivière.",
       "sleep": "Dans la vieille ville, avec vue sur la rivière et ses méandres.",
       "see": [
         {
           "name": "La forteresse de Tsarevets",
-          "note": "Certains soirs, un spectacle son et lumière l'illumine de toutes les couleurs. Magique."
+          "note": "La colline des palais des tsars et du patriarcat. Certains soirs, un spectacle son et lumière, avec lasers et cloches, raconte la chute de la ville face aux Ottomans."
         },
         {
           "name": "La rue Samovodska",
-          "note": "La rue des ateliers d'artisans, à parcourir sans te presser, le nez en l'air."
+          "note": "L'ancien quartier marchand de l'époque du Renouveau, où des ateliers d'artisans font vivre des savoir-faire anciens. À parcourir le nez en l'air."
+        },
+        {
+          "name": "La colline de Trapezitsa",
+          "note": "Face à Tsarevets, l'ancienne résidence de la noblesse, réputée pour ses nombreuses églises médiévales."
         },
         {
           "name": "Arbanassi",
-          "note": "Tout proche, un village de maisons fortifiées et d'églises peintes, parfait pour une balade."
+          "note": "À 4 km, sur un plateau, un village de maisons de riches marchands des XVIIe et XVIIIe siècles et d'églises peintes, comme celle de la Nativité."
         }
       ],
       "hidden": [
         {
-          "name": "Le village d'Etara",
-          "note": "Un musée d'artisanat en plein air, sur la route de Gabrovo. Une jolie halte en chemin."
+          "name": "Le monastère de la Transfiguration",
+          "note": "À 7 km au nord, son église est peinte par Zahari Zograf, avec notamment une « Roue de la vie » et un Jugement dernier."
+        },
+        {
+          "name": "Le complexe d'Etara",
+          "note": "Un musée en plein air près de Gabrovo, où une vingtaine d'artisanats traditionnels sont présentés avec leurs outils d'origine, autour d'un vieux moulin à eau."
         }
       ],
-      "eat": "Les plats mijotés des mehana, ces tavernes traditionnelles où l'on s'attable sans se presser.",
-      "getAround": "À pied, puis bus ou voiture pour les environs.",
-      "tip": "Depuis Plovdiv, prends ton temps : la vallée des Roses de Kazanlak et le monument de Bouzloudja jalonnent la route.",
+      "eat": "Le gyuvetch, ragoût de légumes et parfois de viande cuit dans un pot de terre, et le tarator, soupe froide au concombre, au yaourt et à l'aneth.",
+      "getAround": "À pied dans la vieille ville. La ville a une gare et une gare routière ; une voiture est pratique pour Arbanassi et Etara.",
+      "tip": "Si tu viens de Plovdiv, fais un crochet par Kazanlak, la ville des roses, et son tombeau thrace classé à l'Unesco. Les roses fleurissent début juin.",
       "photo": {
         "src": "/images/destinations/bulgarie/veliko-tarnovo.jpg",
         "alt": "L'église patriarcale au sommet de la forteresse de Tsarevets, à Veliko Tarnovo",
@@ -261,37 +284,46 @@
     },
     {
       "slug": "mer-noire",
+      "index": true,
       "name": "La mer Noire (Nessebar, Sozopol)",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "experimentateur"
       ],
-      "summary": "Des presqu'îles antiques aux maisons de bois, des églises byzantines et des plages de sable face à la mer. Choisis ton camp : le calme de Sozopol ou l'animation de Varna.",
+      "summary": "Des presqu'îles antiques aux maisons de bois, des églises médiévales et des plages de sable au bord de la mer Noire. Au sud, Nessebar et Sozopol ; au nord, Varna et les falaises de Kaliakra.",
       "sleep": "Dans la vieille ville de Sozopol ou de Nessebar, entre ruelles et mer.",
       "see": [
         {
           "name": "La vieille ville de Nessebar",
-          "note": "Classée à l'Unesco, elle cache une église byzantine à chaque coin de rue, entre pierre et brique."
+          "note": "Classée à l'Unesco, elle occupe une presqu'île reliée par un étroit isthme. Une quarantaine d'églises y subsistent, comme celle du Christ-Pantocrator."
         },
         {
           "name": "Sozopol",
-          "note": "Des ruelles et des maisons de bois face à la mer, à parcourir au rythme des vagues. On adore."
+          "note": "Sur sa presqu'île, la vieille ville aligne ses maisons de bois de l'époque du Renouveau. Chaque septembre, le festival Apollonia y réunit arts et cinéma."
         },
         {
           "name": "Le cap Kaliakra",
-          "note": "Au nord, des falaises rouges tombent dans la mer. Elles valent largement le détour."
+          "note": "Au nord, près de Kavarna, des falaises verticales tombent dans la mer. Une réserve naturelle où l'on aperçoit dauphins et cormorans, avec les ruines d'une forteresse médiévale."
+        },
+        {
+          "name": "Le musée archéologique de Varna",
+          "note": "Il expose l'or de la nécropole de Varna, daté du Ve millénaire avant notre ère, sur trois salles."
         }
       ],
       "hidden": [
         {
           "name": "La plage d'Irakli",
-          "note": "Une plage plus sauvage, entre Nessebar et Obzor, pour retrouver un peu de calme."
+          "note": "Au sud d'Obzor, l'une des dernières plages du pays restées à l'écart des grands aménagements."
+        },
+        {
+          "name": "Le palais de Balchik",
+          "note": "La résidence d'été de la reine Marie de Roumanie, et son jardin botanique connu pour sa grande collection de cactus en plein air."
         }
       ],
-      "eat": "Des poissons grillés et des moules, dans les tavernes du port.",
-      "getAround": "Bus le long de la côte, ou voiture.",
-      "tip": "Les plages sont rarement surveillées. Méfie-toi des courants et ne joue pas les héroïnes.",
+      "eat": "Des poissons grillés, et des moules au beurre, une spécialité traditionnelle de Sozopol.",
+      "getAround": "Les aéroports de Varna et de Bourgas desservent la côte. Ensuite, une route longe le littoral : la voiture est pratique pour aller d'une ville à l'autre.",
+      "tip": "Les plages sont rarement surveillées et des noyades liées aux courants sont signalées, même près du bord. Méfie-toi et ne joue pas les héroïnes.",
       "photo": {
         "src": "/images/destinations/bulgarie/mer-noire.jpg",
         "alt": "Les ruines d'une église en briques et pierre dans la vieille ville de Nessebar",
@@ -304,6 +336,7 @@
     },
     {
       "slug": "pirin",
+      "index": true,
       "name": "Le Pirin (Bansko, Melnik)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -319,24 +352,28 @@
         },
         {
           "name": "Bansko",
-          "note": "Station de ski l'hiver, centre de tourisme l'été, avec ses maisons traditionnelles et l'église de la Sainte-Trinité, bâtie par les habitants au XIXe siècle."
+          "note": "Station de ski l'hiver, avec l'église de la Sainte-Trinité, bâtie par les habitants en 1835. Le centre d'accueil principal du parc national s'y trouve."
         },
         {
           "name": "Melnik et ses pyramides de terre",
           "note": "Un tout petit bourg classé réserve d'architecture, réputé pour son vin depuis le Moyen Âge, entouré de pyramides de sable et d'argile sculptées par l'érosion."
+        },
+        {
+          "name": "Le monastère de Rojen",
+          "note": "Niché dans les pyramides de terre, à quelques kilomètres de Melnik. Son église, peinte en 1597, a conservé une partie de ses fresques."
         }
       ],
       "hidden": [
         {
-          "name": "Le monastère de Rojen",
-          "note": "Niché au milieu des pyramides de terre, près de Melnik, avec une église peinte à la fin du XVIe siècle dont une partie des fresques est conservée."
-        },
-        {
           "name": "Le pin de Baïkouchev",
           "note": "Dans le parc du Pirin, un pin de Bosnie plus que millénaire, considéré comme le plus vieil arbre de Bulgarie."
+        },
+        {
+          "name": "La maison Kordopoulov",
+          "note": "À Melnik, la demeure d'un riche marchand, qui abrite l'une des plus grandes caves à vin du bourg."
         }
       ],
-      "eat": "La kapama de Bansko, viandes, choucroute et riz mijotés longuement dans un pot de terre scellé. Et le vin rouge de Melnik, réputé depuis des siècles.",
+      "eat": "Le banski starets, saucisson originaire de la région de Bansko. Et le vin de Melnik : on y produit un vin fort depuis au moins le XIVe siècle.",
       "getAround": "Voiture depuis Sofia pour relier Bansko et Melnik. Bansko est aussi desservi par la petite ligne de train à voie étroite Septemvri-Dobrinichte.",
       "tip": "Vise l'été pour les lacs et les sommets, sur les sentiers balisés, et vérifie la météo avant de partir. En hiver, place au ski à Bansko."
     }
