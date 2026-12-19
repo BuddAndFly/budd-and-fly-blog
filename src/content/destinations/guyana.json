@@ -23,7 +23,7 @@
   },
   "summary": "Le Guyana, c'est un pays couvert de forêt tropicale, avec deux temps forts : les chutes de Kaieteur et les savanes du Rupununi. On y va surtout de septembre à novembre et de février à avril, hors des saisons des pluies. Pas de visa pour les Français jusqu'à 90 jours, mais un formulaire en ligne est obligatoire à chaque entrée et à chaque sortie. Et à Georgetown, reste vigilant.",
   "intro": [
-    "Le Guyana, c'est un pays couvert de forêt tropicale, avec deux temps forts. Les chutes de Kaieteur, d'abord, l'une des plus hautes chutes d'eau à un seul saut au monde, que tu rejoins en petit avion. Puis la forêt d'Iwokrama et les savanes du Rupununi, où des pistes filent au pied des collines. Pour commencer, Georgetown et ses bâtiments coloniaux en bois.",
+    "Le Guyana, c'est un pays couvert de forêt tropicale, avec deux temps forts. Les chutes de Kaieteur, d'abord, l'une des chutes d'eau à un seul saut les plus puissantes du monde, que tu rejoins en petit avion. Puis la forêt d'Iwokrama et les savanes du Rupununi, où des pistes filent au pied des collines. Pour commencer, Georgetown et ses bâtiments coloniaux en bois.",
     "On y va surtout de septembre à novembre et de février à avril, hors des saisons des pluies. Pas de visa pour les Français jusqu'à 90 jours, avec un passeport valable 6 mois à l'entrée, mais un formulaire en ligne est obligatoire avant chaque entrée et chaque sortie. Le pays est en vigilance renforcée, et la criminalité est un problème persistant à Georgetown : ne te déplace jamais à pied une fois la nuit tombée.",
     "Avec dix jours, tu enchaînes Georgetown, l'excursion en avion à Kaieteur, la forêt d'Iwokrama puis les savanes et rivières du Rupununi. Avec quatre jours, tu te concentres sur Georgetown et Kaieteur. Ce guide te donne les lieux à voir, les coins plus discrets et le pratique pour voyager sereinement."
   ],
@@ -31,7 +31,7 @@
   "seasons": [
     {
       "title": "La saison sèche, de février à avril",
-      "text": "Février et mars, c'est la saison sèche, et avril reste sec. Une très bonne période pour partir, que ce soit pour le vol vers Kaieteur ou pour les pistes du Rupununi. Le vol peut tout de même être annulé s'il fait mauvais : garde de la marge."
+      "text": "Février et mars, c'est la saison sèche, et avril reste sec. Une très bonne période pour partir, que ce soit pour le vol vers Kaieteur ou pour les pistes du Rupununi."
     },
     {
       "title": "La grande saison des pluies, de mai à août",
@@ -150,41 +150,50 @@
   "cities": [
     {
       "slug": "georgetown",
+      "index": true,
       "name": "Georgetown",
       "nights": "1 à 2 nuits",
       "for": [
         "technofluenceur"
       ],
-      "summary": "Une capitale aux bâtiments coloniaux en bois, dominée par la silhouette blanche de sa cathédrale. Une première étape pleine de caractère avant de partir vers la forêt.",
+      "summary": "Une capitale aux nombreux bâtiments coloniaux en bois, sillonnée de canaux, avec sa haute cathédrale de bois peint. Une première étape pleine de caractère avant de partir vers la forêt.",
       "story": [
-        "Une capitale aux bâtiments coloniaux en bois, et une première étape pleine de caractère avant de partir vers la forêt. Sa silhouette la plus marquante, c'est la cathédrale Saint-George : une grande cathédrale tout en bois blanc, élégante et étonnante.",
-        "Pour une pause verte, les jardins botaniques déroulent leurs allées verdoyantes, et des lamantins glissent dans les bassins. Le front de mer, le Sea Wall, se prête à une promenade face à la mer, à faire en journée.",
-        "Avant de partir vers l'intérieur du pays, passe par le musée national. Il t'aide à comprendre l'histoire du pays et à mieux saisir ce que tu vas découvrir ensuite."
+        "Canaux hérités des Hollandais et des Britanniques, bâtiments coloniaux en bois : la capitale a du caractère, et c'est la première étape avant la forêt. La cathédrale Saint-George en donne le ton. Anglicane, néogothique, tout en bois peint, elle a été dessinée par Arthur Blomfield et achevée à la fin du XIXe siècle. Elle est classée monument national.",
+        "Les jardins botaniques occupent une ancienne plantation sucrière : un bassin de lamantins, le zoo voisin et les tombes de plusieurs chefs d'État du pays. Le front de mer, le Sea Wall, est une longue digue qui protège de la mer une ville bâtie sous le niveau des hautes eaux. Une promenade à faire en journée uniquement. Au sud du centre, l'hôtel de ville néogothique de 1889 complète le tableau.",
+        "Hors des sentiers battus, l'Umana Yana est une grande hutte conique au toit de palmes, bâtie sans clou par des Amérindiens wai-wai, puis reconstruite après un incendie. Elle accueille expositions et conférences. Sur Main Street, le musée Walter Roth d'anthropologie conserve les objets des cultures anciennes du Guyana et des collections sur ses peuples autochtones."
       ],
-      "sleep": "Dans un hôtel sécurisé du centre.",
+      "sleep": "Dans un grand hôtel plutôt qu'en maison d'hôtes, comme le conseille France Diplomatie, et loin des quartiers sud de la ville.",
       "see": [
         {
           "name": "La cathédrale Saint-George",
-          "note": "Une grande cathédrale tout en bois blanc, élégante et étonnante."
+          "note": "Une cathédrale anglicane néogothique tout en bois peint, dessinée par Arthur Blomfield et achevée à la fin du XIXe siècle. Elle est classée monument national."
         },
         {
           "name": "Les jardins botaniques",
-          "note": "Des allées verdoyantes et des lamantins qui glissent dans les bassins."
+          "note": "Créés sur une ancienne plantation sucrière, ils abritent un bassin de lamantins, le zoo voisin et les tombes de plusieurs chefs d'État du pays."
         },
         {
           "name": "Le front de mer (Sea Wall)",
-          "note": "Une promenade face à la mer, à faire en journée."
+          "note": "La longue digue qui protège de la mer une ville bâtie sous le niveau des hautes eaux. Une promenade à faire en journée uniquement."
+        },
+        {
+          "name": "L'hôtel de ville",
+          "note": "Un édifice néogothique de 1889, au sud du centre, parmi les bâtiments coloniaux de la capitale."
         }
       ],
       "hidden": [
         {
-          "name": "Le musée national",
-          "note": "Pour comprendre l'histoire du pays et mieux saisir ce que tu découvres."
+          "name": "L'Umana Yana",
+          "note": "Une grande hutte conique au toit de palmes, bâtie sans clou par des Amérindiens wai-wai. Reconstruite après un incendie, elle accueille expositions et conférences."
+        },
+        {
+          "name": "Le musée Walter Roth d'anthropologie",
+          "note": "Sur Main Street, il conserve des objets des cultures anciennes du Guyana et des collections sur ses peuples autochtones."
         }
       ],
-      "eat": "Le pepperpot, ragoût épicé et plat national.",
-      "getAround": "Taxi uniquement, surtout le soir.",
-      "tip": "Une règle simple : ne marche jamais dans la rue après la tombée de la nuit.",
+      "eat": "Le pepperpot, l'un des plats nationaux : un ragoût de viande d'origine amérindienne, parfumé au cassareep, un extrait de manioc. Goûte aussi le cook-up rice et le metemgee, une soupe épaisse au lait de coco.",
+      "getAround": "Pas de réseau de transport public : prends des taxis de compagnies connues, comme le conseille France Diplomatie, et ne marche jamais une fois la nuit tombée.",
+      "tip": "Redouble de vigilance autour du marché de Stabroek, à Tiger Bay, Albouystown, Charlestown, Sophia et dans le sud de la ville.",
       "photo": {
         "src": "/images/destinations/guyana/georgetown.jpg",
         "alt": "La cathédrale anglicane Saint-George, tout en bois blanc, à Georgetown",
@@ -197,41 +206,51 @@
     },
     {
       "slug": "kaieteur",
+      "index": true,
       "name": "Les chutes de Kaieteur",
       "nights": "Journée",
       "for": [
         "tous",
         "avantgardiste"
       ],
-      "summary": "L'une des plus hautes chutes d'eau à un seul saut au monde, qui plonge dans une gorge tapissée de forêt. Ça vaut chaque minute du trajet.",
+      "summary": "L'une des chutes d'eau à un seul saut les plus puissantes du monde, sur le fleuve Potaro, au cœur d'un parc national. Ça vaut chaque minute du trajet.",
       "story": [
-        "Ça vaut chaque minute du trajet. Le survol en petit avion est la seule façon pratique d'y aller, et la forêt défile sous tes yeux pendant le vol. Puis vient l'une des plus hautes chutes d'eau à un seul saut au monde, qui plonge dans une gorge tapissée de forêt.",
-        "Sur place, plusieurs points de vue permettent d'admirer les chutes de Kaieteur qui plongent dans le vide. Le souffle coupé. Autour, la forêt du parc national est foisonnante, avec des plantes endémiques à observer. Et ouvre l'œil : cachées dans les broméliacées du parc, les grenouilles dorées brillent comme des éclats d'or."
+        "Ça vaut chaque minute du trajet. Le survol en petit avion part des aéroports d'Ogle ou de Cheddi Jagan, à Georgetown, et la piste d'arrivée n'est qu'à un quart d'heure de marche du haut des chutes. Là, le fleuve Potaro plonge d'un seul saut avant de dévaler en cascades : les chutes de Kaieteur comptent parmi les plus puissantes du monde dans leur genre.",
+        "Des marches guidées mènent à trois points de vue, chacun plus proche de la chute. Autour, la forêt du parc national, créé en 1929 et agrandi depuis, protège une faune et une flore amazoniennes. Regarde de près les broméliacées géantes : leurs feuilles en entonnoir recueillent l'eau de pluie et servent de nurserie aux têtards.",
+        "C'est justement là que vivent les grenouilles dorées. La grenouille-fusée dorée ne se trouve que sur le plateau de Kaieteur, et ses femelles sont d'un jaune éclatant. Le long du sentier nature, guette aussi le coq-de-roche, un oiseau au plumage orange vif, l'autre star du parc."
       ],
       "sleep": "Excursion d'une journée depuis Georgetown.",
       "see": [
         {
           "name": "Les chutes de Kaieteur",
-          "note": "Plusieurs points de vue pour admirer la chute qui plonge dans le vide. Le souffle coupé."
-        },
-        {
-          "name": "La forêt du parc national",
-          "note": "Des plantes endémiques à observer, au cœur d'une forêt foisonnante."
+          "note": "Le fleuve Potaro plonge d'un seul saut avant de dévaler en cascades. Des marches guidées mènent à trois points de vue, chacun plus proche de la chute."
         },
         {
           "name": "Le survol en petit avion",
-          "note": "C'est la seule façon pratique d'y aller, et la forêt défile sous tes yeux."
+          "note": "Des vols fréquents partent des aéroports d'Ogle et de Cheddi Jagan, à Georgetown. La piste n'est qu'à un quart d'heure de marche du haut des chutes."
+        },
+        {
+          "name": "La forêt du parc national",
+          "note": "Créé en 1929 et agrandi depuis, le parc protège une faune et une flore amazoniennes, plus près de la frontière brésilienne que de la côte."
+        },
+        {
+          "name": "Les broméliacées géantes",
+          "note": "Courantes dans le parc, elles recueillent l'eau de pluie dans leurs feuilles en entonnoir, qui servent de nurserie aux têtards."
         }
       ],
       "hidden": [
         {
           "name": "Les grenouilles dorées",
-          "note": "Cachées dans les broméliacées du parc, comme des éclats d'or. Ouvre l'œil."
+          "note": "La grenouille-fusée dorée ne vit que sur le plateau de Kaieteur et élève ses têtards dans l'eau des broméliacées géantes. Les femelles sont d'un jaune éclatant. Ouvre l'œil."
+        },
+        {
+          "name": "Le coq-de-roche",
+          "note": "Un oiseau au plumage orange vif, à guetter le long du sentier nature du parc."
         }
       ],
-      "eat": "Pique-nique fourni par l'excursion.",
-      "getAround": "Petit avion depuis Georgetown.",
-      "tip": "Le vol peut être annulé s'il fait mauvais : garde de la marge dans ton planning.",
+      "eat": "Rien n'est prévu sur le plateau en dehors de l'excursion : vois le repas avec ton opérateur avant de partir.",
+      "getAround": "Petit avion depuis les aéroports d'Ogle ou de Cheddi Jagan, à Georgetown, jusqu'à l'aéroport de Kaieteur, tout près des chutes.",
+      "tip": "La grenouille dorée est classée en danger et ne vit qu'ici : observe-la sans toucher aux broméliacées qui l'abritent.",
       "photo": {
         "src": "/images/destinations/guyana/kaieteur.jpg",
         "alt": "Les chutes de Kaieteur plongeant dans la gorge couverte de forêt",
@@ -244,42 +263,51 @@
     },
     {
       "slug": "rupununi",
+      "index": true,
       "name": "Iwokrama et le Rupununi",
       "nights": "4 à 5 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "La forêt d'Iwokrama, puis les pistes qui filent à travers les savanes du Rupununi, au pied des collines. Deux paysages, deux ambiances, pour une immersion au grand air.",
+      "summary": "La forêt d'Iwokrama, puis les pistes qui filent à travers les savanes du Rupununi, au pied des monts Kanuku. Deux paysages, deux ambiances, pour une immersion au grand air.",
       "story": [
-        "Deux paysages, deux ambiances, pour une immersion au grand air. Tout commence dans la forêt d'Iwokrama, sa canopée et sa faune, dans une forêt où chaque bruit attire l'attention.",
-        "Ensuite, les pistes filent à travers les savanes du Rupununi, au pied des collines : des paysages ouverts à perte de vue, ponctués de villages amérindiens. Au fil de l'eau, les rivières réservent leur part de rencontres, avec des loutres géantes et des caïmans à guetter.",
-        "Pour aller plus loin, tourne-toi vers les villages amérindiens et leur tourisme communautaire. Une autre façon de découvrir la région, au plus près des habitants."
+        "Deux paysages, deux ambiances. La forêt d'Iwokrama ouvre le bal : une réserve de forêt tropicale de plaine, traversée par la route Georgetown-Lethem et bordée à l'est par le fleuve Essequibo. Plus loin s'étendent les savanes du Rupununi, entre zones humides et basses montagnes, le long de la frontière brésilienne, avec leurs ranchs et leurs cow-boys.",
+        "Les rivières sont le domaine des loutres géantes, des caïmans noirs et des arapaïmas. Le Rupununi prend sa source dans les monts Kanuku, une aire protégée près de Lethem dont les forêts abritent plus de la moitié des espèces d'oiseaux connues au Guyana, harpie féroce comprise.",
+        "Pour aller à la rencontre des habitants, Surama est un village makushi posé là où la forêt rejoint les savanes du nord du Rupununi, devenu un exemple de tourisme communautaire. Tout au sud, Lethem, la capitale régionale, regarde le Brésil de l'autre côté du Takutu. Son rodéo annuel anime le week-end de Pâques."
       ],
-      "sleep": "En lodge communautaire ou en ranch.",
+      "sleep": "En écolodge communautaire, comme à Surama, ou dans un ranch de la savane.",
       "see": [
         {
           "name": "La forêt d'Iwokrama",
-          "note": "La canopée et sa faune, dans une forêt où chaque bruit attire l'attention."
+          "note": "Une réserve de forêt tropicale de plaine, traversée par la route Georgetown-Lethem et bordée à l'est par le fleuve Essequibo."
         },
         {
           "name": "Les savanes du Rupununi",
-          "note": "Des paysages ouverts à perte de vue et des villages amérindiens."
+          "note": "Savanes, zones humides et basses montagnes le long de la frontière brésilienne, avec leurs ranchs et leurs cow-boys. Le pays des Makushi, des Wapishana et des Wai-Wai."
         },
         {
           "name": "Les rivières",
-          "note": "Loutres géantes et caïmans à guetter au fil de l'eau."
+          "note": "Loutres géantes, caïmans noirs et arapaïmas vivent dans le Rupununi, qui prend sa source dans les monts Kanuku et rejoint l'Essequibo."
+        },
+        {
+          "name": "Les monts Kanuku",
+          "note": "Une aire protégée près de Lethem, dont les forêts abritent plus de la moitié des espèces d'oiseaux connues au Guyana, dont la harpie féroce."
         }
       ],
       "hidden": [
         {
-          "name": "Les villages amérindiens",
-          "note": "Pour un tourisme communautaire, au plus près des habitants."
+          "name": "Surama",
+          "note": "Un village makushi, là où la forêt rejoint les savanes du nord du Rupununi, devenu un exemple de tourisme communautaire au Guyana."
+        },
+        {
+          "name": "Lethem",
+          "note": "La capitale régionale, au bord du Takutu, face au Brésil. Son rodéo annuel anime le week-end de Pâques."
         }
       ],
-      "eat": "Les repas en lodge.",
-      "getAround": "Petit avion ou piste en 4x4 depuis Georgetown.",
-      "tip": "Passe par un opérateur local qui connaît bien le terrain.",
+      "eat": "Le pepperpot, ragoût de viande d'origine amérindienne au cassareep, et le pain de manioc.",
+      "getAround": "Vols entre Georgetown et Lethem, ou la route Georgetown-Lethem, qui traverse Iwokrama. En saison des pluies, les trajets peuvent devenir très lents, voire impossibles.",
+      "tip": "Passe par un opérateur local qui connaît bien le terrain, et garde de la marge en saison des pluies.",
       "photo": {
         "src": "/images/destinations/guyana/rupununi.jpg",
         "alt": "Une piste à travers la savane du Rupununi, au pied des collines",

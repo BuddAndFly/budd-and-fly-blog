@@ -23,7 +23,7 @@
   },
   "summary": "La Guinée équatoriale, on la vise plutôt de décembre à février, pendant la saison sèche sur l'île de Bioko. Le visa est obligatoire et il faut l'avoir en poche avant de partir : il n'est pas délivré à l'arrivée. Tout le pays est en vigilance renforcée, mais si tu y vas, Malabo et la nature de Bioko sont les deux temps forts.",
   "intro": [
-    "La Guinée équatoriale se découvre surtout par l'île de Bioko. Malabo, sa capitale, mêle palmiers, architecture coloniale et front de mer. Au sud, l'île change de visage : des plages où les tortues marines viennent pondre, une forêt tropicale peuplée de primates et d'oiseaux, et des cascades à rejoindre à pied. Deux ambiances, une même île.",
+    "La Guinée équatoriale se découvre surtout par l'île de Bioko. Malabo, son ancienne capitale, mêle palmiers, architecture coloniale et front de mer. Au sud, l'île change de visage : des plages où les tortues marines viennent pondre, une forêt tropicale peuplée de primates et d'oiseaux, et des cascades à rejoindre à pied. Deux ambiances, une même île.",
     "On la vise plutôt de décembre à février, pendant la saison sèche sur Bioko. Le visa est obligatoire et il faut l'avoir en poche avant de partir, auprès de l'ambassade ou en ligne : il n'est pas délivré à l'arrivée. Ton passeport doit être valable au moins 6 mois. Tout le pays est en vigilance renforcée : tiens-toi à l'écart des rassemblements et évite de circuler la nuit dans certains quartiers.",
     "Cinq jours suffisent pour un premier voyage : deux jours à Malabo pour la ville coloniale, puis trois dans le sud de Bioko, entre plages et forêt. Ce guide te donne les lieux à voir, les bons réflexes sur place et un coin plus confidentiel à chaque étape."
   ],
@@ -133,41 +133,51 @@
   "cities": [
     {
       "slug": "malabo",
+      "index": true,
       "name": "Malabo",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Une capitale posée sur l'île de Bioko, entre palmiers, architecture coloniale et front de mer. L'entrée en matière avant d'aller explorer le sud sauvage.",
+      "summary": "L'ancienne capitale, posée sur l'île de Bioko, entre cathédrale néogothique, bâtiments coloniaux et baie du port. L'entrée en matière avant d'aller explorer le sud sauvage de l'île.",
       "story": [
-        "Malabo, capitale posée sur l'île de Bioko, est l'entrée en matière avant d'aller explorer le sud sauvage. Entre palmiers, architecture coloniale et front de mer, commence par la cathédrale, le monument emblématique de la ville, à admirer de près. Puis perds-toi dans le centre colonial, dont les maisons anciennes racontent le passé de la ville au fil des rues.",
-        "Le soir, fais la promenade du front de mer au coucher du soleil, quand la lumière se pose sur la mer. Et si tu veux prendre de la hauteur, le pic Basilé, point culminant de Bioko, est accessible selon autorisation. La vue d'en haut se mérite."
+        "Avant le sud sauvage de Bioko, l'ancienne capitale sert d'entrée en matière. Commence par la cathédrale Sainte-Élisabeth, néogothique, bâtie entre la fin du XIXe siècle et le début du XXe. Deux tours encadrent sa façade, et son toit, détruit par un incendie en 2020, a été réparé depuis.",
+        "Dans le centre colonial, le palais présidentiel et le palais de justice datent de l'époque coloniale, et d'autres bâtiments de cette période, souvent usés, ponctuent les rues. Admire-les sans les photographier : les édifices publics ne se prennent pas en photo sans autorisation. Longe ensuite la baie du port, le front de mer de la ville, de jour et jamais en solo, comme le conseille France Diplomatie. Le musée d'Art moderne, lui, réunit art traditionnel et art contemporain du pays et du continent africain.",
+        "Au-dessus de la ville se dresse le pic Basilé, point culminant du pays. À son sommet, une église et une statue de la Mère Bisila, et la vue file jusqu'au mont Cameroun, au nord-est. Au nord-est de l'île, Sipopo raconte une autre histoire : une station balnéaire construite pour le sommet de l'Union africaine de 2011."
       ],
-      "sleep": "Dans le centre.",
+      "sleep": "Dans le centre-ville, près de la cathédrale et de la baie du port.",
       "see": [
         {
-          "name": "La cathédrale de Malabo",
-          "note": "Le monument emblématique de la ville, à admirer de près."
+          "name": "La cathédrale Sainte-Élisabeth",
+          "note": "Une cathédrale néogothique bâtie entre la fin du XIXe siècle et le début du XXe, dont deux tours encadrent la façade. Son toit, détruit par un incendie en 2020, a été réparé."
         },
         {
           "name": "Le centre colonial",
-          "note": "Pour ses maisons anciennes, qui racontent le passé de la ville au fil des rues."
+          "note": "Le palais présidentiel et le palais de justice datent de l'époque coloniale, et d'autres bâtiments de cette période, souvent usés, ponctuent le centre. Pas de photo des édifices publics sans autorisation."
         },
         {
-          "name": "Le front de mer",
-          "note": "Une promenade à faire au coucher du soleil, quand la lumière se pose sur la mer."
+          "name": "La baie du port",
+          "note": "Le front de mer de la ville. France Diplomatie conseille de ne pas fréquenter les promenades de Malabo en solo et la nuit : viens-y de jour."
+        },
+        {
+          "name": "Le musée d'Art moderne",
+          "note": "Il réunit de l'art traditionnel et de l'art contemporain du pays et du continent africain."
         }
       ],
       "hidden": [
         {
           "name": "Le pic Basilé",
-          "note": "Le point culminant de Bioko, accessible selon autorisation. La vue d'en haut se mérite."
+          "note": "Le point culminant du pays, qui domine Malabo. À son sommet, une église et une statue de la Mère Bisila, et la vue sur le mont Cameroun, au nord-est."
+        },
+        {
+          "name": "Sipopo",
+          "note": "Une station balnéaire au nord-est de l'île, construite pour le sommet de l'Union africaine de 2011."
         }
       ],
-      "eat": "Le poisson grillé et le pepesoup.",
-      "getAround": "Taxi.",
-      "tip": "Photographier des bâtiments officiels est mal vu : demande toujours avant de dégainer ton téléphone.",
+      "eat": "Le pepesup, soupe de poisson épicée et plat emblématique du pays, et le bambucha, des feuilles de manioc pilées et bouillies, servies avec de la banane plantain ou du manioc.",
+      "getAround": "Il n'existe pas de compagnie de transport collectif. France Diplomatie appelle à la prudence avec les taxis : évite les taxis isolés, même de jour, et préfère une voiture louée avec chauffeur.",
+      "tip": "Sauf autorisation formelle, ne photographie ni les édifices publics ni les convois officiels. Et arrête-toi toujours aux barrages routiers, avec courtoisie.",
       "photo": {
         "src": "/images/destinations/guinee-equatoriale/malabo.jpg",
         "alt": "Le palais présidentiel de Malabo derrière une rangée de palmiers",
@@ -180,41 +190,51 @@
     },
     {
       "slug": "sud-bioko",
+      "index": true,
       "name": "Le sud de Bioko",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Des plages et des forêts au sud de l'île, où les tortues marines viennent pondre. Le côté sauvage de Bioko, pour une immersion en pleine nature.",
+      "summary": "Des plages de sable noir où les tortues marines viennent pondre, une forêt tropicale riche en primates et des cascades. Le côté sauvage de Bioko, pour une immersion en pleine nature.",
       "story": [
-        "Au sud de l'île, Bioko montre son côté sauvage. Sur les plages d'Ureca, les tortues marines viennent pondre en saison : un spectacle émouvant. Dans la forêt tropicale, primates et oiseaux se cachent sous les grands arbres, alors ouvre l'œil et tends l'oreille.",
-        "Plusieurs cascades se rejoignent en randonnée à travers la végétation, pour la fraîcheur de l'eau qui dévale. Plus confidentielle, la caldeira de Luba est une zone protégée où goûter à la nature intacte de l'île."
+        "Au sud, Bioko montre son côté sauvage. Sur les plages reculées d'Ureca, les tortues marines viennent pondre : tortues vertes, imbriquées, olivâtres et luths fréquentent les plages de sable noir de la réserve. Un spectacle émouvant. Dans la forêt tropicale du sud-ouest vivent le colobe bai de Pennant, un singe qu'on ne trouve que sur l'île, et le drill, menacé. Ouvre l'œil et tends l'oreille sous les grands arbres.",
+        "Les cascades d'Iladyi, aussi appelées chutes de Moka, se rejoignent en randonnée à travers la végétation. Plus haut, la caldeira de Luba est une réserve scientifique centrée sur le mont Luba et la Grande Caldeira, au sommet du massif sud. D'autres cascades dévalent ses pentes forestières.",
+        "Loin des plages, Moka est un village des hauteurs qui porte le nom d'un roi bubi du XIXe siècle et accueille un centre de faune du programme de protection de la biodiversité de Bioko. Sur la côte ouest, Luba, deuxième ville de l'île et ancienne San Carlos, garde quelques plages et un ancien hôpital colonial."
       ],
-      "sleep": "En hébergement simple, avec un guide.",
+      "sleep": "À Luba, deuxième ville de l'île, ou à Malabo, à environ une heure de route de Luba par la route principale.",
       "see": [
         {
           "name": "Les plages d'Ureca",
-          "note": "En saison, les tortues y viennent pondre. Un spectacle émouvant."
+          "note": "Sur ces plages reculées du sud, les tortues marines viennent pondre : vertes, imbriquées, olivâtres et luths fréquentent les plages de sable noir de la réserve. Un spectacle émouvant."
         },
         {
           "name": "La forêt tropicale",
-          "note": "Primates et oiseaux : ouvre l'œil et tends l'oreille sous les grands arbres."
+          "note": "Le sud-ouest abrite le colobe bai de Pennant, un singe endémique de l'île, et le drill, menacé. Ouvre l'œil et tends l'oreille sous les grands arbres."
         },
         {
-          "name": "Les cascades",
-          "note": "À rejoindre en randonnée à travers la végétation, pour la fraîcheur de l'eau qui dévale."
+          "name": "Les cascades d'Iladyi",
+          "note": "Aussi appelées chutes de Moka, elles se rejoignent en randonnée dans le sud de l'île, à travers la végétation."
+        },
+        {
+          "name": "La caldeira de Luba",
+          "note": "Une réserve scientifique centrée sur le mont Luba et la Grande Caldeira, au sommet du massif sud. Des cascades dévalent ses pentes couvertes de forêt."
         }
       ],
       "hidden": [
         {
-          "name": "La caldeira de Luba",
-          "note": "Une zone protégée, pour goûter à la nature intacte de l'île."
+          "name": "Moka",
+          "note": "Un village des hauteurs, nommé d'après un roi bubi du XIXe siècle. Il accueille un centre de faune du programme de protection de la biodiversité de Bioko."
+        },
+        {
+          "name": "Luba",
+          "note": "La deuxième ville de l'île, sur la côte ouest, autrefois appelée San Carlos. Quelques plages et un ancien hôpital colonial."
         }
       ],
-      "eat": "Les repas simples du village.",
-      "getAround": "Voiture avec chauffeur.",
-      "tip": "Passe par un guide local et suis bien ses consignes pour observer les tortues sans les déranger."
+      "eat": "La cuisine du quotidien : poisson, banane plantain, manioc et malanga. En dessert, l'akwadu, des bananes cuites au four avec de la noix de coco.",
+      "getAround": "Voiture louée avec chauffeur, comme le conseille France Diplomatie, plutôt que des taxis isolés. Luba est à environ une heure de route de Malabo.",
+      "tip": "France Diplomatie déconseille les excursions en forêt sans guide expérimenté. Pour te baigner, prévois des chaussons : les raies sont fréquentes au bord des plages."
     }
   ],
   "itineraries": [

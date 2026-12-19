@@ -138,41 +138,51 @@
   "cities": [
     {
       "slug": "roatan",
+      "index": true,
       "name": "Roatán",
       "nights": "4 à 5 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "La plus grande des îles de la Baie : du sable blanc, un ponton sur l'eau turquoise et le récif mésoaméricain, réputé pour la plongée, à portée de palmes. Sors le masque.",
+      "summary": "La plus grande des îles de la Baie : du sable blanc, de l'eau turquoise et le récif mésoaméricain, réputé pour la plongée, à portée de palmes. Sors le masque.",
       "story": [
-        "Sors le masque. Roatán, la plus grande des îles de la Baie, se vit tournée vers la mer : du sable blanc, un ponton sur l'eau turquoise et le récif mésoaméricain, réputé pour la plongée. La plongée et le snorkeling sont la grande raison de venir jusqu'ici, avec un monde sous-marin à explorer.",
-        "À terre, la plage de West Bay coche toutes les cases : sable blanc et eau turquoise, tu connais le programme. Le village de West End, lui, est celui des plongeurs, où tout tourne autour de l'eau, jusqu'au soir. Et pour prolonger l'aventure, l'île d'Utila, une autre île de la Baie, plus simple."
+        "Sors le masque. La plus grande des îles de la Baie repose sur le récif mésoaméricain, la deuxième plus grande barrière de corail du monde, et la plongée comme le snorkeling sont la grande raison de venir. Le parc marin de Roatán y mène patrouilles et nettoyages pour protéger les coraux.",
+        "À l'ouest, la plage de West Bay aligne son sable blanc face à un récif foisonnant, qu'on rejoint facilement à la nage. Sur la côte nord, ne la confonds pas avec West End, une rue bordée de boutiques et de petits hôtels. Toujours au nord, Punta Gorda est le plus ancien village de l'île, fondé par des Garifunas que les Britanniques avaient déportés ici en 1797.",
+        "Pour prolonger l'aventure, l'île d'Utila, la plus petite des grandes îles de la Baie, compte plus de quatre-vingts sites de plongée, avec le requin-baleine. Encore plus à l'écart, Guanaja vit surtout sur un îlot sillonné de canaux, surnommé la « Venise du Honduras ». Ses forêts de pins et de mangroves se reconstituent, et des cascades y coulent."
       ],
       "sleep": "À West End ou West Bay.",
       "see": [
         {
           "name": "La plongée et le snorkeling",
-          "note": "Sur le récif mésoaméricain, la grande raison de venir jusqu'ici. Un monde sous-marin à explorer."
+          "note": "L'île repose sur le récif mésoaméricain, la deuxième plus grande barrière de corail du monde. Le parc marin de Roatán y mène patrouilles et nettoyages."
         },
         {
           "name": "La plage de West Bay",
-          "note": "Sable blanc et eau turquoise. Tu connais le programme."
+          "note": "Du sable blanc à l'ouest de l'île, face à un récif foisonnant qu'on rejoint facilement à la nage depuis la plage."
         },
         {
           "name": "West End",
-          "note": "Le village des plongeurs, où tout tourne autour de l'eau, jusqu'au soir."
+          "note": "Sur la côte nord, une rue bordée de boutiques et de petits hôtels, souvent confondue avec West Bay."
+        },
+        {
+          "name": "Punta Gorda",
+          "note": "Sur la côte nord, le plus ancien village de l'île, fondé par des Garifunas déportés ici par les Britanniques en 1797."
         }
       ],
       "hidden": [
         {
           "name": "L'île d'Utila",
-          "note": "Une autre île de la Baie, plus simple, pour prolonger l'aventure."
+          "note": "La plus petite des grandes îles de la Baie, avec plus de quatre-vingts sites de plongée et le requin-baleine. Un ferry la relie à Roatán."
+        },
+        {
+          "name": "Guanaja",
+          "note": "La plupart des habitants vivent sur un îlot sillonné de canaux, surnommé la « Venise du Honduras ». Forêts de pins et mangroves s'y reconstituent, et des cascades y coulent."
         }
       ],
-      "eat": "Le poisson grillé et le baleadas (galette de farine garnie).",
-      "getAround": "Taxi ou bateau-taxi.",
-      "tip": "Choisis un centre de plongée reconnu. C'est la base.",
+      "eat": "Les baleadas, galettes de farine garnies de haricots et de fromage frais, et la sopa de caracol, soupe de lambi au lait de coco. Sur les îles, poissons et fruits de mer se cuisinent souvent au coco.",
+      "getAround": "Vols vers l'aéroport international de Roatán, y compris depuis les États-Unis. Des ferries partent de La Ceiba, mais France Diplomatie déconseille cette ville : préfère l'avion.",
+      "tip": "Choisis un centre de plongée reconnu, et évite de naviguer de nuit ou isolément : France Diplomatie signale des actes de piraterie dans la région.",
       "photo": {
         "src": "/images/destinations/honduras/roatan.jpg",
         "alt": "La plage de sable blanc et le ponton de West Bay, à Roatán",
@@ -185,6 +195,7 @@
     },
     {
       "slug": "copan",
+      "index": true,
       "name": "Copán Ruinas",
       "nights": "2 nuits",
       "for": [
@@ -193,33 +204,42 @@
       ],
       "summary": "Une petite ville coloniale aux rues pavées, tout près du site maya de Copán classé à l'Unesco. On y pose ses valises avec plaisir.",
       "story": [
-        "On pose ses valises avec plaisir dans cette petite ville coloniale aux rues pavées, tout près du site maya de Copán, classé à l'Unesco. Ses stèles sculptées et son escalier hiéroglyphique fascinent, comme un livre de pierre. Directement sur le site, le musée de la sculpture maya permet de voir les sculptures de près.",
-        "De retour en ville, Copán Ruinas invite à ralentir entre ses rues pavées et ses cafés. Pour une touche de couleur, Macaw Mountain est un parc qui recueille des aras : des couleurs partout."
+        "On pose ses valises avec plaisir à Copán Ruinas, porte d'entrée du site maya, à un kilomètre et demi des ruines et tout près de la frontière guatémaltèque. Ses rues pavées invitent à ralentir. Le site maya de Copán, classé à l'Unesco, aligne stèles sculptées, autel Q aux seize rois et escalier hiéroglyphique, le plus long texte maya connu. Un livre de pierre.",
+        "Directement sur le site, le musée de la sculpture maya abrite une copie grandeur nature du temple Rosalila, retrouvé presque intact sous un autre temple. Ne manque pas non plus le terrain de jeu de balle, consacré au VIIIe siècle, dont les bâtiments étaient ornés d'aras sculptés en mosaïque.",
+        "À l'écart du cœur du site, Las Sepulturas se rejoint par une chaussée : des résidences de l'élite restaurées, avec leurs banquettes de pierre et plusieurs tombes. Et pour les aras en chair et en plumes, Macaw Mountain, à côté des ruines, recueille les oiseaux et relâche des aras rouges dans la vallée depuis 2011. Des couleurs partout."
       ],
       "sleep": "À Copán Ruinas.",
       "see": [
         {
           "name": "Le site maya de Copán",
-          "note": "Des stèles sculptées et un escalier hiéroglyphique qui fascinent, comme un livre de pierre."
+          "note": "Classé à l'Unesco, il aligne stèles sculptées, autel Q aux seize rois et escalier hiéroglyphique, le plus long texte maya connu. Un livre de pierre."
         },
         {
           "name": "Le musée de la sculpture maya",
-          "note": "Directement sur le site, pour voir les sculptures de près."
+          "note": "Directement sur le site, avec une copie grandeur nature du temple Rosalila, retrouvé presque intact sous un autre temple."
+        },
+        {
+          "name": "Le terrain de jeu de balle",
+          "note": "Consacré au VIIIe siècle, il était bordé de bâtiments ornés d'aras sculptés en mosaïque."
         },
         {
           "name": "La ville de Copán Ruinas",
-          "note": "Des rues pavées et des cafés, pour ralentir un peu."
+          "note": "La porte d'entrée du site, à un kilomètre et demi des ruines, près de la frontière guatémaltèque. Des rues pavées, pour ralentir un peu."
         }
       ],
       "hidden": [
         {
+          "name": "Las Sepulturas",
+          "note": "Au nord-est du cœur du site, relié par une chaussée : des résidences de l'élite restaurées, avec leurs banquettes de pierre et plusieurs tombes."
+        },
+        {
           "name": "Macaw Mountain",
-          "note": "Un parc qui recueille des aras. Des couleurs partout."
+          "note": "Un parc voisin des ruines qui recueille des aras et relâche des aras rouges dans la vallée depuis 2011. Des couleurs partout."
         }
       ],
-      "eat": "Le café de la région, à savourer en terrasse.",
-      "getAround": "À pied ; navette possible depuis le Guatemala (Antigua).",
-      "tip": "Arrive tôt au site pour échapper à la chaleur."
+      "eat": "Le café de la région de Copán, l'un des cafés réputés du pays, et le plato típico, une assiette de viande grillée.",
+      "getAround": "Navettes privées vers Antigua et Guatemala Ciudad ; le poste-frontière d'El Florido est à une vingtaine de minutes. Sur place, à pied, en tuk-tuk ou en mototaxi.",
+      "tip": "Le département voisin d'Ocotepeque est déconseillé par France Diplomatie, comme San Pedro Sula : arrive par le Guatemala et ne roule pas de nuit."
     }
   ],
   "itineraries": [

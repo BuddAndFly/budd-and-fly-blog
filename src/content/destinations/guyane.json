@@ -133,6 +133,7 @@
   "cities": [
     {
       "slug": "cayenne",
+      "index": true,
       "name": "Cayenne",
       "nights": "2 nuits",
       "for": [
@@ -141,32 +142,41 @@
       ],
       "summary": "Des maisons créoles à balcons de bois, des marchés parfumés et une place bordée de palmiers. Le lieu idéal pour te glisser doucement dans l'ambiance guyanaise.",
       "story": [
-        "Maisons créoles à balcons de bois, marchés parfumés, place bordée de palmiers : de quoi te glisser doucement dans l'ambiance guyanaise. Au marché de Cayenne, épices et fruits côtoient même une soupe vietnamienne. Viens avec l'appétit, et laisse-toi guider par les parfums.",
-        "La place des Palmistes, cœur de la ville, invite à s'asseoir à l'ombre des palmiers. Grimpe ensuite jusqu'au fort Cépérou, pour la vue sur la ville et l'estuaire. En saison, les tortues viennent pondre sur les plages de Rémire-Montjoly : un spectacle saisissant."
+        "Maisons créoles à balcons de bois, marchés parfumés, place bordée de palmiers : de quoi te glisser doucement dans l'ambiance guyanaise. Au marché de Cayenne, entre les halles et les étals de légumes et de viande, viens le ventre vide et laisse-toi guider par les parfums. La place des Palmistes, aménagée au début du XIXe siècle, est le cœur de la ville, avec la statue de Félix Éboué. Le soir, des roulottes y servent des spécialités javanaises.",
+        "Grimpe ensuite au fort Cépérou, sur la colline qui domine le centre, un site acheté jadis au chef galibi Cépérou : la vue porte sur la ville. Tout près de la place des Palmistes, le musée Alexandre-Franconie, fondé en 1901, occupe un immeuble du XIXe siècle inscrit aux monuments historiques.",
+        "Pour souffler, file vers les plages de Rémire-Montjoly. Sur celle des Gosselins, les tortues luth et olivâtres viennent pondre, plus rarement les vertes et les imbriquées. Un spectacle saisissant. En ville, le jardin botanique, ancien Jardin du Roi créé à la fin du XVIIIe siècle, abrite le monument à Gaston Monnerville. Une pause verte."
       ],
       "sleep": "Dans le centre ou à Rémire-Montjoly.",
       "see": [
         {
           "name": "Le marché de Cayenne",
-          "note": "Épices, fruits, et même une soupe vietnamienne. On y va le ventre vide, et on se laisse guider par les parfums."
+          "note": "Des halles et des étals de légumes et de viande. On y va le ventre vide, et on se laisse guider par les parfums."
         },
         {
           "name": "La place des Palmistes",
-          "note": "Le cœur de la ville, où il fait bon s'asseoir à l'ombre des palmiers."
+          "note": "Le cœur de la ville, aménagée au début du XIXe siècle, avec la statue de Félix Éboué. Le soir, des roulottes y servent des spécialités javanaises."
         },
         {
           "name": "Le fort Cépérou",
-          "note": "Grimpe jusqu'au fort pour la vue sur la ville et l'estuaire."
+          "note": "Sur la colline qui domine le centre, un site acheté jadis au chef galibi Cépérou. Grimpe jusqu'au fort pour la vue sur la ville."
+        },
+        {
+          "name": "Le musée Alexandre-Franconie",
+          "note": "Fondé en 1901, il occupe un immeuble du XIXe siècle tout près de la place des Palmistes, inscrit aux monuments historiques."
         }
       ],
       "hidden": [
         {
           "name": "Les plages de Rémire-Montjoly",
-          "note": "En saison, les tortues y viennent pondre. Un spectacle saisissant."
+          "note": "Sur la plage des Gosselins, les tortues luth et olivâtres viennent pondre, plus rarement les vertes et les imbriquées. Un spectacle saisissant."
+        },
+        {
+          "name": "Le jardin botanique",
+          "note": "L'ancien Jardin du Roi, créé à la fin du XVIIIe siècle, abrite le monument à Gaston Monnerville. Une pause verte en ville."
         }
       ],
-      "eat": "Le bouillon d'awara, plat de Pâques, et le blaff de poisson.",
-      "getAround": "Voiture de location ; peu de transports publics.",
+      "eat": "Le bouillon d'awara, plat traditionnel du dimanche de Pâques, le blaff de poisson, un court-bouillon, et les atipas au lait de coco.",
+      "getAround": "Voiture de location, depuis l'aéroport Félix-Éboué comme pour rejoindre plages, Kourou ou Roura.",
       "tip": "Loue une voiture, c'est de loin le plus simple pour te déplacer.",
       "photo": {
         "src": "/images/destinations/guyane/cayenne.jpg",
@@ -180,6 +190,7 @@
     },
     {
       "slug": "kourou-iles-du-salut",
+      "index": true,
       "name": "Kourou et les îles du Salut",
       "nights": "2 nuits",
       "for": [
@@ -188,33 +199,42 @@
       ],
       "summary": "D'un côté le Centre spatial guyanais, de l'autre les îles de l'ancien bagne, entre cocotiers et rivages rocheux. Le grand écart, et c'est ce qui le rend fascinant.",
       "story": [
-        "D'un côté, le Centre spatial guyanais ; de l'autre, les îles de l'ancien bagne, entre cocotiers et rivages rocheux. Le grand écart, et c'est ce qui rend l'étape fascinante. Au Centre spatial, des visites sur réservation permettent d'approcher les coulisses de l'espace. Et selon le calendrier, tu peux assister à un lancement de fusée depuis des sites dédiés. Croise les doigts.",
-        "Côté îles, les îles du Salut gardent sur l'île Royale les bâtiments du bagne, entre cocotiers et mémoire lourde. Sur l'île Saint-Joseph, baignade et ruines se côtoient : un mélange étonnant, presque irréel."
+        "Le grand écart, et c'est ce qui rend l'étape fascinante. Aux îles du Salut, l'île Royale abritait l'administration du bagne : chapelle, vestiges et maison du directeur, devenue musée du bagne. Les agoutis rouges y sont chez eux. Sur l'île Saint-Joseph étaient enfermés les bagnards jugés les plus difficiles. Avec Royale, c'est la seule île ouverte aux visiteurs : l'île du Diable est interdite à cause des courants.",
+        "Retour sur le continent, côté espace. Le Centre spatial guyanais propose des visites guidées gratuites, sur réservation et avec une pièce d'identité, pour approcher les installations. Le musée de l'Espace du site porte désormais le nom de Guyaspace Expérience, et ses billets s'achètent en ligne.",
+        "Selon le calendrier, tu peux assister à un lancement de fusée depuis le site de Carapa, en accès libre, ou celui d'Ibis, sur réservation. Croise les doigts. À Kourou même, la tour Dreyfus, vestige du bagne, servait à communiquer en morse avec les îles du Salut."
       ],
-      "sleep": "À Kourou ; nuit possible sur l'île Royale.",
+      "sleep": "À Kourou ; une auberge permet aussi de dormir sur l'île Royale.",
       "see": [
         {
           "name": "Les îles du Salut",
-          "note": "L'île Royale et les bâtiments du bagne, entre cocotiers et mémoire lourde."
+          "note": "L'île Royale abritait l'administration du bagne : chapelle, vestiges et maison du directeur, devenue musée du bagne. Les agoutis rouges y sont chez eux."
         },
         {
           "name": "Le Centre spatial guyanais",
-          "note": "Des visites sur réservation, pour approcher les coulisses de l'espace."
+          "note": "Des visites guidées gratuites, sur réservation et avec une pièce d'identité, pour approcher les installations de la base de lancement."
         },
         {
           "name": "L'île Saint-Joseph",
-          "note": "Baignade et ruines : un mélange étonnant, presque irréel."
+          "note": "Les bagnards jugés les plus difficiles y étaient enfermés. Avec Royale, la seule île ouverte aux visiteurs : l'île du Diable est interdite à cause des courants."
+        },
+        {
+          "name": "Guyaspace Expérience",
+          "note": "Le nouveau nom du musée de l'Espace du Centre spatial. Les billets s'achètent en ligne avant la visite."
         }
       ],
       "hidden": [
         {
           "name": "Un lancement de fusée",
-          "note": "Selon le calendrier, tu peux en voir un depuis des sites dédiés. Croise les doigts !"
+          "note": "Selon le calendrier, tu peux en voir un depuis le site de Carapa, en accès libre, ou celui d'Ibis, sur réservation. Croise les doigts."
+        },
+        {
+          "name": "La tour Dreyfus",
+          "note": "Un vestige du bagne, à Kourou, qui servait à communiquer en morse avec les îles du Salut."
         }
       ],
-      "eat": "Le poisson grillé et les accras.",
-      "getAround": "Catamaran depuis Kourou pour les îles.",
-      "tip": "La visite du Centre spatial se réserve à l'avance.",
+      "eat": "Les accras de morue, servis à l'apéritif, et la pimentade, du poisson en sauce tomate pimentée.",
+      "getAround": "Bateau depuis Kourou pour les îles, à une quinzaine de kilomètres au large. La RN 1 relie Kourou à Cayenne.",
+      "tip": "La visite guidée du Centre spatial se réserve à l'avance, et il faut présenter une pièce d'identité valide le jour même.",
       "photo": {
         "src": "/images/destinations/guyane/kourou-iles-du-salut.jpg",
         "alt": "Cocotiers et rivage rocheux de l'île Royale, aux îles du Salut",
@@ -227,6 +247,7 @@
     },
     {
       "slug": "saint-laurent-du-maroni",
+      "index": true,
       "name": "Saint-Laurent-du-Maroni",
       "nights": "2 nuits",
       "for": [
@@ -235,32 +256,41 @@
       ],
       "summary": "La ville du bagne, au bord du fleuve Maroni, avec le Suriname juste en face. Une étape chargée d'histoire, à la croisée des cultures.",
       "story": [
-        "La ville du bagne s'étend au bord du fleuve Maroni, avec le Suriname juste en face : une étape chargée d'histoire, à la croisée des cultures. Commence par le camp de la Transportation, l'ancien camp où arrivaient les bagnards. Une visite qui marque. Flâne ensuite dans le centre historique, entre architecture coloniale et jardins.",
-        "Puis monte dans une pirogue pour parcourir le fleuve Maroni, au rythme lent de l'eau. À Awala-Yalimapo, la plage des Hattes est un site majeur de ponte des tortues luth. Un moment rare."
+        "Le Suriname juste en face, le bagne dans chaque rue : l'étape est chargée d'histoire. Au camp de la Transportation, ancien centre pénitencier en partie réhabilité, tu verras la cellule où fut détenu Henri Charrière, dit Papillon, et le musée du bagne. Une visite qui marque. Le centre historique, surnommé le « petit Paris », a été bâti par les bagnards en briques de terre rouge : sous-préfecture, ancien tribunal maritime, église, hôpital André-Bouron. La ville est classée Ville d'art et d'histoire.",
+        "Le fleuve Maroni rythme tout le reste. Les pirogues y restent le seul moyen de transport pour beaucoup de riverains, et c'est d'ici que partent les excursions vers Maripasoula, Papaïchton ou Grand-Santi. Une pirogue te mène aussi à l'île des Lépreux, où étaient exilés les bagnards atteints de la lèpre.",
+        "Plus loin, la plage des Hattes, à Awala-Yalimapo, en pays kali'na, accueillait jadis des centaines de tortues luth. L'érosion a réduit les pontes, mais la réserve naturelle de l'Amana protège toujours le site. Autre ambiance à La Charbonnière, un village bushinengué aux maisons typiques en bardeaux."
       ],
       "sleep": "À Saint-Laurent.",
       "see": [
         {
           "name": "Le camp de la Transportation",
-          "note": "L'ancien camp où arrivaient les bagnards. Une visite qui marque."
+          "note": "L'ancien centre pénitencier, en partie réhabilité : la cellule où fut détenu Henri Charrière, dit Papillon, et le musée du bagne. Une visite qui marque."
         },
         {
           "name": "Le fleuve Maroni",
-          "note": "À parcourir en pirogue, au rythme lent de l'eau."
+          "note": "Les pirogues y restent le seul moyen de transport pour beaucoup de riverains. La ville est le point de départ des excursions vers Maripasoula, Papaïchton ou Grand-Santi."
         },
         {
           "name": "Le centre historique",
-          "note": "Une architecture coloniale et ses jardins, à découvrir en flânant."
+          "note": "Le « petit Paris », bâti par les bagnards en briques de terre rouge : sous-préfecture, ancien tribunal maritime, église et hôpital André-Bouron. Ville d'art et d'histoire."
+        },
+        {
+          "name": "L'île des Lépreux",
+          "note": "Une petite île du Maroni, accessible en pirogue, où étaient exilés les bagnards atteints de la lèpre."
         }
       ],
       "hidden": [
         {
           "name": "La plage des Hattes à Awala-Yalimapo",
-          "note": "Un site majeur de ponte des tortues luth. Un moment rare."
+          "note": "Des centaines de tortues luth y pondaient. L'érosion a réduit les pontes, mais la plage, en pays kali'na, reste protégée par la réserve naturelle de l'Amana."
+        },
+        {
+          "name": "La Charbonnière",
+          "note": "Un village bushinengué aux maisons typiques en bardeaux, pour une autre facette de la ville."
         }
       ],
-      "eat": "Les spécialités bushinenguées et amérindiennes, pour un voyage culinaire.",
-      "getAround": "Voiture depuis Cayenne ; pirogue sur le fleuve.",
+      "eat": "La sardine saint-laurentaise, grillée, les fricassées de gibier bushinenguées servies avec couac et cassave, et la soupe amérindienne de jus de manioc.",
+      "getAround": "Voiture depuis Cayenne par la RN 1 ; pirogue sur le fleuve, et ferry vers Albina, au Suriname, juste en face.",
       "tip": "Pour remonter le fleuve, passe par un opérateur agréé.",
       "photo": {
         "src": "/images/destinations/guyane/saint-laurent-du-maroni.jpg",
@@ -274,40 +304,50 @@
     },
     {
       "slug": "marais-de-kaw",
+      "index": true,
       "name": "Les marais de Kaw",
       "nights": "1 nuit",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Une immense zone humide aux eaux calmes, où les nuages se reflètent entre les herbes. On l'explore en pirogue, ou depuis un carbet flottant.",
+      "summary": "La plus vaste zone humide de France, aux eaux calmes, où les nuages se reflètent entre les herbes. On l'explore en pirogue ou en canoë, seul moyen d'y entrer.",
       "story": [
-        "Une immense zone humide aux eaux calmes, où les nuages se reflètent entre les herbes : ici, on explore en pirogue, ou depuis un carbet flottant. On part à la recherche des caïmans noirs en sortie nocturne, lampe en main et cœur battant. Guette aussi les oiseaux du marais, hoazins et rapaces, dans le silence.",
-        "Sur la montagne de Kaw, forêt et papillons offrent une balade toute en couleurs. Et pour vivre le marais pleinement, passe la nuit en carbet flottant : dormir au beau milieu du marais, avec les bruits de la nuit pour berceuse."
+        "Ici, pas de route : la plus vaste zone humide de France s'explore en pirogue ou en canoë, entre eaux calmes et nuages qui se reflètent dans les herbes. La réserve sert de sanctuaire aux caïmans noirs, qu'on part chercher lampe en main et cœur battant. Côté ciel, guette les oiseaux du marais : ibis rouges, hoazins huppés et harpies féroces comptent parmi les centaines d'espèces recensées.",
+        "La montagne de Kaw porte la forêt la plus arrosée de Guyane, qui aurait servi de refuge à la faune et à la flore lors des grandes sécheresses du Pléistocène. Le coq-de-roche y vit. Et au cœur de la réserve, le village de Kaw est toujours habité, une particularité du lieu.",
+        "Tout près, la réserve Trésor s'étend de la montagne de Kaw jusqu'à l'Orapu, avec un sentier botanique tracé par des bénévoles, et des aras parmi ses oiseaux. Un peu plus loin dans la commune de Roura, Cacao accueille depuis 1977 des Hmongs venus du Laos. Son marché du dimanche réunit produits, tissages et broderies hmongs."
       ],
-      "sleep": "En carbet flottant, au beau milieu du marais.",
+      "sleep": "À Cayenne, ou dans les gîtes de la commune de Roura, dont certains, le long de la Comté et de l'Oyak, ne s'atteignent qu'en bateau.",
       "see": [
         {
           "name": "Les caïmans noirs",
-          "note": "On part à leur recherche en sortie nocturne, lampe en main et cœur battant."
+          "note": "La réserve leur sert de sanctuaire. On part à leur recherche en pirogue, lampe en main et cœur battant."
         },
         {
           "name": "Les oiseaux du marais",
-          "note": "Hoazins et rapaces, à guetter dans le silence du marais."
+          "note": "Ibis rouges, hoazins huppés et harpies féroces comptent parmi les centaines d'espèces recensées, à guetter dans le silence du marais."
         },
         {
           "name": "La montagne de Kaw",
-          "note": "Forêt et papillons, pour une balade toute en couleurs."
+          "note": "Sa forêt, la plus arrosée de Guyane, aurait servi de refuge à la faune et à la flore lors des grandes sécheresses du Pléistocène. Le coq-de-roche y vit."
+        },
+        {
+          "name": "Le village de Kaw",
+          "note": "Un petit village toujours habité, au cœur même de la réserve naturelle : c'est la particularité du lieu."
         }
       ],
       "hidden": [
         {
-          "name": "La nuit en carbet flottant",
-          "note": "Dormir au beau milieu du marais, bercé par les bruits de la nuit."
+          "name": "La réserve Trésor",
+          "note": "Une réserve régionale entre la montagne de Kaw et l'Orapu, avec un sentier botanique tracé par des bénévoles. Aras et urubus royaux y vivent."
+        },
+        {
+          "name": "Cacao",
+          "note": "Un village de Roura où des Hmongs venus du Laos se sont installés en 1977. Son marché du dimanche propose produits, tissages et broderies hmongs."
         }
       ],
-      "eat": "Les repas du carbet.",
-      "getAround": "Voiture jusqu'à l'embarcadère, puis pirogue.",
+      "eat": "La cuisine hmong fait partie de la cuisine guyanaise : salade de papaye verte et lap.",
+      "getAround": "Voiture depuis Cayenne en passant par Roura, puis pirogue ou canoë : la réserve n'est accessible que par voie fluviale.",
       "tip": "Emporte un répulsif et des vêtements longs, tu nous remercieras.",
       "photo": {
         "src": "/images/destinations/guyane/marais-de-kaw.jpg",
