@@ -207,6 +207,7 @@
     },
     {
       "slug": "taroko",
+      "index": true,
       "name": "Les gorges de Taroko (Hualien)",
       "nights": "2 nuits",
       "for": [
@@ -215,27 +216,41 @@
       ],
       "summary": "Des gorges de marbre spectaculaires, où les falaises encadrent une rivière turquoise. Ça coupe le souffle : la grande parenthèse nature de ton voyage.",
       "story": [
-        "Des gorges de marbre où les falaises encadrent une rivière turquoise : ça coupe le souffle, et c'est la grande parenthèse nature de ton voyage. Le parc national de Taroko mêle montagnes boisées et parois de marbre. Avant de partir marcher, vérifie quels sentiers sont ouverts, car certains ont fermé après le séisme de 2024.",
-        "Côté océan, la côte de Qingshui aligne des falaises vertigineuses qui plongent droit dans le Pacifique. Et si tu as le temps, la côte est déroule une route spectaculaire jusqu'à Taitung, entre montagne et océan."
+        "Des gorges de marbre où les falaises encadrent une rivière turquoise : c'est la grande parenthèse nature du voyage. Dans le parc national de Taroko, la rivière Liwu a creusé ces gorges, et le calcaire teinte son eau de turquoise. Depuis le séisme de 2024, beaucoup de sites et de sentiers restent fermés : renseigne-toi avant de partir.",
+        "Toujours dans le parc, la côte de Qingshui aligne 21 km de falaises, et le mont Qingshui jaillit directement du Pacifique ; on y accède depuis la gare de Heren. De Hualien, la route provinciale 11 longe l'océan jusqu'à Taitung, avec les rochers de Shitiping et de Sanxiantai, puis les sources chaudes de Chihpen au bout. À Xincheng, la plage de Qixingtan dessine une baie en demi-lune, à quelques pas de la gare de Beipu.",
+        "Pour souffler, file au lac Liyu, le plus grand lac intérieur du comté, au pied du mont Liyu : une piste cyclable en fait le tour et les lucioles s'y allument en avril. Le soir, le marché de nuit de Dongdamen, le plus grand du comté, réunit une rue de cuisine aborigène et une autre consacrée aux cuisines du continent chinois."
       ],
-      "sleep": "À Hualien.",
+      "sleep": "À Hualien, chef-lieu du comté, sur la côte Pacifique. Sa gare est desservie par le Taroko Express.",
       "see": [
         {
           "name": "Le parc national de Taroko",
-          "note": "Montagnes boisées et parois de marbre. Vérifie quels sentiers sont ouverts : certains ont fermé après le séisme de 2024."
+          "note": "Des gorges de marbre creusées par la rivière Liwu, dont le calcaire teinte l'eau de turquoise. Depuis le séisme de 2024, beaucoup de sites et sentiers restent fermés : vérifie avant."
         },
         {
           "name": "La côte de Qingshui",
-          "note": "Des falaises vertigineuses qui plongent droit dans le Pacifique."
+          "note": "Des falaises de 21 km dans le parc national ; le mont Qingshui jaillit directement du Pacifique. Accès depuis la gare de Heren."
         },
         {
-          "name": "La côte est",
-          "note": "Une route spectaculaire jusqu'à Taitung, entre montagne et océan."
+          "name": "La route côtière de Hualien à Taitung",
+          "note": "La route provinciale 11 longe le Pacifique jusqu'à Taitung, avec les rochers de Shitiping et de Sanxiantai, et les sources chaudes de Chihpen au bout."
+        },
+        {
+          "name": "La plage de Qixingtan",
+          "note": "Une baie en demi-lune face au Pacifique, à Xincheng, à quelques pas de la gare de Beipu."
         }
       ],
-      "hidden": [],
-      "eat": "Les wontons de Hualien.",
-      "getAround": "Train depuis Taipei (environ 2 h), puis scooter, bus ou chauffeur.",
+      "hidden": [
+        {
+          "name": "Le lac Liyu",
+          "note": "Le plus grand lac intérieur du comté, au pied du mont Liyu : piste cyclable autour, sentiers sur la rive et lucioles en avril. En bus depuis la gare de Hualien."
+        },
+        {
+          "name": "Le marché de nuit de Dongdamen",
+          "note": "Le plus grand marché de nuit du comté, à l'est de Hualien, avec une rue de cuisine aborigène et une autre consacrée aux cuisines du continent chinois."
+        }
+      ],
+      "eat": "La cuisine taïwanaise et la cuisine aborigène, côte à côte au marché de nuit de Dongdamen.",
+      "getAround": "Le Taroko Express relie Taipei à Hualien en 2 h environ. Ensuite, bus ou chauffeur.",
       "tip": "Passe sur le site du parc avant d'y aller : les accès évoluent au gré des travaux.",
       "photo": {
         "src": "/images/destinations/taiwan/taroko.jpg",
@@ -249,6 +264,7 @@
     },
     {
       "slug": "sun-moon-lake",
+      "index": true,
       "name": "Sun Moon Lake et Alishan",
       "nights": "2 à 3 nuits",
       "for": [
@@ -257,33 +273,42 @@
       ],
       "summary": "Un lac de montagne lové dans les forêts, puis les plantations de thé et la mer de nuages d'Alishan. Une étape pleine de sérénité, au rythme du thé.",
       "story": [
-        "Un lac de montagne lové dans les forêts, puis les plantations de thé et la mer de nuages d'Alishan : une étape pleine de sérénité, au rythme du thé. Le tour du lac se fait en bateau ou à vélo, au fil de l'eau calme et des forêts. Sur la rive, le temple Wenwu t'offre une vue apaisante sur l'eau.",
-        "À Alishan, le lever du soleil sur une mer de nuages est un moment suspendu. Puis direction les plantations de thé oolong, pour déguster un thé de haute montagne au milieu des rangs verts."
+        "Un lac de montagne lové dans les forêts, puis les plantations de thé et la mer de nuages d'Alishan : une étape pleine de sérénité. Sun Moon Lake, le plus grand plan d'eau de Taïwan, s'étend en pays thao. Pour en faire le tour, des bateaux relient les embarcadères de Shuishe, Xuanguang et Ita Thao, un bus circule tout autour et des pistes cyclables le longent.",
+        "Sur la rive, une télécabine file vers le village culturel aborigène de Formose, qui reconstitue les villages de neuf peuples autochtones de l'île. Puis cap sur Alishan, réputé pour ses levers de soleil et sa mer de nuages : le train de Zhushan part tôt le matin pour voir le soleil se lever sur le mont Jade. Sur les pentes, entre 1 400 et 2 600 mètres, s'étendent les plantations de thé de haute montagne.",
+        "Plus discret, le temple Wenwu est né du regroupement de deux temples noyés par la montée du lac après le barrage de 1919, puis rebâti en style palatial chinois ; son hall arrière est dédié à Confucius. À Alishan, un sentier mène à plus de 38 arbres géants, la plupart vieux de plusieurs siècles, dont le cyprès de Xianglin, haut de 45 mètres, élu arbre sacré."
       ],
       "sleep": "Au bord du lac, puis dans le village d'Alishan.",
       "see": [
         {
           "name": "Le tour du lac",
-          "note": "En bateau ou à vélo, au fil de l'eau calme et des forêts."
+          "note": "Le plus grand plan d'eau de Taïwan, en pays thao. Des bateaux relient les embarcadères de Shuishe, Xuanguang et Ita Thao, un bus en fait le tour, des pistes cyclables le longent."
         },
         {
           "name": "Le lever du soleil à Alishan",
-          "note": "Le soleil se lève sur une mer de nuages. Un moment suspendu."
+          "note": "Alishan est réputé pour ses levers de soleil et sa mer de nuages. Le train de Zhushan part tôt le matin pour voir le soleil se lever sur le mont Jade."
         },
         {
-          "name": "Les plantations de thé oolong",
-          "note": "Pour déguster un thé de haute montagne au milieu des rangs verts."
+          "name": "Les plantations de thé d'Alishan",
+          "note": "Les plantations de thé de haute montagne couvrent les pentes d'Alishan, entre 1 400 et 2 600 mètres d'altitude."
+        },
+        {
+          "name": "Le téléphérique et le village culturel aborigène",
+          "note": "Une télécabine relie le lac au village culturel aborigène de Formose, qui reconstitue les villages de neuf peuples autochtones de Taïwan."
         }
       ],
       "hidden": [
         {
           "name": "Le temple Wenwu",
-          "note": "Un temple posé au bord du lac, avec une vue apaisante sur l'eau."
+          "note": "Né du regroupement de deux temples noyés par la montée du lac après le barrage de 1919, rebâti en style palatial chinois. Le hall arrière est dédié à Confucius."
+        },
+        {
+          "name": "Les arbres sacrés d'Alishan",
+          "note": "Un sentier mène à plus de 38 arbres géants, la plupart vieux de plusieurs siècles. Le cyprès de Xianglin, haut de 45 mètres, a été élu arbre sacré."
         }
       ],
-      "eat": "Le thé oolong et le poisson du lac.",
-      "getAround": "Bus depuis Taichung.",
-      "tip": "Réserve à l'avance le petit train forestier d'Alishan.",
+      "eat": "Le thé de haute montagne d'Alishan, à goûter près des plantations.",
+      "getAround": "Bus depuis la gare THSR ou la gare TRA de Taichung, puis bateau et bus autour du lac. Pour Alishan, le train forestier part de Chiayi.",
+      "tip": "Le train forestier d'Alishan a rouvert en entier jusqu'à Zhushan en 2024 : réserve-le à l'avance.",
       "photo": {
         "src": "/images/destinations/taiwan/sun-moon-lake.jpg",
         "alt": "Vue sur Sun Moon Lake et son îlot depuis un belvédère",
@@ -296,6 +321,7 @@
     },
     {
       "slug": "tainan",
+      "index": true,
       "name": "Tainan",
       "nights": "2 nuits",
       "for": [
@@ -304,33 +330,42 @@
       ],
       "summary": "L'ancienne capitale, ville des temples aux portails rouges et de la gastronomie taïwanaise. Autrement dit, prévois de l'appétit.",
       "story": [
-        "L'ancienne capitale est la ville des temples aux portails rouges et de la gastronomie taïwanaise. Autrement dit, prévois de l'appétit. Derrière son grand portail rouge, le temple de Confucius est le plus ancien de Taïwan. Le fort Chihkan, construit par les Hollandais, témoigne du passé de la ville.",
-        "À Anping, la maison aux arbres est un entrepôt envahi par les banians, où les racines ont pris le pouvoir. Le soir venu, va flâner dans Shennong Street, une rue ancienne qui s'illumine de lanternes. Magique pour une balade nocturne."
+        "L'ancienne capitale est la ville des temples et de la gastronomie taïwanaise. Autrement dit, prévois de l'appétit. Ouvre la visite au temple de Confucius, bâti en 1665 : le premier de l'île, surnommé la « première académie de Taïwan », où l'on célèbre encore les cérémonies confucéennes. Non loin, le fort Chihkan, ou fort Provintia, élevé par les Hollandais en 1653, a été rebâti sous les Qing au XIXe siècle.",
+        "Direction Anping ensuite. La maison aux arbres est un ancien entrepôt de sucre et de camphre, abandonné puis envahi par les racines d'un banian ; des passerelles permettent d'en faire le tour par le haut. Dans le même quartier, le fort Zeelandia a été bâti de 1624 à 1634 par la Compagnie néerlandaise des Indes orientales, et c'est là que Koxinga mit fin à la présence hollandaise.",
+        "Pour changer d'air, entre au grand magasin Hayashi, cinq étages à quelques pas de la gare, avec des expositions sur l'artisanat et l'agriculture locale en haut et une terrasse d'observation. Les curieux pousseront jusqu'au musée Chimei, dans le district de Rende, connu pour sa collection de violons, la plus grande du monde, et pour ses armes anciennes."
       ],
-      "sleep": "Dans le centre historique.",
+      "sleep": "Dans le district de West Central, le centre historique, où se trouvent le temple de Confucius, le fort Chihkan et le grand magasin Hayashi.",
       "see": [
         {
           "name": "Le temple de Confucius",
-          "note": "Le plus ancien de Taïwan, derrière son grand portail rouge."
+          "note": "Bâti en 1665, le premier temple confucéen de l'île, surnommé « première académie de Taïwan ». On y célèbre encore les cérémonies confucéennes anciennes."
         },
         {
           "name": "Le fort Chihkan",
-          "note": "Construit par les Hollandais, un témoin du passé de la ville."
+          "note": "Le fort Provintia, élevé par les Hollandais en 1653, puis rebâti sous les Qing au XIXe siècle, après des séismes et une révolte."
         },
         {
           "name": "La maison aux arbres d'Anping",
-          "note": "Un entrepôt envahi par les banians, où les racines ont pris le pouvoir."
+          "note": "Un ancien entrepôt de sucre et de camphre, abandonné puis envahi par les racines d'un banian. Des passerelles permettent d'en faire le tour par le haut."
+        },
+        {
+          "name": "Le fort Zeelandia (Anping)",
+          "note": "Bâti de 1624 à 1634 par la Compagnie néerlandaise des Indes orientales, dans le vieux bourg d'Anping. C'est là que Koxinga mit fin à la présence hollandaise."
         }
       ],
       "hidden": [
         {
-          "name": "Shennong Street",
-          "note": "Une rue ancienne qui s'illumine de lanternes le soir. Magique pour une balade nocturne."
+          "name": "Le grand magasin Hayashi",
+          "note": "Cinq étages à quelques pas de la gare de Tainan, avec des expositions sur l'artisanat et l'agriculture locale au dernier étage, et une terrasse d'observation."
+        },
+        {
+          "name": "Le musée Chimei",
+          "note": "Un musée privé du district de Rende, connu pour sa collection de violons, la plus grande du monde, et pour ses armes anciennes."
         }
       ],
-      "eat": "Les danzai noodles et la soupe de poisson-lait au petit-déjeuner.",
-      "getAround": "Scooter ou vélo ; train rapide depuis Taipei.",
-      "tip": "Tainan se découvre en mangeant. Le bon plan : suis les files d'attente des locaux.",
+      "eat": "Les danzai noodles, nés à Tainan, soupe aux crevettes, porc haché et coriandre, et les plats de poisson-lait, que les habitants appellent « le poisson de Koxinga ».",
+      "getAround": "Le train à grande vitesse s'arrête à la gare THSR de Tainan, en correspondance avec le train classique pour rejoindre le centre.",
+      "tip": "La cuisine de Tainan est plus sucrée qu'ailleurs sur l'île : goûte la soupe de nouilles à l'anguille, aigre-douce.",
       "photo": {
         "src": "/images/destinations/taiwan/tainan.jpg",
         "alt": "Le portail rouge du temple de Confucius, à Tainan",
@@ -343,6 +378,7 @@
     },
     {
       "slug": "kaohsiung-kenting",
+      "index": true,
       "name": "Kaohsiung et Kenting",
       "nights": "3 à 4 nuits",
       "for": [
@@ -351,23 +387,27 @@
       ],
       "summary": "Un grand port tourné vers la mer, puis la pointe tropicale de l'île, ses plages et ses récifs. La suite logique après Tainan, en descendant vers le sud.",
       "story": [
-        "En descendant vers le sud après Tainan, voici un grand port tourné vers la mer, puis la pointe tropicale de l'île. À Kaohsiung, l'étang aux lotus voit se dresser les pagodes du Dragon et du Tigre, l'une des images de la ville. Un court trajet en ferry depuis le quai de Gushan te dépose sur l'île de Cijin, qui protège le port : sa plage, le fort de Cihou et le temple de Mazu.",
-        "Puis continue tout au sud, jusqu'à la pointe de l'île. Là, le parc national de Kenting est le doyen des parcs nationaux de Taïwan, avec ses plages, ses falaises de corail et le phare fortifié d'Eluanbi.",
+        "En descendant vers le sud après Tainan, voici un grand port tourné vers la mer, puis la pointe tropicale de l'île. À Kaohsiung, sur l'étang aux lotus du district de Zuoying, les pagodes du Dragon et du Tigre se dressent au bout d'un pont en zigzag. Un court trajet en ferry te dépose ensuite sur l'île de Cijin, qui protège le port : sa plage, le fort de Cihou et le temple de Mazu.",
+        "Dans le district de Dashu, Fo Guang Shan est le plus grand monastère bouddhiste de Taïwan, avec un Bouddha debout de 36 mètres ; juste au nord, le musée du Bouddha a son grand Bouddha de 40 mètres. Continue ensuite tout au sud : le parc national de Kenting, le doyen des parcs nationaux de Taïwan, aligne plages, falaises de corail et le phare fortifié d'Eluanbi.",
         "En ville, deux détours valent le coup. Dans la station de métro Formosa Boulevard, le Dôme de lumière coiffe le hall d'une immense verrière d'art aux mille couleurs. Et desservi par le tramway, le Pier-2 Art Center a pris place dans d'anciens entrepôts abandonnés, repris par les artistes."
       ],
       "sleep": "À Kaohsiung, près de la station de métro Formosa Boulevard, puis à Kenting, sur la péninsule de Hengchun.",
       "see": [
         {
           "name": "L'étang aux lotus",
-          "note": "Un lac de Kaohsiung où se dressent les pagodes du Dragon et du Tigre, l'une des images de la ville."
+          "note": "Un lac du district de Zuoying où se dressent les pagodes du Dragon et du Tigre, reliées à la rive par un pont en zigzag."
         },
         {
           "name": "L'île de Cijin",
-          "note": "Un court trajet en ferry depuis le quai de Gushan, et te voilà sur l'île qui protège le port : sa plage, le fort de Cihou et le temple de Mazu."
+          "note": "Un court trajet en ferry, et te voilà sur l'île qui protège le port : sa plage, le fort de Cihou et le temple de Mazu."
         },
         {
           "name": "Le parc national de Kenting",
           "note": "Le doyen des parcs nationaux de Taïwan, à la pointe sud de l'île : plages, falaises de corail et le phare fortifié d'Eluanbi."
+        },
+        {
+          "name": "Le monastère de Fo Guang Shan",
+          "note": "Dans le district de Dashu, le plus grand monastère bouddhiste de Taïwan, avec un Bouddha debout de 36 mètres. Juste au nord, le musée du Bouddha et son grand Bouddha."
         }
       ],
       "hidden": [

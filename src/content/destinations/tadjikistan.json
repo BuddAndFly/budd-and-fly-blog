@@ -144,6 +144,7 @@
   "cities": [
     {
       "slug": "douchanbe",
+      "index": true,
       "name": "Douchanbé",
       "nights": "2 nuits",
       "for": [
@@ -152,33 +153,42 @@
       ],
       "summary": "Une capitale aérée, avec ses grands parcs, ses larges avenues et ses marchés débordants de vie. Le bon sas pour prendre tes marques avant la montagne.",
       "story": [
-        "Grands parcs, larges avenues et marchés débordants de vie : la capitale est le bon sas pour prendre tes marques avant la montagne. Le parc Rudaki, cœur vert de la ville, se prête à une première balade, et le musée national t'aide à comprendre l'histoire du pays avant de partir à sa découverte.",
-        "Au bazar Mehrgon, un grand marché couvert plein de couleurs, explore les allées sans te presser. Pour une échappée hors de la ville, la forteresse de Hissar se dresse à l'ouest de la capitale."
+        "Grands parcs, larges avenues : la capitale tadjike est le bon sas pour prendre tes marques avant la montagne. Fais une première balade au parc Rudaki, l'un des plus connus de la ville, créé au milieu des années 1930, avec le palais de la Nation en toile de fond. Juste devant ce palais, le mât de Douchanbé s'élève à 165 mètres : à son achèvement en 2011, c'était le plus haut du monde, et il porte un immense drapeau tadjik.",
+        "Pour comprendre le pays, file au musée national du Tadjikistan et à ses quatre départements, de l'histoire naturelle aux beaux-arts, en passant par l'histoire ancienne, médiévale et contemporaine. Vient ensuite le musée national des Antiquités, célèbre pour ses peintures murales de Penjikent. Tu y verras aussi le Bouddha couché d'Ajina-Tepe, une statue d'argile de 13 mètres.",
+        "Plus intime, le musée Gurminj, rue Bokhtar, rassemble une centaine d'instruments de musique, surtout de tradition pamirie : rubab, tanbur, setor, tambours daf et doyra. Pour une échappée hors de la ville, pousse jusqu'à Hissar, à une quinzaine de kilomètres à l'ouest : sa forteresse fut la résidence du gouverneur de Boukhara."
       ],
-      "sleep": "Dans le centre.",
+      "sleep": "Dans le centre, autour de l'avenue Rudaki, la grande artère de la capitale.",
       "see": [
         {
           "name": "Le parc Rudaki",
-          "note": "Le cœur vert de la ville, idéal pour une première balade."
+          "note": "L'un des parcs les plus connus de la ville, créé au milieu des années 1930 et rénové en 2007, avec le palais de la Nation en toile de fond."
         },
         {
-          "name": "Le musée national",
-          "note": "Pour comprendre l'histoire du pays avant de partir à sa découverte."
+          "name": "Le musée national du Tadjikistan",
+          "note": "Quatre départements : histoire naturelle, histoire ancienne et médiévale, histoire moderne et contemporaine, beaux-arts. Pour comprendre le pays avant de partir."
         },
         {
-          "name": "Le bazar Mehrgon",
-          "note": "Un grand marché couvert, plein de couleurs, à explorer sans se presser."
+          "name": "Le musée national des Antiquités",
+          "note": "Célèbre pour ses peintures murales de Penjikent, il expose aussi le Bouddha couché d'Ajina-Tepe, une statue d'argile de 13 mètres."
+        },
+        {
+          "name": "Le mât de Douchanbé",
+          "note": "Devant le palais de la Nation, un mât de 165 mètres, le plus haut du monde à son achèvement en 2011, qui porte un immense drapeau tadjik."
         }
       ],
       "hidden": [
         {
+          "name": "Le musée Gurminj",
+          "note": "Au centre-ville, rue Bokhtar, une centaine d'instruments de musique, surtout de tradition pamirie : rubab, tanbur, setor, tambours daf et doyra."
+        },
+        {
           "name": "La forteresse de Hissar",
-          "note": "Une forteresse à l'ouest de la capitale, pour une échappée hors de la ville."
+          "note": "À Hissar, à une quinzaine de kilomètres à l'ouest de la capitale, l'ancien fort qui servit de résidence au gouverneur de Boukhara."
         }
       ],
-      "eat": "Le plov (riz aux carottes et à la viande) et le qurutob, plat national.",
-      "getAround": "Taxi et minibus.",
-      "tip": "Garde toujours ton passeport sur toi : les contrôles sont fréquents.",
+      "eat": "Le plov, plat national de riz aux carottes et à la viande, et le qurutob : du pain feuilleté arrosé de qurut, un fromage séché dilué dans l'eau, qu'on mange avec les mains.",
+      "getAround": "Le trolleybus, en service depuis 1955, et le taxi. Pour la montagne, prends une voiture avec chauffeur.",
+      "tip": "Ne cherche jamais à éviter un contrôle de police, et garde des copies de ton passeport et de ton visa. Le soir, évite les quartiers déserts.",
       "photo": {
         "src": "/images/destinations/tadjikistan/douchanbe.jpg",
         "alt": "Une statue sous une arche ornée de mosaïques, dans le centre de Douchanbé",
@@ -191,6 +201,7 @@
     },
     {
       "slug": "monts-fann",
+      "index": true,
       "name": "Les monts Fann et les Sept Lacs",
       "nights": "3 à 4 nuits",
       "for": [
@@ -199,33 +210,42 @@
       ],
       "summary": "Des montagnes accessibles depuis Douchanbé, où les lacs turquoise se succèdent entre les sommets et les villages. On en prend plein les yeux, à chaque pas.",
       "story": [
-        "Accessibles depuis Douchanbé, ces montagnes alignent des lacs turquoise entre les sommets et les villages. On en prend plein les yeux, à chaque pas. Dans la vallée des Sept Lacs, le Haft Kul, les lacs s'enchaînent les uns après les autres, comme un chapelet turquoise.",
-        "Le lac Iskanderkoul, grand lac de montagne aux eaux turquoise, est entouré de sommets. Les randonnées des monts Fann suivent des sentiers grandioses, à parcourir de préférence avec un guide local. Et dans les villages de la vallée, on t'accueille chez l'habitant, le temps de partager un moment de vie en montagne."
+        "Dans ces montagnes, les lacs turquoise se succèdent entre les sommets et les villages : on en prend plein les yeux, à chaque pas. Près de Penjikent, les Sept Lacs, ou Haft Kul, s'étagent le long de la vallée de la rivière Shing. Leurs couleurs changent selon les minéraux et la lumière, et Marguzor est le plus grand de tous.",
+        "Le lac Iskanderkoul, d'origine glaciaire, s'étend à 2 195 mètres sur le versant nord des monts Gissar, et son nom vient d'Alexandre le Grand. Les lacs Kulikalon, eux, sont trois lacs glaciaires nourris par le glacier du Chimtarga, point culminant des monts Fann, parmi des restes de forêt de genévriers. Dans la vallée de la Chapdara, les lacs Alaudin comptent parmi les plus connus du massif.",
+        "Pour sortir des sentiers, suis l'Iskander-Daria à la sortie du lac : la rivière plonge d'une cascade de 43 mètres que les alpinistes surnomment le « Niagara du Fan ». Plus isolée encore, la vallée de Yaghnob abrite les Yaghnobis, descendants directs des Sogdiens, dont la langue reste proche du sogdien ancien. Elle demeure presque inaccessible six mois par an."
       ],
-      "sleep": "En maison d'hôtes ou sous tente, sous le ciel de la montagne.",
+      "sleep": "À Penjikent, d'où l'on accède le plus souvent au massif, ou au bord du lac Iskanderkoul, qui a sa base touristique.",
       "see": [
         {
           "name": "Les Sept Lacs (Haft Kul)",
-          "note": "Une vallée où les lacs s'enchaînent les uns après les autres, comme un chapelet turquoise."
+          "note": "Sept lacs de montagne étagés dans la vallée de la rivière Shing, près de Penjikent. Leurs couleurs changent selon les minéraux et la lumière ; Marguzor est le plus grand."
         },
         {
           "name": "Le lac Iskanderkoul",
-          "note": "Un grand lac de montagne aux eaux turquoise, entouré de sommets."
+          "note": "Un lac glaciaire à 2 195 mètres, sur le versant nord des monts Gissar, à 134 km de Douchanbé. Son nom vient d'Alexandre le Grand."
         },
         {
-          "name": "Les randonnées des monts Fann",
-          "note": "Des sentiers grandioses, à parcourir de préférence avec un guide local."
+          "name": "Les lacs Kulikalon",
+          "note": "Trois lacs glaciaires nourris par le glacier du Chimtarga, le point culminant des monts Fann, parmi des restes de forêt de genévriers."
+        },
+        {
+          "name": "Les lacs Alaudin",
+          "note": "Dans la vallée de la rivière Chapdara, ils comptent parmi les lacs les plus connus du massif, avec Kulikalon et Iskanderkoul."
         }
       ],
       "hidden": [
         {
-          "name": "Les villages de la vallée",
-          "note": "Pour être accueillie chez l'habitant et partager un moment de vie en montagne."
+          "name": "La cascade de l'Iskander-Daria",
+          "note": "À la sortie du lac Iskanderkoul, la rivière plonge d'une cascade de 43 mètres que les alpinistes surnomment le « Niagara du Fan »."
+        },
+        {
+          "name": "La vallée de Yaghnob",
+          "note": "Les Yaghnobis, descendants directs des Sogdiens, y gardent une langue proche du sogdien ancien. La vallée reste presque inaccessible six mois par an."
         }
       ],
-      "eat": "Le pain et les produits laitiers des villages, simples et authentiques.",
-      "getAround": "Voiture avec chauffeur depuis Douchanbé ou Penjikent.",
-      "tip": "Les sentiers sont peu balisés : pars avec un guide local, c'est plus sûr.",
+      "eat": "Le non, pain plat servi à chaque repas, et les laitages : chakka (lait aigre), kaymak (crème épaisse) et boulettes de qurut, le fromage séché et salé.",
+      "getAround": "Voiture avec chauffeur depuis Douchanbé ou Penjikent. Le lac Iskanderkoul est à 23 km de la route Douchanbé-Khoudjand.",
+      "tip": "Ne randonne jamais en solo ni sans encadrement : pars avec un guide local. Pour le trek, la meilleure période va de fin juin à mi-septembre.",
       "photo": {
         "src": "/images/destinations/tadjikistan/monts-fann.jpg",
         "alt": "Les eaux turquoise du lac Iskanderkoul entourées de montagnes, dans les monts Fann",
@@ -246,31 +266,31 @@
       ],
       "summary": "Une ville du nord-ouest, toute proche des ruines de terre d'une ancienne cité sogdienne qui fait face à la vallée. L'histoire à ciel ouvert, pour clore ton voyage.",
       "story": [
-        "Dans le nord-ouest du pays, la ville voisine les ruines de terre d'une ancienne cité sogdienne qui fait face à la vallée : l'histoire à ciel ouvert, pour clore ton voyage. Le site de l'ancienne Penjikent se parcourt en imaginant la vie d'autrefois, et le musée Rudaki raconte la cité à travers des fresques et des objets anciens.",
-        "Au bazar, prends le pouls de la vie locale, entre étals et rencontres. Près de la ville, le site protohistorique de Sarazm, classé à l'Unesco, complète la visite par une page d'histoire plus ancienne encore."
+        "Dans le nord-ouest, tout près des ruines de terre d'une ancienne cité sogdienne, l'histoire se lit à ciel ouvert. Aux portes de la ville moderne, le site de l'ancienne Penjikent garde les vestiges de la cité prise par les Arabes en 722. Ses peintures murales sont aujourd'hui à l'Ermitage et au musée des Antiquités de Douchanbé. En ville, le musée Rudaki, musée républicain d'histoire régionale, porte le nom du poète.",
+        "À 15 km à l'ouest, le site de Sarazm, classé à l'Unesco, a été habité dès le IVe millénaire avant notre ère : l'une des premières sociétés agricoles d'Asie centrale. Et à Panjrud, près de Penjikent, le mausolée de Rudaki marque la sépulture présumée du poète, retrouvée grâce aux recherches de l'écrivain Sadriddin Ayni."
       ],
       "sleep": "À Penjikent.",
       "see": [
         {
           "name": "Le site de l'ancienne Penjikent",
-          "note": "Les ruines d'une ville sogdienne, à parcourir en imaginant la vie d'autrefois."
+          "note": "Aux portes de la ville moderne, les ruines d'une cité sogdienne prise par les Arabes en 722. Ses peintures murales sont aujourd'hui à l'Ermitage et à Douchanbé."
         },
         {
           "name": "Le musée Rudaki",
-          "note": "Des fresques et des objets anciens, qui racontent la cité."
+          "note": "Le musée républicain d'histoire régionale de Penjikent, qui porte le nom du poète Rudaki."
         },
         {
-          "name": "Le bazar",
-          "note": "Pour prendre le pouls de la vie locale, entre étals et rencontres."
+          "name": "Le site de Sarazm",
+          "note": "À 15 km à l'ouest, l'une des premières sociétés agricoles d'Asie centrale, habitée dès le IVe millénaire avant notre ère et classée à l'Unesco."
         }
       ],
       "hidden": [
         {
-          "name": "Le site de Sarazm",
-          "note": "Un site protohistorique classé à l'Unesco, près de la ville."
+          "name": "Le mausolée de Rudaki",
+          "note": "À Panjrud, près de Penjikent, la sépulture présumée du poète Rudaki, retrouvée grâce aux recherches de l'écrivain Sadriddin Ayni."
         }
       ],
-      "eat": "Les fruits secs et les samsa, à grignoter au fil de la journée.",
+      "eat": "Le plov, plat national, avec le non, le pain plat servi à chaque repas.",
       "getAround": "Taxi ou voiture avec chauffeur.",
       "tip": "Penjikent est proche de l'Ouzbékistan : reste sur les routes et les postes-frontières officiels.",
       "photo": {

@@ -23,7 +23,7 @@
   },
   "summary": "La Tanzanie se visite de juin à octobre, la saison sèche et le meilleur moment pour les safaris, et de janvier à février pour les naissances dans le Serengeti. Le visa est obligatoire, en ligne ou à l'arrivée, avec un passeport valable plus de 6 mois. Le sud-est, près du Mozambique, est formellement déconseillé. Le circuit nord (Serengeti, Ngorongoro, Kilimandjaro) et Zanzibar sont en vigilance renforcée.",
   "intro": [
-    "La Tanzanie, c'est le safari dont on rêve. Dans le Serengeti, des plaines à perte de vue, la grande migration et des lions qui font la sieste sur les rochers. Le cratère du Ngorongoro réunit rhinocéros noirs, lions et flamants, et Tarangire aligne baobabs et éléphants. Plus haut, le Kilimandjaro, toit de l'Afrique. Et pour finir, Zanzibar, île swahilie aux plages blanches, avec la vieille ville de Stone Town.",
+    "La Tanzanie, c'est le safari dont on rêve. Dans le Serengeti, des plaines à perte de vue, la grande migration et des kopjes de granite d'où guettent les prédateurs. Le cratère du Ngorongoro réunit rhinocéros noirs, lions et flamants, et Tarangire aligne baobabs et éléphants. Plus haut, le Kilimandjaro, toit de l'Afrique. Et pour finir, Zanzibar, île swahilie aux plages blanches, avec la vieille ville de Stone Town.",
     "Pars de juin à octobre, en saison sèche, le meilleur moment pour les safaris, ou en janvier et février pour les naissances dans le Serengeti. Le visa est obligatoire, en ligne ou à l'arrivée, avec un passeport valable plus de 6 mois. Le sud-est, près du Mozambique, est formellement déconseillé, et le circuit nord comme Zanzibar sont en vigilance renforcée : suis les consignes des opérateurs.",
     "Pour un premier voyage, compte 12 jours : Arusha, Tarangire et le Ngorongoro, le Serengeti, puis Zanzibar pour finir en douceur. Pour gravir le Kilimandjaro, prévois 10 jours depuis Moshi. Ce guide te donne, étape par étape, les lieux à voir et les conseils pour bien choisir ton moment."
   ],
@@ -149,6 +149,7 @@
   "cities": [
     {
       "slug": "serengeti",
+      "index": true,
       "name": "Le Serengeti",
       "nights": "3 nuits",
       "for": [
@@ -157,28 +158,42 @@
       ],
       "summary": "Des plaines à perte de vue, des éléphants sous les acacias, la grande migration et une densité de prédateurs exceptionnelle. Le safari dont on rêve, celui qu'on n'oublie jamais.",
       "story": [
-        "Des plaines à perte de vue, des éléphants sous les acacias et une densité de prédateurs exceptionnelle : c'est le safari qu'on n'oublie jamais. Le grand spectacle, c'est la migration, avec des troupeaux à perte de vue, au sud en janvier et février, au nord de juillet à octobre.",
-        "Dans la plaine, les kopjes de Seronera sont des rochers posés là, où les lions viennent faire la sieste. Et pour voir la savane autrement, offre-toi un vol en montgolfière : à l'aube, tu flottes en silence au-dessus de la plaine. Magique."
+        "Des plaines à perte de vue, des éléphants sous les acacias et une densité de prédateurs exceptionnelle : c'est le safari dont on rêve. Ici passe la grande migration, plus d'un million et demi de gnous avec zèbres et gazelles. Les naissances ont lieu au sud de janvier à mars, puis les troupeaux remontent vers le nord, avant de redescendre vers le sud fin octobre.",
+        "Au sud, la prairie presque sans arbres laisse émerger les kopjes, des amas de granite qui servent de postes de guet aux prédateurs. Dans le sud aussi, le lac Ndutu, petit lac de soude saisonnier, voit gnous et zèbres mettre bas de janvier à mars, guettés par lions, guépards, léopards et hyènes. À l'ouest, le corridor suit la Grumeti et la Mbalageti, bordées de forêts-galeries : de mai à août, les troupeaux franchissent la Grumeti, infestée de crocodiles.",
+        "Au centre, Seronera, la principale localité du parc, a sa piste d'atterrissage et l'institut de recherche qui suit la grande migration depuis 1966. Tout au nord, à la frontière kényane, la rivière Mara est la seule rivière permanente de l'écosystème : les troupeaux la traversent pour rejoindre le Maasai Mara."
       ],
-      "sleep": "En camp de toile, idéalement mobile pour suivre la migration selon la saison.",
+      "sleep": "Dans les lodges et camps du parc, les seuls lieux où l'on peut loger. Seronera, au centre, abrite le plus ancien lodge du parc.",
       "see": [
         {
           "name": "La grande migration",
-          "note": "Des troupeaux à perte de vue : au sud en janvier-février, au nord de juillet à octobre."
+          "note": "Plus d'un million et demi de gnous, avec zèbres et gazelles. Naissances au sud de janvier à mars, remontée vers le nord ensuite, retour vers le sud fin octobre."
         },
         {
-          "name": "Les kopjes de Seronera",
-          "note": "Des rochers posés dans la plaine, où les lions viennent faire la sieste."
+          "name": "Les kopjes des plaines du sud",
+          "note": "Au sud du parc, une prairie presque sans arbres d'où émergent des kopjes, ces amas de granite qui servent de postes de guet aux prédateurs."
         },
         {
-          "name": "Un vol en montgolfière",
-          "note": "À l'aube, tu flottes en silence au-dessus de la savane. Magique."
+          "name": "Le corridor ouest et la rivière Grumeti",
+          "note": "Le corridor suit la Grumeti et la Mbalageti, bordées de forêts-galeries. De mai à août, les troupeaux franchissent la Grumeti, infestée de crocodiles."
+        },
+        {
+          "name": "Le lac Ndutu",
+          "note": "Un petit lac de soude saisonnier au sud du Serengeti. Gnous et zèbres y mettent bas de janvier à mars, guettés par lions, guépards, léopards et hyènes."
         }
       ],
-      "hidden": [],
+      "hidden": [
+        {
+          "name": "Seronera",
+          "note": "La principale localité du parc, avec sa piste d'atterrissage et l'institut de recherche qui suit la grande migration depuis 1966."
+        },
+        {
+          "name": "La rivière Mara",
+          "note": "Au nord, à la frontière kényane, la seule rivière permanente de l'écosystème. Les troupeaux la franchissent pour rejoindre le Maasai Mara."
+        }
+      ],
       "eat": "Les repas du camp, sous la toile ou à la belle étoile.",
-      "getAround": "Safari en 4x4 depuis Arusha, ou petits avions.",
-      "tip": "Avant de choisir ton camp, regarde où se trouve la migration selon le mois.",
+      "getAround": "Safari en 4x4 depuis Arusha, ou petit avion jusqu'à la piste de Seronera.",
+      "tip": "Choisis ton camp selon le mois et la position de la migration. Dans le parc, ne sors jamais du véhicule sans autorisation.",
       "photo": {
         "src": "/images/destinations/tanzanie/serengeti.jpg",
         "alt": "Des éléphants sous un acacia dans les plaines du Serengeti",
@@ -191,6 +206,7 @@
     },
     {
       "slug": "ngorongoro-tarangire",
+      "index": true,
       "name": "Le Ngorongoro et Tarangire",
       "nights": "3 nuits",
       "for": [
@@ -199,33 +215,42 @@
       ],
       "summary": "Un cratère volcanique tapissé de verdure et peuplé d'animaux, puis un parc de baobabs où défilent de grands troupeaux d'éléphants. Deux merveilles à enchaîner sur la route du safari.",
       "story": [
-        "Deux merveilles à enchaîner sur la route du safari. D'abord, le cratère du Ngorongoro, un cratère volcanique tapissé de verdure, où rhinocéros noirs, lions et flamants sont réunis dans un décor de bout du monde. Ensuite, le parc de Tarangire et ses baobabs majestueux, où défilent des éléphants en nombre, surtout en saison sèche.",
-        "Au lac Manyara, ce sont des nuées d'oiseaux qui t'attendent, et des lions qui grimpent aux arbres. Pour remonter aux sources de notre histoire, fais un détour par les gorges d'Olduvai, un site majeur des origines de l'humanité."
+        "Un cratère volcanique tapissé de verdure et peuplé d'animaux, puis un parc de baobabs où défilent les éléphants : deux merveilles à enchaîner sur la route du safari. Le cratère du Ngorongoro est une immense caldeira de plus de 600 mètres de profondeur. Rhinocéros noirs, buffles, l'une des plus fortes densités de lions, et des milliers de flamants nains sur le lac Magadi.",
+        "Tarangire est célèbre pour ses baobabs et sa densité d'éléphants ; de juin à novembre, zèbres, gnous et buffles s'y regroupent par milliers le long de la rivière. Au parc du lac Manyara, entre le lac et l'escarpement du Rift, vivent plus de 350 espèces d'oiseaux, avec des flamants par milliers en saison des pluies, une mare aux hippopotames et des sources chaudes. Moins connu, le cratère d'Empakaai cache un lac de soude sous la brume : on peut y descendre à pied, et du rebord on voit l'Ol Doinyo Lengai et le Kilimandjaro.",
+        "Pour remonter aux sources de notre histoire, les gorges d'Olduvai sont un site majeur de l'évolution humaine : Homo habilis y vivait il y a environ 1,9 million d'années, et les Leakey y ont mené l'essentiel des fouilles. Au sud-ouest du cratère, le lac Eyasi, lac salé saisonnier au pied du plateau du Serengeti, est le pays des Hadza, chasseurs-cueilleurs et habitants d'origine de ses rives."
       ],
-      "sleep": "Sur le rebord du cratère pour la vue, ou à Karatu.",
+      "sleep": "À Karatu, sur la route goudronnée d'Arusha au Ngorongoro, entre le lac Manyara et le cratère. Ou en camping sur le rebord du cratère d'Empakaai.",
       "see": [
         {
           "name": "Le cratère du Ngorongoro",
-          "note": "Rhinocéros noirs, lions et flamants, tous réunis dans un décor de bout du monde."
+          "note": "Une immense caldeira de plus de 600 mètres de profondeur. Rhinocéros noirs, buffles, l'une des plus fortes densités de lions, et des milliers de flamants nains sur le lac Magadi."
         },
         {
           "name": "Le parc de Tarangire",
-          "note": "Des baobabs majestueux et des éléphants en nombre, surtout en saison sèche."
+          "note": "Célèbre pour ses baobabs et sa densité d'éléphants. De juin à novembre, en saison sèche, zèbres, gnous et buffles se regroupent par milliers le long de la rivière."
         },
         {
           "name": "Le lac Manyara",
-          "note": "Des nuées d'oiseaux, et des lions qui grimpent aux arbres."
+          "note": "Entre le lac et l'escarpement du Rift, plus de 350 espèces d'oiseaux, des flamants par milliers en saison des pluies, une mare aux hippopotames et des sources chaudes."
+        },
+        {
+          "name": "Le cratère d'Empakaai",
+          "note": "Une caldeira souvent noyée de brume, au fond occupé par un lac de soude. On peut y descendre à pied ; du rebord, vue sur l'Ol Doinyo Lengai et le Kilimandjaro."
         }
       ],
       "hidden": [
         {
           "name": "Les gorges d'Olduvai",
-          "note": "Un site majeur des origines de l'humanité, pour remonter aux sources de notre histoire."
+          "note": "Un site majeur pour comprendre l'évolution humaine : Homo habilis y vivait il y a environ 1,9 million d'années. Les Leakey y ont mené l'essentiel des fouilles."
+        },
+        {
+          "name": "Le lac Eyasi",
+          "note": "Un lac salé saisonnier au pied du plateau du Serengeti, au sud-ouest du cratère. Les Hadza, chasseurs-cueilleurs, sont les habitants d'origine de ses rives."
         }
       ],
-      "eat": "Le café des plantations de Karatu.",
-      "getAround": "Safari en 4x4 depuis Arusha.",
-      "tip": "Descends dans le cratère dès l'ouverture, avant l'affluence.",
+      "eat": "Le café de la région de Karatu, cultivé sur les terres volcaniques au pied des hauts plateaux du Ngorongoro.",
+      "getAround": "Safari en 4x4 depuis Arusha : Tarangire est à moins de deux heures par la route goudronnée, et le lac Manyara à 70 km de Tarangire.",
+      "tip": "Ne roule jamais de nuit hors des villes : France Diplomatie le déconseille formellement, entre routes sans éclairage et animaux sur la chaussée.",
       "photo": {
         "src": "/images/destinations/tanzanie/ngorongoro-tarangire.jpg",
         "alt": "Le fond verdoyant du cratère du Ngorongoro et ses parois",
@@ -238,6 +263,7 @@
     },
     {
       "slug": "kilimandjaro",
+      "index": true,
       "name": "Le Kilimandjaro",
       "nights": "6 à 8 nuits",
       "for": [
@@ -246,33 +272,42 @@
       ],
       "summary": "Le toit de l'Afrique (5 895 m), son sommet enneigé au-dessus des tentes et des pentes rocheuses. Pas besoin de technique d'alpinisme, mais ne te méprends pas : c'est exigeant.",
       "story": [
-        "Le toit de l'Afrique culmine à 5 895 m, son sommet enneigé au-dessus des tentes et des pentes rocheuses. Pas besoin de technique d'alpinisme, mais ne te méprends pas : c'est exigeant. Tout commence à Moshi, la ville de départ, entourée de ses plantations de café.",
-        "Pour monter, deux voies. La voie Machame offre des paysages qui changent à chaque étape, sur 6 à 7 jours. La voie Lemosho est plus longue, mais avec une meilleure acclimatation pour monter sereinement. Au bout, le sommet Uhuru Peak, qu'on atteint au lever du soleil, le monde à ses pieds. Le moment de ta vie, peut-être."
+        "Le toit de l'Afrique, à 5 895 mètres, ne demande pas de technique d'alpinisme, mais ne te méprends pas : c'est exigeant. La voie Machame se fait en 6 à 7 jours, avec une journée qui monte jusqu'à la Lava Tower, et les programmes trop rapides augmentent le risque de mal des montagnes. La voie Lemosho demande entre 6 et 8 jours, et peut se prolonger par la brèche ouest, plus isolée, qui évite la montée nocturne finale.",
+        "La voie Marangu, la plus facile, offre des nuits en refuges partagés et traverse la Selle, ce désert d'altitude entre le Mawenzi et le Kibo. Au bout de l'effort, Uhuru Peak, le point culminant, se dresse sur le rebord du cratère du Kibo. Son nom veut dire « pic de la Liberté » en swahili.",
+        "Avant de partir, Moshi, capitale de la région, t'attend au pied de la montagne. Le café, introduit en 1893 par des missionnaires, pousse plus haut sur les pentes, chez les petits producteurs chagga. À l'est, le lac Chala occupe un cratère à cheval sur la frontière kényane : des crocodiles y vivent, alors pas de baignade."
       ],
-      "sleep": "En refuge ou sous tente selon la voie.",
+      "sleep": "En refuge sur la voie Marangu, sous tente sur la plupart des autres voies, qui n'ont pas d'abri permanent.",
       "see": [
         {
           "name": "La voie Machame",
-          "note": "Des paysages qui changent à chaque étape, sur 6 à 7 jours."
+          "note": "Elle se fait en 6 à 7 jours, avec une journée qui monte jusqu'à la Lava Tower. Les programmes trop rapides augmentent le risque de mal des montagnes."
         },
         {
           "name": "La voie Lemosho",
-          "note": "Plus longue, mais avec une meilleure acclimatation pour monter sereinement."
+          "note": "Entre 6 et 8 jours. On peut la prolonger par la brèche ouest (Western Breach), plus isolée, qui évite la montée nocturne finale."
+        },
+        {
+          "name": "La voie Marangu",
+          "note": "La voie la plus facile, avec des nuits en refuges partagés. Elle traverse la Selle, un désert d'altitude entre le Mawenzi et le Kibo."
         },
         {
           "name": "Le sommet Uhuru Peak",
-          "note": "On l'atteint au lever du soleil, le monde à ses pieds. Le moment de ta vie, peut-être."
+          "note": "Le point culminant, sur le rebord du cratère du Kibo, à 5 895 m. Son nom veut dire « pic de la Liberté » en swahili."
         }
       ],
       "hidden": [
         {
           "name": "Moshi",
-          "note": "La ville de départ, entourée de ses plantations de café."
+          "note": "La capitale de la région, au pied de la montagne. Le café, introduit en 1893 par des missionnaires, pousse plus haut sur les pentes, chez les petits producteurs chagga."
+        },
+        {
+          "name": "Le lac Chala",
+          "note": "Un lac de cratère à cheval sur la frontière kényane, à l'est du Kilimandjaro. Des crocodiles y vivent : la baignade y est dangereuse."
         }
       ],
       "eat": "Les repas des cuisiniers d'expédition, précieux après chaque journée de marche.",
-      "getAround": "Ascension obligatoirement encadrée par une agence et un guide agréés.",
-      "tip": "Choisis un itinéraire de 7 jours ou plus, pour limiter le risque de mal des montagnes.",
+      "getAround": "Ascension obligatoirement encadrée par des guides agréés, sur les voies officielles. Le siège du parc est à Marangu, près de Moshi.",
+      "tip": "Choisis un itinéraire long pour t'acclimater, et une assurance qui couvre le secours en montagne : sur place, l'évacuation rapide est difficile.",
       "photo": {
         "src": "/images/destinations/tanzanie/kilimandjaro.jpg",
         "alt": "Des tentes de trekkeurs sur les pentes rocheuses, sous le sommet enneigé du Kilimandjaro",
@@ -285,6 +320,7 @@
     },
     {
       "slug": "zanzibar",
+      "index": true,
       "name": "Zanzibar",
       "nights": "4 nuits",
       "for": [
@@ -293,33 +329,42 @@
       ],
       "summary": "Une île swahilie aux plages blanches et aux palmiers, qui embaume les épices, avec la vieille ville de Stone Town en prime. La touche douce pour terminer ton voyage.",
       "story": [
-        "Plages blanches, palmiers et parfum d'épices : l'île swahilie est la touche douce pour terminer ton voyage. Stone Town, classée à l'Unesco, est un dédale de ruelles et de portes sculptées où l'on se perd volontiers. Dans une ferme aux épices, girofle, vanille et cannelle : ferme les yeux et respire.",
-        "Dans la forêt de Jozani, observe dans les arbres les colobes roux, qu'on ne trouve qu'ici. Puis, masque sur le nez, file vers Mnemba pour du snorkeling dans les eaux claires d'un atoll protégé."
+        "Plages blanches, palmiers et parfum d'épices, avec la vieille ville de Stone Town en prime : la touche douce pour finir le voyage. Stone Town, classée à l'Unesco en 2000, est l'ancienne capitale du sultanat, où se mêlent influences arabes, perses, indiennes et européennes. Prends le temps d'admirer ses portes de bois sculptées. Sur le front de mer, le Vieux Fort, plus ancien bâtiment de la ville, accueille spectacles et festivals, et les jardins de Forodhani s'animent le soir autour d'un marché de rue.",
+        "Surnommé localement les îles aux épices, l'archipel a fait fortune avec le clou de girofle, introduit par les sultans omanais, et les plantations d'épices font toujours partie de l'île. Dans la forêt de Jozani, seul parc national de Zanzibar, guette le colobe roux de Zanzibar, un singe qui n'existe que sur l'archipel.",
+        "Pour souffler, mets le cap sur Mnemba, îlot privé au large de la côte nord-est : impossible d'y accoster, mais son récif protégé se découvre en plongée, entre coraux, tortues et dauphins. Plus près de Stone Town, l'île de Changuu, l'ancienne Prison Island devenue station de quarantaine, abrite des tortues géantes d'Aldabra, offertes à l'origine par le gouverneur des Seychelles."
       ],
-      "sleep": "À Stone Town, puis sur la côte nord ou est, les pieds dans le sable.",
+      "sleep": "À Stone Town, puis sur la côte nord, autour de Nungwi, ou sur la côte est. Préfère un hôtel sécurisé à une villa isolée.",
       "see": [
         {
           "name": "Stone Town",
-          "note": "Classée à l'Unesco, un dédale de ruelles et de portes sculptées où l'on se perd volontiers."
+          "note": "Classée à l'Unesco en 2000, l'ancienne capitale du sultanat mêle influences arabes, perses, indiennes et européennes. Admire ses portes de bois sculptées."
         },
         {
-          "name": "Une ferme aux épices",
-          "note": "Girofle, vanille, cannelle : ferme les yeux et respire."
+          "name": "Les plantations d'épices",
+          "note": "Surnommé localement les îles aux épices, l'archipel a fait fortune avec le clou de girofle, introduit par les sultans omanais. Les épices y sont toujours cultivées."
         },
         {
           "name": "La forêt de Jozani",
-          "note": "Les colobes roux, qu'on ne trouve qu'ici, à observer dans les arbres."
+          "note": "Le seul parc national de Zanzibar. On y observe le colobe roux de Zanzibar, un singe qui n'existe que sur l'archipel."
+        },
+        {
+          "name": "Le Vieux Fort et les jardins de Forodhani",
+          "note": "Le Vieux Fort, plus ancien bâtiment de Stone Town, accueille spectacles et festivals. En face, les jardins de Forodhani s'animent le soir autour d'un marché de rue."
         }
       ],
       "hidden": [
         {
           "name": "Mnemba",
-          "note": "Du snorkeling dans les eaux claires d'un atoll protégé."
+          "note": "Un îlot privé au large de la côte nord-est, entouré d'un récif protégé. On y plonge parmi les coraux, avec tortues et dauphins, sans pouvoir accoster."
+        },
+        {
+          "name": "L'île de Changuu (Prison Island)",
+          "note": "Au large de Stone Town, une ancienne station de quarantaine qui abrite des tortues géantes d'Aldabra, offertes à l'origine par le gouverneur des Seychelles."
         }
       ],
-      "eat": "La pizza de Zanzibar au marché de Forodhani et les poissons au coco.",
-      "getAround": "Ferry ou vol depuis Dar es Salam ou Arusha, puis taxi.",
-      "tip": "La nuit, ferme bien ta chambre et ne laisse rien de valeur en vue.",
+      "eat": "Au marché du soir de Forodhani, fruits de mer grillés, samoussas, manioc et patates douces. Goûte aussi le pilau, riz aux épices, à la noix de coco et aux noix.",
+      "getAround": "Ferry depuis Dar es Salam, ou vol jusqu'à l'aéroport de Zanzibar, au sud de la ville. Puis taxi officiel, à plaque blanche : les VTC n'y fonctionnent pas.",
+      "tip": "La nuit, ferme bien portes et fenêtres et ne laisse rien de valeur en vue. Des agressions visent Stone Town, Nungwi, Paje et Jambiani.",
       "photo": {
         "src": "/images/destinations/tanzanie/zanzibar.jpg",
         "alt": "Une mosquée blanche à coupoles entre les palmiers, à Stone Town",

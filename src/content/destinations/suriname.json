@@ -23,7 +23,7 @@
   },
   "summary": "Le Suriname, c'est Paramaribo et son centre historique en bois, les plantations de Commewijne et la forêt de l'intérieur. Pars de février à avril ou d'août à novembre, pendant ses saisons sèches. Pense à payer le droit d'entrée touristique avant le départ : on te le demandera à l'embarquement. Le pays est en vigilance renforcée.",
   "intro": [
-    "Le Suriname, c'est Paramaribo et son centre historique tout en bois, classé à l'Unesco, où maisons coloniales et marchés s'alignent au bord du fleuve. Ce sont aussi les anciennes plantations de Commewijne, sous les palmiers, puis la grande forêt de l'intérieur. Un pays qui mêle cultures créole, indienne, javanaise, marronne et amérindienne.",
+    "Le Suriname, c'est Paramaribo et son centre historique tout en bois, classé à l'Unesco, où maisons coloniales et marchés s'alignent au bord du fleuve. Ce sont aussi les anciennes plantations de Commewijne, au bord du fleuve, puis la grande forêt de l'intérieur. Un pays qui mêle cultures créole, indienne, javanaise, marronne et amérindienne.",
     "Pars pendant les saisons sèches, de février à avril ou d'août à novembre. Côté papiers, prévois un droit d'entrée touristique à payer avant le voyage, en ligne ou au consulat du Suriname à Cayenne ou à Saint-Laurent-du-Maroni : la compagnie aérienne le contrôle à l'embarquement. Le pays est en vigilance renforcée. La délinquance urbaine, à Paramaribo et à Albina, demande de la vigilance, et mieux vaut ne pas prendre la route de nuit en dehors des villes.",
     "Compte 8 jours pour un premier voyage : trois à Paramaribo pour le centre historique, deux à Commewijne pour les plantations, puis trois dans l'intérieur, en lodge, au cœur de la forêt. Ce guide te donne ces deux étapes en détail, avec tout le pratique pour circuler en taxi, en bus, en bateau ou en petit avion."
   ],
@@ -145,6 +145,7 @@
   "cities": [
     {
       "slug": "paramaribo",
+      "index": true,
       "name": "Paramaribo",
       "nights": "3 nuits",
       "for": [
@@ -153,33 +154,42 @@
       ],
       "summary": "Une capitale au centre historique tout en bois, classé à l'Unesco, où maisons coloniales et marchés s'alignent au bord du fleuve. Le point de départ naturel de ton voyage.",
       "story": [
-        "Le point de départ naturel de ton voyage, c'est cette capitale au centre historique tout en bois, classé à l'Unesco. Commence par la cathédrale Saint-Pierre-et-Paul, l'une des plus grandes constructions en bois des Amériques : lève les yeux vers sa nef, tout en chaleur et en lumière.",
-        "Rejoins ensuite le Waterkant, le front de fleuve, où maisons coloniales et marchés animés s'arpentent au fil de l'eau. Au bord du fleuve Suriname, le fort Zeelandia veille toujours. Et sur Keizerstraat, une mosquée et une synagogue voisines se tiennent côte à côte : tout un symbole de vivre-ensemble."
+        "Le centre historique de Paramaribo, classé à l'Unesco, aligne ses maisons coloniales en bois au bord du fleuve : c'est le point de départ naturel du voyage. Commence par la cathédrale Saint-Pierre-et-Paul, consacrée en 1885 et présentée comme la plus grande construction en bois de l'hémisphère occidental. À l'intérieur, tout est en cèdre du Suriname laissé brut : lève les yeux vers la nef.",
+        "Rejoins ensuite le fort Zeelandia, repris par les Hollandais en 1667, qui abrite le musée du Suriname : archéologie, mobilier colonial, textiles et photos anciennes. Tout près, le Waterkant, la plus ancienne rue de la ville, déroule le long du fleuve ses maisons de bois blanches à galeries, ses terrasses et ses étals, jusqu'au marché central. À l'autre bout, le palais présidentiel, bel exemple d'architecture coloniale hollandaise, fait face à la place de l'Indépendance, où siègent l'Assemblée nationale et le ministère des Finances.",
+        "Pour souffler, passe derrière le palais : le Palmentuin, jardin de palmiers royaux ouvert au public dès 1685, abrite des oiseaux tropicaux et une troupe de singes capucins. Puis file sur Keizerstraat, où une mosquée et la synagogue Neveh Shalom se tiennent côte à côte. Achevée en 1842, la synagogue garde un petit musée sur l'histoire des Juifs du Suriname."
       ],
-      "sleep": "Dans le centre historique, pour tout découvrir à pied.",
+      "sleep": "Dans le centre historique classé, pour tout faire à pied. Évite les guest-houses bon marché : France Diplomatie y signale des cambriolages fréquents.",
       "see": [
         {
           "name": "La cathédrale Saint-Pierre-et-Paul",
-          "note": "L'une des plus grandes constructions en bois des Amériques. Lève les yeux vers sa nef, tout en chaleur et en lumière."
+          "note": "La plus grande construction en bois de l'hémisphère occidental, consacrée en 1885. À l'intérieur, tout est en cèdre du Suriname laissé brut : lève les yeux vers la nef."
         },
         {
           "name": "Le fort Zeelandia",
-          "note": "Il veille toujours au bord du fleuve Suriname."
+          "note": "Repris par les Hollandais en 1667, au cœur de la ville historique. Il abrite le musée du Suriname : archéologie, mobilier colonial, textiles et photos anciennes."
         },
         {
-          "name": "Le front de fleuve (Waterkant)",
-          "note": "Des maisons coloniales et des marchés animés, à arpenter au fil de l'eau."
+          "name": "Le Waterkant",
+          "note": "La plus ancienne rue de la ville, au bord du fleuve Suriname : maisons de bois blanches à galeries, terrasses, étals de nourriture et, au bout, le marché central."
+        },
+        {
+          "name": "Le palais présidentiel et la place de l'Indépendance",
+          "note": "Un bel exemple d'architecture coloniale hollandaise, face à la place de l'Indépendance, où se trouvent aussi l'Assemblée nationale et le ministère des Finances."
         }
       ],
       "hidden": [
         {
-          "name": "La mosquée et la synagogue voisines",
-          "note": "Côte à côte, sur Keizerstraat. Tout un symbole de vivre-ensemble."
+          "name": "La mosquée et la synagogue de Keizerstraat",
+          "note": "Côte à côte sur Keizerstraat. La synagogue Neveh Shalom, achevée en 1842, abrite un petit musée sur l'histoire des Juifs du Suriname."
+        },
+        {
+          "name": "Le Palmentuin",
+          "note": "Le jardin de palmiers royaux, derrière le palais présidentiel, ouvert au public dès 1685. Des oiseaux tropicaux et une troupe de singes capucins y vivent."
         }
       ],
-      "eat": "Le roti, le pom et les plats créoles, indiens et javanais : toute une mosaïque de saveurs.",
-      "getAround": "À pied et en taxi.",
-      "tip": "En ville, garde peu d'objets de valeur sur toi.",
+      "eat": "Le roti, garni de curry de poulet, le pom, plat de fête d'origine créole, le moksi-alesi, riz mêlé de viande salée, de crevettes ou de poisson, et le nasi goreng javanais.",
+      "getAround": "À pied dans le centre historique, en taxi pour le reste. Le pont Jules Wijdenbosch relie la ville à Meerzorg et à Commewijne, sur l'autre rive du fleuve.",
+      "tip": "Les agressions sont fréquentes, parfois en plein jour dans la zone touristique : garde peu d'objets de valeur et sois prudent en sortant d'un distributeur.",
       "photo": {
         "src": "/images/destinations/suriname/paramaribo.jpg",
         "alt": "La nef en bois de la cathédrale Saint-Pierre-et-Paul, à Paramaribo",
@@ -192,41 +202,51 @@
     },
     {
       "slug": "commewijne",
+      "index": true,
       "name": "Commewijne et l'intérieur",
       "nights": "3 à 4 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "D'anciennes plantations sous les palmiers au bord du fleuve, puis la grande forêt de l'intérieur. Le Suriname côté nature, pour respirer après la capitale.",
+      "summary": "D'anciennes plantations au bord du fleuve Commewijne, puis la grande forêt de l'intérieur. Le Suriname côté nature, pour respirer après la capitale.",
       "story": [
-        "Après la capitale, place au Suriname côté nature, pour respirer. Les anciennes plantations de Commewijne, au bord du fleuve, se parcourent à vélo ou en bateau, entre vieux bâtiments et palmiers. Depuis le bateau, guette au confluent les silhouettes des dauphins du fleuve.",
-        "Vient ensuite la grande forêt de l'intérieur, à vivre en immersion dans un lodge, avec un opérateur, au plus près de la forêt. Plus discret, Brownsberg est un parc naturel perché sur un plateau, avec le lac de Brokopondo à ses pieds."
+        "De l'autre côté du fleuve, le Suriname change de visage : d'anciennes plantations au bord du Commewijne, puis la grande forêt de l'intérieur, pour respirer après la capitale. Au XVIIIe siècle, le district était le cœur des plantations de la colonie. Frederiksdorp, classée monument en 2004, s'étend aujourd'hui au bord de la rivière, entre plages et mangroves.",
+        "Au confluent du Suriname et du Commewijne, le fort Nieuw-Amsterdam a été bâti pour protéger la colonie. Devenu musée en plein air, il a servi de prison jusqu'en 1967 et garde un bateau-phare à quai. Au sud de Meerzorg, le parc naturel de Peperpot occupe une ancienne plantation de café, l'une des plus anciennes du pays, où vivent beaucoup d'oiseaux et d'animaux. Bien plus loin, la réserve naturelle du Centre-Suriname protège une forêt tropicale intacte, classée à l'Unesco, qu'on découvre seulement avec des guides locaux spécialisés.",
+        "Hors des sentiers battus, le Brownsberg domine le lac de Brokopondo : singes hurleurs, toucans et sentiers vers des cascades, mais une piste d'accès dangereuse, alors vérifie bien le véhicule. Et à Braamspunt, qu'on ne rejoint qu'en bateau, les tortues luths et les tortues vertes viennent pondre sur la plage."
       ],
-      "sleep": "En lodge, au cœur de la nature.",
+      "sleep": "En lodge dans l'intérieur. Au Brownsberg, des hébergements sont installés près du sommet.",
       "see": [
         {
           "name": "Les plantations de Commewijne",
-          "note": "À parcourir à vélo ou en bateau, entre vieux bâtiments et palmiers."
+          "note": "Au XVIIIe siècle, le district était le cœur des plantations. Frederiksdorp, classée monument en 2004, s'étend au bord du Commewijne, entre plages et mangroves."
         },
         {
-          "name": "Les dauphins du fleuve",
-          "note": "Guette leurs silhouettes au confluent, depuis le bateau."
+          "name": "Le fort Nieuw-Amsterdam",
+          "note": "Bâti au confluent du Suriname et du Commewijne pour protéger la colonie, devenu musée en plein air. Il a servi de prison jusqu'en 1967 et garde un bateau-phare à quai."
+        },
+        {
+          "name": "Le parc naturel de Peperpot",
+          "note": "Une ancienne plantation de café au sud de Meerzorg, l'une des plus anciennes du pays, devenue parc naturel en 2009. Beaucoup d'oiseaux et d'animaux y vivent."
         },
         {
           "name": "La forêt de l'intérieur",
-          "note": "Une immersion en lodge, avec un opérateur, au plus près de la forêt."
+          "note": "La réserve naturelle du Centre-Suriname protège une forêt tropicale intacte, classée à l'Unesco en 2000. On n'y va qu'avec des guides locaux spécialisés."
         }
       ],
       "hidden": [
         {
           "name": "Brownsberg",
-          "note": "Un parc naturel perché sur un plateau, avec le lac de Brokopondo à ses pieds."
+          "note": "Un parc naturel autour d'un sommet qui domine le lac de Brokopondo : singes hurleurs, toucans, sentiers vers des cascades. La piste d'accès est dangereuse : vérifie le véhicule."
+        },
+        {
+          "name": "La réserve de Braamspunt",
+          "note": "Une plage de ponte importante pour les tortues luths et les tortues vertes, dans le secteur de Johan & Margaretha, qu'on ne rejoint qu'en bateau."
         }
       ],
       "eat": "Les repas en lodge.",
-      "getAround": "Bateau et vélo ; vols ou pistes pour l'intérieur.",
-      "tip": "Pour l'intérieur, passe par un opérateur local et demande un avis médical avant de partir (paludisme).",
+      "getAround": "Par le pont Jules Wijdenbosch depuis Paramaribo, en bateau pour Braamspunt. Pour l'intérieur, petits avions depuis l'aérodrome de Zorg en Hoop, ou pistes.",
+      "tip": "Pour l'intérieur, pars avec des guides locaux spécialisés et dis à un proche où tu vas. Demande aussi un avis médical avant le départ (paludisme).",
       "photo": {
         "src": "/images/destinations/suriname/commewijne.jpg",
         "alt": "Les bâtiments de l'ancienne plantation Peperpot sous les palmiers, à Commewijne",
