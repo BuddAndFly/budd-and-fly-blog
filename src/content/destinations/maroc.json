@@ -23,7 +23,7 @@
   },
   "summary": "Le Maroc est au top au printemps (mars à mai) et à l'automne (octobre-novembre). Attention, la carte d'identité ne suffit plus : il te faut un passeport valide pendant tout le séjour. En dix jours, Marrakech, le désert et Fès forment le grand classique, et si tu veux une touche de bord de mer, ajoute Essaouira.",
   "intro": [
-    "Le Maroc, c'est un pays où tu passes des souks de Marrakech aux grandes dunes de l'erg Chebbi, puis aux 9 000 ruelles de la médina de Fès. Le soir, la place Jemaa el-Fna s'embrase de conteurs et de musiciens. Dans le désert, tu dors en bivouac sous un ciel criblé d'étoiles. Et quand tu as besoin d'air, il y a l'Atlantique à Essaouira, avec ses barques colorées, ou les sentiers du Haut Atlas autour d'Imlil.",
+    "Le Maroc, c'est un pays où tu passes des souks de Marrakech aux grandes dunes de l'erg Chebbi, puis à la médina de Fès, l'une des plus grandes zones piétonnes du monde. Le soir, la place Jemaa el-Fna s'embrase de conteurs et de musiciens. Dans le désert, tu dors en bivouac sous un ciel criblé d'étoiles. Et quand tu as besoin d'air, il y a l'Atlantique à Essaouira, avec ses barques colorées, ou les sentiers du Haut Atlas autour d'Imlil.",
     "Le pays est au top au printemps, de mars à mai, et à l'automne, en octobre et novembre. En juillet et août, l'intérieur et le désert sont brûlants : préfère alors la côte. Attention, la carte d'identité ne suffit plus : il te faut un passeport valide pendant tout le séjour, et pas de visa pour moins de 90 jours. Le Maroc est un pays sûr pour voyager, mais exposé à la menace terroriste et aux vols, et la frontière avec la Mauritanie est formellement déconseillée.",
     "En dix jours, Marrakech, le désert et Fès forment le grand classique. Une semaine suffit pour Marrakech et une nuit à Merzouga, et avec deux semaines tu ajoutes Essaouira et Chefchaouen. Dans ce guide, tu trouves dix étapes, des villes impériales à la côte en passant par la montagne, avec les lieux à voir, les coins plus calmes et tout le pratique pour t'organiser."
   ],
@@ -212,40 +212,50 @@
     },
     {
       "slug": "desert",
+      "index": true,
       "name": "Le désert (Merzouga)",
       "nights": "1 à 2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Les grandes dunes de l'erg Chebbi qui rougissent au couchant, puis une nuit de bivouac sous un ciel criblé d'étoiles. Pour beaucoup, c'est le moment fort du voyage.",
+      "summary": "Les grandes dunes de l'erg Chebbi, qui commencent au village de Merzouga, puis une nuit de bivouac sous les étoiles. Une longue route depuis Marrakech ou Fès, ponctuée de gorges et de ksour de terre.",
       "story": [
-        "Pour beaucoup, c'est le moment fort du voyage. Depuis Marrakech, la route devient elle-même une balade : Aït-Ben-Haddou, ksar de terre classé à l'Unesco sur la route de Ouarzazate, semble sorti d'un autre temps. Plus loin, la vallée du Dadès et les gorges du Todra déroulent leurs paysages.",
-        "Puis viennent les grandes dunes de l'erg Chebbi, qui rougissent au couchant. À dos de dromadaire ou à pied, tu regardes le soleil glisser derrière les crêtes de sable. Magique. La nuit se passe en bivouac, sous un ciel criblé d'étoiles. Pour un désert rien qu'à toi, il existe l'erg Chigaga, plus isolé et plus sauvage que Merzouga. On le rejoint en 4x4 depuis Mhamid."
+        "Ici, tout commence au bord du sable. Les dunes de l'erg Chebbi, parmi les plus hautes du Maroc, démarrent juste derrière le village de Merzouga. Le soir venu, à dos de dromadaire ou à pied, monte sur une crête et regarde le coucher de soleil sur les dunes, quand la lumière glisse derrière le sable. Puis la nuit de bivouac, sous les étoiles.",
+        "La route fait partie du voyage. Depuis Marrakech, elle passe par Aït-Ben-Haddou, un ksar entièrement bâti en pisé et classé à l'Unesco, où Lawrence d'Arabie et Gladiator ont été tournés. Elle file ensuite vers la vallée du Dadès et ses gorges, dont la route grimpe en lacets, puis vers les gorges du Todra, aux parois prisées des grimpeurs. Tout près des dunes, Rissani, ancienne étape des caravanes, tient son grand souk le mardi, le jeudi et le dimanche, et garde le mausolée de Moulay Ali Cherif, ancêtre des sultans alaouites.",
+        "Aux portes de Rissani, les ruines de Sijilmassa sont tout ce qui reste d'une cité fondée au VIIIe siècle, grande étape du commerce à travers le Sahara. Et si tu veux un désert plus sauvage, vise l'erg Chigaga, l'autre grand erg du pays, moins fréquenté que l'erg Chebbi. Il se trouve à une cinquantaine de kilomètres de M'Hamid El Ghizlane, et on ne l'atteint qu'en 4x4, à dromadaire ou à pied."
       ],
-      "sleep": "Dans un bivouac au pied des dunes ; choisis-le selon le confort souhaité.",
+      "sleep": "Dans un bivouac au pied des dunes, choisi selon le confort souhaité, ou dans le village de Merzouga, au pied des premières dunes.",
       "see": [
         {
           "name": "Le coucher de soleil sur les dunes",
-          "note": "À dos de dromadaire ou à pied, tu regardes le soleil glisser derrière les crêtes de sable. Magique."
+          "note": "Les dunes de l'erg Chebbi, parmi les plus hautes du Maroc, commencent au village de Merzouga. À dos de dromadaire ou à pied, tu regardes le soleil glisser derrière les crêtes. Magique."
         },
         {
           "name": "La vallée du Dadès et les gorges du Todra",
-          "note": "Sur la route depuis Marrakech, des paysages qui transforment le trajet en balade."
+          "note": "Sur la route depuis Marrakech : les gorges du Dadès, avec leur route en lacets vers M'semrir, puis celles du Todra, aux hautes parois très prisées des grimpeurs."
         },
         {
           "name": "Aït-Ben-Haddou",
-          "note": "Un ksar de terre classé à l'Unesco, sur la route de Ouarzazate, qui semble sorti d'un autre temps."
+          "note": "Un ksar entièrement bâti en pisé, classé à l'Unesco, dans la vallée de l'Ounila près de Ouarzazate. Lawrence d'Arabie et Gladiator y ont été tournés."
+        },
+        {
+          "name": "Rissani",
+          "note": "La ville la plus proche de l'erg Chebbi, ancienne étape des caravanes. Son grand souk s'anime le mardi, le jeudi et le dimanche, et le mausolée de Moulay Ali Cherif, ancêtre des Alaouites, est au sud de la ville."
         }
       ],
       "hidden": [
         {
           "name": "L'erg Chigaga",
-          "note": "Plus isolé et plus sauvage que Merzouga, pour un désert rien qu'à toi. On le rejoint en 4x4 depuis Mhamid."
+          "note": "L'autre grand erg du Maroc, plus sauvage et moins fréquenté que l'erg Chebbi, à une cinquantaine de kilomètres de M'Hamid El Ghizlane. On ne l'atteint qu'en 4x4, à dromadaire ou à pied."
+        },
+        {
+          "name": "Les ruines de Sijilmassa",
+          "note": "Aux portes de Rissani, ce qui reste de la cité fondée au VIIIe siècle, grande étape du commerce transsaharien. Il n'en subsiste que des ruines modestes."
         }
       ],
-      "eat": "La « pizza berbère » (medfouna), un pain farci cuit dans le sable.",
-      "getAround": "Excursion organisée depuis Marrakech ou Fès (2 à 3 jours), ou voiture de location.",
+      "eat": "La medfouna, ou « pizza berbère », un pain farci cuit sous le sable, dont Rissani a fait sa spécialité.",
+      "getAround": "Excursion organisée de plusieurs jours depuis Marrakech ou Fès, ou voiture de location : la route est longue. Des bus desservent aussi Merzouga.",
       "tip": "De novembre à février, les nuits sont très froides. Prends une vraie veste chaude, pas un petit gilet.",
       "photo": {
         "src": "/images/destinations/maroc/desert.jpg",
@@ -259,40 +269,50 @@
     },
     {
       "slug": "fes",
+      "index": true,
       "name": "Fès",
       "nights": "2 à 3 nuits",
       "for": [
         "technofluenceur",
         "souvenirs"
       ],
-      "summary": "La plus ancienne des villes impériales, avec sa médina médiévale, l'une des plus grandes zones piétonnes du monde, où artisans et parfums se disputent chaque ruelle. Ici, on avance à pied et on ouvre grand les yeux.",
+      "summary": "Fondée à la fin du VIIIe siècle, la plus ancienne des villes impériales garde une médina qui compte parmi les plus grandes zones piétonnes du monde. Ici, on avance à pied, entre médersas, souks et tanneries.",
       "story": [
-        "La plus ancienne des villes impériales se découvre à pied, les yeux grands ouverts. Sa médina médiévale, Fès el-Bali, est l'une des plus grandes zones piétonnes du monde : un labyrinthe de 9 000 ruelles où artisans et parfums se disputent chaque passage, et où chaque détour réserve une surprise. La première fois, un guide officiel n'est pas de trop.",
-        "Aux tanneries Chouara, les cuves de teinture forment une palette géante, que l'on admire depuis les terrasses des boutiques de cuir. À la médersa Bou Inania, bois sculpté, zellige et stuc d'une finesse incroyable composent un écrin de détails. Pour une journée bien remplie hors de la ville, pars vers Meknès et Volubilis : une autre ville impériale et des ruines romaines."
+        "Pas une voiture dans la vieille ville : à Fès, tout se fait à pied. Entre dans la médina de Fès el-Bali par Bab Boujeloud, sa grande porte ouest, puis laisse-toi porter par la Talaa Kebira, longue rue bordée de souks. Fès el-Bali et Fès el-Jdid sont classées ensemble à l'Unesco, et la plus ancienne des villes impériales se lit à chaque coin de rue.",
+        "Sur ta route, pousse la porte de la médersa Bou Inania, bâtie au XIVe siècle par le sultan Abou Inan : stuc sculpté, zellige et bois de cèdre, avec une salle de prière que tu vois depuis la cour. Près de la Quaraouiyine, la médersa Al-Attarine doit son nom au marché aux épices et aux parfums voisin, et ses décors intérieurs sont d'une grande richesse. Plus loin, les tanneries Chouara alignent leurs cuves de pierre pleines de teintures et de liquides blancs, au cœur de la vieille ville.",
+        "En fin de journée, monte aux tombeaux mérinides, des mausolées en ruine sur la colline au nord de Fès el-Bali : le site est un belvédère réputé sur toute la vieille ville, surtout au coucher du soleil. Garde une journée pour Meknès, la ville impériale de Moulay Ismaïl et sa célèbre porte Bab Mansour, et pour Volubilis, cité antique classée à l'Unesco qui garde des mosaïques en place."
       ],
       "sleep": "Dans un riad de Fès el-Bali, la vieille médina.",
       "see": [
         {
           "name": "La médina de Fès el-Bali",
-          "note": "Un labyrinthe de 9 000 ruelles où chaque détour réserve une surprise. La première fois, un guide officiel n'est pas de trop."
+          "note": "La vieille ville sans voitures, classée à l'Unesco avec Fès el-Jdid. Entre par Bab Boujeloud, puis suis la Talaa Kebira, longue rue bordée de souks. La première fois, un guide officiel n'est pas de trop."
         },
         {
           "name": "Les tanneries Chouara",
-          "note": "Les cuves de teinture forment une palette géante, à admirer depuis les terrasses des boutiques de cuir."
+          "note": "Au cœur de Fès el-Bali, près de la médersa Seffarine, de nombreuses cuves de pierre remplies de teintures et de liquides blancs, où l'on travaille les peaux."
         },
         {
           "name": "La médersa Bou Inania",
-          "note": "Bois sculpté, zellige et stuc d'une finesse incroyable : un écrin de détails."
+          "note": "Bâtie au XIVe siècle par le sultan mérinide Abou Inan : stuc sculpté, zellige et bois de cèdre. La salle de prière reste fermée aux non-musulmans, mais se voit depuis la cour."
+        },
+        {
+          "name": "La médersa Al-Attarine",
+          "note": "Une médersa mérinide du XIVe siècle, près de la mosquée Al Quaraouiyine et du marché aux épices et aux parfums qui lui a donné son nom. Ses décors intérieurs sont d'une grande richesse."
         }
       ],
       "hidden": [
         {
           "name": "Meknès et Volubilis",
-          "note": "Une autre ville impériale et des ruines romaines, le tout en une seule journée bien remplie."
+          "note": "Meknès, ville impériale de Moulay Ismaïl, et sa célèbre porte Bab Mansour. Tout près, Volubilis, cité antique classée à l'Unesco, garde des mosaïques encore en place."
+        },
+        {
+          "name": "Les tombeaux mérinides",
+          "note": "Sur la colline au nord de Fès el-Bali, des mausolées en ruine du XIVe siècle. Le site est un belvédère réputé sur toute la vieille ville, surtout au coucher du soleil."
         }
       ],
-      "eat": "La pastilla, un feuilleté sucré-salé, spécialité de la ville.",
-      "getAround": "À pied dans la médina, taxis pour les autres quartiers. Train vers Rabat, Casablanca et Marrakech.",
+      "eat": "La pastilla, un feuilleté sucré-salé parfumé à la cannelle. Dans la cuisine fassie, elle se sert aussi en dessert.",
+      "getAround": "À pied dans la médina, taxis pour les autres quartiers. Train vers Rabat, Casablanca et Tanger, et l'aéroport de Fès-Saïs au sud de la ville.",
       "tip": "Prends un guide officiel (avec badge) à l'office de tourisme ou par ton riad, plutôt qu'un rabatteur dans la rue.",
       "photo": {
         "src": "/images/destinations/maroc/fes.jpg",
@@ -306,36 +326,51 @@
     },
     {
       "slug": "chefchaouen",
+      "index": true,
       "name": "Chefchaouen",
       "nights": "1 à 2 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Le village bleu du Rif, calme et photogénique, blotti au pied des montagnes. Une pause douce après l'agitation des grandes villes, et ton appareil photo va adorer.",
+      "summary": "La ville bleue du Rif, fondée en 1471 au pied des montagnes, avec ses façades teintes de bleu et de blanc. Une pause douce après les grandes villes, et une porte vers les sentiers du parc de Talassemtane.",
       "story": [
-        "Après l'agitation des grandes villes, le village bleu du Rif offre une pause douce, blotti au pied des montagnes. Calme et photogénique, il se savoure en parcourant sans but les ruelles peintes en bleu de sa médina, au gré de tes envies. Ton appareil photo va adorer.",
-        "En fin de journée, une courte montée te mène à la mosquée espagnole, avec la ville bleue au coucher du soleil en récompense. Et si tu as envie de marcher, le parc national de Talassemtane propose des randos dans la montagne, dont celle du pont de Dieu, près d'Akchour."
+        "Bleu et blanc, du sol jusqu'aux toits : la médina bleue se parcourt sans but, au gré de tes envies, ruelle après ruelle. Au cœur de la ville, la place Outa el-Hammam, place du marché, est bordée par la kasbah, la citadelle de la fin du XVe siècle, et par la grande mosquée, la plus ancienne de Chefchaouen.",
+        "Pour prendre de la hauteur, grimpe jusqu'à la mosquée espagnole, une mosquée désaffectée des années 1920 sur la colline à l'est : c'est devenu un point de vue prisé sur la ville. Au-dessus de Chefchaouen, le parc national de Talassemtane abrite des forêts de sapins du Maroc, une espèce qu'on ne trouve que dans le pays, et des macaques de Barbarie.",
+        "Juste à l'est de la médina, la source de Ras el-Maa alimentait traditionnellement la ville. Et pour une vraie sortie nature, prends la route d'Oued Laou jusqu'à Akchour, à une trentaine de kilomètres, au fond de la vallée de Talembote : des cascades t'y attendent, et le pont de Dieu."
       ],
       "sleep": "Dans la médina, pour profiter de sa quiétude le soir.",
       "see": [
         {
           "name": "La médina bleue",
-          "note": "Des ruelles peintes en bleu, à parcourir sans but, au gré de tes envies."
+          "note": "Des maisons teintes de bleu et de blanc, à parcourir sans but, au gré de tes envies."
+        },
+        {
+          "name": "La place Outa el-Hammam et la kasbah",
+          "note": "La place du marché, au cœur de la médina, bordée par la kasbah, citadelle de la fin du XVe siècle, et par la grande mosquée, la plus ancienne de la ville."
         },
         {
           "name": "La mosquée espagnole",
-          "note": "Une courte montée, et la ville bleue au coucher du soleil en récompense."
+          "note": "Une mosquée désaffectée des années 1920, sur une colline à l'est de la ville. Elle est devenue un point de vue prisé sur Chefchaouen."
         },
         {
           "name": "Le parc national de Talassemtane",
-          "note": "Des randos dans la montagne, dont celle du pont de Dieu, près d'Akchour."
+          "note": "Le parc surplombe la ville : forêts de sapins du Maroc, une espèce endémique, et macaques de Barbarie."
         }
       ],
-      "hidden": [],
-      "eat": "Le fromage de chèvre local et les tajines de montagne.",
-      "getAround": "À pied. Bus depuis Fès et Tanger.",
-      "tip": "On te proposera du haschich. Refuse : la loi marocaine le punit sévèrement.",
+      "hidden": [
+        {
+          "name": "Akchour",
+          "note": "À une trentaine de kilomètres, sur la route d'Oued Laou, au fond de la vallée de Talembote : des cascades et le pont de Dieu."
+        },
+        {
+          "name": "La source de Ras el-Maa",
+          "note": "Juste à l'est de la médina, la source qui alimentait traditionnellement la ville."
+        }
+      ],
+      "eat": "Le jben, un fromage frais de chèvre, spécialité de la région de Chefchaouen.",
+      "getAround": "À pied dans la médina. La ville se rejoint en bus, sur la route entre Tétouan et Ouazzane.",
+      "tip": "La région produit du cannabis, mais la loi marocaine punit la détention de drogue, même en petite quantité, le plus souvent par de la prison ferme.",
       "photo": {
         "src": "/images/destinations/maroc/chefchaouen.jpg",
         "alt": "Une ruelle bleue de Chefchaouen",
@@ -348,41 +383,51 @@
     },
     {
       "slug": "essaouira",
+      "index": true,
       "name": "Essaouira",
       "nights": "2 nuits",
       "for": [
         "souvenirs",
         "avantgardiste"
       ],
-      "summary": "Une médina blanche et bleue, fortifiée au bord de l'Atlantique, où les barques colorées dansent dans le port. Ventée, détendue, plus fraîche que l'intérieur : la pause parfaite.",
+      "summary": "Une médina fortifiée au bord de l'Atlantique, classée à l'Unesco, où les barques colorées dansent dans le port. Ventée, détendue, plus fraîche que l'intérieur : la pause parfaite.",
       "story": [
-        "Ventée, détendue, plus fraîche que l'intérieur : la pause parfaite. Sa médina blanche et bleue est fortifiée au bord de l'Atlantique. Sur les remparts de la Skala, des canons alignés font face à l'océan, qui s'étend à perte de vue. En contrebas, le port de pêche s'agite autour des barques bleues, et le poisson se grille sur place. On adore.",
-        "La plage, avec le vent, se prête plus au kitesurf et aux longues balades qu'à la baignade. Et pour retrouver le calme face aux vagues, file au sud jusqu'à Sidi Kaouki, un village de surfeurs."
+        "Le vent donne le ton, et la ville respire. Tracée au XVIIIe siècle par Théodore Cornut pour le sultan Mohammed ben Abdallah, la médina est classée à l'Unesco, et ses ateliers travaillent encore le bois de thuya. Le long de l'eau, les remparts et la Skala alignent leurs batteries de canons face à l'océan : la skala du port a même servi de décor à Game of Thrones.",
+        "Au port de pêche, les barques bleues et l'agitation des pêcheurs racontent une ville qui vit de la sardine. On adore. Au sud du port s'étire la plage, large et sablée : le vent, fort l'été, en fait un terrain de jeu pour le windsurf et le kitesurf.",
+        "Au large, à quelques centaines de mètres du rivage, les îles Purpuraires forment une réserve d'oiseaux où niche le faucon d'Éléonore, d'avril à octobre. La visite est interdite, alors regarde-les depuis la côte. Plus au sud, Sidi Kaouki, entouré de petits villages berbères, offre une plage exposée aux vagues toute l'année, prisée des windsurfeurs et des kitesurfeurs."
       ],
       "sleep": "Dans la médina, au plus près des remparts.",
       "see": [
         {
           "name": "Les remparts et la Skala",
-          "note": "Des canons alignés face à l'océan, qui s'étend à perte de vue."
+          "note": "Les remparts du port et de la kasbah, avec leurs batteries de canons face à l'océan. La skala du port a servi de décor à Game of Thrones."
         },
         {
           "name": "Le port de pêche",
-          "note": "Les barques bleues, l'agitation des pêcheurs, et le poisson grillé sur place. On adore."
+          "note": "Les barques bleues et l'agitation des pêcheurs, dans un port qui vit surtout de la sardine. On adore."
         },
         {
           "name": "La plage",
-          "note": "Avec le vent, elle se prête plus au kitesurf et aux longues balades qu'à la baignade."
+          "note": "Une large plage de sable au sud du port. Le vent, fort l'été, en fait un spot de windsurf et de kitesurf."
+        },
+        {
+          "name": "La médina",
+          "note": "Tracée au XVIIIe siècle par Théodore Cornut pour le sultan Mohammed ben Abdallah, et classée à l'Unesco. Ses ateliers perpétuent le travail du bois de thuya."
         }
       ],
       "hidden": [
         {
           "name": "Sidi Kaouki",
-          "note": "Un village de surfeurs au sud, pour retrouver le calme face aux vagues."
+          "note": "Au sud d'Essaouira, une plage exposée aux vagues toute l'année, prisée des windsurfeurs et des kitesurfeurs, entourée de petits villages berbères."
+        },
+        {
+          "name": "Les îles Purpuraires",
+          "note": "À quelques centaines de mètres du rivage, une réserve d'oiseaux où niche le faucon d'Éléonore, d'avril à octobre. La visite est interdite : on les regarde depuis la côte."
         }
       ],
-      "eat": "Les poissons et fruits de mer grillés sur le port.",
-      "getAround": "À pied ; bus réguliers depuis Marrakech (environ 3 h).",
-      "tip": "En été, quand Marrakech étouffe, Essaouira garde la tête froide grâce au vent.",
+      "eat": "Le poisson, et surtout la sardine, omniprésents grâce au port, jusque dans le tajine de sardines.",
+      "getAround": "À pied dans la médina. Bus depuis Marrakech, Agadir et Casablanca, et un petit aéroport à quelques kilomètres de la ville.",
+      "tip": "En été, quand Marrakech étouffe, Essaouira garde la tête froide grâce au vent. Pour la baignade, reste très prudent : les courants sont forts.",
       "photo": {
         "src": "/images/destinations/maroc/essaouira.jpg",
         "alt": "Les barques bleues du port d'Essaouira",
@@ -395,6 +440,7 @@
     },
     {
       "slug": "rabat-casablanca",
+      "index": true,
       "name": "Rabat et Casablanca",
       "nights": "2 nuits",
       "for": [
@@ -403,14 +449,15 @@
       ],
       "summary": "Une kasbah face à l'Atlantique, une capitale classée par l'UNESCO et une mosquée posée sur l'océan. Le Maroc côté villes, à une heure de train l'une de l'autre.",
       "story": [
-        "Le Maroc côté villes, à une heure de train l'une de l'autre. À Rabat, capitale classée par l'UNESCO, commence par la kasbah des Oudayas, la partie la plus ancienne, bâtie au XIIe siècle à l'embouchure du Bou Regreg. Elle domine l'océan et l'estuaire. Non loin, la tour Hassan est le minaret inachevé d'une immense mosquée jamais terminée, face au mausolée où reposent Mohammed V et Hassan II.",
-        "À Casablanca, la mosquée Hassan II est bâtie en partie sur la mer, avec un minaret immense. Les non-musulmans peuvent la visiter avec un guide, en tenue couvrante. Et de retour à Rabat, au sud des remparts, le Chellah est un enclos mérinide qui abrite aussi les ruines de la cité romaine de Sala."
+        "Deux villes, une heure de train, et deux visages du Maroc côté Atlantique. À Rabat, capitale classée par l'Unesco, commence par la kasbah des Oudayas, bâtie au XIIe siècle par les Almohades au-dessus de l'embouchure du Bou Regreg : on y entre par la porte Bab Oudaya, et un jardin andalou s'y cache. Plus loin, la tour Hassan, minaret inachevé d'une immense mosquée jamais terminée, fait face au mausolée Mohammed V, où reposent Mohammed V et Hassan II.",
+        "À Casablanca, la mosquée Hassan II, achevée en 1993, est bâtie en partie sur la mer, sous un minaret immense. Les non-musulmans peuvent la visiter avec un guide, en tenue couvrante. Dans le centre, la place Mohammed V, l'ancienne place administrative, est entourée d'édifices néo-mauresques qui mêlent style andalou et Art déco, et l'ancienne église du Sacré-Cœur, néogothique, se visite.",
+        "Hors des grands axes, le Chellah, au sud des remparts de Rabat, est un enclos mérinide qui abrite aussi les ruines de Sala, la cité romaine. Et de l'autre côté du Bou Regreg, Salé déroule sa médina ceinte de remparts, avec sa grande mosquée du XIe siècle et une médersa mérinide."
       ],
       "sleep": "À Rabat, près de la médina ou dans le quartier de l'Agdal, et à Casablanca, près du centre.",
       "see": [
         {
           "name": "La kasbah des Oudayas",
-          "note": "La partie la plus ancienne de Rabat, bâtie au XIIe siècle à l'embouchure du Bou Regreg. Elle domine l'océan et l'estuaire."
+          "note": "Bâtie au XIIe siècle par les Almohades au-dessus de l'embouchure du Bou Regreg. On y entre par la porte Bab Oudaya, et un jardin andalou s'y cache."
         },
         {
           "name": "La tour Hassan et le mausolée Mohammed V",
@@ -418,31 +465,41 @@
         },
         {
           "name": "La mosquée Hassan II",
-          "note": "À Casablanca, une mosquée bâtie en partie sur la mer, au minaret immense. Les non-musulmans peuvent la visiter avec un guide, en tenue couvrante."
+          "note": "À Casablanca, une mosquée achevée en 1993, bâtie en partie sur la mer, au minaret immense. Les non-musulmans peuvent la visiter avec un guide, en tenue couvrante."
+        },
+        {
+          "name": "La place Mohammed V à Casablanca",
+          "note": "L'ancienne place administrative, entourée d'édifices néo-mauresques qui mêlent style andalou et Art déco. Plus loin, l'ancienne église du Sacré-Cœur, néogothique, se visite."
         }
       ],
       "hidden": [
         {
           "name": "Le Chellah",
           "note": "Au sud des remparts de Rabat, un enclos mérinide qui abrite aussi les ruines de la cité romaine de Sala."
+        },
+        {
+          "name": "Salé",
+          "note": "Sur l'autre rive du Bou Regreg, face à Rabat, une médina ceinte de remparts, avec sa grande mosquée du XIe siècle et une médersa mérinide."
         }
       ],
-      "eat": "La pastilla, feuilletée et sucrée-salée, et les poissons et fruits de mer, qu'on trouve au marché central de Casablanca.",
+      "eat": "La pastilla, feuilletée et sucrée-salée, et les poissons et fruits de mer de la côte atlantique.",
       "getAround": "Train entre Rabat et Casablanca, en une heure environ. Tramway à Rabat, qui traverse le Bou Regreg jusqu'à Salé.",
-      "tip": "Pour visiter la mosquée Hassan II, vise les visites guidées, organisées en dehors des heures de prière. Le vendredi, il y en a moins."
+      "tip": "La mosquée Hassan II est l'une des rares du pays ouvertes aux non-musulmans : prévois une tenue couvrante. À Casablanca, garde le minimum sur toi, les vols à l'arraché sont fréquents."
     },
     {
       "slug": "agadir-taghazout",
+      "index": true,
       "name": "Agadir et la côte du Souss (Taghazout)",
       "nights": "3 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Une longue plage, du soleil presque toute l'année et des vagues qui font le bonheur des surfeurs. Agadir est la grande station balnéaire du pays : idéale pour souffler après les médinas.",
+      "summary": "Une plage de plus de dix kilomètres, une corniche face à l'Atlantique et des vagues qui font le bonheur des surfeurs à Taghazout. Agadir, rebâtie après le séisme de 1960, est idéale pour souffler après les médinas.",
       "story": [
-        "Une longue plage, du soleil presque toute l'année et des vagues pour les surfeurs : Agadir est la grande station balnéaire du pays, idéale pour souffler après les médinas. Sa plage s'étire sur plus de dix kilomètres, longée par une corniche où marcher face à l'Atlantique en fin de journée.",
-        "Sur la colline, la kasbah d'Agadir Oufella, bâtie au XVIe siècle, te montre la baie entière. La ville en contrebas a été rasée par le séisme de 1960. Au nord, Taghazout, village de pêcheurs, est connu pour ses vagues qui déroulent vers la droite, et Anchor Point en est le spot le plus célèbre. Pour la nature, descends au sud jusqu'au parc national de Souss-Massa : dunes, plages et zones humides, où niche l'ibis chauve, un oiseau menacé."
+        "Après les médinas, place au grand large. La plage et la corniche d'Agadir s'étirent sur plus de dix kilomètres : une promenade en bord de mer, pour marcher face à l'Atlantique en fin de journée. Sur la colline, la kasbah d'Agadir Oufella, bâtie au XVIe siècle, te montre la baie entière, et la ville en contrebas, rasée par le séisme de 1960 puis rebâtie.",
+        "Garde du temps pour le souk El Had, le grand marché d'Agadir, avec ses milliers de petites boutiques : il ferme le lundi et se remplit surtout le dimanche. Au nord, Taghazout, village de pêcheurs, est connu pour ses vagues qui déroulent vers la droite, et Anchor Point en est le spot le plus célèbre.",
+        "Pour la nature, descends au sud jusqu'au parc national de Souss-Massa : dunes, plages et zones humides, où niche l'ibis chauve, un oiseau menacé. Et entre Agadir et Essaouira, Imsouane, petit port de pêche au fond d'une baie abritée bordée de falaises, offre une longue vague qui convient aux débutants et aux longboards."
       ],
       "sleep": "À Agadir, près de la plage et de la promenade, ou à Taghazout pour le surf.",
       "see": [
@@ -457,20 +514,29 @@
         {
           "name": "Taghazout",
           "note": "Un village de pêcheurs au nord d'Agadir, connu pour ses vagues qui déroulent vers la droite. Anchor Point en est le spot le plus célèbre."
+        },
+        {
+          "name": "Le souk El Had",
+          "note": "Le grand marché d'Agadir, avec des milliers de petites boutiques. Il ferme le lundi et se remplit surtout le dimanche."
         }
       ],
       "hidden": [
         {
           "name": "Le parc national de Souss-Massa",
           "note": "Au sud d'Agadir, des dunes, des plages et des zones humides où niche l'ibis chauve, un oiseau menacé."
+        },
+        {
+          "name": "Imsouane",
+          "note": "Entre Agadir et Essaouira, un petit port de pêche au fond d'une baie abritée bordée de falaises. Sa longue vague, la Baie, convient aux débutants et aux longboards."
         }
       ],
       "eat": "Le poisson du port d'Agadir, grand port de pêche, et l'huile d'argan, produite dans les villages de la côte comme Taghazout.",
       "getAround": "Vol vers l'aéroport d'Agadir-Al Massira, puis taxis ou voiture pour longer la côte jusqu'à Taghazout.",
-      "tip": "Pour le surf, la meilleure saison va de septembre à avril. Garde une matinée pour le souk El Had, le grand marché de la région."
+      "tip": "Pour le surf, les meilleures vagues vont de septembre à avril. Pour la baignade, reste très prudent, même sur les plages surveillées : les courants sont forts."
     },
     {
       "slug": "haut-atlas",
+      "index": true,
       "name": "Le Haut Atlas (Imlil, Toubkal)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -479,8 +545,9 @@
       ],
       "summary": "Des villages berbères accrochés aux pentes, des sentiers muletiers et le Toubkal, point culminant de l'Afrique du Nord. Une échappée en montagne à une cinquantaine de kilomètres de Marrakech, pour une randonnée ou une vraie ascension.",
       "story": [
-        "À une cinquantaine de kilomètres de Marrakech, la montagne change tout : villages berbères accrochés aux pentes, sentiers muletiers et, au-dessus, le Toubkal. Imlil se trouve au bout de la route goudronnée, au pied du massif. C'est là que l'on trouve guides et mulets avant de partir sur les sentiers de sa vallée.",
-        "Pour une vraie ascension, le Toubkal est le toit de l'Afrique du Nord, au cœur du parc national qui porte son nom. On dort en refuge avant le sommet, avec guides et muletiers. Au sud-est de Marrakech, la vallée de l'Ourika offre une sortie plus douce : à Setti Fatma, fin de la route goudronnée, un sentier remonte le torrent jusqu'à une série de cascades. Si tu es dans le coin un samedi, va au souk d'Asni : le bourg le plus proche d'Imlil y tient son marché, l'occasion de voir la vie des vallées."
+        "À une cinquantaine de kilomètres de Marrakech, la montagne change tout : villages berbères accrochés aux pentes, sentiers muletiers et, au-dessus, le Toubkal. Imlil et sa vallée se trouvent au bout de la route goudronnée, au pied du massif. C'est là que l'on trouve guides et mulets avant de partir sur les sentiers.",
+        "Pour une vraie ascension, le Toubkal est le toit de l'Afrique du Nord, au cœur du parc national qui porte son nom : on dort en refuge avant le sommet, avec guides et muletiers. Plus doux, la vallée de l'Ourika, au sud-est de Marrakech, mène à Setti Fatma, au bout de la route goudronnée, d'où un sentier remonte le torrent jusqu'à une série de cascades. L'hiver, Oukaïmeden, l'une des principales stations de sports d'hiver du pays, déroule ses pistes haut dans l'Atlas.",
+        "Un samedi, fais un tour au souk d'Asni : le bourg le plus proche d'Imlil y tient son marché, l'occasion de voir la vie des vallées. Plus loin, dans le Haut Atlas central, les cascades d'Ouzoud tombent en trois paliers dans une vallée d'oliviers où tournent encore de petits moulins à huile, sous l'œil des macaques berbères."
       ],
       "sleep": "À Imlil ou dans un village voisin comme Aremd, dans un gîte de montagne. Pour l'ascension, une nuit en refuge sous le sommet.",
       "see": [
@@ -495,20 +562,29 @@
         {
           "name": "La vallée de l'Ourika",
           "note": "Au sud-est de Marrakech, Setti Fatma marque la fin de la route goudronnée. De là, un sentier remonte le torrent jusqu'à une série de cascades."
+        },
+        {
+          "name": "Oukaïmeden",
+          "note": "L'une des principales stations de sports d'hiver du Maroc, avec un domaine skiable perché haut dans l'Atlas. Son sommet se voit depuis le Toubkal."
         }
       ],
       "hidden": [
         {
           "name": "Le souk d'Asni",
           "note": "Le bourg le plus proche d'Imlil tient son marché le samedi. L'occasion de voir la vie des vallées."
+        },
+        {
+          "name": "Les cascades d'Ouzoud",
+          "note": "Dans le Haut Atlas central, des chutes en trois paliers dans une vallée d'oliviers où tournent encore de petits moulins à huile. Des macaques berbères vivent tout autour."
         }
       ],
       "eat": "Le tajine, héritage amazigh, mijoté lentement, et le thé à la menthe, servi partout.",
-      "getAround": "Route depuis Marrakech jusqu'à Asni puis Imlil, en voiture ou en taxi collectif. Ensuite à pied, avec des mulets pour porter les bagages.",
+      "getAround": "Route depuis Marrakech jusqu'à Asni puis Imlil, en voiture ou en taxi collectif, puis à pied avec des mulets pour les bagages. Ouzoud se rejoint par la route d'Azilal, au nord-est de Marrakech.",
       "tip": "Pour le Toubkal, France Diplomatie demande la plus extrême prudence : pars avec un guide diplômé de haute montagne, bien équipé, et vérifie la météo."
     },
     {
       "slug": "ouarzazate-draa",
+      "index": true,
       "name": "Ouarzazate et la vallée du Drâa",
       "nights": "2 nuits",
       "for": [
@@ -517,8 +593,9 @@
       ],
       "summary": "La porte du désert, ses kasbahs de terre et ses studios de cinéma, puis la longue palmeraie du Drâa jusqu'à Zagora. Une belle variante pour rejoindre le Sahara par le sud, en complément de la route de Merzouga.",
       "story": [
-        "La porte du désert est une belle variante pour rejoindre le Sahara par le sud, en complément de la route de Merzouga. À Ouarzazate, la kasbah de Taourirt, en pisé et en brique crue, a été agrandie par la famille du Glaoui. Une partie restaurée se visite, le reste est toujours habité. Aux portes de la ville, les studios de cinéma ont accueilli Gladiator ou Game of Thrones, et leurs décors subsistent, à visiter avec un guide.",
-        "Ensuite, la vallée du Drâa déroule une suite d'oasis et de palmeraies, d'Agdz à Zagora, ponctuée de ksour en terre. À Agdz, le djebel Kissane évoque des verres à thé derrière une théière. Près de Zagora, Tamegroute garde une zaouïa et sa bibliothèque de manuscrits anciens, ainsi que des ateliers de poterie à la glaçure verte, cuite au feu de palmes."
+        "Ouarzazate est le point de départ des excursions vers la vallée du Drâa et le désert. En ville, la kasbah de Taourirt, en pisé et en brique crue, a été agrandie par la famille du Glaoui : une partie restaurée se visite, le reste est toujours habité. Tout près, les studios de cinéma ont accueilli Gladiator ou Game of Thrones, et un musée du cinéma, installé dans un ancien studio, expose décors, accessoires et matériel.",
+        "Sur la route qui part de Ouarzazate, l'oasis de Skoura aligne ses palmeraies et ses kasbahs de terre, dont la kasbah Amridil, en partie transformée en musée. Vers le sud, la route plonge dans la vallée du Drâa, une suite d'oasis et de palmeraies d'Agdz à Zagora, ponctuée de ksour en terre. À Agdz, le djebel Kissane évoque des verres à thé derrière une théière.",
+        "Près de Zagora, Tamegroute garde, dans sa zaouïa, une bibliothèque de manuscrits anciens, et des ateliers de poterie à la glaçure verte, cuite au feu de palmes. Tout au bout de la route, M'Hamid El Ghizlane, au bord de l'oued Drâa presque toujours à sec, est le point de départ des sorties en dromadaire ou en 4x4 vers le désert."
       ],
       "sleep": "À Ouarzazate, puis à Agdz ou à Zagora, dans une kasbah ou une maison d'hôtes au bord de la palmeraie.",
       "see": [
@@ -528,25 +605,34 @@
         },
         {
           "name": "Les studios de cinéma",
-          "note": "Aux portes de la ville, des studios ont accueilli Gladiator ou Game of Thrones. Des décors de tournage subsistent et se visitent avec un guide."
+          "note": "À Ouarzazate, de grands studios ont accueilli Gladiator ou Game of Thrones. Un musée du cinéma, installé dans un ancien studio, expose décors, accessoires et matériel."
         },
         {
           "name": "La vallée du Drâa",
           "note": "Une suite d'oasis et de palmeraies, d'Agdz à Zagora, ponctuée de ksour en terre. À Agdz, le djebel Kissane évoque des verres à thé derrière une théière."
+        },
+        {
+          "name": "Skoura et la kasbah Amridil",
+          "note": "Le long de la route qui part de Ouarzazate, une oasis de palmeraies semée de kasbahs de terre. La plus célèbre, Amridil, est en partie restaurée en musée de l'architecture traditionnelle."
         }
       ],
       "hidden": [
         {
           "name": "Tamegroute",
           "note": "Près de Zagora, une zaouïa qui garde une bibliothèque de manuscrits anciens, et des ateliers de poterie à la glaçure verte, cuite au feu de palmes."
+        },
+        {
+          "name": "M'Hamid El Ghizlane",
+          "note": "Au bout de la route, au bord de l'oued Drâa presque toujours à sec, le point de départ des sorties en dromadaire ou en 4x4 vers le désert. Zone de vigilance renforcée près de la frontière algérienne."
         }
       ],
-      "eat": "Les dattes et les grenades de la vallée du Drâa, et un tajine pour reprendre des forces après la route.",
+      "eat": "Les dattes et les grenades cultivées dans la vallée du Drâa, et un tajine pour reprendre des forces après la route.",
       "getAround": "Vols vers Ouarzazate, ou route depuis Marrakech par le col du Tizi n'Tichka. La route descend ensuite la vallée par Agdz jusqu'à Zagora. Voiture ou excursion organisée.",
       "tip": "Les étés sont très chauds et les nuits d'hiver froides : vise plutôt le printemps ou l'automne. L'hiver, le col du Tizi n'Tichka peut être enneigé."
     },
     {
       "slug": "tanger-nord",
+      "index": true,
       "name": "Tanger et le nord (Tétouan, Asilah)",
       "nights": "2 à 3 nuits",
       "for": [
@@ -555,9 +641,9 @@
       ],
       "summary": "Une ville face à l'Espagne, au bord du détroit, qui a inspiré Paul Bowles et la Beat Generation. Autour, la médina andalouse de Tétouan et les remparts d'Asilah : une belle entrée en matière avant Chefchaouen.",
       "story": [
-        "Face à l'Espagne, au bord du détroit, Tanger a inspiré Paul Bowles et la Beat Generation. La ville est née sur la colline de la kasbah, qui abrite aujourd'hui un musée, et sa médina descend jusqu'au Grand Socco et à l'ancienne légation américaine. À l'ouest, le phare du cap Spartel veille sur l'entrée du détroit de Gibraltar, et tout près, les grottes d'Hercule s'ouvrent sur l'Atlantique et ses vagues.",
-        "À Tétouan, la médina classée à l'Unesco, petite mais très complète, a été rebâtie par des réfugiés andalous : maisons blanches, patios et artisans au travail. Une belle entrée en matière avant Chefchaouen.",
-        "À une quarantaine de kilomètres de Tanger, Asilah enserre ses maisons blanches dans des remparts portugais. L'été, un festival culturel anime la vieille ville."
+        "Face à l'Espagne, au bord du détroit, Tanger a inspiré Paul Bowles et la Beat Generation. La médina et la kasbah de Tanger racontent son histoire : la ville est née sur la colline de la kasbah, qui abrite aujourd'hui un musée, et plus bas s'ouvrent le Grand Socco et l'ancienne légation américaine. À l'ouest de la ville, au cap Spartel, un phare veille sur l'entrée du détroit de Gibraltar, et tout près les grottes d'Hercule s'ouvrent sur l'Atlantique.",
+        "Côté Méditerranée, la médina de Tétouan, classée à l'Unesco, a été rebâtie par des réfugiés andalous chassés d'Espagne, et la ville porte le surnom de colombe blanche. Sur la côte atlantique, à une quarantaine de kilomètres de Tanger, Asilah enserre sa vieille ville aux maisons blanches dans des remparts portugais, et un festival culturel l'anime chaque été.",
+        "Plus au sud, Larache garde une médina compacte sur l'estuaire du Loukkos, et juste au nord, Lixus, cité fondée par les Phéniciens, conserve un amphithéâtre et tout un quartier de temples. Sur le détroit, à mi-chemin entre Tanger et Ceuta, Ksar es-Seghir s'est bâtie au milieu des ruines d'une citadelle et d'un fort portugais : on y embarquait autrefois vers l'Espagne."
       ],
       "sleep": "Dans la médina ou près de la kasbah de Tanger pour l'atmosphère, ou dans la ville nouvelle. Une nuit à Asilah pour le bord de mer.",
       "see": [
@@ -571,16 +657,24 @@
         },
         {
           "name": "La médina de Tétouan",
-          "note": "Classée à l'Unesco, petite mais très complète, rebâtie par des réfugiés andalous. Maisons blanches, patios et artisans au travail."
+          "note": "Classée à l'Unesco, elle a été rebâtie par des réfugiés andalous chassés d'Espagne. La ville porte le surnom de colombe blanche."
+        },
+        {
+          "name": "Asilah",
+          "note": "À une quarantaine de kilomètres de Tanger, une cité balnéaire dont la vieille ville aux maisons blanches est enserrée dans des remparts portugais. Chaque été, un festival culturel l'anime."
         }
       ],
       "hidden": [
         {
-          "name": "Asilah",
-          "note": "À une quarantaine de kilomètres de Tanger, une vieille ville aux maisons blanches enserrée dans des remparts portugais. L'été, un festival culturel l'anime."
+          "name": "Larache et Lixus",
+          "note": "Sur l'estuaire du Loukkos, Larache garde une médina compacte au bord du fleuve. Juste au nord, Lixus, cité fondée par les Phéniciens, conserve un amphithéâtre et un quartier de temples."
+        },
+        {
+          "name": "Ksar es-Seghir",
+          "note": "À mi-chemin entre Tanger et Ceuta, sur le détroit, une petite ville au milieu des ruines d'une citadelle et d'un fort portugais. On y embarquait autrefois vers l'Espagne."
         }
       ],
-      "eat": "La bissara, soupe de fèves séchées des mois froids, les sardines, et la pastilla, héritée de l'influence andalouse.",
+      "eat": "La pastilla tétouanaise, au poulet, aux œufs et au citron, et la bissara, une purée de fèves ou de pois secs servie chaude avec du cumin et un filet d'huile d'olive.",
       "getAround": "Ferries depuis Algésiras ou Tarifa, ou TGV Al Boraq depuis Casablanca. Puis route vers Asilah et Tétouan, en voiture ou en car.",
       "tip": "Dans le Rif, ne t'engage pas sur les routes secondaires la nuit et ne t'y arrête pas. L'axe Tétouan-Chefchaouen pose moins de problèmes."
     }

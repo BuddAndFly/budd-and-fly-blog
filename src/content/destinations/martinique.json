@@ -23,7 +23,7 @@
   },
   "summary": "La Martinique se visite de décembre à avril, pendant la saison sèche ; de juin à novembre, place à la saison des pluies et des cyclones. Une carte d'identité suffit pour un vol direct. Plages au sud, forêt et montagne Pelée au nord, distilleries et culture créole partout : l'île est variée, facile à parcourir, et on ne s'y ennuie jamais.",
   "intro": [
-    "La Martinique joue sur deux tableaux. Au sud, des cocotiers penchés sur le sable, des villages de pêcheurs et le rocher du Diamant posé sur la mer : la carte postale, avec les plus belles plages de l'île. Au nord, la montagne Pelée, le volcan qui a détruit Saint-Pierre en 1902, la forêt tropicale et les distilleries au parfum de canne. Entre les deux, sur la côte atlantique, la presqu'île de la Caravelle et ses mangroves.",
+    "La Martinique joue sur deux tableaux. Au sud, des cocotiers penchés sur le sable, des villages de pêcheurs et le rocher du Diamant posé sur la mer : la carte postale, avec la célèbre plage des Salines. Au nord, la montagne Pelée, le volcan qui a détruit Saint-Pierre en 1902, la forêt tropicale et les distilleries au parfum de canne. Entre les deux, sur la côte atlantique, la presqu'île de la Caravelle et ses mangroves.",
     "La bonne période, c'est de décembre à avril, pendant la saison sèche. De juin à novembre, place à la saison des pluies et des cyclones. Pour un majeur français en vol direct, une carte nationale d'identité ou un passeport en cours de validité suffit. Un passeport devient nécessaire en cas de transit hors Union européenne ou hors Schengen, et certaines compagnies peuvent l'exiger : renseigne-toi auprès du transporteur.",
     "En dix jours, tu fais le tour du sud au nord : quatre jours de plages et d'Anses-d'Arlet, deux jours à la Caravelle, puis la montagne Pelée et Saint-Pierre. Une semaine suffit déjà pour le sud, le volcan et les distilleries. L'île est variée et facile à parcourir, et ce guide te donne les étapes, les lieux phares et les coins plus sauvages."
   ],
@@ -127,42 +127,51 @@
   "cities": [
     {
       "slug": "sud",
+      "index": true,
       "name": "Le sud (Sainte-Anne, Les Anses-d'Arlet)",
       "nights": "4 nuits",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Des cocotiers penchés sur le sable, des villages de pêcheurs et le rocher du Diamant posé sur la mer : le sud, c'est la carte postale. Les plus belles plages de l'île sont ici, de quoi y poser tes valises.",
+      "summary": "Des cocotiers penchés sur le sable, des anses abritées et le rocher du Diamant posé sur la mer : le sud, c'est la carte postale. La célèbre plage des Salines est ici, de quoi y poser tes valises.",
       "story": [
-        "Des cocotiers penchés sur le sable, des villages de pêcheurs et le rocher du Diamant posé sur la mer : le sud, c'est la carte postale. Les plus belles plages de l'île sont ici, de quoi y poser tes valises. À commencer par la plage des Salines, la plus célèbre de l'île, et ce n'est pas pour rien : cocotiers et eau turquoise.",
-        "Aux Anses-d'Arlet, une église a les pieds dans l'eau, et les tortues s'observent avec masque et tuba. Le rocher du Diamant, lui, s'admire depuis la route, ou de beaucoup plus près, en plongée.",
-        "Loin de l'agitation, la trace des Caps est un sentier côtier qui relie des anses sauvages. Parfait pour marcher d'une crique à l'autre et voir le sud sous un autre jour, plus tranquille."
+        "Cocotiers, anses abritées et rocher posé sur la mer : le sud, c'est la carte postale. À cinq kilomètres au sud du bourg de Sainte-Anne, la plage des Salines est la plus célèbre de la commune, bordée de cocotiers et très appréciée des Martiniquais comme des visiteurs. Aux Anses-d'Arlet, l'église Saint-Henri, en bordure de plage, s'aligne avec le ponton, et Grande Anse, baie aux eaux translucides, se prête à la baignade et au snorkeling.",
+        "Au large de la pointe du Diamant, le rocher du Diamant, ancien abri de pirates, a été occupé par les Britanniques qui l'ont enregistré comme un navire de guerre. Face à lui, sur une falaise, le mémorial de l'Anse Caffard aligne quinze bustes d'hommes penchés, œuvre de Laurent Valère, en souvenir du naufrage d'un navire négrier en 1830. Un moment fort.",
+        "Pour souffler, marche sur la trace des Caps, le sentier littoral qui traverse la savane des pétrifications, une zone aride presque désertique de Sainte-Anne. Ou prends la route des Anses jusqu'à l'anse Noire, la seule plage de sable noir du sud de l'île."
       ],
       "sleep": "À Sainte-Anne, aux Anses-d'Arlet ou aux Trois-Îlets.",
       "see": [
         {
           "name": "La plage des Salines",
-          "note": "La plus célèbre de l'île, et ce n'est pas pour rien : cocotiers et eau turquoise."
+          "note": "La plus célèbre des plages de Sainte-Anne, à cinq kilomètres au sud du bourg, bordée de cocotiers. Elle est très appréciée des Martiniquais comme des visiteurs."
         },
         {
           "name": "Les Anses-d'Arlet",
-          "note": "Une église les pieds dans l'eau, et des tortues à observer avec masque et tuba."
+          "note": "L'église Saint-Henri, en bordure de plage, s'aligne avec le ponton. Au nord, Grande Anse, baie aux eaux translucides, est prisée pour la baignade et le snorkeling."
         },
         {
           "name": "Le rocher du Diamant",
-          "note": "À admirer depuis la route, ou de beaucoup plus près, en plongée."
+          "note": "Un îlot à environ deux kilomètres de la pointe du Diamant, ancien abri de pirates. Les Britanniques l'ont occupé et enregistré comme un navire de guerre."
+        },
+        {
+          "name": "Le mémorial de l'Anse Caffard",
+          "note": "Sur une falaise face au rocher du Diamant, quinze bustes d'hommes penchés, œuvre de Laurent Valère. Ils rappellent le naufrage d'un navire négrier en 1830."
         }
       ],
       "hidden": [
         {
           "name": "La trace des Caps",
-          "note": "Un sentier côtier qui relie des anses sauvages, loin de l'agitation."
+          "note": "Un sentier littoral qui traverse la savane des pétrifications, une zone aride presque désertique de Sainte-Anne, dominée par le morne des Pétrifications."
+        },
+        {
+          "name": "L'anse Noire",
+          "note": "Accessible par la route des Anses, la seule plage de sable noir du sud de la Martinique."
         }
       ],
-      "eat": "Le colombo, le blaff de poisson, et un ti-punch pour finir la journée.",
-      "getAround": "Voiture.",
-      "tip": "En snorkeling, on regarde les tortues sans les nourrir ni les toucher.",
+      "eat": "Le colombo, le blaff de poisson mariné au citron vert puis cuit au court-bouillon, et un ti-punch au rhum agricole pour finir la journée.",
+      "getAround": "Voiture, indispensable pour passer d'une anse à l'autre, de Sainte-Anne aux Anses-d'Arlet.",
+      "tip": "Grande Anse d'Arlet se prête bien au snorkeling : emporte masque et tuba. Pour les plages, vise la saison sèche, de décembre à avril.",
       "photo": {
         "src": "/images/destinations/martinique/sud.jpg",
         "alt": "Un cocotier penché sur la Grande Anse des Salines, au sud de la Martinique",
@@ -175,42 +184,51 @@
     },
     {
       "slug": "nord",
+      "index": true,
       "name": "Le nord (Saint-Pierre, montagne Pelée)",
       "nights": "3 nuits",
       "for": [
         "avantgardiste",
         "technofluenceur"
       ],
-      "summary": "Le volcan qui a détruit Saint-Pierre en 1902, une forêt tropicale luxuriante et des distilleries au parfum de canne. Le nord, plus sauvage, raconte une autre Martinique.",
+      "summary": "Le volcan qui a détruit Saint-Pierre en 1902, la forêt des pitons du Carbet et le rhum agricole tiré de la canne. Le nord, plus sauvage, raconte une autre Martinique.",
       "story": [
-        "Le nord, plus sauvage, raconte une autre Martinique : un volcan, une forêt tropicale luxuriante et des distilleries au parfum de canne. La montagne Pelée, sur un site classé à l'Unesco, se gravit par l'Aileron, sur les pentes du volcan. C'est elle qui a détruit Saint-Pierre en 1902.",
-        "À Saint-Pierre, les ruines de la ville sont les vestiges de l'ancien « Petit Paris des Antilles ». Émouvant. Pour changer d'ambiance, la route de la Trace s'enfonce dans la forêt tropicale jusqu'au jardin de Balata.",
-        "Pour une sortie différente, les gorges de la Falaise se parcourent en randonnée aquatique encadrée, les pieds dans l'eau, au fond des gorges. Une autre façon de découvrir le nord, loin des routes."
+        "Plus sauvage, le nord raconte une autre Martinique. Tout commence par la montagne Pelée, classée à l'Unesco en 2023, que l'on gravit depuis le parking de l'Aileron. Là-haut, il fait froid, venteux et presque toujours brumeux. C'est ce volcan qui a détruit Saint-Pierre en 1902.",
+        "Dans les ruines de Saint-Pierre, que l'on surnommait le Petit Paris, se dressent encore le théâtre, l'église du Fort et le cachot de Cyparis, et un mémorial raconte la catastrophe. Émouvant. Pour changer d'ambiance, la route de la Trace relie Fort-de-France au Morne-Rouge à travers les pitons du Carbet, en passant au bord du jardin de Balata, ses anthuriums, ses hibiscus et ses palmiers. Au Prêcheur, l'habitation Céron, ancienne sucrerie du XVIIe siècle, est ouverte au public.",
+        "Pour une sortie différente, remonte à pied les gorges de la Falaise, à l'Ajoupa-Bouillon, avec la cascade du saut Babin. Et si tu aimes marcher, un sentier de randonnée relie Le Prêcheur à Grand'Rivière, une autre façon de découvrir le nord."
       ],
       "sleep": "Au Carbet ou à Saint-Pierre.",
       "see": [
         {
           "name": "La montagne Pelée",
-          "note": "Une randonnée par l'Aileron, sur les pentes du volcan, un site classé à l'Unesco."
+          "note": "Le volcan, classé à l'Unesco en 2023, se gravit depuis le parking de l'Aileron. Là-haut, il fait froid, venteux et presque toujours brumeux."
         },
         {
           "name": "Les ruines de Saint-Pierre",
-          "note": "Les vestiges de l'ancien « Petit Paris des Antilles ». Émouvant."
+          "note": "Celle qu'on surnommait le Petit Paris garde les ruines de son théâtre, de l'église du Fort et le cachot de Cyparis. Un mémorial raconte la catastrophe de 1902. Émouvant."
         },
         {
           "name": "La route de la Trace",
-          "note": "Une route qui s'enfonce dans la forêt tropicale jusqu'au jardin de Balata."
+          "note": "Elle relie Fort-de-France au Morne-Rouge à travers les pitons du Carbet, en passant au bord du jardin de Balata, ses anthuriums, ses hibiscus et ses palmiers."
+        },
+        {
+          "name": "L'habitation Céron",
+          "note": "Au Prêcheur, une habitation du XVIIe siècle, ancienne sucrerie, aujourd'hui ouverte au public."
         }
       ],
       "hidden": [
         {
           "name": "Les gorges de la Falaise",
-          "note": "Une randonnée aquatique encadrée, les pieds dans l'eau, au fond des gorges."
+          "note": "À l'Ajoupa-Bouillon, de petites gorges de la rivière Falaise que l'on remonte à pied, avec la cascade du saut Babin."
+        },
+        {
+          "name": "Le sentier du Prêcheur à Grand'Rivière",
+          "note": "Un sentier de randonnée qui relie Le Prêcheur à Grand'Rivière, pour découvrir le nord autrement qu'en voiture."
         }
       ],
-      "eat": "Le rhum agricole AOC, à goûter directement dans les distilleries.",
-      "getAround": "Voiture.",
-      "tip": "Pour la montagne Pelée, pars tôt le matin, avant que les nuages s'installent.",
+      "eat": "Le rhum agricole AOC, tiré du jus frais de canne, à goûter dans les distilleries de l'île, comme à Saint-Pierre.",
+      "getAround": "Voiture, notamment par la route de la Trace depuis Fort-de-France.",
+      "tip": "Au sommet de la Pelée, il fait froid, venteux et presque toujours brumeux : emporte une couche chaude et un coupe-vent.",
       "photo": {
         "src": "/images/destinations/martinique/nord.jpg",
         "alt": "Le front de mer de Saint-Pierre au pied des mornes boisés, dans le nord de la Martinique",
@@ -223,36 +241,51 @@
     },
     {
       "slug": "caravelle",
+      "index": true,
       "name": "La presqu'île de la Caravelle",
       "nights": "2 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Une réserve naturelle sur la côte atlantique, entre mangroves, falaises et ruines d'habitation. Parfait pour une journée nature, conclue en beauté par un bain dans l'eau turquoise.",
+      "summary": "Une réserve naturelle sur la côte atlantique, entre mangrove, falaises et ruines d'habitation. Parfait pour une journée nature, à conclure par une sortie en bateau vers les fonds blancs du François.",
       "story": [
-        "Sur la côte atlantique, la Caravelle est une réserve naturelle entre mangroves, falaises et ruines d'habitation. Parfait pour une journée nature. Le château Dubuc, ancienne habitation sucrière en ruines, est chargé d'histoire. Le sentier de la Caravelle part ensuite serpenter entre mangrove et falaises.",
-        "Et pour conclure en beauté, embarque vers les fonds blancs du François. On y part en bateau pour se baigner dans une eau turquoise, au milieu de nulle part. Le moment qu'on préfère."
+        "Sur la côte atlantique, la presqu'île de la Caravelle est une réserve naturelle, entre mangrove, falaises et ruines d'habitation. Au cœur de la réserve, le château Dubuc est une ancienne habitation sucrière dont la maison du maître, bâtie en 1725, a été pillée par les Anglais en 1794. Juste à côté, sur le point le plus haut de la presqu'île, le phare de la Caravelle offre depuis sa table d'orientation un panorama à 360°, jusqu'à la Dominique par beau temps.",
+        "Deux sentiers d'interprétation, le sentier de la Caravelle en tête, mènent au bord d'une mangrove à mangle médaille, la seule de ce type sur l'île. Et pour finir, embarque à la marina du François vers les fonds blancs et la baignoire de Joséphine. Le moment qu'on préfère.",
+        "Pour souffler, descends à Tartane, le village de pêcheurs de la presqu'île, où le poisson frais se vend chaque jour : ses plages familiales côtoient deux spots de surf. Au bout de la presqu'île, la baie du Trésor fait partie de la réserve, et une colonie d'oiseaux marins niche sur l'îlet Lapin, au nord-est."
       ],
       "sleep": "À Tartane ou au François.",
       "see": [
         {
           "name": "Le château Dubuc",
-          "note": "Les ruines d'une habitation sucrière, chargées d'histoire."
+          "note": "Les ruines d'une habitation sucrière, au cœur de la réserve. La maison du maître, bâtie en 1725, a été pillée par les Anglais en 1794."
         },
         {
           "name": "Le sentier de la Caravelle",
-          "note": "Une balade qui serpente entre mangrove et falaises."
+          "note": "Deux sentiers d'interprétation parcourent la réserve et mènent au bord d'une mangrove à mangle médaille, la seule de ce type sur l'île."
+        },
+        {
+          "name": "Le phare de la Caravelle",
+          "note": "Sur le point le plus haut de la presqu'île, près du château Dubuc. Sa table d'orientation offre un panorama à 360°, jusqu'à la Dominique par beau temps."
         },
         {
           "name": "Les fonds blancs du François",
-          "note": "On part en bateau pour se baigner dans une eau turquoise, au milieu de nulle part. Le moment qu'on préfère."
+          "note": "Le François est connu pour ses îlets et ses fonds blancs. On embarque à la marina vers les fonds blancs et la baignoire de Joséphine. Le moment qu'on préfère."
         }
       ],
-      "hidden": [],
-      "eat": "Les fruits de mer du François.",
-      "getAround": "Voiture et sorties en bateau.",
-      "tip": "Côté Atlantique, ne te baigne que sur les plages abritées.",
+      "hidden": [
+        {
+          "name": "Tartane",
+          "note": "Le village de pêcheurs de la presqu'île, où l'on achète du poisson frais chaque jour. Ses plages familiales côtoient deux spots de surf, l'anse l'Étang et l'anse Bonneville."
+        },
+        {
+          "name": "La baie du Trésor",
+          "note": "Au bout de la presqu'île, la baie fait partie de la réserve naturelle. Au nord-est, une colonie d'oiseaux marins niche sur l'îlet Lapin."
+        }
+      ],
+      "eat": "Le poisson frais, vendu chaque jour au village de pêcheurs de Tartane.",
+      "getAround": "Voiture, puis à pied sur les sentiers de la réserve. Sorties en bateau depuis la marina du François.",
+      "tip": "L'anse l'Étang et l'anse Bonneville sont des spots de surf : pour te baigner en famille, choisis plutôt les autres plages de Tartane.",
       "photo": {
         "src": "/images/destinations/martinique/caravelle.jpg",
         "alt": "Les ruines du château Dubuc sur la presqu'île de la Caravelle",
@@ -363,7 +396,7 @@
     },
     {
       "q": "Quelle est la meilleure plage de Martinique ?",
-      "a": "Les Salines au sud, et les Anses-d'Arlet pour nager avec les tortues."
+      "a": "Les Salines au sud, et les Anses-d'Arlet."
     }
   ],
   "practical": {
