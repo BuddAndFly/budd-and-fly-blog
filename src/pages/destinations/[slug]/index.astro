@@ -47,7 +47,6 @@ const progData = {
 const planMonth = (new Date().getMonth() + 1) % 12;
 const planDays = 10;
 const defaultProg = buildProgram(progData, planDays);
-const mustSee = g.cities.slice(0, 4).flatMap((c) => c.see.slice(0, 2).map((x) => ({ city: c.name, ...x })));
 const P = g.practical;
 const statusClass = (st: string) => ({ obligatoire: 'st-req', 'recommandé': 'st-rec', 'non exigé': 'st-no', 'selon les cas': 'st-case' })[st] ?? '';
 const related = (await getArticles()).filter((a) => a.data.destinations.includes(d.id)).slice(0, 4);
@@ -167,7 +166,7 @@ const essentials = [
       {defaultProg && (
         <section id="planifier" class="block planner" data-planner>
           <h2>Ton voyage sur mesure</h2>
-          <p class="muted">Choisis ton mois de départ et ta durée : on te dit si c'est la bonne saison, quoi ne pas manquer et on te propose un programme jour par jour.</p>
+          <p class="muted">Choisis ton mois de départ et ta durée : on te dit si c'est la bonne saison et on te propose un programme jour par jour.</p>
           <form class="planner__form" data-planner-form>
             <label class="field">Mois de départ
               <select name="mois">{MONTHS.map((m, i) => <option value={i} selected={i === planMonth}>{m.name[0]!.toUpperCase() + m.name.slice(1)}</option>)}</select>
@@ -180,8 +179,6 @@ const essentials = [
             <span class={`rating r${g.months[planMonth]!.rating}`} data-season-label>{RATING_LABEL[g.months[planMonth]!.rating]}</span>
             <p data-season-note>{g.months[planMonth]!.note}</p>
           </div>
-          <h3 class="planner__h">Les incontournables</h3>
-          <ul class="planner__must">{mustSee.map((m) => <li><strong>{m.name}</strong> <span class="muted">({m.city})</span> : {m.note}</li>)}</ul>
           <h3 class="planner__h" data-prog-title>Ton programme sur {defaultProg.days} jours</h3>
           <p class="muted small" data-prog-steps>{stepsLine(defaultProg)}</p>
           <div class="table-wrap">
