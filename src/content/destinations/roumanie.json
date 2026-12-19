@@ -22,6 +22,31 @@
     }
   },
   "summary": "La Roumanie, c'est un voyage authentique et abordable : les villes saxonnes de Transylvanie, les églises en bois du Maramureș et les monastères peints de Bucovine. Vise mai à octobre, quand les Carpates sont accessibles et les villages fleuris. Pays de l'Union européenne oblige, ta carte d'identité suffit, mais prends ton passeport si ta carte a été prolongée de 5 ans.",
+  "intro": [
+    "Un voyage authentique et abordable, entre villes saxonnes de Transylvanie, églises en bois du Maramureș et monastères peints de Bucovine. Brasov s'étire au pied des Carpates, Sibiu et Sighișoara semblent sortir d'un livre de contes, et Bucarest joue les contrastes entre Belle Époque et démesure de l'ère Ceaușescu. À l'est, le delta du Danube et ses pélicans se découvrent au rythme du bateau.",
+    "Vise mai à octobre, quand les Carpates sont accessibles et les villages fleuris ; septembre est le meilleur compromis, doux et moins fréquenté. Pays de l'Union européenne oblige, une carte d'identité en cours de validité suffit. Mais la Roumanie ne reconnaît pas la prolongation de 5 ans des cartes délivrées entre 2004 et 2013 : dans ce cas, prends ton passeport. Le pays est en vigilance normale, et son principal risque naturel est sismique.",
+    "Pour un premier voyage, une semaine suffit pour la Transylvanie essentielle : Bucarest, Brasov et ses châteaux, Sighișoara et Viscri, puis Sibiu. Avec douze jours, pousse jusqu'au Maramureș et à la Bucovine. Ce guide t'accompagne étape par étape, avec les lieux à voir, les coins plus calmes, où dormir, où manger et comment circuler."
+  ],
+  "whenIntro": "Quatre saisons bien marquées : un hiver froid et enneigé, un printemps qui fleurit en mai, un été chaud en plaine mais parfait en montagne, puis un automne flamboyant.",
+  "seasons": [
+    {
+      "title": "L'hiver, de décembre à mars",
+      "text": "En décembre, les marchés de Noël animent Sibiu et Brasov. Janvier et février sont froids et enneigés : c'est le temps du ski dans les Carpates. Mars marque la fin de l'hiver, avec des villes calmes."
+    },
+    {
+      "title": "Le printemps, d'avril à juin",
+      "text": "Avril amène le printemps, et Pâques orthodoxe est très suivie dans les villages. En mai, tout est vert et fleuri, idéal pour la Transylvanie. Juin est très agréable, parfait pour randonner dans les Carpates."
+    },
+    {
+      "title": "L'été, juillet et août",
+      "text": "En juillet, il fait chaud en plaine, mais la montagne est parfaite, et la route Transfăgărășan n'est ouverte qu'en été. Août, c'est la haute saison, celle des festivals."
+    },
+    {
+      "title": "L'automne, de septembre à novembre",
+      "text": "Septembre est le meilleur compromis : doux, moins de monde, et le temps des vendanges. En octobre, les forêts d'automne sont flamboyantes. Novembre devient gris et frais."
+    }
+  ],
+  "stepsIntro": "Six étapes, des villes saxonnes de Transylvanie au delta du Danube, en passant par Bucarest et le nord rural. Combine-les selon ton temps, comme dans les itinéraires proposés.",
   "essentials": {
     "bestPeriod": "Mai à octobre",
     "languages": "Roumain (langue latine ; anglais et parfois français compris)",
@@ -130,6 +155,10 @@
         "avantgardiste"
       ],
       "summary": "Une ville saxonne au pied des Carpates, dont la place du Conseil s'étire sous le mont Tâmpa boisé. Le meilleur point de départ pour les châteaux et les citadelles de Transylvanie.",
+      "story": [
+        "Au pied des Carpates, cette ville saxonne étire sa place du Conseil sous le mont Tâmpa boisé. Au cœur de la vieille ville, l'Église noire impose sa silhouette : c'est la plus grande église gothique de la région. Pour la vue sur les toits, grimpe au mont Tâmpa, en téléphérique ou à pied.",
+        "Brasov est le meilleur point de départ pour les châteaux et les citadelles de Transylvanie. À 30 minutes, le château de Bran est celui de la légende de Dracula : frissons de rigueur. À Sinaia, le château de Peleș, château royal à la déco foisonnante, laisse bouche bée. Et la citadelle paysanne de Prejmer, église fortifiée classée à l'Unesco, est souvent bien plus calme que Bran."
+      ],
       "sleep": "Dans le centre historique, autour de la place du Conseil.",
       "see": [
         {
@@ -177,6 +206,10 @@
         "tous"
       ],
       "summary": "Deux bijoux saxons : Sibiu et ses toits rouges qui ont des « yeux », Sighișoara et sa citadelle médiévale encore habitée. Comme une plongée dans un livre de contes.",
+      "story": [
+        "Deux bijoux saxons, comme une plongée dans un livre de contes. À Sibiu, la Grande Place est bordée de toits rouges qui ont des « yeux », et le pont des Menteurs se trouve juste à côté. Près de la ville, le musée en plein air ASTRA disperse des maisons traditionnelles dans une forêt, pour une jolie balade.",
+        "Sur la route entre les deux villes, les églises fortifiées saxonnes de Biertan et Viscri se découvrent au fil des villages. À Sighișoara, la citadelle médiévale, classée à l'Unesco, est encore habitée, avec sa tour de l'Horloge. Un vrai voyage dans le temps."
+      ],
       "sleep": "Dans la vieille ville de Sibiu, ou au cœur de la citadelle de Sighișoara.",
       "see": [
         {
@@ -220,6 +253,10 @@
         "technofluenceur"
       ],
       "summary": "Une capitale de contrastes, entre églises orthodoxes, architecture Belle Époque et démesure de l'ère Ceaușescu. Une étape courte, mais pleine de surprises.",
+      "story": [
+        "Églises orthodoxes, architecture Belle Époque et démesure de l'ère Ceaușescu : la capitale est une étape courte, mais pleine de surprises. Le palais du Parlement, l'un des plus grands bâtiments du monde, se visite en visite guidée sur réservation, avec ta pièce d'identité. Une démesure à voir.",
+        "Change d'échelle à la librairie Cărturești Carusel, lumineuse, dans un bâtiment restauré tout de blanc : on y entre pour un livre, on y reste une heure. Le musée du Village réunit en un seul lieu des maisons traditionnelles venues de tout le pays. Et pour une parenthèse au charme d'un autre temps, glisse-toi dans le passage Macca-Vilacrosse, galerie couverte Belle Époque."
+      ],
       "sleep": "Dans la vieille ville (Lipscani) ou près de la place de la Révolution.",
       "see": [
         {
@@ -263,6 +300,10 @@
         "souvenirs"
       ],
       "summary": "Le nord rural, ses églises en bois au clocher effilé, ses monastères aux fresques extérieures et des traditions toujours vivantes. Un voyage dans le temps, coup de cœur assuré.",
+      "story": [
+        "Le nord rural est un voyage dans le temps, entre églises en bois, monastères aux fresques extérieures et traditions toujours vivantes. Dans le Maramureș, les églises en bois classées à l'Unesco, comme Bârsana ou Surdești, pointent leurs clochers effilés vers le ciel. À Săpânța, le cimetière joyeux aligne des croix peintes de couleurs vives, avec des épitaphes pleines d'humour : émouvant et drôle à la fois.",
+        "Côté Bucovine, les monastères peints couvrent des murs entiers de fresques : Voroneț et son bleu, Sucevița, Moldovița. Et à Vișeu de Sus, monte à bord du train à vapeur de la Vaser, sur une ligne forestière, au rythme lent de la vapeur."
+      ],
       "sleep": "Dans une pension familiale de village, pour partager le quotidien.",
       "see": [
         {
@@ -306,6 +347,10 @@
         "experimentateur"
       ],
       "summary": "Un labyrinthe de canaux, de roseaux et de lacs où les pélicans se comptent par colonies : le delta du Danube est un autre monde. Classé à l'Unesco, il se découvre lentement, au rythme du bateau.",
+      "story": [
+        "Canaux, roseaux et lacs dessinent un labyrinthe classé à l'Unesco : un autre monde, qui se découvre lentement. Le meilleur moyen de l'explorer, ce sont les canaux en bateau, à glisser entre roseaux et lacs, à l'affût des oiseaux. Plus de trois cents espèces y vivent ou y passent, dont le pélican blanc et le pélican frisé. Voir les pélicans décoller en groupe au-dessus des roseaux, c'est un moment rare.",
+        "Au point le plus à l'est du pays, Sulina, petite ville portuaire à l'embouchure du bras de Sulina, garde son phare et son cimetière, qui rappellent la Commission européenne du Danube. Plus ancienne réserve naturelle de Roumanie, la forêt de Letea mêle chênes couverts de lianes, dunes et chevaux à demi sauvages. Enfin, les Lipovènes, descendants de vieux-croyants russes venus au XVIIIe siècle, gardent leurs traditions dans leurs villages lipovènes de pêcheurs."
+      ],
       "sleep": "À Tulcea, la porte du delta, puis dans une pension d'un village du delta ou à Sulina, au bout du fleuve.",
       "see": [
         {
@@ -344,6 +389,10 @@
         "experimentateur"
       ],
       "summary": "Une ville étudiante pleine de vie, des églises gothiques et une mine de sel spectaculaire à deux pas : Cluj est la capitale officieuse de la Transylvanie. Un bon point de départ ou d'arrivée pour un road trip transylvain.",
+      "story": [
+        "Ville étudiante pleine de vie, capitale officieuse de la Transylvanie, Cluj est un bon point de départ ou d'arrivée pour un road trip transylvain. Son cœur bat place Unirii, autour de l'église Saint-Michel, gothique, du XIVe siècle, et de la statue du roi Matthias Corvin, né à Cluj. Pour souffler entre deux visites, le jardin botanique et le parc central forment deux bulles de verdure en ville.",
+        "À deux pas, la mine de sel de Turda, la Salina Turda, a été aménagée pour la visite, avec un lac souterrain et un ascenseur panoramique : un décor qu'on n'imagine pas. À quelques kilomètres de Turda, les gorges de Turda forment un canyon taillé dans le calcaire, aux parois très hautes, une réserve naturelle à explorer à pied. Autre visite, le parc ethnographique Romulus Vuia, musée en plein air installé dans la forêt de Hoia, garde des pièces dont certaines remontent au XVIIe siècle."
+      ],
       "sleep": "Dans le centre historique, autour de la place Unirii, pour tout faire à pied.",
       "see": [
         {
