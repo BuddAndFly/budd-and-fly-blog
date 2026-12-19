@@ -23,7 +23,7 @@
   },
   "summary": "Le Timor oriental se visite de mai à novembre, en saison sèche. Pas de visa pour moins de 90 jours, avec un passeport valable 6 mois. Le pays est en vigilance renforcée, avec des conditions de sécurité satisfaisantes. Les deux temps forts : les fonds marins de l'île d'Atauro et le mont Ramelau.",
   "intro": [
-    "Le Timor oriental se résume à deux temps forts, et ils suffisent à faire un voyage : les fonds marins de l'île d'Atauro et le mont Ramelau, point culminant du pays. Tout commence à Dili, une capitale lovée autour de sa baie, avec ses paillotes sur la plage et Atauro juste en face. Puis la route grimpe, de virage en virage, à travers les caféiers jusqu'au pied du sommet.",
+    "Le Timor oriental se résume à deux temps forts, et ils suffisent à faire un voyage : les fonds marins de l'île d'Atauro et le mont Ramelau, point culminant du pays. Tout commence à Dili, une capitale tournée vers sa baie, veillée par le Cristo Rei, avec Atauro juste en face. Puis la route grimpe vers les montagnes, jusqu'au village de Hato-Builico, au pied du sommet.",
     "Pars de mai à novembre, en saison sèche. Pas de visa pour un séjour de moins de 90 jours sur 180, avec un passeport valable au moins 6 mois après la date d'entrée. Tout le territoire est en vigilance renforcée, mais les conditions de sécurité sont satisfaisantes, en particulier à Dili : évite simplement les rassemblements et les déplacements de nuit sur les routes de montagne.",
     "Une semaine suffit pour un premier voyage : deux jours à Dili, trois jours à Atauro pour la plongée, puis deux jours au mont Ramelau pour le lever de soleil. Ce guide te donne les étapes, les lieux à voir et ceux à part, les saisons et les formalités pour partir dans de bonnes conditions."
   ],
@@ -133,41 +133,51 @@
   "cities": [
     {
       "slug": "dili",
+      "index": true,
       "name": "Dili et Atauro",
       "nights": "4 nuits",
       "for": [
         "tous",
         "experimentateur"
       ],
-      "summary": "Une capitale lovée autour de sa baie, avec ses paillotes sur la plage et l'île d'Atauro juste en face. Le point de départ idéal, entre histoire et fonds marins.",
+      "summary": "Une capitale tournée vers sa baie, veillée par le Cristo Rei, avec l'île d'Atauro juste en face. Le point de départ idéal, entre mémoire de l'indépendance et récifs coralliens.",
       "story": [
-        "Le point de départ idéal, entre histoire et fonds marins. Au bout de la baie, au sommet de la colline, le Cristo Rei de Dili veille sur la capitale. En ville, le musée de la Résistance t'aide à comprendre l'histoire de l'indépendance, émouvante et essentielle.",
-        "Juste en face, l'île d'Atauro t'attend avec masque et tuba ou bouteille : snorkeling et plongée, dans des eaux à explorer. Pour souffler, les plages à l'est de Dili sont calmes en semaine, de quoi profiter du sable presque sans personne autour."
+        "Tournée vers sa baie, la capitale est le point de départ idéal, entre mémoire de l'indépendance et récifs coralliens. Au sommet du cap Fatucama, le Cristo Rei de Dili, un Christ de 27 m posé sur un globe, se gagne par un escalier de 570 marches, avec la baie et l'île d'Atauro en ligne de mire.",
+        "En ville, le musée de la Résistance occupe l'ancien palais de justice portugais, incendié en 1999, et raconte la lutte contre l'occupation indonésienne. Au cimetière de Santa Cruz, le 12 novembre 1991, les troupes indonésiennes ont tué au moins 250 manifestants indépendantistes, et les images de ce jour ont fait le tour du monde. Puis embarque pour l'île d'Atauro, à deux heures de ferry, dont les récifs riches en poissons attirent les plongeurs.",
+        "Pour souffler, la plage du Cristo Rei, au pied du cap, offre son sable blanc et les vagues douces de la baie abritée. De l'autre côté, Dolok Oan, la plage de derrière, fait face au détroit de Wetar : pas le moindre équipement, du snorkeling depuis le rivage, et la statue qui lui tourne le dos."
       ],
-      "sleep": "À Dili, ou sur Atauro pour vivre au rythme de l'île.",
+      "sleep": "À Dili, pour les musées et la baie, ou sur Atauro, à deux heures de ferry, pour profiter des récifs.",
       "see": [
         {
           "name": "Le Cristo Rei de Dili",
-          "note": "Une statue qui veille au bout de la baie, au sommet de la colline."
+          "note": "Un Christ de 27 m posé sur un globe, au sommet du cap Fatucama. Un escalier de 570 marches y grimpe, avec vue sur la baie de Dili et sur l'île d'Atauro."
         },
         {
           "name": "Le musée de la Résistance",
-          "note": "Pour comprendre l'histoire de l'indépendance, émouvante et essentielle."
+          "note": "Dans l'ancien palais de justice portugais, incendié en 1999 : l'histoire de la résistance à l'occupation indonésienne, racontée en tétoum, en portugais et en anglais."
+        },
+        {
+          "name": "Le cimetière de Santa Cruz",
+          "note": "Le 12 novembre 1991, les troupes indonésiennes y ont tué au moins 250 manifestants indépendantistes. Les images filmées ce jour-là ont fait le tour du monde."
         },
         {
           "name": "L'île d'Atauro",
-          "note": "Masque et tuba ou bouteille : snorkeling et plongée dans des eaux à explorer."
+          "note": "Face à Dili, à deux heures environ de ferry. Ses récifs coralliens, d'une grande richesse en poissons, attirent les plongeurs."
         }
       ],
       "hidden": [
         {
-          "name": "Les plages à l'est de Dili",
-          "note": "Calmes en semaine, pour profiter du sable presque sans personne autour."
+          "name": "La plage du Cristo Rei",
+          "note": "Au pied du cap Fatucama, à environ 7 km du centre : du sable blanc et des vagues douces, dans la baie abritée."
+        },
+        {
+          "name": "Dolok Oan, la plage de derrière",
+          "note": "Juste à l'est du cap, face au détroit de Wetar, une plage de sable blanc sans aucun équipement, où l'on fait du snorkeling depuis le rivage. La statue lui tourne le dos."
         }
       ],
-      "eat": "Le poisson grillé et le café local.",
-      "getAround": "Taxi ; bateau pour Atauro.",
-      "tip": "Avant la traversée vers Atauro, jette un œil à la météo.",
+      "eat": "Le poisson, dont la région de Dili fournit une grande part de la pêche du pays. Et le café, deuxième produit d'exportation après le pétrole.",
+      "getAround": "Voiture de location avec chauffeur, comme le conseille France Diplomatie. Pour Atauro, un ferry relie l'île à Dili en deux heures environ, et des bateaux de pêcheurs font aussi la traversée.",
+      "tip": "Ne te déplace pas en solo le soir ni la nuit à Dili. Si tu plonges, les caissons de décompression les plus proches sont à Darwin et à Bali : vérifie ton assurance.",
       "photo": {
         "src": "/images/destinations/timor-oriental/dili.jpg",
         "alt": "Paillotes au bord de la plage du Cristo Rei, à Dili, avec la statue sur la colline",
@@ -180,40 +190,50 @@
     },
     {
       "slug": "ramelau",
+      "index": true,
       "name": "Le mont Ramelau",
       "nights": "1 à 2 nuits",
       "for": [
         "avantgardiste"
       ],
-      "summary": "Le point culminant du pays, à gravir de nuit pour voir le soleil se lever sur les deux côtes. Ça se mérite, et c'est inoubliable.",
+      "summary": "Le point culminant de l'île de Timor, à 2 963 m, coiffé d'une statue de la Vierge et but d'un pèlerinage. On le gravit depuis Hato-Builico, et le lever du soleil au sommet se mérite.",
       "story": [
-        "Le point culminant du pays se gravit de nuit, pour voir le soleil se lever sur les deux côtes. Ça se mérite, et c'est inoubliable. L'ascension part du village de Hato-Builico, un village de montagne tout simple, et le lever de soleil au sommet révèle la vue sur les deux côtes, à mesure que la lumière monte.",
-        "Pour y arriver, les routes de montagne déroulent leurs paysages de caféiers, de virage en virage. En chemin, Maubisse, village de montagne sur la route, fait une bonne halte."
+        "Toit de l'île de Timor, le mont Ramelau culmine à 2 963 m et se mérite. Au sommet, une statue de la Vierge haute de trois mètres, venue d'Italie, se dresse sur la plateforme, et l'on peut camper sur le col juste en dessous pour voir le soleil se coucher puis se lever. Chaque année, autour du 25 mars, le pèlerinage de l'Annonciation conduit les fidèles jusque là-haut.",
+        "La plupart des ascensions partent du village de Hato-Builico, à 3 km au nord-est du sommet : environ quatre heures de montée par l'ancien chemin de pèlerinage. Pour y arriver, Maubisse, ville historique des collines où les habitants de Dili viennent en week-end, est à 1 h 30 ou 2 h de route en 4x4.",
+        "Hors des sentiers battus, le sentier d'Aimeta attaque la montagne par le nord, sur des chemins de chevriers absents des cartes : un guide local s'impose, et des chevaux peuvent porter les bagages. Ainaro, petite ville de montagne qui donne son nom à la municipalité, a été presque entièrement détruite en 1999."
       ],
-      "sleep": "À Hato-Builico, en hébergement simple.",
+      "sleep": "À Hato-Builico, près du départ du sentier, ou sous la tente sur le col juste sous le sommet, en saison sèche.",
       "see": [
         {
-          "name": "Le lever de soleil au sommet",
-          "note": "La vue sur les deux côtes, à mesure que la lumière se lève."
+          "name": "Le sommet et la statue de la Vierge",
+          "note": "À 2 963 m, une statue de la Vierge de trois mètres, venue d'Italie, se dresse sur la plateforme du sommet. En saison sèche, on peut camper sur le col juste en dessous pour le coucher et le lever du soleil."
         },
         {
           "name": "Le village de Hato-Builico",
-          "note": "Le point de départ de l'ascension, un village de montagne tout simple."
+          "note": "Le départ principal, à 3 km au nord-est du sommet : environ quatre heures de montée pour une personne en forme, par l'ancien chemin de pèlerinage."
         },
         {
-          "name": "Les routes de montagne",
-          "note": "Des paysages de caféiers, de virage en virage."
+          "name": "Le pèlerinage de l'Annonciation",
+          "note": "Chaque année, autour du 25 mars, les fidèles montent au sommet, dédié à la Vierge, pour la fête de l'Annonciation."
+        },
+        {
+          "name": "Maubisse",
+          "note": "Une ville historique dans les collines, à 70 km au sud de Dili, où les habitants de la capitale viennent en week-end. Hato-Builico est à 1 h 30 ou 2 h de route, en 4x4."
         }
       ],
       "hidden": [
         {
-          "name": "Maubisse",
-          "note": "Un village de montagne sur la route, pour une halte."
+          "name": "Le sentier d'Aimeta",
+          "note": "La seconde voie, par le nord, sur des chemins de chevriers absents des cartes : un guide local est indispensable, et on peut y louer des chevaux pour les bagages."
+        },
+        {
+          "name": "Ainaro",
+          "note": "La petite ville de montagne qui donne son nom à la municipalité du Ramelau, à 78 km au sud de Dili, presque entièrement détruite en 1999."
         }
       ],
-      "eat": "Le café des montagnes, pour te réchauffer avant l'ascension.",
-      "getAround": "Voiture avec chauffeur.",
-      "tip": "Pars de nuit pour être au sommet au lever du soleil."
+      "eat": "Ni eau potable ni village au-delà de Hato-Builico : monte avec ton eau et tes vivres. En redescendant, goûte le café, deuxième produit d'exportation du pays après le pétrole.",
+      "getAround": "Voiture de location avec chauffeur, comme le conseille France Diplomatie. De Maubisse, compte 1 h 30 à 2 h jusqu'à Hato-Builico, en 4x4 ; en saison des pluies, la route peut être coupée.",
+      "tip": "Le sommet peut geler en saison sèche, et le froid, la pluie et le vent de la saison humide exposent à l'hypothermie : prends de quoi te couvrir."
     }
   ],
   "itineraries": [

@@ -272,6 +272,7 @@
     },
     {
       "slug": "ayutthaya",
+      "index": true,
       "name": "Ayutthaya",
       "nights": "1 nuit ou une journée",
       "for": [
@@ -279,30 +280,44 @@
         "souvenirs",
         "tous"
       ],
-      "summary": "L'ancienne capitale du royaume de Siam, où les temples en ruines classés à l'Unesco se mêlent aux racines des arbres, à 1 h 30 de Bangkok. Une escapade qui remet les idées en place.",
+      "summary": "L'ancienne capitale du royaume de Siam, détruite par les Birmans en 1767, dont les temples en ruines classés à l'Unesco se mêlent aux racines des arbres. À 1 h 30 de train de Bangkok, pour une journée ou une nuit.",
       "story": [
-        "À 1 h 30 de Bangkok, l'ancienne capitale du royaume de Siam mêle ses temples en ruines, classés à l'Unesco, aux racines des arbres. Une escapade qui remet les idées en place. Au Wat Mahathat, la célèbre tête de Bouddha prise dans les racines d'un arbre est l'image qu'on garde en tête.",
-        "Au bord de la rivière, le Wat Chaiwatthanaram est superbe au coucher du soleil, quand la pierre se teinte d'or. Et au Wat Phra Si Sanphet, trois grands stupas alignés forment le symbole de la ville."
+        "Détruite par les Birmans en 1767, l'ancienne capitale du royaume de Siam laisse des temples en ruines, classés à l'Unesco, que les racines des arbres ont gagnés. À 1 h 30 de train de Bangkok, commence par le Wat Mahathat : fondé au XIVe siècle, il est célèbre pour sa tête de Bouddha enlacée par les racines d'un figuier étrangleur. Le trésor trouvé sous son prang en 1956 est exposé au musée Chao Sam Phraya.",
+        "Juste au nord, le Wat Ratchaburana garde sur son grand prang des décors en stuc, et un escalier raide descend dans sa crypte, ornée de rares fresques du début de la période d'Ayutthaya. Le Wat Phra Si Sanphet, ancien temple royal élevé dans l'enceinte du palais, aligne ses trois chedis, reliquaires de rois. Passe ensuite sur la rive ouest du Chao Phraya pour le Wat Chaiwatthanaram : son grand prang entouré de quatre plus petits figure le mont Meru.",
+        "Pour souffler, le Wat Lokayasutharam allonge un grand Bouddha couché, couvert d'offrandes de fleurs, de lotus et de feuilles d'or. De l'autre côté du canal, face à l'ancien palais, le Wat Na Phra Men fait partie des rares temples épargnés en 1767 : son hall d'ordination abrite un grand Bouddha couronné en bronze."
       ],
-      "sleep": "Une nuit sur place permet de voir les ruines au lever du soleil, sans les groupes.",
+      "sleep": "Sur l'île de la vieille ville, cernée par le Chao Phraya, la Pa Sak et un canal, au plus près des temples. Une nuit sur place laisse le temps de voir aussi ceux de la rive ouest.",
       "see": [
         {
           "name": "Le Wat Mahathat",
-          "note": "Avec la célèbre tête de Bouddha prise dans les racines d'un arbre. L'image qu'on garde en tête."
-        },
-        {
-          "name": "Le Wat Chaiwatthanaram",
-          "note": "Au bord de la rivière, superbe au coucher du soleil, quand la pierre se teinte d'or."
+          "note": "Fondé au XIVe siècle au cœur du parc historique, il est célèbre pour sa tête de Bouddha enlacée par les racines d'un figuier étrangleur. Son trésor, mis au jour en 1956, est au musée Chao Sam Phraya."
         },
         {
           "name": "Le Wat Phra Si Sanphet",
-          "note": "Trois grands stupas alignés, le symbole de la ville."
+          "note": "L'ancien temple royal, élevé dans l'enceinte du palais. Ses trois chedis alignés, restaurés, sont des reliquaires de rois d'Ayutthaya."
+        },
+        {
+          "name": "Le Wat Ratchaburana",
+          "note": "Juste au nord du Wat Mahathat, son grand prang garde des décors en stuc. Un escalier raide descend dans sa crypte, ornée de rares fresques du début de la période d'Ayutthaya."
+        },
+        {
+          "name": "Le Wat Chaiwatthanaram",
+          "note": "Sur la rive ouest du Chao Phraya, hors de l'île : un grand prang entouré de quatre plus petits, qui figure le mont Meru de la cosmologie bouddhique. On y va par la route ou en bateau."
         }
       ],
-      "hidden": [],
-      "eat": "Les crêpes sucrées « roti sai mai », spécialité locale.",
-      "getAround": "Train depuis Bangkok, puis vélo de location entre les sites.",
-      "tip": "Le site est vaste et la chaleur écrasante en journée : commence tôt.",
+      "hidden": [
+        {
+          "name": "Le Wat Lokayasutharam",
+          "note": "Un grand Bouddha couché, auquel les fidèles viennent offrir fleurs, lotus et feuilles d'or."
+        },
+        {
+          "name": "Le Wat Na Phra Men",
+          "note": "Au nord du canal, face à l'ancien palais, l'un des rares temples épargnés par les Birmans en 1767. Son hall d'ordination abrite un grand Bouddha couronné en bronze."
+        }
+      ],
+      "eat": "Le roti sai mai, une crêpe très fine roulée autour de fils de sucre filé, à la pâte parfois colorée au pandan. Une douceur apportée au royaume d'Ayutthaya par des marchands musulmans indiens.",
+      "getAround": "Train depuis Bangkok, en 1 h 30 environ, ou depuis la gare de l'aéroport Don Mueang, reliée au terminal 1 par une passerelle. Le Wat Chaiwatthanaram, hors de l'île, se rejoint par la route ou en bateau.",
+      "tip": "Dans les temples encore en activité, comme le Wat Na Phra Men, couvre épaules et genoux et retire tes chaussures avant d'entrer dans les bâtiments.",
       "photo": {
         "src": "/images/destinations/thailande/ayutthaya.jpg",
         "alt": "La tête de Bouddha prise dans les racines d'un arbre, au Wat Mahathat d'Ayutthaya",
@@ -315,41 +330,51 @@
     },
     {
       "slug": "krabi",
+      "index": true,
       "name": "Krabi et Railay",
       "nights": "3 nuits",
       "for": [
         "experimentateur",
         "avantgardiste"
       ],
-      "summary": "Des falaises calcaires qui plongent dans une mer turquoise, sur la côte d'Andaman. Un décor à couper le souffle, et une très bonne base pour partir vers les îles.",
+      "summary": "Des falaises calcaires qui plongent dans la mer d'Andaman, entre Ao Nang, Railay et une myriade d'îles. Une très bonne base pour l'escalade, les plages et les sorties en bateau.",
       "story": [
-        "Sur la côte d'Andaman, des falaises calcaires plongent dans une mer turquoise : un décor à couper le souffle, et une très bonne base pour partir vers les îles. Cernée de falaises, la plage de Railay n'est accessible qu'en bateau. On adore ce côté bout du monde.",
-        "Pour une journée en mer, la tournée des quatre îles se fait en bateau à longue queue, d'île en île, avec baignade et snorkeling au programme. Autre défi, le point de vue de Railay se mérite : la montée est raide, mais la vue spectaculaire. Mets des chaussures adaptées, pas tes tongs. Encore plus haut, le temple de la Grotte du Tigre t'attend au bout de 1 260 marches. Tes cuisses vont protester, mais la vue sur toute la région les fera taire."
+        "Sur la mer d'Andaman, les falaises calcaires de Krabi tombent droit dans l'eau et dessinent un terrain de jeu pour l'escalade, les plages et le bateau. Coupée du continent par ces parois, la péninsule de Railay ne s'atteint qu'en bateau, et ses falaises attirent des grimpeurs du monde entier. Depuis Railay Est, un sentier public file sous les surplombs jusqu'à la plage de Phra Nang, réputée pour sa beauté.",
+        "Au large d'Ao Nang, à environ 8 km, les îles Poda forment un petit archipel avec Ko Kai, Ko Mo et Ko Thap, protégé par un parc national marin. Retour sur le continent pour un vrai défi : au nord-nord-est de Krabi, le temple de la Grotte du Tigre, centre de méditation installé dans les grottes, se mérite au bout d'un escalier de plus de 1 200 marches, parfois très hautes. En haut, un grand Bouddha doré et la vue sur la ville.",
+        "Loin des foules, file à Ban Laem Pho voir le cimetière de coquillages de Susan Hoi : des dalles de calcaire couvertes de coquillages fossilisés, le long du rivage. Plus au nord, le parc national de Than Bok Khorani mêle falaises karstiques, mangroves, îles comme Ko Hong et grottes ornées d'art préhistorique, dont Tham Phi Hua To."
       ],
-      "sleep": "À Ao Nang pour les services, à Railay (accessible en bateau) pour le décor.",
+      "sleep": "À Ao Nang, petite ville balnéaire aux nombreux services, ou à Railay, accessible seulement en bateau : bungalows et resorts côté est, adresses plus chics côté ouest.",
       "see": [
         {
           "name": "La plage de Railay",
-          "note": "Cernée de falaises et accessible uniquement en bateau. On adore ce côté bout du monde."
+          "note": "Une petite péninsule entre Krabi et Ao Nang, coupée du continent par de hautes falaises calcaires : on n'y arrive qu'en bateau. Ses parois attirent des grimpeurs du monde entier."
         },
         {
-          "name": "La tournée des quatre îles",
-          "note": "En bateau à longue queue, d'île en île, avec baignade et snorkeling au programme."
+          "name": "La plage de Phra Nang",
+          "note": "Depuis Railay Est, un sentier public file sous les falaises en surplomb jusqu'à cette plage de la péninsule, réputée pour sa beauté."
         },
         {
-          "name": "Le point de vue de Railay",
-          "note": "Une montée raide, mais une vue spectaculaire. Mets des chaussures adaptées, pas tes tongs."
+          "name": "Les îles Poda",
+          "note": "Ko Poda, Ko Kai, Ko Mo et Ko Thap forment un petit archipel à environ 8 km d'Ao Nang, protégé par le parc national marin de Hat Noppharat Thara-Mu Ko Phi Phi."
+        },
+        {
+          "name": "Le temple de la Grotte du Tigre",
+          "note": "Au nord-nord-est de Krabi, un centre de méditation dans les grottes. Un escalier de plus de 1 200 marches, parfois très hautes, monte à un grand Bouddha doré, avec vue sur la ville de Krabi."
         }
       ],
       "hidden": [
         {
-          "name": "Le temple de la Grotte du Tigre",
-          "note": "1 260 marches jusqu'au sommet. Tes cuisses vont protester, mais la vue sur toute la région les fera taire."
+          "name": "Le cimetière de coquillages de Susan Hoi",
+          "note": "À Ban Laem Pho, dans le parc national, des dalles de calcaire s'étirent le long du rivage, couvertes de coquillages d'eau douce fossilisés."
+        },
+        {
+          "name": "Le parc national de Than Bok Khorani",
+          "note": "Au nord de Krabi, des falaises karstiques, des mangroves et des grottes ornées d'art préhistorique, comme Tham Phi Hua To. Le parc englobe aussi des îles, dont Ko Hong."
         }
       ],
-      "eat": "Poissons grillés et curry de crabe, face à la mer, dans les restaurants du bord de l'eau.",
-      "getAround": "Bateaux à longue queue entre les plages, minibus entre les villes.",
-      "tip": "De mai à octobre, la mer peut être agitée de ce côté du pays. Dans ce cas, mets plutôt le cap sur les îles du golfe.",
+      "eat": "La cuisine du sud du pays, riche en piments et en épices : le kaeng tai pla, curry à la sauce de poisson fermentée servi avec du riz et des légumes frais, et le khao yam, riz mêlé d'herbes.",
+      "getAround": "Bateaux à longue queue depuis la plage d'Ao Nang vers Railay et les plages voisines. De Railay Ouest partent des ferries pour Ko Phi Phi et Phuket. L'aéroport international de Krabi est la porte d'entrée.",
+      "tip": "La haute saison va de novembre à avril. De mai à décembre, c'est la saison des pluies dans le parc marin : vérifie la météo avant toute sortie en bateau.",
       "photo": {
         "src": "/images/destinations/thailande/krabi.jpg",
         "alt": "Les falaises calcaires de Railay, près de Krabi",
@@ -362,40 +387,50 @@
     },
     {
       "slug": "koh-lanta",
+      "index": true,
       "name": "Koh Lanta",
       "nights": "3 nuits",
       "for": [
         "souvenirs"
       ],
-      "summary": "Une île longue et paisible, bordée de grandes plages, loin de l'agitation des îles plus connues. Le spot idéal pour ralentir et finir ton voyage en douceur.",
+      "summary": "Une île longue et peu construite, bordée de grandes plages sur sa côte ouest, avec un village de pêcheurs sur pilotis à l'est. Le spot idéal pour ralentir et finir ton voyage en douceur.",
       "story": [
-        "Une île longue et paisible, bordée de grandes plages, loin de l'agitation des îles plus connues : le spot idéal pour ralentir et finir ton voyage en douceur. Sur la côte ouest, les plages sont longues, peu construites, et parfaites pour regarder le soleil se coucher sur la mer.",
-        "Côté est, la vieille ville de Lanta aligne ses maisons sur pilotis, dans une ambiance paisible de village de pêcheurs. Tout au bout de l'île, le parc national de Mu Ko Lanta garde un phare et une plage sauvage, comme au bout du monde. En saison sèche, offre-toi l'excursion à Koh Rok : deux îlots, une eau claire et du snorkeling."
+        "Peu construite, Ko Lanta Yai aligne ses grandes plages sur la côte ouest et invite à ralentir pour finir le voyage en douceur. Klong Dao, Long Beach et Klong Khong sont les plus grandes, et plus au sud se cachent d'autres plages, bien moins accessibles. De l'autre côté, aux deux tiers de la côte est, la vieille ville de Lanta garde ses maisons de bois sur pilotis, village de pêcheurs où vit une grande partie des Chao Ley, les « gens de la mer ».",
+        "Tout au sud, le parc national de Mu Ko Lanta, créé en 1990, protège la pointe de l'île et son phare du cap Lamtanod, ainsi qu'une cinquantaine d'îles entre forêt tropicale, mangroves et récifs coralliens. À 26 km au large, les îlots de Koh Rok, Ko Rok Nok et Ko Rok Nai, ont servi de décor à la première saison de Koh-Lanta.",
+        "Pour souffler, Koh Ngai, autre île du parc, se rejoint en ferry depuis le quai de Klong Dao : on y vient pour la plongée, ses longues plages blanches et le calao pie qui y vit. Et sans quitter Lanta, enfonce-toi dans la forêt de l'intérieur, entre monts calcaires, cours d'eau et grottes, dont une abrite des chauves-souris."
       ],
-      "sleep": "Sur la côte ouest, de Long Beach à Kantiang Bay selon le calme recherché.",
+      "sleep": "Sur la côte ouest, le long des grandes plages de Klong Dao, Long Beach et Klong Khong. Ban Saladan, au nord, est le bourg principal et le port des ferries.",
       "see": [
         {
           "name": "Les plages de la côte ouest",
-          "note": "Longues, peu construites, et parfaites pour regarder le soleil se coucher sur la mer."
+          "note": "Klong Dao, Long Beach et Klong Khong, les plus grandes, s'étirent sur la côte ouest. Plus au sud, d'autres plages, bien moins accessibles."
         },
         {
           "name": "La vieille ville de Lanta",
-          "note": "Des maisons sur pilotis côté est, et une ambiance paisible de village de pêcheurs."
+          "note": "Ban Lanta, aux deux tiers de la côte est, moins développée : un village de pêcheurs aux vieilles maisons de bois sur pilotis, où vit une grande partie des Chao Ley, les « gens de la mer »."
         },
         {
           "name": "Le parc national de Mu Ko Lanta",
-          "note": "Le phare et une plage sauvage, tout au bout de l'île, comme au bout du monde."
+          "note": "Créé en 1990, il couvre la pointe sud de Ko Lanta Yai, avec le phare du cap Lamtanod, et une cinquantaine d'îles, entre forêt tropicale, mangroves et récifs coralliens."
+        },
+        {
+          "name": "Koh Rok",
+          "note": "À 26 km au sud, les îlots de Ko Rok Nok et Ko Rok Nai, dans le parc national, ont servi de décor à la première saison de Koh-Lanta."
         }
       ],
       "hidden": [
         {
-          "name": "Excursion à Koh Rok",
-          "note": "Deux îlots, une eau claire et du snorkeling, à faire en saison sèche."
+          "name": "Koh Ngai",
+          "note": "Une île du parc national, réputée pour la plongée et ses longues plages blanches, où vit le calao pie. Un ferry part chaque jour du quai de Klong Dao."
+        },
+        {
+          "name": "La forêt de l'intérieur",
+          "note": "Au centre de Ko Lanta Yai, des monts calcaires couverts de forêt tropicale humide, des cours d'eau et des grottes, dont une abrite des chauves-souris."
         }
       ],
-      "eat": "Les petits restaurants de plage, et les marchés de l'île.",
-      "getAround": "Scooter très répandu, mais dangereux sans expérience : préfère les tuk-tuks.",
-      "tip": "Viens de novembre à avril : pendant la saison des pluies, beaucoup d'établissements ferment.",
+      "eat": "La cuisine du sud : le kaeng lueang, curry aigre, et le kaeng tai pla, à la sauce de poisson fermentée, servi avec riz et légumes frais. Ban Saladan, au nord, a son marché.",
+      "getAround": "Ferries quotidiens depuis Krabi, Phuket et Ko Phi Phi. Par la route, un bac depuis le continent, puis le pont entre Lanta Noi et Lanta Yai. Le scooter est très répandu, mais dangereux sans expérience.",
+      "tip": "Viens de novembre à avril. Pendant la saison des pluies, de mi-mai à fin octobre, certaines petites îles du parc ferment aux visiteurs.",
       "photo": {
         "src": "/images/destinations/thailande/koh-lanta.jpg",
         "alt": "Une plage de Koh Lanta",
@@ -456,6 +491,7 @@
     },
     {
       "slug": "koh-samui-phangan-tao",
+      "index": true,
       "name": "Koh Samui, Koh Phangan et Koh Tao",
       "nights": "5 à 7 nuits",
       "for": [
@@ -464,9 +500,9 @@
       ],
       "summary": "Trois îles du golfe de Thaïlande, trois ambiances : Samui la confortable, Phangan la fêtarde, Tao la plongeuse. On saute de l'une à l'autre en bateau, pour finir le voyage les pieds dans le sable.",
       "story": [
-        "Trois îles du golfe de Thaïlande, trois ambiances : Samui la confortable, Phangan la fêtarde, Tao la plongeuse. On saute de l'une à l'autre en bateau, pour finir le voyage les pieds dans le sable. À Samui, les plages de Chaweng et Lamai, le village de pêcheurs de Bo Phut et son marché de nuit, et le grand Bouddha du Wat Phra Yai composent le programme.",
-        "Au large de Samui, le parc marin de Mu Ko Ang Thong est un archipel protégé d'une quarantaine d'îles, à rejoindre en excursion depuis Samui ou Phangan. À Koh Tao, la plongée est l'activité reine : des eaux claires et chaudes, de nombreux sites et un grand choix d'écoles de plongée.",
-        "Juste au large de Koh Tao, Koh Nang Yuan relie ses trois îlots par un banc de sable. Et pour une sortie fraîche loin des plages, enfonce-toi dans l'intérieur boisé de Samui jusqu'aux cascades de Na Muang."
+        "Trois îles du golfe de Thaïlande, trois ambiances : Samui la confortable, Phangan la fêtarde, Tao la plongeuse, reliées par ferries et vedettes. Sur Samui, les plages de Chaweng et Lamai, le village de pêcheurs de Bo Phut et son marché de nuit, et le grand Bouddha du Wat Phra Yai composent le programme.",
+        "Cap ensuite sur Haad Rin, à la pointe sud de Koh Phangan : chaque mois, autour de la pleine lune, la Full Moon Party anime Sunrise Beach toute la nuit, jusqu'au lever du soleil. Au large de Samui, le parc marin de Mu Ko Ang Thong aligne 42 îles calcaires, avec grottes et lacs d'eau de mer intérieurs. À Koh Tao, la plongée est reine : eaux claires et chaudes, nombreux sites et grand choix d'écoles.",
+        "Juste au large de Koh Tao, Koh Nang Yuan relie ses trois îlots par un banc de sable. Et loin des plages, enfonce-toi dans la jungle de Samui jusqu'aux cascades de Na Muang, en gardant le pied sûr : les glissades y ont déjà fait des blessés graves."
       ],
       "sleep": "À Samui, Chaweng pour l'animation ou Bo Phut et son village de pêcheurs. À Koh Tao, Sairee, la plage principale. À Phangan, Haad Rin si tu viens pour la fête.",
       "see": [
@@ -476,11 +512,15 @@
         },
         {
           "name": "Le parc marin de Mu Ko Ang Thong",
-          "note": "Un archipel protégé d'une quarantaine d'îles au large de Samui, à rejoindre en excursion depuis Samui ou Phangan."
+          "note": "Un parc national marin de 42 îles calcaires au large de Samui, avec grottes et lacs d'eau de mer intérieurs, à rejoindre en excursion depuis Samui ou Phangan."
         },
         {
           "name": "La plongée à Koh Tao",
           "note": "L'activité reine de l'île : des eaux claires et chaudes, de nombreux sites et un grand choix d'écoles de plongée."
+        },
+        {
+          "name": "Haad Rin et la Full Moon Party",
+          "note": "À la pointe sud de Koh Phangan, la plage de Sunrise Beach accueille chaque mois, autour de la pleine lune, une fête qui dure toute la nuit, jusqu'au lever du soleil."
         }
       ],
       "hidden": [
@@ -490,15 +530,16 @@
         },
         {
           "name": "Les cascades de Na Muang",
-          "note": "Dans l'intérieur boisé de Samui, une sortie fraîche loin des plages."
+          "note": "Dans la jungle de l'intérieur de Samui, une sortie fraîche loin des plages. Prudence : des glissades y ont causé des blessures graves."
         }
       ],
-      "eat": "Poissons et fruits de mer grillés, currys thaïs et noix de coco, que Samui cultive et exporte.",
+      "eat": "Les plats propres à Samui : salades épicées à la noix de coco, bouillon de calmar, salade de poisson cru à la pâte de crevette. Et les marchés de nuit, comme celui du village de pêcheurs de Bo Phut.",
       "getAround": "Vols vers l'aéroport de Samui ou ferry depuis le continent, par Don Sak. Ferries et vedettes relient régulièrement Samui, Phangan et Koh Tao.",
       "tip": "Les plus fortes pluies tombent en général de mi-octobre à début décembre. À la Full Moon Party, la police renforce les contrôles antidrogue : n'achète rien."
     },
     {
       "slug": "chiang-rai",
+      "index": true,
       "name": "Chiang Rai",
       "nights": "2 nuits",
       "for": [
@@ -507,9 +548,9 @@
       ],
       "summary": "Tout au nord du pays, une ville paisible au bord de la rivière Kok, célèbre pour ses créations d'artistes, du Temple blanc au Temple bleu en passant par la Maison noire. À glisser après Chiang Mai.",
       "story": [
-        "Tout au nord du pays, au bord de la rivière Kok, cette ville paisible est célèbre pour ses créations d'artistes, à glisser après Chiang Mai. Le Wat Rong Khun, le Temple blanc, est l'œuvre de l'artiste Chalermchai Kositpipat, toujours en chantier. On y entre par un pont au-dessus de mains tendues qui figurent le désir.",
-        "Bleu et or au-dehors, le Wat Rong Suea Ten, le Temple bleu, abrite un grand Bouddha d'un blanc nacré, et son décor est signé d'un artiste qui a travaillé au Temple blanc. Au Baan Dam, la Maison noire, le domaine-musée de l'artiste Thawan Duchanee réunit des dizaines de bâtiments qui mêlent style du nord et audace contemporaine.",
-        "Plus discret, le Wat Phra Kaew de Chiang Rai a son histoire : c'est ici que le Bouddha d'émeraude, aujourd'hui à Bangkok, aurait été découvert au XVe siècle, quand un chedi s'est fendu."
+        "Tout au nord du pays, au bord de la rivière Kok, Chiang Rai est célèbre pour ses créations d'artistes, à glisser après Chiang Mai. Au Wat Rong Khun, le Temple blanc, œuvre toujours en chantier de Chalermchai Kositpipat, on entre par un pont au-dessus de mains tendues qui figurent le désir.",
+        "Bleu et or au-dehors, le Wat Rong Suea Ten, le Temple bleu, abrite un grand Bouddha d'un blanc nacré, et son décor est signé d'un artiste formé au Temple blanc. Au Baan Dam, la Maison noire, le domaine-musée de Thawan Duchanee réunit des dizaines de bâtiments entre style du nord et audace contemporaine. Monte enfin au Wat Phra That Doi Chom Thong, sur la colline où le roi Mangrai aurait choisi le site de la ville : un chedi doré, et le pilier de la ville depuis 1992.",
+        "Plus discret, le Wat Phra Kaew de Chiang Rai a son histoire : c'est ici que le Bouddha d'émeraude, aujourd'hui à Bangkok, aurait été découvert au XVe siècle, quand un chedi s'est fendu. Tout près, au Wat Phra Sing de Chiang Rai, Thawan Duchanee a décoré les portes de l'ubosot, et la Wihan Kaew raconte en peintures la légende du Phra Singh."
       ],
       "sleep": "Dans le centre-ville, pratique pour les restaurants et pour rayonner vers les temples des environs.",
       "see": [
@@ -524,20 +565,29 @@
         {
           "name": "Le Baan Dam, la Maison noire",
           "note": "Le domaine-musée de l'artiste Thawan Duchanee : des dizaines de bâtiments qui mêlent style du nord et audace contemporaine."
+        },
+        {
+          "name": "Le Wat Phra That Doi Chom Thong",
+          "note": "Sur une colline au bord de la Kok, où le roi Mangrai aurait choisi au XIIIe siècle le site de la ville. Son chedi doré abrite des reliques, et le pilier de la ville s'y trouve depuis 1992."
         }
       ],
       "hidden": [
         {
           "name": "Le Wat Phra Kaew de Chiang Rai",
           "note": "C'est ici que le Bouddha d'émeraude, aujourd'hui à Bangkok, aurait été découvert au XVe siècle, quand un chedi s'est fendu."
+        },
+        {
+          "name": "Le Wat Phra Sing de Chiang Rai",
+          "note": "En centre-ville, un temple dont les portes de l'ubosot ont été décorées par Thawan Duchanee, l'artiste de la Maison noire. Des peintures sur la légende du Phra Singh ornent la Wihan Kaew."
         }
       ],
       "eat": "Le khao soi, nouilles aux œufs dans un curry au lait de coco, emblème du nord, que la province décline aussi à sa façon.",
-      "getAround": "Vol depuis Bangkok ou bus depuis Chiang Mai. Le Temple blanc et les autres sites hors du centre se rejoignent en taxi ou avec un chauffeur.",
+      "getAround": "Vol depuis Bangkok ou bus depuis Chiang Mai. Un bateau relie aussi chaque jour Chiang Rai à Tha Ton, sur la Kok. Le Temple blanc et les autres sites hors du centre se rejoignent en taxi ou avec un chauffeur.",
       "tip": "France Diplomatie déconseille formellement toute la frontière birmane, au nord de la province, Triangle d'or compris. Reste sur Chiang Rai et ses temples."
     },
     {
       "slug": "sukhothai",
+      "index": true,
       "name": "Sukhothai",
       "nights": "2 nuits",
       "for": [
@@ -546,11 +596,11 @@
       ],
       "summary": "Les ruines de l'ancienne capitale du royaume de Sukhothai, entre stupas en bouton de lotus, bouddhas géants et bassins, classées par l'UNESCO. Une étape paisible à vélo, sur la route entre Bangkok et Chiang Mai.",
       "story": [
-        "Sur la route entre Bangkok et Chiang Mai, les ruines de l'ancienne capitale du royaume de Sukhothai, classées par l'UNESCO, mêlent stupas en bouton de lotus, bouddhas géants et bassins. Une étape paisible, à parcourir à vélo. Temple majeur du parc historique, le Wat Mahathat montre son stupa en bouton de lotus et sa base ornée de disciples en stuc.",
-        "Au Wat Si Chum, un immense Bouddha assis, le Phra Achana, est enserré dans un haut mandapa de la fin du XIVe siècle. Tout près du Wat Mahathat, le Wat Sa Si est posé au milieu du lac Traphang Trakuan, avec son stupa de style cinghalais.",
-        "Plus au nord, le parc historique de Si Satchanalai garde la seconde ville du royaume : le Wat Chang Lom et sa ceinture d'éléphants, et les ruines d'anciens fours à céladon."
+        "Sur la route entre Bangkok et Chiang Mai, les ruines de l'ancienne capitale du royaume de Sukhothai, classées par l'UNESCO, mêlent stupas en bouton de lotus, bouddhas géants et bassins. Temple majeur du parc historique, le Wat Mahathat montre son stupa en bouton de lotus et sa base ornée de disciples en stuc. Tout près, le Wat Sa Si se pose au milieu du lac Traphang Trakuan, avec son stupa de style cinghalais.",
+        "Au Wat Si Chum, un immense Bouddha assis, le Phra Achana, est enserré dans un haut mandapa de la fin du XIVe siècle. Le Wat Si Sawai remonte plus loin encore : fondé comme sanctuaire hindou dédié à Vishnou, il aligne trois prangs de latérite entre double rempart et douves, avant d'être devenu bouddhique.",
+        "Pour prendre de la hauteur, grimpe au Wat Saphan Hin par son chemin de dalles d'ardoise : sur la colline, le Phra Attharot, Bouddha debout de 12,5 m, domine la plaine. Plus au nord, le parc historique de Si Satchanalai garde la seconde ville du royaume, avec le Wat Chang Lom et sa ceinture d'éléphants, et les ruines d'anciens fours à céladon."
       ],
-      "sleep": "Dans la nouvelle ville de Sukhothai, à l'est des ruines, ou près de l'entrée du parc historique pour commencer tôt.",
+      "sleep": "Dans la nouvelle ville de Sukhothai, à 12 km à l'est des ruines, où arrivent les bus, ou près de l'entrée du parc historique pour commencer tôt.",
       "see": [
         {
           "name": "Le Wat Mahathat",
@@ -563,20 +613,29 @@
         {
           "name": "Le Wat Sa Si",
           "note": "Posé au milieu du lac Traphang Trakuan, tout près du Wat Mahathat, avec son stupa de style cinghalais."
+        },
+        {
+          "name": "Le Wat Si Sawai",
+          "note": "L'un des plus vieux temples de la ville, fondé comme sanctuaire hindou dédié à Vishnou : trois prangs de latérite, entourés d'un double rempart et de douves, adaptés au bouddhisme au XIVe siècle."
         }
       ],
       "hidden": [
         {
           "name": "Le parc historique de Si Satchanalai",
           "note": "La seconde ville du royaume, plus au nord : le Wat Chang Lom et sa ceinture d'éléphants, et les ruines d'anciens fours à céladon."
+        },
+        {
+          "name": "Le Wat Saphan Hin",
+          "note": "Sur une colline au-dessus de la plaine, au bout d'un chemin et d'un escalier de dalles d'ardoise : un grand Bouddha debout de 12,5 m, le Phra Attharot."
         }
       ],
       "eat": "Les nouilles de Sukhothai, une soupe de nouilles de riz au porc, avec haricots verts émincés, cacahuètes pilées et citron vert.",
-      "getAround": "Bus depuis Bangkok, Phitsanulok ou Chiang Mai, ou vol depuis Bangkok. Dans le parc, on circule à vélo, loué près de l'entrée.",
+      "getAround": "Bus depuis Bangkok, Phitsanulok ou Chiang Mai jusqu'à la gare routière de la nouvelle ville, ou vol depuis Bangkok. Bus, tuk-tuks et songthaews relient la vieille ville, et le vélo est une option.",
       "tip": "À la pleine lune de novembre, le parc historique accueille les fêtes de Loy Krathong : réserve ton logement longtemps à l'avance si tu viens à cette période."
     },
     {
       "slug": "kanchanaburi",
+      "index": true,
       "name": "Kanchanaburi et la rivière Kwaï",
       "nights": "2 nuits",
       "for": [
@@ -585,9 +644,9 @@
       ],
       "summary": "Une ville au bord de la rivière Kwaï, entre mémoire de la Seconde Guerre mondiale et cascades en gradins dans la jungle. À l'ouest de Bangkok, facile à rejoindre en train pour deux jours d'histoire et de nature.",
       "story": [
-        "À l'ouest de Bangkok, facile à rejoindre en train, cette ville au bord de la rivière Kwaï offre deux jours d'histoire et de nature, entre mémoire de la Seconde Guerre mondiale et cascades en gradins dans la jungle. Le pont de la rivière Kwaï, bâti par les prisonniers alliés, a été réparé après la guerre et reste en service. Le film, lui, a été tourné à Ceylan.",
-        "Pour comprendre, passe au musée et au cimetière militaire : le Thailand-Burma Railway Centre raconte la « voie ferrée de la mort », où près de la moitié des prisonniers périrent, et le cimetière de Kanchanaburi honore leur mémoire. Côté nature, les chutes d'Erawan, dans le parc national du même nom, déroulent sept niveaux de cascades où l'on se baigne au milieu de petits poissons qui viennent te mordiller les pieds.",
-        "Pour prolonger, monte dans le train jusqu'à Nam Tok : il emprunte le tronçon toujours en service de la voie ferrée de la mort et franchit la rivière Khwae Noi sur le viaduc en bois de Wang Pho."
+        "À l'ouest de Bangkok, facile à rejoindre en train, Kanchanaburi offre deux jours d'histoire et de nature, entre mémoire de la Seconde Guerre mondiale et cascades en gradins dans la jungle. Le pont de la rivière Kwaï, bâti par les prisonniers alliés, a été réparé après la guerre et reste en service. Le film, lui, a été tourné à Ceylan.",
+        "Pour comprendre, passe au musée et au cimetière militaire : le Thailand-Burma Railway Centre raconte la « voie ferrée de la mort », où moururent quelque 12 000 prisonniers alliés et plus de 90 000 travailleurs civils, et le cimetière de Kanchanaburi honore leur mémoire. Le musée JEATH, au confluent de la Khwae Yai et de la Khwae Noi, reconstitue les huttes de bambou des prisonniers. Côté nature, les chutes d'Erawan déroulent sept niveaux de cascades où l'on se baigne au milieu de petits poissons qui viennent te mordiller les pieds.",
+        "Pour prolonger, monte dans le train jusqu'à Nam Tok : il emprunte le tronçon encore en service de la voie ferrée de la mort et franchit la Khwae Noi sur le viaduc de Wang Pho. Plus au calme, le cimetière militaire de Chungkai occupe le site d'un ancien camp de prisonniers, au bord de la rivière."
       ],
       "sleep": "En ville, près de la rivière et des musées, pratique pour rayonner vers le pont et les cascades.",
       "see": [
@@ -597,17 +656,25 @@
         },
         {
           "name": "Le musée et le cimetière militaire",
-          "note": "Le Thailand-Burma Railway Centre raconte la « voie ferrée de la mort », où près de la moitié des prisonniers périrent. Le cimetière de Kanchanaburi honore leur mémoire."
+          "note": "Le Thailand-Burma Railway Centre raconte la « voie ferrée de la mort », où moururent quelque 12 000 prisonniers alliés et plus de 90 000 travailleurs civils. Le cimetière de Kanchanaburi honore leur mémoire."
         },
         {
           "name": "Les chutes d'Erawan",
           "note": "Dans le parc national d'Erawan, sept niveaux de cascades où l'on se baigne au milieu de petits poissons qui viennent te mordiller les pieds."
+        },
+        {
+          "name": "Le musée JEATH",
+          "note": "Fondé en 1977 sur le terrain d'un temple, au confluent de la Khwae Yai et de la Khwae Noi : des huttes de bambou reconstituées, avec dessins, photos et objets des prisonniers."
         }
       ],
       "hidden": [
         {
           "name": "Le train jusqu'à Nam Tok",
           "note": "Le tronçon toujours en service de la voie ferrée de la mort, qui franchit la rivière Khwae Noi sur le viaduc en bois de Wang Pho."
+        },
+        {
+          "name": "Le cimetière militaire de Chungkai",
+          "note": "Sur le site d'un ancien camp de prisonniers, au bord de la rivière, près de la ville : les tombes de soldats britanniques et néerlandais morts en construisant la voie ferrée."
         }
       ],
       "eat": "La cuisine thaïe du centre du pays : currys, sautés et salades épicées, et les poissons de rivière.",

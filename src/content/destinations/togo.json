@@ -142,44 +142,54 @@
   "cities": [
     {
       "slug": "lome",
+      "index": true,
       "name": "Lomé",
       "nights": "2 nuits",
       "for": [
         "tous",
         "technofluenceur"
       ],
-      "summary": "Une capitale vibrante, entre l'effervescence de son grand marché et le mystère du marché des féticheurs. Deux ambiances, une même énergie pour entrer dans le pays.",
+      "summary": "Une capitale vibrante, entre l'effervescence de son grand marché, le mystère du marché des féticheurs et le néogothique de sa cathédrale. Deux jours pour entrer dans le pays.",
       "story": [
-        "Deux ambiances, une même énergie pour entrer dans le pays. Au grand marché, plonge dans le royaume des « Nana Benz », les commerçantes de tissus, dans un tourbillon de couleurs. Puis, pour comprendre un peu mieux le vaudou, rends-toi au marché des féticheurs d'Akodessewa, à l'atmosphère saisissante.",
-        "Le monument de l'Indépendance, surmonté de sa colombe, est un symbole du pays. Et pour rapporter un souvenir fait main, file au Village artisanal, qui rassemble l'artisanat local."
+        "Deux ambiances, une même énergie pour entrer dans le pays. Le grand marché, au pied de la cathédrale, étage ses piments, ses poissons séchés et ses remèdes traditionnels, et son premier étage est le royaume des « Nana Benz », les grandes commerçantes de pagnes en wax. À l'écart du centre, le marché des féticheurs d'Akodessewa aligne fétiches, gris-gris et crânes d'animaux du culte vaudou.",
+        "Tout à côté du marché, la cathédrale du Sacré-Cœur, élevée par les missionnaires allemands en 1901 et 1902, s'inspire de l'église néogothique de Steyl, aux Pays-Bas, et Jean-Paul II y a célébré la messe en 1985. Le monument de l'Indépendance salue le 27 avril 1960 avec sa silhouette humaine sculptée en creux, entre palmiers, pelouses et fontaines.",
+        "Pour souffler, le palais de Lomé, ancien palais des gouverneurs rénové en centre d'art et de culture, ouvre son parc devenu jardin botanique, où vivent plus de quarante espèces d'oiseaux. Et au Musée national du Togo, bijoux, instruments de musique, poupées, poteries et armes racontent les traditions du pays."
       ],
-      "sleep": "Dans le centre ou près de la plage, dans un hôtel sécurisé.",
+      "sleep": "Dans le centre, près du Grand marché et de la cathédrale. Si ton hôtel borde le front de mer, n'en sors pas à pied le soir : France Diplomatie le déconseille.",
       "see": [
         {
           "name": "Le grand marché",
-          "note": "Le royaume des « Nana Benz », les commerçantes de tissus, dans un tourbillon de couleurs."
+          "note": "Au pied de la cathédrale, une halle de trois étages : piments, poissons séchés, épices, remèdes traditionnels. Au premier étage, le royaume des « Nana Benz », les grandes commerçantes de pagnes en wax."
         },
         {
           "name": "Le marché des féticheurs d'Akodessewa",
-          "note": "Pour comprendre un peu mieux le vaudou, dans une atmosphère qui ne laisse pas indifférent."
+          "note": "Dans le quartier d'Akodésséwa, à l'écart du centre, des étals de fétiches, gris-gris, crânes et peaux d'animaux du culte vaudou, très présent dans le sud du pays."
+        },
+        {
+          "name": "La cathédrale du Sacré-Cœur",
+          "note": "Élevée en 1901 et 1902 par les missionnaires allemands, dans un style néogothique inspiré de l'église de Steyl, aux Pays-Bas. Jean-Paul II y a célébré la messe en 1985."
         },
         {
           "name": "Le monument de l'Indépendance",
-          "note": "Un symbole du pays, surmonté de sa colombe."
+          "note": "Hommage à l'indépendance du 27 avril 1960 : une silhouette humaine sculptée en creux par Georges Coustère et Paul Ahyi, entourée de palmiers, de pelouses et de fontaines."
         }
       ],
       "hidden": [
         {
-          "name": "Le Village artisanal",
-          "note": "De l'artisanat local, pour rapporter un souvenir fait main."
+          "name": "Le palais de Lomé",
+          "note": "L'ancien palais des gouverneurs, achevé en 1905, devenu centre d'art et de culture en 2019. Son parc est désormais un jardin botanique où vivent plus de quarante espèces d'oiseaux."
+        },
+        {
+          "name": "Le Musée national du Togo",
+          "note": "Bijoux, instruments de musique, poupées, poteries et armes y retracent les arts et les traditions du pays."
         }
       ],
-      "eat": "Le fufu et la pâte avec sauce arachide.",
-      "getAround": "Taxi-moto (zémidjan) ou taxi.",
-      "tip": "Le soir, évite de te promener sur le front de mer.",
+      "eat": "Le foufou, purée d'igname pilée, avec une sauce à la pâte d'arachide, ou l'akoumé, pâte de maïs servie avec diverses sauces.",
+      "getAround": "Les taxis à plaque jaune, individuels ou collectifs, que conseille France Diplomatie. Les taxis-motos (zémidjans), très utilisés, sont à l'origine de nombreux accidents.",
+      "tip": "Évite la plage et le front de mer dès le coucher du soleil, et ne circule pas à pied ou à moto la nuit.",
       "photo": {
         "src": "/images/destinations/togo/lome.jpg",
-        "alt": "Un monument surmonté d'une colombe sur une place de Lomé",
+        "alt": "Un monument sur une place de Lomé",
         "credit": {
           "author": "Michael Pollak from Österreich",
           "license": "CC BY 2.0",
@@ -189,41 +199,51 @@
     },
     {
       "slug": "kpalime",
+      "index": true,
       "name": "Kpalimé",
       "nights": "2 à 3 nuits",
       "for": [
         "avantgardiste",
         "souvenirs"
       ],
-      "summary": "Une ville verte au milieu des collines, entourée de plantations de café et de cacao. On y vient pour marcher, et le mont Agou se dore dans la lumière du soir.",
+      "summary": "Au pied des monts du Togo, à 120 km de Lomé, une ville entourée de collines vertes et de plantations de café et de cacao. Le point de départ pour marcher vers le mont Agou, le mont Kloto et le plateau de Kuma.",
       "story": [
-        "Ville verte au milieu des collines, Kpalimé est une étape pour marcher. Le mont Agou, point culminant du pays, se contemple dans la lumière du soir. Les cascades de Womé se rejoignent en randonnée, au fil des collines.",
-        "Tout autour, les plantations de café et de cacao se visitent avec des guides locaux, pour découvrir les deux à la source. Et au cœur de la forêt de Kpalimé, guette en silence les papillons : leur diversité est impressionnante."
+        "Au pied des monts du Togo, Kpalimé s'entoure de collines vertes et de plantations : c'est l'étape pour marcher. Au sud-est, le mont Agou, point culminant du pays, se gravit par des sentiers de village, entre cacaoyers, caféiers et bananiers, en passant une cascade, jusqu'à un sommet d'où l'on voit le Ghana. Tout près de la ville, le mont Kloto, deuxième sommet du pays, offre un climat frais, des sentiers et une riche population de papillons.",
+        "Les plantations de café et de cacao sont la grande richesse du Kloto : la région fournit plus de 80 % de la production du pays. En ville, la cathédrale du Saint-Esprit, dont des missionnaires allemands ont posé la première pierre en 1913, a été restaurée en 2001 avant de devenir cathédrale en 2003.",
+        "Pour souffler, monte sur le plateau de Kuma, contre la frontière du Ghana : montagnes boisées, rivières et un climat bien plus frais qu'à Lomé. Et à 5 km au nord-ouest, la forêt classée de Missahoé déroule ravins et montagnes, avec ses coléoptères, ses papillons et ses phasmes."
       ],
-      "sleep": "À Kpalimé ou dans les environs.",
+      "sleep": "À Kpalimé, chef-lieu du Kloto, au carrefour des routes, pour rayonner vers le mont Agou, le mont Kloto et le plateau de Kuma.",
       "see": [
         {
           "name": "Le mont Agou",
-          "note": "Le point culminant du pays, à contempler dans la lumière du soir."
+          "note": "Le point culminant du Togo, à 986 m, au sud-est de la ville. Des sentiers de village grimpent entre cacaoyers, caféiers et bananiers, passent une cascade, et du sommet on voit le Ghana."
         },
         {
-          "name": "Les cascades de Womé",
-          "note": "On les rejoint en randonnée, au fil des collines."
+          "name": "Le mont Kloto",
+          "note": "Le deuxième sommet du pays, tout près de Kpalimé : un climat frais, des sentiers de randonnée et une riche population de papillons."
         },
         {
-          "name": "Les plantations de café et cacao",
-          "note": "À visiter avec des guides locaux, pour découvrir le café et le cacao à la source."
+          "name": "Les plantations de café et de cacao",
+          "note": "La principale richesse de la préfecture du Kloto : la région de Kpalimé fournit plus de 80 % du café et du cacao du pays."
+        },
+        {
+          "name": "La cathédrale du Saint-Esprit",
+          "note": "Sa première pierre a été posée en 1913 par des missionnaires allemands. Restaurée en 2001, elle est devenue cathédrale en 2003."
         }
       ],
       "hidden": [
         {
-          "name": "Les papillons de la forêt de Kpalimé",
-          "note": "Une diversité impressionnante, à guetter en silence au cœur de la forêt."
+          "name": "Le plateau de Kuma",
+          "note": "À une quinzaine de kilomètres, contre la frontière du Ghana, un vaste plateau de montagnes boisées, arrosé de rivières, au climat bien plus frais que celui de Lomé."
+        },
+        {
+          "name": "La forêt classée de Missahoé",
+          "note": "À environ 5 km au nord-ouest de la ville, sur la route de Tomégbé : ravins et montagnes, et une faune riche en coléoptères, papillons et phasmes."
         }
       ],
-      "eat": "Les fruits tropicaux et le café local.",
-      "getAround": "Taxi-brousse depuis Lomé.",
-      "tip": "Pour les randonnées, pars avec un guide local.",
+      "eat": "Le foufou d'igname pilée, l'akoumé de maïs et leurs sauces, comme celle aux feuilles de gboma, l'épinard local.",
+      "getAround": "Taxi collectif depuis Lomé, de jour : France Diplomatie déconseille la route de nuit. Le mont Agou se monte par une route goudronnée, à moto ou en voiture, ou à pied par les sentiers.",
+      "tip": "Au mont Agou, plusieurs postes de contrôle jalonnent la montée, et les autorités locales font payer un droit d'accès aux visiteurs.",
       "photo": {
         "src": "/images/destinations/togo/kpalime.jpg",
         "alt": "Le mont Agou dans la lumière du soir, près de Kpalimé",
@@ -236,41 +256,51 @@
     },
     {
       "slug": "lac-togo",
+      "index": true,
       "name": "Le lac Togo et Togoville",
       "nights": "1 nuit",
       "for": [
         "souvenirs",
         "tous"
       ],
-      "summary": "Un lac lagunaire tout près de la côte, où les pirogues glissent au coucher du soleil, et le village historique de Togoville. Une pause paisible au bord de l'eau.",
+      "summary": "Une lagune d'eau douce, séparée de l'océan par un cordon de dunes, où l'on circule en pirogue. En face, Togoville, le village qui a donné son nom au pays : une pause au bord de l'eau, chargée d'histoire.",
       "story": [
-        "Un lac lagunaire tout près de la côte, où les pirogues glissent au coucher du soleil. La traversée en pirogue te mène à Togoville, un village chargé d'histoire, à découvrir sans te presser.",
-        "Sur les rives du lac, profite du calme, des oiseaux et de la lumière qui change sur l'eau. Et si tu as un peu de temps, pousse jusqu'à Aného, l'ancienne capitale, à l'est."
+        "Séparé de l'océan par un cordon de dunes, ce lac d'eau douce invite à une pause au bord de l'eau. Ici, on circule surtout en pirogue : la traversée part d'Agbodrafo, sur la rive sud, et les pêcheurs font avancer leurs embarcations en plantant de longues perches dans le fond. Juste en face, Togoville est le village qui a donné son nom au pays.",
+        "C'est là qu'en 1884 le roi Mlapa III signa avec Nachtigal le traité du protectorat allemand, et la Maison royale, petit musée, garde son trône. La cathédrale Notre-Dame du Lac Togo, de 1910, mêle peintures de saints africains et statue de la patronne du village. Sur l'autre rive, Agbodrafo, l'ancien Porto-Seguro, fut un haut lieu de la traite négrière avant de devenir une ville balnéaire.",
+        "Pour souffler, les rives du lac forment avec le lac Vogan une zone importante pour les oiseaux, où sternes et oiseaux d'eau migrateurs font halte. Plus à l'est, Aného, l'ancienne Petit-Popo, fut deux fois capitale du Togo et figure sur la liste indicative de l'Unesco."
       ],
-      "sleep": "Au bord du lac.",
+      "sleep": "Sur la rive sud, à Agbodrafo, ville balnéaire entre le lac et l'océan, ou à Aného, plus à l'est.",
       "see": [
         {
           "name": "La traversée en pirogue",
-          "note": "Glisse sur l'eau en pirogue pour rejoindre Togoville."
+          "note": "Sur ce lac peu profond, on circule surtout en pirogue, que les pêcheurs poussent avec de longues perches plantées dans le fond. Depuis Agbodrafo, Togoville est juste en face."
         },
         {
           "name": "Togoville",
-          "note": "Un village chargé d'histoire, à découvrir sans te presser."
+          "note": "Le village qui a donné son nom au pays. En 1884, le roi Mlapa III y signa avec Nachtigal le traité du protectorat allemand : la Maison royale, petit musée, garde son trône."
         },
         {
-          "name": "Les rives du lac",
-          "note": "Du calme, des oiseaux et la lumière qui change sur l'eau."
+          "name": "La cathédrale Notre-Dame du Lac Togo",
+          "note": "À Togoville, une église de 1910 décorée de peintures de saints africains, avec la statue de Notre-Dame du Lac Togo, patronne du village."
+        },
+        {
+          "name": "Agbodrafo",
+          "note": "Sur la rive sud, entre lac et océan, l'ancien Porto-Seguro fut un haut lieu de la traite négrière du XVIIe au début du XIXe siècle. C'est aujourd'hui une ville balnéaire."
         }
       ],
       "hidden": [
         {
+          "name": "Les rives du lac",
+          "note": "Avec le lac Vogan et les lagunes voisines, une zone importante pour les oiseaux : sternes et oiseaux d'eau migrateurs y font halte en longeant l'Afrique de l'Ouest."
+        },
+        {
           "name": "Aného",
-          "note": "L'ancienne capitale, à l'est."
+          "note": "Plus à l'est, entre océan et lagune, l'ancienne Petit-Popo fut deux fois capitale du Togo. Inscrite sur la liste indicative de l'Unesco, elle a un musée régional."
         }
       ],
-      "eat": "Le poisson du lac.",
-      "getAround": "Taxi depuis Lomé.",
-      "tip": "Devant les lieux sacrés, demande toujours avant de sortir ton appareil photo.",
+      "eat": "Les poissons du lac, pêchés au filet, tilapias, carpes ou capitaines, et les crabes, avec l'akoumé, la pâte de maïs.",
+      "getAround": "En taxi depuis Lomé, de jour, par la route nationale N2 qui longe la rive sud. Puis en pirogue pour traverser jusqu'à Togoville.",
+      "tip": "Togoville est un centre du culte vaudou, avec fétiches, sculptures et forêt sacrée : demande toujours avant de sortir ton appareil photo.",
       "photo": {
         "src": "/images/destinations/togo/lac-togo.jpg",
         "alt": "Une pirogue sur le lac Togo au coucher du soleil, à Togoville",
@@ -334,8 +364,8 @@
   ],
   "transport": [
     {
-      "title": "Taxi-moto (zémidjan)",
-      "text": "Il y en a partout. Négocie le prix et réclame un casque."
+      "title": "Taxi (plaque jaune)",
+      "text": "Individuels ou collectifs : c'est ce que conseille France Diplomatie, qui déconseille les taxis-motos (zémidjans), à l'origine de nombreux accidents."
     },
     {
       "title": "Taxi-brousse",
