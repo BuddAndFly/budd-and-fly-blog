@@ -22,6 +22,23 @@
     }
   },
   "summary": "Lagons, motus et montagnes : la Polynésie française, c'est le voyage d'une vie. Le meilleur moment va de mai à octobre, pendant la saison sèche et plus fraîche ; de novembre à avril, il fait plus chaud et humide. Une pièce d'identité en cours de validité suffit, mais le vol passe souvent par un pays étranger, et là, c'est passeport obligatoire.",
+  "intro": [
+    "Lagons, motus et montagnes : la Polynésie française, c'est le voyage d'une vie. Tahiti ouvre ses vallées, Moorea ses baies et ses pitons verts, à 30 minutes de ferry. À Bora Bora, le lagon turquoise s'étale au pied du mont Otemanu, tandis que les atolls des Tuamotu cachent parmi les plus beaux sites de plongée du monde. Et loin de Tahiti, les Marquises, hautes et sauvages, font renaître l'art du tatouage et de la sculpture.",
+    "Le meilleur moment va de mai à octobre, pendant la saison sèche et plus fraîche. De novembre à avril, il fait plus chaud et humide. Pour les papiers, une carte d'identité en cours de validité suffit, comme partout en outre-mer. Mais le vol passe souvent par un pays étranger, et là, c'est passeport obligatoire, avec les formalités du pays de transit, comme l'ESTA pour les États-Unis. Vérifie l'itinéraire de ton vol avant de partir.",
+    "Compte deux semaines pour enchaîner Tahiti et Moorea, Huahine et Bora Bora par les vols inter-îles, puis Rangiroa pour la plongée. Avec dix jours, concentre-toi sur les lagons de la Société : Moorea, Huahine, Taha'a et Bora Bora. Ce guide te raconte chaque archipel, puis te donne toutes les infos pratiques."
+  ],
+  "whenIntro": "Deux saisons rythment la Polynésie : la saison sèche et plus fraîche, de mai à octobre, et la saison chaude et humide, de novembre à avril.",
+  "seasons": [
+    {
+      "title": "La saison sèche, de mai à octobre",
+      "text": "La saison sèche commence en mai, et juin est sec et frais. En juillet, c'est le Heiva, le grand festival de danse, et les baleines arrivent. Les baleines à bosse sont là en août, en haute saison, puis en septembre, un excellent mois. Octobre marque la fin de la saison sèche."
+    },
+    {
+      "title": "La saison chaude, de novembre à avril",
+      "text": "La saison chaude débute en novembre. Décembre et janvier sont chauds et humides, avec des pluies, et février présente un risque de dépressions. En mars, il fait toujours chaud, mais c'est la fin des grosses pluies. Avril fait la transition : la mer est calme, et c'est déjà l'un des bons mois pour partir."
+    }
+  ],
+  "stepsIntro": "Quatre étapes pour ce guide : Tahiti et Moorea, Bora Bora et les îles Sous-le-Vent, les atolls des Tuamotu, puis les Marquises, loin de Tahiti. Lagon, plongée ou culture : chaque archipel a son caractère.",
   "essentials": {
     "bestPeriod": "Mai à octobre",
     "languages": "Français et tahitien",
@@ -115,6 +132,10 @@
         "avantgardiste"
       ],
       "summary": "La grande île et ses vallées, puis Moorea, ses baies spectaculaires et ses pitons verts, à 30 minutes de ferry. Une entrée en douceur dans le voyage, entre lagon et cocotiers.",
+      "story": [
+        "Une entrée en douceur dans le voyage, entre lagon et cocotiers. Sur la grande île, Tahiti, commence par le marché de Papeete : des fleurs, des fruits et de l'artisanat, un festival de couleurs et de parfums. Puis prends le ferry pour Moorea, à 30 minutes, avec ses baies spectaculaires et ses pitons verts.",
+        "Monte au belvédère de Moorea pour la vue plongeante sur les baies de Cook et d'Opunohu. Ensuite, masque et tuba : dans le lagon de Moorea, tu croises en snorkeling raies et requins à pointe noire. Hors des sentiers battus, file tout au bout de la presqu'île de Tahiti, jusqu'à Teahupoo, la vague mythique."
+      ],
       "sleep": "En pension sur Moorea, près de la baie d'Opunohu.",
       "see": [
         {
@@ -158,6 +179,10 @@
         "tous"
       ],
       "summary": "Le lagon le plus célèbre du Pacifique, turquoise au pied du mont Otemanu, et autour, des îles plus calmes comme Huahine et Taha'a. Le rêve polynésien, à vivre en pension.",
+      "story": [
+        "Le rêve polynésien, à vivre en pension. Le lagon de Bora Bora, le plus célèbre du Pacifique, déroule son turquoise au pied du mont Otemanu : fais-en le tour en pirogue ou en bateau. Autour, les îles Sous-le-Vent offrent une version plus calme du décor.",
+        "À Taha'a, le jardin de corail se découvre en snorkeling : tu te laisses porter par un courant léger, au-dessus du corail. Huahine, restée paisible, cache des sites archéologiques, les marae, et des anguilles sacrées. Et pour un petit Bora Bora sans les grands hôtels, file à Maupiti."
+      ],
       "sleep": "En pension à Bora Bora, Huahine ou Taha'a.",
       "see": [
         {
@@ -201,6 +226,10 @@
         "experimentateur"
       ],
       "summary": "Des atolls immenses, des pontons qui s'avancent dans le lagon bleu, et parmi les plus beaux sites de plongée du monde. Les plongeurs savent.",
+      "story": [
+        "Des atolls immenses, des pontons qui s'avancent dans le lagon bleu, et parmi les plus beaux sites de plongée du monde : les plongeurs savent. À Rangiroa, la passe de Tiputa t'attend avec ses dauphins et ses requins, dans le courant.",
+        "Toujours à Rangiroa, le lagon bleu est un lagon dans le lagon, d'un bleu irréel. Et à Fakarava, la passe sud, en réserve de biosphère, abrite le fameux « mur de requins ». Inoubliable."
+      ],
       "sleep": "En pension de famille au bord du lagon, les pieds dans l'eau.",
       "see": [
         {
@@ -239,6 +268,11 @@
         "experimentateur"
       ],
       "summary": "Des îles hautes et sauvages, sans lagon, où l'art du tatouage et de la sculpture renaît. L'archipel est inscrit au patrimoine mondial de l'UNESCO : prévois plusieurs jours, il est loin de Tahiti.",
+      "story": [
+        "Ici, pas de lagon : des îles hautes et sauvages, inscrites au patrimoine mondial de l'UNESCO, où l'art du tatouage et de la sculpture renaît. Nuku Hiva, l'île principale du nord, abrite le village de Taiohae au fond de sa baie et la vallée de Taipivai, racontée par Herman Melville dans Taïpi.",
+        "Sur Hiva Oa, Gauguin et Jacques Brel reposent au cimetière d'Atuona, et au centre du village, un musée expose des copies d'œuvres du peintre. Toujours à Hiva Oa, sur le site de Iipona, à Puamau, se dressent de très grands tikis, dont celui du chef Taka'i'i.",
+        "Pour aller plus loin dans l'archipel, Ua Huka, une autre île des Marquises, est réputée pour ses sculptures. Prévois plusieurs jours aux Marquises : l'archipel est loin de Tahiti."
+      ],
       "sleep": "En pension de famille à Taiohae (Nuku Hiva) ou à Atuona (Hiva Oa).",
       "see": [
         {
