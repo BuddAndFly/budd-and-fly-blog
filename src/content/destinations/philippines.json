@@ -147,6 +147,7 @@
   "cities": [
     {
       "slug": "el-nido-coron",
+      "index": true,
       "name": "El Nido et Coron (nord de Palawan)",
       "nights": "5 à 6 nuits",
       "for": [
@@ -155,34 +156,42 @@
       ],
       "summary": "Des îles calcaires qui plongent dans une eau turquoise, des lagons entre les falaises et des épaves de la Seconde Guerre mondiale. Prépare-toi à passer tes journées dans l'eau, masque sur le nez.",
       "story": [
-        "Des îles calcaires qui plongent dans une eau turquoise, des lagons entre les falaises et des épaves de la Seconde Guerre mondiale. Prépare-toi à passer tes journées dans l'eau, masque sur le nez. Les tours en bateau d'El Nido sont le grand classique : Big Lagoon et Small Lagoon s'explorent en kayak entre les falaises, sur réservation.",
-        "À Coron, le lac Kayangan, un lac d'eau claire entre les falaises, est superbe. Sous la surface, la plongée sur les épaves de Coron t'emmène vers des navires japonais coulés en 1944, figés sous l'eau.",
-        "Pour souffler et ralentir, fais étape à Port Barton, un village calme entre Puerto Princesa et El Nido. Une halte paisible sur la route des lagons, avant de reprendre le rythme des sorties en mer."
+        "Des îles calcaires qui plongent dans une eau turquoise, des lagons entre les falaises et des épaves de la Seconde Guerre mondiale : prépare-toi à passer tes journées dans l'eau, masque sur le nez. Les tours en bateau d'El Nido sont le grand classique. Le village ouvre sur l'archipel de Bacuit, et Big Lagoon, sur l'île de Miniloc, se découvre à la rame, en kayak, au pied des falaises.",
+        "Cap ensuite sur Coron, terre ancestrale du peuple tagbanwa. Le lac Kayangan y dort entre les falaises, avec son eau claire. Superbe. Non loin, le lac Barracuda réserve une plongée étonnante : l'eau douce repose sur l'eau salée, et l'eau se réchauffe nettement en descendant. Au large, une douzaine de navires japonais coulés en septembre 1944 attendent les plongeurs, et autour de certaines épaves, les rochers se prêtent aussi au snorkeling.",
+        "Pour ralentir, fais halte à Port Barton, un village de la commune de San Vicente, sur la côte nord-ouest de Palawan, sur la route entre Puerto Princesa et El Nido. Et si tu as une journée de plus à Coron, file sur l'île de Calauit, au large de Busuanga : dans cet ancien parc de safari vivent encore girafes et zèbres venus d'Afrique, aux côtés du cerf calamien, une espèce locale."
       ],
-      "sleep": "À El Nido ou sur les plages voisines ; à Coron, sur l'île de Busuanga.",
+      "sleep": "À El Nido, porte de l'archipel de Bacuit, ou sur les plages voisines ; à Coron, dans la partie est de l'île de Busuanga.",
       "see": [
         {
           "name": "Les tours en bateau d'El Nido",
-          "note": "Big Lagoon et Small Lagoon, à explorer en kayak entre les falaises, sur réservation. Le grand classique."
+          "note": "El Nido ouvre sur l'archipel de Bacuit et ses falaises calcaires. Big Lagoon, sur l'île de Miniloc, se découvre à la rame, en kayak. Le grand classique."
         },
         {
           "name": "Le lac Kayangan à Coron",
-          "note": "Un lac d'eau claire entre les falaises. Superbe."
+          "note": "Sur l'île de Coron, terre ancestrale du peuple tagbanwa, un lac d'eau claire entre les falaises. Superbe."
         },
         {
           "name": "La plongée sur les épaves de Coron",
-          "note": "Des navires japonais coulés en 1944, figés sous l'eau et à explorer en plongée."
+          "note": "Une douzaine de navires japonais coulés en septembre 1944 gisent au large de l'île de Coron. Autour de certaines épaves, les rochers se prêtent aussi au snorkeling."
+        },
+        {
+          "name": "Le lac Barracuda",
+          "note": "Sur l'île de Coron, un lac où l'eau douce repose sur l'eau salée. En descendant, l'eau se réchauffe nettement : une plongée étonnante."
         }
       ],
       "hidden": [
         {
           "name": "Port Barton",
-          "note": "Un village calme entre Puerto Princesa et El Nido, pour souffler et ralentir."
+          "note": "Un village de la commune de San Vicente, sur la côte nord-ouest de Palawan, sur la route entre Puerto Princesa et El Nido. Une halte pour ralentir."
+        },
+        {
+          "name": "Le parc de Calauit",
+          "note": "Sur l'île de Calauit, au large de Busuanga, un ancien parc de safari où vivent encore girafes et zèbres venus d'Afrique, aux côtés du cerf calamien, une espèce locale."
         }
       ],
       "eat": "Le poisson grillé et le kinilaw, le ceviche philippin.",
-      "getAround": "Vans depuis Puerto Princesa, puis ferry entre El Nido et Coron.",
-      "tip": "Reste dans le nord de Palawan : la zone maritime du sud de l'île est formellement déconseillée.",
+      "getAround": "Bus et jeepneys depuis le terminal de San Jose, à Puerto Princesa, jusqu'à El Nido. Puis ferry rapide entre El Nido et Coron, sur l'île de Busuanga.",
+      "tip": "Reste dans le nord de Palawan : la zone maritime du sud de l'île est formellement déconseillée. Le réseau téléphonique est parfois absent, préviens un proche de ton itinéraire.",
       "photo": {
         "src": "/images/destinations/philippines/el-nido-coron.jpg",
         "alt": "Des îles calcaires plongeant dans l'eau turquoise de la baie de Bacuit, à El Nido",
@@ -195,6 +204,7 @@
     },
     {
       "slug": "bohol",
+      "index": true,
       "name": "Bohol et Panglao",
       "nights": "3 nuits",
       "for": [
@@ -203,33 +213,42 @@
       ],
       "summary": "Les collines de Chocolat qui émergent de la forêt, les minuscules tarsiers et les plages de Panglao. Une île pleine de surprises, entre paysages irréels et farniente.",
       "story": [
-        "Une île pleine de surprises, entre paysages irréels et farniente. Les collines de Chocolat, plus de 1 200 collines coniques, émergent de la forêt et moutonnent à perte de vue. Un paysage presque irréel. Au sanctuaire des tarsiers, ces minuscules primates s'observent en silence et sans les déranger.",
-        "Côté mer, l'île de Balicasag offre du snorkeling aux côtés des tortues, un moment suspendu, et les plages de Panglao complètent le tableau. Pour une pause tout en douceur, la rivière Loboc se parcourt en kayak ou en paddle, au fil de l'eau."
+        "Une île pleine de surprises, entre paysages irréels et farniente. Au centre, les collines de Chocolat dressent plus de 1 200 cônes réguliers, surtout autour de Carmen, Batuan et Sagbayan. Leur nom vient de l'herbe qui brunit à la saison sèche. Non loin, à Corella, une fondation protège le tarsier des Philippines, l'un des plus petits primates, timide et nocturne : préfère ce sanctuaire aux enclos privés, néfastes pour les animaux.",
+        "Côté mer, l'île de Balicasag, au large de Panglao, est entourée d'un sanctuaire marin, rendez-vous des plongeurs et des amateurs de snorkeling. Sur la côte, Baclayon, la plus ancienne localité chrétienne de Bohol, garde son église en pierre de corail bâtie par les jésuites. Restaurée après le séisme de 2013, elle a un musée dans son ancien presbytère.",
+        "Pour une pause au fil de l'eau, remonte la rivière Loboc en bateau ou en paddle jusqu'aux chutes de Busay, avec vue sur l'église de Loboc depuis la rive. Et à Dauis, sur Panglao, descends dans la grotte d'Hinagdanan, éclairée par des trous dans la voûte : stalactites, stalagmites et lac souterrain aux reflets verts, où la baignade n'est plus conseillée."
       ],
-      "sleep": "À Panglao, à deux pas des plages.",
+      "sleep": "À Panglao, l'île reliée à Bohol qui concentre les plages les plus fréquentées et de nombreux centres de plongée.",
       "see": [
         {
           "name": "Les collines de Chocolat",
-          "note": "Plus de 1 200 collines coniques qui moutonnent à perte de vue. Un paysage presque irréel."
+          "note": "Plus de 1 200 collines coniques dont l'herbe brunit à la saison sèche, d'où leur nom. Elles se concentrent surtout autour de Carmen, Batuan et Sagbayan."
         },
         {
-          "name": "Le sanctuaire des tarsiers",
-          "note": "De minuscules primates, à observer en silence et sans les déranger."
+          "name": "Le sanctuaire des tarsiers de Corella",
+          "note": "Une fondation y protège le tarsier des Philippines, l'un des plus petits primates, timide et nocturne. Préfère ce sanctuaire aux enclos privés, néfastes pour les animaux."
         },
         {
           "name": "L'île de Balicasag",
-          "note": "Du snorkeling aux côtés des tortues, un moment suspendu."
+          "note": "Une petite île au large de Panglao, entourée d'un sanctuaire marin, rendez-vous des plongeurs et des amateurs de snorkeling."
+        },
+        {
+          "name": "L'église de Baclayon",
+          "note": "Dans la plus ancienne localité chrétienne de Bohol, une église en pierre de corail bâtie par les jésuites. Restaurée après le séisme de 2013, elle a un musée dans son ancien presbytère."
         }
       ],
       "hidden": [
         {
           "name": "La rivière Loboc",
-          "note": "À parcourir en kayak ou en paddle, tout en douceur au fil de l'eau."
+          "note": "En bateau ou en paddle, on remonte la rivière jusqu'aux chutes de Busay, avec vue sur l'église de Loboc depuis la rive."
+        },
+        {
+          "name": "La grotte d'Hinagdanan",
+          "note": "À Dauis, sur Panglao, une grotte éclairée par des trous dans la voûte, avec stalactites, stalagmites et un lac souterrain aux reflets verts. La baignade n'y est plus conseillée."
         }
       ],
       "eat": "Le calamay, une confiserie de Bohol.",
-      "getAround": "En scooter ou avec un chauffeur à la journée.",
-      "tip": "Choisis un sanctuaire de tarsiers qui respecte les animaux : pas de flash, pas de contact.",
+      "getAround": "Avion jusqu'à l'aéroport de Panglao, ou bateau depuis Cebu. Sur place, scooter ou chauffeur à la journée pour faire le tour de l'île.",
+      "tip": "France Diplomatie signale des incursions ponctuelles de groupes armés sur les côtes sud de Bohol : renseigne-toi avant tes excursions.",
       "photo": {
         "src": "/images/destinations/philippines/bohol.jpg",
         "alt": "Les collines de Chocolat émergeant de la forêt, à Bohol",
@@ -242,41 +261,51 @@
     },
     {
       "slug": "siargao",
+      "index": true,
       "name": "Siargao",
       "nights": "4 nuits",
       "for": [
         "experimentateur",
         "souvenirs"
       ],
-      "summary": "L'île du surf, des cocotiers et des lagons, où les journées s'achèvent sur une jetée en bois au coucher du soleil. L'ambiance est si décontractée que tu risques de vouloir rester.",
+      "summary": "L'île du surf, des cocotiers et des lagons, où l'on regarde les surfeurs de Cloud 9 depuis une jetée en bois. L'ambiance est si décontractée que tu risques de vouloir rester.",
       "story": [
-        "L'île du surf, des cocotiers et des lagons, où les journées s'achèvent sur une jetée en bois au coucher du soleil. L'ambiance est si décontractée que tu risques de vouloir rester. Cloud 9, le spot de surf mythique, a sa jetée d'où regarder les surfeurs.",
-        "À marée basse, les piscines naturelles de Magpupungko invitent à se prélasser au bord de l'océan. Consacre aussi une journée à l'island hopping, à sauter d'île en île entre Naked Island, Daku et Guyam. Et garde du temps pour Sugba Lagoon, un lagon émeraude entouré de mangroves, où l'eau semble immobile. On adore."
+        "L'île du surf, des cocotiers et des lagons, où l'on regarde les surfeurs depuis une jetée en bois. L'ambiance est si décontractée que tu risques de vouloir rester. Tout tourne autour de Cloud 9, une vague de récif qui déroule vers la droite et accueille chaque année la Siargao Cup. Depuis sa jetée, tu suis les surfeurs.",
+        "À Pilar, les piscines naturelles de Magpupungko, creusées dans les rochers, n'apparaissent qu'à marée basse : regarde l'horaire des marées avant d'y aller. Consacre aussi une journée à l'island hopping au large de General Luna, du banc de sable de Naked Island aux îles de Daku et Guyam. Sur la côte ouest, Del Carmen abrite l'une des plus grandes réserves de mangroves de Mindanao.",
+        "C'est dans cette commune des mangroves que se cache Sugba Lagoon. Il ferme chaque année quelques semaines en début d'année pour se régénérer, alors vérifie avant d'y aller. Plus au sud, sur l'île de Bucas Grande, Sohoton Cove aligne îlots, lagons, grottes calcaires et passages resserrés. Son nom veut dire « ouverture étroite »."
       ],
-      "sleep": "Pose ton sac à General Luna.",
+      "sleep": "Pose ton sac à General Luna, tout près de Cloud 9 et des autres spots de surf.",
       "see": [
         {
           "name": "Cloud 9",
-          "note": "Le spot de surf mythique, avec sa jetée d'où regarder les surfeurs."
+          "note": "Une vague de récif qui déroule vers la droite, théâtre chaque année de la Siargao Cup. Sa jetée en bois permet de regarder les surfeurs."
         },
         {
           "name": "Les piscines naturelles de Magpupungko",
-          "note": "À marée basse, des piscines naturelles où l'on se prélasse au bord de l'océan."
+          "note": "À Pilar, des piscines creusées dans les rochers, qui n'apparaissent qu'à marée basse. Regarde l'horaire des marées avant d'y aller."
         },
         {
           "name": "L'island hopping",
-          "note": "Naked Island, Daku et Guyam : une journée à sauter d'île en île."
+          "note": "Au large de General Luna, le banc de sable de Naked Island, puis les îles de Daku et Guyam : une journée à sauter d'île en île."
+        },
+        {
+          "name": "Les mangroves de Del Carmen",
+          "note": "Sur la côte ouest de l'île, l'une des plus grandes réserves de mangroves de Mindanao."
         }
       ],
       "hidden": [
         {
           "name": "Sugba Lagoon",
-          "note": "Un lagon émeraude entouré de mangroves, où l'eau semble immobile. On adore."
+          "note": "Un lagon de Del Carmen, la commune des mangroves. Il ferme chaque année quelques semaines en début d'année pour se régénérer : vérifie avant d'y aller."
+        },
+        {
+          "name": "Sohoton Cove",
+          "note": "Sur l'île de Bucas Grande, au sud de Siargao, un groupe d'îlots avec lagons, grottes calcaires et passages resserrés. Son nom veut dire « ouverture étroite »."
         }
       ],
-      "eat": "Les smoothie bowls et les grillades des bars de plage, les pieds dans le sable.",
-      "getAround": "Vol depuis Manille ou Cebu, puis scooter pour explorer l'île.",
-      "tip": "Siargao est rattachée à Mindanao, mais elle est hors des zones déconseillées. Vérifie tout de même la carte de France Diplomatie avant de partir.",
+      "eat": "Le poisson grillé et le kinilaw, le ceviche philippin.",
+      "getAround": "Vols directs depuis Manille ou Cebu jusqu'à l'aéroport de Sayak, puis scooter pour explorer l'île.",
+      "tip": "Siargao est rattachée à Mindanao, mais hors des zones déconseillées par France Diplomatie : vigilance renforcée. Revois tout de même la carte avant de partir.",
       "photo": {
         "src": "/images/destinations/philippines/siargao.jpg",
         "alt": "Une jetée en bois au coucher du soleil, sur l'île de Siargao",
@@ -297,18 +326,19 @@
       ],
       "summary": "Une longue plage de sable blanc, une mer calme côté ouest et du vent pour la glisse côté est. À quelques minutes de bateau de Panay, c'est l'étape plage facile du voyage.",
       "story": [
-        "Une longue plage de sable blanc, une mer calme côté ouest et du vent pour la glisse côté est. À quelques minutes de bateau de Panay, Boracay est l'étape plage facile du voyage. White Beach, la plage principale, déroule quelque 4 km de sable blanc sur la côte ouest, à l'abri du vent.",
-        "De l'autre côté, Bulabog Beach est le spot de la planche à voile et du kitesurf. Pour prendre de la hauteur, grimpe au mont Luho, le point culminant de l'île, avec une vue d'ensemble sur Boracay. Et pour changer de White Beach, file en tricycle jusqu'à Puka Beach, sur la côte nord."
+        "Une longue plage de sable blanc, une mer calme côté ouest et du vent pour la glisse côté est : à quelques minutes de bateau de Panay, voici l'étape plage facile du voyage. White Beach, la plage principale, déroule quelque 4 km de sable blanc sur la côte ouest. À l'abri du vent, sa mer est souvent d'huile d'octobre à mars, en saison de l'amihan.",
+        "De l'autre côté, Bulabog Beach est le grand spot de planche à voile et de kitesurf de l'île, et ses eaux protégées par le récif se prêtent aussi à la plongée. Pour prendre de la hauteur, grimpe au mont Luho, le point culminant, avec une vue d'ensemble sur Boracay.",
+        "Envie de changer de White Beach ? File en tricycle jusqu'à Puka Beach, sur la côte nord. Ou suis le sentier qui contourne le cap au bout de White Beach : il mène à Diniwid Beach, la plage voisine."
       ],
       "sleep": "Le long de White Beach pour tout faire à pied, ou côté Bulabog pour la glisse.",
       "see": [
         {
           "name": "White Beach",
-          "note": "La plage principale, quelque 4 km de sable blanc sur la côte ouest, à l'abri du vent."
+          "note": "La plage principale, quelque 4 km de sable blanc sur la côte ouest. À l'abri du vent, sa mer est souvent d'huile d'octobre à mars, en saison de l'amihan."
         },
         {
           "name": "Bulabog Beach",
-          "note": "Sur la côte est, le spot de la planche à voile et du kitesurf."
+          "note": "Sur la côte est, le grand spot de planche à voile et de kitesurf de l'île. Ses eaux protégées par le récif se prêtent aussi à la plongée."
         },
         {
           "name": "Le mont Luho",
@@ -319,14 +349,19 @@
         {
           "name": "Puka Beach",
           "note": "Une plage de la côte nord, à rejoindre en tricycle pour changer de White Beach."
+        },
+        {
+          "name": "Diniwid Beach",
+          "note": "Un sentier contourne le cap au bout de White Beach et mène à cette plage voisine."
         }
       ],
       "eat": "Le poisson et les fruits de mer grillés, et le kinilaw, le ceviche philippin.",
-      "getAround": "Avion jusqu'à Caticlan ou Kalibo, puis bateau depuis la jetée de Caticlan. Sur l'île, à pied ou en tricycle électrique.",
-      "tip": "Réservation dans un hôtel agréé exigée, alcool et cigarette interdits sur White Beach. Viens entre octobre et mars, quand la mer est calme."
+      "getAround": "Avion jusqu'à Caticlan ou Kalibo, puis bateau depuis la jetée de Caticlan jusqu'au port de Cagban. Sur l'île, à pied ou en tricycle électrique.",
+      "tip": "L'accès exige une réservation dans un hôtel agréé, et fumer ou boire de l'alcool est interdit sur White Beach. Viens d'octobre à mars, quand la mer y est calme."
     },
     {
       "slug": "banaue",
+      "index": true,
       "name": "Banaue et les rizières en terrasses",
       "nights": "2 nuits",
       "for": [
@@ -335,37 +370,46 @@
       ],
       "summary": "Des rizières sculptées à la main à flanc de montagne, entretenues depuis des générations par les Ifugao. Une étape verte et fraîche dans le nord de Luçon, à une nuit de bus de Manille.",
       "story": [
-        "Changement total de décor dans le nord de Luçon, à une nuit de bus de Manille. Ici, les rizières sont sculptées à la main à flanc de montagne et entretenues depuis des générations par les Ifugao. Le belvédère de Banaue offre la vue classique sur ces terrasses, creusées dans la montagne et irriguées par l'eau des forêts au-dessus.",
-        "Les terrasses de Batad, disposées en amphithéâtre, sont classées à l'Unesco avec celles de Bangaan. On y descend à pied depuis la route. Autour de Banaue, les villages ifugao abritent des communautés qui vivent encore des rizières, et dont les chants hudhud sont inscrits au patrimoine immatériel de l'Unesco.",
-        "Moins connues que Banaue et Batad, les terrasses de Hapao forment un autre ensemble de rizières de la province d'Ifugao. De quoi prolonger la découverte hors des sentiers les plus fréquentés."
+        "Changement total de décor dans le nord de Luçon, à une nuit de bus de Manille. Ici, les rizières sont sculptées à la main à flanc de montagne et entretenues depuis des générations par les Ifugao. Le belvédère de Banaue offre la vue classique sur les terrasses du bourg, creusées dans la montagne et irriguées par l'eau des forêts au-dessus. Elles ne font pourtant pas partie du site Unesco.",
+        "Ce sont les terrasses de Batad, disposées en amphithéâtre, qui y sont inscrites, avec celles de Bangaan. Aucune route n'y descend : on finit le chemin à pied. En contrebas du village, les chutes de Tappiya se rejoignent par des sentiers souvent boueux, au fil des terrasses. Partout autour de Banaue, les villages ifugao vivent encore des rizières, et leurs chants hudhud, portés surtout par les femmes âgées, sont inscrits au patrimoine immatériel de l'Unesco.",
+        "Pour prolonger, pousse jusqu'à Hungduan et les terrasses de Hapao, aux murets de pierre, l'un des autres ensembles de rizières de la province. À Kiangan, les terrasses de Nagacadan, elles aussi inscrites à l'Unesco, s'étagent de part et d'autre d'une rivière, et la ville garde le lieu où le général japonais Yamashita s'est rendu."
       ],
       "sleep": "À Banaue, le bourg principal, ou à Batad pour dormir au milieu des terrasses.",
       "see": [
         {
           "name": "Le belvédère de Banaue",
-          "note": "La vue classique sur les terrasses, creusées dans la montagne et irriguées par l'eau des forêts au-dessus."
+          "note": "La vue classique sur les terrasses du bourg, creusées dans la montagne et irriguées par l'eau des forêts au-dessus. Elles ne font pas partie du site Unesco."
         },
         {
           "name": "Les terrasses de Batad",
-          "note": "Disposées en amphithéâtre, elles sont classées à l'Unesco avec celles de Bangaan. On y descend à pied depuis la route."
+          "note": "Disposées en amphithéâtre, elles sont inscrites à l'Unesco avec celles de Bangaan. Aucune route n'y descend : on finit le chemin à pied."
         },
         {
           "name": "Les villages ifugao",
-          "note": "Autour de Banaue, des communautés vivent encore des rizières. Leurs chants hudhud sont inscrits au patrimoine immatériel de l'Unesco."
+          "note": "Autour de Banaue, des communautés vivent encore des rizières. Leurs chants hudhud, portés surtout par les femmes âgées, sont inscrits au patrimoine immatériel de l'Unesco."
+        },
+        {
+          "name": "Les chutes de Tappiya",
+          "note": "Une cascade en contrebas du village de Batad, à rejoindre à pied par des sentiers souvent boueux, au fil des terrasses."
         }
       ],
       "hidden": [
         {
           "name": "Les terrasses de Hapao",
-          "note": "Un autre ensemble de rizières de la province d'Ifugao, moins connu que Banaue et Batad."
+          "note": "À Hungduan, des terrasses aux murets de pierre, l'un des autres ensembles de rizières de la province d'Ifugao."
+        },
+        {
+          "name": "Kiangan et les terrasses de Nagacadan",
+          "note": "Les terrasses de Nagacadan, inscrites à l'Unesco, s'étagent de part et d'autre d'une rivière. Kiangan garde aussi le lieu où le général japonais Yamashita s'est rendu."
         }
       ],
-      "eat": "Le riz cultivé sur les terrasses, et la cuisine philippine de tous les jours, comme l'adobo.",
-      "getAround": "Bus de nuit depuis Manille, puis jeepney ou tricycle jusqu'au départ du sentier de Batad.",
-      "tip": "Évite juillet et août, les mois les plus pluvieux, et prends une petite laine : en altitude, il fait frais."
+      "eat": "Le riz cultivé sur les terrasses, comme le tinawon de Mayoyao, un riz bio rouge ou blanc, et la cuisine philippine de tous les jours, comme l'adobo.",
+      "getAround": "Bus de nuit depuis Manille, puis jeepney ou tricycle jusqu'au col d'où part le sentier de Batad.",
+      "tip": "Évite juillet et août, les mois les plus pluvieux, et prends une petite laine : en altitude, le climat est frais."
     },
     {
       "slug": "cebu-moalboal",
+      "index": true,
       "name": "Cebu et Moalboal",
       "nights": "3 à 4 nuits",
       "for": [
@@ -374,15 +418,15 @@
       ],
       "summary": "Les églises et la croix de Magellan à Cebu, puis Moalboal, sur la côte ouest de l'île, où d'immenses bancs de sardines attirent plongeurs et nageurs. Un bon point d'entrée dans les Visayas, à combiner avec Bohol.",
       "story": [
-        "Un bon point d'entrée dans les Visayas, à combiner avec Bohol. Au cœur de Cebu, la croix de Magellan serait, dit-on, plantée par l'expédition de Magellan, et la basilique du Santo Niño a été fondée là où fut trouvée l'image du Santo Niño.",
-        "Sur la côte ouest de l'île, Moalboal attire plongeurs et nageurs avec ses sardines : d'immenses bancs évoluent au large, à observer avec masque et tuba ou en plongée, et les tortues de mer fréquentent aussi le secteur. Au large, l'île de Pescador est une réserve marine avec un tombant corallien et une grotte ouverte, la Cathédrale, appréciée des plongeurs.",
-        "Pour une sortie à terre, rejoins Badian, non loin de Moalboal : les chutes de Kawasan y forment une cascade à trois niveaux d'eau turquoise, où se pratique le canyoning. Une belle pause entre deux sessions de masque et tuba."
+        "Un bon point d'entrée dans les Visayas, à combiner avec Bohol. Au cœur de Cebu, commence par la croix de Magellan, que l'on dit plantée par l'expédition du navigateur, puis la basilique du Santo Niño, présentée comme la plus ancienne église du pays, bâtie là où fut trouvée l'image de l'Enfant Jésus. Tout près, sur l'actuelle Plaza Independencia, le fort San Pedro est le plus ancien fort bastionné triangulaire du pays : une partie abrite un musée, et sa cour sert de théâtre en plein air.",
+        "Direction ensuite la côte ouest de l'île. Au large de Moalboal, d'immenses bancs de sardines évoluent sous la surface, à observer avec masque et tuba ou en plongée, et les tortues de mer fréquentent aussi le secteur. Plus loin, l'île de Pescador est le site de plongée le plus fréquenté du coin, avec une grotte sous-marine surnommée la Cathédrale.",
+        "Pour une sortie à terre, rejoins Badian, non loin de Moalboal : les chutes de Kawasan y forment une cascade en trois paliers d'eau turquoise, où l'on se baigne et d'où partent les sorties de canyoning. De retour en ville, monte au temple taoïste, dans le quartier de Beverly Hills. Bâti par la communauté chinoise et ouvert à tous, il s'ouvre par une réplique de la Grande Muraille, et ses balcons dominent le centre."
       ],
       "sleep": "À Moalboal, sur la plage de Panagsama, où se trouvent la plupart des hébergements, et une nuit à Cebu pour la ville historique.",
       "see": [
         {
           "name": "La croix de Magellan et la basilique du Santo Niño",
-          "note": "Au cœur de Cebu, la croix que l'on dit plantée par l'expédition de Magellan, et la basilique fondée là où fut trouvée l'image du Santo Niño."
+          "note": "Au cœur de Cebu, la croix que l'on dit plantée par l'expédition de Magellan, et la basilique, présentée comme la plus ancienne église du pays, bâtie là où fut trouvée l'image du Santo Niño."
         },
         {
           "name": "Les sardines de Moalboal",
@@ -390,21 +434,30 @@
         },
         {
           "name": "L'île de Pescador",
-          "note": "Une réserve marine au large de Moalboal, avec un tombant corallien et une grotte ouverte, la Cathédrale, appréciée des plongeurs."
+          "note": "Au large de la côte, le site de plongée le plus fréquenté de Moalboal, avec une grotte sous-marine surnommée la Cathédrale."
+        },
+        {
+          "name": "Le fort San Pedro",
+          "note": "Le plus ancien fort bastionné triangulaire du pays, sur l'actuelle Plaza Independencia de Cebu. Une partie abrite un musée, et sa cour sert de théâtre en plein air."
         }
       ],
       "hidden": [
         {
           "name": "Les chutes de Kawasan",
-          "note": "Une cascade à trois niveaux d'eau turquoise à Badian, non loin de Moalboal, où se pratique le canyoning."
+          "note": "À Badian, non loin de Moalboal, une cascade en trois paliers d'eau turquoise où l'on se baigne, et d'où partent les sorties de canyoning."
+        },
+        {
+          "name": "Le temple taoïste de Cebu",
+          "note": "Dans le quartier de Beverly Hills, un temple bâti par la communauté chinoise de Cebu et ouvert à tous. Son entrée imite la Grande Muraille, et ses balcons dominent le centre-ville."
         }
       ],
       "eat": "Le lechon, cochon rôti entier, star des fêtes, l'adobo, plat national pour beaucoup, et le sinigang, soupe aigre au tamarin.",
-      "getAround": "Vol vers l'aéroport international de Mactan-Cebu, puis la route vers le sud-ouest jusqu'à Moalboal. Les bus vers le sud de l'île partent du terminal sud de Cebu.",
+      "getAround": "Vol vers l'aéroport international de Mactan-Cebu, puis bus ou van vers le sud-ouest de l'île jusqu'à Moalboal.",
       "tip": "France Diplomatie signale des incursions de groupes armés sur les côtes sud de Cebu : renseigne-toi avant d'y aller. En janvier, le Sinulog remplit la ville."
     },
     {
       "slug": "manille",
+      "index": true,
       "name": "Manille",
       "nights": "2 nuits",
       "for": [
@@ -413,8 +466,9 @@
       ],
       "summary": "Une capitale chaotique et attachante, où la cité fortifiée espagnole d'Intramuros côtoie le plus ancien quartier chinois du monde. Souvent ta porte d'entrée dans le pays, elle mérite une ou deux journées.",
       "story": [
-        "Chaotique et attachante, la capitale est souvent ta porte d'entrée dans le pays, et elle mérite une ou deux journées. Intramuros, la ville fortifiée espagnole commencée au XVIe siècle, se parcourt à pied, du fort Santiago aux remparts. Tout près, l'église San Agustin est la plus ancienne église en pierre du pays, classée par l'UNESCO parmi les églises baroques des Philippines. Son ancien monastère abrite un musée.",
-        "Binondo est le plus ancien quartier chinois du monde, fondé à la fin du XVIe siècle. Rue Ongpin, maisons de thé et dim sum se succèdent. Au bord du parc Rizal, le musée national des Beaux-Arts expose le Spoliarium de Juan Luna, et l'entrée des musées nationaux est gratuite."
+        "Chaotique et attachante, la capitale est souvent ta porte d'entrée dans le pays, et elle mérite une ou deux journées. Intramuros, la ville fortifiée espagnole commencée au XVIe siècle, se parcourt à pied, du fort Santiago aux remparts. Tout près, l'église San Agustin est la plus ancienne église en pierre du pays, classée par l'UNESCO parmi les églises baroques des Philippines, et son ancien monastère abrite un musée.",
+        "Juste à côté, au bord de la baie, le parc Rizal est le grand parc de la ville. Le monument Rizal y abrite les restes de José Rizal, exécuté sur ces lieux, entre jardins chinois et japonais. De l'autre côté de la rivière, Binondo passe pour le plus ancien quartier chinois du monde, fondé à la fin du XVIe siècle : rue Ongpin, maisons de thé et dim sum se succèdent.",
+        "Quand la chaleur tape, réfugie-toi au musée national des Beaux-Arts, dans l'ancien palais législatif en bordure du parc Rizal : il expose le Spoliarium de Juan Luna, et l'entrée des musées nationaux est gratuite. Pour un autre regard sur la ville, le cimetière chinois de Manille, dans le quartier de Santa Cruz, est le deuxième plus ancien de la ville. Il a été fondé au XIXe siècle pour offrir une sépulture aux Chinois, catholiques ou non."
       ],
       "sleep": "Dans le quartier d'affaires de Makati, ou à Ermita et Malate, plus près d'Intramuros et de la baie.",
       "see": [
@@ -429,12 +483,20 @@
         {
           "name": "Binondo",
           "note": "Le plus ancien quartier chinois du monde, fondé à la fin du XVIe siècle. Rue Ongpin, maisons de thé et dim sum se succèdent."
+        },
+        {
+          "name": "Le parc Rizal",
+          "note": "Au bord de la baie, à côté d'Intramuros, le grand parc de la ville. Le monument Rizal y abrite les restes de José Rizal, exécuté sur ces lieux, et des jardins chinois et japonais l'entourent."
         }
       ],
       "hidden": [
         {
           "name": "Le musée national des Beaux-Arts",
-          "note": "Au bord du parc Rizal, il expose le Spoliarium de Juan Luna, et l'entrée des musées nationaux est gratuite."
+          "note": "Dans l'ancien palais législatif, en bordure du parc Rizal, il expose le Spoliarium de Juan Luna. L'entrée des musées nationaux est gratuite."
+        },
+        {
+          "name": "Le cimetière chinois de Manille",
+          "note": "Dans le quartier de Santa Cruz, le deuxième plus ancien cimetière de la ville, fondé au XIXe siècle pour offrir une sépulture aux Chinois, catholiques ou non."
         }
       ],
       "eat": "L'adobo, plat national pour beaucoup, le sinigang, soupe aigre au tamarin, le pancit, nouilles héritées des Chinois, et les dim sum de Binondo.",

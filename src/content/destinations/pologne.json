@@ -208,6 +208,7 @@
     },
     {
       "slug": "varsovie",
+      "index": true,
       "name": "Varsovie",
       "nights": "2 nuits",
       "for": [
@@ -216,8 +217,9 @@
       ],
       "summary": "Une capitale moderne reconstruite après la guerre, avec sa vieille ville rebâtie à l'identique et des musées remarquables. Elle surprend vraiment, et elle touche.",
       "story": [
-        "La capitale a été reconstruite après la guerre, et elle surprend vraiment. Sa vieille ville, rebâtie pierre par pierre et classée à l'Unesco, est si fidèle qu'on peine à croire qu'elle n'est pas d'origine. Pour comprendre ce que la ville a vécu en 1944, file au musée de l'Insurrection de Varsovie. On en ressort secoué.",
-        "Autre grand musée, le POLIN raconte avec force mille ans d'histoire des Juifs de Pologne. Puis, pour souffler, le parc Łazienki t'attend avec son palais sur l'eau et, l'été, des concerts Chopin en plein air, à écouter dans l'herbe."
+        "Reconstruite après la guerre, la capitale surprend vraiment, et elle touche. Sa vieille ville, rebâtie pierre par pierre et classée à l'Unesco, est si fidèle qu'on peine à croire qu'elle n'est pas d'origine. Pour comprendre ce que la ville a vécu en 1944, file dans le quartier de Wola, au musée de l'Insurrection de Varsovie. On en ressort secoué.",
+        "Sur l'emplacement de l'ancien ghetto, à Muranów, le musée POLIN raconte avec force mille ans d'histoire des Juifs de Pologne. Plus au sud, le palais de Wilanów, résidence baroque du roi Jean III Sobieski, a traversé les guerres : son musée et son jardin gardent le patrimoine royal et artistique du pays.",
+        "Pour souffler, le parc Łazienki t'attend avec son palais sur l'Isle et, les dimanches d'été, des concerts Chopin au pied du monument au compositeur, à écouter dans l'herbe. Puis traverse la Vistule vers Praga, quartier resté relativement épargné par la guerre : flâne rue Ząbkowska et pousse jusqu'au musée du Néon."
       ],
       "sleep": "Près de la vieille ville ou dans le centre (Śródmieście).",
       "see": [
@@ -227,22 +229,30 @@
         },
         {
           "name": "Le musée de l'Insurrection de Varsovie",
-          "note": "Pour comprendre ce que la ville a vécu en 1944. On en ressort secoué."
+          "note": "Dans le quartier de Wola, pour comprendre ce que la ville a vécu pendant l'insurrection de 1944. On en ressort secoué."
         },
         {
           "name": "Le musée POLIN",
-          "note": "Mille ans d'histoire des Juifs de Pologne, racontés avec force."
+          "note": "Sur l'emplacement de l'ancien ghetto, à Muranów, mille ans d'histoire des Juifs de Pologne, racontés avec force."
+        },
+        {
+          "name": "Le palais de Wilanów",
+          "note": "La résidence baroque du roi Jean III Sobieski, qui a traversé les guerres. Son musée et son jardin gardent le patrimoine royal et artistique du pays."
         }
       ],
       "hidden": [
         {
           "name": "Le parc Łazienki",
-          "note": "Un palais sur l'eau et, l'été, des concerts Chopin en plein air, allongé dans l'herbe."
+          "note": "Le palais sur l'Isle et, les dimanches d'été, des concerts Chopin au pied du monument au compositeur, à écouter dans l'herbe."
+        },
+        {
+          "name": "Praga",
+          "note": "Sur la rive est de la Vistule, un quartier resté relativement épargné par la guerre. Flâne rue Ząbkowska, puis pousse jusqu'au musée du Néon."
         }
       ],
       "eat": "Les bar mleczny pour la cuisine populaire, et le żurek, une soupe aigre.",
       "getAround": "Métro, tram et bus.",
-      "tip": "Monte au Palais de la culture et de la science : toute la ville s'étale sous tes yeux.",
+      "tip": "Monte sur la terrasse du 30e étage du Palais de la culture et de la science : toute la ville s'étale sous tes yeux.",
       "photo": {
         "src": "/images/destinations/pologne/varsovie.jpg",
         "alt": "La place du Marché de la vieille ville, à Varsovie",
@@ -255,6 +265,7 @@
     },
     {
       "slug": "gdansk",
+      "index": true,
       "name": "Gdańsk",
       "nights": "2 nuits",
       "for": [
@@ -263,33 +274,42 @@
       ],
       "summary": "Un port hanséatique aux façades colorées sur la Baltique, avec sa grue médiévale au bord de l'eau, berceau du syndicat Solidarność. Joli comme tout, et chargé d'histoire.",
       "story": [
-        "Sur la Baltique, Gdańsk est un ancien port hanséatique, joli comme tout et chargé d'histoire. Remonte la Voie royale, le Długi Targ, entre des façades colorées à perte de vue, jusqu'à la fontaine de Neptune. Puis rejoins le quai de la Motława, où la grue médiévale se dresse au bord de l'eau et où les façades se reflètent dans la rivière.",
-        "La ville est aussi le berceau du syndicat Solidarność. Le Centre européen de la Solidarité raconte au plus près l'histoire du mouvement qui a fait tomber le communisme. Pour une échappée, le château de Malbork, à 1 h de train, est la plus grande forteresse de brique au monde. Spectaculaire."
+        "Sur la Baltique, cet ancien port hanséatique est joli comme tout et chargé d'histoire. Remonte la Voie royale, le Długi Targ, chemin des rois de Pologne en visite, entre façades reconstruites, cour d'Artus et fontaine de Neptune. Puis rejoins le quai de la Motława, où se dresse la grue de Gdańsk, achevée au XVe siècle, la plus grande grue portuaire médiévale.",
+        "Au-dessus des toits, la basilique Notre-Dame, l'une des plus grandes églises en brique du monde, domine la vieille ville et cache une horloge astronomique du XVe siècle. C'est aussi ici qu'est né Solidarność : le Centre européen de la Solidarité raconte au plus près l'histoire du syndicat et du mouvement.",
+        "À l'entrée du port, la presqu'île de Westerplatte a vu les premiers coups de feu de la Seconde Guerre mondiale, le 1er septembre 1939, et un monument y honore ses défenseurs polonais. Pour une échappée, le château de Malbork, bâti par l'ordre Teutonique et inscrit à l'Unesco, se rejoint en train : c'est le plus grand château du monde par sa superficie. Spectaculaire."
       ],
       "sleep": "Dans la vieille ville, autour de la Voie royale.",
       "see": [
         {
           "name": "La Voie royale (Długi Targ)",
-          "note": "Des façades colorées à perte de vue et la fontaine de Neptune."
+          "note": "Le long de la rue Longue et du Long Marché, le chemin des rois de Pologne en visite : façades reconstruites, cour d'Artus et fontaine de Neptune."
         },
         {
           "name": "Le Centre européen de la Solidarité",
-          "note": "L'histoire du mouvement qui a fait tomber le communisme, racontée au plus près."
+          "note": "Dans la ville où est né Solidarność, l'histoire du syndicat et du mouvement, racontée au plus près."
         },
         {
           "name": "Le quai de la Motława",
-          "note": "Avec sa grue médiévale et ses façades qui se reflètent dans l'eau."
+          "note": "Au bord de la rivière se dresse la grue de Gdańsk, achevée au XVe siècle, la plus grande grue portuaire médiévale."
+        },
+        {
+          "name": "La basilique Notre-Dame",
+          "note": "L'une des plus grandes églises en brique du monde, qui domine la vieille ville. À l'intérieur, une horloge astronomique du XVe siècle."
         }
       ],
       "hidden": [
         {
           "name": "Le château de Malbork",
-          "note": "La plus grande forteresse de brique au monde, à 1 h de train. Spectaculaire."
+          "note": "Bâti par l'ordre Teutonique et inscrit à l'Unesco, le plus grand château du monde par sa superficie. Il se rejoint en train depuis Gdańsk. Spectaculaire."
+        },
+        {
+          "name": "Westerplatte",
+          "note": "Sur cette presqu'île à l'entrée du port ont éclaté les premiers coups de feu de la Seconde Guerre mondiale, le 1er septembre 1939. Un monument honore ses défenseurs polonais."
         }
       ],
-      "eat": "Les poissons de la Baltique et le pain d'épices.",
-      "getAround": "À pied ; en train vers Sopot et Gdynia.",
-      "tip": "Envie de plage ? Sopot, la station balnéaire voisine, est à 20 minutes de train.",
+      "eat": "Les plats de poisson de la côte cachoube, les sandwichs au hareng des stations balnéaires, et le goldwasser, liqueur aux paillettes d'or née à Gdańsk.",
+      "getAround": "À pied dans la vieille ville ; en train SKM vers Sopot et Gdynia, les deux villes voisines.",
+      "tip": "Envie de plage ? Sopot, la station balnéaire voisine, se rejoint en train SKM.",
       "photo": {
         "src": "/images/destinations/pologne/gdansk.jpg",
         "alt": "La grue médiévale et les façades du quai de la Motława, à Gdańsk",
@@ -302,6 +322,7 @@
     },
     {
       "slug": "wroclaw",
+      "index": true,
       "name": "Wrocław",
       "nights": "2 nuits",
       "for": [
@@ -310,28 +331,42 @@
       ],
       "summary": "Une ville d'îles et de ponts, pleine de vie étudiante, où des centaines de petits nains en bronze se cachent au coin des rues. Impossible de ne pas sourire.",
       "story": [
-        "Wrocław est une ville d'îles et de ponts, pleine de vie étudiante. Son cœur bat sur la grand-place, autour de l'hôtel de ville gothique, qu'on admire depuis une terrasse. Le soir, file sur l'île de la cathédrale, Ostrów Tumski, où les réverbères sont encore allumés à la main. Un moment hors du temps, presque magique.",
-        "Et partout, ouvre l'œil : des centaines de petits nains en bronze se cachent au coin des rues. Plus de 600 statuettes sont dispersées dans la ville, et la chasse aux nains devient vite un jeu. Combien vas-tu en trouver ? Impossible de ne pas sourire."
+        "Une ville d'îles et de ponts, pleine de vie étudiante, qui te fera sourire à chaque coin de rue. Son cœur bat sur la grand-place, la plus ancienne place médiévale de Pologne et l'une des plus grandes, autour de l'hôtel de ville gothique, le plus ancien du pays, qu'on admire depuis une terrasse. Le soir, file sur l'île de la cathédrale, Ostrów Tumski, le plus ancien quartier : un allumeur de réverbères y allume chaque soir les lampes à gaz. Un moment hors du temps.",
+        "Et partout, ouvre l'œil pour la chasse aux nains : des centaines de statuettes en bronze apparues depuis 2005, en hommage à l'Alternative orange, mouvement anticommuniste. Combien vas-tu en trouver ? Garde aussi du temps pour le Panorama de Racławice, immense toile circulaire qui fait revivre la bataille de 1794. Peinte à Lviv, elle a rejoint Wrocław après la guerre.",
+        "Hors du centre, la Halle du Centenaire, signée Max Berg et inscrite à l'Unesco, est une pionnière de l'architecture en béton armé, avec tout près la pergola, sa fontaine multimédia et le jardin japonais du parc Szczytnicki. De retour dans la vieille ville, cherche le quartier des Quatre Temples, où une synagogue et des églises luthérienne, catholique et orthodoxe se dressent à quelques pas les unes des autres."
       ],
       "sleep": "Autour de la grand-place, au cœur de l'animation.",
       "see": [
         {
           "name": "La grand-place",
-          "note": "Avec son hôtel de ville gothique, à admirer depuis une terrasse."
+          "note": "La plus ancienne place médiévale de Pologne et l'une des plus grandes, autour de l'hôtel de ville gothique, le plus ancien du pays. À admirer depuis une terrasse."
         },
         {
           "name": "L'île de la cathédrale (Ostrów Tumski)",
-          "note": "Le soir, les réverbères y sont allumés à la main. Un moment hors du temps, presque magique."
+          "note": "Le plus ancien quartier de la ville. Chaque soir, un allumeur de réverbères y allume les lampes à gaz, un rite devenu rare en Europe. Un moment hors du temps."
         },
         {
           "name": "La chasse aux nains",
-          "note": "Plus de 600 statuettes dispersées dans la ville. Combien vas-tu en trouver ?"
+          "note": "Des centaines de statuettes en bronze, apparues depuis 2005 en hommage à l'Alternative orange, mouvement anticommuniste. Combien vas-tu en trouver ?"
+        },
+        {
+          "name": "Le Panorama de Racławice",
+          "note": "Une immense toile circulaire qui fait revivre la bataille de Racławice, en 1794. Peinte à Lviv, elle a rejoint Wrocław après la guerre."
         }
       ],
-      "hidden": [],
-      "eat": "Les bières artisanales et les pierogi.",
+      "hidden": [
+        {
+          "name": "La Halle du Centenaire",
+          "note": "Inscrite à l'Unesco, une pionnière de l'architecture en béton armé signée Max Berg. Tout près, la pergola et sa fontaine multimédia, et le jardin japonais du parc Szczytnicki."
+        },
+        {
+          "name": "Le quartier des Quatre Temples",
+          "note": "Dans la vieille ville, une synagogue, une église luthérienne, une église catholique et une église orthodoxe se dressent à quelques pas les unes des autres."
+        }
+      ],
+      "eat": "Le śląskie niebo, porc aux fruits secs et aux épices de Basse-Silésie, la rolada silésienne avec ses kluski et son chou rouge, et la knysza, un en-cas né à Wrocław.",
       "getAround": "À pied et en tram.",
-      "tip": "Si tu viens en décembre, son marché de Noël est l'un des plus beaux du pays.",
+      "tip": "En novembre et en décembre, le marché de Noël s'installe sur la grand-place.",
       "photo": {
         "src": "/images/destinations/pologne/wroclaw.jpg",
         "alt": "La place du Marché de Wrocław vue d'en haut",
@@ -344,35 +379,50 @@
     },
     {
       "slug": "zakopane",
+      "index": true,
       "name": "Zakopane et les Tatras",
       "nights": "2 nuits",
       "for": [
         "avantgardiste"
       ],
-      "summary": "La capitale polonaise de la montagne, avec ses chalets en bois et les sommets des Tatras en toile de fond. La bouffée d'air pur du voyage, à rejoindre depuis Cracovie.",
+      "summary": "La capitale d'hiver de la Pologne, foyer de la culture des montagnards goralis, avec les sommets des Tatras en toile de fond. La bouffée d'air pur du voyage, à rejoindre depuis Cracovie.",
       "story": [
-        "Zakopane est la capitale polonaise de la montagne, avec ses chalets en bois et les sommets des Tatras en toile de fond. C'est la bouffée d'air pur du voyage, à rejoindre depuis Cracovie. En ville, la rue Krupówki, piétonne et animée, est idéale pour flâner.",
-        "Pour embrasser les Tatras du regard, monte en téléphérique au Kasprowy Wierch. Le lac Morskie Oko, lui, se mérite : il t'attend au pied des sommets, au bout d'une longue marche."
+        "Bienvenue dans la capitale d'hiver de la Pologne, foyer de la culture des montagnards goralis, avec les Tatras en toile de fond. C'est la bouffée d'air pur du voyage, à rejoindre depuis Cracovie. En ville, la rue Krupówki aligne boutiques, restaurants et artistes de rue, et les marchands y vendent l'oscypek. Pour la vue, le funiculaire grimpe au sommet de la Gubałówka, d'où le regard embrasse les Tatras et Zakopane.",
+        "Le Kasprowy Wierch, l'un des grands domaines skiables du pays, se dresse juste au nord de la frontière slovaque : on y monte en téléphérique, avec un changement à mi-parcours. Le lac Morskie Oko, le plus grand des Tatras, se mérite davantage. Au cœur du parc national, il t'attend après environ deux heures de marche depuis la route, à moins de monter en calèche.",
+        "Pour comprendre la ville, entre dans la villa Koliba, bâtie par Stanisław Witkiewicz : le musée du style de Zakopane y raconte cette architecture inspirée de l'art des montagnards. Et pour une balade plus sauvage, file dans les Tatras occidentales, vers la vallée de Kościeliska, ses dizaines de grottes, dont la grotte Mroźna, et le petit lac Smreczyński."
       ],
-      "sleep": "Dans un chalet en bois de style local, pour vivre la montagne jusqu'au bout.",
+      "sleep": "Dans le centre, près de la rue Krupówki, ou dans une villa en bois de style Zakopane, pour vivre la montagne jusqu'au bout.",
       "see": [
         {
           "name": "Le lac Morskie Oko",
-          "note": "Un lac de montagne au pied des sommets, au bout d'une longue marche qui se mérite."
+          "note": "Le plus grand lac des Tatras, au cœur du parc national. Compte environ deux heures de marche depuis la route, ou monte en calèche."
         },
         {
           "name": "Le Kasprowy Wierch",
-          "note": "On y monte en téléphérique, pour embrasser les Tatras du regard."
+          "note": "L'un des grands domaines skiables du pays, juste au nord de la frontière slovaque. On y monte en téléphérique, avec un changement à mi-parcours."
         },
         {
           "name": "La rue Krupówki",
-          "note": "La rue piétonne animée de la ville, idéale pour flâner."
+          "note": "La grande rue de la ville, bordée de boutiques, de restaurants et d'artistes de rue, où les marchands vendent l'oscypek."
+        },
+        {
+          "name": "La Gubałówka",
+          "note": "Un funiculaire relie la ville au sommet de cette colline, d'où la vue embrasse les Tatras et Zakopane."
         }
       ],
-      "hidden": [],
-      "eat": "L'oscypek, un fromage fumé grillé, servi avec de la confiture d'airelles.",
-      "getAround": "Bus ou train depuis Cracovie (environ 2 h).",
-      "tip": "En haute saison, le sentier de Morskie Oko est très fréquenté : pars tôt.",
+      "hidden": [
+        {
+          "name": "Le musée du style de Zakopane",
+          "note": "Dans la villa Koliba, bâtie par Stanisław Witkiewicz, le style architectural inspiré de l'art des montagnards de la région."
+        },
+        {
+          "name": "La vallée de Kościeliska",
+          "note": "Dans les Tatras occidentales, une vallée du parc national qui compte des dizaines de grottes, dont la grotte Mroźna, et le petit lac Smreczyński."
+        }
+      ],
+      "eat": "L'oscypek, fromage de brebis fumé servi avec de la confiture de canneberges, la bryndza, fromage de brebis crémeux, et la kwaśnica, soupe à la choucroute.",
+      "getAround": "Train ou route depuis Cracovie, puis téléphérique et funiculaire pour prendre de la hauteur.",
+      "tip": "Pendant les vacances, le chemin de Morskie Oko attire des foules de marcheurs : pars tôt.",
       "photo": {
         "src": "/images/destinations/pologne/zakopane.jpg",
         "alt": "Le lac Morskie Oko sous la neige, dans les Tatras",
@@ -385,6 +435,7 @@
     },
     {
       "slug": "mazurie",
+      "index": true,
       "name": "La Mazurie (les grands lacs)",
       "nights": "3 nuits",
       "for": [
@@ -393,36 +444,40 @@
       ],
       "summary": "Plus de deux mille lacs reliés par des rivières et des canaux, des forêts et des petits ports de plaisance. L'escapade nature de la Pologne, pour ramer et naviguer après les grandes villes.",
       "story": [
-        "Après les grandes villes, la Mazurie offre l'escapade nature : plus de deux mille lacs reliés par des rivières et des canaux, des forêts et des petits ports de plaisance. Ici, on rame et on navigue. Mikołajki est un grand centre de voile, près du Śniardwy, le plus grand lac de Pologne.",
-        "Pour pagayer, la rivière Krutynia propose un parcours de canoë réputé, de Sorkwity à Ruciane-Nida, à travers la forêt et le parc paysager de Mazurie. À terre, Święta Lipka est un sanctuaire de pèlerinage baroque, connu pour son orgue ancien.",
-        "L'histoire n'est jamais loin. Près de Kętrzyn, la Tanière du Loup garde les ruines des bunkers du quartier général d'Hitler, où eut lieu l'attentat du 20 juillet 1944. Un site de mémoire. À Giżycko, la forteresse de Boyen a été bâtie sur une langue de terre entre deux lacs."
+        "Après les grandes villes, voici l'escapade nature : plus de deux mille lacs reliés par des rivières et des canaux, des forêts et des petits ports de plaisance. Ici, on rame et on navigue. Mikołajki, surnommée la capitale polonaise de la voile, est située près du Śniardwy, le plus grand lac de Pologne. Non loin, le lac Łuknajno est une réserve naturelle, réserve de biosphère de l'Unesco et site Ramsar, où niche depuis longtemps le cygne tuberculé.",
+        "Pour pagayer, la rivière Krutynia offre un parcours de canoë réputé, de Sorkwity à Ruciane-Nida, à travers la forêt de Pisz et le parc paysager de Mazurie. À terre, Święta Lipka est un sanctuaire de pèlerinage baroque, rebâti par les jésuites au XVIIe siècle et connu pour son orgue.",
+        "L'histoire n'est jamais loin. À Gierłoż, près de Kętrzyn, la Tanière du Loup garde les ruines des bunkers du quartier général d'Hitler, dynamités par les Allemands en retraite. C'est ici qu'eut lieu l'attentat du 20 juillet 1944. À Giżycko, la forteresse prussienne de Boyen, du XIXe siècle, occupe un isthme étroit entre les lacs Kisajno et Niegocin, avec un petit musée."
       ],
       "sleep": "À Mikołajki ou Giżycko pour l'animation et la voile, ou dans une maison d'hôtes au bord d'un lac pour le calme.",
       "see": [
         {
           "name": "Mikołajki et le lac Śniardwy",
-          "note": "Mikołajki est un grand centre de voile, près du Śniardwy, le plus grand lac de Pologne."
+          "note": "Surnommée la capitale polonaise de la voile, Mikołajki est située près du Śniardwy, le plus grand lac de Pologne."
         },
         {
           "name": "La rivière Krutynia en kayak",
-          "note": "Un parcours de canoë réputé, de Sorkwity à Ruciane-Nida, à travers la forêt et le parc paysager de Mazurie."
+          "note": "Un parcours de canoë réputé, de Sorkwity à Ruciane-Nida, à travers la forêt de Pisz et le parc paysager de Mazurie."
         },
         {
           "name": "Święta Lipka",
-          "note": "Un sanctuaire de pèlerinage baroque, connu pour son orgue ancien."
+          "note": "Un sanctuaire de pèlerinage baroque, rebâti par les jésuites au XVIIe siècle et connu pour son orgue."
+        },
+        {
+          "name": "Le lac Łuknajno",
+          "note": "Une réserve naturelle, réserve de biosphère de l'Unesco et site Ramsar, où niche depuis longtemps le cygne tuberculé."
         }
       ],
       "hidden": [
         {
           "name": "La Tanière du Loup",
-          "note": "Près de Kętrzyn, les ruines des bunkers du quartier général d'Hitler, où eut lieu l'attentat du 20 juillet 1944. Un site de mémoire."
+          "note": "À Gierłoż, près de Kętrzyn, les ruines des bunkers du quartier général d'Hitler, dynamités par les Allemands en retraite. L'attentat du 20 juillet 1944 eut lieu ici."
         },
         {
           "name": "La forteresse de Boyen",
-          "note": "À Giżycko, une forteresse bâtie sur une langue de terre entre deux lacs."
+          "note": "À Giżycko, une forteresse prussienne du XIXe siècle, bâtie sur un isthme étroit entre les lacs Kisajno et Niegocin, avec un petit musée."
         }
       ],
-      "eat": "Le poisson des lacs et les pierogi, à déguster en terrasse face à l'eau.",
+      "eat": "Le poisson des lacs, les champignons et le miel des forêts de Varmie-Mazurie, et les pierogi.",
       "getAround": "Voiture conseillée pour passer d'un lac à l'autre. Sur place, tout se vit sur l'eau : voilier, bateau ou kayak.",
       "tip": "L'été est la saison des lacs : réserve tes nuits et tes locations de bateau bien à l'avance."
     }
