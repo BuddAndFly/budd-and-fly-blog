@@ -22,6 +22,23 @@
     }
   },
   "summary": "Le Sénégal, c'est de novembre à mai, en saison sèche. Pas de visa pour moins de 3 mois, il te faut juste un passeport valable plus de 6 mois. Le pays est accueillant et proche de la France. Seules certaines zones frontalières (Mali, sud de la Mauritanie, une partie de la Casamance) sont déconseillées sauf raison impérative.",
+  "intro": [
+    "Le Sénégal est accueillant et proche de la France. Dakar vibre sur sa presqu'île, portée par sa scène musicale, et juste en face, l'île de Gorée rappelle la mémoire de l'esclavage. Saint-Louis se parcourt en calèche sur son île du fleuve Sénégal. Le delta du Sine Saloum se découvre en pirogue entre mangroves et bolongs, tandis qu'au sud, la Casamance déroule rizières et plages abritées par les rochers.",
+    "Pars de novembre à mai, pendant la saison sèche. Pas de visa pour moins de 3 mois, mais un passeport valable plus de 6 mois après ta sortie du pays : la carte d'identité ne suffit pas. La plus grande partie du pays ne présente pas de difficulté particulière. Seules certaines zones frontalières sont déconseillées sauf raison impérative : la frontière malienne, une partie de la frontière mauritanienne et une partie de la Casamance.",
+    "En dix jours, tu enchaînes Dakar et Gorée, Saint-Louis par le désert de Lompoul, puis le Sine Saloum, avant de remonter vers Dakar par la Petite Côte. Six jours suffisent pour Dakar, le lac Rose et le delta. Ce guide te donne, pour chaque étape, les lieux à voir, les coins à part et les précautions à connaître."
+  ],
+  "whenIntro": "Le Sénégal vit au rythme de deux saisons : la saison sèche, de novembre à mai, et l'hivernage, la saison des pluies, de juin à octobre.",
+  "seasons": [
+    {
+      "title": "La saison sèche, de novembre à mai",
+      "text": "Le sec revient en novembre, et décembre est agréable. Janvier est doux et ensoleillé, février idéal. En mars, un peu de vent d'harmattan souffle. Avril est chaud et sec, et mai, toujours chaud, clôt la saison sèche. C'est la période conseillée, et celle du parc du Djoudj, à voir de novembre à avril."
+    },
+    {
+      "title": "L'hivernage, de juin à octobre",
+      "text": "La saison des pluies commence en juin. Juillet apporte une chaleur humide, et août est le cœur de l'hivernage. Septembre reste pluvieux et chaud. En octobre, les pluies prennent fin et les paysages sont verts."
+    }
+  ],
+  "stepsIntro": "Cinq étapes, de Dakar à la Casamance, en passant par Saint-Louis, le delta du Sine Saloum et la Petite Côte. Un parcours entre villes chargées d'histoire, eau et plages.",
   "essentials": {
     "bestPeriod": "Novembre à mai",
     "languages": "Français (officiel) et wolof",
@@ -131,6 +148,11 @@
         "experimentateur"
       ],
       "summary": "Une capitale vibrante posée sur une presqu'île, portée par sa scène musicale. Et juste en face, l'île mémorielle de Gorée, à rejoindre par la mer : le point de départ idéal.",
+      "story": [
+        "Une capitale vibrante, posée sur une presqu'île et portée par sa scène musicale : le point de départ idéal. Juste en face, on rejoint par la mer l'île de Gorée, pour la maison des Esclaves, classée à l'Unesco. Une visite qui bouleverse.",
+        "De retour sur le continent, le monument de la Renaissance africaine te permet d'embrasser la ville du regard. Puis vient le lac Rose, dont la couleur change selon la saison et la lumière : chaque visite est différente.",
+        "Pour souffler, l'île de Ngor offre des petites plages et du surf, à deux pas de la ville. Et pour l'ambiance, le marché Kermel, un marché couvert de style colonial, est plein de vie."
+      ],
       "sleep": "Aux Almadies, au Plateau ou à Ngor.",
       "see": [
         {
@@ -178,6 +200,11 @@
         "technofluenceur"
       ],
       "summary": "L'ancienne capitale coloniale, posée sur une île du fleuve Sénégal, avec ses maisons dans la lumière dorée et ses parcs à oiseaux tout autour. Pour remonter le temps, au rythme des calèches.",
+      "story": [
+        "Remonte le temps au rythme des calèches. L'ancienne capitale coloniale est posée sur une île du fleuve Sénégal, avec ses maisons dans la lumière dorée. L'île de Saint-Louis, classée à l'Unesco avec son pont Faidherbe, se parcourt lentement, en calèche.",
+        "Dans le quartier des pêcheurs de Guet Ndar, les pirogues colorées sont un régal pour l'œil. Autour de la ville, les parcs à oiseaux t'attendent, dont le parc du Djoudj, l'un des plus grands sanctuaires d'oiseaux au monde, à voir de novembre à avril.",
+        "En chemin depuis Dakar, fais étape au désert de Lompoul : des dunes orange, et une nuit sous tente au cœur du silence. De quoi changer de décor entre la capitale et l'ancienne capitale coloniale."
+      ],
       "sleep": "Sur l'île, dans une maison coloniale restaurée, pour vivre son charme de l'intérieur.",
       "see": [
         {
@@ -221,6 +248,10 @@
         "avantgardiste"
       ],
       "summary": "Un labyrinthe de bolongs (des bras de mer), de mangroves et d'îles de coquillages, à explorer en pirogue. Pour finir le voyage au rythme lent de l'eau.",
+      "story": [
+        "Un labyrinthe de bolongs, ces bras de mer, de mangroves et d'îles de coquillages : le delta se vit au rythme lent de l'eau. Une sortie en pirogue te fait glisser sur l'eau et te faufiler dans les mangroves et les bolongs.",
+        "À Joal-Fadiouth, l'île est faite de coquillages et garde son cimetière mixte. Et au coucher du soleil, dans la lumière dorée, les oiseaux du delta se laissent observer."
+      ],
       "sleep": "En écolodge ou campement dans le delta, pour t'endormir au calme.",
       "see": [
         {
@@ -259,6 +290,10 @@
         "tous"
       ],
       "summary": "Des plages de sable bordées de cocotiers, une mer calme et des villages de pêcheurs. La grande côte balnéaire du pays, tout près de l'aéroport : parfaite pour un début ou une fin de voyage.",
+      "story": [
+        "Des plages de sable bordées de cocotiers, une mer calme et des villages de pêcheurs : la Petite Côte est la grande côte balnéaire du pays, tout près de l'aéroport. Parfaite pour un début ou une fin de voyage. À Saly, les plages sont abritées par la baie, et la mer y reste calme.",
+        "La lagune de la Somone est une réserve naturelle connue pour ses oiseaux, au bord d'une petite station balnéaire où l'on élève aussi des huîtres. Sur la route de Mbour, la réserve de Bandia se visite en voiture : girafes, rhinocéros, zèbres, buffles et baobabs géants. À l'écart, Popenguine est un village au pied des falaises, lieu de pèlerinage catholique, entouré d'une réserve naturelle."
+      ],
       "sleep": "À Saly, la grande station balnéaire, ou à la Somone, plus petite et plus calme.",
       "see": [
         {
@@ -293,6 +328,11 @@
         "souvenirs"
       ],
       "summary": "Des rizières, des bolongs bordés de mangrove et des plages abritées par les rochers. Le sud du Sénégal a une culture et des paysages bien à lui, à découvrir en prenant ton temps.",
+      "story": [
+        "Le sud du Sénégal a une culture et des paysages bien à lui : rizières, bolongs bordés de mangrove et plages abritées par les rochers. Prends ton temps. Les plages de Cap Skirring forment des criques abritées des courants de l'Atlantique par les avancées rocheuses. La saison touristique y court de l'automne au printemps.",
+        "À l'embouchure du fleuve, l'île de Carabane, faite de sable, de cocotiers et de mangrove, fut le premier comptoir français de Casamance : on y va en pirogue depuis Elinkine. Près de Ziguinchor, les cases à impluvium d'Enampore montrent l'architecture traditionnelle diola, dans un village de riziculteurs. Une case réputée se visite avec ses habitants.",
+        "Ziguinchor elle-même, la grande ville de la région, s'étend au bord du fleuve Casamance, avec ses bâtiments coloniaux et sa gare maritime reliée à Dakar."
+      ],
       "sleep": "À Cap Skirring pour la plage, à Ziguinchor pour rayonner, ou dans un campement villageois.",
       "see": [
         {

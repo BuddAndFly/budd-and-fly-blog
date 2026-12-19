@@ -22,6 +22,23 @@
     }
   },
   "summary": "Mayotte, c'est d'abord son lagon, l'un des plus grands du monde : tortues, baleines en saison et îlots de sable blanc. Viens de mai à octobre, pendant la saison sèche. Et si tu es Français, ta carte d'identité suffit.",
+  "intro": [
+    "Mayotte, c'est d'abord son lagon, l'un des plus grands du monde. Dauphins et baleines y croisent en saison, et des îlots de sable blanc y sont semés. À N'Gouja, des tortues marines broutent dans l'herbier à quelques brasses de la plage. Sur Grande-Terre, tu grimpes vers le mont Choungui puis tu flânes au marché de Mamoudzou. Sur Petite-Terre, un lac dort au creux d'un cratère.",
+    "Viens de mai à octobre, pendant la saison sèche : c'est aussi la période où les baleines sont présentes dans le lagon. Pour les Français, une carte d'identité ou un passeport en cours de validité suffit. Attention en cas de transit par un pays hors Union européenne ou hors Schengen : le passeport devient nécessaire, même en restant en zone internationale, et certaines compagnies peuvent le demander.",
+    "En huit jours, tu commences par Petite-Terre et le lac Dziani, tu passes quatre jours sur Grande-Terre entre plages et randonnées, puis tu termines sur le lagon, entre îlots et baleines. Cinq jours suffisent pour une version centrée sur le sud de Grande-Terre et les excursions en mer. Ce guide te donne, étape par étape, les lieux à voir et un coin hors des sentiers battus."
+  ],
+  "whenIntro": "Deux saisons à Mayotte : la saison sèche, de mai à octobre, et la saison des pluies, chaude, qui s'étire de novembre à avril.",
+  "seasons": [
+    {
+      "title": "La saison sèche, de mai à octobre",
+      "text": "C'est la période conseillée. La saison sèche s'installe en mai, et juin est sec et plus frais. De juillet à septembre, le temps reste sec et les baleines sont là : c'est le moment des sorties en mer pour les observer. Octobre est encore agréable, avant le retour de la chaleur."
+    },
+    {
+      "title": "La saison des pluies, de novembre à avril",
+      "text": "En novembre, la chaleur revient avec les premières pluies. Décembre, janvier et mars sont pluvieux, janvier chaud, et en février, avec les pluies, des cyclones sont possibles. Avril marque la fin des pluies, une période de transition avant la saison sèche."
+    }
+  ],
+  "stepsIntro": "Trois étapes pour ce guide : Grande-Terre, ton point d'ancrage, le lagon et ses îlots, à explorer en bateau, et Petite-Terre, que l'on rejoint en barge.",
   "essentials": {
     "bestPeriod": "Mai à octobre",
     "languages": "Français (officiel), shimaoré, kibouchi",
@@ -119,6 +136,10 @@
         "souvenirs"
       ],
       "summary": "Des plages de sable bordées de forêt, des sommets à gravir et l'animation de Mamoudzou. L'île principale, ton point d'ancrage pour explorer le reste de l'archipel.",
+      "story": [
+        "L'île principale mêle des plages de sable bordées de forêt, des sommets à gravir et l'animation de Mamoudzou. C'est ton point d'ancrage pour explorer le reste de l'archipel. Commence par la plage de N'Gouja : des tortues marines broutent paisiblement dans l'herbier, à quelques brasses du sable. Tu n'en croiras pas tes yeux.",
+        "Pour prendre de la hauteur, une randonnée mène au mont Choungui, le sommet emblématique de l'île, et à la récompense d'en haut. Au marché de Mamoudzou, les étals de fruits voisinent avec les épices qui embaument et l'artisanat local. Et le long du littoral, garde l'œil ouvert : les baobabs de la côte, ces géants trapus, se croisent sur plusieurs plages de l'île."
+      ],
       "sleep": "Dans le sud ou l'ouest de l'île.",
       "see": [
         {
@@ -162,6 +183,10 @@
         "tous"
       ],
       "summary": "Un lagon immense où croisent dauphins et baleines en saison, semé d'îlots de sable blanc. Le vrai trésor de Mayotte, à explorer en bateau, une journée après l'autre.",
+      "story": [
+        "Le vrai trésor de Mayotte, c'est ce lagon immense, à explorer en bateau, une journée après l'autre. Au milieu de l'eau, l'îlot de sable blanc ressemble à une île déserte miniature. En saison, l'observation des baleines avec un opérateur promet un face-à-face inoubliable, et les dauphins croisent aussi dans le lagon.",
+        "Sous la surface, la plongée sur la barrière de corail se fait avec un centre agréé, au cœur d'un monde sous-marin. Les plongeurs connaissent aussi la passe en S, un site réputé, à la forme singulière."
+      ],
       "sleep": "Excursions à la journée.",
       "see": [
         {
@@ -205,6 +230,10 @@
         "technofluenceur"
       ],
       "summary": "Un lac niché au creux d'un cratère, des plages où viennent pondre les tortues et une vue imprenable sur le lagon. La petite île de Dzaoudzi et Pamandzi se rejoint en barge depuis Grande-Terre.",
+      "story": [
+        "On rejoint en barge depuis Grande-Terre cette petite île de Dzaoudzi et Pamandzi. Elle garde un lac au creux d'un cratère, le lac Dziani, comme un secret. Dzaoudzi, l'ancienne capitale, est perchée sur son rocher.",
+        "Sur les plages de Moya, les tortues viennent pondre : un moment précieux si tu as la chance d'y assister. Et pour la vue, le sentier des crêtes t'offre une balade en hauteur, avec tout le lagon en contrebas."
+      ],
       "sleep": "À Dzaoudzi.",
       "see": [
         {
