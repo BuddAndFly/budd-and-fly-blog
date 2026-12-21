@@ -63,7 +63,7 @@ Plovdiv, en Bulgarie, est l'une des plus anciennes villes habitées d'Europe. So
 
 Les Hautes Tatras, en Slovaquie, sont le paradis des randonneurs : des lacs glaciaires comme Štrbské Pleso, des sommets granitiques, des refuges, le tout relié par un petit train électrique. Pour une première sortie, la randonnée jusqu'au lac Popradské pleso est facile, avec un refuge au bout. Deux choses à savoir quand même. Beaucoup de sentiers d'altitude sont fermés du 1er novembre au 15 juin, et des ours vivent dans le massif. Reste sur les sentiers balisés et respecte la signalisation.
 
-Et puis la vallée de la Soča, en Slovénie, avec sa rivière d'un turquoise presque irréel entre les montagnes. On y vient pour le rafting, le canyoning et la randonnée, et pour la cascade de Kozjak, cachée dans une grotte près de Kobarid. La route du col de Vršič y mène par cinquante virages, mais elle est fermée en hiver, et une voiture est conseillée. L'eau reste glacée même en plein été (tu es prévenu·e). La vallée est aussi la zone la plus sismique du pays, et les fortes pluies d'automne peuvent provoquer des crues.
+Et puis la vallée de la Soča, en Slovénie, avec sa rivière d'un turquoise presque irréel entre les montagnes. On y vient pour le rafting, le canyoning et la randonnée, et pour la cascade de Kozjak, cachée dans une grotte près de Kobarid. La route du col de Vršič y mène par cinquante virages, mais elle est fermée en hiver, et une voiture est conseillée. L'eau reste glacée même en plein été (te voilà au courant). La vallée est aussi la zone la plus sismique du pays, et les fortes pluies d'automne peuvent provoquer des crues.
 
 ## Les pays baltes, entre Art nouveau et dunes
 

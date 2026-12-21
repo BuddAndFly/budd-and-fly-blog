@@ -23,7 +23,7 @@ gallery: [{"src": "/images/blog/nostalgie-travel-retour-sources-g1.jpg", "alt": 
 galleryTitle: "Nos voisins en images"
 ---
 
-Les façades médiévales des quais de Gand qui s'allument le soir, le Grund de Luxembourg niché au bord de l'Alzette, le Cervin qui surgit à la fenêtre d'un train suisse. Tout ça se rejoint en train depuis la France, sans décalage horaire. On a parfois l'impression qu'un « vrai » voyage commence à dix heures d'avion. Je n'y crois pas une seconde. Le village des vacances d'été, la maison des grands-parents, la plage de tes huit ans, ou une ville belge à quelques heures de train : ce sont aussi des voyages, et souvent ceux dont on revient le plus remué.
+Les façades médiévales des quais de Gand qui s'allument le soir, le Grund de Luxembourg au bord de l'Alzette, le Cervin qui surgit à la fenêtre d'un train suisse. Tout ça se rejoint en train depuis la France, sans décalage horaire. On a parfois l'impression qu'un « vrai » voyage commence à dix heures d'avion. Je n'y crois pas une seconde. Le village des vacances d'été, la maison des grands-parents, la plage de tes huit ans, ou une ville belge à quelques heures de train : ce sont aussi des voyages, et souvent ceux dont on revient le plus remué.
 
 Alors parlons de ces escapades tout près. D'abord le retour aux sources, ce voyage un peu particulier qui mérite d'être préparé. Ensuite quatre voisins qu'on rejoint en train sans se compliquer la vie. Avec, au passage, un vrai piège de papiers, typique des voyages préparés à la dernière minute.
 
