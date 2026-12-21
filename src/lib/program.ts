@@ -5,6 +5,11 @@
  */
 export type ProgCity = { name: string; nights: string; see: string[]; hidden: string[] };
 export type ProgData = { cities: ProgCity[]; itineraries: { days: number; places: string[] }[] };
+/** Données minimales d'un guide dont le calcul a besoin (transmises telles quelles au script de la page). */
+export const progDataOf = (g: { cities: { name: string; nights: string; see: { name: string }[]; hidden: { name: string }[] }[]; itineraries: { days: number; steps: { place: string }[] }[] }): ProgData => ({
+  cities: g.cities.map((c) => ({ name: c.name, nights: c.nights, see: c.see.map((x) => x.name), hidden: c.hidden.map((x) => x.name) })),
+  itineraries: g.itineraries.map((it) => ({ days: it.days, places: it.steps.map((st) => st.place) })),
+});
 type ProgRow = { day: number; place: string; text: string };
 type Program = { days: number; steps: { name: string; nights: number; dayTrip: boolean }[]; rows: ProgRow[] };
 

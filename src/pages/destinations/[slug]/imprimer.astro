@@ -10,6 +10,7 @@
 import QRCode from 'qrcode';
 import { readFileSync } from 'node:fs';
 import { smallSrc } from '@/lib/img';
+import { progDataOf } from '@/lib/program';
 import Base from '@/layouts/Base.astro';
 import { getDestinations, frDate, type Destination } from '@/lib/content';
 import { MONTHS, RATING_LABEL, SITE } from '@/data/site';
@@ -25,7 +26,6 @@ const g = d.data;
 const guideUrl = new URL(`/destinations/${d.id}/`, SITE.url).href;
 const qr = (u: string, dark = '#1e2421') => QRCode.toString(u, { type: 'svg', margin: 0, color: { dark, light: '#ffffff' } });
 const [qrGuide, qrApp] = await Promise.all([qr(guideUrl), qr(EARLY_ACCESS.url)]);
-const updated = frDate(g.updatedAt);
 // Filigrane Budd&Fly imprimé sur chaque page (logo + nom, en diagonale, très léger).
 const logo64 = readFileSync('public/logo-buddfly.png').toString('base64');
 const wmTile = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="160"><g transform="rotate(-28 125 80)" opacity="0.07" font-family="Helvetica, Arial, sans-serif" fill="#0f6b32" stroke="#ffffff" stroke-width="1.2" paint-order="stroke"><image href="data:image/png;base64,${logo64}" xlink:href="data:image/png;base64,${logo64}" x="28" y="58" width="30" height="30"/><text x="66" y="82" font-size="21" font-weight="700">BUDD&amp;FLY</text><text x="66" y="99" font-size="10">buddandfly.com</text></g></svg>`;
@@ -33,11 +33,8 @@ const wmStyle = `background-image:url("data:image/svg+xml;charset=utf-8,${encode
 const chk = (s: string | null) => (s ? `vérifié le ${frDate(s)}` : 'à vérifier');
 const p = g.practical;
 const emergency = p?.emergency.length ? p.emergency.slice(0, 4).map((e) => `${e.label} : ${e.number}`).join(' · ') : g.essentials.emergency;
-const progData = {
-  cities: g.cities.map((c) => ({ name: c.name, nights: c.nights, see: c.see.map((x) => x.name), hidden: c.hidden.map((x) => x.name) })),
-  itineraries: g.itineraries.map((it) => ({ days: it.days, places: it.steps.map((st) => st.place) })),
-};
-const customs = [...g.culture, ...(p?.customs ?? [])].slice(0, 5);
+const progData = progDataOf(g);
+const customs = [...new Set([...g.culture, ...(p?.customs ?? [])])].slice(0, 5);
 const credits = [g.hero, ...g.cities.map((c) => c.photo)].filter((x) => x?.credit).map((x) => x!.credit!);
 const two = (n: number) => String(n).padStart(2, '0');
 ---
@@ -64,7 +61,7 @@ const two = (n: number) => String(n).padStart(2, '0');
         <span class="kicker">{g.continent}</span>
         <h1>{g.name}</h1>
         <p class="cover__line" data-for-line>Le guide pour préparer ton voyage</p>
-        <p class="cover__meta">{g.cities.length} étapes · programme jour par jour · mis à jour le {updated}</p>
+        <p class="cover__meta">{g.cities.length} étapes · programme jour par jour</p>
       </div>
       {g.hero?.credit && <span class="credit">Photo : {g.hero.credit.author}, {g.hero.credit.license}</span>}
     </section>
@@ -196,6 +193,12 @@ const two = (n: number) => String(n).padStart(2, '0');
             {customs.length > 0 && <><h3>Savoir-vivre</h3><ul>{customs.map((x) => <li>{x}</li>)}</ul></>}
           </div>
         </div>
+        {g.faq.length > 0 && (
+          <div data-fill hidden>
+            <h3>Questions fréquentes</h3>
+            {g.faq.map((f) => <p class="fq" hidden><strong>{f.q}</strong> {f.a}</p>)}
+          </div>
+        )}
       </div>
     </section>
 
@@ -298,6 +301,18 @@ const two = (n: number) => String(n).padStart(2, '0');
       while (body.scrollHeight > body.clientHeight + 1 && size > 6.6) {
         size -= 0.2;
         body.style.fontSize = `${size}pt`;
+      }
+      // S'il reste de la place (petits guides), la page se complète avec les questions fréquentes.
+      const fill = body.querySelector<HTMLElement>('[data-fill]');
+      if (fill && size === 10.4) {
+        fill.hidden = false;
+        let shown = 0;
+        for (const item of fill.querySelectorAll<HTMLElement>('.fq')) {
+          item.hidden = false;
+          if (body.scrollHeight > body.clientHeight + 1) { item.hidden = true; break; }
+          shown++;
+        }
+        if (!shown) fill.hidden = true;
       }
       if (body.scrollHeight > body.clientHeight + 1) {
         body.closest('.page')?.setAttribute('data-overflow', '');
@@ -442,6 +457,7 @@ const two = (n: number) => String(n).padStart(2, '0');
     .toolbar { display: none; }
     .book { display: block; padding: 0; zoom: 1 !important; }
     .page { box-shadow: none; break-after: page; }
+    .page:last-of-type { break-after: auto; }
     .page[data-overflow] { outline: 0; }
     * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     .wm { display: block; position: fixed; inset: 0; z-index: 50; pointer-events: none; background-repeat: repeat; background-size: 250px 160px; }

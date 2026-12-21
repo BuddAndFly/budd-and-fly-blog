@@ -29,6 +29,8 @@ export default defineConfig({
   trailingSlash: 'always',
   // Styles intégrés à chaque page : pas d'aller-retour bloquant avant le premier affichage (GitHub Pages ne garde les fichiers en cache que 10 minutes).
   build: { format: 'directory', inlineStylesheets: 'always' },
+  // Navigation fluide : la page suivante est préchargée au survol ou au toucher d'un lien.
+  prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
   redirects: {
     // Une seule adresse de sortie : aujourd'hui l'inscription testeur, plus tard les stores.
     '/app': APP_URL,
