@@ -6,7 +6,7 @@ import Base from '@/layouts/Base.astro';
 import Credit from '@/components/Credit.astro';
 import EarlyAccess from '@/components/EarlyAccess.astro';
 import ArticlePhoto from '@/components/ArticlePhoto.astro';
-import { getArticles, getDestinations, isDraft, frDate, mentions, type Article } from '@/lib/content';
+import { getArticles, getDestinations, isDraft, mentions, type Article } from '@/lib/content';
 import { CATEGORIES, SITE } from '@/data/site';
 import Share from '@/components/Share.astro';
 
@@ -67,10 +67,6 @@ const jsonLd = [
   <header class="narrow head">
     <nav aria-label="Fil d'Ariane" class="kicker"><a href="/blog/">Le blog</a> / <a href={`/blog/categorie/${cat.slug}/`}>{p.category}</a></nav>
     <h1>{p.title}</h1>
-    <p class="meta">
-      {p.author ? <>Par <a href="/a-propos/#kelly"><strong>{p.author.name}</strong></a>, {p.author.role}</> : <>Par <a href="/a-propos/"><strong>la rédaction Budd&amp;Fly</strong></a></>}
-      {' · '}Publié le {frDate(p.publishedAt)}{p.updatedAt !== p.publishedAt && <>{' · '}mis à jour le {frDate(p.updatedAt)}</>}
-    </p>
   </header>
   {p.hero && (
     <figure class="wrap fig">

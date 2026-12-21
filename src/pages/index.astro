@@ -4,7 +4,7 @@ import { webpSet } from '@/lib/img';
 import Base from '@/layouts/Base.astro';
 import GuideCard from '@/components/GuideCard.astro';
 import ContestBanner from '@/components/ContestBanner.astro';
-import { getDestinations, getArticles, frDate } from '@/lib/content';
+import { getDestinations, getArticles } from '@/lib/content';
 import { MONTHS, SITE } from '@/data/site';
 import { PROFILES } from '@/data/visa';
 
@@ -153,7 +153,6 @@ const tips = destinations
             {a.data.hero && <picture>{webpSet(a.data.hero.src) && <source type="image/webp" srcset={webpSet(a.data.hero.src)} sizes="(max-width: 700px) 100vw, 400px" />}<img src={a.data.hero.src} alt={a.data.hero.alt} loading="lazy" width="800" height="533" /></picture>}
             <span class="kicker">{a.data.category}</span>
             <span class="post__title">{a.data.title}</span>
-            <span class="muted small">{frDate(a.data.updatedAt)}</span>
           </a>
         ))}
       </div>

@@ -1,6 +1,6 @@
 ---
 import { webpSet } from '@/lib/img';
-import { frDate, type Article } from '@/lib/content';
+import { type Article } from '@/lib/content';
 interface Props { articles: Article[]; }
 const { articles } = Astro.props;
 ---
@@ -13,7 +13,7 @@ const { articles } = Astro.props;
         {a.data.hero ? <picture>{webpSet(a.data.hero.src) && <source type="image/webp" srcset={webpSet(a.data.hero.src)} sizes="(max-width: 700px) 100vw, 400px" />}<img src={a.data.hero.src} alt={a.data.hero.alt} loading="lazy" width="800" height="533" /></picture> : <span class="post__empty" data-cat={a.data.category}><span>{a.data.category}</span></span>}
         <span class="kicker">{a.data.category}</span>
         <span class="post__title">{a.data.title}</span>
-        <span class="muted small">{frDate(a.data.updatedAt)}{a.data.status === 'brouillon' ? ' · brouillon' : ''}</span>
+        {a.data.status === 'brouillon' && <span class="muted small">brouillon</span>}
       </a>
     ))}
   </div>
