@@ -17,20 +17,47 @@ const g = d.data;
 const others = g.cities.filter((x) => x.slug !== c.slug);
 // Articles du blog liés au pays qui parlent de cette étape.
 const posts = (await getArticles()).filter((a) => a.data.destinations.includes(d.id) && mentions(a.body ?? '', c.name)).slice(0, 4);
-// « à » + nom, avec contraction de l'article : au Serengeti, aux Alpes, à la côte ouest, à La Paz, à l'île de Pâques.
+// Préposition devant le nom de l'étape : « à Kyoto », « au Cap », « en Toscane », « dans le Tessin », « sur la Côte d'Azur ».
+// Vraies villes en « La … » : on garde « à La Paz ».
+const LA_CITIES = /^La (Paz|Havane|Valette|Haye|Fortuna|Digue|Nouvelle-Orléans)\b/;
+const SUR_LA = /^La (RN7|Route |Ruta |Riviera |Petite Côte|Côte d'Azur)/;
+const DANS_LA = /^La (Wachau|Meuse)\b/;
+const DANS_LE = /^Le (Tessin|Karst|Connemara|Kerry|Languedoc|Péloponnèse|Wadi Rum|Serengeti|Centre|Sud|Mullerthal|Damaraland|Fouta-Djalon)\b/;
 const aName = (n: string) => {
+  if (LA_CITIES.test(n)) return `à ${n}`;
+  if (/^La Normandie et le Mont/.test(n)) return 'en Normandie et au Mont-Saint-Michel';
+  if (/^La Meuse et les Ardennes/.test(n)) return `sur la Meuse et dans les Ardennes${n.slice(24)}`;
+  // Noms communs : « sur la côte », « dans la vallée », « au bord de la mer », « dans le parc », « dans les Alpes ».
+  if (/^La (côte|riviera|route|plaine|presqu'île)\b/.test(n)) return `sur la ${n.slice(3)}`;
+  if (/^La (vallée|péninsule|région|forêt|zone|baie|réserve|ville|boucle)\b/.test(n)) return `dans la ${n.slice(3)}`;
+  if (/^La mer /.test(n)) return `au bord de la ${n.slice(3)}`;
+  if (/^La croisière/.test(n)) return `pendant la ${n.slice(3)}`;
+  if (/^Le (parc|delta|désert|nord|sud|sud-ouest|centre|lagon)\b/.test(n)) return `dans le ${n.slice(3)}`;
+  if (/^Les Cornouailles/.test(n)) return `en ${n.slice(4)}`;
+  if (/^Les plages/.test(n)) return `sur les ${n.slice(4)}`;
+  if (/^Les (parcs|montagnes|villages|caves|cirques|gorges|villes|monts|émirats|Alpes|Rocheuses|Dolomites|Highlands|Grisons|Winelands|Cameron|Blue Mountains|Hautes Tatras|Maritimes|Montagnes)\b/.test(n)) return `dans les ${n.slice(4)}`;
+  if (/^L['’]est\b/.test(n)) return `dans l'${n.slice(2)}`;
+  if (SUR_LA.test(n)) return `sur la ${n.slice(3)}`;
+  if (DANS_LA.test(n)) return `dans la ${n.slice(3)}`;
+  if (/^La Forêt-Noire/.test(n)) return `en ${n.slice(3)}`;
+  if (/^La [A-ZÀ-Ý]/.test(n)) return `en ${n.slice(3)}`;
+  if (/^Le Rocher/.test(n)) return `sur le ${n.slice(3)}`;
+  if (DANS_LE.test(n)) return `dans le ${n.slice(3)}`;
   if (/^Le /.test(n)) return `au ${n.slice(3)}`;
   if (/^Les /.test(n)) return `aux ${n.slice(4)}`;
+  if (/^L['’](Issyk)/.test(n)) return `à l'${n.slice(2)}`;
+  if (/^L['’][A-ZÀ-Ý]/.test(n)) return `en ${n.slice(2)}`;
   if (/^L['’]/.test(n)) return `à l'${n.slice(2)}`;
   if (/^La [a-zà-ÿ]/.test(n)) return `à la ${n.slice(3)}`;
+  if (/^Une /.test(n)) return `dans une ${n.slice(4)}`;
   return `à ${n}`;
 };
 const at = aName(c.name);
 // Titre : la requête « que faire à … » d'abord, puis la gratuité si la place le permet (~60 caractères avec « | Budd&Fly »).
 // Noms génériques (« Grande-Terre », « La côte est ») : on ajoute le pays pour un titre unique.
-const generic = !c.name.toLowerCase().includes(g.name.toLowerCase()) && /^(la |le |les |l')?(côte|grande|petite|nord|sud|est|ouest|centre|îles?|plages?)/i.test(c.name);
+const generic = !c.name.toLowerCase().includes(g.name.toLowerCase()) && /^(la |le |les |l')?(côte|grande|petite|nord|sud|est|ouest|centre|îles?|plages?|désert|lagon|caves|mer)/i.test(c.name);
 const at2 = generic ? `${at} (${g.name})` : at;
-const title = [`Que faire ${at2} : visites, où dormir (guide gratuit)`, `Que faire ${at2} : guide gratuit`, `Que faire ${at2}`].find((t) => t.length <= 50) ?? `${c.name.replace(/ \(.*?\)/, '')} (${g.name}) : que faire`.slice(0, 55);
+const title = [`Que faire ${at2} : visites, où dormir (guide gratuit)`, `Que faire ${at2} : guide gratuit`, `Que faire ${at2}`].find((t) => t.length <= 50) ?? `Que faire ${aName(c.name.replace(/ \(.*?\)/, ''))}${generic ? ` (${g.name})` : ''}`;
 const baseDesc = `${c.name} (${g.name}) : où dormir, que voir, nos lieux moins connus, où manger et comment se déplacer. Durée conseillée : ${c.nights.toLowerCase()}.`;
 const description = [
   `${baseDesc} Guide PDF gratuit.`,
@@ -117,7 +144,7 @@ const jsonLd = [
     {others.length > 0 && (
       <section>
         <h2>Autres étapes {g.prep}</h2>
-        <div class="rows">{others.map((o) => <a class="row" href={`/destinations/${d.id}/${o.slug}/`}><span><span class="row__title">{o.name}</span><br /><span class="row__meta">{o.summary}</span></span><span class="tag">{o.nights}</span></a>)}</div>
+        <div class="rows">{others.map((o) => <a class="row" href={`/destinations/${d.id}/${o.slug}/`}><span><span class="row__title">{o.name}</span></span><span class="tag">{o.nights}</span></a>)}</div>
       </section>
     )}
   </div>

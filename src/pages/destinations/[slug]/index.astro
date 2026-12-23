@@ -48,7 +48,12 @@ const P = g.practical;
 // Les usages déjà listés dans les infos pratiques ne sont pas répétés plus bas.
 const cultureOnly = g.culture.filter((c) => !(P?.customs ?? []).includes(c));
 const statusClass = (st: string) => ({ obligatoire: 'st-req', 'recommandé': 'st-rec', 'non exigé': 'st-no', 'selon les cas': 'st-case' })[st] ?? '';
-const related = (await getArticles()).filter((a) => a.data.destinations.includes(d.id)).slice(0, 4);
+const allArticles = await getArticles();
+const linked = allArticles.filter((a) => a.data.destinations.includes(d.id)).slice(0, 4);
+// Guide sans article dédié : on propose les articles de préparation, utiles pour tout départ.
+const related = linked.length > 0 ? linked : allArticles.filter((a) => a.data.category === 'Préparer').slice(0, 3);
+// Mois notés « période idéale » : liens vers les pages « Où partir en … ».
+const bestMonths = MONTHS.filter((_, i) => g.months[i]?.rating === 2);
 
 const jsonLd = [
   {
@@ -160,6 +165,9 @@ const essentials = [
         {g.seasons.length > 0 && <div class="seasons">{g.seasons.map((x) => <div class="season"><h3>{x.title}</h3><p>{x.text}</p></div>)}</div>}
         {g.seasons.length > 0 && <h3 class="sub">Mois par mois</h3>}
         <MonthPicker months={g.months} name={g.name} prep={g.prep} />
+        {bestMonths.length > 0 && !g.advisory && (
+          <p class="monthlinks">Comparer avec d'autres destinations : {bestMonths.map((m, i) => <>{i > 0 && ', '}<a href={`/ou-partir/${m.slug}/`}>où partir en {m.name}</a></>)}.</p>
+        )}
       </section>
 
       {defaultProg && (
@@ -438,6 +446,8 @@ const essentials = [
 <style>
   .related { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
   .related a { color: var(--accent); }
+  .monthlinks { margin-top: 16px; font-size: 15px; color: var(--ink-soft); }
+  .monthlinks a { color: var(--accent); }
   .advisory { margin: 0 0 28px; padding: 14px 18px; border-left: 3px solid var(--ink-soft); background: var(--sand); color: var(--ink-soft); font-size: 15px; }
   .advisory strong { display: block; color: var(--ink); margin-bottom: 2px; }
   .advisory p { margin: 0; }

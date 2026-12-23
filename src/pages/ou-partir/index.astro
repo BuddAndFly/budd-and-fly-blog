@@ -16,6 +16,7 @@ const now = new Date().getMonth();
     </div>
   </section>
   <div class="wrap section">
+    <p class="how">Chacun de nos {all.length} guides note les douze mois de l'année : période idéale, bonne période ou à éviter si possible, selon la météo et l'affluence. Pour chaque mois, cette page compte les destinations notées « idéales ». Choisis ton mois de départ pour voir la liste, puis ouvre le guide gratuit de la destination qui te tente.</p>
     <div class="grid">
       {MONTHS.map((m, i) => (
         <a class:list={['month', { current: i === (now + 1) % 12 }]} href={`/ou-partir/${m.slug}/`}>
@@ -29,6 +30,7 @@ const now = new Date().getMonth();
 
 <style>
   .head { min-height: 0; }
+  .how { max-width: 70ch; margin-bottom: 32px; color: var(--ink-soft); }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
   .month { display: flex; flex-direction: column; gap: 6px; padding: 28px 24px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); text-decoration: none; }
   .month:hover { background: var(--sand); }

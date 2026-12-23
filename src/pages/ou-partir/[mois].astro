@@ -2,7 +2,7 @@
 import { webpSet } from '@/lib/img';
 import Base from '@/layouts/Base.astro';
 import { getDestinations } from '@/lib/content';
-import { MONTHS } from '@/data/site';
+import { MONTHS, SITE } from '@/data/site';
 
 export async function getStaticPaths() {
   return MONTHS.map((m, i) => ({ params: { mois: m.slug }, props: { i } }));
@@ -17,10 +17,31 @@ const good = all.filter((d) => !d.data.advisory && d.data.months[i]!.rating === 
 const thin = ideal.length < 5;
 const title = `Où partir en ${month.name} ? Idées et guides gratuits`;
 const description = `Où partir en ${month.name} : ${ideal.length} destinations où la saison est idéale, et ${good.length} autres bonnes idées, avec météo, affluence et guide PDF gratuit.`;
+// Phrase-réponse en tête de page, tirée des guides eux-mêmes.
+const top = ideal.slice(0, 5).map((d) => d.data.name);
+const answer = ideal.length >= 5
+  ? `En ${month.name}, ${ideal.length} de nos ${all.length} guides notent la période « idéale », dont ${top.slice(0, -1).join(', ')} et ${top.at(-1)}. ${good.length} autres la jugent « bonne ».`
+  : null;
+const byContinent = [...new Set(ideal.map((d) => d.data.continent))]
+  .map((c) => ({ c, n: ideal.filter((d) => d.data.continent === c).length }))
+  .sort((a, b) => b.n - a.n);
+const pageUrl = new URL(`/ou-partir/${month.slug}/`, SITE.url).href;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Où partir', item: new URL('/ou-partir/', SITE.url).href },
+      { '@type': 'ListItem', position: 2, name: `Où partir en ${month.name}`, item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'ItemList', name: `Destinations idéales en ${month.name}`, numberOfItems: ideal.length,
+    itemListElement: ideal.map((d, n) => ({ '@type': 'ListItem', position: n + 1, name: d.data.name, url: new URL(`/destinations/${d.id}/`, SITE.url).href })),
+  },
+];
 const prev = MONTHS[(i + 11) % 12]!;
 const next = MONTHS[(i + 1) % 12]!;
 ---
-<Base title={title} description={description.slice(0, 158)} noindex={thin}>
+<Base title={title} description={description.slice(0, 158)} noindex={thin} jsonLd={jsonLd}>
   <section class="hero hero--plain head">
     <div class="hero__inner">
       <nav aria-label="Fil d'Ariane" class="crumbs"><a href="/ou-partir/">Où partir</a> / {month.name}</nav>
@@ -30,6 +51,12 @@ const next = MONTHS[(i + 1) % 12]!;
   </section>
 
   <div class="narrow body">
+    {answer && (
+      <section class="answer">
+        <p class="lead">{answer}</p>
+        <p class="muted">Par continent : {byContinent.map((x) => `${x.c} (${x.n})`).join(', ')}. Chaque guide note les douze mois selon la météo et l'affluence : période idéale, bonne période ou à éviter si possible.</p>
+      </section>
+    )}
     <section>
       <h2>La saison idéale</h2>
       {ideal.length === 0 && <p class="muted">Aucun guide publié ne recommande encore ce mois. Reviens bientôt.</p>}
@@ -76,6 +103,8 @@ const next = MONTHS[(i + 1) % 12]!;
 
 <style>
   .head { min-height: 0; }
+  .answer { display: flex; flex-direction: column; gap: 12px; }
+  .answer .lead { font-family: var(--serif); font-size: 22px; line-height: 1.45; }
   .crumbs { font-size: 13px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; }
   .crumbs a { color: inherit; text-decoration: none; }
   .body { display: flex; flex-direction: column; gap: 56px; padding-top: 56px; }
