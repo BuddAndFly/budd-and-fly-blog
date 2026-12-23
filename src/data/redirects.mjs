@@ -52,11 +52,45 @@ export const legacyRedirects = {
   '/showcase/quiz': '/profil-voyageur/',
   '/showcase/profils': '/profil-voyageur/',
   '/showcase/matching': '/app',
+  // Guides retirés (décembre 2026) : leurs adresses renvoient vers la liste des destinations.
+  '/destinations/congo': '/destinations/',
+  '/destinations/congo/brazzaville': '/destinations/',
+  '/destinations/congo/pointe-noire': '/destinations/',
+  '/destinations/congo/odzala': '/destinations/',
+  '/destinations/cote-d-ivoire': '/destinations/',
+  '/destinations/cote-d-ivoire/abidjan': '/destinations/',
+  '/destinations/cote-d-ivoire/grand-bassam-assinie': '/destinations/',
+  '/destinations/cote-d-ivoire/yamoussoukro': '/destinations/',
+  '/destinations/equateur': '/destinations/',
+  '/destinations/equateur/quito': '/destinations/',
+  '/destinations/equateur/cotopaxi-quilotoa': '/destinations/',
+  '/destinations/equateur/banos-cuenca': '/destinations/',
+  '/destinations/equateur/galapagos': '/destinations/',
+  '/destinations/equateur/amazonie': '/destinations/',
+  '/destinations/gabon': '/destinations/',
+  '/destinations/gabon/libreville': '/destinations/',
+  '/destinations/gabon/loango': '/destinations/',
+  '/destinations/gabon/lope': '/destinations/',
+  '/destinations/gambie': '/destinations/',
+  '/destinations/gambie/cote': '/destinations/',
+  '/destinations/gambie/fleuve': '/destinations/',
+  '/destinations/guinee-bissau': '/destinations/',
+  '/destinations/guinee-bissau/bissau': '/destinations/',
+  '/destinations/guinee-bissau/bijagos': '/destinations/',
+  '/destinations/guinee-equatoriale': '/destinations/',
+  '/destinations/guinee-equatoriale/malabo': '/destinations/',
+  '/destinations/guinee-equatoriale/sud-bioko': '/destinations/',
+  '/destinations/papouasie-nouvelle-guinee': '/destinations/',
+  '/destinations/papouasie-nouvelle-guinee/rabaul': '/destinations/',
+  '/destinations/papouasie-nouvelle-guinee/milne-bay': '/destinations/',
+  '/destinations/sierra-leone': '/destinations/',
+  '/destinations/sierra-leone/peninsule': '/destinations/',
+  '/destinations/sierra-leone/tiwai': '/destinations/',
 };
 
 // Anciennes pages pays dont le guide n'est pas encore rédigé (sources officielles
 // à compléter) : on renvoie vers la liste des destinations plutôt que vers une 404.
-const PENDING_GUIDES = new Set([]);
+const PENDING_GUIDES = new Set(['equateur']);
 
 for (const slug of LEGACY_COUNTRY_SLUGS) {
   const target = PENDING_GUIDES.has(slug) ? '/destinations/' : `/destinations/${slug}/`;
