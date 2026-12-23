@@ -208,7 +208,29 @@
           "license": "CC BY-SA 2.0",
           "url": "https://www.flickr.com/photos/22490717@N02/10090694983"
         }
-      }
+      },
+      "when": "Mai, juin et septembre sont les mois les plus confortables : il fait chaud sans excès et la vieille ville est moins chargée qu'en plein été. En juillet et août, les maximales tournent autour de 28 °C, la mer autour de 25 °C, et les arrivées de bateaux de croisière pèsent sur la vieille ville. Le festival d'été de Dubrovnik occupe chaque année les places et les forts du 10 juillet au 25 août. D'octobre à décembre, c'est la période la plus pluvieuse, et l'hiver reste doux mais humide.",
+      "howLong": "Deux nuits suffisent pour le tour des remparts, la vieille ville et la montée au mont Srđ en téléphérique. Une troisième nuit te laisse une journée pour l'île de Lokrum ou pour Cavtat, sans courir.",
+      "access": "L'aéroport de Dubrovnik (Ruđer Bošković) se trouve près du village de Čilipi, à une vingtaine de kilomètres au sud-est du centre. Une navette en bus le relie à la vieille ville et à la gare routière de Gruž, à côté du port principal. Il n'y a pas de gare ferroviaire : on arrive à Dubrovnik en avion, en bus ou en bateau.",
+      "faq": [
+        {
+          "q": "Peut-on rejoindre Dubrovnik en train ?",
+          "a": "Non, aucune ligne de chemin de fer ne dessert la ville. Pour venir d'une autre ville croate, tu as le bus jusqu'à la gare routière de Gruž, le bateau jusqu'au port de Gruž, ou l'avion."
+        },
+        {
+          "q": "Faut-il une voiture sur place ?",
+          "a": "Non. La vieille ville se parcourt à pied, et des bus urbains relient tous les quartiers, de l'aube jusqu'à minuit environ. Pour Lokrum, les bateaux partent du port de la vieille ville."
+        },
+        {
+          "q": "Comment éviter la foule dans la vieille ville ?",
+          "a": "L'affluence culmine en été, surtout les jours où des bateaux de croisière font escale. Visite les remparts et le Stradun tôt le matin ou en fin de journée, et garde le milieu de journée pour Lokrum ou la plage."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dubrovnik",
+        "https://en.wikipedia.org/wiki/Dubrovnik_Airport",
+        "https://en.wikipedia.org/wiki/Dubrovnik_Summer_Festival"
+      ]
     },
     {
       "slug": "split",
@@ -265,7 +287,29 @@
           "license": "CC BY 2.0",
           "url": "https://commons.wikimedia.org/wiki/File:Diocletian_Palace_-_Split.jpg"
         }
-      }
+      },
+      "when": "Split est l'une des villes les plus ensoleillées du pays. Juillet est le mois le plus chaud et le plus sec, avec des maximales autour de 31 °C, et c'est aussi le mois d'un grand festival de musique électronique qui attire plus de 150 000 personnes : hébergements pris d'assaut ces jours-là. Mai, juin et septembre offrent la chaleur sans la cohue. Novembre est le mois le plus arrosé, et l'hiver reste doux, avec des minimales autour de 6 °C en janvier.",
+      "howLong": "Deux nuits couvrent le palais de Dioclétien, la colline de Marjan et une soirée sur le port. Avec une troisième nuit, tu ajoutes une journée sur une île, Brač ou Hvar, ou une excursion à Trogir.",
+      "access": "L'aéroport de Split (Saint-Jérôme) est à Kaštela, à une vingtaine de kilomètres à l'ouest, du côté de Trogir. Un bus public de la compagnie Promet le relie au terminal de Sukoišan, à environ un kilomètre du centre historique, et un catamaran rejoint le port de Split en haute saison. La gare ferroviaire, terminus des trains de Zagreb, est juste à côté du port. Depuis Dubrovnik, l'étape précédente, il n'y a pas de train : compte sur le bus ou sur les liaisons maritimes entre les deux ports.",
+      "faq": [
+        {
+          "q": "Peut-on se passer de voiture à Split ?",
+          "a": "Oui. Le centre se fait à pied, les bus urbains desservent Trogir et l'aéroport, et les ferries pour Brač, Hvar, Šolta ou Vis partent du port du centre. La gare ferroviaire est à côté de ce même port."
+        },
+        {
+          "q": "Peut-on venir à Split en train ?",
+          "a": "Oui depuis Zagreb, dont Split est le terminus de ligne, avec des trains de nuit saisonniers vers d'autres villes. En revanche, aucun train ne relie Split à Dubrovnik."
+        },
+        {
+          "q": "Quel mois éviter si je cherche le calme ?",
+          "a": "Juillet : c'est le mois le plus chaud, et celui du grand festival de musique électronique qui remplit la ville. Vise plutôt mai, juin ou septembre."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Split,_Croatia",
+        "https://en.wikipedia.org/wiki/Split_Airport",
+        "https://en.wikipedia.org/wiki/Dubrovnik"
+      ]
     },
     {
       "slug": "plitvice",

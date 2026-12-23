@@ -37,6 +37,13 @@ const city = z.object({
   tip: z.string().optional(),
   /** Récit de l'étape (format livret) : 2 ou 3 paragraphes qui reprennent les lieux de see et hidden. */
   story: z.array(z.string()).default([]),
+  /** Contenu propre à la page ville (absent du guide) : quand y aller, durée, accès, questions fréquentes. */
+  when: z.string().optional(),
+  howLong: z.string().optional(),
+  access: z.string().optional(),
+  faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+  /** Sources consultées pour ces blocs (non affichées telles quelles : traçabilité). */
+  sources: z.array(z.url()).default([]),
   // Page ville indexée par les moteurs : seulement une fois enrichie (sinon contenu jugé trop mince).
   index: z.boolean().default(false),
 });
