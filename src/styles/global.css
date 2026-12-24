@@ -213,3 +213,6 @@ a.visually-hidden:focus { position: fixed !important; top: 8px; left: 8px; z-ind
 /* L'attribut hidden doit toujours masquer, même si une classe impose display: flex/grid
    (sinon tous les écrans du quiz Visa s'affichaient en même temps). */
 [hidden] { display: none !important; }
+
+/* Date de vérification : discrète, en bas à gauche de la page. */
+.checked { max-width: var(--wrap); margin: 24px auto 8px; padding: 0 var(--gutter); font-size: 5pt; color: var(--ink-soft); text-align: left; }

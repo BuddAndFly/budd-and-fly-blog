@@ -2,7 +2,7 @@
 import { webpSet } from '@/lib/img';
 import Base from '@/layouts/Base.astro';
 import Credit from '@/components/Credit.astro';
-import { getArticles, getDestinations, isDraft, mentions, type Destination } from '@/lib/content';
+import { getArticles, getDestinations, isDraft, frDate, mentions, type Destination } from '@/lib/content';
 import { SITE } from '@/data/site';
 import Share from '@/components/Share.astro';
 
@@ -69,7 +69,7 @@ const description = [
 const url = new URL(`/destinations/${d.id}/${c.slug}/`, SITE.url).href;
 const jsonLd = [
   {
-    '@context': 'https://schema.org', '@type': 'Article', headline: title, description, inLanguage: 'fr', isAccessibleForFree: true, mainEntityOfPage: url,
+    '@context': 'https://schema.org', '@type': 'Article', headline: title, description, inLanguage: 'fr', isAccessibleForFree: true, mainEntityOfPage: url, dateModified: g.updatedAt,
     image: c.photo ? new URL(c.photo.src, SITE.url).href : undefined,
     author: { '@id': `${SITE.url}/#organisation` },
     publisher: { '@id': `${SITE.url}/#organisation` },
@@ -87,7 +87,7 @@ if (c.faq.length > 0) {
   jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } as never);
 }
 ---
-<Base title={title} description={description} image={c.photo?.src ?? (g.hero ? `/og/${d.id}.jpg` : undefined)} draft={isDraft(d)} jsonLd={jsonLd} type="article" noindex={!c.index} follow>
+<Base title={title} description={description} image={c.photo?.src ?? (g.hero ? `/og/${d.id}.jpg` : undefined)} draft={isDraft(d)} jsonLd={jsonLd} type="article" modified={g.updatedAt} noindex={!c.index} follow>
   <section class:list={['hero', { 'hero--plain': !c.photo }]}>
     {c.photo && <picture>{webpSet(c.photo.src) && <source type="image/webp" srcset={webpSet(c.photo.src)} sizes="100vw" />}<img src={c.photo.src} alt={c.photo.alt} width="1600" height="1067" fetchpriority="high" /></picture>}
     <div class="hero__inner">
@@ -166,6 +166,7 @@ if (c.faq.length > 0) {
       </section>
     )}
   </div>
+  <p class="checked">Infos vérifiées le {frDate(g.updatedAt)}</p>
 </Base>
 
 <style>

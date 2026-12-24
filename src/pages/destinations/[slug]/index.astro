@@ -60,6 +60,7 @@ const jsonLd = [
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: seoTitle,
+    dateModified: g.updatedAt,
     description: seoDescription,
     isAccessibleForFree: true,
     inLanguage: 'fr',
@@ -117,7 +118,7 @@ const essentials = [
   ...(g.essentials.emergency ? [['Urgences', g.essentials.emergency]] : []),
 ] as [string, string][];
 ---
-<Base title={seoTitle} description={seoDescription} image={g.hero ? `/og/${d.id}.jpg` : undefined} imageAlt={g.hero?.alt} draft={draft} jsonLd={jsonLd} type="article">
+<Base title={seoTitle} description={seoDescription} image={g.hero ? `/og/${d.id}.jpg` : undefined} imageAlt={g.hero?.alt} draft={draft} jsonLd={jsonLd} type="article" modified={g.updatedAt}>
   <link slot="head" rel="alternate" type="text/markdown" title={`Guide ${g.name} en texte`} href={`/destinations/${d.id}.md`} />
   <section class:list={['hero', { 'hero--plain': !g.hero }]}>
     {g.hero && <picture>{webpSet(g.hero.src) && <source type="image/webp" srcset={webpSet(g.hero.src)} sizes="100vw" />}<img src={g.hero.src} alt={g.hero.alt} width="1600" height="1067" fetchpriority="high" /></picture>}
@@ -389,6 +390,7 @@ const essentials = [
       </div>
     </aside>
   </div>
+  <p class="checked">Infos vérifiées le {frDate(g.updatedAt)}</p>
 </Base>
 
 <script>
